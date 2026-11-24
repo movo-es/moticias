@@ -12,7 +12,8 @@
  "doc_ref": "BOE-A-2026-23835",
  "event_date": "2026-11-13",
  "extra": true,
- "featured": 1,
+ "featured": 0,
+ "fiabilidad": "primaria",
  "firma_motivo": "las noticias las firma la redacción",
  "geo": {
   "lat": 40.4405,
@@ -28,6 +29,8 @@
   "source": "https://www.flickr.com/photos/66926737@N08/27534551896",
   "src": "img/atocha.jpg"
  },
+ "importancia": 4,
+ "importancia_agente": 4,
  "key_data": [
   {
    "label": "Presidenta de Renfe-Operadora",
@@ -68,7 +71,11 @@
  "key_fact": "Cuatro reales decretos (997 a 1000/2026) en el BOE del 14-11-2026: nuevos presidentes de Renfe y de Adif y nuevo director del Gabinete del Ministro, acordados el 13-11, dieciséis días antes de las elecciones",
  "kicker": "Nombramientos · Ferrocarril",
  "kind": "noticia",
+ "medio": "tierra",
  "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
  "next": "El martes 17 de noviembre hay convocada una huelga de 24 horas en Adif, con concentración ante el Congreso el 16: es el primer frente de Joaquim Hortalà. Los dos presidentes heredan la ejecución del plan de seguridad de la alta velocidad del 3 de noviembre. El 29 de noviembre hay elecciones generales y desde el 30 el Gobierno estará en funciones; el siguiente podrá mantenerlos o relevarlos por real decreto.",
  "published_at": "2026-11-14T11:14:00+01:00",
  "published_time": "11:14",
@@ -238,14 +245,7 @@
    "text": "Elecciones generales"
   }
  ],
- "title": "Inmaculada Gutiérrez Carrizo presidirá Renfe y Joaquim Hortalà, Adif, tras el cese de Álvaro Fernández Heredia",
- "why": "Renfe y Adif, el operador público y el gestor de la red ferroviaria del Estado, cambian de presidente en diez días, tras los accidentes de Adamuz y Urda y la dimisión del ministro, con una huelga en Adif el 17 de noviembre y un Gobierno que pasará a estar en funciones el 30. Quienes las presiden ejecutan el plan de seguridad de la alta velocidad y serán los interlocutores del próximo Gobierno.",
  "tipo_contenido": "noticia",
- "medio": "tierra",
- "modos": [
-  "tren-viajeros"
- ],
- "importancia_agente": 4,
- "fiabilidad": "primaria",
- "importancia": 4
+ "title": "Inmaculada Gutiérrez Carrizo presidirá Renfe y Joaquim Hortalà, Adif, tras el cese de Álvaro Fernández Heredia",
+ "why": "Renfe y Adif, el operador público y el gestor de la red ferroviaria del Estado, cambian de presidente en diez días, tras los accidentes de Adamuz y Urda y la dimisión del ministro, con una huelga en Adif el 17 de noviembre y un Gobierno que pasará a estar en funciones el 30. Quienes las presiden ejecutan el plan de seguridad de la alta velocidad y serán los interlocutores del próximo Gobierno."
 }

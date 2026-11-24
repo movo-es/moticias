@@ -10,7 +10,8 @@
  "deadline": null,
  "doc_ref": "BOE-A-2026-24122",
  "event_date": "2026-11-18",
- "featured": 1,
+ "featured": 0,
+ "fecha_limite": "2026-11-27",
  "fiabilidad": "primaria",
  "geo": {
   "lat": 40.4168,
@@ -180,6 +181,5 @@
  ],
  "tipo_contenido": "noticia",
  "title": "España y Uruguay estrenan el 27 de noviembre un acuerdo aéreo con quinta libertad en el Cono Sur",
- "why": "Fija las reglas del tráfico aéreo regular entre España y Uruguay con un modelo liberal en tarifas y designaciones y amplio en quinta libertad, pero conserva la facultad de las autoridades de pactar la capacidad, la cláusula que más puede condicionar el uso del resto.",
- "fecha_limite": "2026-11-27"
+ "why": "Fija las reglas del tráfico aéreo regular entre España y Uruguay con un modelo liberal en tarifas y designaciones y amplio en quinta libertad, pero conserva la facultad de las autoridades de pactar la capacidad, la cláusula que más puede condicionar el uso del resto."
 }
