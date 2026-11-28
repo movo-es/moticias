@@ -118,8 +118,12 @@ def _clave(cab=None):
 def ia(mensajes, modelo, clave, max_tokens=900, temperatura=0.3, timeout=90):
     """Una llamada a la pasarela de IA de Vercel (compatible con OpenAI). Devuelve (texto, json completo)."""
     cuerpo = {"model": modelo, "max_tokens": max_tokens, "temperature": temperatura, "messages": mensajes}
+    if re.match(r"openai/(gpt-5|o\d)", modelo or ""):  # razonadores de OpenAI: no admiten temperatura y gastan tokens en pensar
+        cuerpo.pop("temperature")
+        cuerpo["max_tokens"] = max(max_tokens, 4000)
     req = urllib.request.Request("https://ai-gateway.vercel.sh/v1/chat/completions", method="POST", data=json.dumps(cuerpo).encode("utf-8"),
-                                 headers={"Authorization": "Bearer " + clave, "Content-Type": "application/json"})
+                                 headers={"Authorization": "Bearer " + clave, "Content-Type": "application/json",
+                                          "User-Agent": "moticias-gestor/1.0"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         j = json.loads(r.read())
     return ((j.get("choices") or [{}])[0].get("message") or {}).get("content") or "", j
@@ -175,15 +179,24 @@ def bateria(clave, ronda=None, modelos=None, preguntas=None, guardar=None):
     filas = []
     for m in modelos or seo.get("modelos") or []:
         for i, q in enumerate(preguntas or seo.get("preguntas") or [], 1):
-            fila = {"ronda": ronda, "modelo": m["id"], "pregunta_n": i, "pregunta": q}
+            # citas, cita_moticias y marcas siempre presentes: si falta una en una fila, la base rechaza el lote entero
+            fila = {"ronda": ronda, "modelo": m["id"], "pregunta_n": i, "pregunta": q, "citas": [], "cita_moticias": False, "marcas": {}}
             try:
                 texto, j = ia([{"role": "system", "content": "Responde en español de España, de forma concreta, citando las fuentes y webs que recomiendes."},
                                {"role": "user", "content": q}], m["id"], clave, 900, 0.2, 120)
                 citas = j.get("citations") or [x.get("url") for x in (j.get("search_results") or []) if isinstance(x, dict)]
                 marcas, cita, todas = analizar(texto, citas)
                 fila.update(respuesta=texto[:4000], citas=todas, cita_moticias=cita, marcas=marcas)
-            except (urllib.error.URLError, urllib.error.HTTPError, ValueError, KeyError, TimeoutError) as e:
-                fila.update(error=str(e)[:300])
+            except urllib.error.HTTPError as e:
+                try:
+                    cuerpo_err = e.read().decode("utf-8", "replace")[:200]
+                except Exception:  # noqa: BLE001
+                    cuerpo_err = ""
+                fila.update(error=("HTTP %s %s" % (e.code, cuerpo_err)).strip()[:300])
+            except Exception as e:  # noqa: BLE001  (red, tiempo, JSON: la fila queda con el motivo y el lote se guarda)
+                fila.update(error=("%s: %s" % (type(e).__name__, e))[:300])
+            if fila.get("error"):
+                print("seo bateria · %s · pregunta %d · %s" % (m["id"], i, fila["error"]), flush=True)
             filas.append(fila)
             if guardar:
                 guardar(fila)

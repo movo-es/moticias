@@ -2389,7 +2389,8 @@ def seo_bateria(modelo=None, clave=None):
     ronda = (hoy - datetime.timedelta(days=(hoy.weekday() + 1) % 7)).isoformat()  # la ronda es la del domingo de la semana
     modelos = cfg.get("modelos") or []
     if not modelo:
-        hechos = {f["modelo"] for f in BD.leer("seo_llm", select="modelo", ronda="eq." + ronda, limit="500")}
+        # hecho = al menos una respuesta buena; si todas fallaron, la pasada siguiente lo reintenta
+        hechos = {f["modelo"] for f in BD.leer("seo_llm", select="modelo,error", ronda="eq." + ronda, limit="500") if not f.get("error")}
         pend = [m for m in modelos if m["id"] not in hechos]
         if not pend:
             return 200, {"ok": True, "ronda": ronda, "nada": "la ronda de esta semana ya está completa"}
@@ -2399,7 +2400,7 @@ def seo_bateria(modelo=None, clave=None):
         if not m:
             return 400, {"error": "modelo desconocido"}
         ronda = hoy.isoformat()
-        if BD.leer("seo_llm", select="id", ronda="eq." + ronda, modelo="eq." + m["id"], limit="1"):
+        if BD.leer("seo_llm", select="id", ronda="eq." + ronda, modelo="eq." + m["id"], error="is.null", limit="1"):
             return 200, {"ok": True, "ronda": ronda, "nada": "%s ya se preguntó hoy" % m["nombre"]}
     from concurrent.futures import ThreadPoolExecutor
     pregs = cfg.get("preguntas") or []
