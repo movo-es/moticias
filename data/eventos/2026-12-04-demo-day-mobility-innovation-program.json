@@ -1,6 +1,7 @@
 {
  "ciudad": "Zaragoza",
- "estado": "propuesto",
+ "comprobado_at": "2026-11-28",
+ "estado": "publicado",
  "fin": "2026-12-04",
  "formato": "Encuentro",
  "fuentes": [
@@ -17,7 +18,7 @@
  "id": "2026-12-04-demo-day-mobility-innovation-program",
  "inicio": "2026-12-04",
  "modalidad": "presencial",
- "nota": "De 10:00 a 14:00. La misma página menciona también la mañana del 3 de diciembre; manda la fecha de la ficha (4 de diciembre).",
+ "nota": "De 10:00 a 14:00 del 4 de diciembre, según la ficha del organizador.",
  "organizadores": [
   "Mobility City",
   "Fundación Ibercaja",
@@ -27,6 +28,20 @@
  "precio": "Gratuita (aforo de 100 plazas)",
  "publico": "profesional",
  "resumen": "Cierre del Mobility Innovation Program: doce startups finalistas de movilidad presentan ante inversores, corporaciones y agentes del ecosistema, con demostraciones de pruebas de concepto de innovación abierta y networking.",
+ "revised_at": "2026-11-28",
+ "revisiones": [
+  {
+   "de": "propuesto",
+   "fecha": "2026-11-28",
+   "que": "publicado (comprobado por el editor jefe)",
+   "quien": "Rainer Uphoff"
+  },
+  {
+   "fecha": "2026-11-28",
+   "que": "nota pública reescrita sin texto interno",
+   "quien": "redacción"
+  }
+ ],
  "sede": "ETOPIA, Centro de Emprendimiento, Innovación y Tecnología",
  "tema": "movilidad",
  "territorio": "aragon",

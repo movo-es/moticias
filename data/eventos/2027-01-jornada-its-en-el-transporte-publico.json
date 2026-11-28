@@ -22,18 +22,23 @@
  "id": "2027-01-jornada-its-en-el-transporte-publico",
  "mes_previsto": "2027-01",
  "modalidad": "presencial",
- "nota": "Fecha de 2027 sin anunciar. ITS España anuncia ya la jornada siguiente para el 1 de diciembre de 2026 en EMT Madrid (propuesta 2026-12-01-jornada-its-en-el-transporte-publico): si es esta misma cita, el editor jefe decide si retira esta ficha.",
+ "nota": "Fecha de 2027 sin anunciar. ITS España ha convocado la siguiente edición para el 1 de diciembre de 2026 en EMT Madrid.",
  "organizadores": [
   "ITS España"
  ],
  "origen": "redaccion",
  "publico": "profesional",
  "resumen": "Jornada anual de ITS España sobre sistemas inteligentes en el transporte público. La de 2026 fue el 29 de enero en Madrid.",
- "revised_at": "2026-11-16",
+ "revised_at": "2026-11-28",
  "revisiones": [
   {
    "fecha": "2026-11-16",
    "que": "el organizador publica la Jornada ITS en el Transporte Público el 01-12-2026 (EMT Madrid); alta como propuesta aparte porque el id de esta ficha es de enero de 2027"
+  },
+  {
+   "fecha": "2026-11-28",
+   "que": "nota pública reescrita sin texto interno",
+   "quien": "redacción"
   }
  ],
  "sede": "sede por anunciar",

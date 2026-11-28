@@ -1,6 +1,7 @@
 {
  "ciudad": "Madrid",
- "estado": "propuesto",
+ "comprobado_at": "2026-11-28",
+ "estado": "publicado",
  "fin": "2026-12-03",
  "formato": "Jornada",
  "fuentes": [
@@ -24,6 +25,15 @@
  "origen": "barrido",
  "publico": "profesional",
  "resumen": "Jornada de la CNMC sobre la competencia en el mercado de la recarga de vehículos eléctricos y su papel en la transición energética. Presencial en su sede de Madrid y en directo por YouTube.",
+ "revised_at": "2026-11-28",
+ "revisiones": [
+  {
+   "de": "propuesto",
+   "fecha": "2026-11-28",
+   "que": "publicado (comprobado por el editor jefe)",
+   "quien": "Rainer Uphoff"
+  }
+ ],
  "sede": "Sede de la CNMC en Madrid",
  "tema": "energia",
  "territorio": "madrid",

@@ -1,6 +1,7 @@
 {
  "ciudad": "Madrid",
- "estado": "propuesto",
+ "comprobado_at": "2026-11-28",
+ "estado": "publicado",
  "fin": "2027-03-11",
  "formato": "Congreso",
  "fuentes": [
@@ -29,6 +30,15 @@
  "origen": "barrido",
  "publico": "profesional",
  "resumen": "Congreso anual de ITS España: infraestructura, movilidad autónoma y conectada, tráfico interurbano, smart cities, transporte público, datos e inteligencia artificial en la gestión de la movilidad. Llamada a comunicaciones abierta hasta el 30 de diciembre de 2026.",
+ "revised_at": "2026-11-28",
+ "revisiones": [
+  {
+   "de": "propuesto",
+   "fecha": "2026-11-28",
+   "que": "publicado (comprobado por el editor jefe)",
+   "quien": "Rainer Uphoff"
+  }
+ ],
  "sede": "Instituto de la Ingeniería de España",
  "tema": "movilidad",
  "territorio": "madrid",

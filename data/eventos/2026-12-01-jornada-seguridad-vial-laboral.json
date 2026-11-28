@@ -1,6 +1,7 @@
 {
  "ciudad": "Zaragoza",
- "estado": "propuesto",
+ "comprobado_at": "2026-11-28",
+ "estado": "publicado",
  "fin": "2026-12-01",
  "formato": "Jornada",
  "fuentes": [
@@ -27,6 +28,15 @@
  "precio": "Gratuita (aforo de 120 plazas)",
  "publico": "profesional",
  "resumen": "Jornada sobre los accidentes de tráfico laborales para empresas, servicios de prevención y trabajadores: inversión en prevención, planes de movilidad segura y sostenible al trabajo, factores psicológicos en la conducción y prevención de alcohol y drogas.",
+ "revised_at": "2026-11-28",
+ "revisiones": [
+  {
+   "de": "propuesto",
+   "fecha": "2026-11-28",
+   "que": "publicado (comprobado por el editor jefe)",
+   "quien": "Rainer Uphoff"
+  }
+ ],
  "sede": "sede sin publicar",
  "tema": "carreteras",
  "territorio": "aragon",
