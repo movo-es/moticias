@@ -46,6 +46,7 @@
   "carga-aerea"
  ],
  "next": "El Ministerio debe aprobar las órdenes de costes tipo de 2025 tras los informes de la CNMC. El proyecto de real decreto del plan de evaluaciones estratégicas del Gobierno sigue su tramitación.",
+ "published_at": "2026-11-30T08:00:00+01:00",
  "relevance": "ALTA",
  "relevance_for": "Navieras y aerolíneas de carga; transitarios y cargadores canarios; organizaciones empresariales de Canarias; Gobierno de Canarias; Ministerio de Transportes.",
  "revisiones": [
@@ -53,6 +54,11 @@
    "accion": "propuesta de «La voz del editor» (tarea de los sábados); pendiente de la aprobación del editor jefe, texto e imagen",
    "en": "2026-11-28T07:59+01:00",
    "por": "redacción"
+  },
+  {
+   "accion": "aprobar y publicar (encargado en el chat a Claude)",
+   "en": "2026-11-28T16:41+00:00",
+   "por": "Rainer Uphoff"
   }
  ],
  "scope": "Compensación al transporte de mercancías con Canarias",
@@ -99,7 +105,7 @@
    "url": "https://www.cnmc.es/prensa/evaluacion-politicas-publicas-20261125"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "maritimo",
  "subsector": "maritimo",
  "subtitle": "La CNMC ha vuelto a reiterar las mismas recomendaciones sobre cómo se calculan las compensaciones al transporte de mercancías con las islas. El método sigue fuera de cualquier norma y fija el coste de años ya terminados",
@@ -123,10 +129,12 @@
  "tipo_contenido": "editorial",
  "title": "Canarias necesita una regla, no un informe anual",
  "voz": {
+  "aprobada": "2026-11-28T16:41+00:00",
   "enfoque": "La compensación al transporte de mercancías con Canarias es justa, pero su método debe salir del informe anual de Ineco y quedar fijado en una norma, con la empresa eficiente como referencia y evaluación periódica, como reitera la CNMC.",
   "origen": "tarea de los sábados",
   "por_que_ahora": "La CNMC publicó el 27 de noviembre sus informes sobre los costes tipo de 2025 (https://www.cnmc.es/prensa/ayudas-transporte-mercancias-Canarias-20261127), reiterando recomendaciones que ya hizo el 2 de enero de 2026; MOTICIAS lo dio el 28. El 25 de noviembre informó el proyecto de real decreto del plan de evaluaciones del Gobierno (https://www.cnmc.es/prensa/evaluacion-politicas-publicas-20261125). No hemos podido leer reacciones oficiales del Gobierno de Canarias ni del Ministerio.",
   "propuesta": 2,
+  "salida": "lunes",
   "semana": "2026-W49"
  },
  "why": "Una ayuda que puede cubrir el 100 % del transporte de mercancías de un archipiélago se calcula con un método que el regulador considera mejorable y que no está en ninguna norma."
