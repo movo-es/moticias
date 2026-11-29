@@ -1,0 +1,146 @@
+{
+ "analysis_id": "la-zona-que-basta-con-declarar-z8bn",
+ "boe_range": [
+  "2026-11-29",
+  "2026-11-29"
+ ],
+ "boe_series": {
+  "2026-11-13": {
+   "disp": 2,
+   "lic": 7,
+   "total": 27
+  },
+  "2026-11-14": {
+   "disp": 6,
+   "lic": 0,
+   "total": 8
+  },
+  "2026-11-16": {
+   "disp": 3,
+   "lic": 13,
+   "total": 26
+  },
+  "2026-11-17": {
+   "disp": 6,
+   "lic": 9,
+   "total": 20
+  },
+  "2026-11-18": {
+   "disp": 3,
+   "lic": 6,
+   "total": 18
+  },
+  "2026-11-19": {
+   "disp": 4,
+   "lic": 9,
+   "total": 24
+  },
+  "2026-11-20": {
+   "disp": 15,
+   "lic": 11,
+   "total": 34
+  },
+  "2026-11-21": {
+   "disp": 1,
+   "lic": 0,
+   "total": 1
+  },
+  "2026-11-23": {
+   "disp": 2,
+   "lic": 12,
+   "total": 21
+  },
+  "2026-11-24": {
+   "disp": 1,
+   "lic": 4,
+   "total": 11
+  },
+  "2026-11-25": {
+   "disp": 0,
+   "lic": 6,
+   "total": 9
+  },
+  "2026-11-26": {
+   "disp": 12,
+   "lic": 15,
+   "total": 36
+  },
+  "2026-11-27": {
+   "disp": 4,
+   "lic": 13,
+   "total": 24
+  },
+  "2026-11-28": {
+   "disp": 2,
+   "lic": 0,
+   "total": 2
+  }
+ },
+ "closed_at": "07:31",
+ "date": "2026-11-29",
+ "document": {
+  "date": "2026-11-06",
+  "kicker": "Zonas de bajas emisiones · Movilidad urbana",
+  "ref": "BOE-A-2026-23268",
+  "source": "BOE",
+  "summary": "Publicado en el BOE del 6 de noviembre y en vigor desde el 26, reescribe el artículo 10.3 del Real Decreto 1052/2022.\nLos ayuntamientos deben remitir al Miteco y a su comunidad autónoma la ordenanza de la zona en el plazo de un mes.\nDeben acreditar restricciones efectivas, control de accesos e integración con el punto de acceso nacional de la DGT.\nSin pruebas de que se multa, y sin periodos de solo avisos, la zona no cuenta como implantada.\nEl mismo día entró en vigor el decreto-ley de ayudas de 2027, que se conforma con una declaración responsable.",
+  "title": "Real Decreto 953/2026, de 4 de noviembre, por el que se modifica el Real Decreto 1052/2022, de 27 de diciembre, por el que se regulan las zonas de bajas emisiones",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23268"
+ },
+ "lead_id": "hitachi-recurre-la-adjudicacion-a-siemens-de-los-30-ave-de-r-k7q2",
+ "note_metodologica": "Edición nº 23 de MOTICIAS, cerrada a las 07:31 (CET) del domingo 29 de noviembre de 2026. Dos noticias y un análisis. Domingo: no hay BOE y el teletipo repite los boletines del sábado. La noticia sobre el recurso contra la adjudicación de los trenes de alta velocidad de Renfe se apoya en dos medios especializados citados en el texto, a falta de una resolución publicada del tribunal o de una nota oficial, con el marco legal tomado del BOE. La del corte de la alta velocidad Madrid–Sevilla un mes después del accidente de Urda se apoya en dos medios citados en el texto para el estado de la línea y del servicio, a falta de una nota oficial accesible, y en el BOE para las ayudas, las normas de seguridad, el comité técnico y los nombramientos. El análisis corresponde al ámbito «Movilidad urbana y tecnología», según la rotación, y se apoya solo en normas publicadas en el BOE: el Real Decreto-ley 45/2026, el Real Decreto 953/2026, el Real Decreto-ley 17/2025, la Ley 7/2021, el Real Decreto 1052/2022, la Ley 9/2025, la Ley 39/2015 y el Real Decreto 102/2011. Las normas citadas se han leído en la API de datos abiertos del BOE. La serie sobre los planes de movilidad sostenible al trabajo no suma pieza hoy: no hay hechos nuevos verificables desde la última entrega. La búsqueda de información y los borradores se apoyan en herramientas de inteligencia artificial, bajo supervisión editorial.",
+ "number": 23,
+ "ticker": [
+  {
+   "ref": "BOE-A-2026-25024",
+   "text": "Convalidado el Real Decreto-ley 41/2026: comercio de emisiones para navieras, aerolíneas y combustibles",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25024"
+  },
+  {
+   "ref": "BOE-A-2026-25022",
+   "text": "Convalidado el Real Decreto-ley 39/2026 de condiciones laborales transparentes y previsibles",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25022"
+  },
+  {
+   "ref": "BOE-A-2026-24990",
+   "text": "Orden TED/1273/2026: la regasificadora de El Musel entra en el sistema gasista el 1 de enero",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24990"
+  },
+  {
+   "ref": "BOE-B-2026-39135",
+   "text": "Adif licita por 4,27 millones los cerramientos de la red convencional sur",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39135"
+  },
+  {
+   "ref": "BOE-B-2026-39124",
+   "text": "Adif busca apoyo de ensayos para su laboratorio central por 3,48 millones",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39124"
+  },
+  {
+   "ref": "BOE-B-2026-39130",
+   "text": "Adif compra equipos de regulación de la tensión en cuatro lotes",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39130"
+  },
+  {
+   "ref": "BOE-B-2026-39131",
+   "text": "Mantenimiento de las puertas automáticas de estaciones de Adif durante tres años",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39131"
+  },
+  {
+   "ref": "BOE-B-2026-39161",
+   "text": "Avilés otorga a R Cable y Telecable una concesión para su red de telecomunicaciones",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39161"
+  },
+  {
+   "ref": "BOE-A-2026-24438",
+   "text": "Real Decreto-ley 41/2026: comercio de emisiones para navieras, aerolíneas y carretera",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24438"
+  },
+  {
+   "ref": "BOE-A-2026-24703",
+   "text": "Real Decreto-ley 45/2026: descuentos del transporte público en 2027",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24703"
+  }
+ ],
+ "ticker_label": "Boletines"
+}
