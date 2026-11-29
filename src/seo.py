@@ -171,6 +171,26 @@ def analizar(texto, citas=None):
     return out, cita, sorted(set(str(c) for c in todas))[:30]
 
 
+def urls_de_fuentes(j):
+    """Las fuentes que el asistente dice haber consultado, vengan donde vengan en la respuesta de la pasarela
+    (`citations`, `search_results`, `annotations` de tipo url_citation u otros metadatos del proveedor). No lee el texto
+    de la respuesta (eso lo hace `analizar`) ni el consumo de tokens."""
+    out = []
+    def recorrer(x, clave=None):
+        if clave in ("content", "usage", "reasoning", "reasoning_content", "reasoning_details"):
+            return
+        if isinstance(x, dict):
+            for k, y in x.items():
+                recorrer(y, k)
+        elif isinstance(x, list):
+            for y in x:
+                recorrer(y, clave)
+        elif isinstance(x, str) and URL_RE.fullmatch(x.strip()) and x.strip() not in out:
+            out.append(x.strip())
+    recorrer(j)
+    return out
+
+
 def bateria(clave, ronda=None, modelos=None, preguntas=None, guardar=None):
     """Pregunta a cada asistente cada pregunta fija. `guardar(fila)` la guarda (en el gestor, en seo_llm). Devuelve resumen."""
     v = vertical()
@@ -182,9 +202,13 @@ def bateria(clave, ronda=None, modelos=None, preguntas=None, guardar=None):
             # citas, cita_moticias y marcas siempre presentes: si falta una en una fila, la base rechaza el lote entero
             fila = {"ronda": ronda, "modelo": m["id"], "pregunta_n": i, "pregunta": q, "citas": [], "cita_moticias": False, "marcas": {}}
             try:
+                # 6.000 tokens: Claude y Gemini razonan antes de contestar y ese razonamiento sale del mismo cupo; con 900 se
+                # quedaban sin respuesta o con media frase (ronda del 29-11-2026). El texto sigue limitado a 4.000 caracteres.
                 texto, j = ia([{"role": "system", "content": "Responde en español de España, de forma concreta, citando las fuentes y webs que recomiendes."},
-                               {"role": "user", "content": q}], m["id"], clave, 900, 0.2, 120)
-                citas = j.get("citations") or [x.get("url") for x in (j.get("search_results") or []) if isinstance(x, dict)]
+                               {"role": "user", "content": q}], m["id"], clave, 6000, 0.2, 200)
+                citas = urls_de_fuentes(j)
+                if not texto.strip():
+                    fila["error"] = "respuesta vacía (motivo de fin: %s)" % (((j.get("choices") or [{}])[0]).get("finish_reason") or "desconocido")
                 marcas, cita, todas = analizar(texto, citas)
                 fila.update(respuesta=texto[:4000], citas=todas, cita_moticias=cita, marcas=marcas)
             except urllib.error.HTTPError as e:
