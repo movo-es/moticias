@@ -1,7 +1,7 @@
 {
  "ciudad": "Zaragoza",
  "comprobado_at": "2026-11-23",
- "estado": "publicado",
+ "estado": "pasado",
  "fin": "2026-11-25",
  "formato": "Congreso",
  "fuentes": [
@@ -26,6 +26,13 @@
  "origen": "redaccion",
  "publico": "profesional",
  "resumen": "Primer congreso nacional del vehículo autónomo y conectado: fabricantes, tecnológicas, startups y centros de investigación, con demostraciones dinámicas. Regulación, seguro y mercancías, en el programa.",
+ "revised_at": "2026-11-30",
+ "revisiones": [
+  {
+   "fecha": "2026-11-30",
+   "que": "pasa a pasado (terminó el 2026-11-25)"
+  }
+ ],
  "sede": "Mobility City, Puente Zaha Hadid",
  "tema": "autonomo",
  "territorio": "aragon",

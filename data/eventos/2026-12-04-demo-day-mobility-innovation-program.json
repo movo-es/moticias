@@ -1,12 +1,12 @@
 {
  "ciudad": "Zaragoza",
- "comprobado_at": "2026-11-28",
+ "comprobado_at": "2026-11-30",
  "estado": "publicado",
  "fin": "2026-12-04",
  "formato": "Encuentro",
  "fuentes": [
   {
-   "fecha": "2026-11-16",
+   "fecha": "2026-11-30",
    "nota": "Mobility City: 04 de diciembre de 2026, ETOPIA, gratuita",
    "url": "https://www.mobilitycity.es/explora/actividades/demo-day-mobility-innovation-program-zaragoza/"
   }

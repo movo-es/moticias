@@ -1,12 +1,12 @@
 {
  "ciudad": "Madrid",
- "comprobado_at": "2026-11-28",
+ "comprobado_at": "2026-11-30",
  "estado": "publicado",
  "fin": "2026-12-03",
  "formato": "Jornada",
  "fuentes": [
   {
-   "fecha": "2026-11-16",
+   "fecha": "2026-11-30",
    "nota": "nota de la CNMC: 3 de diciembre de 2026, en su sede de Madrid, inscripción y emisión en directo",
    "url": "https://www.cnmc.es/gl/node/423123"
   }

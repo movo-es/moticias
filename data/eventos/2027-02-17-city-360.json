@@ -1,0 +1,46 @@
+{
+ "ciudad": "Zaragoza",
+ "comprobado_at": "2026-11-30",
+ "estado": "propuesto",
+ "fin": "2027-02-18",
+ "formato": "Feria profesional",
+ "fuentes": [
+  {
+   "fecha": "2026-11-30",
+   "nota": "web del organizador: 17-18 de febrero, Feria de Zaragoza, acreditación",
+   "url": "https://www.feriazaragoza.es/city360"
+  },
+  {
+   "fecha": "2026-11-30",
+   "nota": "nota del organizador: se pospone al 17 y 18 de febrero de 2027",
+   "url": "https://www.feriazaragoza.es/prensa/city360-pospone-su-celebracion-17-18-febrero-2027"
+  },
+  {
+   "fecha": "2026-11-30",
+   "nota": "calendario AFE: 17/02/2027-18/02/2027, Zaragoza",
+   "url": "https://www.afe.es/es/eventos/fecha/2027/02"
+  }
+ ],
+ "geo": {
+  "lat": 41.65,
+  "lon": -0.88
+ },
+ "id": "2027-02-17-city-360",
+ "inicio": "2027-02-17",
+ "modalidad": "presencial",
+ "nota": "Aplazada de noviembre de 2026 al 17 y 18 de febrero de 2027 por la convocatoria de elecciones generales (nota del organizador del 8-10-2026). Precio sin publicar.",
+ "organizadores": [
+  "Feria de Zaragoza",
+  "Ayuntamiento de Zaragoza"
+ ],
+ "origen": "barrido",
+ "publico": "profesional",
+ "resumen": "Primera feria nacional de alcaldes, responsables públicos y técnicos municipales con empresas proveedoras de servicios urbanos; la movilidad figura entre sus sectores, junto con la sostenibilidad, la energía y la digitalización. Colabora la FEMP.",
+ "sede": "Feria de Zaragoza",
+ "tema": "movilidad",
+ "territorio": "aragon",
+ "titulo": "CITY.360 · I Feria de Alcaldes y Administraciones Públicas",
+ "titulo_corto": "CITY.360",
+ "url_inscripcion": "https://www.feriazaragoza.es/registro-visitante?edicionid=10167",
+ "url_oficial": "https://www.feriazaragoza.es/city360"
+}

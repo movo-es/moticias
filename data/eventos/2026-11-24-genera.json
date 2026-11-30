@@ -1,7 +1,7 @@
 {
  "ciudad": "Madrid",
  "comprobado_at": "2026-11-23",
- "estado": "publicado",
+ "estado": "pasado",
  "fin": "2026-11-26",
  "formato": "Feria profesional",
  "fuentes": [
@@ -25,6 +25,13 @@
  "origen": "redaccion",
  "publico": "profesional",
  "resumen": "Feria de energía y medio ambiente, en paralelo a MATELEC, dentro de la Semana Internacional de la Electrificación y la Descarbonización. Electrificación, almacenamiento e infraestructuras eléctricas.",
+ "revised_at": "2026-11-30",
+ "revisiones": [
+  {
+   "fecha": "2026-11-30",
+   "que": "pasa a pasado (terminó el 2026-11-26)"
+  }
+ ],
  "sede": "IFEMA MADRID",
  "tema": "energia",
  "territorio": "madrid",

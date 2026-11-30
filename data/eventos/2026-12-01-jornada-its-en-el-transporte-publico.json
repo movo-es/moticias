@@ -1,17 +1,17 @@
 {
  "ciudad": "Madrid",
- "comprobado_at": "2026-11-28",
+ "comprobado_at": "2026-11-30",
  "estado": "publicado",
  "fin": "2026-12-01",
  "formato": "Jornada",
  "fuentes": [
   {
-   "fecha": "2026-11-16",
+   "fecha": "2026-11-30",
    "nota": "programa de ITS España: 01 de diciembre de 2026, EMT Madrid, 9:00-14:30, precios",
    "url": "https://itsspain.com/wp-content/uploads/2026/11/Programa-Jornada-Transporte-Publico-01.12.26.-EMT-Madrid-v.03.pdf"
   },
   {
-   "fecha": "2026-11-16",
+   "fecha": "2026-11-30",
    "nota": "portada de ITS España con la inscripción",
    "url": "https://itsspain.com/"
   }
