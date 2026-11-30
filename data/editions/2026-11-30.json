@@ -1,0 +1,146 @@
+{
+ "analysis_id": "el-canon-ya-distingue-corredores-x2tg",
+ "boe_range": [
+  "2026-11-30",
+  "2026-11-30"
+ ],
+ "boe_series": {
+  "2026-11-14": {
+   "disp": 6,
+   "lic": 0,
+   "total": 8
+  },
+  "2026-11-16": {
+   "disp": 3,
+   "lic": 13,
+   "total": 26
+  },
+  "2026-11-17": {
+   "disp": 6,
+   "lic": 9,
+   "total": 20
+  },
+  "2026-11-18": {
+   "disp": 3,
+   "lic": 6,
+   "total": 18
+  },
+  "2026-11-19": {
+   "disp": 4,
+   "lic": 9,
+   "total": 24
+  },
+  "2026-11-20": {
+   "disp": 15,
+   "lic": 11,
+   "total": 34
+  },
+  "2026-11-21": {
+   "disp": 1,
+   "lic": 0,
+   "total": 1
+  },
+  "2026-11-23": {
+   "disp": 2,
+   "lic": 12,
+   "total": 21
+  },
+  "2026-11-24": {
+   "disp": 1,
+   "lic": 4,
+   "total": 11
+  },
+  "2026-11-25": {
+   "disp": 0,
+   "lic": 6,
+   "total": 9
+  },
+  "2026-11-26": {
+   "disp": 12,
+   "lic": 15,
+   "total": 36
+  },
+  "2026-11-27": {
+   "disp": 4,
+   "lic": 13,
+   "total": 24
+  },
+  "2026-11-28": {
+   "disp": 2,
+   "lic": 0,
+   "total": 2
+  },
+  "2026-11-30": {
+   "disp": 3,
+   "lic": 11,
+   "total": 17
+  }
+ },
+ "closed_at": "07:50",
+ "date": "2026-11-30",
+ "document": {
+  "date": "2026-11-30",
+  "kicker": "Cánones ferroviarios · Alta velocidad",
+  "ref": "BOE-A-2026-25162",
+  "source": "BOE",
+  "summary": "Aprobado por el consejo de Adif Alta Velocidad el 26 de noviembre, con dictamen del Consejo de Estado del 22 de octubre.\nActualiza los cánones de 2026, 2027 y 2028 y entra en vigor el 1 de diciembre.\nPara 2028 mantiene las tarifas de 2025 salvo los recargos de la larga distancia en las líneas de tipo A.\nSuben en los corredores A1, A3, A5 y A6; nace el A7 Madrid–Córdoba–Málaga–Granada con recargos inferiores.\nBonifica a las mercancías en las líneas de tipo A y rebaja los servicios de ancho variable en 2026 y 2027.",
+  "title": "Resolución de 27 de noviembre de 2026, de la Entidad Pública Empresarial ADIF-Alta Velocidad, por la que se publica el Acuerdo del Consejo de Administración de 26 de noviembre de 2026, por el que se aprueba el Reglamento de determinación de los cánones ferroviarios de ADIF-Alta Velocidad.",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25162"
+ },
+ "lead_id": "el-gobierno-entra-en-funciones-con-los-descuentos-del-transp-wd1j",
+ "note_metodologica": "Edición nº 24 de MOTICIAS, cerrada a las 07:50 (CET) del lunes 30 de noviembre de 2026. Cuatro noticias y un análisis. Se ha barrido el BOE del 30 de noviembre, número 297. Fuentes primarias: la Constitución, la Ley 50/1997 del Gobierno, el Real Decreto 806/2026 de disolución de las Cortes y convocatoria de elecciones, los Reales Decretos-leyes 7/2026, 41/2026, 42/2026, 43/2026 y 45/2026, la Ley 9/2025 de Movilidad Sostenible, las resoluciones del Congreso de los Diputados publicadas en el BOE, los reglamentos de cánones de Adif y Adif Alta Velocidad, el anuncio de licitación de Adif y la comunicación de la Comisión Europea publicada en el DOUE (C/2026/2593). Los resultados electorales que cita la apertura proceden del escrutinio provisional del Ministerio del Interior, recogido por un medio citado en el texto. La pieza sobre el coste del comercio de emisiones para el transporte por carretera se apoya en un medio especializado citado en el texto, a falta de la nota original de la organización, con el marco legal del BOE y del DOUE; la prórroga del marco europeo de ayudas por el combustible se da según la información publicada, sin comunicado oficial localizado. La pieza sobre los planes de movilidad sostenible al trabajo forma parte de la serie temática sobre ese plazo. El análisis corresponde al ámbito «Infraestructuras, financiación y Europa», según la rotación. La búsqueda de información y los borradores se apoyan en herramientas de inteligencia artificial, bajo supervisión editorial.",
+ "number": 24,
+ "ticker": [
+  {
+   "ref": "BOE-A-2026-25162",
+   "text": "Adif Alta Velocidad fija sus cánones de 2026 a 2028: suben en 2028 los recargos de cuatro corredores y nace el A7 hacia Málaga y Granada",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25162"
+  },
+  {
+   "ref": "BOE-A-2026-25163",
+   "text": "Adif aprueba su reglamento de cánones de 2026 a 2028, con bonificación para los trenes de mercancías",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25163"
+  },
+  {
+   "ref": "BOE-B-2026-39564",
+   "text": "Adif licita por 4,67 millones el proyecto de la autopista ferroviaria Madrid–Valladolid–Burgos–Júndiz",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39564"
+  },
+  {
+   "ref": "BOE-B-2026-39566",
+   "text": "Transportes licita por 16,84 millones la rehabilitación del firme de la A-67 en Palencia",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39566"
+  },
+  {
+   "ref": "BOE-B-2026-39559",
+   "text": "Transportes encarga por 900.000 euros el estudio informativo para llevar Cercanías de Madrid a Mejorada del Campo",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39559"
+  },
+  {
+   "ref": "BOE-B-2026-39569",
+   "text": "El puerto de Ceuta licita por 1,39 millones el mantenimiento de sus pasarelas de embarque de pasajeros",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39569"
+  },
+  {
+   "ref": "BOE-A-2026-25158",
+   "text": "Aprobada la Carta de Servicios de la DGT para 2026-2029",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25158"
+  },
+  {
+   "ref": "BOE-B-2026-39561",
+   "text": "Adif adjudica por 1,61 millones el suministro y la reparación de la radiotelefonía tren-tierra de la red convencional",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39561"
+  },
+  {
+   "ref": "BOE-B-2026-39558",
+   "text": "Adif adjudica por 1,57 millones las traviesas para renovar la vía entre Zamora y Puebla de Sanabria",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39558"
+  },
+  {
+   "ref": "BOE-B-2026-39563",
+   "text": "Adif licita por 0,46 millones el control de las obras de cerramientos de la red convencional",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39563"
+  }
+ ],
+ "ticker_label": "Boletines"
+}
