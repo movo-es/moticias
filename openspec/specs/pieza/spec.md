@@ -10,6 +10,13 @@ Toda pieza publicada tiene `body_md` de fondo (noticia 1.000–1.500 palabras; a
 ## Requisito: estructura y bloques
 Título en tres niveles (`kicker`, `title` ≤ 110 caracteres, `subtitle`) y los cinco bloques (`summary` 60–110 palabras, `actors`, `relevance_for`, `why`, `next`) más `key_fact`. El cuerpo abre con el hecho (fecha, lugar, cifra, quién decide) y sigue con 5–8 secciones `##` de una a tres palabras; cierra con «Lo que hay que vigilar», sin moraleja.
 
+## Requisito: «Guía rápida» al principio (decisión de Rainer, 30-11-2026)
+Los cinco bloques se publican como «Guía rápida» al principio de la pieza, antes del texto, en todas las piezas; su «De qué trata» es la respuesta directa (speakable) y no se repite aparte.
+
+#### Escenario: pieza en moticias.com
+- CUANDO se publica o republica una pieza con los cinco bloques
+- ENTONCES la «Guía rápida» aparece justo después de la marca de tipo y antes del primer párrafo del cuerpo, y no al final.
+
 ## Requisito: voz
 Frases cortas, vocabulario institucional exacto, juicio firme y no partidista, incisos con raya; sin las frases prohibidas de `docs/estandar-profundidad.md`, sin exclamaciones, preguntas retóricas, emoticonos ni mención a la inteligencia artificial. Citas textuales solo de documentos primarios, menos de 20 palabras, con atribución; de prensa no se citan más de 15 palabras seguidas.
 

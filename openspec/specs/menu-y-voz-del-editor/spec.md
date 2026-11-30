@@ -9,7 +9,12 @@ moticias.com tiene un menú compacto con acceso directo a medios y sus modos, lo
 - ENTONCES se abre una hoja inferior con «Todo tierra» y cada modo con su número de piezas, y se cierra al tocar fuera o con Escape
 
 ### Requisito: La voz del editor
-Las columnas de opinión del editor jefe se marcan «Opinión · La voz del editor», van firmadas «Rainer Uphoff», tienen su página y no cuentan en su cupo de firma. Los sábados se proponen dos o tres; solo se publica lo que el editor jefe aprueba (texto e imagen), el lunes a las 08:00.
+Las columnas de opinión del editor jefe se marcan «Opinión · La voz del editor», van firmadas «Rainer Uphoff», tienen su página y no cuentan en su cupo de firma. Los sábados se proponen dos o tres; solo se publica lo que el editor jefe aprueba (texto e imagen), el lunes a las 08:00. Ninguna columna sale sin imagen de portada (decisión de Rainer, 30-11-2026).
+
+#### Escenario: columna sin imagen
+- DADO una columna pendiente sin imagen de portada
+- CUANDO el editor jefe la abre en la tarjeta de «La voz del editor»
+- ENTONCES no puede aprobarla (el servidor también lo impide) y el gestor le ofrece «Pedir imagen», que encarga a la redacción buscarla
 
 #### Escenario: sin aprobación
 - DADO una propuesta del sábado
