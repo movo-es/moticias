@@ -834,6 +834,11 @@ def _aplicar_firma(a, quiere, v):
             a["author_note"] = (v.get("editorial") or {}).get("interests_note_redaccion") or F.NOTA_REDACCION
 
 
+def _programada(published_at):
+    import export_search_index as X
+    return X.programada(published_at)
+
+
 def proximo_lunes_8():
     """El próximo lunes a las 08:00 (Europe/Madrid; horario de invierno UTC+1, de verano UTC+2) como ISO con zona. Si hoy es
     lunes y aún no son las 08:00, hoy."""
@@ -871,8 +876,8 @@ def voz_propuestas():
             continue
         if a.get("kind") != "opinion" or a.get("status") not in ("pendiente", "borrador", "publicado"):
             continue
-        if a.get("status") == "publicado" and (a.get("published_at") or "") < datetime.datetime.now().astimezone().isoformat():
-            continue  # ya salió
+        if a.get("status") == "publicado" and not _programada(a.get("published_at")):
+            continue  # ya salió (se comparan instantes, no textos: 30-11-2026)
         img = a.get("image") or {}
         out.append({"id": a["id"], "title": a.get("title"), "subtitle": a.get("subtitle"), "enfoque": (a.get("voz") or {}).get("enfoque") or a.get("summary"),
                     "palabras": len((a.get("body_md") or "").split()), "status": a.get("status"), "published_at": a.get("published_at"),
@@ -907,7 +912,7 @@ def voz_publicadas(n=5):
             a = json.load(open(f, encoding="utf-8"))
         except ValueError:
             continue
-        if a.get("kind") == "opinion" and a.get("status") == "publicado" and (a.get("published_at") or "") <= ahora:
+        if a.get("kind") == "opinion" and a.get("status") == "publicado" and not _programada(a.get("published_at")):
             out.append({"id": a["id"], "title": a.get("title"), "date": a.get("date"), "url": _url_pieza(a, v)})
     return sorted(out, key=lambda x: x["date"] or "", reverse=True)[:n]
 

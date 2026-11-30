@@ -53,6 +53,21 @@ def entrada(a, base):
     }
 
 
+def programada(published_at, ahora=None):
+    """¿Sale más tarde? Compara instantes, no textos: «08:00+01:00» ya pasó a las 07:30 UTC aunque «08» > «07»
+    (el 30-11-2026 las columnas del lunes llegaron una hora tarde al índice por comparar cadenas)."""
+    import datetime
+    if not published_at:
+        return False
+    try:
+        t = datetime.datetime.fromisoformat(str(published_at).replace("Z", "+00:00"))
+    except ValueError:
+        return False
+    if t.tzinfo is None:
+        t = t.astimezone()
+    return t > (ahora or datetime.datetime.now(datetime.timezone.utc))
+
+
 def construir(data_dir=None, base="https://www.moticias.com", vertical="movilidad"):
     """El índice completo como diccionario (sin escribirlo). Lo usan main() y el servidor (api/gestor.py → indice_al_dia)."""
     data_dir = data_dir or os.path.join(ROOT, "data")
@@ -62,7 +77,7 @@ def construir(data_dir=None, base="https://www.moticias.com", vertical="movilida
         d = json.load(open(p, encoding="utf-8"))
         if d.get("status") != "publicado":  # solo lo que el lector puede abrir (sin estado = sin aprobar; 15-11-2026)
             continue
-        if (d.get("published_at") or "") > __import__("datetime").datetime.now().astimezone().isoformat():
+        if programada(d.get("published_at")):
             continue  # programada (p. ej. «La voz del editor» aprobada que sale el lunes): aún no se ve
         piezas.append(entrada(d, base))
     piezas.sort(key=lambda e: (e["d"] or "", e["id"]), reverse=True)
