@@ -176,7 +176,14 @@ def marca_html(a, vertical, coleccion="articles"):
 
 def build_html(a, vertical, pie=None):
     parts = [marca_html(a, vertical)]
-    if a.get("summary"):
+    # «Guía rápida» siempre al principio, antes del texto (decisión de Rainer, 30-11-2026; antes iba al final). Su primer
+    # bloque, «De qué trata», es la respuesta directa de la pieza (speakable): no se repite aparte.
+    guide = [("De qué trata", a.get("summary")), ("Quiénes son los protagonistas", a.get("actors")),
+             ("Para quién es relevante", a.get("relevance_for")), ("Por qué es importante", a.get("why")), ("Qué puede pasar ahora", a.get("next"))]
+    if any(v for _, v in guide):
+        parts.append('<div class="guia-rapida"><h2>Guía rápida</h2>' + "".join(
+            '<p%s><strong>%s.</strong> %s</p>' % (' class="respuesta-directa"' if k == "De qué trata" else "", k, inline(v)) for k, v in guide if v) + "</div>")
+    elif a.get("summary"):
         parts.append('<p class="respuesta-directa"><strong>%s</strong></p>' % inline(a["summary"]))
     parts.append(insertar_en_medio(md_to_html(a.get("body_md", "")), cajas_html(a, vertical, inline)))
     if a.get("key_data"):
@@ -186,10 +193,6 @@ def build_html(a, vertical, pie=None):
     if a.get("timeline"):
         parts.append("<h2>Cronología</h2><ul>" + "".join(
             "<li><strong>%s</strong> · %s</li>" % (inline(t.get("date", "")), inline(t.get("text", ""))) for t in a["timeline"]) + "</ul>")
-    guide = [("De qué trata", a.get("summary")), ("Quiénes son los protagonistas", a.get("actors")),
-             ("Para quién es relevante", a.get("relevance_for")), ("Por qué es importante", a.get("why")), ("Qué puede pasar ahora", a.get("next"))]
-    if any(v for _, v in guide):
-        parts.append("<h2>Guía rápida</h2>" + "".join("<p><strong>%s.</strong> %s</p>" % (k, inline(v)) for k, v in guide if v))
     if a.get("sources"):
         parts.append("<h2>Para saber más</h2><ul>" + "".join(
             '<li>[%s] %s — <a href="%s" rel="noopener">%s</a> (publicado %s; consultado %s)</li>' % (
@@ -339,7 +342,7 @@ def etiquetas_taxonomia(tx):
 
 
 # ---------- etiquetas clicables al pie (decisión de Rainer, 20-11-2026; cambio etiquetas-al-pie) ----------
-FORMATO = "4"  # 4 (22-11-2026): se republica todo para rehacer las entradillas, que salían cortadas a media palabra. 3 (21-11-2026): se republica todo para soltar las etiquetas de región duplicadas.  versión del HTML de las piezas; el cron `formato_al_dia` del gestor republica las que tengan una anterior
+FORMATO = "5"  # 5 (30-11-2026): se republica todo para llevar la «Guía rápida» al principio. 4 (22-11-2026): se republica todo para rehacer las entradillas, que salían cortadas a media palabra. 3 (21-11-2026): se republica todo para soltar las etiquetas de región duplicadas.  versión del HTML de las piezas; el cron `formato_al_dia` del gestor republica las que tengan una anterior
 _SLUGS = {}  # nombre en minúsculas → slug real de la etiqueta en Ghost (una lectura por proceso)
 _NOMBRES = {}  # slug → nombre exacto de la etiqueta en Ghost
 

@@ -993,7 +993,7 @@ def accion_voz(ses, d):
             return 502, {"error": det}
         BD.registrar(quien, "voz_crear", a["id"], {"commit": det, "palabras": len(a["body_md"].split())})
         return 200, {"ok": True, "id": a["id"], "commit": det, "sin_fuentes": not a["sources"],
-                     "aviso": "Guardada como pendiente. Léela, añade una imagen si quieres y apruébala para publicarla."}
+                     "aviso": "Guardada como pendiente, todavía sin imagen de portada: pídela con «Pedir imagen» en la tarjeta de La voz del editor; sin imagen no se puede aprobar."}
     if acc == "encargar":
         tema, enfoque, enlaces = str(d.get("tema") or "").strip(), str(d.get("enfoque") or "").strip(), str(d.get("enlaces") or "").strip()
         if len(tema) < 8:
@@ -1160,7 +1160,9 @@ def accion_redaccion(ses, d, cabeceras):
             if a.get("status") not in ("pendiente", "borrador"):
                 return 400, {"error": "la pieza no está pendiente"}
             if a.get("kind") == "opinion":  # «La voz del editor»: texto e imagen aprobados expresamente
-                if not (d.get("texto_ok") and (d.get("imagen_ok") or not a.get("image"))):
+                if not a.get("image"):  # ninguna columna sin imagen de portada (decisión de Rainer, 30-11-2026)
+                    return 400, {"error": "esta columna no tiene imagen de portada y sin ella no sale: pide una con «Pedir imagen»"}
+                if not (d.get("texto_ok") and d.get("imagen_ok")):
                     return 400, {"error": "aprueba expresamente el texto y la imagen"}
                 # Sale el lunes a las 08:00 salvo que el editor jefe elija «Publicar ahora» (voz-desde-el-panel, 16-11-2026).
                 if d.get("cuando") == "ahora":

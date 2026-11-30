@@ -2773,7 +2773,9 @@
    "encargar": "El editor jefe da el tema y su enfoque; la redacción horaria (/noticias-gestor) prepara una propuesta con fuentes primarias e imagen candidata. El encargo empieza por «LA VOZ DEL EDITOR · columna de opinión».",
    "escribir": "El editor jefe escribe la columna en el gestor; queda pendiente de su aprobación, como las demás.",
    "intereses": "Si la columna toca el mercado de una empresa del grupo, la nota de intereses lo declara con su nombre y la pieza no lleva cajas de contenido patrocinado."
-  }
+  },
+  "imagen_obligatoria": true,
+  "imagen_regla": "Ninguna columna de «La voz del editor» sin imagen de portada (decisión de Rainer, 30-11-2026): el gestor no deja aprobarla sin ella y ofrece «Pedir imagen»."
  },
  "seo": {
   "decidido": "2026-11-16",

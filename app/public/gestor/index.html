@@ -281,11 +281,11 @@ function qVoz(){
     <p><button class="b" id="voz-nueva" style="width:100%">+ Nueva columna</button></p>
     ${P.map(p => `<div class="paso" style="display:block;padding:12px 0">
       ${p.ghost ? `<img src="${E(p.ghost)}" alt="${E((p.image || {}).alt || "")}" style="width:100%;max-height:200px;object-fit:cover;border-radius:8px;margin:0 0 6px">` : ""}
-      ${p.image ? `<div class="mute" style="font-size:12px">Imagen candidata: ${E(p.image.credit || "sin crédito")} · ${E(p.image.license || "sin licencia")}${p.image.source_url ? ` · <a href="${E(p.image.source_url)}" target="_blank" rel="noopener">origen</a>` : ""}</div>` : `<div class="mute" style="font-size:12px">Sin imagen</div>`}
+      ${p.image ? `<div class="mute" style="font-size:12px">Imagen candidata: ${E(p.image.credit || "sin crédito")} · ${E(p.image.license || "sin licencia")}${p.image.source_url ? ` · <a href="${E(p.image.source_url)}" target="_blank" rel="noopener">origen</a>` : ""}</div>` : `<div style="font-size:12px;color:#b3261e">Sin imagen de portada: no se puede aprobar hasta que la tenga.</div>`}
       <div class="q-t">${E(p.title)}</div>${p.enfoque ? `<div class="mute">Enfoque: ${E(p.enfoque)}</div>` : ""}
       <div class="mute" style="font-size:12px">${p.palabras} palabras · ${p.fuentes} ${p.fuentes === 1 ? "fuente" : "fuentes"} · ${p.status === "publicado" ? "Aprobada: sale el " + E(qFechaLarga(p.published_at)) : "Pendiente de tu aprobación"}</div>
       <div class="q-acc" style="padding:8px 0 0">${p.status === "publicado" ? `<a class="b2" href="?pieza=${encodeURIComponent(p.id)}">Ver</a>` :
-        `<button class="b" data-voz-ok="${E(p.id)}">Aprobar</button><a class="b2" href="?pieza=${encodeURIComponent(p.id)}&accion=editar">Leer y editar</a><button class="b2" data-voz-otra="${E(p.id)}">Pedir otra versión</button>`}</div>
+        `${p.image ? `<button class="b" data-voz-ok="${E(p.id)}">Aprobar</button>` : `<button class="b" data-voz-img="${E(p.id)}">Pedir imagen</button>`}<a class="b2" href="?pieza=${encodeURIComponent(p.id)}&accion=editar">Leer y editar</a><button class="b2" data-voz-otra="${E(p.id)}">Pedir otra versión</button>`}</div>
     </div>`).join("")}
     ${EN.map(e => `<div class="paso" style="display:block;padding:10px 0"><div class="q-t">${E(e.tema)}</div>
       <div class="mute" style="font-size:12px">${e.estado === "sin_fuentes" ? "La redacción no encontró fuente primaria: " + E(e.resultado || "") : e.estado === "en_curso" ? "La redacción la está escribiendo" : "Encargada a la redacción: llega en su próxima pasada (laborables, cada hora de 8 a 21)"}</div></div>`).join("")}
@@ -342,7 +342,8 @@ function qVozEnganchar(){
       <div class="q-pie"><button class="b2" id="q-no">Cancelar</button><button class="b" id="q-si">Aprobar</button></div>`);
     c.querySelector("#q-no").onclick = qCerrar;
     c.querySelector("#q-si").onclick = async ev => {
-      const t = c.querySelector("#v-t").checked, i = p.image ? c.querySelector("#v-i").checked : true;
+      if (!p.image) return aviso("Sin imagen de portada no se puede aprobar: pídela con «Pedir imagen»", true);
+      const t = c.querySelector("#v-t").checked, i = c.querySelector("#v-i").checked;
       if (!t || !i) return aviso("Marca el texto y la imagen para aprobar", true);
       const cuando = c.querySelector('input[name="v-c"]:checked').value;
       ev.target.disabled = true;
@@ -350,6 +351,12 @@ function qVozEnganchar(){
         aviso(cuando === "ahora" ? (r.ghost && r.ghost.ok ? "Publicada en moticias.com" : "Aprobada, pero NO ha llegado a la web: " + ((r.ghost || {}).detalle || "") + ". El gestor lo reintenta solo.") : "Aprobada: sale el " + qFechaLarga(Q.voz.lunes), cuando === "ahora" && !(r.ghost && r.ghost.ok)); qCerrar(); verCola(); }
       catch (e) { ev.target.disabled = false; aviso(e.message, true); }
     };
+  });
+  document.querySelectorAll("[data-voz-img]").forEach(b => b.onclick = async () => {  // ninguna columna sin imagen de portada (30-11-2026)
+    b.disabled = true;
+    try { await api("retoque", {pieza: b.dataset.vozImg, instruccion: "La voz del editor (propuesta sin publicar): busca la imagen de portada, que es obligatoria: licencia libre con crédito, del sujeto concreto de la columna, sin rostros reconocibles y que no se repita en la portada. El texto no se toca."});
+      aviso("Pedida: la redacción busca la imagen en su próxima pasada y te avisa"); }
+    catch (e) { b.disabled = false; aviso(e.message, true); }
   });
   document.querySelectorAll("[data-voz-otra]").forEach(b => b.onclick = () => {
     const c = qHoja(`<h2>Pedir otra versión</h2><p class="mute">Di qué cambiar: el enfoque, el tono, un dato, o pedir otra imagen. La redacción lo rehace en su próxima pasada y te avisa; sigue sin publicarse hasta que la apruebes.</p>
