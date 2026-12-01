@@ -1,0 +1,146 @@
+{
+ "analysis_id": "tres-corredores-de-treinta-y-cuatro-7ii8",
+ "boe_range": [
+  "2026-12-01",
+  "2026-12-01"
+ ],
+ "boe_series": {
+  "2026-11-16": {
+   "disp": 3,
+   "lic": 13,
+   "total": 26
+  },
+  "2026-11-17": {
+   "disp": 6,
+   "lic": 9,
+   "total": 20
+  },
+  "2026-11-18": {
+   "disp": 3,
+   "lic": 6,
+   "total": 18
+  },
+  "2026-11-19": {
+   "disp": 4,
+   "lic": 9,
+   "total": 24
+  },
+  "2026-11-20": {
+   "disp": 15,
+   "lic": 11,
+   "total": 34
+  },
+  "2026-11-21": {
+   "disp": 1,
+   "lic": 0,
+   "total": 1
+  },
+  "2026-11-23": {
+   "disp": 2,
+   "lic": 12,
+   "total": 21
+  },
+  "2026-11-24": {
+   "disp": 1,
+   "lic": 4,
+   "total": 11
+  },
+  "2026-11-25": {
+   "disp": 0,
+   "lic": 6,
+   "total": 9
+  },
+  "2026-11-26": {
+   "disp": 12,
+   "lic": 15,
+   "total": 36
+  },
+  "2026-11-27": {
+   "disp": 4,
+   "lic": 13,
+   "total": 24
+  },
+  "2026-11-28": {
+   "disp": 2,
+   "lic": 0,
+   "total": 2
+  },
+  "2026-11-30": {
+   "disp": 3,
+   "lic": 11,
+   "total": 17
+  },
+  "2026-12-01": {
+   "disp": 2,
+   "lic": 6,
+   "total": 9
+  }
+ },
+ "closed_at": "07:42",
+ "date": "2026-12-01",
+ "document": {
+  "date": "2025-12-04",
+  "kicker": "Mapa concesional · Autobús",
+  "ref": "BOE-A-2025-24545",
+  "source": "BOE",
+  "summary": "Da un año desde la entrada en vigor de la ley (5-12-2025) para que el Consejo de Ministros apruebe el nuevo mapa concesional.\nEl mapa incluye todos los servicios regulares de uso general por carretera de ámbito estatal, con los criterios del artículo 48.\nDesde su aprobación, seis meses para iniciar las licitaciones (prorrogables una vez) y dos años para tenerlas todas licitadas.\nLas concesiones caducadas pueden seguir 18 meses desde la aprobación del mapa; si no se adjudica el nuevo contrato, se extinguen.\nNo fija consecuencia para el incumplimiento del plazo, que vence el 5 de diciembre con el Gobierno en funciones.",
+  "title": "Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible: disposición transitoria segunda, adaptación al nuevo mapa concesional de competencia estatal",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-24545"
+ },
+ "lead_id": "el-jurado-propone-adjudicar-a-un-consorcio-de-sacyr-el-segun-pkdk",
+ "note_metodologica": "Edición nº 25 de MOTICIAS, cerrada a las 07:42 (CET) del martes 1 de diciembre de 2026. Tres noticias y un análisis. Se ha barrido el BOE del 1 de diciembre, número 298. Fuentes primarias: el anuncio de licitación de Adif publicado hoy y los anuncios anteriores del BOE sobre la duplicación de la línea C-1, el Real Decreto 402/2025, la Ley 39/2015, la Ley 50/1997 del Gobierno, la Ley 9/2025 de Movilidad Sostenible, las notas de las organizaciones sindicales y empresariales que firman la petición sobre la jubilación anticipada, notas del Ministerio de Transportes y de la CNMC, y comunicados del Gobierno portugués, de Infraestruturas de Portugal y de una de las empresas del consorcio. La pieza sobre el segundo tramo de la alta velocidad Oporto–Lisboa se apoya en un medio especializado citado en el texto: el informe final del jurado no se ha publicado. El análisis corresponde al ámbito «Regulación y gobernanza», según la rotación. La búsqueda de información y los borradores se apoyan en herramientas de inteligencia artificial, bajo supervisión editorial.",
+ "number": 25,
+ "ticker": [
+  {
+   "ref": "BOE-B-2026-39723",
+   "text": "Adif licita por 4,35 millones los proyectos de la doble vía de la C-1 entre Torrelavega y Renedo y entre Guarnizo y Muriedas",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39723"
+  },
+  {
+   "ref": "BOE-B-2026-39724",
+   "text": "Adif licita por 1,5 millones el mantenimiento de sus sistemas de comunicaciones",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39724"
+  },
+  {
+   "ref": "BOE-B-2026-39754",
+   "text": "Adif abre la información pública de expropiaciones para reparar estructuras de la red convencional del este dañadas por la dana de 2024",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39754"
+  },
+  {
+   "ref": "BOE-B-2026-39722",
+   "text": "Carreteras formaliza por 2,51 millones una pasarela peatonal sobre la A-2 entre El Palau d'Anglesola y Mollerusa",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39722"
+  },
+  {
+   "ref": "BOE-B-2026-39720",
+   "text": "La Guardia Civil licita por 289.256 euros la compra de un autobús de clase III",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39720"
+  },
+  {
+   "ref": "BOE-B-2026-39748",
+   "text": "El Instituto Social de la Marina licita el consignatario de los buques sanitarios Juan de la Cosa y Esperanza del Mar",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39748"
+  },
+  {
+   "ref": "BOE-A-2026-25273",
+   "text": "La Autoridad Portuaria de Málaga delega en su presidente la designación de los roles del Esquema Nacional de Seguridad",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25273"
+  },
+  {
+   "ref": "BOE-A-2026-25162",
+   "text": "Adif Alta Velocidad fija sus cánones de 2026 a 2028: suben en 2028 los recargos de cuatro corredores y nace el A7 hacia Málaga y Granada",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25162"
+  },
+  {
+   "ref": "BOE-A-2026-25163",
+   "text": "Adif aprueba su reglamento de cánones de 2026 a 2028, con bonificación para los trenes de mercancías",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25163"
+  },
+  {
+   "ref": "BOE-B-2026-39564",
+   "text": "Adif licita por 4,67 millones el proyecto de la autopista ferroviaria Madrid–Valladolid–Burgos–Júndiz",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39564"
+  }
+ ],
+ "ticker_label": "Boletines"
+}
