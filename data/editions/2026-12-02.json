@@ -1,0 +1,146 @@
+{
+ "analysis_id": "tres-anos-mas-sin-contar-conductores-jb9d",
+ "boe_range": [
+  "2026-12-02",
+  "2026-12-02"
+ ],
+ "boe_series": {
+  "2026-11-17": {
+   "disp": 6,
+   "lic": 9,
+   "total": 20
+  },
+  "2026-11-18": {
+   "disp": 3,
+   "lic": 6,
+   "total": 18
+  },
+  "2026-11-19": {
+   "disp": 4,
+   "lic": 9,
+   "total": 24
+  },
+  "2026-11-20": {
+   "disp": 15,
+   "lic": 11,
+   "total": 34
+  },
+  "2026-11-21": {
+   "disp": 1,
+   "lic": 0,
+   "total": 1
+  },
+  "2026-11-23": {
+   "disp": 2,
+   "lic": 12,
+   "total": 21
+  },
+  "2026-11-24": {
+   "disp": 1,
+   "lic": 4,
+   "total": 11
+  },
+  "2026-11-25": {
+   "disp": 0,
+   "lic": 6,
+   "total": 9
+  },
+  "2026-11-26": {
+   "disp": 12,
+   "lic": 15,
+   "total": 36
+  },
+  "2026-11-27": {
+   "disp": 4,
+   "lic": 13,
+   "total": 24
+  },
+  "2026-11-28": {
+   "disp": 2,
+   "lic": 0,
+   "total": 2
+  },
+  "2026-11-30": {
+   "disp": 3,
+   "lic": 11,
+   "total": 17
+  },
+  "2026-12-01": {
+   "disp": 2,
+   "lic": 6,
+   "total": 9
+  },
+  "2026-12-02": {
+   "disp": 1,
+   "lic": 4,
+   "total": 9
+  }
+ },
+ "closed_at": "07:42",
+ "date": "2026-12-02",
+ "document": {
+  "date": "2026-12-02",
+  "kicker": "Ayudas · Conductores profesionales",
+  "ref": "BOE-B-2026-39855",
+  "source": "BOE",
+  "summary": "La Subdirección General de Gestión del Transporte por Carretera y Ferrocarril resolvió el 1-12 de forma provisional las ayudas.\nAnexo 1: ayudas otorgadas; anexo 2: solicitudes desestimadas por agotamiento del crédito; anexo 3: excluidas por incumplir requisitos.\nLos anexos solo se consultan en la sede electrónica del Ministerio de Transportes.\nDiez días hábiles para alegar, subsanar o aportar documentación; después, propuesta de resolución definitiva.\nEl programa: 500.000 euros (400.000 en 2026 y 100.000 en 2027) y un máximo de 3.000 euros por persona.",
+  "title": "Anuncio sobre el otorgamiento provisional de las ayudas para la obtención de los permisos de conducción de las clases C y D (Real Decreto 1030/2025)",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39855"
+ },
+ "lead_id": "la-junta-de-andalucia-pone-en-servicio-en-diciembre-695-ruta-bvzp",
+ "note_metodologica": "Edición nº 26 de MOTICIAS, cerrada a las 07:42 (CET) del miércoles 2 de diciembre de 2026. Cuatro noticias y un análisis. Se ha barrido el BOE del 2 de diciembre, número 299. Fuentes primarias: la nota de la Junta de Andalucía sobre la renovación de las concesiones de autobús; el anuncio del BOE sobre la resolución provisional de las ayudas para los permisos C y D, el Real Decreto 1030/2025 y el anuncio de desistimiento del 6 de noviembre; la resolución de la Dirección General de la Marina Mercante sobre la zona de exclusión del remolque del Med Emre; la nota de la Comisión Europea sobre el paquete de viajeros; el acuerdo interministerial de 2023 sobre conductores de terceros países publicado por la DGT; los Reales Decretos 284/2021, 487/2026, 1155/2024 y 210/2004; las Leyes 9/2025, 14/2014, 16/1987 y 50/1997; el texto refundido de la Ley de Puertos del Estado y de la Marina Mercante; la Orden FOM/1793/2014; el Reglamento (CE) 1370/2007 y la Directiva 2010/40/UE. La pieza sobre el Consejo de Transportes de la UE se apoya, para el estado de la negociación, en medios especializados citados en el texto: no se ha localizado una nota oficial del Consejo sobre la reunión del 30 de noviembre. El análisis corresponde al ámbito «Autobús y carretera», según la rotación, y toma la prórroga del acuerdo para conductores de terceros países de dos medios especializados citados en el texto: no se han localizado la nota oficial del Gobierno ni el texto de la adenda. La búsqueda de noticias y los borradores se apoyan en herramientas de inteligencia artificial bajo supervisión editorial.",
+ "number": 26,
+ "ticker": [
+  {
+   "ref": "BOE-B-2026-39855",
+   "text": "Transportes otorga de forma provisional las ayudas para los permisos C y D y desestima solicitudes por falta de crédito",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39855"
+  },
+  {
+   "ref": "BOE-A-2026-25341",
+   "text": "Marina Mercante fija una zona de exclusión de una milla alrededor del remolque del Med Emre hasta Cartagena",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25341"
+  },
+  {
+   "ref": "BOE-B-2026-39824",
+   "text": "Adif licita por 7,17 millones una oficina de automatización de procesos",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39824"
+  },
+  {
+   "ref": "BOE-B-2026-39826",
+   "text": "El puerto de Vigo licita por 616.000 euros la lucha contra la contaminación y la limpieza de su lámina de agua",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39826"
+  },
+  {
+   "ref": "BOE-B-2026-39823",
+   "text": "Adif AV abre hoy las ofertas económicas de la estabilización de desmontes de la línea Madrid–Valencia",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39823"
+  },
+  {
+   "ref": "BOE-B-2026-39723",
+   "text": "Adif licita por 4,35 millones los proyectos de la doble vía de la C-1 entre Torrelavega y Renedo y entre Guarnizo y Muriedas",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39723"
+  },
+  {
+   "ref": "BOE-B-2026-39724",
+   "text": "Adif licita por 1,5 millones el mantenimiento de sus sistemas de comunicaciones",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39724"
+  },
+  {
+   "ref": "BOE-B-2026-39754",
+   "text": "Adif abre la información pública de expropiaciones para reparar estructuras de la red convencional del este dañadas por la dana de 2024",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39754"
+  },
+  {
+   "ref": "BOE-B-2026-39722",
+   "text": "Carreteras formaliza por 2,51 millones una pasarela peatonal sobre la A-2 entre El Palau d'Anglesola y Mollerusa",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39722"
+  },
+  {
+   "ref": "BOE-B-2026-39720",
+   "text": "La Guardia Civil licita por 289.256 euros la compra de un autobús de clase III",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39720"
+  }
+ ],
+ "ticker_label": "Boletines"
+}
