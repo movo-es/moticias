@@ -1,14 +1,29 @@
 [
  {
-  "titulo": "Un tren de Renfe sin viajeros choca con un camión en un paso a nivel de El Burgo de Ebro: muere la conductora y el maquinista, herido grave",
-  "resumen": "Hacia las 10:00 del 2-12-2026 un tren de Renfe que circulaba sin viajeros por la línea convencional de vía única Zaragoza–Caspe chocó con un camión en un paso a nivel de El Burgo de Ebro (Zaragoza); la conductora del camión murió y el maquinista resultó herido grave, Adif cortó la circulación entre La Cartuja y El Espartal y Renfe puso transporte por carretera entre Zaragoza y La Puebla de Híjar. Falta la fuente primaria (nota del Gobierno de Aragón o de la Delegación del Gobierno, Adif, Renfe), aclarar el servicio (las fuentes dicen Zaragoza–Reus o Zaragoza–Caspe–Barcelona) y la protección del paso, citar la investigación como investigación en curso y añadir el contexto de los pasos a nivel de la red.",
-  "event_date": "2026-12-02",
-  "fuentes": [
-   {"outlet": "Europa Press (en Infobae)", "url": "https://www.infobae.com/america/agencias/2026/12/02/muere-la-conductora-de-un-camion-al-colisionar-con-un-tren-en-un-paso-a-nivel-en-el-burgo-de-ebro/", "published": "2026-12-02"},
-   {"outlet": "Telecinco", "url": "https://www.telecinco.es/noticias/sucesos/20261202/muere-conductora-camion-arrollada-tren-renfe-burgo-ebro-zaragoza_18_020870932.html", "published": "2026-12-02"},
-   {"outlet": "Railin", "url": "https://www.railin.net/es/noticias/flash/tren-arrolla-camion-zaragoza/", "published": "2026-12-02"}
+  "cola": [
+   133
   ],
   "encontrado_en": "barrido a demanda (aviso de sensores), 2026-12-02 14:10",
-  "cola": [133]
+  "event_date": "2026-12-02",
+  "fuentes": [
+   {
+    "outlet": "Europa Press (en Infobae)",
+    "published": "2026-12-02",
+    "url": "https://www.infobae.com/america/agencias/2026/12/02/muere-la-conductora-de-un-camion-al-colisionar-con-un-tren-en-un-paso-a-nivel-en-el-burgo-de-ebro/"
+   },
+   {
+    "outlet": "Telecinco",
+    "published": "2026-12-02",
+    "url": "https://www.telecinco.es/noticias/sucesos/20261202/muere-conductora-camion-arrollada-tren-renfe-burgo-ebro-zaragoza_18_020870932.html"
+   },
+   {
+    "outlet": "Railin",
+    "published": "2026-12-02",
+    "url": "https://www.railin.net/es/noticias/flash/tren-arrolla-camion-zaragoza/"
+   }
+  ],
+  "resumen": "Hacia las 10:00 del 2-12-2026 un tren de Renfe que circulaba sin viajeros por la línea convencional de vía única Zaragoza–Caspe chocó con un camión en un paso a nivel de El Burgo de Ebro (Zaragoza); la conductora del camión murió y el maquinista resultó herido grave, Adif cortó la circulación entre La Cartuja y El Espartal y Renfe puso transporte por carretera entre Zaragoza y La Puebla de Híjar. Falta la fuente primaria (nota del Gobierno de Aragón o de la Delegación del Gobierno, Adif, Renfe), aclarar el servicio (las fuentes dicen Zaragoza–Reus o Zaragoza–Caspe–Barcelona) y la protección del paso, citar la investigación como investigación en curso y añadir el contexto de los pasos a nivel de la red.",
+  "titulo": "Un tren de Renfe sin viajeros choca con un camión en un paso a nivel de El Burgo de Ebro: muere la conductora y el maquinista, herido grave",
+  "usado_en": "un-tren-de-renfe-sin-viajeros-arrolla-un-camion-en-un-paso-k3vd"
  }
 ]

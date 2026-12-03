@@ -1,0 +1,146 @@
+{
+ "analysis_id": "progresivamente-no-es-una-fecha-p2tr",
+ "boe_range": [
+  "2026-12-03",
+  "2026-12-03"
+ ],
+ "boe_series": {
+  "2026-11-18": {
+   "disp": 3,
+   "lic": 6,
+   "total": 18
+  },
+  "2026-11-19": {
+   "disp": 4,
+   "lic": 9,
+   "total": 24
+  },
+  "2026-11-20": {
+   "disp": 15,
+   "lic": 11,
+   "total": 34
+  },
+  "2026-11-21": {
+   "disp": 1,
+   "lic": 0,
+   "total": 1
+  },
+  "2026-11-23": {
+   "disp": 2,
+   "lic": 12,
+   "total": 21
+  },
+  "2026-11-24": {
+   "disp": 1,
+   "lic": 4,
+   "total": 11
+  },
+  "2026-11-25": {
+   "disp": 0,
+   "lic": 6,
+   "total": 9
+  },
+  "2026-11-26": {
+   "disp": 12,
+   "lic": 15,
+   "total": 36
+  },
+  "2026-11-27": {
+   "disp": 4,
+   "lic": 13,
+   "total": 24
+  },
+  "2026-11-28": {
+   "disp": 2,
+   "lic": 0,
+   "total": 2
+  },
+  "2026-11-30": {
+   "disp": 3,
+   "lic": 11,
+   "total": 17
+  },
+  "2026-12-01": {
+   "disp": 2,
+   "lic": 6,
+   "total": 9
+  },
+  "2026-12-02": {
+   "disp": 1,
+   "lic": 4,
+   "total": 9
+  },
+  "2026-12-03": {
+   "disp": 1,
+   "lic": 7,
+   "total": 16
+  }
+ },
+ "closed_at": "07:38",
+ "date": "2026-12-03",
+ "document": {
+  "date": "2026-12-03",
+  "kicker": "Obligaciones de servicio público · Aéreo",
+  "ref": "BOE-A-2026-25360",
+  "source": "BOE",
+  "summary": "El Consejo de Ministros declaró el 24-11 obligaciones de servicio público en tres rutas aéreas directas entre las Islas Verdes.\nCada ruta exige al menos dos vuelos semanales de ida y dos de vuelta, en días distintos.\nLa tarifa de referencia es de 84 € por trayecto y la tarifa media anual de cada compañía no puede superarla.\nVigencia de un año desde el inicio de las operaciones, con evaluación de una Comisión Mixta Estado-Canarias.\nAplicable desde el día siguiente a la nota informativa en el DOUE; el acuerdo remite a los artículos 16 a 18 del Reglamento (CE) 1008/2008 para una posible licitación.",
+  "title": "Acuerdo del Consejo de Ministros de 24 de noviembre de 2026 que declara obligaciones de servicio público en las rutas aéreas El Hierro-La Gomera, El Hierro-La Palma y La Gomera-La Palma",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25360"
+ },
+ "lead_id": "un-tren-de-renfe-sin-viajeros-arrolla-un-camion-en-un-paso-k3vd",
+ "note_metodologica": "Edición nº 27 de MOTICIAS, cerrada a las 07:38 (CET) del jueves 3 de diciembre de 2026. Cuatro noticias y un análisis. Se ha barrido el BOE del 3 de diciembre, número 300. Fuentes primarias: el acuerdo del Consejo de Ministros que declara obligaciones de servicio público en tres rutas aéreas entre El Hierro, La Gomera y La Palma, publicado hoy en el BOE; y, para el marco legal, el Real Decreto 929/2020 de seguridad operacional e interoperabilidad ferroviarias, la Ley 2/2024 y el Real Decreto 141/2026 de la autoridad independiente de investigación de accidentes, el Real Decreto-ley 24/2021 sobre vehículos limpios, el Real Decreto-ley 45/2026 y la Ley 9/2025 de Movilidad Sostenible. Tres noticias van sin fuente primaria del hecho porque no se localizó nota oficial accesible: el accidente del paso a nivel de El Burgo de Ebro se apoya en una agencia, una televisión pública autonómica y un medio especializado, citados en el texto, que recogen datos de la Delegación del Gobierno, del 112 y de Adif; la llegada del primer tren nuevo de ancho métrico, en una agencia, una televisión pública autonómica y un medio especializado citados en el texto; y las matriculaciones de noviembre, en datos de las asociaciones del sector y de una consultora publicados por medios especializados citados en el texto. El análisis rompe la rotación de ámbitos —tocaba Aéreo— por el accidente de El Burgo de Ebro, cuyas causas son objeto de una investigación en curso. La búsqueda de información y los borradores se apoyan en herramientas de inteligencia artificial bajo supervisión editorial.",
+ "number": 27,
+ "ticker": [
+  {
+   "ref": "BOE-A-2026-25360",
+   "text": "Obligaciones de servicio público en tres rutas aéreas directas entre El Hierro, La Gomera y La Palma",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25360"
+  },
+  {
+   "ref": "BOE-A-2026-25370",
+   "text": "La autoridad independiente de investigación de accidentes resuelve una convocatoria de libre designación",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25370"
+  },
+  {
+   "ref": "BOE-B-2026-39924",
+   "text": "Adif AV licita por 3,90 M€ la renovación de los cables de media tensión del túnel de Abdalajís (LAV Córdoba–Málaga)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39924"
+  },
+  {
+   "ref": "BOE-B-2026-39925",
+   "text": "Adif AV licita traviesas de madera para el ancho estándar Astigarraga–Irún y la autopista ferroviaria Algeciras–Zaragoza",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39925"
+  },
+  {
+   "ref": "BOE-B-2026-39919",
+   "text": "Adif formaliza el mantenimiento de las terminales de mercancías del Noroeste",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39919"
+  },
+  {
+   "ref": "BOE-B-2026-39954",
+   "text": "Transportes aprueba el proyecto de trazado del enlace de Robledo entre la A-66 y la AS-II",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39954"
+  },
+  {
+   "ref": "BOE-B-2026-39951",
+   "text": "El puerto de Gijón somete a información pública la sucesión en la solicitud de concesión de Umicore",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39951"
+  },
+  {
+   "ref": "BOE-B-2026-39953",
+   "text": "El puerto de Gijón somete a información pública la modificación sustancial de la concesión de Remolques Gijoneses",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39953"
+  },
+  {
+   "ref": "BOE-B-2026-39955",
+   "text": "Bahía de Cádiz: información pública de la modificación de la concesión de Pongar Capital en La Cabezuela",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39955"
+  },
+  {
+   "ref": "BOE-B-2026-39920",
+   "text": "Transportes licita el seguro de accidentes de trabajo de su personal y del de AESA, AESF, CNIG, CEDEX y la autoridad de investigación",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39920"
+  }
+ ],
+ "ticker_label": "Boletines"
+}
