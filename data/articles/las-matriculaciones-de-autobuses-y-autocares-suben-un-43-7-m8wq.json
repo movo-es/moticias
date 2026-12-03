@@ -70,6 +70,8 @@
  "review_note": "Rutinaria: datos estadísticos de dos fuentes profesionales que coinciden en la cifra del mes (ANFAC-Faconauto-Ganvam vía Nexotrans y MSI vía Carrilbus) y marco legal del BOE; no se localizó la nota original de ANFAC. No atribuye conductas a nadie.",
  "risk": "rutinaria",
  "section": "tierra",
+ "seo_description": "En noviembre se matricularon 296 autobuses y autocares (+43,7 %); 410 con microbuses. El año crece un 3,9 % y el diésel aún pesa el 71,4 %.",
+ "seo_title": "Matriculaciones de autobuses: +43,7 % en noviembre",
  "sources": [
   {
    "accessed": "2026-12-03",
