@@ -15,7 +15,14 @@
   "place": "El Berrón (Siero, Asturias)"
  },
  "id": "el-primer-tren-nuevo-de-cercanias-de-ancho-metrico-llega-a-e-r5nb",
- "image": null,
+ "image": {
+  "alt": "Tren de Cercanías de Renfe entrando en una estación bajo una pasarela (imagen de archivo, no es la nueva serie)",
+  "credit": "elandroid",
+  "license": "CC BY 2.0",
+  "orig_src": "img/cercanias-anden.jpg",
+  "source": "https://www.flickr.com/photos/26802171@N05/8486066863",
+  "src": "img/cercanias-anden.jpg"
+ },
  "importancia": 4,
  "importancia_agente": 4,
  "key_data": [

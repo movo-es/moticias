@@ -19,7 +19,14 @@
   "place": "El Hierro, La Gomera y La Palma"
  },
  "id": "el-gobierno-declara-servicio-publico-los-vuelos-directos-entre-c4hx",
- "image": null,
+ "image": {
+  "alt": "Avión turbohélice ATR 72 en vuelo sobre las montañas de Canarias (imagen de archivo)",
+  "credit": "Linus Follert",
+  "license": "CC BY-SA 2.0",
+  "orig_src": "img/binter-atr72-canarias.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Binter_Canarias_ATR_72-500_EC-KGJ_(25359549852).jpg",
+  "src": "img/binter-atr72-canarias.jpg"
+ },
  "importancia": 4,
  "importancia_agente": 4,
  "key_data": [

@@ -12,7 +12,14 @@
  "fiabilidad": "secundaria",
  "geo": null,
  "id": "las-matriculaciones-de-autobuses-y-autocares-suben-un-43-7-m8wq",
- "image": null,
+ "image": {
+  "alt": "Autocar nuevo en el expositor de una feria del sector (imagen de archivo)",
+  "credit": "Jaime Collado Roldán",
+  "license": "CC BY-SA 3.0",
+  "orig_src": "img/irizar-i6-feria.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Irizar_i6.jpg",
+  "src": "img/irizar-i6-feria.jpg"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [

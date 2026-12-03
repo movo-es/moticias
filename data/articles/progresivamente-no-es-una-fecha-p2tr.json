@@ -15,7 +15,14 @@
   "place": "El Burgo de Ebro (Zaragoza)"
  },
  "id": "progresivamente-no-es-una-fecha-p2tr",
- "image": null,
+ "image": {
+  "alt": "Locomotora de maniobras de Adif en una vía (imagen de archivo)",
+  "credit": "Philmarin",
+  "license": "CC BY-SA 3.0",
+  "orig_src": "img/adif-locomotora-310-039.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Adif_310-039.3-1..JPG",
+  "src": "img/adif-locomotora-310-039.jpg"
+ },
  "importancia": 4,
  "importancia_agente": 4,
  "key_data": [

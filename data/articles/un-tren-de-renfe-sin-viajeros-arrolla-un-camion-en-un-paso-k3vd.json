@@ -14,7 +14,14 @@
   "place": "El Burgo de Ebro (Zaragoza)"
  },
  "id": "un-tren-de-renfe-sin-viajeros-arrolla-un-camion-en-un-paso-k3vd",
- "image": null,
+ "image": {
+  "alt": "Tren regional diésel de Renfe en una estación rural de Aragón (imagen de archivo, no corresponde al accidente)",
+  "credit": "David Cantero Duxans",
+  "license": "CC BY-SA 4.0",
+  "orig_src": "img/renfe-599-mora-de-rubielos.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Mora_de_Rubielos_station.jpg",
+  "src": "img/renfe-599-mora-de-rubielos.jpg"
+ },
  "importancia": 4,
  "importancia_agente": 4,
  "key_data": [
