@@ -1,0 +1,147 @@
+{
+ "analysis_id": "el-acreedor-que-cobra-el-ultimo-h6w9",
+ "boe_range": [
+  "2026-12-04",
+  "2026-12-04"
+ ],
+ "boe_series": {
+  "2026-11-19": {
+   "disp": 4,
+   "lic": 9,
+   "total": 24
+  },
+  "2026-11-20": {
+   "disp": 15,
+   "lic": 11,
+   "total": 34
+  },
+  "2026-11-21": {
+   "disp": 1,
+   "lic": 0,
+   "total": 1
+  },
+  "2026-11-23": {
+   "disp": 2,
+   "lic": 12,
+   "total": 21
+  },
+  "2026-11-24": {
+   "disp": 1,
+   "lic": 4,
+   "total": 11
+  },
+  "2026-11-25": {
+   "disp": 0,
+   "lic": 6,
+   "total": 9
+  },
+  "2026-11-26": {
+   "disp": 12,
+   "lic": 15,
+   "total": 36
+  },
+  "2026-11-27": {
+   "disp": 4,
+   "lic": 13,
+   "total": 24
+  },
+  "2026-11-28": {
+   "disp": 2,
+   "lic": 0,
+   "total": 2
+  },
+  "2026-11-30": {
+   "disp": 3,
+   "lic": 11,
+   "total": 17
+  },
+  "2026-12-01": {
+   "disp": 2,
+   "lic": 6,
+   "total": 9
+  },
+  "2026-12-02": {
+   "disp": 1,
+   "lic": 4,
+   "total": 9
+  },
+  "2026-12-03": {
+   "disp": 1,
+   "lic": 7,
+   "total": 16
+  },
+  "2026-12-04": {
+   "disp": 4,
+   "lic": 8,
+   "total": 23
+  }
+ },
+ "closed_at": "07:39",
+ "date": "2026-12-04",
+ "document": {
+  "date": "2026-12-04",
+  "kicker": "Licitación · Autobús",
+  "ref": "BOE-B-2026-40039",
+  "source": "BOE núm. 301",
+  "summary": "Qué es: el anuncio de licitación de la concesión estatal de autobús Madrid–Valencia, expediente AC-CON-03/2026, enviado al BOE el 30 de noviembre.\nCuánto: valor estimado de 73.121.773 euros para ocho años; procedimiento abierto y sin variantes.\nCómo se gana: tarifas, 30 %; compensación económica, 15 %; estudio de explotación, 12 %; vehículos de reducido potencial contaminante, 10 %; el resto, flota, equipamiento, descuentos, seguridad, calidad ambiental e intermodalidad.\nCuándo: ofertas hasta las 23:59 del 21 de enero de 2027; apertura de las ofertas económicas el 18 de febrero.\nQué exige: inscripción en el Registro de Huella de Carbono en el primer año y formación anual en igualdad de al menos cuatro horas.",
+  "title": "Anuncio de licitación de: Dirección General de Transporte por Carretera y Ferrocarril. Objeto: Concesión de servicio público de transporte regular de viajeros de uso general por carretera entre Madrid y Valencia. Expediente: AC-CON-03/2026.",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40039"
+ },
+ "lead_id": "transportes-licita-por-73-millones-el-autobus-madrid-valenci-jk8t",
+ "note_metodologica": "Edición nº 28 de MOTICIAS, cerrada a las 07:39 (CET) del viernes 4 de diciembre de 2026. Cuatro noticias y un análisis. Se ha barrido el BOE del 4 de diciembre, número 301. Fuentes primarias: el anuncio de licitación de la concesión de autobús Madrid–Valencia y los de los dos corredores anteriores del mapa concesional; las órdenes TRM/1311/2026 y TRM/1312/2026, de costes tipo para la compensación al transporte de mercancías con Canarias, y los reales decretos 147/2019 y 552/2020; la Ley 9/2025, de Movilidad Sostenible, y su ficha de legislación consolidada en el BOE; la Ley 50/1997, del Gobierno; los reales decretos 806/2026 y 975/2026; los reales decretos-ley 7/2026, 25/2020, 32/2026 y 34/2026; el texto refundido de la Ley Concursal; el Estatuto de los Trabajadores, y la página de incidencias de Adif sobre la línea Madrid–Andalucía. Una noticia va sin fuente primaria de su hecho principal: los calendarios de los operadores y las cifras de plazas y pérdidas del corredor Madrid–Andalucía se apoyan en un medio especializado citado en el texto, con el estado de la línea según Adif y el marco del BOE. El análisis sigue la rotación de ámbitos (Aéreo); sus hechos sobre la aerolínea proceden de información sindical difundida por una agencia y de medios citados en el texto, y queda pendiente de la aprobación del editor jefe. Las causas del accidente de Urda son objeto de una investigación en curso. La búsqueda de información y los borradores se apoyan en herramientas de inteligencia artificial bajo supervisión editorial.",
+ "number": 28,
+ "ticker": [
+  {
+   "ref": "BOE-B-2026-40039",
+   "text": "Transportes licita por 73,12 M€ la concesión de autobús Madrid–Valencia: ocho años y ofertas hasta el 21 de enero",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40039"
+  },
+  {
+   "ref": "BOE-A-2026-25480",
+   "text": "Costes tipo de 2025 para compensar el transporte de mercancías industriales con Canarias",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25480"
+  },
+  {
+   "ref": "BOE-A-2026-25481",
+   "text": "Costes tipo de 2025 para compensar el transporte de mercancías agrícolas con Canarias",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25481"
+  },
+  {
+   "ref": "BOE-B-2026-40040",
+   "text": "Adif licita por 5,63 M€ el suministro de gasóleo B en sus instalaciones",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40040"
+  },
+  {
+   "ref": "BOE-B-2026-40045",
+   "text": "Adif licita por 5,15 M€ el tratamiento de terraplenes inestables de la línea 400 entre los pp.kk. 378 y 382",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40045"
+  },
+  {
+   "ref": "BOE-B-2026-40038",
+   "text": "Adif AV licita por 2,14 M€ la coordinación de seguridad y salud de sus obras en Toledo, Cáceres y Badajoz",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40038"
+  },
+  {
+   "ref": "BOE-B-2026-40041",
+   "text": "Adif licita por 733.125 € el estudio y el proyecto de adecuación de la estación de Astillero (Cantabria)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40041"
+  },
+  {
+   "ref": "BOE-B-2026-40088",
+   "text": "Adif abre información pública de expropiaciones para mejorar la vía entre Covas y Montefurado (León–A Coruña)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40088"
+  },
+  {
+   "ref": "BOE-A-2026-25538",
+   "text": "Publicado el VI convenio colectivo del personal de oficinas de Air Nostrum",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25538"
+  },
+  {
+   "ref": "BOE-B-2026-40086",
+   "text": "Baleares otorga una licencia provisional del servicio portuario al pasaje en el puerto de Maó",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40086"
+  }
+ ],
+ "ticker_label": "Boletines",
+ "updated_at": "2026-12-04T07:39:42+01:00"
+}
