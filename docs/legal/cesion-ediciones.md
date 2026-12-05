@@ -61,3 +61,7 @@ a terceros, que atiende los derechos de las personas y que da de baja a quien se
 1. Aprobar estos textos (o cambiarlos).
 2. Confirmar quién recibe los datos de Feriabus: ¿APETAM, FEDINTRA, las dos o una sociedad de Antonio? Razón social y CIF.
 3. Cuando esté, encender `cesion.activa`.
+
+## Aprobación
+
+Texto aprobado por Rainer el 05-12-2026. La casilla se enciende (`cesion.activa: true`) cuando se sepa la razón social y el NIF del destinatario, que Rainer pregunta a Antonio.
