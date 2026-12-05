@@ -88,6 +88,12 @@ def validar(v):
                 err.append("%s: fechas del evento no válidas" % s)
             if not str(ev.get("fuente") or "").startswith("https://") or not _fecha(ev.get("comprobado")):
                 err.append("%s: el evento necesita fuente https y fecha de comprobación (nada sin comprobar)" % s)
+        r = str(e.get("respuesta") or "").strip()
+        if r and not 25 <= len(r.split()) <= 55:
+            err.append("%s: la «respuesta» propia tiene que tener entre 25 y 55 palabras (con la frase del evento queda en 40–60)" % s)
+        for x in e.get("enlaces") or []:
+            if not x.get("texto") or not (str(x.get("url") or "").startswith("https://") or str(x.get("url") or "").startswith("/")):
+                err.append("%s: cada enlace necesita texto y url https o /ruta/" % s)
         f = e.get("filtro") or {}
         if not f.get("modos") and not f.get("palabras"):
             err.append("%s: el filtro necesita modos o palabras" % s)
@@ -199,9 +205,11 @@ def corta(iso):
 def respuesta(e, n, hoy=None):
     """La respuesta directa del arranque (40–60 palabras, answer-first)."""
     so, ev, fa = e.get("socio") or {}, e.get("evento") or {}, fase(e, hoy)
-    base = ("%s es la edición especial de MOTICIAS para el transporte de viajeros por carretera: autobuses, autocares, transporte "
-            "a la demanda y los productos y servicios que necesita quien los opera. Reúne cada día las piezas de la redacción de MOTICIAS sobre ese sector"
-            % e["nombre"])
+    propia = str(e.get("respuesta") or "").strip().rstrip(".")
+    base = propia.replace("{nombre}", e["nombre"]) if propia else (
+        "%s es la edición especial de MOTICIAS para el transporte de viajeros por carretera: autobuses, autocares, transporte "
+        "a la demanda y los productos y servicios que necesita quien los opera. Reúne cada día las piezas de la redacción de MOTICIAS sobre ese sector"
+        % e["nombre"])
     if fa == "antes":
         return base + ", camino de %s (%s, %s)." % (ev["nombre"], fechas_evento(ev), ev.get("ciudad") or ev.get("lugar"))
     if fa == "durante":
@@ -245,6 +253,9 @@ CSS = (
     ".mtx-edicion .ed-dia{background:var(--o);color:#fff;border-radius:10px;padding:10px 14px;text-align:center;font:800 26px/1 system-ui,sans-serif}"
     ".mtx-edicion .ed-dia small{display:block;font:700 11px/1.4 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}"
     ".mtx-edicion .ed-evento p{margin:0;font-size:15px;line-height:1.45;color:var(--g)}.mtx-edicion .ed-evento p b{color:var(--n);font-size:17px}"
+    ".mtx-edicion .ed-enlaces{display:flex;flex-wrap:wrap;gap:10px;margin:-14px 0 30px}"
+    ".mtx-edicion .ed-enlaces a{display:block;border:1px solid var(--l);border-radius:10px;padding:10px 14px;color:var(--n)!important;text-decoration:none;font:700 15px system-ui,sans-serif}"
+    ".mtx-edicion .ed-enlaces a small{display:block;font-weight:400;font-size:13px;color:var(--g)}"
     ".mtx-edicion .ed-btn{display:inline-block;background:var(--n);color:#fff!important;border-radius:999px;padding:10px 18px;font:700 14px system-ui,sans-serif;text-decoration:none;white-space:nowrap}"
     ".mtx-edicion h3.ed-h{font:700 12px/1.4 system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--g);margin:0 0 14px;padding-bottom:8px;border-bottom:2px solid var(--n)}"
     ".mtx-edicion ul.ed-lista{list-style:none;margin:0 0 34px;padding:0;display:grid;gap:20px}"
@@ -331,6 +342,9 @@ def construir(e, piezas, hoy=None):
                '<a class="ed-btn" href="%s" rel="noopener" target="_blank">%s →</a></aside>'
                % (E(dia), E(MES_C[a.month - 1]), a.year, E(ev["nombre"]), E(fechas_evento(ev)), E(ev.get("lugar")), E(ev.get("lema") or ""),
                   E(ev.get("inscripcion") if fa == "antes" and ev.get("inscripcion") else ev["fuente"]), E(txt)))
+    enl = [x for x in (e.get("enlaces") or []) if x.get("texto") and x.get("url")]
+    enlh = ('<nav class="ed-enlaces">%s</nav>' % "".join(
+        '<a href="%s">%s%s</a>' % (E(x["url"]), E(x["texto"]), ('<small>%s</small>' % E(x["nota"])) if x.get("nota") else "") for x in enl)) if enl else ""
     noticias = ('<h3 class="ed-h">Las noticias</h3><ul class="ed-lista">%s</ul>' % "".join(_pieza_html(p) for p in lista)) if lista else \
         '<h3 class="ed-h">Las noticias</h3><p>Las primeras piezas de esta edición se publican en la edición diaria de MOTICIAS de mañana.</p>'
     faq = preguntas(e, hoy)
@@ -348,8 +362,8 @@ def construir(e, piezas, hoy=None):
                       "location": {"@type": "Place", "name": ev.get("ciudad"), "address": ev.get("lugar")}, "url": ev["fuente"],
                       "organizer": {"@type": "Organization", "name": so.get("organizadores") or so["nombre"], "url": so["web"]}})
     hu = huella(e, lista, hoy)
-    cuerpo = ('<div class="mtx-edicion" data-edicion="%s" data-huella="%s"><style>%s</style>%s<p class="ed-resp">%s</p>%s%s%s%s%s</div>%s'
-              % (E(s), hu, CSS, cab, E(respuesta(e, len(lista), hoy)), evh, noticias, formulario(e), faqh, pie, "".join(_ld(x) for x in datos)))
+    cuerpo = ('<div class="mtx-edicion" data-edicion="%s" data-huella="%s"><style>%s</style>%s<p class="ed-resp">%s</p>%s%s%s%s%s%s</div>%s'
+              % (E(s), hu, CSS, cab, E(respuesta(e, len(lista), hoy)), evh, enlh, noticias, formulario(e), faqh, pie, "".join(_ld(x) for x in datos)))
     return {"title": e["nombre"], "slug": s, "html": cuerpo, "custom_excerpt": respuesta(e, len(lista), hoy)[:300],
             "meta_title": "%s · noticias del autobús y el autocar" % e["nombre"] if "autobus" in ((e.get("filtro") or {}).get("modos") or []) else e["nombre"],
             "meta_description": (e.get("subtitulo") or respuesta(e, len(lista), hoy))[:155], "tags": [{"name": "#edicion-especial"}], "_huella": hu}

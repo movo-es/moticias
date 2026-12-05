@@ -3699,6 +3699,10 @@
      "configuracion": "verticals/socios/apetam.json"
     }
    }
-  ]
+  ],
+  "campos_opcionales": {
+   "respuesta": "Texto propio de la respuesta directa (25–55 palabras; {nombre} se cambia por el nombre de la edición). Sin él, el texto genérico del autobús.",
+   "enlaces": "Lista de {texto, url (https o /ruta/), nota} que salen bajo la ficha del evento, p. ej. a /apetam/socios/."
+  }
  }
 }

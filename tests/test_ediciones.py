@@ -76,3 +76,17 @@ if fallos:
     print("FALLAN %d:\n- " % len(fallos) + "\n- ".join(fallos))
     sys.exit(1)
 print("ediciones especiales: todo en orden")
+
+
+# Campos opcionales por edición (petición del hilo de Apetam, 05-12-2026)
+import copy as _cp
+_v = ED.vertical(); _e = _cp.deepcopy(ED.ediciones(_v)[0])
+_e["respuesta"] = "{nombre} es una edición de prueba con un texto propio de bastantes palabras para comprobar que la página usa la respuesta de la edición y no el texto genérico del autobús y el autocar"
+_e["enlaces"] = [{"texto": "Socios", "url": "/prueba/socios/", "nota": "Fichas de operadores"}]
+_h = ED.construir(_e, [])["html"]
+assert "edición de prueba con un texto propio" in _h and "productos y servicios que necesita" not in _h.split("ed-resp")[1][:400]
+assert 'href="/prueba/socios/"' in _h and "Fichas de operadores" in _h
+_v2 = _cp.deepcopy(_v); _v2["ediciones_especiales"]["lista"] = [dict(_e, respuesta="corta", enlaces=[{"texto": "x", "url": "javascript:1"}])]
+_er = ED.validar(_v2)
+assert any("respuesta" in x for x in _er) and any("enlace" in x for x in _er), _er
+print("ediciones especiales: campos propios en orden")
