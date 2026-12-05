@@ -1,7 +1,7 @@
 {
  "id": "apetam",
  "nota": "Configuración de la edición «Moticias Apetam» y del directorio de operadores socios (cambio OpenSpec `edicion-apetam`, 05-12-2026). Nada de Apetam va en el código: todo sale de aquí. La parte común de las ediciones co-branded (página /<slug>/ de noticias, suscripción con origen, menú temporal) es del cambio `ediciones-co-branded`.",
- "estado": "propuesta",
+ "estado": "prototipo",
  "socio": {
   "nombre_corto": "APETAM",
   "nombre": "Asociación Provincial de Empresas de Transporte y Agencias de Málaga",

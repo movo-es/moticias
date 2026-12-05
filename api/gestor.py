@@ -2485,6 +2485,15 @@ def ediciones_al_dia():
     return {"ok": True, "paginas": ED.al_dia(url, key, v)}
 
 
+def socios_al_dia():
+    """Cron ghost_al_dia: publica o rehace el directorio de operadores de cada socio en «prototipo» o «activa»."""
+    import operadores as OP
+    url, key = os.environ.get("GHOST_URL"), os.environ.get("GHOST_ADMIN_KEY")
+    if not url or not key:
+        return {"ok": False, "error": "faltan GHOST_URL o GHOST_ADMIN_KEY"}
+    return {"ok": True, "socios": OP.al_dia(url, key)}
+
+
 _ALTA_IP = {}
 
 
@@ -2752,6 +2761,10 @@ class handler(BaseHTTPRequestHandler):
                 r["ediciones"] = ediciones_al_dia()
             except Exception as e:  # noqa: BLE001
                 r["ediciones"] = {"ok": False, "error": str(e)[:300]}
+            try:  # directorio de operadores socios (/apetam/socios/, cambio edicion-apetam): solo si cambió su huella
+                r["socios"] = socios_al_dia()
+            except Exception as e:  # noqa: BLE001
+                r["socios"] = {"ok": False, "error": str(e)[:300]}
             try:
                 r["indice"] = indice_al_dia()
                 if not r["indice"].get("cambiado") and not r.get("publicadas"):  # índice servido ya al día: comprobar secciones

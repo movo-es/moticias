@@ -570,9 +570,60 @@ def maqueta(destino, socio="apetam", hasta=None):
 
 
 # ---------- Ghost ----------
-def publicar(socio, base_url, admin_key):
+def huella(socio):
+    """Huella de lo que se publicaría (páginas y fichas): el cron solo rehace Ghost si cambia."""
+    import hashlib
+    c = config(socio)
+    pub = publicables(cargar(socio, incluir_ejemplos=False), c)
+    txt = directorio(pub, c) + alta(c) + "".join(ficha(o, c) for o in pub) + json.dumps([o.get("estado") for o in cargar(socio, incluir_ejemplos=False)])
+    return hashlib.sha256(txt.encode("utf-8")).hexdigest()[:16]
+
+
+def rutas_activas(socio, base_url, admin_key):
+    """¿Tiene Ghost ya las rutas del directorio? Sin ellas, las fichas saldrían en la portada: no se publican."""
+    import ghost_publish as G
+    import urllib.request
+    try:
+        r = urllib.request.urlopen(urllib.request.Request(G.admin_base(base_url.rstrip("/")) + "/ghost/api/admin/settings/routes/yaml/",
+                                                          headers={"Authorization": "Ghost " + G.ghost_token(admin_key), "Accept-Version": "v5.0"}), timeout=30)
+        return ("tag:hash-%s-socio" % socio) in r.read().decode("utf-8", "replace")
+    except Exception:  # noqa: BLE001
+        return False
+
+
+def socios_activos():
+    """Socios cuyo directorio se publica: los que ya no están en «propuesta» (decisión de Rainer, 05-12-2026: el prototipo sale ya)."""
+    out = []
+    for f in sorted(glob.glob(os.path.join(ROOT, "verticals", "socios", "*.json"))):
+        c = json.load(open(f, encoding="utf-8"))
+        if c.get("estado") in ("prototipo", "activa"):
+            out.append(os.path.basename(f)[:-5])
+    return out
+
+
+def al_dia(base_url, admin_key):
+    """Cron ghost_al_dia: rehace en Ghost el directorio de cada socio activo si cambió su huella."""
+    import ghost_publish as G
+    tok, b = G.ghost_token(admin_key), G.admin_base(base_url.rstrip("/"))
+    res = {}
+    for socio in socios_activos():
+        h = huella(socio)
+        st, r = G.api("GET", "%s/ghost/api/admin/pages/slug/%s-socios/?formats=html&fields=id,html" % (b, socio), tok)
+        actual = ((r or {}).get("pages") or [{}])[0].get("html", "") if st == 200 else ""
+        rutas = rutas_activas(socio, base_url, admin_key)
+        marca = 'data-huella="%s-%d"' % (h, int(rutas))
+        if marca in actual:
+            res[socio] = "al día"
+            continue
+        r = publicar(socio, base_url, admin_key, marca=marca, con_fichas=rutas)
+        res[socio] = [x[0] for x in r]
+    return res
+
+
+def publicar(socio, base_url, admin_key, marca="", con_fichas=True):
     """Páginas «<socio>-socios» y «<socio>-socios-alta» y una entrada por ficha publicada (etiqueta interna #<socio>-socio).
-    Una ficha retirada vuelve a borrador en Ghost; nunca se borra. Las rutas están en ghost/routes.yaml."""
+    Una ficha retirada vuelve a borrador en Ghost; nunca se borra. Las rutas están en ghost/routes.yaml; sin ellas
+    (con_fichas=False) solo salen las dos páginas, para que ninguna ficha aparezca en la portada."""
     import ghost_publish as G
     c = config(socio)
     fichas = cargar(socio, incluir_ejemplos=False)
@@ -589,10 +640,13 @@ def publicar(socio, base_url, admin_key):
         return G.api("POST", "%s/ghost/api/admin/%s/?source=html" % (b, tipo), tok, {tipo: [p]})
 
     d = c["directorio"]
-    res.append(up("pages", {"slug": "%s-socios" % socio, "title": d["titulo"], "html": directorio(pub, c), "custom_excerpt": d["entradilla"][:300]}))
+    dir_html = directorio(pub if con_fichas else [], c)
+    if marca:
+        dir_html = dir_html.replace('<div class="m-socios">', '<div class="m-socios" %s>' % marca, 1)
+    res.append(up("pages", {"slug": "%s-socios" % socio, "title": d["titulo"], "html": dir_html, "custom_excerpt": d["entradilla"][:300]}))
     res.append(up("pages", {"slug": "%s-socios-alta" % socio, "title": "Crea la ficha de tu empresa", "html": alta(c),
                             "custom_excerpt": "Ficha gratuita para las empresas socias de %s." % c["socio"]["nombre_corto"]}))
-    for o in pub:
+    for o in (pub if con_fichas else []):
         res.append(up("posts", {"slug": o["id"], "title": o.get("nombre_comercial") or o["nombre"], "html": ficha(o, c),
                                 "tags": [{"name": "#%s-socio" % socio}], "custom_excerpt": (o.get("presentacion") or "")[:300] or None}))
     for o in fichas:

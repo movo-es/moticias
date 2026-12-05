@@ -170,5 +170,39 @@ class Edicion(unittest.TestCase):
         self.assertFalse(S.pasa_pieza({"modos": ["autobus"], "territorios": ["madrid"], "date": "2026-12-01"}, f, None, None))
 
 
+class Cron(unittest.TestCase):
+    """El cron ghost_al_dia publica el directorio una vez y no lo repite si nada cambió; sin rutas, ninguna ficha."""
+
+    def test_al_dia_con_ghost_falso(self):
+        import ghost_publish as G
+        paginas, llamadas = {}, []
+
+        def api(metodo, url, tok, cuerpo=None):
+            llamadas.append((metodo, url))
+            m = re.search(r"/(pages|posts)/slug/([^/]+)/", url)
+            if metodo == "GET" and m:
+                p = paginas.get(m.group(2))
+                return (200, {m.group(1): [dict(id=m.group(2), updated_at="x", html=p)]}) if p is not None else (404, {})
+            if metodo in ("POST", "PUT"):
+                tipo = "pages" if "/pages/" in url else "posts"
+                o = cuerpo[tipo][0]
+                paginas[o.get("slug") or url.split("/")[-2]] = o.get("html", "")
+                return 201, {}
+            return 404, {}
+        viejo = (G.api, G.ghost_token, G.admin_base, OP.rutas_activas)
+        G.api, G.ghost_token, G.admin_base = api, (lambda k: "t"), (lambda u: u)
+        OP.rutas_activas = lambda *a: False
+        try:
+            self.assertEqual(OP.socios_activos(), ["apetam"])
+            r = OP.al_dia("https://ghost", "k")
+            self.assertIsInstance(r["apetam"], list)
+            self.assertIn("apetam-socios", paginas)
+            self.assertIn("apetam-socios-alta", paginas)
+            self.assertFalse([u for m, u in llamadas if m in ("POST", "PUT") and "/posts/" in u])
+            self.assertEqual(OP.al_dia("https://ghost", "k")["apetam"], "al día")
+        finally:
+            G.api, G.ghost_token, G.admin_base, OP.rutas_activas = viejo
+
+
 if __name__ == "__main__":
     unittest.main()
