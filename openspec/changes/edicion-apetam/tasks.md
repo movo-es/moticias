@@ -5,7 +5,8 @@
 - [x] 1.2 Selector por los tres ejes y resumen con ejes. Verificación: `python3 -I tests/test_operadores.py` (Edicion).
 - [x] 1.3 Perfil `data/perfiles/apetam.json` y feed `app/public/feed/apetam.json` (8 piezas el 05-12-2026). Verificación: widget pintado en una página de prueba a 390 px.
 - [x] 1.4 Párrafo «Ediciones de socios» en la edición diaria, apagado mientras el socio esté en «propuesta».
-- [ ] 1.5 Entrada «apetam» en la configuración común de `ediciones-co-branded` (cuando exista su formato) y página `/apetam/` publicada.
+- [x] 1.5 Entrada «apetam» en `verticals/movilidad.json → ediciones_especiales` (formato de `ediciones-co-branded`). Verificación: `python3 -I src/ediciones_especiales.py validar` y `… piezas apetam` (20 piezas el 05-12-2026).
+- [ ] 1.6 Publicar `/apetam/` (lo hace solo el cron `ghost_al_dia` cuando la rama llegue a `main`).
 
 ## 2. Directorio
 - [x] 2.1 Fichas, plantilla y dos ejemplos inventados. Verificación: `python3 -I src/operadores.py validar`.

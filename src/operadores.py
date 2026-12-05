@@ -198,9 +198,9 @@ ESTILO = """<style>
 .m-socios .ms-cabecera{background:var(--ms-fondo);color:#fff;border-radius:12px;padding:22px 22px 18px;display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
 .m-socios .ms-marcas{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .m-socios .ms-marcas img{height:44px;width:auto;background:#fff;border-radius:6px;padding:4px 8px}
-.m-socios .ms-mtx{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:1.5rem;letter-spacing:.02em}
+.m-socios .ms-mtx{font:800 20px/1 system-ui,sans-serif;letter-spacing:.06em}.m-socios .ms-mtx span{color:var(--ms-mb)}
 .m-socios .ms-x{opacity:.6}
-.m-socios .ms-socio{font-family:Inter,Arial,sans-serif;font-weight:800;font-size:1.35rem;letter-spacing:.08em;border-left:3px solid var(--ms-acento);padding-left:10px}
+.m-socios .ms-socio{font:800 20px/1 system-ui,sans-serif;letter-spacing:.04em}
 .m-socios .ms-lema{flex:1 1 260px;margin:0;color:#dbe4ef;font-size:.98rem;line-height:1.45}
 .m-socios .respuesta-directa{font-size:1.05rem;line-height:1.55;margin:18px 0}
 .m-socios .ms-rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin:16px 0;padding:0;list-style:none}
@@ -229,7 +229,7 @@ ESTILO = """<style>
 .m-socios .ms-num{display:grid;grid-template-columns:1fr 90px;gap:8px;align-items:center}
 .m-socios .ms-trampa{position:absolute;left:-9999px}
 .m-socios .ms-pie{margin-top:24px;border-top:1px solid var(--ms-linea);padding-top:12px}
-@media (max-width:600px){.m-socios .ms-cabecera{padding:16px}.m-socios .ms-mtx{font-size:1.25rem}}
+@media (max-width:600px){.m-socios .ms-cabecera{padding:16px}}
 </style>"""
 
 
@@ -239,7 +239,7 @@ def estilo(c):
 
 def cabecera(c, titulo=None):
     s, m = c["socio"], c["marca"]
-    return ('<header class="ms-cabecera"><div class="ms-marcas"><span class="ms-mtx">MOTICIAS</span><span class="ms-x" aria-hidden="true">×</span>'
+    return ('<header class="ms-cabecera"><div class="ms-marcas"><span class="ms-mtx" translate="no">MO<span>TICIAS</span></span><span class="ms-x" aria-hidden="true">×</span>'
             '%s</div><p class="ms-lema"><b>%s</b><br>%s</p></header>') % (
         logo(s), E(titulo or m["nombre_edicion"]), E(m["lema"]))
 
@@ -533,7 +533,14 @@ def maqueta(destino, socio="apetam", hasta=None):
     c = config(socio)
     os.makedirs(destino, exist_ok=True)
     fichas = cargar(socio)
-    ed, n = edicion_maqueta(c, hasta)
+    try:  # la página real de la edición es de `ediciones-co-branded`; sin ella, una vista previa con el selector
+        import ediciones_especiales as ES
+        v = ES.vertical()
+        e = next(x for x in ES.ediciones(v) if x["slug"] == c["edicion"]["slug"])
+        ps = ES.piezas_de(e, ES.indice_piezas())
+        ed, n = ES.construir(e, ps)["html"].replace(c["directorio"]["url"], "socios.html"), len(ps)
+    except Exception:  # noqa: BLE001
+        ed, n = edicion_maqueta(c, hasta)
     ficheros = {"index.html": _pagina("Moticias Apetam", ed),
                 "socios.html": _pagina("Operadores socios", directorio(fichas, c).replace('href="%s' % c["directorio"]["url"], 'href="socio-')),
                 "alta.html": _pagina("Crea la ficha de tu empresa", alta(c))}
