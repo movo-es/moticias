@@ -1,0 +1,147 @@
+{
+ "analysis_id": "londres-aplaza-en-europa-se-paga-xfti",
+ "boe_range": [
+  "2026-12-05",
+  "2026-12-05"
+ ],
+ "boe_series": {
+  "2026-11-20": {
+   "disp": 15,
+   "lic": 11,
+   "total": 34
+  },
+  "2026-11-21": {
+   "disp": 1,
+   "lic": 0,
+   "total": 1
+  },
+  "2026-11-23": {
+   "disp": 2,
+   "lic": 12,
+   "total": 21
+  },
+  "2026-11-24": {
+   "disp": 1,
+   "lic": 4,
+   "total": 11
+  },
+  "2026-11-25": {
+   "disp": 0,
+   "lic": 6,
+   "total": 9
+  },
+  "2026-11-26": {
+   "disp": 12,
+   "lic": 15,
+   "total": 36
+  },
+  "2026-11-27": {
+   "disp": 4,
+   "lic": 13,
+   "total": 24
+  },
+  "2026-11-28": {
+   "disp": 2,
+   "lic": 0,
+   "total": 2
+  },
+  "2026-11-30": {
+   "disp": 3,
+   "lic": 11,
+   "total": 17
+  },
+  "2026-12-01": {
+   "disp": 2,
+   "lic": 6,
+   "total": 9
+  },
+  "2026-12-02": {
+   "disp": 1,
+   "lic": 4,
+   "total": 9
+  },
+  "2026-12-03": {
+   "disp": 1,
+   "lic": 7,
+   "total": 16
+  },
+  "2026-12-04": {
+   "disp": 4,
+   "lic": 8,
+   "total": 23
+  },
+  "2026-12-05": {
+   "disp": 0,
+   "lic": 0,
+   "total": 1
+  }
+ },
+ "closed_at": "08:06",
+ "date": "2026-12-05",
+ "document": {
+  "date": "2026-12-03",
+  "kicker": "Comunicación a la CNMV · Aeropuertos",
+  "ref": "Aena, otra información relevante",
+  "source": "Aena (CNMV)",
+  "summary": "Qué es: la comunicación de otra información relevante que Aena remitió a la CNMV el 3 de diciembre de 2026, firmada por la secretaria del consejo.\nQué decide: el consejo de administración aplaza la presentación del Plan Estratégico 2027–2031, prevista antes del final de 2026, sin fijar nueva fecha.\nPor qué: invoca las elecciones generales del 29 de noviembre y su «singular estructura accionarial», con Enaire en el 51 % del capital.\nQué mantiene: la ejecución del DORA 2027–2031, aprobado el 15 de septiembre: 9.991,1 millones de inversión regulada y una senda tarifaria del +0,33 % anual.\nQué no dice: no da cifras económicas ni vincula la presentación a ningún hito del calendario político.",
+  "title": "Aena: suspensión de la presentación del Plan Estratégico 2027-2031 (otra información relevante)",
+  "url": "https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576875833876&ssbinary=true"
+ },
+ "lead_id": "aena-aplaza-sin-fecha-su-plan-estrategico-2027-2031-tras-las-exst",
+ "note_metodologica": "Edición nº 29 de MOTICIAS, cerrada a las 08:06 (CET) del sábado 5 de diciembre de 2026. Cuatro noticias y un análisis. Se ha barrido el BOE del 5 de diciembre, número 302, con una referencia de transporte; el teletipo la completa con los boletines del viernes. Fuentes primarias: la comunicación de Aena a la CNMV del 3 de diciembre, sus documentos sobre el DORA 2027–2031 y la resolución que lo publicó en el BOE; la nota de Enaire del 4 de diciembre sobre las tarifas de ruta de 2027, la resolución de la Dirección General de Aviación Civil con las de 2026, el AIP y los datos de Eurocontrol; las notas de la Junta de Comunidades de Castilla-La Mancha sobre el transporte sensible a la demanda y la Ley 2/2021 regional; la resolución de la Marina Mercante sobre la zona de exclusión del remolque del Med Emre, el Real Decreto 210/2004, el texto refundido de la Ley de Puertos del Estado y de la Marina Mercante, el Plan Marítimo Nacional y la Ley de Navegación Marítima; la nota de la Comisión Europea del 4 de diciembre sobre la reunión de la OMI, la Directiva (UE) 2023/959 y el Real Decreto-ley 41/2026. Una noticia va sin fuente primaria de su hecho principal: la llegada y el amarre del Med Emre en Cartagena se apoyan en un medio especializado citado en el texto, tras buscar notas del Ministerio de Transportes, de Salvamento Marítimo, de la Autoridad Portuaria de Cartagena y del Gobierno de la Región de Murcia. La cifra de núcleos del transporte a la demanda de Castilla-La Mancha es del 1 de diciembre y se da con su fecha. El análisis sigue la rotación de ámbitos (Marítimo y puertos); el resultado de la reunión de la OMI se apoya en la nota de la Comisión Europea y en medios especializados citados en el texto. La investigación técnica del vuelco del Med Emre está en curso. La búsqueda de información y los borradores se apoyan en herramientas de inteligencia artificial bajo supervisión editorial.",
+ "number": 29,
+ "ticker": [
+  {
+   "ref": "BOE-B-2026-40256",
+   "text": "Transportes resuelve las ayudas de 2026 a la formación en el transporte por carretera; listas en su sede electrónica",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40256"
+  },
+  {
+   "ref": "BOE-B-2026-40039",
+   "text": "Transportes licita por 73,12 M€ la concesión de autobús Madrid–Valencia: ocho años y ofertas hasta el 21 de enero",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40039"
+  },
+  {
+   "ref": "BOE-A-2026-25480",
+   "text": "Costes tipo de 2025 para compensar el transporte de mercancías industriales con Canarias",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25480"
+  },
+  {
+   "ref": "BOE-A-2026-25481",
+   "text": "Costes tipo de 2025 para compensar el transporte de mercancías agrícolas con Canarias",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25481"
+  },
+  {
+   "ref": "BOE-B-2026-40040",
+   "text": "Adif licita por 5,63 M€ el suministro de gasóleo B en sus instalaciones",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40040"
+  },
+  {
+   "ref": "BOE-B-2026-40045",
+   "text": "Adif licita por 5,15 M€ el tratamiento de terraplenes inestables de la línea 400 entre los pp.kk. 378 y 382",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40045"
+  },
+  {
+   "ref": "BOE-B-2026-40038",
+   "text": "Adif AV licita por 2,14 M€ la coordinación de seguridad y salud de sus obras en Toledo, Cáceres y Badajoz",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40038"
+  },
+  {
+   "ref": "BOE-B-2026-40041",
+   "text": "Adif licita por 733.125 € el estudio y el proyecto de adecuación de la estación de Astillero (Cantabria)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40041"
+  },
+  {
+   "ref": "BOE-B-2026-40088",
+   "text": "Adif abre información pública de expropiaciones para mejorar la vía entre Covas y Montefurado (León–A Coruña)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40088"
+  },
+  {
+   "ref": "BOE-A-2026-25538",
+   "text": "Publicado el VI convenio colectivo del personal de oficinas de Air Nostrum",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25538"
+  }
+ ],
+ "ticker_label": "Boletines",
+ "updated_at": "2026-12-05T08:06:00+01:00"
+}
