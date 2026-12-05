@@ -21,6 +21,13 @@
    "items": 8,
    "agenda": 5,
    "file": "widget-portada.json"
+  },
+  {
+   "perfil": "apetam",
+   "name": "Moticias Apetam",
+   "items": 8,
+   "agenda": 8,
+   "file": "apetam.json"
   }
  ]
 }

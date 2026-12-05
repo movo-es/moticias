@@ -79,6 +79,8 @@ def validar(o, c):
         err.append("id no válido (minúsculas, cifras y guiones)")
     elif o.get("_fichero") and os.path.basename(o["_fichero"]) != o["id"] + ".json":
         err.append("el fichero debe llamarse %s.json" % o["id"])
+    if o.get("id") and os.path.exists(os.path.join(ROOT, "data", "articles", str(o["id"]) + ".json")):
+        err.append("el id coincide con el de una pieza: en Ghost chocarían (cambia el id)")
     if o.get("socio") != c["id"]:
         err.append("socio distinto del de la carpeta")
     if o.get("estado") not in ESTADOS:
@@ -574,11 +576,11 @@ def publicar(socio, base_url, admin_key):
     res.append(up("pages", {"slug": "%s-socios-alta" % socio, "title": "Crea la ficha de tu empresa", "html": alta(c),
                             "custom_excerpt": "Ficha gratuita para las empresas socias de %s." % c["socio"]["nombre_corto"]}))
     for o in pub:
-        res.append(up("posts", {"slug": "%s-socio-%s" % (socio, o["id"]), "title": o.get("nombre_comercial") or o["nombre"], "html": ficha(o, c),
+        res.append(up("posts", {"slug": o["id"], "title": o.get("nombre_comercial") or o["nombre"], "html": ficha(o, c),
                                 "tags": [{"name": "#%s-socio" % socio}], "custom_excerpt": (o.get("presentacion") or "")[:300] or None}))
     for o in fichas:
         if o.get("estado") == "retirado":
-            st, f = G.api("GET", "%s/ghost/api/admin/posts/slug/%s-socio-%s/?fields=id,updated_at,status" % (b, socio, o["id"]), tok)
+            st, f = G.api("GET", "%s/ghost/api/admin/posts/slug/%s/?fields=id,updated_at,status" % (b, o["id"]), tok)
             if st == 200 and f.get("posts") and f["posts"][0]["status"] == "published":
                 res.append(G.api("PUT", "%s/ghost/api/admin/posts/%s/" % (b, f["posts"][0]["id"]), tok,
                                  {"posts": [{"status": "draft", "updated_at": f["posts"][0]["updated_at"]}]}))
