@@ -32,4 +32,4 @@ Borrador del 5 de diciembre de 2026 (cambio OpenSpec `edicion-apetam`). **Pendie
 
 1. ¿Basta el consentimiento de quien rellena para ceder a Movenbus los datos de la empresa, o hace falta que lo firme un representante legal?
 2. ¿Qué entidad es Movenbus a efectos de la cesión (sociedad y NIF)? Hay que nombrarla en el texto.
-3. ¿Puede usarse la palabra «certificado» en el sello sin entidad acreditadora?
+3. (Resuelta: el sello dice «verificado», no «certificado»; decisión de Rainer, 05-12-2026.)

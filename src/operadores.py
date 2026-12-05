@@ -7,13 +7,15 @@ tecnología, capacidad libre, intereses) vive en la base privada (migración 019
 
   python3 -I src/operadores.py validar [--socio apetam]           comprueba todas las fichas (sale con 1 si alguna falla)
   python3 -I src/operadores.py html directorio|alta|<operador>     imprime el HTML de una página (para revisarla)
-  python3 -I src/operadores.py sello certificado|disponible|compatible   imprime el SVG del sello
+  python3 -I src/operadores.py sello verificado|disponible|compatible   imprime el SVG del sello
   python3 -I src/operadores.py maqueta work/maqueta-apetam [--hasta AAAA-MM-DD]   maqueta navegable sin Ghost
   python3 -I src/operadores.py publicar                            sube páginas y fichas a Ghost (GHOST_URL, GHOST_ADMIN_KEY)
 
 Reglas que hace cumplir (spec `perfiles-de-operadores`):
-- solo se publican fichas en estado «publicado», con la aprobación de la empresa (`aprobada_at`) y su permiso de
-  publicación; una ficha de un autónomo necesita además `permiso_autonomo`;
+- solo se publican fichas en estado «publicado» y con fuentes; sin esperar a la empresa, con datos públicos
+  (decisión de Rainer, 05-12-2026): la ficha lo dice y la empresa puede corregirla o pedir que se retire. Si la
+  empresa la aprueba, constan `aprobada_at` y `permiso_publicacion_at`, las dos. Una ficha de un autónomo (una persona)
+  necesita siempre su permiso expreso, `permiso_autonomo`;
 - ningún campo fuera de la lista pública del socio (ni nombres de personas, ni domicilios, ni NIF de personas);
 - los sellos de Movenbus solo se pintan si el socio los tiene activos (`movenbus.sello_activo`) y el sello está
   concedido y en vigor; una ficha de ejemplo nunca se publica.
@@ -31,7 +33,7 @@ URL_OK = re.compile(r"^https://[^\s<>\"']{4,300}$")
 FECHA = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 ESTADOS = ("borrador", "pendiente_empresa", "publicado", "retirado", "ejemplo")
 SELLOS = {
-    "certificado": {"texto": "Operador certificado", "por": "por Movenbus"},
+    "verificado": {"texto": "Operador verificado", "por": "por Movenbus"},  # «verificado», no «certificado» (decisión de Rainer, 05-12-2026)
     "disponible": {"texto": "Disponible en", "por": "Movenbus"},
     "compatible": {"texto": "Compatible con", "por": "Movenbus"},
 }
@@ -119,9 +121,13 @@ def validar(o, c):
     if len(str(o.get("presentacion") or "").split()) > 120:
         err.append("la presentación pasa de 120 palabras")
     if o.get("estado") == "publicado":
-        for k in ("aprobada_at", "permiso_publicacion_at"):
+        # Sin aprobación se publica con datos públicos; si consta la aprobación, constan las dos fechas.
+        apr = [k for k in ("aprobada_at", "permiso_publicacion_at") if o.get(k)]
+        if apr and len(apr) == 1:
+            err.append("aprobación a medias: hacen falta aprobada_at y permiso_publicacion_at")
+        for k in apr:
             if not FECHA.match(str(o.get(k) or "")[:10]):
-                err.append("publicada sin %s (la empresa tiene que aprobarla)" % k)
+                err.append("%s no es una fecha" % k)
         if o.get("es_autonomo") and not o.get("permiso_autonomo"):
             err.append("autónomo publicado sin su permiso expreso")
         if not o.get("fuentes"):
@@ -281,7 +287,7 @@ def tarjeta(o, c, enlazar=True):
 def respuesta_directorio(fichas, c):
     n = len(fichas)
     if not n:
-        return ("%s Todavía no hay fichas publicadas: las empresas socias de %s pueden crear la suya gratis y la publicamos cuando la aprueban."
+        return ("%s Todavía no hay fichas publicadas: las empresas socias de %s pueden crear o completar la suya gratis."
                 % (c["directorio"]["entradilla"], c["socio"]["nombre_corto"]))
     veh = sum(total_flota(o) for o in fichas)
     muni = sorted({o["municipio"] for o in fichas})
@@ -337,8 +343,12 @@ def ficha(o, c):
          '<h2>Certificados</h2>%s' % chips(o["certificados"], [{"id": x, "nombre": x} for x in d["certificados"]]) if o.get("certificados") else "",
          '<h2>Sellos de Movenbus</h2><div class="ms-sellos">%s</div>' % sel_html if sel_html else "",
          '<h2>Contacto de la empresa</h2><p>%s</p>' % " · ".join(contacto) if contacto else "",
-         '<p class="ms-nota">Ficha aprobada por la propia empresa%s. ¿Algo no está bien? <a href="%salta/?corregir=%s">Pide la corrección</a>.</p>' % (
-             " el " + fecha_larga(act) if act else "", E(d["url"]), E(o["id"])),
+         ('<p class="ms-nota">Ficha aprobada por la propia empresa%s. ¿Algo no está bien? <a href="%salta/?corregir=%s">Pide la corrección</a>.</p>' % (
+             " el " + fecha_larga(act) if act else "", E(d["url"]), E(o["id"]))) if o.get("aprobada_at") else
+         ('<p class="ms-nota">Ficha hecha por la redacción con datos públicos (%s)%s. Si eres de la empresa, '
+          '<a href="%salta/?corregir=%s">corrígela, complétala o pide que se retire</a>.</p>' % (
+             E(", ".join(dict.fromkeys(re.sub(r"^https?://(www\.)?", "", str(f.get("fuente") if isinstance(f, dict) else f)).split("/")[0] for f in (o.get("fuentes") or [])))),
+             ", al día el " + fecha_larga(act) if act else "", E(d["url"]), E(o["id"]))),
          '<p><a href="%s">← Todos los operadores socios</a></p>' % E(d["url"]),
          pie(c), ld(operador_ld(o, c)) if o.get("estado") == "publicado" else "", '</div>', '<!--kg-card-end: html-->']
     return "\n".join(x for x in h if x)
@@ -354,7 +364,7 @@ def alta(c):
     casilla = lambda k, oblig=False: '<label class="ms-casilla"><input type="checkbox" name="permiso_%s"%s> %s</label>' % (k, " required" if oblig else "", E(perm[k]))  # noqa: E731
     h = ['<!--kg-card-begin: html-->', '<div class="m-socios">', estilo(c), cabecera(c, "Crea la ficha de tu empresa"),
          '<p class="respuesta-directa">Si tu empresa es socia de %s, rellena esto en cinco minutos. Te enviaremos la ficha para que la revises; '
-         'solo se publica cuando tú la apruebas, y puedes corregirla o retirarla cuando quieras. Es gratis.</p>' % E(c["socio"]["nombre_corto"]),
+         'puedes corregirla o retirarla cuando quieras. Es gratis.</p>' % E(c["socio"]["nombre_corto"]),
          '<form class="ms-alta" method="post" action="%s?a=alta&amp;socio=%s" data-t0="">' % (E(API), E(c["id"])),
          '<fieldset><legend>Tu empresa (lo que se publica)</legend>',
          '<label for="ms-nombre">Razón social *</label><input id="ms-nombre" type="text" name="nombre" required maxlength="200" autocomplete="organization">',
@@ -611,7 +621,7 @@ def main():
         print("%d fichas, %d con problemas" % (len(cargar(a.socio)), mal))
         sys.exit(1 if mal else 0)
     if a.orden == "sello":
-        print(sello_svg(a.que or "certificado"))
+        print(sello_svg(a.que or "verificado"))
     elif a.orden == "html":
         fichas = cargar(a.socio)
         if a.que == "directorio":

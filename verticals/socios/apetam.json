@@ -175,7 +175,7 @@
   "url": "https://www.moticias.com/apetam/socios/",
   "datos": "data/operadores/apetam/",
   "titulo": "Operadores socios de APETAM",
-  "entradilla": "Empresas de autobús y autocar asociadas a APETAM, con su flota, sus servicios y la zona en la que trabajan. Cada ficha la aprueba la propia empresa y se corrige cuando quiera.",
+  "entradilla": "Empresas de autobús y autocar asociadas a APETAM, con su flota, sus servicios y la zona en la que trabajan. Las fichas salen de datos públicos de cada empresa, con su fuente, y la empresa puede completarlas, corregirlas o pedir que se retiren.",
   "servicios": [
    {
     "id": "discrecional",

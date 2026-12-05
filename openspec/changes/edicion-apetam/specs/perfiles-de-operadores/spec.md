@@ -1,7 +1,7 @@
 # Capacidad: perfiles-de-operadores (delta)
 
-## ADDED Requisito: ficha aprobada por la empresa
-Una ficha de `data/operadores/<socio>/` solo se publica en estado «publicado», con la fecha de aprobación de la empresa, la de su permiso de publicación y sus fuentes. Una ficha de un autónomo necesita además su permiso expreso. Las fichas «ejemplo» nunca se publican.
+## ADDED Requisito: ficha con datos públicos o aprobada por la empresa
+Una ficha de `data/operadores/<socio>/` se publica en estado «publicado» con sus fuentes, sin esperar a la empresa (decisión de Rainer, 05-12-2026): dice que la hizo la redacción con datos públicos y ofrece a la empresa corregirla, completarla o pedir que se retire. Si la empresa la aprueba, constan la fecha de aprobación y la de su permiso de publicación, y la ficha lo dice. Una ficha de un autónomo necesita siempre su permiso expreso. Las fichas «ejemplo» nunca se publican.
 
 #### Escenario: alta desde el formulario
 - CUANDO una empresa envía «Crea la ficha de tu empresa» con el permiso de tratamiento

@@ -7,7 +7,7 @@
 -- · operadores_privado: lo que NO se publica de cada ficha (persona de contacto, tecnología, capacidad libre, intereses).
 -- · operadores_permisos: historial de solo añadir de cada permiso (publicación, Movenbus, boletín): quién, cuándo, qué
 --   texto exacto y si se dio o se retiró. El estado vigente es el último apunte de cada permiso.
--- · operadores_sellos: sellos de Movenbus (certificado · disponible · compatible), con su evidencia y su caducidad.
+-- · operadores_sellos: sellos de Movenbus (verificado · disponible · compatible), con su evidencia y su caducidad.
 -- · vista operadores_para_movenbus: solo las fichas con el permiso «movenbus» vigente.
 -- · función operadores_agregado(): recuentos por servicio, vehículo y zona; un grupo con menos de 5 empresas no sale.
 -- Misma regla de siempre: solo el gestor, con su llave; nadie borra. SE PUEDE APLICAR DOS VECES.
@@ -61,7 +61,7 @@ create index if not exists operadores_permisos_op on operadores_permisos (operad
 create table if not exists operadores_sellos (
   id            bigint generated always as identity primary key,
   operador_id   text not null check (operador_id ~ '^[a-z0-9-]{2,80}$'),
-  tipo          text not null check (tipo in ('certificado', 'disponible', 'compatible')),
+  tipo          text not null check (tipo in ('verificado', 'disponible', 'compatible')),
   estado        text not null default 'solicitado' check (estado in ('solicitado', 'concedido', 'suspendido', 'retirado', 'caducado')),
   desde         date,
   hasta         date,

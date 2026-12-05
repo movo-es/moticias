@@ -50,13 +50,21 @@ class Fichas(unittest.TestCase):
         self.assertTrue(all(o["estado"] == "ejemplo" for o in FICHAS if o["id"].startswith("ejemplo-")))
         self.assertEqual(OP.publicables(FICHAS, C), [])
 
-    def test_publicar_exige_aprobacion_permiso_y_fuentes(self):
+    def test_publicar_exige_fuentes_y_no_aprobacion(self):
         o = dict(copy.deepcopy(EJ), estado="publicado")
+        for k in ("aprobada_at", "permiso_publicacion_at"):
+            o.pop(k, None)
+        self.assertEqual(OP.validar(o, C), [])
+        self.assertIn("datos públicos", OP.ficha(o, C))
         o.pop("fuentes")
-        e = " ".join(OP.validar(o, C))
-        self.assertIn("aprobada_at", e)
-        self.assertIn("permiso_publicacion_at", e)
-        self.assertIn("fuentes", e)
+        self.assertIn("fuentes", " ".join(OP.validar(o, C)))
+
+    def test_aprobacion_a_medias(self):
+        o = dict(copy.deepcopy(EJ), estado="publicado", aprobada_at="2026-12-05")
+        o.pop("permiso_publicacion_at", None)
+        self.assertIn("aprobación a medias", " ".join(OP.validar(o, C)))
+        o["permiso_publicacion_at"] = "2026-12-05"
+        self.assertIn("aprobada por la propia empresa", OP.ficha(o, C))
 
     def test_autonomo_necesita_permiso_expreso(self):
         o = dict(copy.deepcopy(EJ), estado="publicado", aprobada_at="2026-12-05", permiso_publicacion_at="2026-12-05", es_autonomo=True)

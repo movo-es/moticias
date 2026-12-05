@@ -15,7 +15,7 @@ APETAM (Asociación Provincial de Empresas de Transporte y Agencias de Málaga, 
 3. **Boletín semanal y widget** con el perfil `data/perfiles/apetam.json` (empaquetador y widget que ya existen): el feed `app.moticias.com/feed/apetam.json` y el bloque para la portada de apetam.org.
 4. **Directorio de operadores socios** en `moticias.com/apetam/socios/`: una ficha por empresa (flota por tipo, servicios, zona, certificados, contacto general), con respuesta directa y datos estructurados. Cada ficha la aprueba la propia empresa. Formulario «Crea la ficha de tu empresa» (`/apetam/socios/alta/`), que guarda en la base privada y nunca publica solo.
 5. **Información de negocio para Movenbus** con permiso: lo privado de cada ficha (tecnología, capacidad libre, intereses) queda en la base; Movenbus ve empresa a empresa solo las que marcaron su casilla y, del resto, recuentos de 5 empresas o más (migración 019).
-6. **Sellos de Movenbus** («Operador certificado por Movenbus», «Disponible en Movenbus», «Compatible con Movenbus»): reglas propuestas en `docs/movenbus/sello.md`, diseño en negativo y vigencia. **Nacen apagados.**
+6. **Sellos de Movenbus** («Operador verificado por Movenbus», «Disponible en Movenbus», «Compatible con Movenbus»): reglas propuestas en `docs/movenbus/sello.md`, diseño en negativo y vigencia. **Nacen apagados.**
 7. **Instrucciones para apetam.org** con todo para copiar y pegar (`docs/clientes/apetam/instrucciones-web.md`) y **texto legal** (`docs/legal/socios-perfiles-y-movenbus.md`).
 
 ## Lo que no hace
@@ -28,8 +28,8 @@ APETAM (Asociación Provincial de Empresas de Transporte y Agencias de Málaga, 
 ## Decisiones de Rainer pendientes
 
 1. Decidido: gratis durante 2027, y se revisa al cerrar el año (decisión de Rainer, 05-12-2026).
-2. ¿Las fichas se publican solo cuando la empresa las aprueba (propuesta) o ya con datos públicos?
-3. Reglas de los sellos (`docs/movenbus/sello.md`) y si se dice «certificado» o «verificado».
+2. Decidido: las fichas salen ya con datos públicos, sin esperar a la empresa, que puede corregirlas o pedir que se retiren (decisión de Rainer, 05-12-2026). Un autónomo sigue necesitando su permiso.
+3. Reglas de los sellos (`docs/movenbus/sello.md`). Decidido: «verificado», no «certificado» (decisión de Rainer, 05-12-2026).
 
 ## Qué verás tú
 

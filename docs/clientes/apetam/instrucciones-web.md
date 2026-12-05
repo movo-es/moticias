@@ -79,7 +79,7 @@ Texto del botón:
 Crea gratis la ficha de tu empresa
 ```
 
-La ficha solo se publica cuando la empresa la revisa y la aprueba. El directorio público está en `https://www.moticias.com/apetam/socios/`.
+La redacción prepara las fichas con datos públicos de cada empresa; la propia empresa puede completarla, corregirla o pedir que se retire cuando quiera. El directorio público está en `https://www.moticias.com/apetam/socios/`.
 
 ## 6. Correo a los socios (listo para enviar desde APETAM)
 
@@ -97,7 +97,7 @@ Estimado socio:
 Desde hoy, APETAM y MOTICIAS ponen en marcha «Moticias Apetam», una edición diaria con las noticias que importan a las empresas de autobús y autocar de Málaga y Andalucía: concesiones y contratos, transporte escolar, transporte a la demanda y normativa. Es gratuita y la puedes leer aquí:
 https://www.moticias.com/apetam/
 
-Además, cada empresa socia puede tener su ficha en el directorio de operadores de APETAM, con su flota, sus servicios y la zona en la que trabaja. Se rellena en cinco minutos y solo se publica cuando tú la apruebas:
+Además, cada empresa socia puede tener su ficha en el directorio de operadores de APETAM, con su flota, sus servicios y la zona en la que trabaja. Se completa en cinco minutos, y la puedes corregir o retirar cuando quieras:
 https://www.moticias.com/apetam/socios/alta/
 
 La redacción de MOTICIAS es independiente: APETAM no elige ni revisa las noticias.

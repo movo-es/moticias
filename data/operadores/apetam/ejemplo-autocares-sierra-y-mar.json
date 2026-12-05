@@ -15,7 +15,7 @@
  "idiomas": ["español", "inglés"],
  "presentacion": "Empresa familiar de transporte discrecional y escolar. Ficha de ejemplo para enseñar cómo se verá el directorio: los datos son inventados.",
  "sello": [
-  {"tipo": "certificado", "desde": "2026-12-01", "hasta": "2027-11-30", "alcance": "Documentación, seguros y flota comprobados por Movenbus", "verificar": "https://www.moticias.com/apetam/socios/"},
+  {"tipo": "verificado", "desde": "2026-12-01", "hasta": "2027-11-30", "alcance": "Documentación, seguros y flota comprobados por Movenbus", "verificar": "https://www.moticias.com/apetam/socios/"},
   {"tipo": "disponible", "desde": "2026-12-01", "hasta": "2027-11-30", "alcance": "Se puede pedir presupuesto en Movenbus", "verificar": "https://www.moticias.com/apetam/socios/"}
  ],
  "es_autonomo": false,

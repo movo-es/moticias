@@ -1,7 +1,7 @@
 # Capacidad: sello-movenbus (delta)
 
 ## ADDED Requisito: tres sellos con vigencia
-«Operador certificado por Movenbus», «Disponible en Movenbus» y «Compatible con Movenbus». Cada uno tiene fecha de inicio, fecha de fin y enlace de verificación; fuera de su vigencia no se pinta. Concesiones, suspensiones y retiradas se apuntan en `operadores_sellos`, de solo añadir.
+«Operador verificado por Movenbus», «Disponible en Movenbus» y «Compatible con Movenbus». Cada uno tiene fecha de inicio, fecha de fin y enlace de verificación; fuera de su vigencia no se pinta. Concesiones, suspensiones y retiradas se apuntan en `operadores_sellos`, de solo añadir.
 
 #### Escenario: sellos apagados
 - CUANDO `movenbus.sello_activo` del socio es `false`
