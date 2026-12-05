@@ -18,8 +18,8 @@
 
 - **Fichas en el repositorio, no en la base.** Lo publicado es contenido, como `data/eventos/`: se versiona, se revisa y Ghost se rehace desde ahí. Lo privado nunca entra en el repositorio (es público).
 - **Slug de Ghost = id de la ficha**, con la comprobación de que no coincide con el de ninguna pieza.
-- **Logo**: hasta que APETAM mande su logo en blanco, la cabecera pone «APETAM» como marca de texto; nunca un logo en color sobre fondo oscuro ni una imagen rota.
-- **Color**: azul provisional `#0f3d6e` (contraste con blanco > 10:1) hasta que APETAM confirme el suyo.
+- **Logo**: APETAM mandó su logo en color el 05-12-2026. Sobre fondo oscuro va una versión preparada para él (`apetam-negativo.png`: solo el autobús, fondo transparente y el negro en blanco, para que se lea); el logo original, con «50 años», va sobre fondo claro (`apetam-color.png`). Si la imagen no carga, la cabecera pone «APETAM» como texto; nunca una imagen rota.
+- **Color**: azul petróleo `#38677d`, sacado del logo que mandó APETAM el 05-12-2026 (contraste con blanco 6,2:1). El naranja del logo (`#ffa12d`) solo como adorno. Logos alojados en `app/public/sitio/socios/` (color y negativo).
 - **Feed con CORS abierto** (`/feed/*` en `vercel.json`): el widget de apetam.org lo lee desde otro dominio; son titulares públicos.
 - **Numeración**: 018 para `ediciones-co-branded`, 019 para este.
 

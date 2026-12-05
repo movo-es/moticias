@@ -6,8 +6,8 @@ Versión del 5 de diciembre de 2026 (cambio OpenSpec `edicion-apetam`). Para qui
 
 ## 0. Lo que necesitamos de APETAM (una sola vez)
 
-1. El logotipo **en blanco** (SVG o PNG con fondo transparente, al menos 600 px de ancho). Va sobre el fondo oscuro de la edición.
-2. El color corporativo en código (por ejemplo `#0F3D6E`). Si no lo tenéis, usamos el azul de la maqueta.
+1. ~~El logotipo~~ — recibido el 05-12-2026. Lo hemos preparado para el fondo oscuro de la edición. Si tenéis una versión en blanco o en SVG, la cambiamos.
+2. ~~El color corporativo~~ — tomamos el azul petróleo de vuestro logo (`#38677D`). Si preferís otro, decídnoslo.
 3. Una persona de contacto para las fichas de socios (solo para coordinar; no se publica).
 
 Se mandan respondiendo al correo de MOTICIAS con el que llegan estas instrucciones.
