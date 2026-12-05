@@ -88,6 +88,10 @@ def validar(v):
                 err.append("%s: fechas del evento no válidas" % s)
             if not str(ev.get("fuente") or "").startswith("https://") or not _fecha(ev.get("comprobado")):
                 err.append("%s: el evento necesita fuente https y fecha de comprobación (nada sin comprobar)" % s)
+        if e.get("foto_portada") and not str(e["foto_portada"]).startswith("https://"):
+            err.append("%s: foto_portada tiene que ser https" % s)
+        if not isinstance((e.get("filtro") or {}).get("primero") or [], list):
+            err.append("%s: filtro.primero tiene que ser una lista de territorios" % s)
         if e.get("color") and not COLOR_OK.match(str(e["color"])):
             err.append("%s: el color tiene que ser #rrggbb" % s)
         r = str(e.get("respuesta") or "").strip()
@@ -463,11 +467,15 @@ def _ld(obj):
     return '<script type="application/ld+json">%s</script>' % json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")
 
 
-def _reparto(lista):
-    """Abre (la más reciente con foto), dos destacadas (las siguientes, mejor con foto) y el resto por fecha."""
+def _reparto(lista, primero=None, hoy=None):
+    """Abre (la más reciente con foto), dos destacadas (las siguientes, mejor con foto) y el resto por fecha.
+    Con `primero` (territorios de `filtro.primero`), abre la más reciente de esos territorios de los últimos 10 días, tenga
+    foto o no: la edición de un socio abre con lo suyo, y la portada pone entonces su `foto_portada`."""
     if not lista:
         return None, [], []
-    abre = next((p for p in lista[:6] if _img(p)), lista[0])
+    h = _hoy(hoy)
+    cerca = [p for p in lista if primero and set(primero) & set(p.get("tr") or []) and _fecha(p.get("d")) and 0 <= (h - _fecha(p.get("d"))).days <= 10]
+    abre = cerca[0] if cerca else next((p for p in lista[:6] if _img(p)), lista[0])
     resto = [p for p in lista if p is not abre]
     dest = [p for p in resto[:8] if _img(p)][:2]
     dest += [p for p in resto if p not in dest][:2 - len(dest)]
@@ -485,7 +493,7 @@ def construir(e, piezas, hoy=None, v=None):
     url = "%s/%s/" % (BASE, s)
     color = e.get("color") if COLOR_OK.match(str(e.get("color") or "")) else ACENTO
     claro = color if color == ACENTO else "#%02x%02x%02x" % tuple(round(int(color[i:i + 2], 16) * .5 + 255 * .5) for i in (1, 3, 5))  # el acento sobre fondo oscuro
-    abre, dest, resto = _reparto(lista)
+    abre, dest, resto = _reparto(lista, (e.get("filtro") or {}).get("primero"), hoy)
     logo = ('<img src="%s" alt="%s" onerror="this.remove()">' % (E(so["logo"]), E(so["nombre"]))) if so.get("logo") else ""
     chips = []
     if ev:
@@ -495,7 +503,8 @@ def construir(e, piezas, hoy=None, v=None):
             chips.append('<span class="ed-chip"><b>Hoy</b>%s</span>' % E(ev["nombre"]))
         chips.append('<span class="ed-chip">%s · %s</span>' % (E(fechas_evento(ev)), E(ev.get("ciudad") or "")))
     chips.append('<a class="ed-chip ed-chip-cta" href="#suscribete">Suscríbete gratis →</a>')
-    fondo = ('<img class="ed-fondo" src="%s" alt="" fetchpriority="high" onerror="this.remove()">' % E(_img(abre))) if abre and _img(abre) else ""
+    foto = (_img(abre) if abre else None) or e.get("foto_portada")  # sin foto en la pieza que abre, la ilustración del socio
+    fondo = ('<img class="ed-fondo" src="%s" alt="" fetchpriority="high" onerror="this.remove()">' % E(foto)) if foto else ""
     abre_h = ('<a class="ed-abre" href="%s"><small>Abre la edición · %s · %s</small><strong>%s</strong>%s</a>'
               % (E(abre["url"]), E(abre.get("mc") or "MOTICIAS"), E(corta(abre.get("d"))), E(abre.get("t")),
                  ('<span>%s</span>' % E(abre.get("s") or abre.get("r"))) if (abre.get("s") or abre.get("r")) else "")) if abre else ""
@@ -547,7 +556,7 @@ def construir(e, piezas, hoy=None, v=None):
               % (E(s), hu, E(e["nombre"]), color, claro, CSS, cab, E(respuesta(e, len(lista), hoy)), top, infografia(e, c), rejilla, formulario(e), faqh, pie, JS_CABECERA))
     return {"title": e["nombre"], "slug": s, "html": cuerpo, "custom_excerpt": respuesta(e, len(lista), hoy)[:300],
             "codeinjection_head": CSS_CABECERA + "".join(_ld(x) for x in datos),
-            "feature_image": _img(abre) if abre else None,
+            "feature_image": foto or None,
             "meta_title": "%s · noticias del autobús y el autocar" % e["nombre"] if "autobus" in ((e.get("filtro") or {}).get("modos") or []) else e["nombre"],
             "meta_description": (e.get("subtitulo") or respuesta(e, len(lista), hoy))[:155], "tags": [{"name": "#edicion-especial"}], "_huella": hu}
 

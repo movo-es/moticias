@@ -3662,6 +3662,9 @@
      ],
      "excluir_tipos": [
       "nota_de_prensa"
+     ],
+     "primero": [
+      "andalucia"
      ]
     },
     "intereses": [
@@ -3712,13 +3715,17 @@
       "url": "/apetam/socios/alta/",
       "nota": "Completa o corrige la ficha de tu empresa"
      }
-    ]
+    ],
+    "foto_portada": "https://app.moticias.com/sitio/socios/apetam-portada.jpg",
+    "foto_portada_nota": "Ilustración propia (Málaga y un autocar con los colores de APETAM), © 2026 Avionline S.L. y moticias.com. Sale de fondo cuando la pieza que abre no tiene foto."
    }
   ],
   "campos_opcionales": {
    "color": "Color de acento de la edición (#rrggbb). Sin él, el naranja de MOTICIAS.",
    "respuesta": "Texto propio de la respuesta directa (25–55 palabras; {nombre} se cambia por el nombre de la edición). Sin él, el texto genérico del autobús.",
-   "enlaces": "Lista de {texto, url (https o /ruta/), nota} que salen bajo la ficha del evento, p. ej. a /apetam/socios/."
+   "enlaces": "Lista de {texto, url (https o /ruta/), nota} que salen bajo la ficha del evento, p. ej. a /apetam/socios/.",
+   "foto_portada": "Imagen https de fondo de la portada cuando la pieza que abre no tiene foto (p. ej. una ilustración propia del socio).",
+   "filtro.primero": "Lista de territorios: la edición abre con la pieza más reciente de esos territorios de los últimos 10 días, aunque no tenga foto. Sin ninguna, abre como siempre."
   }
  }
 }
