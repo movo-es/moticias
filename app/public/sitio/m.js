@@ -24,6 +24,9 @@
       Mar ▾ · Aire ▾ · Logística ▾ · Temas ▾ · Regiones ▾ · Análisis. Datos y recuentos de tipos.json → menu. En el móvil la
       barra sigue en su sitio (no se pega arriba ni tapa los titulares) y los submenús se abren como hoja inferior.
    9. Preferencias al apuntarse al boletín (20-11-2026): temas y regiones bajo el correo, como etiquetas del suscriptor en Ghost.
+   10. Ediciones especiales co-branded (cambio ediciones-co-branded, 5-12-2026): la entrada temporal del menú («Noticias
+       Feriabus» hasta el último día de la feria) y, en la página de la edición, las etiquetas del formulario y la prueba del
+       consentimiento. Las cajas de un mismo «reparto» (Movenbus y Feriabus) se reparten los huecos a partes iguales.
    Sin dependencias; si algo falla, el sitio sigue igual. */
 (function () {
   "use strict";
@@ -36,6 +39,9 @@
   css.textContent =
     ".mtx-hueco{margin:14px auto}.mtx-hueco.mtx-cab{max-width:1180px;padding:0 16px}.mtx-hueco .ad{margin:0}" +
     ".ad .ad-img{display:block;width:100%;height:auto;border-radius:6px;margin:0 0 8px}" +
+    ".ad-logo{display:block;margin:0 0 10px;font:800 15px/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase}.ad-logo img{display:block;height:30px;width:auto;max-width:70%}" +
+    ".ad.mtx-neg{border-radius:10px;padding:16px 18px;border:0;font-family:system-ui,sans-serif}.ad.mtx-neg a{text-decoration:none}.ad.mtx-neg b{display:block;font:600 19px/1.2 Newsreader,Georgia,serif;margin:0 0 6px}.ad.mtx-neg .ad-p{display:block;font-size:14px;line-height:1.45;opacity:.9}.ad.mtx-neg .ad-label{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin:0 0 8px}.ad.mtx-neg a,.ad.mtx-neg b,.ad.mtx-neg .ad-p{color:inherit!important}.ad.mtx-neg .ad-label{color:inherit;opacity:.7}" +
+    ".ad.mtx-neg .ad-cta{display:inline-block;margin-top:10px;background:#fff;color:#0d1b2a!important;border-radius:999px;padding:7px 14px;font:700 13px system-ui,sans-serif}" +
     ".mtx-ed{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;margin-left:6px;border-radius:50%;" +
     "font:13px/1 system-ui,sans-serif;color:#111;background:#f1efe8;border:1px solid #d9d6cc;text-decoration:none;vertical-align:middle;opacity:.45;transition:opacity .15s}" +
     ".mtx-ed:hover,.mtx-ed:focus{opacity:1}@media(hover:none){.mtx-ed{opacity:.7}}" +
@@ -71,6 +77,12 @@
   })();
   function elegir(lista, usadas) {
     var c = (lista || []).filter(function (x) { return !usadas[x.id] && (!x.secciones.length || x.secciones.indexOf(seccion) >= 0); });
+    // Un «reparto» (Movenbus y Feriabus durante la campaña de Feriabus 2027, decisión de Rainer del 5-12-2026) manda sobre el
+    // resto mientras esté activo: sus cajas se reparten los huecos a partes iguales, sea cual sea su tipo o su nivel.
+    // En la página a la que lleva una caja no se pinta esa caja (en /feriabus2027/ no tiene sentido «Leer las noticias Feriabus»).
+    c = c.filter(function (x) { return location.pathname === "/" || String(x.url || "").split("?")[0].replace(/\/$/, "").slice(-location.pathname.replace(/\/$/, "").length) !== location.pathname.replace(/\/$/, ""); });
+    var rep = c.filter(function (x) { return x.reparto; });
+    if (rep.length) { var r0 = rep[Math.floor(Math.random() * rep.length)]; usadas[r0.id] = 1; return r0; }
     var pagadas = c.filter(function (x) { return x.tipo !== "grupo"; });
     if (pagadas.length) c = pagadas;
     // Una caja pensada para esta sección va delante de las genéricas del mismo rango (decisión de Rainer, 17-11-2026).
@@ -85,13 +97,18 @@
   function utm(u, x, hueco) {
     try { var url = new URL(u); if (!/^https?:$/.test(url.protocol)) return u; if (!url.searchParams.get("utm_source")) { url.searchParams.set("utm_source", "moticias"); url.searchParams.set("utm_medium", x.tipo); url.searchParams.set("utm_campaign", x.campana); url.searchParams.set("utm_content", hueco); } return url.toString(); } catch (e) { return u; }
   }
+  // Banners en negativo con el logo del anunciante (5-12-2026): logo blanco sobre fondo oscuro; si el logo no carga, su nombre.
+  function logo(x) {
+    return '<span class="ad-logo"><img src="' + E(x.logo) + '" alt="' + E(x.anunciante) + '" loading="lazy" onerror="this.parentNode.textContent=this.alt"></span>';
+  }
   function caja(x, hueco, ancha) {
     var rel = "sponsored noopener";  // sin excepción: también las cajas del grupo
-    return '<aside class="ad ' + (ancha ? "ad-wide" : "ad-side") + (x.tipo === "grupo" ? " house" : "") + '" aria-label="' + E(x.etiqueta) + '" data-mtx="' + E(x.id) + '" data-mtx-h="' + E(hueco) + '">' +
+    var neg = x.negativo && x.colores ? ' style="background:' + E(x.colores.fondo) + ";color:" + E(x.colores.texto) + '"' : "";
+    return '<aside class="ad ' + (ancha ? "ad-wide" : "ad-side") + (x.tipo === "grupo" ? " house" : "") + (neg ? " mtx-neg" : "") + '"' + neg + ' aria-label="' + E(x.etiqueta) + '" data-mtx="' + E(x.id) + '" data-mtx-h="' + E(hueco) + '">' +
       '<span class="ad-label">' + E(x.etiqueta) + "</span>" +
       '<a class="ad-body" href="' + E(utm(x.url, x, hueco)) + '" rel="' + rel + '" target="_blank">' +
       (x.imagen ? '<img class="ad-img" src="' + E(x.imagen) + '" alt="" loading="lazy">' : "") +
-      '<span class="ad-text">' + (x.anunciante ? '<span class="ad-brand">' + E(x.anunciante) + "</span>" : "") + "<b>" + E(x.titular) + "</b>" +
+      '<span class="ad-text">' + (x.logo ? logo(x) : x.anunciante ? '<span class="ad-brand">' + E(x.anunciante) + "</span>" : "") + "<b>" + E(x.titular) + "</b>" +
       (x.texto ? '<span class="ad-p">' + E(x.texto) + "</span>" : "") + '<span class="ad-cta">' + E(x.cta || "Más información") + " →</span></span></a></aside>";
   }
   function publicidad(datos) {
@@ -191,7 +208,7 @@
         "<picture>" + (x.imagen_movil ? '<source media="(max-width:760px)" srcset="' + E(x.imagen_movil) + '">' : "") + '<img src="' + E(x.imagen) + '" alt="' + E(x.alt) + '" loading="lazy"></picture>'
       : '<div class="mtx-ban-t" style="background:' + E(col.fondo || "#0b2545") + ";color:" + E(col.texto || "#fff") + '">' +
         '<a class="mtx-ban-a" href="' + E(url) + '" rel="sponsored noopener" target="_blank" aria-label="' + E(x.titular) + '"></a>' +
-        (x.anunciante ? '<span class="m">' + E(x.anunciante) + "</span>" : "") + "<b>" + E(x.titular) + "</b>" + (x.texto ? '<span class="p">' + E(x.texto) + "</span>" : "") +
+        (x.logo ? logo(x) : x.anunciante ? '<span class="m">' + E(x.anunciante) + "</span>" : "") + "<b>" + E(x.titular) + "</b>" + (x.texto ? '<span class="p">' + E(x.texto) + "</span>" : "") +
         (x.cta_tipo === "web" ? '<a class="cta" data-cta href="' + E(url) + '" rel="sponsored noopener" target="_blank" style="background:' + E(col.boton) + ";color:" + E(col.boton_texto) + '">' + E(x.cta_texto || "Ir a la web") + "</a>" : "") +
         (x.cta_tipo === "info" ? '<button type="button" class="cta" data-form style="background:' + E(col.boton) + ";color:" + E(col.boton_texto) + '">' + E(x.cta_texto || "Pide más información") + "</button>" : "") + "</div>";
     var ban = '<aside class="mtx-ban' + (r === 1 ? " bajo" : "") + (x.tipo === "grupo" ? " house" : "") + '" data-mtx="' + E(x.id) + '" data-mtx-h="portada-premium" aria-label="' + E(x.etiqueta) +
@@ -619,7 +636,7 @@
       return lista.map(function (x) { return '<label><input type="checkbox" value="' + E(x[0]) + '"> ' + E(x[1]) + "</label>"; }).join("");
     }
     function montar(f) {
-      if (f.querySelector(".mtx-pref")) return;
+      if (f.querySelector(".mtx-pref") || f.classList.contains("mtx-ed-form")) return;  // la de una edición especial lleva sus casillas
       var caja = d.createElement("fieldset"); caja.className = "mtx-pref";
       caja.innerHTML = "<legend>¿Qué quieres recibir? <small>Opcional: si no marcas nada, lo recibes todo.</small></legend>" +
         '<div class="mtx-pref-g"><b>Temas</b>' + casillas(TEMAS) + "</div>" +
@@ -659,5 +676,46 @@
         a.parentNode.replaceChild(b, a);
       });
     } catch (e) {}
+  })();
+  // ---------- 10. Ediciones especiales co-branded (cambio ediciones-co-branded, decisión de Rainer del 5-12-2026) ----------
+  // a) Menú: cada edición activa con menú vigente («hasta» incluido, contado en hora de Madrid) añade su entrada, destacada y
+  //    en negativo, detrás de «La voz del editor». Pasada la fecha la entrada desaparece sola; la página sigue viva.
+  // b) Página de la edición (/<slug>/, la genera src/ediciones_especiales.py): las casillas de intereses y de cesión viajan a
+  //    Ghost como etiquetas del suscriptor (origen:, interes:, cesion:), y se guarda en la base privada la prueba de lo que
+  //    marcó y del texto que vio (POST /api/gestor?a=edicion_alta). Si ese envío falla, la suscripción a MOTICIAS sigue.
+  (function () {
+    var hoy = (function () { try { return new Intl.DateTimeFormat("en-CA", {timeZone: "Europe/Madrid"}).format(new Date()); } catch (e) { return new Date().toISOString().slice(0, 10); } })();
+    tiposJSON().then(function (j) {
+      var nav = d.querySelector("header.masthead nav.nav");
+      if (!nav || !j || !j.ediciones) return;
+      css.textContent += "nav.nav a.mtx-edm{background:#0d1b2a;color:#fff!important;border-radius:999px;padding-left:12px;padding-right:12px}" +
+        "nav.nav a.mtx-edm::before{content:'';width:7px;height:7px;border-radius:50%;background:#f26b1d;display:inline-block;margin-right:6px;vertical-align:1px}";
+      j.ediciones.filter(function (x) { return x.hasta && hoy <= x.hasta; }).forEach(function (x) {
+        if (nav.querySelector('[data-edicion="' + x.slug + '"]')) return;
+        var a = d.createElement("a"); a.href = x.url; a.className = "mtx-edm"; a.textContent = x.etiqueta; a.setAttribute("data-edicion", x.slug);
+        if (location.pathname.indexOf("/" + x.slug) === 0) a.setAttribute("aria-current", "page");
+        var tras = nav.querySelector(".mtx-voz") || nav.querySelector(".nav-portada");
+        nav.insertBefore(a, tras ? tras.nextSibling : nav.firstChild);
+      });
+    }).catch(function () {});
+    [].forEach.call(d.querySelectorAll("form.mtx-ed-form"), function (f) {
+      function etiquetas() {
+        [].forEach.call(f.querySelectorAll("input.mtx-lab"), function (i) { i.parentNode.removeChild(i); });
+        [].forEach.call(f.querySelectorAll("input.ed-int:checked, input.ed-ces:checked"), function (c) {
+          var i = d.createElement("input"); i.type = "hidden"; i.className = "mtx-lab"; i.setAttribute("data-members-label", ""); i.value = c.value; f.appendChild(i);
+        });
+      }
+      f.addEventListener("change", etiquetas);
+      f.addEventListener("submit", function () {
+        etiquetas();
+        var v = function (sel) { var e = f.querySelector(sel); return e ? e.value : ""; };
+        var slug = f.getAttribute("data-edicion"), pref = "interes:" + slug + "-";
+        var datos = {edicion: slug, email: v("[data-members-email]"), nombre: v("[data-members-name]"), empresa: v(".ed-empresa"),
+          intereses: [].map.call(f.querySelectorAll("input.ed-int:checked"), function (c) { return c.value.indexOf(pref) === 0 ? c.value.slice(pref.length) : c.value; }),
+          cesion: !!f.querySelector("input.ed-ces:checked"), version: f.getAttribute("data-version") || "", pagina: location.pathname,
+          procedencia: (function () { try { return new URL(document.referrer).hostname || "directo"; } catch (e) { return "directo"; } })()};
+        try { fetch(API + "/api/gestor?a=edicion_alta", {method: "POST", headers: {"Content-Type": "text/plain"}, body: JSON.stringify(datos), keepalive: true}).catch(function () {}); } catch (e) {}
+      }, true);  // en captura: las etiquetas están puestas antes de que Ghost lea el formulario
+    });
   })();
 })();

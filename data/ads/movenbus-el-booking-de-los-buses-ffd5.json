@@ -4,8 +4,8 @@
  "crm_cuenta_id": null,
  "cta": "Prueba Movenbus hoy mismo",
  "cta_tipo": "web",
- "end": "2026-12-31",
- "fondo": "azul",
+ "end": "2027-02-26",
+ "fondo": "negativo",
  "formato": "4x1",
  "headline": "Alquila tu autocar en minutos con MOVENBUS - Rent a bus in Spain in minutes",
  "historial": [
@@ -19,6 +19,12 @@
    "estado": "activo",
    "nota": "cabecera → portada-premium (banner premium, 4x1, caja de texto)",
    "por": "sistema"
+  },
+  {
+   "en": "2026-12-05T12:40+01:00",
+   "estado": "activo",
+   "nota": "Campaña Feriabus 2027 (decisión de Rainer, 5-12-2026): en negativo con su logo, reparto al 50 % con Feriabus en todos los huecos y hasta el 26-02-2027",
+   "por": "sistema"
   }
  ],
  "id": "movenbus-el-booking-de-los-buses-ffd5",
@@ -29,15 +35,21 @@
  "sections": [],
  "slots": [
   "portada-premium",
-  "articulo-lateral"
+  "articulo-lateral",
+  "portada-medio",
+  "articulo-cierre",
+  "pie"
  ],
  "start": "2026-11-15",
  "status": "activo",
  "text": "Excursiones, circuitos, MICE, eventos...: organizar la movilidad de grupos nunca fue más fácil. Movenbus te permite alquilar los autocares que necesites con los principales operadores de autocar en toda España, en muchos casos en tiempo real.",
  "tipo_contenido": "patrocinado",
  "type": "grupo",
- "updated_at": "2026-11-16T01:30+01:00",
+ "updated_at": "2026-12-05T12:40+01:00",
  "url": "https://movenbus.com",
  "utm": true,
- "weight": 10
+ "weight": 10,
+ "logo": "https://movenbus.com/assets/images/logo-simple-light.svg",
+ "reparto": "feriabus2027",
+ "cta_texto": "Alquila tu autocar"
 }

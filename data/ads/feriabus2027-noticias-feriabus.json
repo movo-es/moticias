@@ -1,0 +1,46 @@
+{
+ "advertiser": "Feriabus",
+ "created_at": "2026-12-05T12:40+01:00",
+ "crm_cuenta_id": null,
+ "cta": "Leer las noticias",
+ "cta_tipo": "web",
+ "start": "2026-12-05",
+ "end": "2027-02-26",
+ "fondo": "negativo",
+ "formato": "4x1",
+ "headline": "Noticias Feriabus: el autobús y el autocar, cada día",
+ "text": "Flotas, tecnología, taller, servicios y regulación para quien opera autobuses, camino de Feriabus 2027 (Málaga, 25 y 26 de febrero). Una edición especial de MOTICIAS, gratis.",
+ "historial": [
+  {
+   "en": "2026-12-05T12:40+01:00",
+   "estado": "activo",
+   "nota": "Campaña gratuita para Feriabus (socio de Rainer), decisión de Rainer del 5-12-2026; reparto al 50 % con Movenbus",
+   "por": "sistema"
+  }
+ ],
+ "id": "feriabus2027-noticias-feriabus",
+ "label": "Contenido patrocinado",
+ "logo": "https://feriabus.com/wp-content/uploads/2025/11/logo2027_blanco.svg",
+ "modo": "texto",
+ "name": "Feriabus 2027",
+ "nivel": "premium",
+ "reparto": "feriabus2027",
+ "sections": [],
+ "slots": [
+  "portada-premium",
+  "articulo-lateral",
+  "portada-medio",
+  "articulo-cierre",
+  "pie"
+ ],
+ "status": "activo",
+ "tipo_contenido": "patrocinado",
+ "type": "grupo",
+ "updated_at": "2026-12-05T12:40+01:00",
+ "url": "https://www.moticias.com/feriabus2027/",
+ "utm": true,
+ "utm_campaign": "feriabus2027",
+ "weight": 10,
+ "importe": 0,
+ "cta_texto": "Leer las noticias"
+}
