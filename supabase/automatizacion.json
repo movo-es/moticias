@@ -10,5 +10,6 @@
     "001_plataforma_v1",
     "002_plataforma_2027"
   ],
-  "tope_por_pasada": 5
+  "tope_por_pasada": 5,
+  "nota": "Primera pasada real con la llave puesta: 05-12-2026 (comprobada con la llave)."
 }
