@@ -235,6 +235,29 @@ ESTILO = """<style>
 .m-socios .ms-num{display:grid;grid-template-columns:1fr 90px;gap:8px;align-items:center}
 .m-socios .ms-trampa{position:absolute;left:-9999px}
 .m-socios .ms-pie{margin-top:24px;border-top:1px solid var(--ms-linea);padding-top:12px}
+.m-socios .ms-marcas img.ms-logo-neg{background:none;padding:0;height:46px}
+.m-socios .ms-hero{position:relative;overflow:hidden;border-radius:18px;background:var(--ms-fondo);color:#fff;min-height:400px;padding:30px 30px 28px;display:flex;flex-direction:column;justify-content:flex-end;gap:12px}
+.m-socios .ms-hero>img.ms-fondo{position:absolute;inset:0;z-index:0;width:100%%;height:100%%;object-fit:cover;object-position:70%% 60%%}
+.m-socios .ms-hero::before{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(11,27,43,.92) 0%%,rgba(11,27,43,.8) 42%%,rgba(11,27,43,.1) 78%%)}
+.m-socios .ms-hero>*:not(img){position:relative;z-index:2}
+.m-socios .ms-hero .ms-marcas{margin-bottom:auto}
+.m-socios .ms-sello-mini{display:inline-block;font:700 .72rem/1 system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--ms-acento);color:#fff;border-radius:6px;padding:6px 10px;align-self:flex-start}
+.m-socios .ms-hero h2{margin:0;font-size:2.3rem;line-height:1.08;color:#fff;max-width:640px}
+.m-socios .ms-hero p.ms-lema{flex:none;max-width:560px;font-size:1.05rem}
+.m-socios .ms-hero .ms-boton{background:#ffa12d;color:#0b1b2b;font-weight:800;align-self:flex-start;font-family:system-ui,sans-serif}
+.m-socios .ms-pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:26px 0 8px;padding:0;list-style:none;counter-reset:paso}
+.m-socios .ms-pasos li{background:#fff;border:1px solid var(--ms-linea);border-radius:14px;padding:18px 18px 16px;position:relative;font-family:system-ui,sans-serif}
+.m-socios .ms-pasos li::before{counter-increment:paso;content:counter(paso);position:absolute;top:14px;right:16px;font:800 2.2rem/1 system-ui,sans-serif;color:var(--ms-linea)}
+.m-socios .ms-pasos svg{width:44px;height:44px;display:block;margin-bottom:10px}
+.m-socios .ms-pasos b{display:block;font-size:1.02rem;margin-bottom:4px;color:var(--ms-tinta)}
+.m-socios .ms-pasos span{font-size:.9rem;color:var(--ms-suave);line-height:1.45}
+.m-socios .ms-banda{display:grid;grid-template-columns:1.2fr 1fr;gap:22px;align-items:center;background:var(--ms-fondo);color:#fff;border-radius:16px;padding:22px 24px;margin:22px 0;font-family:system-ui,sans-serif}
+.m-socios .ms-banda h3{margin:0 0 10px;color:#fff;font-size:1.15rem}
+.m-socios .ms-banda .ms-chips li{border-color:rgba(255,255,255,.28);color:#e6eef5}
+.m-socios .ms-banda .ms-nota{color:#b9c7d4;margin:10px 0 0}
+.m-socios .ms-vacio{margin:16px 0;border:2px dashed var(--ms-linea);border-radius:14px;padding:22px;text-align:center;color:var(--ms-suave);font-family:system-ui,sans-serif}
+.m-socios .ms-vacio b{display:block;color:var(--ms-tinta);font-size:1.05rem;margin-bottom:6px}
+@media (max-width:760px){.m-socios .ms-pasos{grid-template-columns:1fr}.m-socios .ms-banda{grid-template-columns:1fr}.m-socios .ms-hero{min-height:300px;padding:22px 18px}.m-socios .ms-hero h2{font-size:1.7rem}.m-socios .ms-hero::before{background:linear-gradient(180deg,rgba(11,27,43,.55) 0%%,rgba(11,27,43,.93) 60%%)}}
 @media (max-width:600px){.m-socios .ms-cabecera{padding:16px}}
 </style>"""
 
@@ -250,11 +273,39 @@ def cabecera(c, titulo=None):
         logo(s), E(titulo or m["nombre_edicion"]), E(m["lema"]))
 
 
+def heroe(c, titulo, lema=None, boton=None):
+    """Portada visual: la ilustración del socio de fondo (`marca.portada`), las dos marcas, el título y una llamada."""
+    s, m = c["socio"], c["marca"]
+    if not str(m.get("portada") or "").startswith("https://"):
+        return cabecera(c, titulo)
+    return ('<header class="ms-hero"><img class="ms-fondo" src="%s" alt="" fetchpriority="high" onerror="this.remove()">'
+            '<div class="ms-marcas"><span class="ms-mtx" translate="no">MO<span>TICIAS</span></span><span class="ms-x" aria-hidden="true">×</span>%s</div>'
+            '<span class="ms-sello-mini">%s</span><h2>%s</h2><p class="ms-lema">%s</p>%s</header>') % (
+        E(m["portada"]), logo(s), E(m["nombre_edicion"]), E(titulo), E(lema or m["lema"]),
+        ('<a class="ms-boton" href="%s">%s →</a>' % (E(boton[0]), E(boton[1]))) if boton else "")
+
+
+ICONOS = {
+    "ficha": '<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="6" width="32" height="36" rx="5" fill="%(a)s"/><rect x="14" y="14" width="20" height="3" rx="1.5" fill="#fff"/><rect x="14" y="21" width="14" height="3" rx="1.5" fill="#fff" opacity=".8"/><rect x="14" y="28" width="17" height="3" rx="1.5" fill="#fff" opacity=".8"/><circle cx="36" cy="36" r="9" fill="#ffa12d"/><path d="M32 36h8M36 32v8" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>',
+    "sello": '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="22" r="15" fill="#0b1b2b"/><circle cx="24" cy="22" r="15" fill="none" stroke="#f26b1d" stroke-width="3"/><path d="M17 22.5l5 5 9-10" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 34l-3 10 6-3 4 5 1-9M32 34l3 10-6-3-4 5-1-9" fill="#f26b1d"/></svg>',
+    "mapa": '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 12l11-4 14 5 11-4v27l-11 4-14-5-11 4z" fill="%(a)s" opacity=".18"/><path d="M6 12l11-4 14 5 11-4v27l-11 4-14-5-11 4z" fill="none" stroke="%(a)s" stroke-width="2.4" stroke-linejoin="round"/><path d="M24 30s-7-7-7-12a7 7 0 0114 0c0 5-7 12-7 12z" fill="#ffa12d"/><circle cx="24" cy="18" r="2.6" fill="#fff"/></svg>',
+}
+
+
+def pasos(c):
+    """Cómo funciona el directorio, en tres pasos con icono (sin cifras que no sean del propio directorio)."""
+    a = c["marca"]["acento"]
+    p = [("ficha", "Crea o corrige tu ficha", "Flota, servicios y zona de trabajo. Gratis para los socios de %s; la puedes corregir o retirar cuando quieras." % c["socio"]["nombre_corto"]),
+         ("sello", "Movenbus la comprueba", "Si lo pides, Movenbus revisa lo que declaras y la ficha lleva su sello «Operador verificado por Movenbus», con fecha."),
+         ("mapa", "Te encuentran", "Tu empresa sale en este directorio de MOTICIAS, junto a las noticias del sector en Málaga y Andalucía.")]
+    return '<ol class="ms-pasos">%s</ol>' % "".join('<li>%s<b>%s</b><span>%s</span></li>' % (ICONOS[i] % {"a": E(a)}, E(t), E(x)) for i, t, x in p)
+
+
 def logo(s):
     """Logotipo en negativo si el socio lo ha mandado (`logo_negativo_url`); si no, su nombre como marca de texto, nunca un
     logo en color sobre el fondo oscuro ni una imagen rota."""
     if s.get("logo_negativo_url"):
-        return '<img src="%s" alt="%s" loading="lazy">' % (E(s["logo_negativo_url"]), E(s["nombre_corto"]))
+        return '<img class="ms-logo-neg" src="%s" alt="%s" loading="lazy" onerror="this.remove()">' % (E(s["logo_negativo_url"]), E(s["nombre_corto"]))
     return '<span class="ms-socio">%s</span>' % E(s["nombre_corto"])
 
 
@@ -301,10 +352,16 @@ def directorio(fichas, c):
     item = {"@context": "https://schema.org", "@type": "ItemList", "name": d["titulo"], "url": d["url"],
             "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": url_ficha(o, c), "name": o["nombre"]}
                                 for i, o in enumerate(lista) if o.get("estado") == "publicado"]}
-    h = ['<!--kg-card-begin: html-->', '<div class="m-socios">', estilo(c), cabecera(c, d["titulo"]),
+    vacio = ('<div class="ms-vacio"><b>Las primeras fichas, muy pronto</b>La redacción las prepara con datos públicos y cada empresa puede completarlas. '
+             '<a href="%salta/">Adelántate y crea la tuya</a>.</div>' % E(d["url"])) if not lista else ""
+    banda = ('<section class="ms-banda"><div><h3>Qué servicios puede mostrar cada empresa</h3>%s</div>'
+             '<div>%s<p class="ms-nota">Así se ve el sello en las fichas que Movenbus ha comprobado.</p></div></section>'
+             % (chips([x["id"] for x in d["servicios"]], d["servicios"]), sello_svg("verificado", 220)))
+    h = ['<!--kg-card-begin: html-->', '<div class="m-socios">', estilo(c),
+         heroe(c, d["titulo"], boton=(d["url"] + "alta/", "¿Eres socio? Crea la ficha de tu empresa")),
          '<p class="respuesta-directa">%s</p>' % E(respuesta_directorio([o for o in lista if o.get("estado") == "publicado"], c)),
-         '<p><a class="ms-boton" href="%salta/">¿Eres socio? Crea la ficha de tu empresa</a></p>' % E(d["url"]),
-         '<ul class="ms-rejilla">%s</ul>' % "".join(tarjeta(o, c) for o in lista),
+         pasos(c), vacio,
+         '<ul class="ms-rejilla">%s</ul>' % "".join(tarjeta(o, c) for o in lista) if lista else "", banda,
          '<p class="ms-nota">Los sellos de Movenbus dicen qué ha comprobado Movenbus y hasta cuándo; cada uno enlaza a su verificación. '
          'MOTICIAS no recomienda empresas: el directorio es un servicio a los socios de %s, y sus noticias no dependen de él.</p>' % E(c["socio"]["nombre_corto"]),
          pie(c), ld(item), '</div>', '<!--kg-card-end: html-->']
@@ -362,7 +419,7 @@ def alta(c):
     cert = "".join('<label class="ms-casilla"><input type="checkbox" name="certificados" value="%s"> %s</label>' % (E(x), E(x)) for x in d["certificados"])
     perm = f["permisos"]
     casilla = lambda k, oblig=False: '<label class="ms-casilla"><input type="checkbox" name="permiso_%s"%s> %s</label>' % (k, " required" if oblig else "", E(perm[k]))  # noqa: E731
-    h = ['<!--kg-card-begin: html-->', '<div class="m-socios">', estilo(c), cabecera(c, "Crea la ficha de tu empresa"),
+    h = ['<!--kg-card-begin: html-->', '<div class="m-socios">', estilo(c), heroe(c, "Crea la ficha de tu empresa", "Gratis para los socios de %s. La revisas antes de que salga y la corriges o retiras cuando quieras." % c["socio"]["nombre_corto"]), pasos(c),
          '<p class="respuesta-directa">Si tu empresa es socia de %s, rellena esto en cinco minutos. Te enviaremos la ficha para que la revises; '
          'puedes corregirla o retirarla cuando quieras. Es gratis.</p>' % E(c["socio"]["nombre_corto"]),
          '<form class="ms-alta" method="post" action="%s?a=alta&amp;socio=%s" data-t0="">' % (E(API), E(c["id"])),
