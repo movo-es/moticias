@@ -14,15 +14,26 @@ Perfiles (decisiones de Rainer, 9-11-2026; los suscriptores y la redacción de G
 Nadie salvo el superadministrador ve ni cambia el equipo. Nunca se borra a nadie: se suspende.
 Los datos de las personas viven en la base privada del gestor (Supabase «moticias», tabla `equipo`) y, si no está
 configurada, en el repositorio privado `movo-es/moticias-equipo`.
+
+Categoría común (cambio `categorias-de-papeles`, 5-12-2026; norma del centro de coordinación, `movo-es/centro`,
+`docs/normas/papeles.md` y `datos/papeles.json`): cada perfil pertenece a una de las nueve categorías comunes del
+ecosistema. El nombre en pantalla no cambia y la categoría no da ni quita ningún permiso: solo se enseña en la pestaña
+«Equipo», que ve el superadministrador.
 """
 import datetime, hashlib, hmac, re, secrets
 
+# Las nueve categorías comunes del ecosistema (norma del centro, versión 1.0.0). Aquí solo se usan la 1 y la 3.
+CATEGORIAS = {
+    0: "Megaadmin del ecosistema", 1: "Superadmin de la solución", 2: "Administración", 3: "Equipo", 4: "Revisión",
+    5: "Responsable del cliente", 6: "Usuario", 7: "Acceso por enlace", 8: "Solo lectura",
+}
+
 PERFILES = {
-    "superadmin": {"nombre": "Superadministrador (editor jefe)",
+    "superadmin": {"nombre": "Superadministrador (editor jefe)", "categoria": 1,
                    "permisos": ["piezas", "redaccion", "productos", "publicidad", "equipo", "suscriptores", "crm", "contratos", "proponer", "barrido", "restaurar"]},
-    "editor": {"nombre": "Editor", "permisos": ["proponer", "crm", "suscriptores", "barrido", "restaurar"]},  # barrido: «Iniciar barrido de noticias ahora» (9-11-2026); restaurar: pestaña «Restaurar» (15-11-2026)
-    "comercial": {"nombre": "Comercial", "permisos": ["proponer", "crm", "contratos", "suscriptores"]},
-    "oficina": {"nombre": "Oficina", "permisos": ["proponer", "crm", "suscriptores", "notas_clientes"]},  # notas_clientes: aprueba y envía notas de prensa pagadas de clientes (decisión de Rainer, 9-11-2026)
+    "editor": {"nombre": "Editor", "categoria": 3, "permisos": ["proponer", "crm", "suscriptores", "barrido", "restaurar"]},  # barrido: «Iniciar barrido de noticias ahora» (9-11-2026); restaurar: pestaña «Restaurar» (15-11-2026)
+    "comercial": {"nombre": "Comercial", "categoria": 3, "permisos": ["proponer", "crm", "contratos", "suscriptores"]},
+    "oficina": {"nombre": "Oficina", "categoria": 3, "permisos": ["proponer", "crm", "suscriptores", "notas_clientes"]},  # notas_clientes: aprueba y envía notas de prensa pagadas de clientes (decisión de Rainer, 9-11-2026)
 }
 ITERACIONES = 210_000
 DIAS_INVITACION = 7
@@ -68,12 +79,18 @@ def buscar(datos, pid=None, email=None):
     return None
 
 
+def categoria(perfil):
+    """Categoría común del perfil: {"id", "nombre"}, o None si el perfil no existe."""
+    c = PERFILES.get(perfil, {}).get("categoria")
+    return None if c is None else {"id": c, "nombre": CATEGORIAS[c]}
+
+
 def publica(p):
     """Lo que el gestor enseña de una persona (nunca la huella ni el token)."""
     inv = p.get("invitacion") or {}
     return {"id": p["id"], "nombre": p.get("nombre"), "email": p.get("email"), "perfil": p.get("perfil"),
-            "perfil_nombre": PERFILES.get(p.get("perfil"), {}).get("nombre", p.get("perfil")), "estado": p.get("estado"),
-            "creado": p.get("creado"), "ultimo_acceso": p.get("ultimo_acceso"), "invitacion_expira": inv.get("expira")}
+            "perfil_nombre": PERFILES.get(p.get("perfil"), {}).get("nombre", p.get("perfil")), "categoria": categoria(p.get("perfil")),
+            "estado": p.get("estado"), "creado": p.get("creado"), "ultimo_acceso": p.get("ultimo_acceso"), "invitacion_expira": inv.get("expira")}
 
 
 def nueva_invitacion(p):
