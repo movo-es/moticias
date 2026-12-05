@@ -1,0 +1,14 @@
+{
+  "proyecto": "cjrntzaqmvhgscdgiehs",
+  "nombre": "MOTICIAS",
+  "nombre_fila": "completo",
+  "marcar_sin_ejecutar": [
+    "016_barridos_pedidos",
+    "017_sensores_titulares"
+  ],
+  "ignorar": [
+    "001_plataforma_v1",
+    "002_plataforma_2027"
+  ],
+  "tope_por_pasada": 5
+}
