@@ -1,0 +1,78 @@
+#!/usr/bin/env python3
+"""Pruebas sin red de las ediciones especiales co-branded (cambio ediciones-co-branded). python3 -I tests/test_ediciones.py"""
+import copy, os, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "src"))
+import ediciones_especiales as ED  # noqa: E402
+
+V = ED.vertical()
+FB = ED.edicion(V, "feriabus2027")
+fallos = []
+
+
+def ok(cond, txt):
+    if not cond:
+        fallos.append(txt)
+
+
+ok(ED.validar(V) == [], "la configuración vale: %s" % ED.validar(V))
+ok(FB is not None, "existe feriabus2027")
+
+# Fechas de la feria, comprobadas en feriabus.com el 5-12-2026
+ok(FB["evento"]["inicio"] == "2027-02-25" and FB["evento"]["fin"] == "2027-02-26", "fechas de Feriabus 2027")
+ok(ED.fechas_evento(FB["evento"]) == "25 y 26 de febrero de 2027", "fechas en letra")
+
+# Menú: hasta el último día de la feria incluido
+ok(ED.en_menu(FB, "2027-02-26") and not ED.en_menu(FB, "2027-02-27"), "el menú se va el día después de la feria")
+ok(not ED.en_menu(FB, "2026-12-04"), "el menú no sale antes de «desde»")
+ok([ED.fase(FB, d) for d in ("2027-02-24", "2027-02-25", "2027-02-27")] == ["antes", "durante", "despues"], "fases del evento")
+
+# Filtro: el modo cuenta si es el principal; las palabras, en el titular o las etiquetas, no en el resumen
+bus = {"id": "a", "t": "Licitación de un autobús", "sm": "autobus", "mo": ["autobus"], "tc": "noticia"}
+tren = {"id": "b", "t": "Huelga de Renfe", "sm": "ferrocarril", "mo": ["tren-viajeros", "autobus"], "tc": "noticia",
+        "r": "Los operadores de autobús refuerzan servicios", "x": "operadores de autobus"}
+palabra = {"id": "c", "t": "Confebus pide ayudas", "sm": "transversal", "mo": [], "tc": "noticia"}
+nota = {"id": "d", "t": "Autocares X presenta su flota", "sm": "autobus", "mo": ["autobus"], "tc": "nota_de_prensa"}
+ok(ED.cumple(FB, bus), "entra una pieza de autobús")
+ok(not ED.cumple(FB, tren), "no entra una de tren que nombra el autobús de pasada")
+ok(ED.cumple(FB, palabra), "entra por palabra en el titular")
+ok(not ED.cumple(FB, nota), "las notas de prensa no entran")
+apetam = copy.deepcopy(FB)
+apetam["filtro"]["territorios"] = ["andalucia"]
+ok(not ED.cumple(apetam, bus) and ED.cumple(apetam, dict(bus, tr=["andalucia"])), "el filtro de territorio se suma")
+
+# Página: respuesta directa de 40–60 palabras, marca compartida, independencia, sin cesión mientras esté apagada
+pag = ED.construir(FB, [dict(bus, d="2026-12-05", url="https://www.moticias.com/a/", mc="Noticia")], "2026-12-05")
+n = len(ED.respuesta(FB, 1, "2026-12-05").split())
+ok(40 <= n <= 62, "respuesta directa de 40–60 palabras (%d)" % n)
+ok("MO<span>TICIAS</span>" in pag["html"] and "FERIABUS" in pag["html"], "las dos marcas en la cabecera")
+ok("no elige ni revisa" in pag["html"], "se declara la independencia de la redacción")
+ok('data-members-form="signup"' in pag["html"] and "origen:feriabus2027" in pag["html"], "formulario de Ghost con la procedencia")
+ok(not FB["cesion"]["activa"] and 'class="ed-ces"' not in pag["html"], "sin casilla de cesión mientras esté apagada")
+ok('"@type": "Event"' in pag["html"] and '"@type": "FAQPage"' in pag["html"], "datos estructurados")
+ok(ED.huella(FB, [], "2027-02-24") != ED.huella(FB, [], "2027-02-25"), "la huella cambia con la fase")
+
+# Altas: lo que manda el formulario
+fila, err = ED.alta_valida(V, {"edicion": "feriabus2027", "email": " Ana@Ejemplo.es ", "intereses": ["visitar", "inventado"]})
+ok(err is None and fila["email"] == "ana@ejemplo.es" and fila["intereses"] == ["visitar"] and not fila["cesion"], "alta sin cesión")
+ok(ED.alta_valida(V, {"edicion": "feriabus2027", "email": "a@b.es", "cesion": True})[1] == "esta edición no cede datos", "no se cede con la cesión apagada")
+ok(ED.alta_valida(V, {"edicion": "feriabus2027", "email": "no-es-un-correo"})[1], "correo no válido")
+ok(ED.alta_valida(V, {"edicion": "otra", "email": "a@b.es"})[1], "edición desconocida")
+
+V2 = copy.deepcopy(V)
+ED.edicion(V2, "feriabus2027")["cesion"]["activa"] = True
+fila, err = ED.alta_valida(V2, {"edicion": "feriabus2027", "email": "a@b.es", "cesion": True, "version": "borrador-2026-12-05"})
+ok(err is None and fila["cesion"] and fila["destinatario"] and fila["texto_version"] == "borrador-2026-12-05", "alta con cesión y su prueba")
+ok(ED.alta_valida(V2, {"edicion": "feriabus2027", "email": "a@b.es", "cesion": True, "version": "vieja"})[1], "texto de otra versión: se rechaza")
+html2 = ED.construir(ED.edicion(V2, "feriabus2027"), [], "2026-12-05")["html"]
+ok('class="ed-ces"' in html2 and "Opcional" in html2, "con la cesión activa sale la casilla, aparte y opcional")
+
+csv = ED.csv_cesion([{"email": "a@b.es", "nombre": "Ana", "empresa": "Autocares A", "intereses": ["visitar"], "creado_at": "2026-12-05T10:00:00",
+                      "texto_version": "v1", "finalidad": "f"}], FB["intereses"])
+ok(csv.startswith("\ufeffNombre;Empresa;Correo") and "Visitar Feriabus 2027" in csv, "CSV para Excel con los intereses en letra")
+
+if fallos:
+    print("FALLAN %d:\n- " % len(fallos) + "\n- ".join(fallos))
+    sys.exit(1)
+print("ediciones especiales: todo en orden")
