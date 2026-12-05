@@ -3619,6 +3619,7 @@
    },
    {
     "slug": "apetam",
+    "color": "#38677d",
     "nombre": "Moticias Apetam",
     "titulo": "Noticias del transporte en Málaga y Andalucía",
     "subtitulo": "Autobuses, autocares, transporte público y a la demanda, concesiones y transporte escolar de Málaga y Andalucía, cada día. Para los socios de APETAM.",
@@ -3715,6 +3716,7 @@
    }
   ],
   "campos_opcionales": {
+   "color": "Color de acento de la edición (#rrggbb). Sin él, el naranja de MOTICIAS.",
    "respuesta": "Texto propio de la respuesta directa (25–55 palabras; {nombre} se cambia por el nombre de la edición). Sin él, el texto genérico del autobús.",
    "enlaces": "Lista de {texto, url (https o /ruta/), nota} que salen bajo la ficha del evento, p. ej. a /apetam/socios/."
   }

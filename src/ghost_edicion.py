@@ -32,6 +32,7 @@ import tipos as T  # noqa: E402  (la portada solo admite contenido editorial y n
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SLUG = "edicion-hoy"
+FORMATO_PORTADA = "2|"  # súbelo cuando cambie lo que pinta la portada: el cron la rehace (huella_nota)
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
 MES_CORTO = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
@@ -99,6 +100,95 @@ def publicadas_en_ghost(vertical):
         return None
 
 
+# ---------- La infografía del día (decisión de Rainer, 5-12-2026) ----------
+# Una al día, en lugar destacado de la portada y con el mismo estilo siempre: las cifras clave de la pieza que abre la
+# edición (solo las de su «key_data», cada una con su fuente: nada se calcula ni se inventa) y la semana de MOTICIAS por
+# medio de transporte. Pie fijo «© <año> Avionline S.L. y moticias.com». m.js la sube junto con el mapa bajo la apertura.
+NUMERO = __import__("re").compile(r"[+\-−]?\d[\d.,]*(?:\s?(?:%|M€|€|M\b|millones|mill\.|km|kWh|t\b))?")
+AÑO = __import__("re").compile(r"(19|20)\d\d")
+MEDIOS_INFO = [("tierra", "Tierra"), ("mar", "Mar"), ("aire", "Aire"), ("varios", "Varios medios")]
+CSS_INFO = (
+    "<style>.m-infografia{--n:#0d1b2a;--o:#f26b1d;background:var(--n);color:#fff;border-radius:16px;padding:24px 22px 16px;margin:24px 0;"
+    "font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;position:relative;overflow:hidden}"
+    ".m-infografia::after{content:'';position:absolute;right:-90px;top:-90px;width:280px;height:280px;border-radius:50%;"
+    "background:radial-gradient(circle,var(--o),transparent 70%);opacity:.25}.m-infografia>*{position:relative;z-index:1}"
+    ".m-infografia .mi-k{font-size:11px;line-height:1.4;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--o);margin:0 0 6px}"
+    ".m-infografia h2{font-family:Georgia,'Times New Roman',serif;font-size:clamp(21px,2.6vw,28px);line-height:1.2;margin:0 0 18px;color:#fff}"
+    ".m-infografia h2 a{color:#fff;text-decoration:none}.m-infografia h2 a:hover{text-decoration:underline}"
+    ".m-infografia .mi-g{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:18px}"
+    ".m-infografia .mi-t{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}"
+    ".m-infografia .mi-c{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:14px}"
+    ".m-infografia .mi-c b{display:block;font-size:clamp(26px,3.4vw,36px);line-height:1;font-weight:800;color:var(--o);letter-spacing:-.02em;margin:0 0 8px}"
+    ".m-infografia .mi-c strong{display:block;font-size:14px;line-height:1.3;color:#fff;margin:0 0 4px}"
+    ".m-infografia .mi-c span{display:block;font-size:12.5px;line-height:1.4;color:#cbd5e1}"
+    ".m-infografia .mi-c small{display:block;font-size:11px;line-height:1.4;color:#94a3b8;margin-top:6px}"
+    ".m-infografia h3{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#cbd5e1;margin:0 0 12px}"
+    ".m-infografia .mi-b{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;margin:0 0 10px;font-size:14px}"
+    ".m-infografia .mi-b em{font-style:normal;font-weight:800}.m-infografia .mi-b i{grid-column:1/-1;height:8px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden}"
+    ".m-infografia .mi-b s{display:block;height:100%;background:var(--o);border-radius:99px}"
+    ".m-infografia .mi-d{display:flex;align-items:flex-end;gap:5px;height:70px;margin-top:14px;border-bottom:1px solid rgba(255,255,255,.2)}"
+    ".m-infografia .mi-d div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font-size:10px;font-weight:700}"
+    ".m-infografia .mi-d s{display:block;width:100%;background:#fff;opacity:.85;border-radius:3px 3px 0 0;min-height:2px;margin-top:2px}"
+    ".m-infografia .mi-x{display:flex;gap:5px;font-size:10px;color:#94a3b8;margin-top:3px}.m-infografia .mi-x span{flex:1;text-align:center}"
+    ".m-infografia .mi-pie{font-size:11px;line-height:1.5;color:#94a3b8;margin:16px 0 0;padding-top:10px;border-top:1px solid rgba(255,255,255,.12)}"
+    "@media(max-width:700px){.m-infografia .mi-g{grid-template-columns:1fr}.m-infografia .mi-t{grid-template-columns:1fr 1fr}.m-infografia .mi-c span{display:none}"
+    ".m-infografia .mi-c b{font-size:24px}.m-infografia{padding:20px 16px 14px;border-radius:12px}}</style>")
+
+
+def es_cifra(v, x):
+    """Un año, una fecha (03-12-2026) o un tramo de años (2027-2031) no son la cifra de una tarjeta."""
+    t = x.group(0).strip().lstrip("+-−")
+    antes, despues = v[max(0, x.start() - 1):x.start()], v[x.end():x.end() + 2]
+    if AÑO.fullmatch(t) or (antes[-1:].isdigit()) or (antes == "-" and x.start() > 1 and v[x.start() - 2].isdigit()):
+        return False
+    return not (len(despues) == 2 and despues[0] in "-/" and despues[1].isdigit())
+
+
+def cifras_clave(a, n=4):
+    """Las cifras de la pieza que tienen un número, con su etiqueta, el texto completo y su fuente (tal cual están en la pieza)."""
+    out = []
+    for k in a.get("key_data") or []:
+        v = str(k.get("value") or "")
+        m = next((x for x in NUMERO.finditer(v) if es_cifra(v, x)), None)
+        if not m or not k.get("source") or not k.get("label"):
+            continue
+        out.append({"numero": m.group(0).strip().rstrip(",."), "etiqueta": k["label"], "texto": v, "fuente": k["source"]})
+        if len(out) == n:
+            break
+    return out
+
+
+def infografia_del_dia(dia, arts, lead, publicada, base):
+    """La infografía del día (HTML) o "" si la pieza que abre no tiene al menos dos cifras con fuente."""
+    elegida = lead if len(cifras_clave(lead)) >= 2 else next(
+        (a for a in sorted(arts.values(), key=lambda a: a.get("published_time") or "", reverse=True)
+         if a.get("date") == dia and publicada(a) and len(cifras_clave(a)) >= 3), None)
+    if not elegida:
+        return ""
+    cif = cifras_clave(elegida)
+    d0 = fecha(dia)
+    semana = [a for a in arts.values() if publicada(a) and 0 <= (d0 - fecha(a.get("date") or dia)).days < 7]
+    por_medio = [(nom, sum(1 for a in semana if (a.get("medio") or a.get("section")) == k)) for k, nom in MEDIOS_INFO]
+    por_medio = [x for x in por_medio if x[1]]
+    mx = max([n for _, n in por_medio] + [1])
+    dias = [(d0 - datetime.timedelta(days=i)) for i in range(6, -1, -1)]
+    por_dia = [(x, sum(1 for a in semana if a.get("date") == x.isoformat())) for x in dias]
+    mxd = max([n for _, n in por_dia] + [1])
+    tarjetas = "".join('<div class="mi-c"><b>%s</b><strong>%s</strong><span>%s</span><small>Fuente: %s</small></div>'
+                       % (e(c["numero"]), e(c["etiqueta"]), e(c["texto"]), e(c["fuente"])) for c in cif)
+    barras = "".join('<div class="mi-b"><span>%s</span><em>%d</em><i><s style="width:%d%%"></s></i></div>' % (e(nom), n, max(4, round(100 * n / mx)))
+                     for nom, n in por_medio)
+    columnas = "".join('<div title="%s: %d">%s<s style="height:%d%%"></s></div>' % (e(corta(x.isoformat())), n, n or "", max(3, round(80 * n / mxd))) for x, n in por_dia)
+    ejes = "".join("<span>%s</span>" % DIAS[x.weekday()][:2].capitalize() for x, _ in por_dia)
+    return ('<section class="m-infografia" data-pieza="%s">%s<p class="mi-k">La infografía del día · %s</p>'
+            '<h2><a href="%s/%s/">%s</a></h2><div class="mi-g"><div class="mi-t">%s</div>'
+            '<div><h3>La semana en MOTICIAS</h3>%s<div class="mi-d">%s</div><div class="mi-x">%s</div></div></div>'
+            '<p class="mi-pie">© %d Avionline S.L. y moticias.com · Cifras: las de la pieza, cada una con su fuente. '
+            'Semana: %d piezas publicadas por MOTICIAS del %s al %s, por medio de transporte.</p></section>'
+            % (e(elegida["id"]), CSS_INFO, e(corta(dia)), base, e(elegida["id"]), e(elegida.get("title")), tarjetas, barras, columnas, ejes,
+               d0.year, len(semana), e(corta(dias[0].isoformat())), e(corta(dia))))
+
+
 def construir(dia, vertical):
     base = ((vertical.get("ghost") or {}).get("url") or "https://%s" % vertical.get("domain", "www.moticias.com")).rstrip("/")
     en_ghost = publicadas_en_ghost(vertical)
@@ -126,6 +216,18 @@ def construir(dia, vertical):
     h.append('<div class="m-ticker"><span class="m-ticker-label">%s %s</span><ul>%s</ul></div>' % (
         e(ed.get("ticker_label") or "Boletines"), e(corta(dia)),
         "".join('<li><b>%s</b> <a href="%s" rel="noopener">%s</a></li>' % (e(t.get("ref")), e(t.get("url")), e(t.get("text"))) for t in ed.get("ticker") or [])))
+    # La infografía del día y el mapa, arriba: m.js los pone además bajo la apertura (decisión de Rainer, 5-12-2026).
+    info = infografia_del_dia(dia, arts, lead, publicada, base)
+    if info:
+        h.append(info)
+    # El mapa de la semana.
+    if con_lugar:
+        h.append('<section class="m-mapa"><div class="m-sh"><h2>El mapa de la semana<small>%d piezas con lugar en los últimos siete días</small></h2></div>'
+                 '<div class="m-map-grid"><div class="m-map" data-map="" aria-hidden="true"></div><ul class="m-map-list">%s</ul></div></section>' % (
+                     len(con_lugar), "".join(
+                         '<li data-lat="%s" data-lon="%s" data-sec="%s"><span class="m-place">%s</span><span class="m-kicker %s">%s</span><a href="%s/%s/">%s</a></li>' % (
+                             e(a["geo"].get("lat")), e(a["geo"].get("lon")), e(a.get("section")), e(a["geo"].get("place")), e(a.get("section")),
+                             e(SECCION.get(a.get("section"), a.get("section"))), base, e(a["id"]), e(a.get("title"))) for a in con_lugar)))
     # El documento del día.
     doc = ed.get("document") or {}
     if doc.get("title"):
@@ -136,14 +238,6 @@ def construir(dia, vertical):
                  '<ul class="m-doc-guide">%s</ul><div class="m-meta"><span class="m-badge">%s</span>%s</div></div></section>' % (
                      e(doc.get("kicker")), e(doc.get("url")), e(doc["title"]), "".join("<li>%s</li>" % e(l) for l in guia),
                      e(meta[0]), "".join("<span>%s</span>" % e(m) for m in meta[1:])))
-    # El mapa de la semana.
-    if con_lugar:
-        h.append('<section class="m-mapa"><div class="m-sh"><h2>El mapa de la semana<small>%d piezas con lugar en los últimos siete días</small></h2></div>'
-                 '<div class="m-map-grid"><div class="m-map" data-map="" aria-hidden="true"></div><ul class="m-map-list">%s</ul></div></section>' % (
-                     len(con_lugar), "".join(
-                         '<li data-lat="%s" data-lon="%s" data-sec="%s"><span class="m-place">%s</span><span class="m-kicker %s">%s</span><a href="%s/%s/">%s</a></li>' % (
-                             e(a["geo"].get("lat")), e(a["geo"].get("lon")), e(a.get("section")), e(a["geo"].get("place")), e(a.get("section")),
-                             e(SECCION.get(a.get("section"), a.get("section"))), base, e(a["id"]), e(a.get("title"))) for a in con_lugar)))
     # Boletines oficiales.
     if bols:
         dias_boe = sorted({b.get("fecha") for b in bols if b.get("fecha")})
@@ -184,7 +278,7 @@ def construir(dia, vertical):
               # la mostraba bajo el título. Hasta que el tema versionado quite ese párrafo (y la regla CSS de
               # ghost/inyeccion-cabecera.html lo oculte), así queda en blanco.
               "meta_description": "\u200b", "html": "\n".join(h)}
-    return pagina, {"piezas": len(publicadas), "boletines": len(bols), "plazos": len(plazos), "con_lugar": len(con_lugar), "resumen": resumen}
+    return pagina, {"piezas": len(publicadas), "boletines": len(bols), "plazos": len(plazos), "con_lugar": len(con_lugar), "infografia": bool(info), "resumen": resumen}
 
 
 def subir(pagina, base_url, token):
@@ -214,9 +308,10 @@ def subir_inyeccion(base_url, token):
 
 def huella_nota(ed):
     """Marca de la nota metodológica que lleva la portada: si la nota de la edición cambia (una corrección), el cron
-    `ghost_al_dia` lo ve y rehace la portada (22-11-2026)."""
+    `ghost_al_dia` lo ve y rehace la portada (22-11-2026). Lleva también la versión del formato de la portada: al cambiarla
+    (5-12-2026: infografía del día), el cron rehace sola la portada que ya estaba publicada."""
     import hashlib
-    return hashlib.sha1((ed.get("note_metodologica") or "").encode("utf-8")).hexdigest()[:10]
+    return hashlib.sha1((FORMATO_PORTADA + (ed.get("note_metodologica") or "")).encode("utf-8")).hexdigest()[:10]
 
 
 def main():

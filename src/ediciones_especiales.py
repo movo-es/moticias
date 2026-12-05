@@ -88,6 +88,8 @@ def validar(v):
                 err.append("%s: fechas del evento no válidas" % s)
             if not str(ev.get("fuente") or "").startswith("https://") or not _fecha(ev.get("comprobado")):
                 err.append("%s: el evento necesita fuente https y fecha de comprobación (nada sin comprobar)" % s)
+        if e.get("color") and not COLOR_OK.match(str(e["color"])):
+            err.append("%s: el color tiene que ser #rrggbb" % s)
         r = str(e.get("respuesta") or "").strip()
         if r and not 25 <= len(r.split()) <= 55:
             err.append("%s: la «respuesta» propia tiene que tener entre 25 y 55 palabras (con la frase del evento queda en 40–60)" % s)
@@ -238,57 +240,195 @@ def preguntas(e, hoy=None):
 
 
 # ---------- página ----------
+COLOR_OK = re.compile(r"^#[0-9a-fA-F]{6}$")
+ACENTO = "#f26b1d"   # naranja de MOTICIAS; cada edición puede traer el suyo («color»)
+
 CSS = (
-    ".mtx-edicion{--n:#0d1b2a;--o:#f26b1d;--g:#5d6b82;--l:#e5e7eb;font-family:inherit}"
-    ".mtx-edicion .ed-cab{background:var(--n);color:#fff;border-radius:14px;padding:28px 26px 26px;margin:0 0 26px;position:relative;overflow:hidden}"
-    ".mtx-edicion .ed-cab::after{content:'';position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(242,107,29,.35),rgba(242,107,29,0) 70%)}"
-    ".mtx-edicion .ed-marcas{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:0 0 18px}"
-    ".mtx-edicion .ed-mot{font:800 20px/1 system-ui,sans-serif;letter-spacing:.06em}.mtx-edicion .ed-mot span{color:var(--o)}"
-    ".mtx-edicion .ed-x{font:400 18px/1 system-ui,sans-serif;opacity:.6}"
-    ".mtx-edicion a.ed-socio{color:#fff;text-decoration:none}.mtx-edicion .ed-socio img{height:34px;width:auto;display:block}.mtx-edicion .ed-socio b{font:800 20px/1 system-ui,sans-serif;letter-spacing:.04em}"
+    ".mtx-edicion{--n:#0d1b2a;--o:#f26b1d;--g:#5d6b82;--l:#e5e7eb;--f:#f4f6f9;font-family:inherit;color:#111827}"
+    ".mtx-edicion *{box-sizing:border-box}.mtx-edicion a{color:inherit}"
+    ".mtx-edicion .ed-sans{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}"
+    # portada
+    ".mtx-edicion .ed-hero{position:relative;border-radius:18px;overflow:hidden;background:var(--n);color:#fff;min-height:520px;display:flex;flex-direction:column;justify-content:space-between;margin:0 0 22px}"
+    ".mtx-edicion .ed-hero>img.ed-fondo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;max-width:none;z-index:0}"
+    ".mtx-edicion .ed-hero::before{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(13,27,42,.94) 0%,rgba(13,27,42,.78) 42%,rgba(13,27,42,.25) 80%,rgba(13,27,42,.1) 100%),linear-gradient(180deg,rgba(13,27,42,.55) 0%,rgba(13,27,42,0) 30%,rgba(13,27,42,0) 60%,rgba(13,27,42,.85) 100%)}"
+    ".mtx-edicion .ed-hero::after{content:'';position:absolute;z-index:1;right:-90px;top:-90px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,var(--o),transparent 70%);opacity:.35}"
+    ".mtx-edicion .ed-hero>*:not(img){position:relative;z-index:2}"
+    ".mtx-edicion .ed-arriba{padding:26px 28px 0}"
+    ".mtx-edicion .ed-marcas{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:0 0 22px}"
+    ".mtx-edicion .ed-mot{font:800 22px/1 system-ui,sans-serif;letter-spacing:.06em}.mtx-edicion .ed-mot span{color:#f26b1d}"
+    ".mtx-edicion .ed-x{font:300 22px/1 system-ui,sans-serif;opacity:.7}"
+    ".mtx-edicion a.ed-socio{color:#fff;text-decoration:none}.mtx-edicion .ed-socio img{height:38px;width:auto;display:block;margin:0}.mtx-edicion .ed-socio b{font:800 22px/1 system-ui,sans-serif;letter-spacing:.04em}"
     ".mtx-edicion .ed-socio img+b{display:none}"
-    ".mtx-edicion h2.ed-t{color:#fff;font-size:34px;line-height:1.1;margin:0 0 10px}.mtx-edicion .ed-st{color:#cbd5e1;font-size:17px;line-height:1.45;margin:0;max-width:640px}"
-    ".mtx-edicion .ed-resp{font-size:18px;line-height:1.55;margin:0 0 22px}"
-    ".mtx-edicion .ed-evento{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:center;border:1px solid var(--l);border-radius:12px;padding:16px 18px;margin:0 0 30px}"
-    ".mtx-edicion .ed-dia{background:var(--o);color:#fff;border-radius:10px;padding:10px 14px;text-align:center;font:800 26px/1 system-ui,sans-serif}"
-    ".mtx-edicion .ed-dia small{display:block;font:700 11px/1.4 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}"
-    ".mtx-edicion .ed-evento p{margin:0;font-size:15px;line-height:1.45;color:var(--g)}.mtx-edicion .ed-evento p b{color:var(--n);font-size:17px}"
-    ".mtx-edicion .ed-enlaces{display:flex;flex-wrap:wrap;gap:10px;margin:-14px 0 30px}"
-    ".mtx-edicion .ed-enlaces a{display:block;border:1px solid var(--l);border-radius:10px;padding:10px 14px;color:var(--n)!important;text-decoration:none;font:700 15px system-ui,sans-serif}"
-    ".mtx-edicion .ed-enlaces a small{display:block;font-weight:400;font-size:13px;color:var(--g)}"
-    ".mtx-edicion .ed-btn{display:inline-block;background:var(--n);color:#fff!important;border-radius:999px;padding:10px 18px;font:700 14px system-ui,sans-serif;text-decoration:none;white-space:nowrap}"
-    ".mtx-edicion h3.ed-h{font:700 12px/1.4 system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--g);margin:0 0 14px;padding-bottom:8px;border-bottom:2px solid var(--n)}"
-    ".mtx-edicion ul.ed-lista{list-style:none;margin:0 0 34px;padding:0;display:grid;gap:20px}"
-    ".mtx-edicion ul.ed-lista li{display:grid;grid-template-columns:180px 1fr;gap:16px;align-items:start;padding-bottom:20px;border-bottom:1px solid var(--l)}"
-    ".mtx-edicion ul.ed-lista img,.mtx-edicion ul.ed-lista .ed-sf{width:180px;height:118px;object-fit:cover;border-radius:8px;background:#eef0f2}"
-    ".mtx-edicion .ed-sf{display:flex;align-items:center;justify-content:center;background:var(--n)!important;color:#fff;font:700 12px system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none}"
-    ".mtx-edicion .ed-k{font:600 11px/1.4 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#6b7280;margin:0 0 6px}.mtx-edicion .ed-k b{color:#7a1f2b}"
-    ".mtx-edicion ul.ed-lista h4{font-size:20px;line-height:1.25;margin:0 0 6px}.mtx-edicion ul.ed-lista h4 a{color:inherit;text-decoration:none}"
-    ".mtx-edicion ul.ed-lista p.ed-r{margin:0;color:#374151;font-size:15px;line-height:1.45}"
-    ".mtx-edicion .ed-sus{background:#f4f6f9;border-radius:14px;padding:24px;margin:0 0 34px}"
-    ".mtx-edicion .ed-sus h3{margin:0 0 6px;font-size:22px}.mtx-edicion .ed-sus>p{margin:0 0 14px;color:var(--g)}"
+    ".mtx-edicion .ed-sello{display:inline-block;background:var(--o);color:#fff;font:800 11px/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:7px 10px;border-radius:4px;margin:0 0 14px}"
+    ".mtx-edicion h2.ed-t{color:#fff;font-size:clamp(34px,6vw,58px);line-height:1.02;letter-spacing:-.01em;margin:0 0 12px;max-width:760px;text-shadow:0 2px 18px rgba(0,0,0,.35)}"
+    ".mtx-edicion .ed-st{color:#e2e8f0;font-size:18px;line-height:1.45;margin:0 0 18px;max-width:620px}"
+    ".mtx-edicion .ed-chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0}"
+    ".mtx-edicion .ed-chip{font:600 13px/1 system-ui,sans-serif;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 13px;color:#fff;text-decoration:none;background:rgba(13,27,42,.35);backdrop-filter:blur(4px)}"
+    ".mtx-edicion .ed-chip b{font-size:16px;color:var(--od);margin-right:4px}"
+    ".mtx-edicion a.ed-chip-cta{background:#fff;color:var(--n)!important;border-color:#fff;font-weight:800}"
+    ".mtx-edicion a.ed-abre{display:block;margin:26px 18px 18px;padding:18px 20px;border-radius:12px;background:rgba(255,255,255,.96);color:var(--n)!important;text-decoration:none;max-width:720px;border-left:6px solid var(--o)}"
+    ".mtx-edicion .ed-abre small{display:block;font:700 11px/1.4 system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--g);margin:0 0 6px}"
+    ".mtx-edicion .ed-abre strong{display:block;font-size:clamp(20px,2.6vw,26px);line-height:1.2;margin:0 0 6px}"
+    ".mtx-edicion .ed-abre span{display:block;font-size:15px;line-height:1.45;color:#374151}"
+    ".mtx-edicion .ed-resp{font-size:19px;line-height:1.55;margin:0 0 26px;padding:0 0 0 16px;border-left:4px solid var(--o)}"
+    # destacadas + ficha del evento
+    ".mtx-edicion .ed-top{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;margin:0 0 34px}"
+    ".mtx-edicion .ed-card{display:flex;flex-direction:column;text-decoration:none;color:inherit}"
+    ".mtx-edicion .ed-card .ed-img{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:16/10;background:var(--n);margin:0 0 12px}"
+    ".mtx-edicion .ed-card .ed-img img{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;display:block;margin:0;max-width:none;transition:transform .4s}"
+    ".mtx-edicion a.ed-card:hover .ed-img img{transform:scale(1.04)}"
+    ".mtx-edicion .ed-card .ed-img .ed-mk{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:800 18px system-ui,sans-serif;letter-spacing:.1em;color:#fff}"
+    ".mtx-edicion .ed-card .ed-img .ed-mk span{color:#f26b1d}"
+    ".mtx-edicion .ed-k{font:700 11px/1.4 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--g);margin:0 0 6px}.mtx-edicion .ed-k b{color:var(--o)}"
+    ".mtx-edicion .ed-card h4{font-size:19px;line-height:1.25;margin:0 0 6px}"
+    ".mtx-edicion .ed-top .ed-card h4{font-size:23px}"
+    ".mtx-edicion .ed-card p.ed-r{margin:0;color:#374151;font-size:15px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}"
+    ".mtx-edicion .ed-top .ed-card p.ed-r{-webkit-line-clamp:5}"
+    ".mtx-edicion .ed-lado{display:flex;flex-direction:column;gap:12px}"
+    ".mtx-edicion .ed-evento{background:var(--o);color:#fff;border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:10px}"
+    ".mtx-edicion .ed-evento .ed-dia{font:800 44px/1 system-ui,sans-serif;letter-spacing:-.02em}.mtx-edicion .ed-evento .ed-dia small{display:block;font:700 12px/1.6 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.9}"
+    ".mtx-edicion .ed-evento p{margin:0;font-size:15px;line-height:1.45}.mtx-edicion .ed-evento p b{font-size:19px;display:block}"
+    ".mtx-edicion .ed-btn{display:inline-block;background:var(--n);color:#fff!important;border-radius:999px;padding:11px 18px;font:700 14px system-ui,sans-serif;text-decoration:none;text-align:center}"
+    ".mtx-edicion .ed-enlaces a{display:block;border:1px solid var(--l);border-radius:12px;padding:12px 14px;color:var(--n)!important;text-decoration:none;font:700 15px system-ui,sans-serif;background:#fff}"
+    ".mtx-edicion .ed-enlaces{display:flex;flex-direction:column;gap:10px}.mtx-edicion .ed-enlaces a small{display:block;font-weight:400;font-size:13px;color:var(--g)}"
+    ".mtx-edicion .ed-enlaces a.ed-sus-cta{background:var(--n);color:#fff!important;border-color:var(--n)}.mtx-edicion .ed-enlaces a.ed-sus-cta small{color:#cbd5e1}"
+    # infografía
+    ".mtx-edicion .ed-info{background:var(--n);color:#fff;border-radius:18px;padding:26px 24px 18px;margin:0 0 36px;position:relative;overflow:hidden}"
+    ".mtx-edicion .ed-info::after{content:'';position:absolute;left:-80px;bottom:-120px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,var(--o),transparent 70%);opacity:.18}"
+    ".mtx-edicion .ed-info>*{position:relative;z-index:1}"
+    ".mtx-edicion .ed-info .ed-k{color:var(--od)}"
+    ".mtx-edicion .ed-info h3{color:#fff;font-size:26px;line-height:1.15;margin:0 0 18px}"
+    ".mtx-edicion .ed-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0 0 22px}"
+    ".mtx-edicion .ed-kpi{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:14px 16px}"
+    ".mtx-edicion .ed-kpi b{display:block;font:800 44px/1 system-ui,sans-serif;color:#fff;letter-spacing:-.02em}"
+    ".mtx-edicion .ed-kpi span{display:block;font:500 13px/1.35 system-ui,sans-serif;color:#cbd5e1;margin-top:6px}"
+    ".mtx-edicion .ed-kpi.ed-kpi-o b{color:var(--od)}"
+    ".mtx-edicion .ed-graf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin:0 0 16px}"
+    ".mtx-edicion .ed-graf h5{font:700 12px/1.4 system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#cbd5e1;margin:0 0 10px}"
+    ".mtx-edicion .ed-barra{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;margin:0 0 9px;font:500 14px/1.3 system-ui,sans-serif}"
+    ".mtx-edicion .ed-barra i{grid-column:1/-1;display:block;height:8px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden}"
+    ".mtx-edicion .ed-barra i s{display:block;height:100%;border-radius:99px;background:var(--od);text-decoration:none}"
+    ".mtx-edicion .ed-barra em{font-style:normal;font-weight:800;color:#fff}"
+    ".mtx-edicion .ed-semanas{display:flex;align-items:flex-end;gap:6px;height:110px;padding:0 0 4px;border-bottom:1px solid rgba(255,255,255,.2)}"
+    ".mtx-edicion .ed-semanas div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;font:700 11px system-ui,sans-serif;color:#fff}"
+    ".mtx-edicion .ed-semanas s{display:block;width:100%;background:var(--od);border-radius:4px 4px 0 0;min-height:2px;text-decoration:none;margin-top:3px}"
+    ".mtx-edicion .ed-semanas-x{display:flex;gap:6px;font:500 10px/1.6 system-ui,sans-serif;color:#94a3b8}.mtx-edicion .ed-semanas-x span{flex:1;text-align:center}"
+    ".mtx-edicion .ed-copy{font:400 11px/1.5 system-ui,sans-serif;color:#94a3b8;margin:14px 0 0;padding-top:10px;border-top:1px solid rgba(255,255,255,.12)}"
+    # rejilla
+    ".mtx-edicion h3.ed-h{font:800 13px/1.4 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--n);margin:0 0 16px;padding-bottom:8px;border-bottom:3px solid var(--n);display:flex;justify-content:space-between}"
+    ".mtx-edicion h3.ed-h span{color:var(--o)}"
+    ".mtx-edicion .ed-rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:26px 22px;margin:0 0 38px}"
+    # suscripción
+    ".mtx-edicion .ed-sus{background:linear-gradient(135deg,var(--n) 0%,#1b2d45 100%);color:#fff;border-radius:18px;padding:28px 24px;margin:0 0 34px;border-top:6px solid var(--o)}"
+    ".mtx-edicion .ed-sus h3{margin:0 0 6px;font-size:28px;color:#fff}.mtx-edicion .ed-sus>p{margin:0 0 16px;color:#cbd5e1}"
     ".mtx-edicion .ed-campos{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 12px}"
-    ".mtx-edicion .ed-campos input{width:100%;box-sizing:border-box;padding:11px 12px;border:1px solid #cfd6e0;border-radius:8px;font:15px system-ui,sans-serif;background:#fff}"
-    ".mtx-edicion fieldset{border:0;margin:0 0 12px;padding:0}.mtx-edicion legend{font:600 14px system-ui,sans-serif;margin:0 0 6px;padding:0}"
-    ".mtx-edicion .ed-ck{display:flex;gap:8px;align-items:flex-start;margin:4px 0;font:14px/1.45 system-ui,sans-serif;cursor:pointer}.mtx-edicion .ed-ck input{margin-top:3px;flex:none}"
-    ".mtx-edicion .ed-cesion{border-top:1px solid #dde3ea;padding-top:10px;margin-top:10px}"
-    ".mtx-edicion .ed-enviar{background:var(--o);color:#fff;border:0;border-radius:999px;padding:12px 22px;font:700 15px system-ui,sans-serif;cursor:pointer;margin-top:6px}"
-    ".mtx-edicion .ed-legal{font-size:12px;line-height:1.5;color:var(--g);margin:10px 0 0}"
+    ".mtx-edicion .ed-campos input{width:100%;padding:12px 13px;border:1px solid transparent;border-radius:10px;font:15px system-ui,sans-serif;background:#fff;color:#111827}"
+    ".mtx-edicion fieldset{border:0;margin:0 0 12px;padding:0}.mtx-edicion legend{font:600 14px system-ui,sans-serif;margin:0 0 6px;padding:0;color:#fff}"
+    ".mtx-edicion .ed-ck{display:flex;gap:8px;align-items:flex-start;margin:5px 0;font:14px/1.45 system-ui,sans-serif;cursor:pointer;color:#e2e8f0}.mtx-edicion .ed-ck input{margin-top:3px;flex:none;accent-color:var(--o)}"
+    ".mtx-edicion .ed-cesion{border-top:1px solid rgba(255,255,255,.2);padding-top:10px;margin-top:10px}"
+    ".mtx-edicion .ed-enviar{background:var(--o);color:#fff;border:0;border-radius:999px;padding:13px 26px;font:800 15px system-ui,sans-serif;cursor:pointer;margin-top:6px}"
+    ".mtx-edicion .ed-legal{font-size:12px;line-height:1.5;color:#94a3b8;margin:12px 0 0}.mtx-edicion .ed-legal a{color:#cbd5e1}"
     ".mtx-edicion [data-members-success],.mtx-edicion [data-members-error]{display:none;margin:10px 0 0;font-weight:600}"
-    ".mtx-edicion form.success [data-members-success]{display:block;color:#11643a}.mtx-edicion form.error [data-members-error]{display:block;color:#a12b2b}"
-    ".mtx-edicion details{border-bottom:1px solid var(--l);padding:12px 0}.mtx-edicion summary{font-weight:700;cursor:pointer}.mtx-edicion details p{margin:8px 0 0;color:#374151}"
+    ".mtx-edicion form.success [data-members-success]{display:block;color:#86efac}.mtx-edicion form.error [data-members-error]{display:block;color:#fca5a5}"
+    ".mtx-edicion details{border-bottom:1px solid var(--l);padding:13px 0}.mtx-edicion summary{font-weight:700;cursor:pointer}.mtx-edicion details p{margin:8px 0 0;color:#374151}"
     ".mtx-edicion .ed-pie{font-size:13px;color:var(--g);margin:26px 0 0}"
-    "@media(max-width:640px){.mtx-edicion h2.ed-t{font-size:27px}.mtx-edicion .ed-evento{grid-template-columns:auto 1fr}.mtx-edicion .ed-evento .ed-btn{grid-column:1/-1;text-align:center}"
-    ".mtx-edicion ul.ed-lista li{grid-template-columns:1fr}.mtx-edicion ul.ed-lista img,.mtx-edicion ul.ed-lista .ed-sf{width:100%;height:190px}.mtx-edicion .ed-campos{grid-template-columns:1fr}}"
+    "@media(max-width:640px){.mtx-edicion .ed-hero{min-height:560px;border-radius:14px}.mtx-edicion .ed-hero::before{background:linear-gradient(180deg,rgba(13,27,42,.9) 0%,rgba(13,27,42,.7) 50%,rgba(13,27,42,.9) 100%)}"
+    ".mtx-edicion .ed-rejilla{grid-template-columns:1fr 1fr;gap:20px 14px}.mtx-edicion .ed-rejilla .ed-card h4{font-size:16px}.mtx-edicion .ed-rejilla .ed-card p.ed-r{display:none}"
+    ".mtx-edicion .ed-arriba{padding:20px 18px 0}.mtx-edicion a.ed-abre{margin:20px 10px 10px;padding:14px 16px}"
+    ".mtx-edicion .ed-socio img{height:30px}.mtx-edicion .ed-mot{font-size:19px}.mtx-edicion .ed-st{font-size:16px}.mtx-edicion .ed-campos{grid-template-columns:1fr}"
+    ".mtx-edicion .ed-kpi b{font-size:36px}.mtx-edicion .ed-info{padding:22px 16px 14px}.mtx-edicion .ed-resp{font-size:17px}}"
 )
+
+# Oculta la cabecera que pinta el tema (título y entradilla de la página): la portada de la edición ya lleva la suya.
+# En CSS para el tema de hoy (.article-head) y, por si cambia, un guion que esconde el bloque del <h1> con el mismo título.
+CSS_CABECERA = "<style>.article-head,.article-hero,.page-head,.gh-article-header,.post-full-header{display:none!important}</style>"
+JS_CABECERA = ("<script>(function(){var s=document.currentScript,r=s&&s.closest('.mtx-edicion');if(!r)return;var t=(r.getAttribute('data-titulo')||'').trim();"
+               "[].forEach.call(document.querySelectorAll('h1'),function(h){if(r.contains(h)||h.textContent.trim()!==t)return;var c=h;"
+               "while(c.parentElement&&!c.parentElement.contains(r)&&c.parentElement!==document.body)c=c.parentElement;"
+               "if(c.querySelector('nav'))return;var x=c;while(x&&!x.contains(r)){if(!x.querySelector('nav'))x.style.display='none';x=x.nextElementSibling}});})();</script>")
+
+
+def _img(p):
+    return p.get("gi") or (p.get("img") if str(p.get("img") or "").startswith("https://") else None)
+
+
+def _marca_vacia():
+    return '<span class="ed-mk" aria-hidden="true">MO<span>TICIAS</span></span>'
+
+
+def _tarjeta(p, resumen=True):
+    img = _img(p)
+    foto = ('<img src="%s" alt="%s" loading="lazy" onerror="this.remove()">' % (E(img), E(p.get("alt") or ""))) if img else ""
+    return ('<a class="ed-card" href="%s"><div class="ed-img">%s%s</div><p class="ed-k"><b>%s</b> · %s</p><h4>%s</h4>%s</a>'
+            % (E(p["url"]), _marca_vacia(), foto, E(p.get("mc") or "MOTICIAS"), E(corta(p.get("d"))), E(p.get("t")),
+               ('<p class="ed-r">%s</p>' % E(p["r"])) if resumen and p.get("r") else ""))
 
 
 def _pieza_html(p):
-    img = p.get("gi") or (p.get("img") if str(p.get("img") or "").startswith("https://") else None)
-    foto = ('<a href="%s"><img src="%s" alt="%s" loading="lazy" onerror="this.style.visibility=\'hidden\'"></a>' % (E(p["url"]), E(img), E(p.get("alt") or ""))) if img else \
-        '<a class="ed-sf" href="%s" aria-hidden="true" tabindex="-1">MOTICIAS</a>' % E(p["url"])
-    return ('<li>%s<div><p class="ed-k"><b>%s</b> · %s</p><h4><a href="%s">%s</a></h4>%s</div></li>'
-            % (foto, E(p.get("mc") or ""), E(corta(p.get("d"))), E(p["url"]), E(p.get("t")), ('<p class="ed-r">%s</p>' % E(p["r"])) if p.get("r") else ""))
+    """Compatibilidad: una pieza como tarjeta de la rejilla."""
+    return _tarjeta(p)
+
+
+def dias_para(e, hoy=None):
+    a = _fecha((e.get("evento") or {}).get("inicio"))
+    return (a - _hoy(hoy)).days if a else None
+
+
+def cifras(e, todas, hoy=None, v=None):
+    """Lo que cuenta la infografía: total, últimos 30 días, ritmo de 8 semanas, temas y regiones más tratados."""
+    h = _hoy(hoy)
+    tx = (v or vertical()).get("taxonomia") or {}
+    nt = {t["id"]: t["nombre"] for t in tx.get("temas") or []}
+    nr = {t["id"]: t.get("nombre_corto") or t["nombre"] for t in tx.get("territorios") or []}
+    fechas = [_fecha(p.get("d")) for p in todas]
+    fechas = [f for f in fechas if f and f <= h]
+    ult30 = sum(1 for f in fechas if (h - f).days < 30)
+    semanas = []
+    for i in range(7, -1, -1):
+        fin = h - datetime.timedelta(days=7 * i)
+        ini = fin - datetime.timedelta(days=6)
+        semanas.append((ini, sum(1 for f in fechas if ini <= f <= fin)))
+
+    def top(clave, nombres):
+        c = {}
+        for p in todas:
+            for x in p.get(clave) or []:
+                if x in nombres:
+                    c[x] = c.get(x, 0) + 1
+        return [(nombres[k], n) for k, n in sorted(c.items(), key=lambda kv: (-kv[1], nombres[kv[0]]))[:5]]
+    return {"total": len(fechas), "ult30": ult30, "semanas": semanas, "temas": top("te", nt), "regiones": top("tr", nr),
+            "dias": dias_para(e, hoy), "fase": fase(e, hoy), "hoy": h.isoformat()}
+
+
+def infografia(e, c):
+    if not c["total"]:
+        return ""
+    ev = e.get("evento") or {}
+    kp = ['<div class="ed-kpi"><b>%d</b><span>noticias publicadas en esta edición</span></div>' % c["total"],
+          '<div class="ed-kpi"><b>%d</b><span>en los últimos 30 días</span></div>' % c["ult30"]]
+    if ev and c["fase"] == "antes":
+        kp.append('<div class="ed-kpi ed-kpi-o"><b>%d</b><span>%s para %s</span></div>' % (c["dias"], "día" if c["dias"] == 1 else "días", E(ev["nombre"])))
+    elif ev and c["fase"] == "durante":
+        kp.append('<div class="ed-kpi ed-kpi-o"><b>Hoy</b><span>%s, en %s</span></div>' % (E(ev["nombre"]), E(ev.get("ciudad") or "")))
+
+    def barras(t, filas):
+        if not filas:
+            return ""
+        mx = max(n for _, n in filas)
+        return '<div><h5>%s</h5>%s</div>' % (t, "".join('<div class="ed-barra"><span>%s</span><em>%d</em><i><s style="width:%d%%"></s></i></div>'
+                                                      % (E(nom), n, max(4, round(100 * n / mx))) for nom, n in filas))
+    mx = max([n for _, n in c["semanas"]] + [1])
+    sem = ('<div><h5>Ritmo: noticias por semana</h5><div class="ed-semanas">%s</div><div class="ed-semanas-x">%s</div></div>'
+           % ("".join('<div title="Semana del %s: %d">%s<s style="height:%d%%"></s></div>' % (E(corta(i.isoformat())), n, n or "", max(2, round(86 * n / mx)))
+                      for i, n in c["semanas"]),
+              "".join("<span>%d %s</span>" % (i.day, MES_C[i.month - 1]) for i, _ in c["semanas"])))
+    anio = c["hoy"][:4]
+    return ('<section class="ed-info ed-sans" aria-label="La edición en cifras"><p class="ed-k">La edición en cifras</p><h3>Lo que cuenta %s</h3>'
+            '<div class="ed-kpis">%s</div><div class="ed-graf">%s%s%s</div>'
+            '<p class="ed-copy">© %s Avionline S.L. y moticias.com · Fuente: las %d piezas de MOTICIAS publicadas hasta el %s que entran en esta edición. '
+            'Una pieza puede tratar varios temas y regiones.</p></section>'
+            % (E(e["nombre"]), "".join(kp), barras("De qué hablan", c["temas"]), barras("Dónde pasa", c["regiones"]), sem,
+               anio, c["total"], E(fecha_larga(c["hoy"]))))
 
 
 def formulario(e):
@@ -303,14 +443,14 @@ def formulario(e):
                '<span>Además, quiero que MOTICIAS entregue mi nombre, empresa, correo e intereses a %s para %s. <em>Opcional.</em></span></label></div>'
                % (E(ETQ_CESION % s), E(c["destinatario"]), E(c["finalidad"])))
     return (
-        '<section class="ed-sus" id="suscribete"><h3>Recibe %s</h3><p>Gratis. Las noticias de esta edición en los boletines de MOTICIAS. Te das de baja en cada correo.</p>'
+        '<section class="ed-sus ed-sans" id="suscribete"><h3>Recibe %s</h3><p>Gratis. Las noticias de esta edición en los boletines de MOTICIAS. Te das de baja en cada correo.</p>'
         '<form class="mtx-ed-form" data-members-form="signup" data-edicion="%s" data-version="%s">'
         '<input type="hidden" data-members-label value="%s">'
         '<div class="ed-campos"><input data-members-name type="text" autocomplete="name" placeholder="Nombre" aria-label="Nombre">'
         '<input data-members-email type="email" required autocomplete="email" placeholder="Correo electrónico *" aria-label="Correo electrónico">'
         '<input class="ed-empresa" type="text" autocomplete="organization" placeholder="Empresa (opcional)" aria-label="Empresa" style="grid-column:1/-1"></div>'
         '%s%s'
-        '<button class="ed-enviar" type="submit">Suscribirme</button>'
+        '<button class="ed-enviar" type="submit">Suscribirme gratis</button>'
         '<p data-members-success>Revisa tu correo: te hemos mandado un enlace para confirmar.</p><p data-members-error>No se ha podido enviar. Prueba otra vez en un momento.</p>'
         '<p class="ed-legal">Al suscribirte, Avionline S.L., editora de MOTICIAS, trata tu correo y lo que marques para mandarte los boletines y saber qué te interesa. '
         'No cedemos tus datos a nadie salvo que marques la casilla de la cesión. Puedes acceder, corregir o borrar tus datos escribiendo a privacidad@moticias.com. '
@@ -323,30 +463,67 @@ def _ld(obj):
     return '<script type="application/ld+json">%s</script>' % json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")
 
 
-def construir(e, piezas, hoy=None):
-    """La página completa como diccionario de Ghost (title, slug, html, metadatos)."""
+def _reparto(lista):
+    """Abre (la más reciente con foto), dos destacadas (las siguientes, mejor con foto) y el resto por fecha."""
+    if not lista:
+        return None, [], []
+    abre = next((p for p in lista[:6] if _img(p)), lista[0])
+    resto = [p for p in lista if p is not abre]
+    dest = [p for p in resto[:8] if _img(p)][:2]
+    dest += [p for p in resto if p not in dest][:2 - len(dest)]
+    return abre, dest, [p for p in resto if p not in dest]
+
+
+def construir(e, piezas, hoy=None, v=None):
+    """La página completa como diccionario de Ghost (title, slug, html, metadatos). Portada de revista: foto grande con la
+    noticia que abre, dos destacadas con la ficha del evento, la infografía del día, la rejilla, la suscripción y las preguntas."""
     s, so, ev = e["slug"], e.get("socio") or {}, e.get("evento") or {}
+    todas = [p for p in piezas if cumple(e, p)]
     lista = piezas_de(e, piezas)
     fa = fase(e, hoy)
+    c = cifras(e, todas, hoy, v)
     url = "%s/%s/" % (BASE, s)
+    color = e.get("color") if COLOR_OK.match(str(e.get("color") or "")) else ACENTO
+    claro = color if color == ACENTO else "#%02x%02x%02x" % tuple(round(int(color[i:i + 2], 16) * .5 + 255 * .5) for i in (1, 3, 5))  # el acento sobre fondo oscuro
+    abre, dest, resto = _reparto(lista)
     logo = ('<img src="%s" alt="%s" onerror="this.remove()">' % (E(so["logo"]), E(so["nombre"]))) if so.get("logo") else ""
-    cab = ('<header class="ed-cab"><div class="ed-marcas"><span class="ed-mot" translate="no">MO<span>TICIAS</span></span><span class="ed-x">×</span>'
+    chips = []
+    if ev:
+        if fa == "antes":
+            chips.append('<span class="ed-chip"><b>%d</b>%s para %s</span>' % (c["dias"], "día" if c["dias"] == 1 else "días", E(ev["nombre"])))
+        elif fa == "durante":
+            chips.append('<span class="ed-chip"><b>Hoy</b>%s</span>' % E(ev["nombre"]))
+        chips.append('<span class="ed-chip">%s · %s</span>' % (E(fechas_evento(ev)), E(ev.get("ciudad") or "")))
+    chips.append('<a class="ed-chip ed-chip-cta" href="#suscribete">Suscríbete gratis →</a>')
+    fondo = ('<img class="ed-fondo" src="%s" alt="" fetchpriority="high" onerror="this.remove()">' % E(_img(abre))) if abre and _img(abre) else ""
+    abre_h = ('<a class="ed-abre" href="%s"><small>Abre la edición · %s · %s</small><strong>%s</strong>%s</a>'
+              % (E(abre["url"]), E(abre.get("mc") or "MOTICIAS"), E(corta(abre.get("d"))), E(abre.get("t")),
+                 ('<span>%s</span>' % E(abre.get("s") or abre.get("r"))) if (abre.get("s") or abre.get("r")) else "")) if abre else ""
+    cab = ('<header class="ed-hero">%s<div class="ed-arriba"><div class="ed-marcas"><span class="ed-mot" translate="no">MO<span>TICIAS</span></span><span class="ed-x">×</span>'
            '<a class="ed-socio" href="%s" rel="noopener" target="_blank">%s<b translate="no">%s</b></a></div>'
-           '<h2 class="ed-t">%s</h2><p class="ed-st">%s</p></header>' % (E(so["web"]), logo, E(so["nombre"].upper()), E(e["titulo"]), E(e.get("subtitulo") or "")))
-    evh = ""
+           '<p class="ed-sello">Edición especial%s</p><h2 class="ed-t">%s</h2><p class="ed-st">%s</p><div class="ed-chips ed-sans">%s</div></div>%s</header>'
+           % (fondo, E(so["web"]), logo, E(so["nombre"].upper()), (" · " + E(ev["nombre"])) if ev else "", E(e["titulo"]), E(e.get("subtitulo") or ""),
+              "".join(chips), abre_h))
+    lado = []
     if ev:
         a = _fecha(ev["inicio"])
         dia = "%d%s" % (a.day, "–%d" % _fecha(ev["fin"]).day if ev.get("fin") and ev["fin"] != ev["inicio"] else "")
         txt = {"antes": "Inscripción gratuita", "durante": "Hoy en %s" % ev.get("ciudad", ""), "despues": "Ver la feria"}.get(fa, "Ver la feria")
-        evh = ('<aside class="ed-evento"><div class="ed-dia">%s<small>%s %d</small></div><p><b>%s</b><br>%s · %s<br>%s</p>'
-               '<a class="ed-btn" href="%s" rel="noopener" target="_blank">%s →</a></aside>'
-               % (E(dia), E(MES_C[a.month - 1]), a.year, E(ev["nombre"]), E(fechas_evento(ev)), E(ev.get("lugar")), E(ev.get("lema") or ""),
-                  E(ev.get("inscripcion") if fa == "antes" and ev.get("inscripcion") else ev["fuente"]), E(txt)))
+        lado.append('<aside class="ed-evento ed-sans"><div class="ed-dia">%s<small>%s %d · %s</small></div><p><b>%s</b>%s</p><p>%s</p>'
+                    '<a class="ed-btn" href="%s" rel="noopener" target="_blank">%s →</a></aside>'
+                    % (E(dia), E(MESES[a.month - 1]), a.year, E(ev.get("ciudad") or ""), E(ev["nombre"]), E(ev.get("lema") or ""), E(ev.get("lugar")),
+                       E(ev.get("inscripcion") if fa == "antes" and ev.get("inscripcion") else ev["fuente"]), E(txt)))
     enl = [x for x in (e.get("enlaces") or []) if x.get("texto") and x.get("url")]
-    enlh = ('<nav class="ed-enlaces">%s</nav>' % "".join(
-        '<a href="%s">%s%s</a>' % (E(x["url"]), E(x["texto"]), ('<small>%s</small>' % E(x["nota"])) if x.get("nota") else "") for x in enl)) if enl else ""
-    noticias = ('<h3 class="ed-h">Las noticias</h3><ul class="ed-lista">%s</ul>' % "".join(_pieza_html(p) for p in lista)) if lista else \
-        '<h3 class="ed-h">Las noticias</h3><p>Las primeras piezas de esta edición se publican en la edición diaria de MOTICIAS de mañana.</p>'
+    enl_h = "".join('<a href="%s">%s%s</a>' % (E(x["url"]), E(x["texto"]), ('<small>%s</small>' % E(x["nota"])) if x.get("nota") else "") for x in enl)
+    enl_h += '<a class="ed-sus-cta" href="#suscribete">Recíbela en tu correo<small>Gratis, sin compromiso</small></a>'
+    lado.append('<nav class="ed-enlaces">%s</nav>' % enl_h)
+    top = ('<section class="ed-top">%s<div class="ed-lado">%s</div></section>' % ("".join(_tarjeta(p) for p in dest), "".join(lado)))
+    if resto:
+        rejilla = '<h3 class="ed-h">Más noticias <span>%d</span></h3><div class="ed-rejilla">%s</div>' % (len(resto), "".join(_tarjeta(p) for p in resto))
+    elif not lista:
+        rejilla = '<h3 class="ed-h">Las noticias</h3><p>Las primeras piezas de esta edición se publican en la edición diaria de MOTICIAS de mañana.</p>'
+    else:
+        rejilla = ""
     faq = preguntas(e, hoy)
     faqh = '<h3 class="ed-h">Preguntas</h3>' + "".join("<details><summary>%s</summary><p>%s</p></details>" % (E(a), E(b)) for a, b in faq)
     pie = ('<p class="ed-pie">Edición especial de MOTICIAS con %s (marca compartida). La redacción de MOTICIAS es independiente: %s no elige ni revisa las noticias. '
@@ -361,17 +538,25 @@ def construir(e, piezas, hoy=None):
                       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled",
                       "location": {"@type": "Place", "name": ev.get("ciudad"), "address": ev.get("lugar")}, "url": ev["fuente"],
                       "organizer": {"@type": "Organization", "name": so.get("organizadores") or so["nombre"], "url": so["web"]}})
-    hu = huella(e, lista, hoy)
-    cuerpo = ('<div class="mtx-edicion" data-edicion="%s" data-huella="%s"><style>%s</style>%s<p class="ed-resp">%s</p>%s%s%s%s%s%s</div>%s'
-              % (E(s), hu, CSS, cab, E(respuesta(e, len(lista), hoy)), evh, enlh, noticias, formulario(e), faqh, pie, "".join(_ld(x) for x in datos)))
+    hu = huella(e, lista, hoy, c)
+    # Todo el cuerpo va como UNA tarjeta HTML de Ghost (kg-card-begin/end): sin ella, Ghost convierte el HTML a su editor y se
+    # pierden el <style>, las clases y las fotos (pasó el 5-12-2026). Los datos estructurados y el CSS de cabecera, en la
+    # inyección de código de la página.
+    cuerpo = ('<!--kg-card-begin: html--><div class="mtx-edicion" data-edicion="%s" data-huella="%s" data-titulo="%s" style="--o:%s;--od:%s"><style>%s</style>'
+              '%s<p class="ed-resp">%s</p>%s%s%s%s%s%s%s</div><!--kg-card-end: html-->'
+              % (E(s), hu, E(e["nombre"]), color, claro, CSS, cab, E(respuesta(e, len(lista), hoy)), top, infografia(e, c), rejilla, formulario(e), faqh, pie, JS_CABECERA))
     return {"title": e["nombre"], "slug": s, "html": cuerpo, "custom_excerpt": respuesta(e, len(lista), hoy)[:300],
+            "codeinjection_head": CSS_CABECERA + "".join(_ld(x) for x in datos),
+            "feature_image": _img(abre) if abre else None,
             "meta_title": "%s · noticias del autobús y el autocar" % e["nombre"] if "autobus" in ((e.get("filtro") or {}).get("modos") or []) else e["nombre"],
             "meta_description": (e.get("subtitulo") or respuesta(e, len(lista), hoy))[:155], "tags": [{"name": "#edicion-especial"}], "_huella": hu}
 
 
-def huella(e, lista, hoy=None):
-    """Cambia si cambia la edición, sus piezas o la fase del evento: así el cron solo republica cuando hace falta."""
+def huella(e, lista, hoy=None, c=None):
+    """Cambia si cambia la edición, sus piezas, la fase del evento o las cifras de la infografía (la cuenta atrás cambia cada
+    día): así el cron solo republica cuando hace falta."""
     h = hashlib.sha1()
+    h.update(("v2|" + json.dumps(c or {}, sort_keys=True, ensure_ascii=False, default=str)).encode())
     h.update(json.dumps(e, sort_keys=True, ensure_ascii=False).encode())
     h.update(("|".join("%s:%s" % (p.get("id"), p.get("d")) for p in lista)).encode())
     h.update(fase(e, hoy).encode())
