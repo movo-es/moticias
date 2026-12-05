@@ -55,6 +55,8 @@ Este repositorio es la única fuente de verdad: reglas, fuentes, contenido y dec
 - No se toca el código del portal ni el de la hemeroteca fuera de un cambio OpenSpec.
 - Lectura web sin aprobaciones: WebFetch solo con URL que ya aparecen en la sesión; las APIs del BOE y de Openverse son la única excepción para scripts.
 
+- **Migraciones automáticas** (centro de coordinación, 05-12-2026): las migraciones de `supabase/migrations/` se aplican solas al llegar a `main`, con el flujo «Migraciones» de GitHub (`.github/workflows/migraciones.yml`, `scripts/migraciones-auto.mjs`; ajustes en `supabase/automatizacion.json`). Ya no se pega SQL a mano ni se usa `apply_migration` del conector de Supabase. En cada propuesta, la comprobación «Migraciones» dice qué se aplicará al fusionar; en rojo, no se fusiona. Lo delicado (borrar tablas, columnas o filas, cambiar tipos, renombrar) necesita la etiqueta `migracion-autorizada`, que solo se pone con el sí de Rainer. El nombre de cada migración nueva no puede repetir uno anterior. Si algo falla, la migración se deshace entera y el flujo lo cuenta en la propuesta.
+
 ## Cómo trabaja Rainer
 
 - Es experto senior en transporte y movilidad e «ignorante» en lo técnico fuera de su campo: explica sin dar por supuestos conocimientos de programación.
