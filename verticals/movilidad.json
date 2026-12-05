@@ -3616,6 +3616,102 @@
      "reparto": "feriabus2027",
      "nota": "Mientras esté activo, los huecos de publicidad de moticias.com se reparten al 50 % entre Movenbus y Feriabus (mismo «reparto»), siempre en negativo."
     }
+   },
+   {
+    "slug": "apetam",
+    "nombre": "Moticias Apetam",
+    "titulo": "Noticias del transporte en Málaga y Andalucía",
+    "subtitulo": "Autobuses, autocares, transporte público y a la demanda, concesiones y transporte escolar de Málaga y Andalucía, cada día. Para los socios de APETAM.",
+    "activa": true,
+    "desde": "2026-12-05",
+    "socio": {
+     "nombre": "APETAM",
+     "web": "https://apetam.org/",
+     "logo": "",
+     "logo_nota": "Sin logo en blanco todavía: la cabecera pone «APETAM» como texto. Cuando APETAM mande su logo en blanco, se sube a Ghost y su URL va aquí.",
+     "organizadores": "APETAM, Asociación Provincial de Empresas de Transporte y Agencias de Málaga (desde 1976; miembro de FEDINTRA y CONFEBUS)",
+     "contacto": "https://apetam.org/contacta/",
+     "gratuito": true,
+     "gratuito_nota": "Gratis durante 2027; se revisa al cerrar el año (decisión de Rainer, 05-12-2026)."
+    },
+    "filtro": {
+     "modos": [
+      "autobus",
+      "transporte-demanda"
+     ],
+     "palabras": [
+      "autobus",
+      "autobuses",
+      "autocar",
+      "autocares",
+      "transporte escolar",
+      "rutas escolares",
+      "transporte a la demanda",
+      "concesion de autobus",
+      "mapa concesional",
+      "consorcio de transporte metropolitano",
+      "emt malaga",
+      "estacion de autobuses",
+      "apetam",
+      "fedintra"
+     ],
+     "territorios": [
+      "andalucia",
+      "estado"
+     ],
+     "excluir_tipos": [
+      "nota_de_prensa"
+     ]
+    },
+    "intereses": [
+     [
+      "noticias",
+      "Noticias diarias del sector en Málaga y Andalucía"
+     ],
+     [
+      "ficha",
+      "Crear la ficha de mi empresa en el directorio de socios"
+     ],
+     [
+      "concesiones",
+      "Concesiones, contratos y licitaciones"
+     ],
+     [
+      "escolar",
+      "Transporte escolar"
+     ]
+    ],
+    "cesion": {
+     "activa": false,
+     "destinatario": "APETAM (Asociación Provincial de Empresas de Transporte y Agencias de Málaga)",
+     "finalidad": "enviarte información de la asociación y de sus jornadas sobre los intereses que marques",
+     "version": "borrador-2026-12-05",
+     "textos": "docs/legal/cesion-ediciones.md",
+     "nota": "Apagada: Rainer no ha pedido ceder datos a APETAM. Las fichas de empresa y su uso por Movenbus van por el directorio (cambio edicion-apetam, docs/legal/socios-perfiles-y-movenbus.md)."
+    },
+    "cobertura": {
+     "minimo_diario": 1,
+     "hasta": "2027-12-31",
+     "nota": "La edición diaria busca cada día al menos un hecho de autobús, autocar, transporte público, a la demanda, concesiones o escolar de Málaga y Andalucía en fuentes primarias (BOJA, BOP de Málaga, Consorcio, Junta, contratación, CONFEBUS: verticals/socios/apetam.json → edicion.minimo_diario). Si no lo hay, no se inventa: se dice en el aviso al editor jefe."
+    },
+    "directorio": {
+     "url": "https://www.moticias.com/apetam/socios/",
+     "texto": "Operadores socios de APETAM",
+     "configuracion": "verticals/socios/apetam.json"
+    },
+    "respuesta": "{nombre} reúne cada día las noticias del autocar, el autobús urbano e interurbano, el transporte a la demanda, las concesiones y el transporte escolar en Málaga y Andalucía, con la fuente original de cada dato y para los operadores socios de APETAM",
+    "enlaces": [
+     {
+      "texto": "Directorio de operadores socios",
+      "url": "/apetam/socios/",
+      "nota": "Las empresas de APETAM, con sus servicios y su flota"
+     },
+     {
+      "texto": "Dar de alta mi empresa",
+      "url": "/apetam/socios/alta/",
+      "nota": "Completa o corrige la ficha de tu empresa"
+     }
+    ]
    }
   ],
   "campos_opcionales": {

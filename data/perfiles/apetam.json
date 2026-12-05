@@ -1,0 +1,45 @@
+{
+ "id": "apetam",
+ "name": "Moticias Apetam",
+ "vertical": "movilidad",
+ "type": "asociacion",
+ "status": "propuesta",
+ "brand": {
+  "client_name": "APETAM",
+  "logo_text": "APETAM",
+  "accent": "#0f3d6e",
+  "tagline": "Autobuses, autocares y transporte público de Málaga y Andalucía",
+  "intro_md": "Selección semanal de MOTICIAS para los socios de APETAM: **concesiones y contratos, transporte escolar, transporte a la demanda y normativa** que afecta a las empresas de autobús y autocar de Málaga y Andalucía. La redacción es independiente: APETAM no elige ni revisa las noticias."
+ },
+ "filters": {
+  "kinds": [],
+  "sections": [],
+  "subsectors": [],
+  "modos": [],
+  "modos_transporte": ["autobus", "transporte-demanda", "carretera"],
+  "territorios": ["andalucia", "estado"],
+  "tags_include": [],
+  "tags_exclude": [],
+  "keywords": [],
+  "keywords_exclude": ["camión", "mercancías"],
+  "campaigns": [],
+  "relevance_min": null,
+  "days": 14
+ },
+ "limits": {"articles": 12, "boletines": 8, "agenda": 8},
+ "include": {"articles": true, "boletines": true, "agenda": true},
+ "cadence": "semanal",
+ "outputs": {"page": true, "email": true, "pdf": true, "feed": true},
+ "review": {"required": true, "reviewers": []},
+ "client_content_dir": "data/perfiles/contenido/apetam",
+ "client_content_title": "Comunicados de APETAM",
+ "contact": {
+  "title": "¿Tu empresa es socia de APETAM?",
+  "text": "Crea gratis la ficha de tu empresa en el directorio de operadores socios.",
+  "email": "",
+  "cta_text": "Crear la ficha",
+  "cta_url": "https://www.moticias.com/apetam/socios/alta/"
+ },
+ "created_at": "2026-12-05",
+ "notes": "Cambio OpenSpec `edicion-apetam`. Configuración completa en verticals/socios/apetam.json; este perfil es el del boletín semanal y el del widget."
+}

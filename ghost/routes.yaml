@@ -8,8 +8,20 @@ routes:
   /agenda/subir-mi-evento/:
     data: page.agenda-subir-mi-evento
     template: page
+  ## Cambio edicion-apetam (05-12-2026): directorio de operadores socios de APETAM. La edición /apetam/ es la página
+  ## de slug «apetam» y no necesita ruta. Las fichas son entradas con la etiqueta interna #apetam-socio.
+  /apetam/socios/:
+    data: page.apetam-socios
+    template: page
+  /apetam/socios/alta/:
+    data: page.apetam-socios-alta
+    template: page
 
 collections:
+  /apetam/socios/fichas/:
+    permalink: /apetam/socios/{slug}/
+    filter: tag:hash-apetam-socio
+    template: index
   /agenda/fichas/:
     permalink: /agenda/{slug}/
     filter: tag:hash-agenda
@@ -17,7 +29,7 @@ collections:
   /:
     permalink: /{slug}/
     template: index
-    filter: tag:-hash-agenda
+    filter: tag:-hash-agenda+tag:-hash-apetam-socio
 
 taxonomies:
   tag: /tag/{slug}/
