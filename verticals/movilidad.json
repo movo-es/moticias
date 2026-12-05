@@ -3697,7 +3697,20 @@
      "url": "https://www.moticias.com/apetam/socios/",
      "texto": "Operadores socios de APETAM",
      "configuracion": "verticals/socios/apetam.json"
-    }
+    },
+    "respuesta": "{nombre} reúne cada día las noticias del autocar, el autobús urbano e interurbano, el transporte a la demanda, las concesiones y el transporte escolar en Málaga y Andalucía, con la fuente original de cada dato y para los operadores socios de APETAM",
+    "enlaces": [
+     {
+      "texto": "Directorio de operadores socios",
+      "url": "/apetam/socios/",
+      "nota": "Las empresas de APETAM, con sus servicios y su flota"
+     },
+     {
+      "texto": "Dar de alta mi empresa",
+      "url": "/apetam/socios/alta/",
+      "nota": "Solo se publica lo que la empresa aprueba"
+     }
+    ]
    }
   ],
   "campos_opcionales": {
