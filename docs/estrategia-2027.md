@@ -210,6 +210,8 @@ Voz (llamadas con acuse por teclado) queda fuera de 2027 salvo que un cliente de
 
 Segundo semestre de 2027: API pública de datos, informes trimestrales de pago, modelo local para la parte reservada de Amarantia, segundo cliente de PLUS, «Quién decide» con organigramas.
 
+**Siguiente cierre (decisión de Rainer, 28-11-2026).** Antes de abrir nada nuevo de esta tabla se **cierran y archivan los cambios OpenSpec abiertos** (14 a esa fecha: web en Ghost, navegación y buscador, sala de prensa, publicidad y seguimiento, copia de seguridad y los demás de `openspec/changes/`). Eso es la versión 1.0 de la plataforma. Rainer lo eligió frente a «suscripciones y boletín primero» y «rehacer antes el plan de 2027». Queda pendiente, para después de ese cierre, revisar este plan por semanas, que ya no coincide con lo que se ha hecho.
+
 **Ritmo semanal.** Lunes 09:17, el asesor propone y revisa la semana anterior. Martes, entrevista (si toca) desde el móvil, 10–15 preguntas de una en una. Miércoles y jueves, Code aplica (specs, docs, código, comando, migración) y hace commits. Viernes, Rainer comprueba el bloque «Qué verás tú» y dice «archiva» o pide cambios. Las tareas programadas hacen el resto (Anexo B).
 
 **Horas de Rainer.** Dos a tres horas a la semana: entrevista, comprobación, decisiones comerciales (precios, pilotos, contratos). Todo lo demás es de los agentes y de Code.
