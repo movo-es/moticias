@@ -3627,8 +3627,8 @@
     "socio": {
      "nombre": "APETAM",
      "web": "https://apetam.org/",
-     "logo": "",
-     "logo_nota": "Sin logo en blanco todavía: la cabecera pone «APETAM» como texto. Cuando APETAM mande su logo en blanco, se sube a Ghost y su URL va aquí.",
+     "logo": "https://app.moticias.com/sitio/socios/apetam-negativo.png",
+     "logo_nota": "Logo que mandó APETAM (5-12-2026), versión para fondo oscuro: el autobús sin «50 años», con el fondo transparente y el negro en blanco. La versión en color está en https://app.moticias.com/sitio/socios/apetam-color.png.",
      "organizadores": "APETAM, Asociación Provincial de Empresas de Transporte y Agencias de Málaga (desde 1976; miembro de FEDINTRA y CONFEBUS)",
      "contacto": "https://apetam.org/contacta/",
      "gratuito": true,
