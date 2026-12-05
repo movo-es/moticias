@@ -27,7 +27,7 @@ APETAM (Asociación Provincial de Empresas de Transporte y Agencias de Málaga, 
 
 ## Decisiones de Rainer pendientes
 
-1. ¿APETAM va gratis, como Feriabus, o de pago? (Propuesta: gratis durante 2027.)
+1. Decidido: gratis durante 2027, y se revisa al cerrar el año (decisión de Rainer, 05-12-2026).
 2. ¿Las fichas se publican solo cuando la empresa las aprueba (propuesta) o ya con datos públicos?
 3. Reglas de los sellos (`docs/movenbus/sello.md`) y si se dice «certificado» o «verificado».
 
