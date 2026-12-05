@@ -12,3 +12,9 @@
 - [ ] 10. Rainer aprueba el texto de cesión y da el titular de los datos; entonces `cesion.activa: true`.
 - [ ] 11. Comprobar la página publicada y el menú en moticias.com tras la fusión.
 - [ ] 12. Archivar.
+
+## 6. Portada de revista (petición de Rainer, 5-12-2026: «muy muy visual, con imágenes e infografías»)
+
+- [x] 6.1 La página va como una sola tarjeta HTML de Ghost (kg-card): sin ella Ghost quitaba el estilo y las fotos. Datos estructurados y CSS que oculta la cabecera del tema, en la inyección de la página. Comprobado con `tests/test_ediciones.py`.
+- [x] 6.2 Portada: foto grande con la pieza que abre, cuenta atrás, dos destacadas con la ficha del evento, infografía «La edición en cifras» (con «© año Avionline S.L. y moticias.com»), rejilla de tarjetas y suscripción en banda oscura. Color propio por edición (`color`). Medido a 390 y 1.280 px sin desbordar.
+- [x] 6.3 Portada de moticias.com: «La infografía del día» (cifras con fuente de la pieza que abre y la semana por medio) y el mapa, subidos bajo la apertura (`src/ghost_edicion.py`, `m.js` apartado 0 ter). El cron rehace la portada al cambiar `FORMATO_PORTADA`.

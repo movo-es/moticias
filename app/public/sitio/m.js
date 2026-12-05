@@ -64,6 +64,20 @@
     var t = d.createElement("link"); t.rel = "apple-touch-icon"; t.sizes = "180x180"; t.href = APPLE; d.head.appendChild(t);
   })();
 
+  // ---------- 0 ter. Portada: la infografía del día y el mapa, bajo la apertura (decisión de Rainer, 5-12-2026) ----------
+  // src/ghost_edicion.py los pone primeros en la edición; aquí se suben justo debajo de la apertura (section.cover), en un
+  // bloque con el ancho del tema. Si la portada no tiene apertura, se quedan donde los pinta el tema.
+  (function () {
+    var cover = d.querySelector("section.cover"), info = d.querySelector(".m-ed .m-infografia"), mapa = d.querySelector(".m-ed .m-mapa");
+    if (!cover || (!info && !mapa)) return;
+    var sec = d.createElement("section"); sec.className = "block mtx-destacado";
+    var wrap = d.createElement("div"); wrap.className = "wrap"; sec.appendChild(wrap);
+    if (info) wrap.appendChild(info);
+    if (mapa) wrap.appendChild(mapa);
+    cover.insertAdjacentElement("afterend", sec);
+    try { window.dispatchEvent(new Event("resize")); } catch (e) {}
+  })();
+
   // ---------- 0. La marca no se traduce ----------
   // Los traductores automáticos del navegador tienden a convertir «MOTICIAS» en «noticias»/«news»: la marca se marca como no
   // traducible donde aparece como marca (cabecera, logo, pie).

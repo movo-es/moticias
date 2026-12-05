@@ -50,7 +50,11 @@ ok("MO<span>TICIAS</span>" in pag["html"] and "FERIABUS" in pag["html"], "las do
 ok("no elige ni revisa" in pag["html"], "se declara la independencia de la redacción")
 ok('data-members-form="signup"' in pag["html"] and "origen:feriabus2027" in pag["html"], "formulario de Ghost con la procedencia")
 ok(not FB["cesion"]["activa"] and 'class="ed-ces"' not in pag["html"], "sin casilla de cesión mientras esté apagada")
-ok('"@type": "Event"' in pag["html"] and '"@type": "FAQPage"' in pag["html"], "datos estructurados")
+ok('"@type": "Event"' in pag["codeinjection_head"] and '"@type": "FAQPage"' in pag["codeinjection_head"], "datos estructurados en la cabecera de la página")
+ok(pag["html"].startswith("<!--kg-card-begin: html-->") and pag["html"].endswith("<!--kg-card-end: html-->"), "una sola tarjeta HTML de Ghost (si no, Ghost quita el diseño)")
+ok(".article-head" in pag["codeinjection_head"], "oculta la cabecera del tema")
+ok("© 2027 Avionline S.L. y moticias.com" in ED.construir(FB, [dict(url="https://www.moticias.com/x/", t="Autobuses", d="2027-01-10", sm="autobus", te=["regulacion"], tr=["andalucia"])], "2027-01-12")["html"], "infografía con su nota de autoría")
+ok(ED.huella(FB, [], "2027-01-10", ED.cifras(FB, [], "2027-01-10")) != ED.huella(FB, [], "2027-01-11", ED.cifras(FB, [], "2027-01-11")), "la cuenta atrás cambia la huella cada día")
 ok(ED.huella(FB, [], "2027-02-24") != ED.huella(FB, [], "2027-02-25"), "la huella cambia con la fase")
 
 # Altas: lo que manda el formulario
