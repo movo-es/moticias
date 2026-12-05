@@ -3603,7 +3603,8 @@
      "finalidad": "enviarte información de Feriabus y de sus expositores sobre los intereses que marques",
      "version": "borrador-2026-12-05",
      "textos": "docs/legal/cesion-ediciones.md",
-     "nota": "Apagada hasta que Rainer apruebe el texto y confirme quién recibe los datos (razón social y CIF). Apagada, la casilla no sale y nadie cede nada; la suscripción a MOTICIAS funciona igual."
+     "nota": "Apagada hasta que Rainer apruebe el texto y confirme quién recibe los datos (razón social y CIF). Apagada, la casilla no sale y nadie cede nada; la suscripción a MOTICIAS funciona igual.",
+     "texto_aprobado": "2026-12-05 (Rainer, tarjeta en el hilo); se enciende al saber destinatario y NIF, que pregunta a Antonio"
     },
     "cobertura": {
      "minimo_diario": 1,
