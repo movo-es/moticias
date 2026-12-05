@@ -431,7 +431,7 @@ def anuncios():
         a = json.load(open(f, encoding="utf-8"))
         out.append({k: a.get(k) for k in ("id", "name", "advertiser", "type", "label", "status", "start", "end", "slots", "sections", "headline",
                                           "text", "cta", "url", "weight", "nivel", "image", "crm_cuenta_id", "utm_campaign", "updated_at", "propuesto_por",
-                                          "formato", "modo", "imagen_movil", "alt", "fondo", "cta_tipo")})
+                                          "formato", "modo", "imagen_movil", "alt", "fondo", "cta_tipo", "logo", "reparto", "cta_texto")})
     return out
 
 
@@ -460,7 +460,10 @@ def publicidad_publica():
         caja = {"id": a["id"], "tipo": "grupo" if T.anuncio_es_del_grupo(a, v) else (a.get("type") or "publicidad"), "etiqueta": T.marca_anuncio(a, v), "rel": T.rel("patrocinado"),
                 "anunciante": a.get("advertiser") or "", "titular": a.get("headline") or "", "texto": a.get("text") or "", "cta": a.get("cta") or "",
                 "url": a["url"], "nivel": a.get("nivel") or "estandar", "peso": int(a.get("weight") or 1), "imagen": a.get("image") or None,
-                "secciones": a.get("sections") or [], "campana": a.get("utm_campaign") or a["id"]}
+                "secciones": a.get("sections") or [], "campana": a.get("utm_campaign") or a["id"],
+                # banners en negativo con logo y reparto a partes iguales (cambio ediciones-co-branded, 5-12-2026)
+                "logo": a.get("logo") if str(a.get("logo") or "").startswith("https://") else None, "reparto": a.get("reparto") or None,
+                "negativo": a.get("fondo") == "negativo"}
         caja.update(banner_publico(a, pub))
         for h in a.get("slots") or []:
             h = "portada-premium" if h == "cabecera" else h  # el hueco «cabecera» quedaba encima de la apertura (16-11-2026)
@@ -507,7 +510,7 @@ def banner_publico(a, pub):
     if ct == "info" and not (pub.get("formulario") or {}).get("activo"):
         ct = "web"
     out["cta_tipo"] = ct if ct in ("web", "info") else None
-    out["cta_texto"] = (pub.get("cta") or {}).get(ct) if ct else None
+    out["cta_texto"] = (a.get("cta_texto") or (pub.get("cta") or {}).get(ct)) if ct else None  # cta_texto propio: 5-12-2026
     return out
 
 
@@ -2469,6 +2472,73 @@ def agenda_al_dia():
     return {"ok": all(x in (200, 201) for x in res["paginas"].values()), "publicado": res}
 
 
+def ediciones_al_dia():
+    """Cron ghost_al_dia: publica o rehace en Ghost las páginas de las ediciones especiales cuya huella cambió."""
+    import ediciones_especiales as ED
+    url, key = os.environ.get("GHOST_URL"), os.environ.get("GHOST_ADMIN_KEY")
+    if not url or not key:
+        return {"ok": False, "error": "faltan GHOST_URL o GHOST_ADMIN_KEY"}
+    v = vertical()
+    err = ED.validar(v)
+    if err:
+        return {"ok": False, "error": "; ".join(err)[:300]}
+    return {"ok": True, "paginas": ED.al_dia(url, key, v)}
+
+
+_ALTA_IP = {}
+
+
+def edicion_alta(d, ua, ip):
+    """Formulario de una edición especial (m.js, apartado 10): guarda la prueba de lo que marcó y del texto que vio. La
+    suscripción la hace Ghost; esto no suscribe a nadie ni manda nada."""
+    import ediciones_especiales as ED
+    if S.ROBOT.search(ua or ""):
+        return 204, {}
+    ahora = time.time()
+    _ALTA_IP[ip] = [t for t in _ALTA_IP.get(ip, []) if ahora - t < 600] + [ahora]
+    if len(_ALTA_IP[ip]) > 5:
+        return 429, {"error": "demasiados envíos seguidos"}
+    fila, err = ED.alta_valida(vertical(), d)
+    if err:
+        return 400, {"error": err}
+    fila["procedencia"] = str(d.get("procedencia") or "directo")[:80]
+    fila["dispositivo"] = "movil" if re.search(r"Mobi|Android|iPhone", ua or "") else "escritorio"
+    if not BD.configurada():
+        return 503, {"error": "la base privada no está conectada"}
+    try:
+        BD.insertar("ediciones_altas", fila)
+    except BD.ErrorBD as e:
+        return 502, {"error": "no se pudo guardar: %s" % str(e)[:200]}
+    return 200, {"ok": True}
+
+
+def edicion_cesiones(slug):
+    """Quien hoy puede ir en la base del socio: la ÚLTIMA fila de cada correo dice que sí a la cesión, con el texto vigente
+    o anterior, y el correo es suscriptor confirmado en Ghost con la etiqueta cesion:<slug>. Devuelve (filas, resumen)."""
+    import ediciones_especiales as ED
+    filas = BD.leer("ediciones_altas", select="email,nombre,empresa,intereses,cesion,texto_version,finalidad,creado_at",
+                    edicion="eq." + slug, purgado_at="is.null", order="creado_at.desc", limit="20000")
+    ultima = {}
+    for f in filas:
+        if f.get("email"):
+            ultima.setdefault(f["email"].lower(), f)
+    base, tok = _ghost()
+    confirmados, pagina = set(), 1
+    etq = G.slug_etiqueta(ED.ETQ_CESION % slug)
+    while base and pagina < 60:
+        st, r = G.api("GET", base + "/ghost/api/admin/members/?" + urllib.parse.urlencode(
+            {"filter": "label:%s" % etq, "limit": 100, "page": pagina, "fields": "email"}), tok)
+        if st != 200:
+            break
+        confirmados |= {str(m.get("email") or "").lower() for m in r.get("members") or []}
+        if not ((r.get("meta") or {}).get("pagination") or {}).get("next"):
+            break
+        pagina += 1
+    sale = [f for e, f in ultima.items() if f.get("cesion") and e in confirmados]
+    return sale, {"altas": len(filas), "personas": len(ultima), "con_cesion": sum(1 for f in ultima.values() if f.get("cesion")),
+                  "confirmadas": len(sale), "ghost": bool(base)}
+
+
 def inicio(ses):
     """Pantalla «Inicio»: el bloque «Agenda» completo y, de las demás áreas, las cifras que el gestor ya calcula."""
     per = ses["permisos"]
@@ -2678,6 +2748,10 @@ class handler(BaseHTTPRequestHandler):
                 r["agenda"] = agenda_al_dia()
             except Exception as e:  # noqa: BLE001
                 r["agenda"] = {"ok": False, "error": str(e)[:300]}
+            try:  # ediciones especiales co-branded (/feriabus2027/…): se rehacen solo si cambió su huella
+                r["ediciones"] = ediciones_al_dia()
+            except Exception as e:  # noqa: BLE001
+                r["ediciones"] = {"ok": False, "error": str(e)[:300]}
             try:
                 r["indice"] = indice_al_dia()
                 if not r["indice"].get("cambiado") and not r.get("publicadas"):  # índice servido ya al día: comprobar secciones
@@ -2808,6 +2882,29 @@ class handler(BaseHTTPRequestHandler):
                 if "equipo" not in per:
                     return self._enviar(403, {"error": "solo el editor jefe ve las copias de seguridad"})
                 return self._enviar(200, copias_resumen())
+            if a in ("edicion_resumen", "edicion_exportar"):  # base del socio de una edición especial (cambio ediciones-co-branded)
+                import ediciones_especiales as ED
+                if "contratos" not in per:
+                    return self._enviar(403, {"error": "solo el editor jefe y el comercial descargan la base de un socio"})
+                e = ED.edicion(vertical(), q.get("edicion", ""))
+                if not e or not BD.configurada():
+                    return self._enviar(400, {"error": "¿qué edición?"})
+                try:
+                    filas, resumen = edicion_cesiones(e["slug"])
+                except BD.ErrorBD as ex:
+                    return self._enviar(502, {"error": str(ex)[:200]})
+                if a == "edicion_resumen":
+                    return self._enviar(200, dict(resumen, edicion=e["slug"], cesion_activa=bool((e.get("cesion") or {}).get("activa"))))
+                BD.registrar(ses.get("nombre") or ses.get("perfil"), "exportar base del socio", e["slug"], {"filas": len(filas)})
+                b = ED.csv_cesion(filas, e.get("intereses")).encode("utf-8")
+                self.send_response(200)
+                self.send_header("Content-Type", "text/csv; charset=utf-8")
+                self.send_header("Content-Disposition", 'attachment; filename="%s-base-del-socio-%s.csv"' % (e["slug"], _hoy()))
+                self.send_header("Cache-Control", "no-store")
+                self.send_header("Content-Length", str(len(b)))
+                self.end_headers()
+                self.wfile.write(b)
+                return
             if a == "comprobaciones_csv":  # historial auditable de un enlace (cambio comprobador-diario)
                 if "publicidad" not in per and "contratos" not in per:
                     return self._enviar(403, {"error": "tu perfil no ve el seguimiento de la publicidad"})
@@ -2928,6 +3025,9 @@ class handler(BaseHTTPRequestHandler):
             S.evento(d, self.headers.get("User-Agent"))
             S.evento_ampliado(d, self.headers.get("User-Agent"))
             return self._enviar(204, {}, cors="*")
+        if a == "edicion_alta":  # pública: formulario de una edición especial co-branded (cambio ediciones-co-branded)
+            st, r = edicion_alta(d, self.headers.get("User-Agent"), self.headers.get("x-forwarded-for", "").split(",")[0].strip())
+            return self._enviar(st, r, cors="*")
         if a == "formulario":  # pública: «Pide más información» de un banner (cambio banner-premium)
             st, r = formulario_publico(d, self.headers.get("User-Agent"), self.headers.get("x-forwarded-for", "").split(",")[0].strip())
             return self._enviar(st, r, cors="*")

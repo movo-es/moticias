@@ -2211,6 +2211,14 @@
      "texto": "#0b2545",
      "boton": "#0b2545",
      "boton_texto": "#ffffff"
+    },
+    {
+     "id": "negativo",
+     "nombre": "Negativo (logo en blanco)",
+     "fondo": "#0d1b2a",
+     "texto": "#ffffff",
+     "boton": "#ffffff",
+     "boton_texto": "#0d1b2a"
     }
    ],
    "tipografias": {
@@ -3501,6 +3509,113 @@
     "quiebra|concurso de acreedores|cesa su actividad|suspende (sus )?operaciones",
     "aerolinea|naviera|operador|autobus|ferrovi"
    ]
+  ]
+ },
+ "ediciones_especiales": {
+  "nota": "Ediciones especiales co-branded (cambio OpenSpec ediciones-co-branded; decisión de Rainer, 5-12-2026). Cada edición es una página propia de moticias.com (/<slug>/) con las piezas de MOTICIAS que cumplen su filtro, la marca del socio al lado de la de MOTICIAS (marca compartida, nunca blanca), un formulario de suscripción que marca la procedencia y, si el socio lo pide, la cesión de datos con un consentimiento aparte. La redacción es la de siempre: el socio no elige, no revisa ni paga las piezas. La página queda viva después del evento, como filtro para ese público. Lo genera src/ediciones_especiales.py y lo pone al día el cron ghost_al_dia.",
+  "decidido": "2026-12-05",
+  "filtro_ayuda": "Una pieza entra si cumple (modos O palabras) Y territorios (si hay) Y su tipo no está en excluir_tipos. modos: ids de taxonomia → modos_transporte o submodos; palabras: sin tildes, en el texto de búsqueda (título, subtítulo, resumen, etiquetas y actores); territorios: ids de taxonomia → territorios.",
+  "lista": [
+   {
+    "slug": "feriabus2027",
+    "nombre": "Moticias Feriabus",
+    "titulo": "Noticias Feriabus",
+    "subtitulo": "El autobús, el autocar y lo que necesita quien los opera: flotas, tecnología, taller, servicios y regulación, cada día.",
+    "activa": true,
+    "desde": "2026-12-05",
+    "menu": {
+     "etiqueta": "Noticias Feriabus",
+     "hasta": "2027-02-26",
+     "nota": "Se ve en el menú de moticias.com hasta el último día de la feria (incluido). La página sigue viva después."
+    },
+    "socio": {
+     "nombre": "Feriabus",
+     "web": "https://feriabus.com",
+     "logo": "https://feriabus.com/wp-content/uploads/2025/11/logo2027_blanco.svg",
+     "logo_nota": "Logo blanco de la propia web de Feriabus (5-12-2026). Pendiente: que Feriabus nos mande sus ficheros de logo para alojarlos en Ghost.",
+     "organizadores": "APETAM (Asociación del Transporte de Málaga) y FEDINTRA (Federación Independiente de Transportistas de Andalucía)",
+     "contacto": "info@feriabus.com",
+     "gratuito": true
+    },
+    "evento": {
+     "nombre": "Feriabus 2027",
+     "lema": "La gran feria del autobús del sur de Europa",
+     "inicio": "2027-02-25",
+     "fin": "2027-02-26",
+     "lugar": "Avda. de la Aurora, 59, 29006 Málaga",
+     "ciudad": "Málaga",
+     "acceso": "Gratuito para profesionales y visitantes, con inscripción previa",
+     "inscripcion": "https://feriabus.com/#inscribete",
+     "fuente": "https://feriabus.com",
+     "comprobado": "2026-12-05",
+     "periodicidad": "Bienal; 2026 fue la primera edición como feria, tras 20 ediciones de jornadas técnicas"
+    },
+    "filtro": {
+     "modos": [
+      "autobus",
+      "transporte-demanda"
+     ],
+     "palabras": [
+      "autobus",
+      "autobuses",
+      "autocar",
+      "autocares",
+      "carrocer",
+      "discrecional",
+      "transporte escolar",
+      "confebus",
+      "anetra",
+      "direbus",
+      "fenebus",
+      "feriabus",
+      "busworld",
+      "matriculaciones de autobuses",
+      "flota de autobuses",
+      "cap conductores",
+      "tacografo"
+     ],
+     "territorios": [],
+     "excluir_tipos": [
+      "nota_de_prensa"
+     ]
+    },
+    "intereses": [
+     [
+      "visitar",
+      "Visitar Feriabus 2027"
+     ],
+     [
+      "exponer",
+      "Exponer en Feriabus 2027"
+     ],
+     [
+      "productos",
+      "Productos y servicios para operadores (tecnología, taller, financiación, servicios)"
+     ],
+     [
+      "vehiculos",
+      "Autobuses y autocares nuevos"
+     ]
+    ],
+    "cesion": {
+     "activa": false,
+     "destinatario": "los organizadores de Feriabus: APETAM (Asociación del Transporte de Málaga) y FEDINTRA",
+     "finalidad": "enviarte información de Feriabus y de sus expositores sobre los intereses que marques",
+     "version": "borrador-2026-12-05",
+     "textos": "docs/legal/cesion-ediciones.md",
+     "nota": "Apagada hasta que Rainer apruebe el texto y confirme quién recibe los datos (razón social y CIF). Apagada, la casilla no sale y nadie cede nada; la suscripción a MOTICIAS funciona igual."
+    },
+    "cobertura": {
+     "minimo_diario": 1,
+     "hasta": "2027-03-05",
+     "nota": "Mientras dure, la edición diaria busca cada día al menos una pieza de autobús, autocar o productos para operadores (en la batida de sensores y temas). Si no hay nada con fuente primaria, no se inventa: se dice en el aviso al editor jefe."
+    },
+    "banner": {
+     "anuncio": "feriabus2027-noticias-feriabus",
+     "reparto": "feriabus2027",
+     "nota": "Mientras esté activo, los huecos de publicidad de moticias.com se reparten al 50 % entre Movenbus y Feriabus (mismo «reparto»), siempre en negativo."
+    }
+   }
   ]
  }
 }
