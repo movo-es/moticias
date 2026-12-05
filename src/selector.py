@@ -16,6 +16,7 @@ Perfil (todas las claves son opcionales salvo id):
  "filters": {
    "kinds": ["noticia","analisis","reportaje"],  "sections": ["tierra","regulacion"],
    "subsectors": ["autobús","carretera"],         "modos": ["tierra"],
+   "modos_transporte": ["autobus"], "temas": ["concesiones"], "territorios": ["andalucia","estado"],
    "tags_include": [], "tags_exclude": [],        "keywords": ["concesión","mapa concesional"],
    "keywords_exclude": [], "campaigns": [],        "relevance_min": "MEDIA", "days": 14
  },
@@ -90,6 +91,11 @@ def pasa_pieza(a, f, hasta, desde):
         return False
     if f.get("modos") and modo_de(a) not in f["modos"]:
         return False
+    # Tres ejes de la taxonomía (cambio `edicion-apetam`, 05-12-2026): basta con coincidir en uno de los valores de cada eje pedido.
+    # En la pieza, los modos de transporte están en `modos` (la `modo` antigua es el medio: tierra, mar, aire).
+    for eje, campo in (("modos_transporte", "modos"), ("temas", "temas"), ("territorios", "territorios")):
+        if f.get(eje) and not set(f[eje]) & set(a.get(campo) or []):
+            return False
     tags = [norm(t) for t in (a.get("tags") or [])]
     if f.get("tags_include") and not any(norm(t) in tags for t in f["tags_include"]):
         return False
@@ -171,6 +177,7 @@ def resumen_pieza(a, base_url):
         "summary": a.get("summary"), "key_fact": a.get("key_fact"), "date": a.get("date"),
         "published_at": a.get("published_at"), "relevance": a.get("relevance"), "tags": a.get("tags") or [],
         "author": a.get("author"), "campaign": a.get("campaign"),
+        "modos": a.get("modos") or [], "temas": a.get("temas") or [], "territorios": a.get("territorios") or [],
         "image": (a.get("image") or {}).get("src") if isinstance(a.get("image"), dict) else None,
         "image_credit": (a.get("image") or {}).get("credit") if isinstance(a.get("image"), dict) else None,
         "url": a.get("ghost_url") or (base_url.rstrip("/") + "/" + a["id"] + "/"),

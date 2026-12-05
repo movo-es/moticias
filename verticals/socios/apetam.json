@@ -1,0 +1,305 @@
+{
+ "id": "apetam",
+ "nota": "Configuración de la edición «Moticias Apetam» y del directorio de operadores socios (cambio OpenSpec `edicion-apetam`, 05-12-2026). Nada de Apetam va en el código: todo sale de aquí. La parte común de las ediciones co-branded (página /<slug>/ de noticias, suscripción con origen, menú temporal) es del cambio `ediciones-co-branded`.",
+ "estado": "propuesta",
+ "socio": {
+  "nombre_corto": "APETAM",
+  "nombre": "Asociación Provincial de Empresas de Transporte y Agencias de Málaga",
+  "web": "https://apetam.org/",
+  "sede_publica": "Avenida de la Aurora, 59 · 29006 Málaga",
+  "desde": "1976",
+  "miembro_de": [
+   "FEDINTRA",
+   "CONFEBUS"
+  ],
+  "logo_url": "https://apetam.org/wp-content/uploads/2025/04/Diseno-sin-titulo-67.png",
+  "logo_nota": "Logotipo en color en apetam.org (05-12-2026). Pendiente: que APETAM mande su logo en blanco (SVG o PNG) para el formato negativo; se sube a Ghost y su URL va en logo_negativo_url. Hasta entonces la cabecera pone «APETAM» como marca de texto.",
+  "fuente": "https://apetam.org/conocenos/ (consultado el 05-12-2026)",
+  "condiciones": "por decidir: gratis o de pago (pregunta abierta a Rainer, 05-12-2026)",
+  "logo_negativo_url": ""
+ },
+ "marca": {
+  "nombre_edicion": "Moticias Apetam",
+  "lema": "Autobuses, autocares y transporte público de Málaga y Andalucía, cada día",
+  "acento": "#0f3d6e",
+  "acento_nota": "Azul provisional hasta que APETAM confirme su color; el contraste con blanco se comprueba en las pruebas (mínimo 4,5:1).",
+  "fondo_negativo": "#0b1b2b",
+  "pie": "Una edición de MOTICIAS para los socios de APETAM. La redacción es independiente: APETAM no elige ni revisa las noticias."
+ },
+ "edicion": {
+  "slug": "apetam",
+  "url": "https://www.moticias.com/apetam/",
+  "etiqueta_origen": "origen:apetam",
+  "filtro": {
+   "modos_transporte": [
+    "autobus",
+    "transporte-demanda",
+    "carretera"
+   ],
+   "temas": [],
+   "territorios": [
+    "andalucia",
+    "estado"
+   ],
+   "territorio_principal": "andalucia",
+   "palabras_destacadas": [
+    "Málaga",
+    "Costa del Sol",
+    "Axarquía",
+    "Antequera",
+    "Ronda",
+    "Marbella",
+    "Vélez-Málaga",
+    "Consorcio de Transporte Metropolitano del Área de Málaga",
+    "EMT Málaga",
+    "transporte escolar",
+    "concesión",
+    "concesiones",
+    "mapa concesional",
+    "transporte a la demanda",
+    "estación de autobuses",
+    "BOJA",
+    "Junta de Andalucía"
+   ],
+   "palabras_excluidas": [
+    "camión",
+    "mercancías"
+   ],
+   "nota": "Entra una pieza con alguno de esos modos y de Andalucía o de ámbito estatal (la norma estatal afecta a todos los operadores). Las palabras destacadas la suben en el orden; Málaga va primero."
+  },
+  "secciones": [
+   {
+    "id": "malaga",
+    "titulo": "Málaga y su provincia",
+    "palabras": [
+     "Málaga",
+     "Costa del Sol",
+     "Axarquía",
+     "Antequera",
+     "Ronda",
+     "Marbella",
+     "Vélez-Málaga",
+     "EMT Málaga",
+     "Consorcio de Transporte Metropolitano del Área de Málaga"
+    ]
+   },
+   {
+    "id": "concesiones",
+    "titulo": "Concesiones y contratos",
+    "temas": [
+     "concesiones"
+    ]
+   },
+   {
+    "id": "escolar",
+    "titulo": "Transporte escolar",
+    "palabras": [
+     "transporte escolar",
+     "rutas escolares",
+     "escolar"
+    ]
+   },
+   {
+    "id": "demanda",
+    "titulo": "Transporte a la demanda",
+    "modos_transporte": [
+     "transporte-demanda"
+    ],
+    "palabras": [
+     "a la demanda",
+     "Rural Conectada"
+    ]
+   },
+   {
+    "id": "andalucia",
+    "titulo": "Andalucía",
+    "territorios": [
+     "andalucia"
+    ]
+   },
+   {
+    "id": "estado",
+    "titulo": "Normativa estatal",
+    "territorios": [
+     "estado"
+    ],
+    "temas": [
+     "regulacion"
+    ]
+   }
+  ],
+  "minimo_diario": {
+   "regla": "La edición diaria de MOTICIAS busca cada día al menos un hecho de este filtro con fuente primaria (BOJA, BOP de Málaga, Plataforma de Contratación, Junta, Consorcio, ayuntamientos, CONFEBUS). Si no lo hay, no se escribe nada para cumplir: la página enseña la última pieza con su fecha.",
+   "fuentes_a_mirar": [
+    {
+     "nombre": "BOJA",
+     "url": "https://www.juntadeandalucia.es/eboja.html"
+    },
+    {
+     "nombre": "BOP de Málaga",
+     "url": "https://www.bopmalaga.es/"
+    },
+    {
+     "nombre": "Consejería de Fomento, Articulación del Territorio y Vivienda",
+     "url": "https://www.juntadeandalucia.es/organismos/fomentoarticulaciondelterritorioyvivienda.html"
+    },
+    {
+     "nombre": "Consorcio de Transporte Metropolitano del Área de Málaga",
+     "url": "https://ctmam.es/"
+    },
+    {
+     "nombre": "Plataforma de Contratación del Sector Público",
+     "url": "https://contrataciondelestado.es/"
+    },
+    {
+     "nombre": "Diputación de Málaga",
+     "url": "https://www.malaga.es/"
+    },
+    {
+     "nombre": "CONFEBUS",
+     "url": "https://confebus.org/"
+    },
+    {
+     "nombre": "APETAM · Noticias",
+     "url": "https://apetam.org/noticias/"
+    }
+   ]
+  }
+ },
+ "boletin": {
+  "perfil": "data/perfiles/apetam.json",
+  "cadencia": "semanal",
+  "nota": "Resumen semanal por correo para los socios suscritos, con el empaquetador de las ediciones a medida. Nunca sale sin revisión."
+ },
+ "directorio": {
+  "url": "https://www.moticias.com/apetam/socios/",
+  "datos": "data/operadores/apetam/",
+  "titulo": "Operadores socios de APETAM",
+  "entradilla": "Empresas de autobús y autocar asociadas a APETAM, con su flota, sus servicios y la zona en la que trabajan. Cada ficha la aprueba la propia empresa y se corrige cuando quiera.",
+  "servicios": [
+   {
+    "id": "discrecional",
+    "nombre": "Discrecional y grupos"
+   },
+   {
+    "id": "turistico",
+    "nombre": "Turístico y excursiones"
+   },
+   {
+    "id": "regular",
+    "nombre": "Regular de uso general"
+   },
+   {
+    "id": "urbano",
+    "nombre": "Urbano"
+   },
+   {
+    "id": "escolar",
+    "nombre": "Escolar"
+   },
+   {
+    "id": "trabajadores",
+    "nombre": "Trabajadores"
+   },
+   {
+    "id": "demanda",
+    "nombre": "A la demanda"
+   },
+   {
+    "id": "pmr",
+    "nombre": "Personas con movilidad reducida"
+   },
+   {
+    "id": "lanzadera",
+    "nombre": "Lanzaderas y traslados de aeropuerto"
+   },
+   {
+    "id": "eventos",
+    "nombre": "Eventos y congresos"
+   }
+  ],
+  "vehiculos": [
+   {
+    "id": "turismo_vtc",
+    "nombre": "Turismo o VTC (hasta 9 plazas)"
+   },
+   {
+    "id": "microbus",
+    "nombre": "Microbús (10 a 22 plazas)"
+   },
+   {
+    "id": "midibus",
+    "nombre": "Midibús (23 a 39 plazas)"
+   },
+   {
+    "id": "autocar",
+    "nombre": "Autocar (40 a 59 plazas)"
+   },
+   {
+    "id": "gran_turismo",
+    "nombre": "Gran turismo o dos pisos (60 plazas o más)"
+   },
+   {
+    "id": "urbano",
+    "nombre": "Autobús urbano"
+   },
+   {
+    "id": "adaptado",
+    "nombre": "Adaptado para silla de ruedas"
+   },
+   {
+    "id": "cero_emisiones",
+    "nombre": "Eléctrico o de hidrógeno"
+   }
+  ],
+  "certificados": [
+   "ISO 9001",
+   "ISO 14001",
+   "ISO 39001",
+   "ISO 45001",
+   "Q de Calidad Turística",
+   "UNE 13816"
+  ],
+  "campos_publicos": [
+   "nombre",
+   "nombre_comercial",
+   "web",
+   "telefono_empresa",
+   "correo_empresa",
+   "municipio",
+   "zona",
+   "desde",
+   "servicios",
+   "flota",
+   "certificados",
+   "idiomas",
+   "presentacion",
+   "logo_url",
+   "sello"
+  ],
+  "campos_privados": [
+   "contacto_persona",
+   "tecnologia",
+   "capacidad_libre",
+   "intereses",
+   "notas_movenbus"
+  ],
+  "nota_privacidad": "En la ficha pública solo van datos de la empresa. Si el socio es un autónomo (persona física), su ficha solo se publica con su permiso expreso y sin domicilio. Los datos de la persona de contacto nunca se publican."
+ },
+ "movenbus": {
+  "uso_de_los_perfiles": "Movenbus puede usar los datos de un perfil para conocer el mercado y ofrecer sus servicios solo si la empresa marca la casilla de cesión. Sin la casilla, Movenbus solo ve agregados de cinco empresas o más.",
+  "minimo_agregado": 5,
+  "sello_activo": false,
+  "sello_reglas": "docs/movenbus/sello.md"
+ },
+ "formulario": {
+  "segundos_minimos": 8,
+  "maximo_por_origen_dia": 5,
+  "permisos": {
+   "tratamiento": "He leído la información sobre protección de datos y acepto que MOTICIAS (Avionline S.L.) trate estos datos para preparar y publicar la ficha de mi empresa. (Obligatoria)",
+   "publicacion": "Autorizo publicar la ficha de mi empresa en moticias.com/apetam/socios/ cuando la haya revisado. Puedo corregirla o retirarla cuando quiera.",
+   "movenbus": "Acepto que MOTICIAS comunique los datos de esta ficha a Movenbus para que me haga llegar propuestas de servicio y analice el mercado del transporte en autobús. Puedo retirarlo cuando quiera. (Opcional)",
+   "boletin": "Quiero recibir la edición «Moticias Apetam» por correo. (Opcional)"
+  }
+ }
+}

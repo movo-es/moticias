@@ -1,0 +1,16 @@
+{
+ "id": "ejemplo-transportes-axarquia",
+ "socio": "apetam",
+ "estado": "ejemplo",
+ "nota": "EMPRESA INVENTADA para la maqueta y las pruebas. Nunca se publica (estado «ejemplo»).",
+ "nombre": "Transportes Axarquía S.L. (ejemplo)",
+ "municipio": "Vélez-Málaga",
+ "zona": "Axarquía",
+ "desde": "2004",
+ "servicios": ["regular", "escolar", "demanda", "pmr"],
+ "flota": {"microbus": 5, "midibus": 2, "autocar": 6, "adaptado": 3},
+ "presentacion": "Líneas regulares de la comarca y transporte a la demanda en núcleos pequeños. Datos inventados.",
+ "es_autonomo": false,
+ "fuentes": [{"dato": "todo", "fuente": "inventado para la maqueta", "fecha": "2026-12-05"}],
+ "actualizado_at": "2026-12-05"
+}

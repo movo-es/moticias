@@ -14,6 +14,10 @@
   "api/agenda.py": {
    "includeFiles": "{src/**,verticals/**,data/eventos/**,portal/spain.js}",
    "maxDuration": 60
+  },
+  "api/socios.py": {
+   "includeFiles": "{src/**,verticals/**,data/operadores/**,data/perfiles/**}",
+   "maxDuration": 30
   }
  },
  "headers": [

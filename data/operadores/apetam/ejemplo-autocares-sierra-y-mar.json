@@ -1,0 +1,24 @@
+{
+ "id": "ejemplo-autocares-sierra-y-mar",
+ "socio": "apetam",
+ "estado": "ejemplo",
+ "nota": "EMPRESA INVENTADA para la maqueta y las pruebas. Nunca se publica (estado «ejemplo»).",
+ "nombre": "Autocares Sierra y Mar S.L. (ejemplo)",
+ "nombre_comercial": "Sierra y Mar (ejemplo)",
+ "municipio": "Antequera",
+ "zona": "Comarca de Antequera, Costa del Sol y aeropuerto de Málaga",
+ "web": "https://www.moticias.com/apetam/",
+ "desde": "1987",
+ "servicios": ["discrecional", "escolar", "trabajadores", "lanzadera", "turistico"],
+ "flota": {"microbus": 3, "midibus": 4, "autocar": 11, "gran_turismo": 2, "adaptado": 4, "cero_emisiones": 1},
+ "certificados": ["ISO 9001", "ISO 14001"],
+ "idiomas": ["español", "inglés"],
+ "presentacion": "Empresa familiar de transporte discrecional y escolar. Ficha de ejemplo para enseñar cómo se verá el directorio: los datos son inventados.",
+ "sello": [
+  {"tipo": "certificado", "desde": "2026-12-01", "hasta": "2027-11-30", "alcance": "Documentación, seguros y flota comprobados por Movenbus", "verificar": "https://www.moticias.com/apetam/socios/"},
+  {"tipo": "disponible", "desde": "2026-12-01", "hasta": "2027-11-30", "alcance": "Se puede pedir presupuesto en Movenbus", "verificar": "https://www.moticias.com/apetam/socios/"}
+ ],
+ "es_autonomo": false,
+ "fuentes": [{"dato": "todo", "fuente": "inventado para la maqueta", "fecha": "2026-12-05"}],
+ "actualizado_at": "2026-12-05"
+}
