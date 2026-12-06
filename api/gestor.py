@@ -2072,10 +2072,13 @@ def formato_al_dia(maximo=20):
         return {"ok": False, "error": "faltan GHOST_URL o GHOST_ADMIN_KEY"}
     base, marca, viejas, pagina = G.admin_base(url.rstrip("/")), 'data-fmt="%s"' % G.FORMATO, [], 1
     while pagina and pagina <= 20:
-        st, r = G.api("GET", "%s/ghost/api/admin/posts/?limit=50&page=%d&formats=html&fields=slug,html" % (base, pagina), G.ghost_token(key))
+        st, r = G.api("GET", "%s/ghost/api/admin/posts/?limit=50&page=%d&formats=html&fields=slug,html,feature_image" % (base, pagina), G.ghost_token(key))
         if st != 200:
             return {"ok": False, "error": "no se pudieron leer los posts de Ghost (%s)" % st}
-        viejas += [p["slug"] for p in r.get("posts") or [] if marca not in (p.get("html") or "")
+        # También las que llevan una foto de Wikimedia en un ancho no estándar, que Wikimedia ya no sirve (6-12-2026: la
+        # apertura de CAF salía sin foto y con su texto encima del titular): al republicar, imagen_ghost pide el estándar.
+        viejas += [p["slug"] for p in r.get("posts") or [] if (marca not in (p.get("html") or "")
+                   or (p.get("feature_image") and G.miniatura_estandar(p["feature_image"]) != p["feature_image"]))
                    and os.path.exists(os.path.join(ROOT, "data", "articles", p["slug"] + ".json"))]
         pagina = (((r.get("meta") or {}).get("pagination") or {}).get("next"))
     random.shuffle(viejas)  # una pieza que falle no bloquea a las demás en la pasada siguiente

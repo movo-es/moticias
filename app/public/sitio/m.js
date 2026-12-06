@@ -108,7 +108,7 @@
       }
     }
     var st = d.createElement("style");
-    st.textContent = ".mtx-sinfoto{background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.08) 1px,transparent 0) 0 0/14px 14px,linear-gradient(135deg,#12344d,#0d1b2a)!important}";
+    st.textContent = "section.cover img,figure img,.card img{color:transparent}.mtx-sinfoto{background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.08) 1px,transparent 0) 0 0/14px 14px,linear-gradient(135deg,#12344d,#0d1b2a)!important}";
     d.head.appendChild(st);
     [].forEach.call(d.querySelectorAll("img"), function (img) {
       var s = img.getAttribute("src"), ss = img.getAttribute("srcset");
@@ -117,6 +117,10 @@
       if (img.complete && img.getAttribute("src") && !img.naturalWidth && !/upload\.wikimedia\.org/.test(img.getAttribute("src"))) sinFoto(img);
     });
     d.addEventListener("error", function (e) { var t = e.target; if (t && t.tagName === "IMG") sinFoto(t); }, true);
+    // Por si el fallo llegó antes que este guion o la foto nueva tampoco carga: repaso al terminar de cargar la página.
+    function repaso() { [].forEach.call(d.querySelectorAll("img"), function (img) { if (img.complete && img.getAttribute("src") && !img.naturalWidth) sinFoto(img); }); }
+    window.addEventListener("load", function () { repaso(); setTimeout(repaso, 2500); });
+    if (d.readyState === "complete") setTimeout(repaso, 1500);
     window.mtxArreglaUrlFoto = arreglaUrl;
   })();
 
