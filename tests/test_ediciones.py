@@ -96,6 +96,17 @@ assert any("respuesta" in x for x in _er) and any("enlace" in x for x in _er), _
 print("ediciones especiales: campos propios en orden")
 
 
+# foto_portada y filtro.primero (hilo de Apetam, 05-12-2026)
+_hoy = "2026-12-05"
+_pz = [{"id": "a", "url": "https://www.moticias.com/a/", "t": "Pieza estatal con foto", "d": "2026-12-05", "tr": ["estado"], "gi": "https://x.test/a.jpg"},
+       {"id": "b", "url": "https://www.moticias.com/b/", "t": "Pieza andaluza sin foto", "d": "2026-12-02", "tr": ["andalucia"]},
+       {"id": "c", "url": "https://www.moticias.com/c/", "t": "Pieza andaluza vieja", "d": "2026-11-01", "tr": ["andalucia"], "gi": "https://x.test/c.jpg"}]
+ab, _, _ = ED._reparto(_pz, None, _hoy); assert ab["id"] == "a"
+ab, _, _ = ED._reparto(_pz, ["andalucia"], _hoy); assert ab["id"] == "b", ab
+ab, _, _ = ED._reparto(_pz[:1] + _pz[2:], ["andalucia"], _hoy); assert ab["id"] == "a"  # la andaluza de hace un mes no abre
+_v3 = _cp.deepcopy(_v); _v3["ediciones_especiales"]["lista"] = [dict(_e, foto_portada="http://no.test/x.jpg")]
+assert any("foto_portada" in x for x in ED.validar(_v3))
+print("ediciones especiales: foto de portada y territorio que abre en orden")
 # Fotos de las tarjetas (6-12-2026: en producción todas salían con la caja «MOTICIAS» porque el índice llegaba sin `gi`)
 import json
 _fotos = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "portal", "img", "ghost-urls.json"), encoding="utf-8"))
