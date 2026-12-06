@@ -54,6 +54,7 @@ class VozDesdeElPanel(unittest.TestCase):
 
     def _aprobar(self, cuando):
         pieza = GS.voz_nueva_pieza({"title": "El autobús de empresa no es un lujo", "body_md": TEXTO}, "prueba")
+        pieza["image"] = "/content/images/prueba.jpg"  # sin imagen no sale (decisión de Rainer, 30-11-2026)
         GS.leer = lambda ruta, repo=None: (copy.deepcopy(pieza), "sha1")
         cuerpo = {"id": pieza["id"], "accion": "publicar", "texto_ok": True, "imagen_ok": True}
         if cuando:
@@ -80,6 +81,7 @@ class VozDesdeElPanel(unittest.TestCase):
 
     def test_una_subida_que_fallo_se_sabe_y_se_reintenta(self):
         pieza = GS.voz_nueva_pieza({"title": "El autobús de empresa no es un lujo", "body_md": TEXTO}, "prueba")
+        pieza["image"] = "/content/images/prueba.jpg"  # sin imagen no sale (decisión de Rainer, 30-11-2026)
         pieza["status"] = "publicado"
         self._registro([{"objeto": pieza["id"], "accion": "redaccion_publicar", "detalle": {"ghost": False, "commit": "abc"}, "at": "2026-11-16T14:41:46+00:00"}])
         self.assertEqual(list(GS.subidas_fallidas()), [pieza["id"]])
@@ -117,6 +119,7 @@ class VozDesdeElPanel(unittest.TestCase):
 
     def test_sin_marcar_el_texto_no_se_aprueba(self):
         pieza = GS.voz_nueva_pieza({"title": "El autobús de empresa no es un lujo", "body_md": TEXTO}, "prueba")
+        pieza["image"] = "/content/images/prueba.jpg"  # sin imagen no sale (decisión de Rainer, 30-11-2026)
         GS.leer = lambda ruta, repo=None: (copy.deepcopy(pieza), "sha1")
         self.assertEqual(GS.accion_redaccion(SES, {"id": pieza["id"], "accion": "publicar", "cuando": "ahora"}, {})[0], 400)
         self.assertFalse(self.subidas)
