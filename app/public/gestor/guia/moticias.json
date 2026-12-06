@@ -1,0 +1,204 @@
+{
+ "norma": "movo-es/centro docs/normas/guias.md · 1.0",
+ "producto": "moticias",
+ "nombre": "MOTICIAS",
+ "lema": "Con M de Movilidad. Gestor de la redacción.",
+ "marca": {
+  "color": "#1c6b4a",
+  "color2": "#c0392b",
+  "suave": "#eef5f1",
+  "tinta": "#14402c",
+  "letra": "system-ui, sans-serif"
+ },
+ "papeles": {
+  "superadmin": {
+   "nombre": "Editor jefe",
+   "categoria": 1,
+   "explicacion": "Solo él publica, retira y cambia equipo y productos."
+  },
+  "editor": {
+   "nombre": "Editor",
+   "categoria": 3,
+   "explicacion": "Propone piezas, lanza barridos y restaura."
+  },
+  "comercial": {
+   "nombre": "Comercial",
+   "categoria": 3,
+   "explicacion": "Propone y lleva CRM y contratos."
+  },
+  "oficina": {
+   "nombre": "Oficina",
+   "categoria": 3,
+   "explicacion": "CRM y notas de prensa pagadas."
+  }
+ },
+ "bienvenida": {
+  "*": [
+   {
+    "titulo": "Hola. Este es el gestor de MOTICIAS.",
+    "texto": "La edición de la mañana sale sola. Aquí llega lo que espera a una persona: la **cola del editor**, la publicidad, el CRM y la prensa.",
+    "ir": "/gestor/?vista=cola"
+   },
+   {
+    "titulo": "La voz del editor",
+    "texto": "Arriba de la cola, las columnas de opinión que esperan aprobación, con su imagen.",
+    "ir": "/gestor/?vista=cola"
+   },
+   {
+    "titulo": "Cuando dudes, pregúntame",
+    "texto": "Escribe «encargar una noticia» o «iniciar un barrido» en **¿Qué quieres hacer?**."
+   }
+  ]
+ },
+ "secciones": [
+  {
+   "id": "redaccion",
+   "titulo": "Redacción",
+   "funciones": [
+    {
+     "titulo": "Cola del editor",
+     "texto": "Temas que esperan: confirmar, archivar o corregir etiquetas.",
+     "ir": "/gestor/?vista=cola",
+     "categorias": [
+      1,
+      3
+     ]
+    },
+    {
+     "titulo": "Nueva columna",
+     "texto": "«La voz del editor»: tema y enfoque, o escrita por ti.",
+     "ir": "/gestor/?vista=cola&voz=nueva",
+     "papeles": [
+      "superadmin"
+     ]
+    },
+    {
+     "titulo": "Restaurar",
+     "texto": "Versiones anteriores de piezas y fichas.",
+     "ir": "/gestor/?vista=restaurar",
+     "papeles": [
+      "superadmin",
+      "editor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "negocio",
+   "titulo": "Negocio",
+   "funciones": [
+    {
+     "titulo": "CRM",
+     "texto": "Anunciantes, patrocinadores, suscriptores y contratos.",
+     "ir": "/gestor/?vista=crm",
+     "categorias": [
+      1,
+      3
+     ]
+    },
+    {
+     "titulo": "Equipo",
+     "texto": "Cuentas del equipo e invitaciones.",
+     "ir": "/gestor/?vista=equipo",
+     "papeles": [
+      "superadmin"
+     ]
+    },
+    {
+     "titulo": "SEO y asistentes",
+     "texto": "Si los asistentes de IA citan moticias.com.",
+     "ir": "/gestor/?vista=seo",
+     "papeles": [
+      "superadmin"
+     ]
+    }
+   ]
+  }
+ ],
+ "tareas": [
+  {
+   "id": "encargar-noticia",
+   "titulo": "Encargar una noticia",
+   "palabras": [
+    "noticia",
+    "encargar",
+    "nueva",
+    "pieza",
+    "enlace"
+   ],
+   "pasos": [
+    {
+     "texto": "Abre el gestor y pulsa **Nueva noticia**.",
+     "ir": "/gestor/?vista=cola",
+     "hecho": {
+      "ruta": "/gestor/?vista=cola"
+     }
+    },
+    {
+     "texto": "Pega el texto o el enlace. La redacción horaria la investiga en fuente primaria."
+    },
+    {
+     "texto": "Te avisa cuando está publicada o si espera tu aprobación."
+    }
+   ],
+   "papeles": [
+    "superadmin",
+    "editor"
+   ]
+  },
+  {
+   "id": "barrido",
+   "titulo": "Iniciar un barrido de noticias ahora",
+   "palabras": [
+    "barrido",
+    "batida",
+    "ahora",
+    "urgente"
+   ],
+   "pasos": [
+    {
+     "texto": "Pulsa **Iniciar barrido de noticias ahora** en el gestor.",
+     "ir": "/gestor/?vista=cola",
+     "hecho": {
+      "ruta": "/gestor/?vista=cola"
+     }
+    },
+    {
+     "texto": "La siguiente pasada lo recoge y te avisa del resultado."
+    }
+   ],
+   "papeles": [
+    "superadmin",
+    "editor"
+   ]
+  },
+  {
+   "id": "aprobar-columna",
+   "titulo": "Aprobar una columna de «La voz del editor»",
+   "palabras": [
+    "columna",
+    "opinion",
+    "voz",
+    "aprobar"
+   ],
+   "pasos": [
+    {
+     "texto": "Abre la cola: la tarjeta «La voz del editor» está arriba.",
+     "ir": "/gestor/?vista=cola",
+     "hecho": {
+      "ruta": "/gestor/?vista=cola"
+     }
+    },
+    {
+     "texto": "Aprueba el texto y la imagen por separado. Sin imagen no se puede aprobar."
+    },
+    {
+     "texto": "Elige «Publicar ahora» o el lunes a las 8:00."
+    }
+   ],
+   "papeles": [
+    "superadmin"
+   ]
+  }
+ ]
+}
