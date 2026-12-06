@@ -1,6 +1,6 @@
-"""Pruebas sin red de la categoría común de cada papel (cambio OpenSpec `categorias-de-papeles`, 5-12-2026).
+"""Pruebas sin red de la categoría común de cada rol (cambio OpenSpec `categorias-de-roles`, 5-12-2026).
 
-  python3 -I tests/test_papeles.py
+  python3 -I tests/test_roles.py
 """
 import os, sys, unittest
 

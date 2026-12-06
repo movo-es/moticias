@@ -80,7 +80,7 @@ Con la sesión de Claude abierta, el artefacto detecta al propietario y muestra 
 - **Agenda**: plazos y fechas.
 - **Agenda de eventos** (gestor móvil, pestaña «Agenda»; cambio `agenda-de-eventos`): cola «Por revisar» (lo que suben los organizadores por «Subir mi evento» y lo que encuentra el barrido de los lunes), publicados con filtros, por confirmar, retirados, «Organizadores y responsables» y alta manual. Publicar, retirar y restaurar: solo el editor jefe. La pantalla «Inicio» del gestor reúne el bloque «Agenda» (próximos 14 días, pendientes, sin responsable, sin contacto, enlaces caídos, cambios detectados, último barrido) y las cifras de las demás áreas.
 
-- **Equipo** (gestor móvil, solo el editor jefe): cada perfil lleva además su categoría común del ecosistema, que es la que usan el centro de coordinación y las auditorías: editor jefe → «Superadmin de la solución»; editor, comercial y oficina → «Equipo» (cambio `categorias-de-papeles`, 5-12-2026; norma en `movo-es/centro`, `docs/normas/papeles.md`). Es informativa: no cambia lo que puede hacer nadie.
+- **Equipo** (gestor móvil, solo el editor jefe): cada perfil lleva además su categoría común del ecosistema, que es la que usan el centro de coordinación y las auditorías: editor jefe → «Superadmin de la solución»; editor, comercial y oficina → «Equipo» (cambio `categorias-de-roles`, 5-12-2026; norma en `movo-es/centro`, `docs/normas/papeles.md`). Es informativa: no cambia lo que puede hacer nadie.
 
 Desde cada pieza, el enlace «Editar esta pieza» abre su formulario. Los cambios se guardan en la base al instante y los ven todos los lectores en la siguiente carga.
 

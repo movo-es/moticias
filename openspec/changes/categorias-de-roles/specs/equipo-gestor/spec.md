@@ -1,7 +1,7 @@
-# Capacidad: equipo del gestor (cambio `categorias-de-papeles`)
+# Capacidad: equipo del gestor (cambio `categorias-de-roles`)
 
 ## ADDED Requisito: categoría común de cada perfil
-Cada perfil del gestor pertenece a una categoría común del ecosistema, según la norma del centro de coordinación (`movo-es/centro`, `docs/normas/papeles.md`, versión 1.0.0):
+Cada perfil del gestor pertenece a una categoría común del ecosistema, según la norma de roles del centro de coordinación (`movo-es/centro`, `docs/normas/papeles.md`, versión 1.0.0):
 
 | Perfil | Categoría común |
 |---|---|
@@ -19,4 +19,4 @@ La categoría es informativa: no da ni quita ningún permiso y no cambia el nomb
 
 #### Escenario: perfil nuevo
 - CUANDO se añade un perfil nuevo al gestor
-- ENTONCES lleva su categoría en el mismo cambio y entra en `datos/papeles.json` del centro; si no, `tests/test_papeles.py` falla
+- ENTONCES lleva su categoría en el mismo cambio y entra en `datos/papeles.json` del centro; si no, `tests/test_roles.py` falla

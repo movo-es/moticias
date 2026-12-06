@@ -1504,7 +1504,7 @@ async function verEquipo() {
   let d; try { d = await api("equipo"); } catch (e) { if (e.message !== "sin sesión") app.innerHTML = `<div class="card">${E(e.message)}</div>`; return; }
   let cp = null; try { cp = await api("copias"); } catch (e) { cp = null; }
   setTimeout(() => { const b = $("#paviso"); if (b) b.onclick = async () => { b.disabled = true; try { const r = await api("probar_aviso", {}); $("#raviso").innerHTML = r.ok ? `<p class="okbox">Enviado a ${E(r.para.join(", "))}. Mira tu bandeja (y spam) en un minuto.</p>` : `<p class="warn">Brevo no lo ha enviado: ${E(r.detalle)}</p>`; } catch (e) { $("#raviso").innerHTML = `<p class="warn">${E(e.message)}</p>`; } b.disabled = false; }; }, 0);
-  // Categoría común del ecosistema (cambio categorias-de-papeles, 5-12-2026): solo informativa y solo aquí, en «Equipo».
+  // Categoría común del ecosistema (cambio categorias-de-roles, 5-12-2026): solo informativa y solo aquí, en «Equipo».
   const CAT = k => { const c = ((d.perfiles || {})[k] || {}).categoria; return c == null ? "" : `${(d.categorias || {})[c] || ""} (${c})`; };
   const sel = (id, v) => `<select data-perfil="${id}">${Object.keys(PERF).map(k => `<option value="${k}" ${k===v?"selected":""}>${PERF[k]}</option>`).join("")}</select>`;
   app.innerHTML = (d.accesible ? "" : `<div class="card" style="border-color:#e7c48d"><b>Falta dónde guardar el equipo</b><p class="mute">El equipo se guarda en la base privada del gestor; mientras no esté conectada, en ${E(d.almacen || d.repositorio)}, al que la llave de GitHub del gestor aún no llega.</p></div>`)
@@ -1521,7 +1521,7 @@ async function verEquipo() {
       <div class="row" style="margin-top:10px">${p.estado==="suspendida" ? `<button class="b2" data-acc="reactivar">Reactivar</button>` : `<button class="b2 bad" data-acc="suspender">Suspender</button>`}
       <button class="b2" data-acc="nuevo_enlace">${p.estado==="invitada" ? "Nuevo enlace de invitación" : "Enlace para cambiar la contraseña"}</button></div><div class="enl"></div></div>`).join("")
     : `<div class="vacio">Todavía no hay nadie. Empieza por darte de alta tú mismo como editor jefe.</div>`)
-  + `<div class="card mute"><b>Perfiles</b><br>${Object.keys(PERF).map(k => `<b>${PERF[k]}</b>: ${PERF_TXT[k]}${CAT(k) ? ` <span class="mute">· categoría común: ${E(CAT(k))}</span>` : ""}`).join("<br>")}<br><span class="mute">La categoría común ordena los papeles de todos los proyectos del grupo para el centro de coordinación y las auditorías; no cambia lo que puede hacer cada persona.</span></div>`;
+  + `<div class="card mute"><b>Perfiles</b><br>${Object.keys(PERF).map(k => `<b>${PERF[k]}</b>: ${PERF_TXT[k]}${CAT(k) ? ` <span class="mute">· categoría común: ${E(CAT(k))}</span>` : ""}`).join("<br>")}<br><span class="mute">La categoría común ordena los roles de todos los proyectos del grupo para el centro de coordinación y las auditorías; no cambia lo que puede hacer cada persona.</span></div>`;
   const mostrar = (box, enlace, p) => {
     const txt = `Hola ${p.nombre.split(" ")[0]}: te doy acceso al gestor de MOTICIAS. Crea tu contraseña aquí (el enlace vale 7 días y solo una vez): ${enlace}`;
     box.innerHTML = `<div class="caja"><p class="et">Enlace para ${E(p.nombre)}</p><input readonly value="${E(enlace)}" onclick="this.select()">

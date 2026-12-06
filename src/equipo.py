@@ -15,7 +15,7 @@ Nadie salvo el superadministrador ve ni cambia el equipo. Nunca se borra a nadie
 Los datos de las personas viven en la base privada del gestor (Supabase «moticias», tabla `equipo`) y, si no está
 configurada, en el repositorio privado `movo-es/moticias-equipo`.
 
-Categoría común (cambio `categorias-de-papeles`, 5-12-2026; norma del centro de coordinación, `movo-es/centro`,
+Categoría común (cambio `categorias-de-roles`, 5-12-2026; norma del centro de coordinación, `movo-es/centro`,
 `docs/normas/papeles.md` y `datos/papeles.json`): cada perfil pertenece a una de las nueve categorías comunes del
 ecosistema. El nombre en pantalla no cambia y la categoría no da ni quita ningún permiso: solo se enseña en la pestaña
 «Equipo», que ve el superadministrador.
