@@ -29,13 +29,20 @@ FOTOS_GHOST = {}
 try:
     FOTOS_GHOST = json.load(open(os.path.join(ROOT, "portal", "img", "ghost-urls.json"), encoding="utf-8"))
 except (OSError, ValueError):
-    pass
+    # El gestor en Vercel no lleva portal/ (.vercelignore): sin esta lista el índice salía sin `gi` y las tarjetas de las
+    # secciones y de las ediciones, sin foto (6-12-2026). Se lee entonces del repositorio, como hace ghost_publish.
+    try:
+        import ghost_publish as _GP  # noqa: E402
+        FOTOS_GHOST = _GP.urls_fotos()
+    except Exception:  # noqa: BLE001
+        FOTOS_GHOST = {}
 
 
 def entrada(a, base):
     img = a.get("image") or {}
     src = img.get("src") or ""
-    gi = src if src.startswith("http") else FOTOS_GHOST.get(src[4:]) if src.startswith("img/") else None
+    gi = (src if src.startswith("http") else FOTOS_GHOST.get(src[4:]) if src.startswith("img/")
+          else FOTOS_GHOST.get("b-%s.jpg" % src[7:]) if src.startswith("/_blob/") else None)
     return {
         "id": a["id"], "t": a.get("title"), "k": a.get("kicker"), "s": a.get("subtitle"), "r": recortar(a.get("summary")),
         "d": a.get("date"), "kind": a.get("kind"), "au": a.get("author"), "f": a.get("featured") or 0,
