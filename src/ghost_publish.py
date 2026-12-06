@@ -575,13 +575,25 @@ def _foto_del_repositorio(nombre):
     return ruta
 
 
+ANCHOS_WIKIMEDIA = (120, 250, 330, 500, 960, 1280, 1920, 3840)
+
+
+def miniatura_estandar(url):
+    """Wikimedia solo sirve sin trabas los anchos de miniatura estándar y recorta los demás (una de 1600 px dejó la apertura
+    sin foto el 6-12-2026): se pide el estándar más cercano por debajo. Otras URL, tal cual."""
+    def _a(m):
+        n = int(m.group(2))
+        return m.group(0) if n in ANCHOS_WIKIMEDIA else m.group(1) + "%dpx-" % max([a for a in ANCHOS_WIKIMEDIA if a <= n] or [120])
+    return re.sub(r"(upload\.wikimedia\.org/wikipedia/[^\s\"']*/thumb/[^\s\"']*/)(\d+)px-", _a, url) if url else url
+
+
 def imagen_ghost(a, base_url, token):
     """URL pública de la foto de la pieza en Ghost: la propia si ya es http; si es `img/<nombre>`, la que ya se subió
     (portal/img/ghost-urls.json) o, con token, la sube ahora desde portal/img/ y la anota. Sin foto: None."""
     im = a.get("image") or {}
     src = im.get("src") or ""
     if src.startswith("http"):
-        return src
+        return miniatura_estandar(src)
     if not src.startswith("img/"):
         return None
     nombre = src[4:]

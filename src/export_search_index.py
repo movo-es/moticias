@@ -38,10 +38,18 @@ except (OSError, ValueError):
         FOTOS_GHOST = {}
 
 
+def _estandar(u):
+    try:
+        import ghost_publish as _GP2  # noqa: E402
+        return _GP2.miniatura_estandar(u)
+    except Exception:  # noqa: BLE001
+        return u
+
+
 def entrada(a, base):
     img = a.get("image") or {}
     src = img.get("src") or ""
-    gi = (src if src.startswith("http") else FOTOS_GHOST.get(src[4:]) if src.startswith("img/")
+    gi = (_estandar(src) if src.startswith("http") else FOTOS_GHOST.get(src[4:]) if src.startswith("img/")
           else FOTOS_GHOST.get("b-%s.jpg" % src[7:]) if src.startswith("/_blob/") else None)
     return {
         "id": a["id"], "t": a.get("title"), "k": a.get("kicker"), "s": a.get("subtitle"), "r": recortar(a.get("summary")),

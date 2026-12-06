@@ -374,12 +374,20 @@ def _fotos():
     return _FOTOS
 
 
+def _estandar(u):
+    try:
+        import ghost_publish as GP
+        return GP.miniatura_estandar(u)
+    except Exception:  # noqa: BLE001
+        return u
+
+
 def _img(p):
     if p.get("gi"):
-        return p["gi"]
+        return _estandar(p["gi"])
     s = str(p.get("img") or "")
     if s.startswith("https://"):
-        return s
+        return _estandar(s)
     if s.startswith("img/"):
         return _fotos().get(s[4:])
     if s.startswith("/_blob/"):
