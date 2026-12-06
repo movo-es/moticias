@@ -2850,6 +2850,7 @@ class handler(BaseHTTPRequestHandler):
                     return self._enviar(403, {"error": "solo el superadministrador ve el equipo"})
                 datos, sha = equipo(fresco=True)
                 return self._enviar(200, {"personas": [EQ.publica(p) for p in datos.get("personas", [])], "perfiles": EQ.PERFILES,
+                                          "categorias": EQ.CATEGORIAS,  # categoría común del ecosistema (cambio categorias-de-roles)
                                           "almacen": "base privada" if sha == "bd" else EQUIPO_REPO,
                                           "accesible": sha is not None or gh("GET", "", repo=EQUIPO_REPO)[0] == 200})
             if a == "suscriptores":

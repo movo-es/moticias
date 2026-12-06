@@ -1504,6 +1504,8 @@ async function verEquipo() {
   let d; try { d = await api("equipo"); } catch (e) { if (e.message !== "sin sesión") app.innerHTML = `<div class="card">${E(e.message)}</div>`; return; }
   let cp = null; try { cp = await api("copias"); } catch (e) { cp = null; }
   setTimeout(() => { const b = $("#paviso"); if (b) b.onclick = async () => { b.disabled = true; try { const r = await api("probar_aviso", {}); $("#raviso").innerHTML = r.ok ? `<p class="okbox">Enviado a ${E(r.para.join(", "))}. Mira tu bandeja (y spam) en un minuto.</p>` : `<p class="warn">Brevo no lo ha enviado: ${E(r.detalle)}</p>`; } catch (e) { $("#raviso").innerHTML = `<p class="warn">${E(e.message)}</p>`; } b.disabled = false; }; }, 0);
+  // Categoría común del ecosistema (cambio categorias-de-roles, 5-12-2026): solo informativa y solo aquí, en «Equipo».
+  const CAT = k => { const c = ((d.perfiles || {})[k] || {}).categoria; return c == null ? "" : `${(d.categorias || {})[c] || ""} (${c})`; };
   const sel = (id, v) => `<select data-perfil="${id}">${Object.keys(PERF).map(k => `<option value="${k}" ${k===v?"selected":""}>${PERF[k]}</option>`).join("")}</select>`;
   app.innerHTML = (d.accesible ? "" : `<div class="card" style="border-color:#e7c48d"><b>Falta dónde guardar el equipo</b><p class="mute">El equipo se guarda en la base privada del gestor; mientras no esté conectada, en ${E(d.almacen || d.repositorio)}, al que la llave de GitHub del gestor aún no llega.</p></div>`)
   + `<div class="card"><h2>Correo de avisos</h2><p class="mute">Los avisos del gestor (restauraciones, copias, secciones, menciones) te llegan por correo. Comprueba que salen:</p><p><button class="b2" id="paviso" style="width:100%">Enviar correo de prueba</button></p><div id="raviso"></div></div>`
@@ -1515,10 +1517,11 @@ async function verEquipo() {
   + (d.personas.length ? d.personas.map(p => `<div class="card" data-id="${E(p.id)}"><div class="row" style="justify-content:space-between"><h2>${E(p.nombre)}</h2><span class="chip ${(ESTP[p.estado]||[""])[0]}">${E((ESTP[p.estado]||["",p.estado])[1])}</span></div>
       <p class="mute">${E(p.email)}${p.ultimo_acceso ? " · último acceso " + E(p.ultimo_acceso.slice(0,10)) : ""}${p.estado==="invitada" && p.invitacion_expira ? " · el enlace caduca el " + E(p.invitacion_expira.slice(0,10)) : ""}</p>
       <label>Perfil</label>${sel(p.id, p.perfil)}
+      ${p.categoria ? `<p class="mute" style="margin:4px 0 0">Categoría común: ${E(p.perfil_nombre)} · ${E(p.categoria.nombre)}</p>` : ""}
       <div class="row" style="margin-top:10px">${p.estado==="suspendida" ? `<button class="b2" data-acc="reactivar">Reactivar</button>` : `<button class="b2 bad" data-acc="suspender">Suspender</button>`}
       <button class="b2" data-acc="nuevo_enlace">${p.estado==="invitada" ? "Nuevo enlace de invitación" : "Enlace para cambiar la contraseña"}</button></div><div class="enl"></div></div>`).join("")
     : `<div class="vacio">Todavía no hay nadie. Empieza por darte de alta tú mismo como editor jefe.</div>`)
-  + `<div class="card mute"><b>Perfiles</b><br>${Object.keys(PERF).map(k => `<b>${PERF[k]}</b>: ${PERF_TXT[k]}`).join("<br>")}</div>`;
+  + `<div class="card mute"><b>Perfiles</b><br>${Object.keys(PERF).map(k => `<b>${PERF[k]}</b>: ${PERF_TXT[k]}${CAT(k) ? ` <span class="mute">· categoría común: ${E(CAT(k))}</span>` : ""}`).join("<br>")}<br><span class="mute">La categoría común ordena los roles de todos los proyectos del grupo para el centro de coordinación y las auditorías; no cambia lo que puede hacer cada persona.</span></div>`;
   const mostrar = (box, enlace, p) => {
     const txt = `Hola ${p.nombre.split(" ")[0]}: te doy acceso al gestor de MOTICIAS. Crea tu contraseña aquí (el enlace vale 7 días y solo una vez): ${enlace}`;
     box.innerHTML = `<div class="caja"><p class="et">Enlace para ${E(p.nombre)}</p><input readonly value="${E(enlace)}" onclick="this.select()">
