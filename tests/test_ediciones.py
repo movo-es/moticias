@@ -107,3 +107,19 @@ ab, _, _ = ED._reparto(_pz[:1] + _pz[2:], ["andalucia"], _hoy); assert ab["id"] 
 _v3 = _cp.deepcopy(_v); _v3["ediciones_especiales"]["lista"] = [dict(_e, foto_portada="http://no.test/x.jpg")]
 assert any("foto_portada" in x for x in ED.validar(_v3))
 print("ediciones especiales: foto de portada y territorio que abre en orden")
+# Fotos de las tarjetas (6-12-2026: en producción todas salían con la caja «MOTICIAS» porque el índice llegaba sin `gi`)
+import json
+_fotos = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "portal", "img", "ghost-urls.json"), encoding="utf-8"))
+_k = sorted(_fotos)[0]
+assert ED._img({"img": "img/" + _k}) == _fotos[_k], "img/ sin gi: se resuelve con ghost-urls.json"
+assert ED._img({"img": "img/no-existe.jpg"}) is None
+assert ED.cifra_titular("La Junta pone en servicio en diciembre 695 rutas de autobús") == "695 rutas"
+assert ED.cifra_titular("Adif licita por 4,35 millones los proyectos") == "4,35 millones"
+assert ED.cifra_titular("La zona que basta con declarar") == ""
+_il = ED.ilustracion({"t": "Transportes licita 695 rutas", "mo": ["autobus"], "md": "tierra"})
+assert 'class="ed-ilu"' in _il and "695 rutas" in _il and "<svg" in _il and "Autobús" in _il
+_p = [{"url": "/a/", "t": "A", "d": "2026-12-01", "img": "img/" + _k}, {"url": "/b/", "t": "B", "d": "2026-11-30", "img": "img/" + _k}]
+_us = set()
+_h1, _h2 = ED._tarjeta(_p[0], usadas=_us), ED._tarjeta(_p[1], usadas=_us)
+assert "<img" in _h1 and "<img" not in _h2 and 'class="ed-ilu"' in _h2, "la misma foto no se repite en la página"
+print("ediciones especiales: fotos e ilustraciones en orden")

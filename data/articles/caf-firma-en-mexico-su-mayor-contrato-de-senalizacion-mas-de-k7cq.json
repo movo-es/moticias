@@ -1,0 +1,163 @@
+{
+ "actors": "CAF y su área de señalización (adjudicataria); Secretaría de Infraestructura, Comunicaciones y Transportes (SICT) del Gobierno de México, que fija el calendario de obra; Agencia Reguladora del Transporte Ferroviario (ARTF), contratante del material rodante de los corredores vecinos; Alstom, proveedor de 47 trenes para México–Querétaro–Irapuato y Saltillo–Monterrey–Nuevo Laredo.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "CAF anunció el 3 de diciembre que se ha adjudicado por más de 180 millones de euros el contrato de señalización, telecomunicaciones y control de tráfico del tren de pasajeros Irapuato–Guadalajara, en México. Según la compañía, es el mayor contrato en firme de señalización que ha conseguido hasta la fecha. La línea, de unos 300 kilómetros y once estaciones, une Guanajuato y Jalisco, y sus obras deben empezar este mes, de acuerdo con la Secretaría de Infraestructura, Comunicaciones y Transportes (SICT).\n\n## Los hechos\n\nEl contrato abarca el diseño, el suministro, la instalación y la puesta en servicio de los sistemas de señalización, telecomunicaciones y control de la línea, todos con tecnología propia de CAF. El paquete incluye un puesto central de operaciones y un segundo puesto de respaldo, arquitecturas de alta disponibilidad, soluciones específicas de ciberseguridad y el sistema ERTMS/ETCS de nivel 1 para la supervisión y protección de la marcha de los trenes. El pliego exige además criterios de interoperabilidad, mantenibilidad y gestión de la obsolescencia.\n\nLa compañía no ha identificado en su comunicado al órgano contratante ni ha publicado plazos de suministro o de puesta en servicio. Tampoco consta el importe exacto: solo que supera los 180 millones de euros. Los datos proceden del comunicado de CAF, que recogieron el mismo 3 de diciembre [El CEO](https://elceo.com/negocios/caf-gana-contrato-desenalizacion-telecomunicaciones-tren-irapuato-guadalajara/) y, en inglés, [Railway Age](https://www.railwayage.com/cs/caf-wins-e180mm-plus-signaling-contract-for-mexicos-irapuato-guadalajara-rail-line/) y [Global Railway Review](https://www.globalrailwayreview.com/caf-secures-its-largest-signalling-contract-worth-over-180-million-for-mexicos-irapuato-guadalajara-line/2137171.article); la nota no estaba disponible en la web corporativa en el momento de la consulta.\n\n## La línea\n\nEl trazado recorre Irapuato, Silao, el Aeropuerto Internacional de Guanajuato, León, San Francisco del Rincón, Capilla de Guadalupe, Tepatitlán, Zapotlanejo, Tlaquepaque, Guadalajara y Zapopan. Es un servicio de pasajeros pensado para una demanda superior a 30.000 viajeros diarios. La SICT calcula que, con la red completa en servicio, el viaje entre Ciudad de México y Guadalajara durará algo más de cuatro horas.\n\nIrapuato–Guadalajara prolonga hacia el oeste el corredor México–Querétaro–Irapuato, uno de los dos para los que la Agencia Reguladora del Transporte Ferroviario (ARTF) adjudicó en diciembre de 2025 el material rodante. Aquel contrato, publicado por [Alstom](https://www.alstom.com/es/press-releases-news/2025/12/alstom-suministrara-47-trenes-y-el-mantenimiento-asociado-para-nuevos-corredores-ferroviarios-en-mexico) el 26 de diciembre de 2025, comprende 47 trenes diésel —33 de largo recorrido y 14 de corto recorrido— para México–Querétaro–Irapuato y Saltillo–Monterrey–Nuevo Laredo, con cinco años de mantenimiento integral, por unos 20.200 millones de pesos, alrededor de 920 millones de euros. Se fabricarán en Ciudad Sahagún (Hidalgo) con más de un 76 % de contenido nacional.\n\n## La tecnología\n\n**El nivel 1.** El ERTMS/ETCS de nivel 1 transmite al tren la autorización de movimiento mediante balizas en la vía conectadas a las señales; el equipo embarcado calcula la curva de frenado y frena si el maquinista la rebasa. Es la variante que no necesita radio GSM-R ni sus sucesoras para la protección del tren, y la más extendida en las líneas convencionales que se equipan por primera vez. Para CAF supone vender fuera de Europa un ETCS de desarrollo propio, no integrado a partir de componentes de terceros.\n\n**El mando.** El contrato incluye dos puestos de control con arquitectura redundante, lo que permite mantener la regulación del tráfico ante la caída de uno de ellos. La ciberseguridad aparece como partida específica, un requisito que se ha generalizado en los pliegos de señalización desde que los enclavamientos y los centros de control funcionan sobre redes digitales.\n\n## El contexto\n\nCAF está presente en México desde principios de los años noventa. Ha suministrado trenes para los metros de Ciudad de México y Monterrey, explota la concesión de la línea 1 del Ferrocarril Suburbano del Valle de México, participa en la conexión de esa línea con el Aeropuerto Internacional Felipe Ángeles y en el Tren Interurbano México–Toluca, y fabrica desde 2009 en su planta de Huehuetoca, según recuerda la propia compañía.\n\nEl Gobierno mexicano reparte su programa ferroviario de pasajeros en contratos por tramos y por especialidad —obra civil, material rodante, sistemas—, con plazos de adjudicación cortos. Eso abre la puerta a proveedores que no ganan el lote principal, como ocurre aquí: el material rodante del corredor vecino fue para Alstom y la señalización de esta línea, para CAF.\n\n## Las cifras\n\n- Importe: más de 180 millones de euros.\n- Longitud: unos 300 kilómetros.\n- Estaciones: 11.\n- Demanda de diseño: más de 30.000 viajeros al día.\n- Puestos de control: uno principal y uno de respaldo.\n- Material rodante del corredor vecino: 47 trenes, unos 920 millones de euros (Alstom).\n\n## Qué cambia para la industria\n\nPara los proveedores españoles de señalización, el contrato demuestra que un fabricante integrado —que hace trenes, sistemas y mantenimiento— puede competir en sistemas sin el tren. Para las ingenierías y constructoras con negocio en México, fija un interlocutor tecnológico en una línea cuya obra civil arranca ahora. Para CAF, el reto es de ejecución: cumplir plazos en una red nueva con interfaces abiertas con la obra civil, la energía y el material rodante que todavía no ha adjudicado nadie.\n\n## Lo que hay que vigilar\n\nTres incógnitas. La primera, el calendario: la SICT habla de obras desde diciembre de 2026, pero no hay fecha pública de puesta en servicio. La segunda, el material rodante y su mantenimiento, que condicionan la integración del equipo embarcado del ETCS. La tercera, el contratante y las condiciones financieras, que CAF no ha detallado y que permitirán medir el margen y el riesgo del contrato cuando la compañía presente sus próximas cuentas.\n",
+ "campaign": null,
+ "date": "2026-12-06",
+ "event_date": "2026-12-03",
+ "featured": 1,
+ "fiabilidad": "secundaria",
+ "geo": {
+  "lat": 21.122,
+  "lon": -101.684,
+  "place": "León (Guanajuato), México"
+ },
+ "id": "caf-firma-en-mexico-su-mayor-contrato-de-senalizacion-mas-de-k7cq",
+ "image": {
+  "alt": "Equipos del sistema de señalización ERTMS/ETCS instalados en una línea ferroviaria suiza (imagen de referencia del sistema, no de la línea mexicana)",
+  "credit": "Al*from*Lig (Wikimedia Commons)",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/w/index.php?curid=132146216",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Sistema_ETCS-ERTMS_ferrov._Svizzera.jpg/1600px-Sistema_ETCS-ERTMS_ferrov._Svizzera.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Importe",
+   "source": "Comunicado de CAF recogido por El CEO, 03-12-2026",
+   "value": "Más de 180 M€"
+  },
+  {
+   "label": "Longitud de la línea",
+   "source": "Railway Age y Global Railway Review (comunicado de CAF)",
+   "value": "Unos 300 km"
+  },
+  {
+   "label": "Estaciones",
+   "source": "Railway Age (comunicado de CAF)",
+   "value": "11, entre Irapuato (Guanajuato) y Zapopan (Jalisco)"
+  },
+  {
+   "label": "Sistema de protección",
+   "source": "El CEO, 03-12-2026",
+   "value": "ERTMS/ETCS nivel 1 de desarrollo propio"
+  },
+  {
+   "label": "Demanda prevista",
+   "source": "El CEO, 03-12-2026",
+   "value": "Más de 30.000 viajeros al día"
+  },
+  {
+   "label": "Inicio de obras del tramo",
+   "source": "SICT, citada por El CEO",
+   "value": "Diciembre de 2026"
+  },
+  {
+   "label": "Material rodante de corredores vecinos",
+   "source": "Alstom, 26-12-2025",
+   "value": "47 trenes de Alstom por unos 920 M€"
+  }
+ ],
+ "key_fact": "Más de 180 M€: el mayor contrato en firme de señalización de CAF",
+ "kicker": "Industria ferroviaria · Señalización",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
+ "next": "Inicio de las obras del tramo en diciembre de 2026, según la SICT; definición del calendario de suministro y puesta en servicio, que CAF no ha publicado; posibles adjudicaciones de material rodante y mantenimiento para la línea.",
+ "published_at": "2026-12-06T07:21:00+01:00",
+ "published_time": "07:21",
+ "relevance": "ALTA",
+ "relevance_for": "Fabricantes y proveedores de señalización y telecomunicaciones ferroviarias; ingenierías y constructoras con negocio en México; inversores de CAF; gestores de infraestructura que siguen la exportación del ERTMS fuera de Europa.",
+ "review_note": "Rutinaria: el hecho es un comunicado de CAF del 3-12-2026 que recogen con los mismos datos El CEO, Railway Age y Global Railway Review; no se localizó la nota en la web de CAF ni ficha oficial del contrato, y el contexto del programa mexicano procede del comunicado oficial de Alstom.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Más de 180 millones de euros para el ERTMS nivel 1, las telecomunicaciones y el control del tren de pasajeros Irapuato–Guadalajara, de unos 300 kilómetros.",
+ "seo_title": "CAF firma su mayor contrato de señalización en México",
+ "sources": [
+  {
+   "accessed": "2026-12-06",
+   "kind": "medios",
+   "outlet": "El CEO",
+   "published": "2026-12-03",
+   "title": "CAF gana contrato de señalización y telecomunicaciones del tren Irapuato–Guadalajara",
+   "url": "https://elceo.com/negocios/caf-gana-contrato-desenalizacion-telecomunicaciones-tren-irapuato-guadalajara/"
+  },
+  {
+   "accessed": "2026-12-06",
+   "kind": "medios",
+   "outlet": "Railway Age",
+   "published": "",
+   "title": "CAF wins €180MM-plus signaling contract for Mexico's Irapuato–Guadalajara rail line (en inglés)",
+   "url": "https://www.railwayage.com/cs/caf-wins-e180mm-plus-signaling-contract-for-mexicos-irapuato-guadalajara-rail-line/"
+  },
+  {
+   "accessed": "2026-12-06",
+   "kind": "medios",
+   "outlet": "Global Railway Review",
+   "published": "",
+   "title": "CAF secures its largest signalling contract worth over €180 million for Mexico's Irapuato–Guadalajara line (en inglés)",
+   "url": "https://www.globalrailwayreview.com/caf-secures-its-largest-signalling-contract-worth-over-180-million-for-mexicos-irapuato-guadalajara-line/2137171.article"
+  },
+  {
+   "accessed": "2026-12-06",
+   "kind": "oficial",
+   "outlet": "Alstom",
+   "published": "2025-12-26",
+   "title": "Alstom suministrará 47 trenes y el mantenimiento asociado para nuevos corredores ferroviarios en México",
+   "url": "https://www.alstom.com/es/press-releases-news/2025/12/alstom-suministrara-47-trenes-y-el-mantenimiento-asociado-para-nuevos-corredores-ferroviarios-en-mexico"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
+ "subsector": "ferrocarril",
+ "subtitle": "El fabricante guipuzcoano diseñará, suministrará y pondrá en servicio el ERTMS nivel 1, las telecomunicaciones y los dos puestos de mando de una línea de unos 300 kilómetros y once estaciones",
+ "summary": "CAF anunció el 3 de diciembre que se ha adjudicado por más de 180 millones de euros el contrato de señalización, telecomunicaciones y control del tren de pasajeros Irapuato–Guadalajara, en México. Es, según la compañía, el mayor contrato en firme de señalización de su historia. Incluye el sistema ERTMS/ETCS de nivel 1 de desarrollo propio, un puesto central de operaciones con otro de respaldo y soluciones de ciberseguridad para una línea de unos 300 kilómetros y once estaciones entre Guanajuato y Jalisco, cuyas obras deben empezar este mes.",
+ "tags": [
+  "CAF",
+  "México",
+  "Irapuato–Guadalajara",
+  "ERTMS",
+  "señalización ferroviaria",
+  "SICT",
+  "Alstom",
+  "exportación"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas",
+  "tecnologia"
+ ],
+ "territorios": [
+  "pt-iberoamerica"
+ ],
+ "timeline": [
+  {
+   "date": "2009",
+   "text": "CAF abre su planta de Huehuetoca, en el Estado de México"
+  },
+  {
+   "date": "2025-12-15",
+   "text": "La ARTF anuncia la adjudicación a Alstom de 47 trenes para México–Querétaro–Irapuato y Saltillo–Monterrey–Nuevo Laredo"
+  },
+  {
+   "date": "2025-12-26",
+   "text": "Alstom publica el contrato: unos 20.200 millones de pesos, con cinco años de mantenimiento"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "CAF anuncia el contrato de señalización y telecomunicaciones de Irapuato–Guadalajara, por más de 180 M€"
+  },
+  {
+   "date": "2026-12",
+   "text": "Inicio previsto de las obras del tramo Irapuato–Guadalajara, según la SICT"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "CAF firma en México su mayor contrato de señalización: más de 180 millones para el tren Irapuato–Guadalajara",
+ "why": "Es el mayor contrato de señalización de CAF y confirma su apuesta por una tecnología propia en un mercado que hasta ahora dominaban los grandes grupos europeos y asiáticos. Lleva el ERTMS a una red nueva de pasajeros fuera de Europa y sitúa a un proveedor español en el núcleo del programa ferroviario mexicano, que se adjudica por tramos y en pocos meses."
+}

@@ -283,6 +283,14 @@ CSS = (
     ".mtx-edicion a.ed-card:hover .ed-img img{transform:scale(1.04)}"
     ".mtx-edicion .ed-card .ed-img .ed-mk{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:800 18px system-ui,sans-serif;letter-spacing:.1em;color:#fff}"
     ".mtx-edicion .ed-card .ed-img .ed-mk span{color:#f26b1d}"
+    # ilustración propia (pieza sin foto): fondo del medio, pictograma, modo y cifra del titular
+    ".mtx-edicion .ed-ilu{position:absolute;inset:0;background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.09) 1px,transparent 0) 0 0/14px 14px,linear-gradient(135deg,var(--c1),var(--c2));color:#fff;overflow:hidden}"
+    ".mtx-edicion .ed-ilu::after{content:'';position:absolute;left:16px;bottom:14px;width:34px;height:4px;border-radius:2px;background:#f26b1d}"
+    ".mtx-edicion .ed-ilu svg{position:absolute;right:-4%;bottom:-12%;width:58%;height:auto;fill:none;stroke:#fff;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;opacity:.42}"
+    ".mtx-edicion .ed-ilu-k{position:absolute;left:16px;top:14px;right:16px;max-width:70%;font:800 11px/1.3 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#ffb27d}"
+    ".mtx-edicion .ed-ilu-n{position:absolute;left:16px;bottom:26px;right:26%;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font:800 clamp(20px,3.2vw,30px)/1.05 system-ui,sans-serif;letter-spacing:-.01em;color:#fff}"
+    ".mtx-edicion .ed-ilu-t{font-size:clamp(16px,2.2vw,21px);line-height:1.15;letter-spacing:0}"
+    ".mtx-edicion .ed-ilu-m{position:absolute;right:12px;bottom:12px;font:800 10px/1 system-ui,sans-serif;letter-spacing:.12em;color:rgba(255,255,255,.55)}.mtx-edicion .ed-ilu-m i{font-style:normal;color:rgba(242,107,29,.8)}"
     ".mtx-edicion .ed-k{font:700 11px/1.4 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--g);margin:0 0 6px}.mtx-edicion .ed-k b{color:var(--o)}"
     ".mtx-edicion .ed-card h4{font-size:19px;line-height:1.25;margin:0 0 6px}"
     ".mtx-edicion .ed-top .ed-card h4{font-size:23px}"
@@ -340,6 +348,8 @@ CSS = (
     ".mtx-edicion .ed-rejilla{grid-template-columns:1fr 1fr;gap:20px 14px}.mtx-edicion .ed-rejilla .ed-card h4{font-size:16px}.mtx-edicion .ed-rejilla .ed-card p.ed-r{display:none}"
     ".mtx-edicion .ed-arriba{padding:20px 18px 0}.mtx-edicion a.ed-abre{margin:20px 10px 10px;padding:14px 16px}"
     ".mtx-edicion .ed-socio img{height:30px}.mtx-edicion .ed-mot{font-size:19px}.mtx-edicion .ed-st{font-size:16px}.mtx-edicion .ed-campos{grid-template-columns:1fr}"
+    ".mtx-edicion .ed-ilu-k{left:12px;top:11px;font-size:9.5px}.mtx-edicion .ed-ilu-n{left:12px;bottom:22px;font-size:19px}.mtx-edicion .ed-ilu-t{font-size:14px}"
+    ".mtx-edicion .ed-ilu::after{left:12px;bottom:11px;width:26px;height:3px}.mtx-edicion .ed-ilu-m{display:none}"
     ".mtx-edicion .ed-kpi b{font-size:36px}.mtx-edicion .ed-info{padding:22px 16px 14px}.mtx-edicion .ed-resp{font-size:17px}}"
 )
 
@@ -352,19 +362,111 @@ JS_CABECERA = ("<script>(function(){var s=document.currentScript,r=s&&s.closest(
                "if(c.querySelector('nav'))return;var x=c;while(x&&!x.contains(r)){if(!x.querySelector('nav'))x.style.display='none';x=x.nextElementSibling}});})();</script>")
 
 
+_FOTOS = None
+
+
+def _fotos():
+    """Foto de portal/img → su URL en Ghost (ghost-urls.json, del disco o del repositorio). En Vercel el gestor no lleva
+    `portal/` y el índice llegaba sin `gi`: todas las tarjetas salían con la caja «MOTICIAS» (6-12-2026)."""
+    global _FOTOS
+    if _FOTOS is None:
+        try:
+            import ghost_publish as GP
+            _FOTOS = GP.urls_fotos()
+        except Exception:  # noqa: BLE001  (sin lista, la ilustración propia)
+            _FOTOS = {}
+    return _FOTOS
+
+
 def _img(p):
-    return p.get("gi") or (p.get("img") if str(p.get("img") or "").startswith("https://") else None)
+    if p.get("gi"):
+        return p["gi"]
+    s = str(p.get("img") or "")
+    if s.startswith("https://"):
+        return s
+    if s.startswith("img/"):
+        return _fotos().get(s[4:])
+    if s.startswith("/_blob/"):
+        return _fotos().get("b-%s.jpg" % s[7:])
+    return None
 
 
 def _marca_vacia():
     return '<span class="ed-mk" aria-hidden="true">MO<span>TICIAS</span></span>'
 
 
-def _tarjeta(p, resumen=True):
+# Ilustración propia para la pieza sin foto (o con una foto ya usada en la página: nunca la misma foto dos veces).
+# Mismo estilo siempre: fondo del medio, pictograma de línea, el modo arriba y, si el titular la trae, su cifra.
+PICTO = {
+    "bus": '<rect x="9" y="12" width="46" height="36" rx="7"/><rect x="14" y="18" width="36" height="13" rx="2"/><path d="M14 40h6M44 40h6"/><circle cx="20" cy="51" r="4"/><circle cx="44" cy="51" r="4"/>',
+    "tren": '<rect x="16" y="6" width="32" height="42" rx="11"/><rect x="21" y="13" width="22" height="13" rx="2"/><circle cx="24" cy="37" r="2.5"/><circle cx="40" cy="37" r="2.5"/><path d="M20 48l-7 11M44 48l7 11M17 55h30"/>',
+    "tranvia": '<path d="M12 5h40M26 14l6-9 6 9"/><rect x="11" y="14" width="42" height="32" rx="8"/><path d="M11 30h42M25 14v16M39 14v16"/><circle cx="21" cy="51" r="4"/><circle cx="43" cy="51" r="4"/>',
+    "camion": '<rect x="5" y="16" width="34" height="28" rx="2"/><path d="M39 25h11l8 10v9H39z"/><circle cx="15" cy="49" r="5"/><circle cx="48" cy="49" r="5"/>',
+    "carretera": '<path d="M24 6L10 58M40 6l14 52M32 10v7M32 25v8M32 41v10"/>',
+    "barco": '<path d="M7 38h50l-8 13H15z"/><rect x="20" y="25" width="20" height="13"/><rect x="33" y="14" width="6" height="11"/><path d="M5 58c5-3 9-3 14 0s9 3 14 0 9-3 14 0 9 3 14 0"/>',
+    "avion": '<path d="M32 5c3 0 4 4 4 8v12l20 12v5l-20-6v13l7 5v4l-11-3-11 3v-4l7-5V36L8 42v-5l20-12V13c0-4 1-8 4-8z"/>',
+    "dron": '<rect x="24" y="26" width="16" height="12" rx="3"/><path d="M24 28L13 17M40 28l11-11M24 36L13 47M40 36l11 11"/><circle cx="12" cy="16" r="6"/><circle cx="52" cy="16" r="6"/><circle cx="12" cy="48" r="6"/><circle cx="52" cy="48" r="6"/>',
+    "red": '<circle cx="14" cy="16" r="5"/><circle cx="50" cy="14" r="5"/><circle cx="32" cy="34" r="6"/><circle cx="12" cy="50" r="5"/><circle cx="52" cy="50" r="5"/><path d="M18 19l10 11M46 18L36 30M28 38l-12 9M36 38l12 9"/>',
+}
+MODO_PICTO = {"tren-viajeros": "tren", "tren-mercancias": "tren", "autobus": "bus", "transporte-demanda": "bus", "metro-tranvia": "tranvia",
+              "carretera": "carretera", "taxi-vtc": "carretera", "bici-movilidad-personal": "carretera", "mercancias-carretera": "camion",
+              "pasaje-ferris": "barco", "puertos": "barco", "carga-maritima": "barco", "aerolineas": "avion", "aeropuertos": "avion",
+              "carga-aerea": "avion", "drones": "dron", "lanzadores-satelites": "avion"}
+MEDIO_PICTO = {"tierra": "tren", "mar": "barco", "aire": "avion", "logistica": "camion"}
+FONDO_MEDIO = {"tierra": ("#12344d", "#0d1b2a"), "mar": ("#0f4c5c", "#0b2530"), "aire": ("#24386b", "#111a33"),
+               "logistica": ("#3a3326", "#17140f"), "espacio": ("#2c2350", "#120e22")}
+FONDO_OTRO = ("#2b3442", "#121821")
+CIFRA_TITULAR = re.compile(r"(?<![\w.,])(\d{1,3}(?:\.\d{3})*(?:,\d+)?|\d+(?:,\d+)?)\s*(%|millones|millón|euros|kilómetros|km|rutas|trenes|autobuses|"
+                           r"buques|vuelos|plazas|pasajeros|viajeros|toneladas|estaciones|paradas|años|meses|días)\b", re.I)
+_NOMBRES_MODO = None
+
+
+def _nombre_modo(m):
+    global _NOMBRES_MODO
+    if _NOMBRES_MODO is None:
+        try:
+            tx = vertical().get("taxonomia") or {}
+            _NOMBRES_MODO = {x["id"]: x["nombre"] for x in (tx.get("modos_transporte") or []) + (tx.get("temas") or [])}
+        except Exception:  # noqa: BLE001
+            _NOMBRES_MODO = {}
+    return _NOMBRES_MODO.get(m) or ""
+
+
+def cifra_titular(t):
+    """La primera cifra con su unidad que trae el titular («73 millones», «695 rutas»), tal cual: nunca se calcula."""
+    m = CIFRA_TITULAR.search(str(t or ""))
+    if not m:
+        return ""
+    n, u = m.group(1), m.group(2)
+    if re.fullmatch(r"(19|20)\d\d", n) and u.lower() not in ("%", "euros"):
+        return ""
+    return n + ("\u00a0%" if u == "%" else " " + u.lower())
+
+
+def ilustracion(p):
+    """Imagen generada, de estilo homogéneo, para una pieza sin foto propia (o con una foto ya usada en la página)."""
+    mos = [x for x in (p.get("mo") or []) if x in MODO_PICTO]
+    medio = p.get("md") or ""
+    picto = MODO_PICTO[mos[0]] if mos else MEDIO_PICTO.get(medio) or MEDIO_PICTO.get(p.get("m") or "") or "red"
+    c1, c2 = FONDO_MEDIO.get(medio) or FONDO_MEDIO.get(p.get("m") or "") or FONDO_OTRO
+    etq = _nombre_modo(mos[0]) if mos else {"tierra": "Tierra", "mar": "Mar", "aire": "Aire", "logistica": "Logística"}.get(medio, "Movilidad")
+    cifra = cifra_titular(p.get("t"))
+    tema = "" if cifra else next((_nombre_modo(t) for t in p.get("te") or [] if t != "analisis" and _nombre_modo(t)), "")
+    return ('<div class="ed-ilu" style="--c1:%s;--c2:%s" role="img" aria-label="Ilustración de MOTICIAS: %s">'
+            '<svg viewBox="0 0 64 64" aria-hidden="true">%s</svg><span class="ed-ilu-k">%s</span>%s<span class="ed-ilu-m">MO<i>TICIAS</i></span></div>'
+            % (c1, c2, E(etq), PICTO[picto], E(etq), ('<b class="ed-ilu-n">%s</b>' % E(cifra)) if cifra
+               else ('<b class="ed-ilu-n ed-ilu-t">%s</b>' % E(tema)) if tema else ""))
+
+
+def _tarjeta(p, resumen=True, usadas=None):
     img = _img(p)
+    if img and usadas is not None:
+        img = None if img in usadas else img
+        if img:
+            usadas.add(img)
     foto = ('<img src="%s" alt="%s" loading="lazy" onerror="this.remove()">' % (E(img), E(p.get("alt") or ""))) if img else ""
     return ('<a class="ed-card" href="%s"><div class="ed-img">%s%s</div><p class="ed-k"><b>%s</b> · %s</p><h4>%s</h4>%s</a>'
-            % (E(p["url"]), _marca_vacia(), foto, E(p.get("mc") or "MOTICIAS"), E(corta(p.get("d"))), E(p.get("t")),
+            % (E(p["url"]), ilustracion(p), foto, E(p.get("mc") or "MOTICIAS"), E(corta(p.get("d"))), E(p.get("t")),
                ('<p class="ed-r">%s</p>' % E(p["r"])) if resumen and p.get("r") else ""))
 
 
@@ -526,9 +628,10 @@ def construir(e, piezas, hoy=None, v=None):
     enl_h = "".join('<a href="%s">%s%s</a>' % (E(x["url"]), E(x["texto"]), ('<small>%s</small>' % E(x["nota"])) if x.get("nota") else "") for x in enl)
     enl_h += '<a class="ed-sus-cta" href="#suscribete">Recíbela en tu correo<small>Gratis, sin compromiso</small></a>'
     lado.append('<nav class="ed-enlaces">%s</nav>' % enl_h)
-    top = ('<section class="ed-top">%s<div class="ed-lado">%s</div></section>' % ("".join(_tarjeta(p) for p in dest), "".join(lado)))
+    usadas = {_img(abre)} if abre and _img(abre) else set()  # la misma foto, nunca dos veces en la página
+    top = ('<section class="ed-top">%s<div class="ed-lado">%s</div></section>' % ("".join(_tarjeta(p, usadas=usadas) for p in dest), "".join(lado)))
     if resto:
-        rejilla = '<h3 class="ed-h">Más noticias <span>%d</span></h3><div class="ed-rejilla">%s</div>' % (len(resto), "".join(_tarjeta(p) for p in resto))
+        rejilla = '<h3 class="ed-h">Más noticias <span>%d</span></h3><div class="ed-rejilla">%s</div>' % (len(resto), "".join(_tarjeta(p, usadas=usadas) for p in resto))
     elif not lista:
         rejilla = '<h3 class="ed-h">Las noticias</h3><p>Las primeras piezas de esta edición se publican en la edición diaria de MOTICIAS de mañana.</p>'
     else:
@@ -565,7 +668,7 @@ def huella(e, lista, hoy=None, c=None):
     """Cambia si cambia la edición, sus piezas, la fase del evento o las cifras de la infografía (la cuenta atrás cambia cada
     día): así el cron solo republica cuando hace falta."""
     h = hashlib.sha1()
-    h.update(("v2|" + json.dumps(c or {}, sort_keys=True, ensure_ascii=False, default=str)).encode())
+    h.update(("v3|" + json.dumps(c or {}, sort_keys=True, ensure_ascii=False, default=str)).encode())
     h.update(json.dumps(e, sort_keys=True, ensure_ascii=False).encode())
     h.update(("|".join("%s:%s" % (p.get("id"), p.get("d")) for p in lista)).encode())
     h.update(fase(e, hoy).encode())

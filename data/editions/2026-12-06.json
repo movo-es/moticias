@@ -1,0 +1,147 @@
+{
+ "analysis_id": "permiso-para-probar-no-para-circular-m4zs",
+ "boe_range": [
+  "2026-12-06",
+  "2026-12-06"
+ ],
+ "boe_series": {
+  "2026-11-20": {
+   "disp": 15,
+   "lic": 11,
+   "total": 34
+  },
+  "2026-11-21": {
+   "disp": 1,
+   "lic": 0,
+   "total": 1
+  },
+  "2026-11-23": {
+   "disp": 2,
+   "lic": 12,
+   "total": 21
+  },
+  "2026-11-24": {
+   "disp": 1,
+   "lic": 4,
+   "total": 11
+  },
+  "2026-11-25": {
+   "disp": 0,
+   "lic": 6,
+   "total": 9
+  },
+  "2026-11-26": {
+   "disp": 12,
+   "lic": 15,
+   "total": 36
+  },
+  "2026-11-27": {
+   "disp": 4,
+   "lic": 13,
+   "total": 24
+  },
+  "2026-11-28": {
+   "disp": 2,
+   "lic": 0,
+   "total": 2
+  },
+  "2026-11-30": {
+   "disp": 3,
+   "lic": 11,
+   "total": 17
+  },
+  "2026-12-01": {
+   "disp": 2,
+   "lic": 6,
+   "total": 9
+  },
+  "2026-12-02": {
+   "disp": 1,
+   "lic": 4,
+   "total": 9
+  },
+  "2026-12-03": {
+   "disp": 1,
+   "lic": 7,
+   "total": 16
+  },
+  "2026-12-04": {
+   "disp": 4,
+   "lic": 8,
+   "total": 23
+  },
+  "2026-12-05": {
+   "disp": 0,
+   "lic": 0,
+   "total": 1
+  }
+ },
+ "closed_at": "07:30",
+ "date": "2026-12-06",
+ "document": {
+  "date": "2025-12-04",
+  "kicker": "Norma · BOE",
+  "ref": "BOE-A-2025-24545",
+  "source": "Jefatura del Estado / BOE",
+  "summary": "Qué es: el capítulo de la Ley de Movilidad Sostenible dedicado a los vehículos automatizados, que cumplió un año el 3 de diciembre.\nArtículo 81: principios para su introducción progresiva (seguridad y ciberseguridad, sostenibilidad, buena regulación, protección de derechos y datos, colaboración público-privada, coordinación entre administraciones).\nArtículo 82: crea la Oficina para la Facilitación de Pruebas de Vehículos Automatizados en Vías Públicas (OFVA), ventanilla única de los ensayos.\nArtículo 83: preferencia de los servicios con vehículo automatizado para entrar en el espacio controlado de pruebas del capítulo I.\nArtículo 84: los órganos que otorgan las autorizaciones de transporte por carretera «adecuarán, en su caso», sus requisitos para habilitar estos vehículos, sin plazo.",
+  "title": "Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible: título V, capítulo II, vehículos automatizados",
+  "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-24545"
+ },
+ "lead_id": "caf-firma-en-mexico-su-mayor-contrato-de-senalizacion-mas-de-k7cq",
+ "note_metodologica": "Edición nº 30 de MOTICIAS, cerrada a las 07:30 (CET) del domingo 6 de diciembre de 2026, Día de la Constitución. Cuatro noticias y un análisis. Domingo y festivo: no hay BOE y el teletipo repite los boletines del sábado. Fuentes primarias abiertas en esta sesión: el BOE (Ley 9/2025 de Movilidad Sostenible, Real Decreto 1544/2007 de accesibilidad en los modos de transporte, Ley 38/2015 del Sector Ferroviario, texto refundido de la Ley de Tráfico y Ley 50/1997 del Gobierno), la página del programa de pruebas de vehículos automatizados de la Dirección General de Tráfico y dos de sus notas, y un comunicado oficial de un fabricante ferroviario sobre los corredores mexicanos; cada enlace lleva su fecha de publicación y la de consulta. La pieza del contrato de señalización en México se apoya en el comunicado de la empresa recogido por tres medios especializados citados en el texto, a falta de la nota en su web corporativa; la de la ayuda de salvamento a la aerolínea letona, en dos medios especializados citados en el texto, a falta de acceso a la nota de la Comisión Europea; la de la accesibilidad de las estaciones, en un servicio de agencia citado en el texto que recoge el comunicado de la operadora, con el marco legal tomado del BOE; y la del mercado de vehículos industriales, en dos medios especializados citados en el texto que recogen las previsiones de la patronal. El análisis corresponde al ámbito «Movilidad urbana y tecnología», según la rotación, y se apoya solo en documentos oficiales. La búsqueda, la lectura de fuentes y los borradores se apoyan en herramientas de inteligencia artificial bajo supervisión editorial.",
+ "number": 30,
+ "ticker": [
+  {
+   "ref": "BOE-B-2026-40256",
+   "text": "Transportes resuelve las ayudas de 2026 a la formación en el transporte por carretera; listas en su sede electrónica",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40256"
+  },
+  {
+   "ref": "BOE-B-2026-40039",
+   "text": "Transportes licita por 73,12 M€ la concesión de autobús Madrid–Valencia: ocho años y ofertas hasta el 21 de enero",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40039"
+  },
+  {
+   "ref": "BOE-A-2026-25480",
+   "text": "Costes tipo de 2025 para compensar el transporte de mercancías industriales con Canarias",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25480"
+  },
+  {
+   "ref": "BOE-A-2026-25481",
+   "text": "Costes tipo de 2025 para compensar el transporte de mercancías agrícolas con Canarias",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25481"
+  },
+  {
+   "ref": "BOE-B-2026-40040",
+   "text": "Adif licita por 5,63 M€ el suministro de gasóleo B en sus instalaciones",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40040"
+  },
+  {
+   "ref": "BOE-B-2026-40045",
+   "text": "Adif licita por 5,15 M€ el tratamiento de terraplenes inestables de la línea 400 entre los pp.kk. 378 y 382",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40045"
+  },
+  {
+   "ref": "BOE-B-2026-40038",
+   "text": "Adif AV licita por 2,14 M€ la coordinación de seguridad y salud de sus obras en Toledo, Cáceres y Badajoz",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40038"
+  },
+  {
+   "ref": "BOE-B-2026-40041",
+   "text": "Adif licita por 733.125 € el estudio y el proyecto de adecuación de la estación de Astillero (Cantabria)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40041"
+  },
+  {
+   "ref": "BOE-B-2026-40088",
+   "text": "Adif abre información pública de expropiaciones para mejorar la vía entre Covas y Montefurado (León–A Coruña)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40088"
+  },
+  {
+   "ref": "BOE-A-2026-25538",
+   "text": "Publicado el VI convenio colectivo del personal de oficinas de Air Nostrum",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25538"
+  }
+ ],
+ "ticker_label": "Boletines",
+ "updated_at": "2026-12-06T07:30:31+01:00"
+}
