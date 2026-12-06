@@ -3083,6 +3083,20 @@ class handler(BaseHTTPRequestHandler):
         if self.headers.get("X-Gestor") != "1":  # protección CSRF: solo la página del gestor envía esta cabecera
             return self._enviar(403, {"error": "petición no válida"})
         per = ses["permisos"]
+        if a == "mi_clave":  # «Contraseña» del icono de la cuenta (cambio cuenta-siempre-visible): solo cuentas personales
+            if not ses.get("id"):
+                return self._enviar(403, {"error": "has entrado sin tu cuenta: entra con tu correo para cambiar tu contraseña"})
+            datos, sha = equipo(fresco=True)
+            try:
+                p = EQ.cambiar_clave(datos, ses["id"], str(d.get("actual") or ""), str(d.get("nueva") or ""))
+            except ValueError as e:
+                time.sleep(0.8)
+                return self._enviar(400, {"error": str(e)})
+            ok, det = guardar_equipo(datos, sha, "Equipo: contraseña %s" % p["id"], pid=p["id"])
+            if not ok:
+                return self._enviar(502, {"error": det})
+            BD.registrar(p.get("nombre") or p["id"], "cambiar_clave", p["id"])
+            return self._enviar(200, {"ok": True}, self._galletas_entrada(p["perfil"], "p-%s-%s" % (p["id"], p.get("version") or 0)))
         if a == "retoque":  # encargo a la redacción con investigación: solo el editor jefe
             if "redaccion" not in per:
                 return self._enviar(403, {"error": "solo el editor jefe pide retoques"})

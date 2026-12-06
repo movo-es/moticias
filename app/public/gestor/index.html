@@ -12,6 +12,17 @@
 body{font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:env(safe-area-inset-bottom)}
 header{position:sticky;top:0;z-index:5;background:#111;color:#fff;padding:12px 16px calc(10px);display:flex;align-items:center;gap:10px}
 header b{font-size:17px;letter-spacing:.02em;white-space:nowrap}header small{opacity:.65;margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+/* La cuenta, siempre a mano (cambio cuenta-siempre-visible, 6-12-2026; norma común del centro, docs/normas/cuenta.md) */
+nav[hidden]{display:none}
+#cuenta{margin-left:auto;position:relative;display:flex;align-items:center;gap:8px;min-width:0}
+#cuenta .c-btn{display:flex;align-items:center;gap:8px;background:none;border:0;color:#fff;padding:0;min-width:0;font:inherit}
+.cuenta-icono{flex:none;width:28px;height:28px;border-radius:50%;background:var(--acc);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
+.cuenta-icono.sin{background:#3a3a3a}
+#cuenta .c-txt{font-size:13px;color:#ddd;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}#cuenta .c-txt b{color:#fff;font-size:13px}
+#cuenta .c-cuerpo{display:flex;align-items:center;gap:6px}
+#cuenta .c-cuerpo .c-txt{display:none}
+#cuenta .c-acc{background:none;border:1px solid #555;color:#ddd;border-radius:14px;padding:4px 10px;font-size:12px;white-space:nowrap;text-decoration:none;font-family:inherit}
+@media (max-width:640px){#cuenta>.c-btn .c-txt{display:none}#cuenta .c-cuerpo{display:none;position:absolute;right:0;top:38px;background:#111;border:1px solid #333;border-radius:12px;padding:12px;flex-direction:column;align-items:stretch;gap:8px;min-width:220px;box-shadow:0 8px 24px rgba(0,0,0,.35);z-index:9}#cuenta.abierta .c-cuerpo{display:flex}#cuenta .c-cuerpo .c-txt{display:block;white-space:normal}#cuenta .c-acc{padding:10px 12px;font-size:14px;text-align:center}}
 nav{position:sticky;top:46px;z-index:4;display:flex;background:#111;padding:0 8px 8px;gap:6px;overflow-x:auto}
 nav button{flex:1;min-width:max-content;background:#2a2a2a;color:#ddd;border:0;border-radius:18px;padding:8px 12px;font-size:14px}
 nav button.on{background:#fff;color:#111;font-weight:600}
@@ -104,7 +115,7 @@ body.q-con-bloque{padding-bottom:80px}
 </style>
 </head>
 <body>
-<header><b>MOTICIAS · Gestor</b><small id="quien"></small><button id="salir" hidden style="margin-left:8px;background:none;border:1px solid #555;color:#ddd;border-radius:14px;padding:4px 10px;font-size:12px">Salir</button></header>
+<header><b>MOTICIAS · Gestor</b><div id="cuenta" role="navigation" aria-label="Cuenta"></div></header>
 <nav id="nav" hidden>
   <button data-v="inicio">Inicio</button>
   <button data-v="cola" hidden>Cola</button>
@@ -155,7 +166,7 @@ function md(t) {
 }
 
 function login(msg) {
-  $("#nav").hidden = true; $("#quien").textContent = ""; $("#salir").hidden = true;
+  $("#nav").hidden = true; pintarCuenta(null);
   app.innerHTML = `<div class="card"><h1>Entrar</h1><p class="mute">${msg || "Gestor de MOTICIAS: redacción, contenido patrocinado, publicidad, CRM y equipo."}</p>
   <form id="f"><label>Correo</label><input type="email" id="email" autocomplete="username" inputmode="email" placeholder="tu@correo">
   <label>Contraseña</label><input type="password" id="clave" autocomplete="current-password" required>
@@ -183,8 +194,7 @@ async function arrancar() {
   if (!est.configurado) { app.innerHTML = `<div class="card"><h1>Falta configurar</h1><p>Añade en Vercel la variable <b>GESTOR_CLAVE_SUPERADMIN</b> y vuelve a desplegar.</p></div>`; return; }
   yo = est.rol; if (!yo) return login();
   window._est = est;
-  $("#nav").hidden = false; $("#salir").hidden = false;
-  $("#quien").textContent = est.nombre && !/^Acceso común/.test(est.nombre) ? est.nombre.split(" ")[0] + " · " + (jefe() ? "editor jefe" : yo) : (jefe() ? "editor jefe" : yo) + " (común)";
+  $("#nav").hidden = false; pintarCuenta(est);
   $("#nav").querySelector('[data-v="suscriptores"]').hidden = !puede("suscriptores");
   $("#nav").querySelector('[data-v="equipo"]').hidden = !puede("equipo");
   $("#nav").querySelector('[data-v="restaurar"]').hidden = !puede("restaurar");
@@ -206,7 +216,46 @@ async function arrancar() {
   if (params().get("barrido")) { vista = "piezas"; window._irBarrido = true; }  // desde el menú ✎ de moticias.com
   ir(vista);
 }
-$("#salir").onclick = async () => { try { await api("salir", {}); } catch (e) {} yo = null; login("Sesión cerrada. En moticias.com ya no verás las herramientas del editor jefe."); };
+// ---------- La cuenta, siempre a mano (cambio cuenta-siempre-visible, 6-12-2026) ----------
+// Arriba a la derecha: con cuenta personal, inicial, «nombre · rol», «Contraseña» y «Salir»; con el acceso común,
+// silueta, «Has entrado sin tu cuenta», «Entrar con mi cuenta» y «Salir»; sin sesión, silueta y «Entrar».
+// En el móvil se pliega al icono: al tocarlo se abre con las mismas opciones.
+const ROL_PANTALLA = {superadmin:"Editor jefe", editor:"Editor", comercial:"Comercial", oficina:"Oficina"};
+const SILUETA = `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>`;
+function pintarCuenta(est) {
+  const c = $("#cuenta"); if (!c) return;
+  const personal = est && est.rol && est.nombre && !/^Acceso común/.test(est.nombre);
+  const dentro = est && est.rol;
+  const icono = personal ? `<span class="cuenta-icono" aria-hidden="true">${E(est.nombre.trim().charAt(0).toUpperCase())}</span>` : `<span class="cuenta-icono sin" aria-hidden="true">${SILUETA}</span>`;
+  const txt = personal ? `<b>${E(est.nombre)}</b> · ${E(ROL_PANTALLA[est.rol] || est.rol)}` : dentro ? "Has entrado sin tu cuenta" : "";
+  const acc = personal ? `<button type="button" class="c-acc" data-c="clave">Contraseña</button><button type="button" class="c-acc" data-c="salir">Salir</button>`
+    : dentro ? `<button type="button" class="c-acc" data-c="entrar">Entrar con mi cuenta</button><button type="button" class="c-acc" data-c="salir">Salir</button>`
+    : `<button type="button" class="c-acc" data-c="entrar">Entrar</button>`;
+  c.dataset.sesion = personal ? est.rol : dentro ? "sin-cuenta" : "fuera";
+  c.classList.remove("abierta");
+  c.innerHTML = `<button type="button" class="c-btn" aria-label="Cuenta" aria-expanded="false">${icono}${txt ? `<span class="c-txt">${txt}</span>` : ""}</button>
+    <div class="c-cuerpo">${txt ? `<span class="c-txt">${txt}</span>` : ""}${acc}</div>`;
+  const btn = c.querySelector(".c-btn");
+  btn.onclick = () => { const ab = c.classList.toggle("abierta"); btn.setAttribute("aria-expanded", ab ? "true" : "false"); };
+  c.querySelectorAll("[data-c]").forEach(b => b.onclick = () => { c.classList.remove("abierta"); btn.setAttribute("aria-expanded", "false");
+    ({clave: verMiClave, salir: salir, entrar: () => { login(dentro ? "Has entrado con la contraseña común. Entra con tu correo y tu contraseña para trabajar con tu cuenta." : ""); const e = $("#email"); if (e) e.focus(); }})[b.dataset.c](); });
+}
+document.addEventListener("click", ev => { const c = $("#cuenta"); if (c && !c.contains(ev.target) && c.classList.contains("abierta")) { c.classList.remove("abierta"); const b = c.querySelector(".c-btn"); if (b) b.setAttribute("aria-expanded", "false"); } });
+async function salir() { try { await api("salir", {}); } catch (e) {} yo = null; window._est = null; login("Sesión cerrada. En moticias.com ya no verás las herramientas del editor jefe."); }
+function verMiClave() {
+  document.querySelectorAll("#nav button").forEach(b => b.classList.remove("on"));
+  app.innerHTML = `<div class="card"><h1>Tu contraseña</h1><p class="mute">Escribe la que usas ahora y la nueva. Mejor una frase larga que una contraseña rara (mínimo 10 caracteres). Al cambiarla se cierran tus sesiones en otros dispositivos.</p>
+  <form id="fc"><label for="ca">Contraseña actual</label><input type="password" id="ca" autocomplete="current-password" required>
+  <label for="cn1">Contraseña nueva</label><input type="password" id="cn1" autocomplete="new-password" required minlength="10">
+  <label for="cn2">Repítela</label><input type="password" id="cn2" autocomplete="new-password" required minlength="10">
+  <p class="chk"><input type="checkbox" id="cver"><label for="cver" style="margin:0">Mostrar las contraseñas</label></p>
+  <p><button class="b" style="width:100%">Cambiar la contraseña</button></p></form>
+  <p class="mute">¿No recuerdas la actual? Pide al editor jefe un enlace para cambiarla (pestaña «Equipo»).</p></div>`;
+  $("#cver").onchange = ev => ["#ca", "#cn1", "#cn2"].forEach(i => $(i).type = ev.target.checked ? "text" : "password");
+  $("#fc").onsubmit = async ev => { ev.preventDefault();
+    if ($("#cn1").value !== $("#cn2").value) return aviso("Las dos contraseñas nuevas no coinciden", true);
+    try { await api("mi_clave", {actual: $("#ca").value, nueva: $("#cn1").value}); aviso("Contraseña cambiada"); ir(vista); } catch (e) { aviso(e.message, true); } };
+}
 $("#nav").onclick = ev => { const b = ev.target.closest("button"); if (b) { history.replaceState(null, "", location.pathname); ir(b.dataset.v); } };
 function ir(v) { vista = v; app.className = ""; const qb = $("#q-bloque"); if (qb) qb.remove(); document.body.classList.remove("q-con-bloque"); document.querySelectorAll("#nav button").forEach(b => b.classList.toggle("on", b.dataset.v === v)); ({inicio:verInicio, agenda:verAgenda, cola:verCola, seo:verSeo, piezas:verPiezas, noticia:verNoticia, productos:verProductos, anuncios:verAnuncios, seguimiento:verSeguimiento, crm:verCrm, prensa:verPrensa, suscriptores:verSuscriptores, equipo:verEquipo, restaurar:verRestaurar})[v](); scrollTo(0,0); }
 
