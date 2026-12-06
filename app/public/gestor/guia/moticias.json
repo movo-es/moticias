@@ -59,9 +59,10 @@
      "titulo": "Cola del editor",
      "texto": "Temas que esperan: confirmar, archivar o corregir etiquetas.",
      "ir": "/gestor/?vista=cola",
-     "categorias": [
-      1,
-      3
+     "papeles": [
+      "superadmin",
+      "editor",
+      "comercial"
      ]
     },
     {
