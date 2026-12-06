@@ -141,6 +141,22 @@ def aceptar(datos, invitacion, clave):
     return p
 
 
+def cambiar_clave(datos, pid, actual, nueva):
+    """«Contraseña» del icono de la cuenta (cambio `cuenta-siempre-visible`, 6-12-2026): la propia persona cambia su
+    contraseña con la actual. Sube la versión: se cierran sus otras sesiones; quien llama le pone una galleta nueva."""
+    p = buscar(datos, pid=pid)
+    if not p or p.get("estado") != "activa":
+        raise ValueError("cuenta no válida")
+    if not comprobar(p, actual):
+        raise ValueError("la contraseña actual no es correcta")
+    if not clave_valida(nueva):
+        raise ValueError("la contraseña nueva necesita al menos 10 caracteres")
+    p["sal"], p["huella"] = huella(nueva)
+    p["version"] = int(p.get("version") or 0) + 1
+    p.setdefault("historial", []).append({"en": ahora(), "por": p.get("nombre"), "accion": "cambiar contraseña"})
+    return p
+
+
 def cambiar(datos, pid, accion, por, perfil=None):
     p = buscar(datos, pid=pid)
     if not p:
