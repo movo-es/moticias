@@ -13,6 +13,9 @@ def test_slug():
     assert G.slug_etiqueta("Ley 9/2025") == "ley-9-2025"
     assert G.slug_etiqueta("contaminación marina") == "contaminacion-marina"
     assert G.slug_etiqueta("Orden TRM/1232/2026") == "orden-trm-1232-2026"
+    # La raya separa, como en Ghost: «madridandalucia» daba 404 al pie (auditoría de enlaces, 06-12-2026).
+    assert G.slug_etiqueta("Madrid–Andalucía") == "madrid-andalucia"
+    assert G.slug_etiqueta("Renfe — Adif") == "renfe-adif"
 
 
 def test_pie_sin_internas_y_libres_primero():
