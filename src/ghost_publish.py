@@ -349,7 +349,10 @@ _NOMBRES = {}  # slug → nombre exacto de la etiqueta en Ghost
 
 def slug_etiqueta(nombre):
     """El slug que Ghost da a una etiqueta nueva con ese nombre: minúsculas, sin acentos, lo demás a guiones."""
-    s = unicodedata.normalize("NFKD", str(nombre)).encode("ascii", "ignore").decode().lower()
+    # Los guiones y rayas tipográficos (–, —) separan como un guion, igual que en Ghost: «Madrid–Andalucía» es
+    # «madrid-andalucia», no «madridandalucia», que daba 404 al pie de la pieza (auditoría de enlaces, 06-12-2026).
+    s = re.sub(r"[\u2010-\u2015\u2212]", "-", str(nombre))
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
 
 
