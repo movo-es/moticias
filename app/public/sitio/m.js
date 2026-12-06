@@ -78,6 +78,48 @@
     try { window.dispatchEvent(new Event("resize")); } catch (e) {}
   })();
 
+  // ---------- 0 quater. Fotos que no cargan (6-12-2026: la apertura de CAF salía con su texto alternativo y el crédito
+  // pintados encima del titular) ----------
+  // 1) Wikimedia solo sirve sin trabas los anchos de miniatura estándar (120, 250, 330, 500, 960, 1280, 1920, 3840 px) y
+  //    recorta los demás: una miniatura de 1600 px puede no llegar. Se pide el ancho estándar más cercano por debajo.
+  // 2) Si una foto falla igualmente, se oculta sin dejar su texto alternativo a la vista, se quita el crédito que la
+  //    acompaña (sin foto no hay nada que acreditar) y su caja queda con el fondo de la marca.
+  (function () {
+    var ANCHOS = [120, 250, 330, 500, 960, 1280, 1920, 3840];
+    function estandar(n) { var r = 120; ANCHOS.forEach(function (a) { if (a <= n) r = a; }); return r; }
+    function arreglaUrl(u) {
+      return String(u || "").replace(/(upload\.wikimedia\.org\/wikipedia\/[^\s"']*\/thumb\/[^\s"']*\/)(\d+)px-/g, function (m, a, n) {
+        n = +n; return ANCHOS.indexOf(n) >= 0 ? m : a + estandar(n) + "px-";
+      });
+    }
+    var CRED = /(Wikimedia|CC BY|CC0|Dominio p[uú]blico|Openverse|Flickr|Foto:|Imagen:)/i;
+    function sinFoto(img) {
+      if (img.getAttribute("data-mtx-sinfoto")) return;
+      if (img.closest(".mtx-banner, .mtx-pub, [data-pub], .brand, .logo, .ed-socio, .ed-img, .ed-hero")) return; // la publicidad y los logos tienen su propio respaldo
+      img.setAttribute("data-mtx-sinfoto", "1"); img.alt = ""; img.style.visibility = "hidden";
+      var caja = img.closest("figure, section.cover, .cover, li, .card") || img.parentElement;
+      if (caja && caja !== d.body && !caja.matches("main, article, .m-ed, .gh-content")) {
+        caja.classList.add("mtx-sinfoto");
+        [].forEach.call(caja.querySelectorAll("figcaption, small, span, p, div, a, cite"), function (el) {
+          if (el.querySelector("h1, h2, h3, h4, img")) return;
+          var t = (el.textContent || "").trim();
+          if (t && t.length < 160 && CRED.test(t)) el.style.display = "none";
+        });
+      }
+    }
+    var st = d.createElement("style");
+    st.textContent = ".mtx-sinfoto{background:radial-gradient(circle at 1px 1px,rgba(255,255,255,.08) 1px,transparent 0) 0 0/14px 14px,linear-gradient(135deg,#12344d,#0d1b2a)!important}";
+    d.head.appendChild(st);
+    [].forEach.call(d.querySelectorAll("img"), function (img) {
+      var s = img.getAttribute("src"), ss = img.getAttribute("srcset");
+      if (s && /upload\.wikimedia\.org/.test(s)) { var n = arreglaUrl(s); if (n !== s) img.setAttribute("src", n); }
+      if (ss && /upload\.wikimedia\.org/.test(ss)) { var n2 = arreglaUrl(ss); if (n2 !== ss) img.setAttribute("srcset", n2); }
+      if (img.complete && img.getAttribute("src") && !img.naturalWidth && !/upload\.wikimedia\.org/.test(img.getAttribute("src"))) sinFoto(img);
+    });
+    d.addEventListener("error", function (e) { var t = e.target; if (t && t.tagName === "IMG") sinFoto(t); }, true);
+    window.mtxArreglaUrlFoto = arreglaUrl;
+  })();
+
   // ---------- 0. La marca no se traduce ----------
   // Los traductores automáticos del navegador tienden a convertir «MOTICIAS» en «noticias»/«news»: la marca se marca como no
   // traducible donde aparece como marca (cabecera, logo, pie).
