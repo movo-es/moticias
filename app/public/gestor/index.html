@@ -187,6 +187,16 @@ function aceptarInvitacion(inv) {
     catch (e) { aviso(e.message, true); } };
 }
 
+// La guía interactiva común del ecosistema (cambio guia-interactiva, 06-12-2026; pieza de movo-es/centro, no se
+// retoca aquí): solo con sesión, una vez, con el rol de la cuenta. Sin sesión no se carga.
+function cargarGuia(rol) {
+  if (document.getElementById("guia-js")) return;
+  const marca = document.createElement("span"); marca.hidden = true; marca.setAttribute("data-guia-papel", rol || "");
+  document.body.appendChild(marca);
+  const s = document.createElement("script"); s.id = "guia-js"; s.src = "/gestor/guia/guia.js"; s.setAttribute("data-guion", "/gestor/guia/moticias.json");
+  document.body.appendChild(s);
+}
+
 async function arrancar() {
   const inv = params().get("invitacion");
   if (inv) return aceptarInvitacion(inv);
@@ -195,6 +205,7 @@ async function arrancar() {
   yo = est.rol; if (!yo) return login();
   window._est = est;
   $("#nav").hidden = false; pintarCuenta(est);
+  cargarGuia(est.rol);
   $("#nav").querySelector('[data-v="suscriptores"]').hidden = !puede("suscriptores");
   $("#nav").querySelector('[data-v="equipo"]').hidden = !puede("equipo");
   $("#nav").querySelector('[data-v="restaurar"]').hidden = !puede("restaurar");
