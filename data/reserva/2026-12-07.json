@@ -1,0 +1,28 @@
+[
+ {
+  "cola": [
+   165
+  ],
+  "encontrado_en": "barrido a demanda (aviso de sensores), 2026-12-07 13:20",
+  "event_date": "2026-12-06",
+  "titulo": "Incendio en una tubería de hidrógeno deja sin acceso por carretera la Maasvlakte del puerto de Róterdam",
+  "resumen": "Una tubería de hidrógeno de Shell en la Prinses Máximaweg (Maasvlakte) se dañó por obras de excavación la noche del 6-12-2026 y ardió; desde las 05:30 del 7-12 Shell y Gasunie la queman de forma controlada, la N15 está cortada y la manipulación de contenedores de ECT y APM Terminals está casi parada, con efectos en el tráfico de buques según la Autoridad Portuaria. Falta la fuente primaria (Veiligheidsregio Rotterdam-Rijnmond, Havenbedrijf Rotterdam, Gasunie o Shell): sin ella no se escribe; si aparece, pieza de Logística (mar · puertos, región Europa).",
+  "fuentes": [
+   {
+    "outlet": "Europoort Kringen",
+    "published": "2026-12-07",
+    "url": "https://www.europoortkringen.nl/maasvlakte-afgesloten-door-waterstoflekkage/"
+   },
+   {
+    "outlet": "112 Nederland",
+    "published": "2026-12-07",
+    "url": "https://112nederland.nl/2026/12/07/waterstofleiding-beschadigd-door-graafwerkzaamheden-maasvlakte-afgesloten-en-honderden-medewerkers-vast/"
+   },
+   {
+    "outlet": "Diario del Puerto",
+    "published": "2026-12-07",
+    "url": "https://www.diariodelpuerto.com/maritimo/una-fuga-de-hidrogeno-provoca-un-incendio-en-el-puerto-de-roterdam-LC27074285"
+   }
+  ]
+ }
+]
