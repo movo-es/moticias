@@ -1,4 +1,4 @@
-/*! Guía común del ecosistema · versión 1.1.3 · norma docs/normas/guias.md (movo-es/centro)
+/*! Guía interactiva · versión 1.1.4
  *
  * Una sola pieza, sin dependencias ni red (solo lee el guion del propio sitio), para cualquier proyecto:
  * Next.js, PHP, Ghost o una página suelta. Tres cosas con el mismo guion:
@@ -19,7 +19,7 @@
  */
 (function () {
   "use strict";
-  var VERSION = "1.1.3";
+  var VERSION = "1.1.4";
   if (window.Guia && window.Guia.version) return;
 
   // ---------- utilidades ----------
@@ -261,7 +261,7 @@
       p ? g.papeles[p].nombre : "Elige tu rol", el("span", { "aria-hidden": "true", texto: "\u25be" }),
     ]);
     this.pie.appendChild(el("span", null, ["Gu\u00eda para: ", chip]));
-    this.pie.appendChild(el("span", { texto: "Gu\u00eda com\u00fan del ecosistema" }));
+    this.pie.appendChild(el("span", { texto: "Gu\u00eda interactiva" }));
   };
 
   Guia.prototype.eligePapel = function () {
