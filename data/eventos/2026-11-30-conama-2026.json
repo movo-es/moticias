@@ -1,7 +1,7 @@
 {
  "ciudad": "Madrid",
  "comprobado_at": "2026-11-30",
- "estado": "publicado",
+ "estado": "pasado",
  "fin": "2026-12-03",
  "formato": "Congreso",
  "fuentes": [
@@ -30,6 +30,13 @@
  "origen": "redaccion",
  "publico": "profesional",
  "resumen": "18.ª edición, con el lema «Hacer»: más de 100 sesiones y unas 7.000 personas previstas. El futuro de la movilidad está en el programa y un comité técnico trabaja sobre la implantación de la Ley de Movilidad Sostenible.",
+ "revised_at": "2026-12-07",
+ "revisiones": [
+  {
+   "fecha": "2026-12-07",
+   "que": "pasa a pasado (terminó el 2026-12-03)"
+  }
+ ],
  "sede": "Centro de Convenciones Norte (IFEMA MADRID)",
  "tema": "movilidad",
  "territorio": "madrid",

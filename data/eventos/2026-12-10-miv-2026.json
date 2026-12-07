@@ -1,13 +1,13 @@
 {
  "ciudad": "Valencia",
- "comprobado_at": "2026-11-30",
+ "comprobado_at": "2026-12-07",
  "estado": "publicado",
  "fin": "2026-12-10",
  "formato": "Encuentro",
  "fuentes": [
   {
-   "fecha": "2026-11-30",
-   "nota": "fecha, hora, sede, precio",
+   "fecha": "2026-12-07",
+   "nota": "web del organizador: jueves 10 de diciembre de 2026, 16:00-18:00, La Harinera; 25 € + IVA no asociados",
    "url": "https://eventos.avia.com.es/events/miv-2026-encuentro-de-innovacion-y-movilidad-sostenible/"
   }
  ],

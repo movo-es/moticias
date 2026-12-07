@@ -1,7 +1,7 @@
 {
  "ciudad": "Zaragoza",
  "comprobado_at": "2026-11-30",
- "estado": "publicado",
+ "estado": "pasado",
  "fin": "2026-12-04",
  "formato": "Encuentro",
  "fuentes": [
@@ -28,7 +28,7 @@
  "precio": "Gratuita (aforo de 100 plazas)",
  "publico": "profesional",
  "resumen": "Cierre del Mobility Innovation Program: doce startups finalistas de movilidad presentan ante inversores, corporaciones y agentes del ecosistema, con demostraciones de pruebas de concepto de innovación abierta y networking.",
- "revised_at": "2026-11-28",
+ "revised_at": "2026-12-07",
  "revisiones": [
   {
    "de": "propuesto",
@@ -40,6 +40,10 @@
    "fecha": "2026-11-28",
    "que": "nota pública reescrita sin texto interno",
    "quien": "redacción"
+  },
+  {
+   "fecha": "2026-12-07",
+   "que": "pasa a pasado (terminó el 2026-12-04)"
   }
  ],
  "sede": "ETOPIA, Centro de Emprendimiento, Innovación y Tecnología",

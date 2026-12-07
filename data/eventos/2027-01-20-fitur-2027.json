@@ -1,18 +1,18 @@
 {
  "ciudad": "Madrid",
- "comprobado_at": "2026-11-30",
+ "comprobado_at": "2026-12-07",
  "estado": "publicado",
  "fin": "2027-01-24",
  "formato": "Feria",
  "fuentes": [
   {
-   "fecha": "2026-11-30",
-   "nota": "fechas y país socio",
+   "fecha": "2026-12-07",
+   "nota": "web del organizador: 20-24 ene 2027",
    "url": "https://www.ifema.es/fitur"
   },
   {
-   "fecha": "2026-11-16",
-   "nota": "pases",
+   "fecha": "2026-12-07",
+   "nota": "pase profesional de un día 15 € con promoción hasta el 31 de diciembre; entrada general solo sábado 23 y domingo 24",
    "url": "https://www.ifema.es/fitur/entradas"
   },
   {

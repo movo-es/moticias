@@ -1,7 +1,7 @@
 {
  "ciudad": "Madrid",
  "comprobado_at": "2026-11-30",
- "estado": "publicado",
+ "estado": "pasado",
  "fin": "2026-12-01",
  "formato": "Jornada",
  "fuentes": [
@@ -31,13 +31,17 @@
  "precio": "Operadores y autoridades de transporte público, gratis; socios de ITS España, 130 € + IVA; no socios, 150 € + IVA",
  "publico": "profesional",
  "resumen": "Jornada de ITS España sobre sistemas inteligentes en el transporte público, con sesiones de ticketing, sistemas de información al viajero y uso de datos para la gestión del servicio.",
- "revised_at": "2026-11-28",
+ "revised_at": "2026-12-07",
  "revisiones": [
   {
    "de": "propuesto",
    "fecha": "2026-11-28",
    "que": "publicado (comprobado por el editor jefe)",
    "quien": "Rainer Uphoff"
+  },
+  {
+   "fecha": "2026-12-07",
+   "que": "pasa a pasado (terminó el 2026-12-01)"
   }
  ],
  "sede": "EMT Madrid, calle del Cerro de la Plata (Retiro)",

@@ -1,13 +1,13 @@
 {
  "ciudad": "Madrid",
- "comprobado_at": "2026-11-30",
+ "comprobado_at": "2026-12-07",
  "estado": "publicado",
  "fin": "2027-01-16",
  "formato": "Conferencia",
  "fuentes": [
   {
-   "fecha": "2026-11-30",
-   "nota": "fechas",
+   "fecha": "2026-12-07",
+   "nota": "web del organizador: 12-16 January 2027, Madrid",
    "url": "https://ifitt.net/enter-conference/enter27/destination-madrid/"
   },
   {
@@ -16,8 +16,8 @@
    "url": "https://ifitt.net/enter-conference/enter27/venue/"
   },
   {
-   "fecha": "2026-11-16",
-   "nota": "registro y tarifas",
+   "fecha": "2026-12-07",
+   "nota": "inscripción: no socios 695 € (anticipada) y 795 € (general); anticipada «no later than 11/12/2026»",
    "url": "https://ifitt.net/enter-conference/enter27/registration/"
   }
  ],
@@ -28,14 +28,21 @@
  "id": "2027-01-12-enter27",
  "inicio": "2027-01-12",
  "modalidad": "presencial",
- "nota": "Tarifa anticipada hasta el 1-12-2026.",
+ "nota": "Plazo de la tarifa anticipada en la página de inscripción del organizador.",
  "organizadores": [
   "IFITT"
  ],
  "origen": "redaccion",
- "precio": "No socios, 695 € (tarifa anticipada hasta el 1 de diciembre)",
+ "precio": "No socios, 695 € (tarifa anticipada) y 795 € (general)",
  "publico": "profesional",
  "resumen": "Conferencia internacional sobre tecnología y turismo, la semana anterior a FITUR: intercambio académico y profesional sobre turismo digital.",
+ "revised_at": "2026-12-07",
+ "revisiones": [
+  {
+   "fecha": "2026-12-07",
+   "que": "precio: «No socios, 695 € (tarifa anticipada hasta el 1 de diciembre)» → «No socios, 695 € (tarifa anticipada) y 795 € (general)» (inscripción del organizador); nota: se quita «hasta el 1-12-2026»"
+  }
+ ],
  "sede": "Facultad de Economía y Empresa, Universidad Autónoma de Madrid (Cantoblanco)",
  "tema": "turismo",
  "territorio": "madrid",

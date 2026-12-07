@@ -1,13 +1,13 @@
 {
  "ciudad": "Madrid",
- "comprobado_at": "2026-11-30",
+ "comprobado_at": "2026-12-07",
  "estado": "publicado",
  "fin": "2027-03-11",
  "formato": "Congreso",
  "fuentes": [
   {
-   "fecha": "2026-11-30",
-   "nota": "llamada a comunicaciones: 09 al 11 de marzo de 2027, Instituto de la Ingeniería de España, Madrid",
+   "fecha": "2026-12-07",
+   "nota": "llamada a comunicaciones de ITS España: 9 al 11 de marzo de 2027, Instituto de la Ingeniería de España, Madrid",
    "url": "https://itsspain.com/wp-content/uploads/2026/11/Llamada-a-Participar.-27-CEITS_v.01.pdf"
   },
   {
