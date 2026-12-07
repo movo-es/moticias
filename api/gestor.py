@@ -45,6 +45,7 @@ import seguimiento as S  # noqa: E402
 import prensa as PR  # noqa: E402  (prensa: medios, periodistas, envíos y coberturas; openspec/changes/prensa-y-medios/)
 import tipos as T  # noqa: E402
 import agenda_gestor as AG  # noqa: E402  (agenda de eventos: openspec agenda-de-eventos)
+import compartir as CP  # noqa: E402  (botón «Compartir en LinkedIn» de cada pieza; openspec compartir-en-linkedin)
 import restaurar as RS  # noqa: E402  (restauración desde el gestor; openspec restaurar-copia)  (tipos de contenido: marca y rel en un solo sitio; openspec tipos-de-contenido)
 
 REPO = os.environ.get("GITHUB_REPO", "movo-es/moticias")
@@ -230,6 +231,7 @@ def detalle(pid):
         if a.get(k) not in (None, "", []):
             r[k] = a[k]
     r["foto"] = foto_publica(a.get("image"))
+    r["linkedin"] = CP.linkedin(a, v)  # texto y enlace del botón «Compartir en LinkedIn»; None si la pieza no está publicada
     return r
 
 
