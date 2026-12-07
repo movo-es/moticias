@@ -141,6 +141,59 @@ def aceptar(datos, invitacion, clave):
     return p
 
 
+MINUTOS_RECUPERACION = 60  # el enlace de «¿Has olvidado tu contraseña?» vale una hora
+MINUTOS_ENTRE_ENLACES = 2  # como mucho un correo de recuperación cada 2 minutos por persona
+
+
+def pedir_recuperacion(datos, email):
+    """«¿Has olvidado tu contraseña?» (cambio `recuperar-contrasena`, 07-12-2026; norma común centro docs/normas/entrada.md).
+    Devuelve (persona, token) si toca mandar el enlace, o (None, None) si no: correo sin cuenta, cuenta suspendida o
+    enlace pedido hace menos de MINUTOS_ENTRE_ENLACES. Quien llama contesta lo mismo en los dos casos.
+    No toca la contraseña ni cierra sesiones: eso pasa solo cuando se usa el enlace (así nadie puede echar a otro
+    pidiendo enlaces con su correo). Guarda solo la huella del token."""
+    p = buscar(datos, email=email) if email_valido(email) else None
+    if not p or p.get("estado") == "suspendida":
+        return None, None
+    ahora_ = datetime.datetime.now().astimezone()
+    prev = (p.get("recuperacion") or {}).get("pedida")
+    if prev:
+        try:
+            if ahora_ - datetime.datetime.fromisoformat(prev) < datetime.timedelta(minutes=MINUTOS_ENTRE_ENLACES):
+                return None, None
+        except ValueError:
+            pass
+    token = secrets.token_urlsafe(24)
+    p["recuperacion"] = {"huella": hashlib.sha256(token.encode()).hexdigest(), "pedida": ahora_.isoformat(timespec="seconds"),
+                         "expira": (ahora_ + datetime.timedelta(minutes=MINUTOS_RECUPERACION)).isoformat(timespec="seconds")}
+    p.setdefault("historial", []).append({"en": ahora(), "por": p.get("nombre"), "accion": "pedir recuperación"})
+    return p, "%s.%s" % (p["id"], token)
+
+
+def recuperar(datos, enlace, clave):
+    """Usa el enlace de recuperación: pone la contraseña nueva, borra el enlace (un solo uso) y cierra las demás sesiones."""
+    try:
+        pid, token = enlace.split(".", 1)
+    except ValueError:
+        raise ValueError("enlace no válido")
+    p = buscar(datos, pid=pid)
+    rec = (p or {}).get("recuperacion") or {}
+    if not p or not rec.get("huella") or not hmac.compare_digest(hashlib.sha256(token.encode()).hexdigest(), rec["huella"]):
+        raise ValueError("enlace no válido o ya usado: pide otro en «¿Has olvidado tu contraseña?»")
+    if rec.get("expira", "") < datetime.datetime.now().astimezone().isoformat(timespec="seconds"):
+        raise ValueError("el enlace ha caducado: pide otro en «¿Has olvidado tu contraseña?»")
+    if p.get("estado") == "suspendida":
+        raise ValueError("esta cuenta está suspendida")
+    if not clave_valida(clave):
+        raise ValueError("la contraseña necesita al menos 10 caracteres")
+    p["sal"], p["huella"] = huella(clave)
+    p["estado"] = "activa"
+    p.pop("recuperacion", None)
+    p.pop("invitacion", None)
+    p["version"] = int(p.get("version") or 0) + 1
+    p.setdefault("historial", []).append({"en": ahora(), "por": p.get("nombre"), "accion": "recuperar contraseña"})
+    return p
+
+
 def cambiar_clave(datos, pid, actual, nueva):
     """«Contraseña» del icono de la cuenta (cambio `cuenta-siempre-visible`, 6-12-2026): la propia persona cambia su
     contraseña con la actual. Sube la versión: se cierran sus otras sesiones; quien llama le pone una galleta nueva."""

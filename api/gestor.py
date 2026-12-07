@@ -757,6 +757,25 @@ def guardar_equipo(datos, sha, mensaje, pid=None):
     return escribir(EQUIPO_FICHERO, datos, sha, mensaje, repo=EQUIPO_REPO)
 
 
+def base_segura(host):
+    """Dirección del gestor para los enlaces que salen por correo: nunca la que diga una cabecera cualquiera
+    (un enlace de recuperación con otro dominio entregaría el token a un tercero)."""
+    if host == "app.moticias.com" or re.fullmatch(r"moticias-app[\w-]*\.vercel\.app", host or ""):
+        return "https://" + host
+    return "https://app.moticias.com"
+
+
+def enviar_recuperacion(p, enlace):
+    """Correo de «¿Has olvidado tu contraseña?», solo a la propia persona. Devuelve (ok, detalle)."""
+    cuerpo = ("<p>Hola, %s:</p><p>Alguien (seguramente tú) ha pedido poner una contraseña nueva para el gestor de MOTICIAS.</p>"
+              "<p><a href=\"%s\">Poner una contraseña nueva</a></p><p>El enlace vale una hora y solo se puede usar una vez. "
+              "Si no lo has pedido tú, no hagas nada: tu contraseña de ahora sigue valiendo.</p>") % (html_esc(p.get("nombre") or ""), html_esc(enlace))
+    try:
+        return M.enviar_correo("MOTICIAS · contraseña nueva para el gestor", cuerpo, [p["email"]], M.remitentes_avisos(vertical()))
+    except Exception as e:
+        return False, str(e)[:300]
+
+
 def accion_equipo(ses, d, base):
     datos, sha = equipo(fresco=True)
     acc = d.get("accion")
@@ -3084,6 +3103,31 @@ class handler(BaseHTTPRequestHandler):
             ok, det = guardar_equipo(datos, sha, "Equipo: alta %s" % p["id"], pid=p["id"])
             if not ok:
                 return self._enviar(502, {"error": det})
+            return self._enviar(200, {"rol": p["perfil"], "nombre": p.get("nombre")},
+                                self._galletas_entrada(p["perfil"], "p-%s-%s" % (p["id"], p.get("version") or 0)))
+        if a == "olvido":  # pública: «¿Has olvidado tu contraseña?» (cambio recuperar-contrasena; norma centro docs/normas/entrada.md)
+            t0 = time.time()
+            datos, sha = equipo(fresco=True)
+            p, token = EQ.pedir_recuperacion(datos, str(d.get("email") or "").strip())
+            if p:
+                ok, det = guardar_equipo(datos, sha, "Equipo: recuperación %s" % p["id"], pid=p["id"])
+                if ok:
+                    enviado, det = enviar_recuperacion(p, base_segura(self._host()) + "/gestor/?recuperar=" + urllib.parse.quote(token))
+                    BD.registrar(p.get("nombre") or p["id"], "recuperacion_pedida", p["id"], {"enviado": enviado, **({} if enviado else {"detalle": det[:200]})})
+            time.sleep(max(0, 1.5 - (time.time() - t0)))  # mismo tiempo de respuesta exista o no la cuenta
+            return self._enviar(200, {"ok": True, "mensaje": "Si ese correo tiene acceso, te hemos enviado un enlace para poner una contraseña nueva. Vale una hora."})
+        if a == "recuperar":  # pública: el enlace del correo de recuperación
+            datos, sha = equipo(fresco=True)
+            try:
+                p = EQ.recuperar(datos, str(d.get("enlace") or ""), str(d.get("clave") or ""))
+            except ValueError as e:
+                time.sleep(0.8)
+                return self._enviar(400, {"error": str(e)})
+            p["ultimo_acceso"] = EQ.ahora()
+            ok, det = guardar_equipo(datos, sha, "Equipo: contraseña recuperada %s" % p["id"], pid=p["id"])
+            if not ok:
+                return self._enviar(502, {"error": det})
+            BD.registrar(p.get("nombre") or p["id"], "recuperar_contrasena", p["id"])
             return self._enviar(200, {"rol": p["perfil"], "nombre": p.get("nombre")},
                                 self._galletas_entrada(p["perfil"], "p-%s-%s" % (p["id"], p.get("version") or 0)))
         if a == "salir":
