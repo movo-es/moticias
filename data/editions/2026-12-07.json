@@ -1,0 +1,146 @@
+{
+ "analysis_id": "el-carbono-se-mide-en-kilometros-ed2j",
+ "boe_range": [
+  "2026-12-07",
+  "2026-12-07"
+ ],
+ "boe_series": {
+  "2026-11-21": {
+   "disp": 1,
+   "lic": 0,
+   "total": 1
+  },
+  "2026-11-23": {
+   "disp": 2,
+   "lic": 12,
+   "total": 21
+  },
+  "2026-11-24": {
+   "disp": 1,
+   "lic": 4,
+   "total": 11
+  },
+  "2026-11-25": {
+   "disp": 0,
+   "lic": 6,
+   "total": 9
+  },
+  "2026-11-26": {
+   "disp": 12,
+   "lic": 15,
+   "total": 36
+  },
+  "2026-11-27": {
+   "disp": 4,
+   "lic": 13,
+   "total": 24
+  },
+  "2026-11-28": {
+   "disp": 2,
+   "lic": 0,
+   "total": 2
+  },
+  "2026-11-30": {
+   "disp": 3,
+   "lic": 11,
+   "total": 17
+  },
+  "2026-12-01": {
+   "disp": 2,
+   "lic": 6,
+   "total": 9
+  },
+  "2026-12-02": {
+   "disp": 1,
+   "lic": 4,
+   "total": 9
+  },
+  "2026-12-03": {
+   "disp": 1,
+   "lic": 7,
+   "total": 16
+  },
+  "2026-12-04": {
+   "disp": 4,
+   "lic": 8,
+   "total": 23
+  },
+  "2026-12-05": {
+   "disp": 0,
+   "lic": 0,
+   "total": 1
+  },
+  "2026-12-07": {
+   "disp": 2,
+   "lic": 0,
+   "total": 2
+  }
+ },
+ "closed_at": "07:44",
+ "date": "2026-12-07",
+ "document": {
+  "date": "2023-09-13",
+  "kicker": "Reglamento europeo · Puertos",
+  "ref": "Reglamento (UE) 2023/1804, artículo 9",
+  "source": "DOUE (copia del BOE)",
+  "summary": "Qué es: el artículo 9 del Reglamento (UE) 2023/1804, de 13 de septiembre de 2023, relativo a la implantación de una infraestructura para los combustibles alternativos (AFIR).\nQué exige: que, a más tardar el 31 de diciembre de 2029, los puertos marítimos de la red transeuropea puedan dar electricidad en muelle al menos al 90 % de las escalas de portacontenedores, ro-pax y demás buques de pasaje de más de 5.000 GT.\nUmbrales: más de 100 escalas anuales de portacontenedores, más de 40 de ro-pax y naves de gran velocidad, y más de 25 de los demás buques de pasaje.\nExcepciones: puertos de islas, regiones ultraperiféricas, Ceuta y Melilla sin conexión a la red continental.\nPor qué hoy: Tarragona adjudica el sistema de su muelle de cruceros y Valencia recibe ofertas para la subestación que alimentará sus conexiones.",
+  "title": "Objetivos para el suministro de electricidad en puerto en los puertos marítimos",
+  "url": "https://boe.es/doue/2023/234/L00001-00047.pdf"
+ },
+ "lead_id": "tarragona-adjudica-por-12-7-millones-el-sistema-que-conectar-l64v",
+ "note_metodologica": "Edición nº 31 de MOTICIAS, cerrada a las 07:44 (CET) del lunes 7 de diciembre de 2026. Cuatro noticias y un análisis. Se ha barrido el BOE del 7 de diciembre, número 303, con dos referencias de transporte: la corrección de la orden que adapta a las reglas de ayudas de Estado las ayudas al ferrocarril y la convocatoria de las pruebas de practicaje en seis puertos; el teletipo las completa con boletines anteriores. Fuentes primarias: los anuncios de la Autoridad Portuaria de Valencia en el BOE sobre las solicitudes de concesión de Valencia Terminal Pasajeros y de Baleària; los Reglamentos (UE) 2023/1804 y 2023/1805 en el DOUE; las notas de ACI Europe del 3 de diciembre sobre el comercio de emisiones y sobre el tráfico de octubre, y la del 17 de noviembre sobre septiembre; las notas de Aena del 12 de noviembre sobre el tráfico de octubre; el informe del servicio de estudios del Parlamento Europeo sobre la revisión del comercio de emisiones; y, para el marco legal, el texto refundido de la Ley Concursal, el Real Decreto-ley 25/2020 y el Estatuto de los Trabajadores en el BOE. Dos noticias van sin fuente primaria de su hecho principal y se apoyan en medios especializados y agencias citados en el texto: la adjudicación del sistema de suministro eléctrico a buques del muelle de Baleares de Tarragona, publicada en la Plataforma de Contratación del Sector Público, cuya ficha no se pudo consultar, y el aplazamiento del concurso de acreedores de Plus Ultra, sin comunicado de la compañía. La conclusión de la competencia de proyectos de la terminal de pasaje vinculada a MSC en Valencia procede de fuentes de la Autoridad Portuaria citadas por un medio especializado. El análisis, de la redacción, corresponde al ámbito Infraestructuras, financiación y Europa, según la rotación. La búsqueda de información y los borradores se apoyan en herramientas de inteligencia artificial bajo supervisión editorial.",
+ "number": 31,
+ "ticker": [
+  {
+   "ref": "BOE-A-2026-25707",
+   "text": "Marina Mercante convoca las pruebas de practicaje para siete plazas en seis puertos; solicitudes en un mes",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25707"
+  },
+  {
+   "ref": "BOE-A-2026-25631",
+   "text": "Transportes corrige la orden que adapta a las reglas de ayudas de Estado las ayudas al ferrocarril de 2026",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25631"
+  },
+  {
+   "ref": "BOE-B-2026-40256",
+   "text": "Transportes resuelve las ayudas de 2026 a la formación en el transporte por carretera; listas en su sede electrónica",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40256"
+  },
+  {
+   "ref": "BOE-B-2026-40039",
+   "text": "Transportes licita por 73,12 M€ la concesión de autobús Madrid–Valencia: ocho años y ofertas hasta el 21 de enero",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40039"
+  },
+  {
+   "ref": "BOE-A-2026-25480",
+   "text": "Costes tipo de 2025 para compensar el transporte de mercancías industriales con Canarias",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25480"
+  },
+  {
+   "ref": "BOE-A-2026-25481",
+   "text": "Costes tipo de 2025 para compensar el transporte de mercancías agrícolas con Canarias",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25481"
+  },
+  {
+   "ref": "BOE-B-2026-40040",
+   "text": "Adif licita por 5,63 M€ el suministro de gasóleo B en sus instalaciones",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40040"
+  },
+  {
+   "ref": "BOE-B-2026-40045",
+   "text": "Adif licita por 5,15 M€ el tratamiento de terraplenes inestables de la línea 400 entre los pp.kk. 378 y 382",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40045"
+  },
+  {
+   "ref": "BOE-B-2026-40038",
+   "text": "Adif AV licita por 2,14 M€ la coordinación de seguridad y salud de sus obras en Toledo, Cáceres y Badajoz",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40038"
+  },
+  {
+   "ref": "BOE-B-2026-40041",
+   "text": "Adif licita por 733.125 € el estudio y el proyecto de adecuación de la estación de Astillero (Cantabria)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40041"
+  }
+ ],
+ "ticker_label": "Boletines"
+}
