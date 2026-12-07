@@ -1,4 +1,4 @@
-/*! Guía interactiva · versión 1.1.4
+/*! Guía interactiva · versión 1.1.5
  *
  * Una sola pieza, sin dependencias ni red (solo lee el guion del propio sitio), para cualquier proyecto:
  * Next.js, PHP, Ghost o una página suelta. Tres cosas con el mismo guion:
@@ -19,7 +19,7 @@
  */
 (function () {
   "use strict";
-  var VERSION = "1.1.4";
+  var VERSION = "1.1.5";
   if (window.Guia && window.Guia.version) return;
 
   // ---------- utilidades ----------
@@ -56,7 +56,8 @@
     ".guia-boton:focus-visible,.guia button:focus-visible,.guia a:focus-visible,.guia input:focus-visible{outline:3px solid var(--guia-color2);outline-offset:2px}",
     ".guia[hidden],.guia-boton[hidden]{display:none!important}",
     // En el m\u00f3vil, pesta\u00f1a peque\u00f1a en el borde derecho, a media altura: abajo a la derecha suelen estar \u00abEnviar\u00bb y \u00abSiguiente\u00bb.
-    "@media (max-width:820px){.guia-boton{top:50%;bottom:auto;right:0;transform:translateY(-50%);border-radius:12px 0 0 12px;padding:12px 10px}.guia-boton span+span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}",
+    // Y la página deja libre esa franja (html.guia-pestana) para que la pestaña no tape el final de las líneas (1.1.5).
+    "@media (max-width:820px){html.guia-pestana{padding-right:22px}.guia-boton{top:50%;bottom:auto;right:0;transform:translateY(-50%);border-radius:10px 0 0 10px;padding:12px 5px;width:22px;justify-content:center;font-size:14px}.guia-boton span+span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}",
     ".guia{--guia-ancho:380px;box-sizing:border-box;display:flex;flex-direction:column;background:#fff;color:#12192a;font:15px/1.5 var(--guia-letra);border-left:1px solid #e1e7f0;z-index:2147483001}",
     ".guia *{box-sizing:border-box}",
     ".guia.flotante{position:fixed;top:0;right:0;bottom:0;width:var(--guia-ancho);box-shadow:-8px 0 30px rgba(10,20,40,.08)}",
@@ -198,6 +199,7 @@
         el("span", { "aria-hidden": "true", texto: "?" }), el("span", { texto: "Gu\u00eda" }),
       ]);
       document.body.appendChild(this.boton);
+      document.documentElement.classList.add("guia-pestana");
       document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && !self.panel.hidden) self.cerrar(); });
     }
 
@@ -222,14 +224,14 @@
 
   Guia.prototype.abrir = function (vista) {
     this.panel.hidden = false;
-    if (this.boton) { this.boton.hidden = true; this.boton.setAttribute("aria-expanded", "true"); }
+    if (this.boton) { this.boton.hidden = true; this.boton.setAttribute("aria-expanded", "true"); document.documentElement.classList.remove("guia-pestana"); }
     if (!this.o.contenedor) this.partir(true);
     this.guardaEstado({ abierta: true });
     this.ver(vista || this.estado().vista || "empezar");
   };
   Guia.prototype.cerrar = function () {
     this.panel.hidden = true;
-    if (this.boton) { this.boton.hidden = false; this.boton.setAttribute("aria-expanded", "false"); this.boton.focus(); }
+    if (this.boton) { this.boton.hidden = false; this.boton.setAttribute("aria-expanded", "false"); document.documentElement.classList.add("guia-pestana"); this.boton.focus(); }
     this.partir(false);
     this.quitaFoco();
     this.guardaEstado({ abierta: false });
