@@ -1,0 +1,23 @@
+## ADDED Requirements
+
+### Requirement: Recuperar la contraseña por correo
+El gestor SHALL ofrecer en «Entrar» el enlace «¿Has olvidado tu contraseña?», que manda a la propia persona un enlace de un solo uso válido una hora, con la misma respuesta exista o no la cuenta.
+
+#### Scenario: Correo con cuenta
+- **WHEN** una persona activa escribe su correo
+- **THEN** recibe el enlace, su contraseña de antes sigue valiendo y sus sesiones no se cierran hasta que lo usa
+
+#### Scenario: Correo sin cuenta o suspendida
+- **WHEN** se escribe un correo sin cuenta o de una cuenta suspendida
+- **THEN** la pantalla dice lo mismo y no sale ningún correo
+
+#### Scenario: Usar el enlace
+- **WHEN** la persona abre el enlace y pone una contraseña de 10 caracteres o más
+- **THEN** entra, el enlace deja de valer y se cierran sus otras sesiones
+
+### Requirement: Ojo en las contraseñas
+Todo campo de contraseña del gestor SHALL llevar el botón «Mostrar» / «Ocultar» con `aria-pressed`.
+
+#### Scenario: Ver lo escrito
+- **WHEN** se pulsa «Mostrar»
+- **THEN** se ve la contraseña y el botón dice «Ocultar»

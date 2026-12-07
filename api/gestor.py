@@ -45,6 +45,7 @@ import seguimiento as S  # noqa: E402
 import prensa as PR  # noqa: E402  (prensa: medios, periodistas, envíos y coberturas; openspec/changes/prensa-y-medios/)
 import tipos as T  # noqa: E402
 import agenda_gestor as AG  # noqa: E402  (agenda de eventos: openspec agenda-de-eventos)
+import compartir as CP  # noqa: E402  (botón «Compartir en LinkedIn» de cada pieza; openspec compartir-en-linkedin)
 import restaurar as RS  # noqa: E402  (restauración desde el gestor; openspec restaurar-copia)  (tipos de contenido: marca y rel en un solo sitio; openspec tipos-de-contenido)
 
 REPO = os.environ.get("GITHUB_REPO", "movo-es/moticias")
@@ -63,7 +64,9 @@ CAMPOS_ANUNCIO = {"status", "start", "end", "headline", "text", "cta", "url", "w
                   "sections", "image", "crm_cuenta_id", "utm_campaign", "notes",
                   # banner premium (16-11-2026): formato de la rejilla, imagen o caja de texto, imagen para móvil, texto alternativo,
                   # fondo de la paleta y botón (Ir a la web · Pide más información)
-                  "formato", "modo", "imagen_movil", "alt", "fondo", "cta_tipo"}
+                  "formato", "modo", "imagen_movil", "alt", "fondo", "cta_tipo",
+                  # color de las bandas cuando la imagen se encaja sin estirar (22-11-2026, cambio imagenes-de-banner)
+                  "imagen_fondo"}
 
 
 # ---------- sesión ----------
@@ -228,6 +231,7 @@ def detalle(pid):
         if a.get(k) not in (None, "", []):
             r[k] = a[k]
     r["foto"] = foto_publica(a.get("image"))
+    r["linkedin"] = CP.linkedin(a, v)  # texto y enlace del botón «Compartir en LinkedIn»; None si la pieza no está publicada
     return r
 
 
@@ -431,7 +435,7 @@ def anuncios():
         a = json.load(open(f, encoding="utf-8"))
         out.append({k: a.get(k) for k in ("id", "name", "advertiser", "type", "label", "status", "start", "end", "slots", "sections", "headline",
                                           "text", "cta", "url", "weight", "nivel", "image", "crm_cuenta_id", "utm_campaign", "updated_at", "propuesto_por",
-                                          "formato", "modo", "imagen_movil", "alt", "fondo", "cta_tipo", "logo", "reparto", "cta_texto")})
+                                          "formato", "modo", "imagen_movil", "alt", "fondo", "cta_tipo", "logo", "reparto", "cta_texto", "imagen_fondo")})
     return out
 
 
@@ -502,7 +506,9 @@ def banner_publico(a, pub):
     formulario está apagado, «Pide más información» se pinta como «Ir a la web»."""
     out = {"formato": a.get("formato") if a.get("formato") in (pub.get("formatos") or {}) else None,
            "modo": a.get("modo") if a.get("modo") in ("imagen", "texto") else ("imagen" if a.get("image") else "texto"),
-           "imagen_movil": a.get("imagen_movil") or None, "alt": a.get("alt") or ""}
+           "imagen_movil": a.get("imagen_movil") or None, "alt": a.get("alt") or "",
+           # la imagen nunca se estira: donde la caja no tiene su proporción (el móvil sin imagen propia) sale entera sobre este color
+           "imagen_fondo": a.get("imagen_fondo") if re.fullmatch(r"#[0-9a-fA-F]{6}", str(a.get("imagen_fondo") or "")) else None}
     f = _fondo(pub, a.get("fondo") or "azul")
     if f:
         out["colores"] = {k: f[k] for k in ("fondo", "texto", "boton", "boton_texto")}
@@ -542,7 +548,8 @@ def validar_banner(a, pub):
 
 
 def subir_imagen_anuncio(ses, d):
-    """Sube a Ghost la imagen de un banner (ya recortada en el navegador a la proporción del formato). Devuelve su URL."""
+    """Sube a Ghost la imagen de un banner. Llega ya compuesta en el navegador a la proporción exacta del formato, sin deformar:
+    entera sobre bandas de color o recortada, según eligió quien la sube tras ver la vista previa. Devuelve su URL."""
     if not ("publicidad" in ses["permisos"] or "contratos" in ses["permisos"] or "proponer" in ses["permisos"]):
         return 403, {"error": "tu perfil no sube imágenes de publicidad"}
     m = re.match(r"^data:image/(jpeg|png|webp);base64,(.+)$", str(d.get("datos") or ""), re.S)
@@ -657,6 +664,8 @@ def accion_anuncio(ses, d):
     for k in ("image", "imagen_movil"):
         if cambios.get(k) and not str(cambios[k]).startswith("https://"):
             return 400, {"error": "la imagen tiene que estar subida (https://)"}
+    if cambios.get("imagen_fondo") and not re.fullmatch(r"#[0-9a-fA-F]{6}", str(cambios["imagen_fondo"])):
+        return 400, {"error": "el color de las bandas no es válido"}
     if cambios.get("url") and not str(cambios["url"]).startswith(("https://", "mailto:")):
         return 400, {"error": "el enlace tiene que empezar por https:// (o mailto: para escribir a un correo)"}
     for k in ("start", "end"):
@@ -748,6 +757,25 @@ def guardar_equipo(datos, sha, mensaje, pid=None):
         except BD.ErrorBD as e:
             return False, str(e)
     return escribir(EQUIPO_FICHERO, datos, sha, mensaje, repo=EQUIPO_REPO)
+
+
+def base_segura(host):
+    """Dirección del gestor para los enlaces que salen por correo: nunca la que diga una cabecera cualquiera
+    (un enlace de recuperación con otro dominio entregaría el token a un tercero)."""
+    if host == "app.moticias.com" or re.fullmatch(r"moticias-app[\w-]*\.vercel\.app", host or ""):
+        return "https://" + host
+    return "https://app.moticias.com"
+
+
+def enviar_recuperacion(p, enlace):
+    """Correo de «¿Has olvidado tu contraseña?», solo a la propia persona. Devuelve (ok, detalle)."""
+    cuerpo = ("<p>Hola, %s:</p><p>Alguien (seguramente tú) ha pedido poner una contraseña nueva para el gestor de MOTICIAS.</p>"
+              "<p><a href=\"%s\">Poner una contraseña nueva</a></p><p>El enlace vale una hora y solo se puede usar una vez. "
+              "Si no lo has pedido tú, no hagas nada: tu contraseña de ahora sigue valiendo.</p>") % (html_esc(p.get("nombre") or ""), html_esc(enlace))
+    try:
+        return M.enviar_correo("MOTICIAS · contraseña nueva para el gestor", cuerpo, [p["email"]], M.remitentes_avisos(vertical()))
+    except Exception as e:
+        return False, str(e)[:300]
 
 
 def accion_equipo(ses, d, base):
@@ -3077,6 +3105,31 @@ class handler(BaseHTTPRequestHandler):
             ok, det = guardar_equipo(datos, sha, "Equipo: alta %s" % p["id"], pid=p["id"])
             if not ok:
                 return self._enviar(502, {"error": det})
+            return self._enviar(200, {"rol": p["perfil"], "nombre": p.get("nombre")},
+                                self._galletas_entrada(p["perfil"], "p-%s-%s" % (p["id"], p.get("version") or 0)))
+        if a == "olvido":  # pública: «¿Has olvidado tu contraseña?» (cambio recuperar-contrasena; norma centro docs/normas/entrada.md)
+            t0 = time.time()
+            datos, sha = equipo(fresco=True)
+            p, token = EQ.pedir_recuperacion(datos, str(d.get("email") or "").strip())
+            if p:
+                ok, det = guardar_equipo(datos, sha, "Equipo: recuperación %s" % p["id"], pid=p["id"])
+                if ok:
+                    enviado, det = enviar_recuperacion(p, base_segura(self._host()) + "/gestor/?recuperar=" + urllib.parse.quote(token))
+                    BD.registrar(p.get("nombre") or p["id"], "recuperacion_pedida", p["id"], {"enviado": enviado, **({} if enviado else {"detalle": det[:200]})})
+            time.sleep(max(0, 1.5 - (time.time() - t0)))  # mismo tiempo de respuesta exista o no la cuenta
+            return self._enviar(200, {"ok": True, "mensaje": "Si ese correo tiene acceso, te hemos enviado un enlace para poner una contraseña nueva. Vale una hora."})
+        if a == "recuperar":  # pública: el enlace del correo de recuperación
+            datos, sha = equipo(fresco=True)
+            try:
+                p = EQ.recuperar(datos, str(d.get("enlace") or ""), str(d.get("clave") or ""))
+            except ValueError as e:
+                time.sleep(0.8)
+                return self._enviar(400, {"error": str(e)})
+            p["ultimo_acceso"] = EQ.ahora()
+            ok, det = guardar_equipo(datos, sha, "Equipo: contraseña recuperada %s" % p["id"], pid=p["id"])
+            if not ok:
+                return self._enviar(502, {"error": det})
+            BD.registrar(p.get("nombre") or p["id"], "recuperar_contrasena", p["id"])
             return self._enviar(200, {"rol": p["perfil"], "nombre": p.get("nombre")},
                                 self._galletas_entrada(p["perfil"], "p-%s-%s" % (p["id"], p.get("version") or 0)))
         if a == "salir":

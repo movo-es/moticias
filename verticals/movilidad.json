@@ -3727,5 +3727,21 @@
    "foto_portada": "Imagen https de fondo de la portada cuando la pieza que abre no tiene foto (p. ej. una ilustración propia del socio).",
    "filtro.primero": "Lista de territorios: la edición abre con la pieza más reciente de esos territorios de los últimos 10 días, aunque no tenga foto. Sin ninguna, abre como siempre."
   }
+ },
+ "redes": {
+  "decidido": "2026-11-17",
+  "cambio": "compartir-en-linkedin",
+  "linkedin": {
+   "activo": true,
+   "texto": "{entradilla}\n\nSuscríbete gratis para seguir leyendo: {url}\n\n{firma}",
+   "firma": "moticias.com - Noticias con M de Movilidad y Transportes",
+   "utm": {
+    "utm_source": "linkedin",
+    "utm_medium": "social",
+    "utm_campaign": "compartir-gestor"
+   },
+   "abrir": "https://www.linkedin.com/feed/?shareActive=true&text={texto}",
+   "nota": "La imagen la pone LinkedIn con la tarjeta del enlace (la foto de la pieza). El gestor copia siempre el texto antes de abrir LinkedIn: el redactor de LinkedIn solo llega ya escrito en el ordenador; en el móvil se comparte con el menú del teléfono o se pega. Nada se publica solo: publica la persona en su LinkedIn."
+  }
  }
 }
