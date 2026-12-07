@@ -10,7 +10,7 @@
 - [x] Posición por mención y por producto (premium · estándar · referencia), editable en el gestor; marca `en_web` y subida automática a Ghost tras cada cambio; botón «Subir todo a la web ahora».
 - [x] Rainer: variables en Vercel (`GESTOR_CLAVE_SUPERADMIN`, `GESTOR_CLAVE_OFICINA`, `GITHUB_TOKEN`, `GHOST_URL`, `GHOST_ADMIN_KEY`) y redesplegar.
 - [x] Dominio `app.moticias.com` añadido al proyecto de Vercel.
-- [ ] Registro CNAME `app` → `d56b46d5e1e89f90.vercel-dns-016.com` en Hostinger.
-- [ ] Republicar en Ghost las seis piezas con caja (desde el gestor, botón «Republicar», o con `ghost_publish.py --ids …`).
-- [ ] Tema de Ghost: estilo `.contenido-patrocinado` en `ghost/theme/` cuando se versione (hoy los estilos van en línea).
-- [ ] Archivar el cambio cuando el gestor funcione en `app.moticias.com`.
+- [x] Registro CNAME `app` → `d56b46d5e1e89f90.vercel-dns-016.com` en Hostinger. _(hecho: app.moticias.com responde (comprobado el 07-12-2026))_
+- [x] Republicar en Ghost las seis piezas con caja (desde el gestor, botón «Republicar», o con `ghost_publish.py --ids …`). _(hecho: `formato_al_dia` republica todas las piezas con el formato nuevo)_
+- [→] Tema de Ghost: estilo `.contenido-patrocinado` en `ghost/theme/` cuando se versione (hoy los estilos van en línea). _(07-12-2026: pasa a `docs/PENDIENTE.md`; no impide archivar)_
+- [x] Archivar el cambio cuando el gestor funcione en `app.moticias.com`. _(hecho el 07-12-2026)_
