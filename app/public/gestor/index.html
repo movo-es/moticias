@@ -23,9 +23,39 @@ nav[hidden]{display:none}
 #cuenta .c-cuerpo .c-txt{display:none}
 #cuenta .c-acc{background:none;border:1px solid #555;color:#ddd;border-radius:14px;padding:4px 10px;font-size:12px;white-space:nowrap;text-decoration:none;font-family:inherit}
 @media (max-width:640px){#cuenta>.c-btn .c-txt{display:none}#cuenta .c-cuerpo{display:none;position:absolute;right:0;top:38px;background:#111;border:1px solid #333;border-radius:12px;padding:12px;flex-direction:column;align-items:stretch;gap:8px;min-width:220px;box-shadow:0 8px 24px rgba(0,0,0,.35);z-index:9}#cuenta.abierta .c-cuerpo{display:flex}#cuenta .c-cuerpo .c-txt{display:block;white-space:normal}#cuenta .c-acc{padding:10px 12px;font-size:14px;text-align:center}}
-nav{position:sticky;top:46px;z-index:4;display:flex;background:#111;padding:0 8px 8px;gap:6px;overflow-x:auto}
-nav button{flex:1;min-width:max-content;background:#2a2a2a;color:#ddd;border:0;border-radius:18px;padding:8px 12px;font-size:14px}
-nav button.on{background:#fff;color:#111;font-weight:600}
+/* Menú en una sola fila (norma común del centro, docs/normas/menus.md; cambio menu-agrupado, 7-12-2026):
+   marca · menú agrupado · cuenta; cada opción con su «para qué»; en el móvil, un botón «Menú». */
+#nav{display:flex;align-items:center;gap:4px;min-width:0}
+#nav summary{list-style:none;cursor:pointer;white-space:nowrap;color:#ddd;border-radius:18px;padding:7px 12px;font-size:14px;user-select:none}
+#nav summary::-webkit-details-marker{display:none}
+#nav .grupo>summary::after{content:" ▾";font-size:11px;opacity:.7}
+#nav .menu-lista{display:flex;align-items:center;gap:4px}
+#nav button{background:none;color:#ddd;border:0;border-radius:18px;padding:7px 12px;font-size:14px;font-family:inherit;text-align:left;cursor:pointer;white-space:nowrap}
+#nav summary:hover,#nav button:hover,#nav details[open]>summary{background:#2a2a2a;color:#fff}
+#nav button.on,#nav .grupo:has(button.on)>summary{background:#fff;color:#111;font-weight:600}
+#nav .grupo{position:relative}
+#nav .hoja{position:absolute;left:0;top:40px;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:6px;min-width:260px;box-shadow:0 10px 28px rgba(0,0,0,.22);z-index:9;display:flex;flex-direction:column;gap:2px}
+#nav .hoja button{color:var(--ink);border-radius:9px;padding:8px 10px;white-space:normal;display:block;width:100%}
+#nav .hoja button b{display:block;font-size:14.5px;font-weight:600;letter-spacing:0;white-space:normal}
+#nav .hoja button small{display:block;font-size:12.5px;color:var(--mute);font-weight:400;line-height:1.35;white-space:normal;overflow:visible;text-overflow:clip;max-width:none;opacity:1;margin:0}
+#nav .hoja button:hover{background:var(--soft);color:var(--ink)}
+#nav .hoja button.on{background:#e3f1ea;color:var(--ink)}
+#nav .abre-menu{display:none}
+#nav [hidden]{display:none!important}
+@media (max-width:760px){
+  header b{font-size:15px}
+  #nav .abre-menu{display:block}
+  #nav .abre-menu>summary{border:1px solid #555}
+  #nav .abre-menu>summary::before{content:"☰ ";}
+  #nav .menu-lista{display:none;position:fixed;left:8px;right:8px;top:52px;max-height:calc(100vh - 64px);overflow:auto;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:8px;box-shadow:0 12px 32px rgba(0,0,0,.3);z-index:9;flex-direction:column;align-items:stretch;gap:2px}
+  #nav .abre-menu[open]~.menu-lista{display:flex}
+  #nav .menu-lista>button,#nav .menu-lista summary{color:var(--ink);padding:10px 12px;font-size:15px}
+  #nav .menu-lista summary{font-weight:700;color:var(--mute);font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;padding:10px 12px 4px;background:none!important;cursor:default}
+  #nav .menu-lista .grupo>summary::after{content:""}
+  #nav .menu-lista .grupo>summary,#nav .menu-lista .grupo[open]>summary,#nav .menu-lista .grupo:has(button.on)>summary{background:none;color:var(--mute)}
+  #nav .menu-lista>button.on{background:#e3f1ea;color:var(--ink)}
+  #nav .hoja{position:static;box-shadow:none;border:0;padding:0 0 4px;min-width:0;display:flex}
+}
 main{max-width:720px;margin:0 auto;padding:12px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin:0 0 12px}
 .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
@@ -125,22 +155,32 @@ body.q-con-bloque{padding-bottom:80px}
 </style>
 </head>
 <body>
-<header><b>MOTICIAS · Gestor</b><div id="cuenta" role="navigation" aria-label="Cuenta"></div></header>
-<nav id="nav" hidden>
-  <button data-v="inicio">Inicio</button>
-  <button data-v="cola" hidden>Cola</button>
-  <button data-v="piezas" class="on">Piezas</button>
-  <button data-v="noticia" hidden>Nueva noticia</button>
-  <button data-v="agenda" hidden>Agenda</button>
-  <button data-v="anuncios">Publicidad</button>
-  <button data-v="crm" hidden>CRM</button>
-  <button data-v="prensa" hidden>Prensa</button>
-  <button data-v="suscriptores" hidden>Suscriptores</button>
-  <button data-v="productos">Productos</button>
-  <button data-v="equipo" hidden>Equipo</button>
-  <button data-v="restaurar" hidden>Restaurar</button>
-  <button data-v="seo" hidden>SEO</button>
+<header><b>MOTICIAS · Gestor</b>
+<nav id="nav" hidden aria-label="Menú del gestor">
+  <details class="abre-menu"><summary>Menú</summary></details>
+  <div class="menu-lista">
+    <button data-v="inicio">Inicio</button>
+    <details class="grupo" data-grupo="redaccion"><summary>Redacción</summary><div class="hoja">
+      <button data-v="cola" hidden><b>Cola</b><small>Temas por decidir y avisos; lo que se confirma va a la redacción</small></button>
+      <button class="on" data-v="piezas"><b>Piezas</b><small>Lo publicado y lo que espera aprobación</small></button>
+      <button data-v="noticia" hidden><b>Nueva noticia</b><small>Pega un texto o un enlace y la redacción escribe la pieza</small></button>
+      <button data-v="agenda" hidden><b>Agenda</b><small>Ferias, congresos y jornadas de la agenda de eventos</small></button>
+      <button data-v="seo" hidden><b>SEO</b><small>Buscadores y asistentes de IA: qué mejorar</small></button>
+    </div></details>
+    <details class="grupo" data-grupo="comercial"><summary>Comercial</summary><div class="hoja">
+      <button data-v="anuncios"><b>Publicidad</b><small>Cajas de publicidad y patrocinio, con su seguimiento</small></button>
+      <button data-v="productos"><b>Productos</b><small>Cuándo y dónde sale cada producto del grupo</small></button>
+      <button data-v="crm" hidden><b>CRM</b><small>Anunciantes, patrocinadores y contactos, con su siguiente paso</small></button>
+      <button data-v="prensa" hidden><b>Prensa</b><small>Medios, periodistas y envíos de notas de prensa</small></button>
+      <button data-v="suscriptores" hidden><b>Suscriptores</b><small>Quién lee y recibe MOTICIAS</small></button>
+    </div></details>
+    <details class="grupo" data-grupo="ajustes"><summary>Ajustes</summary><div class="hoja">
+      <button data-v="equipo" hidden><b>Equipo</b><small>Personas del gestor y su rol</small></button>
+      <button data-v="restaurar" hidden><b>Restaurar</b><small>Volver a una versión anterior de una pieza o una ficha</small></button>
+    </div></details>
+  </div>
 </nav>
+<div id="cuenta" role="navigation" aria-label="Cuenta"></div></header>
 <main id="app"><div class="vacio">Cargando…</div></main>
 <div id="aviso"></div>
 <script>
@@ -273,6 +313,7 @@ async function arrancar() {
   $("#nav").querySelector('[data-v="prensa"]').hidden = !puede("crm");
   $("#nav").querySelector('[data-v="cola"]').hidden = !["superadmin", "editor", "comercial"].includes(yo);
   $("#nav").querySelector('[data-v="agenda"]').hidden = !(puede("proponer") || puede("piezas"));
+  ajustaGrupos();
   if (["superadmin", "editor"].includes(yo) && !params().get("vista")) vista = "cola";  // la cola es la portada del gestor para quien redacta
   if (params().get("evento") && (puede("proponer") || puede("piezas"))) { vista = "agenda"; document.querySelectorAll("#nav button").forEach(b => b.classList.toggle("on", b.dataset.v === "agenda")); return agAbrirEvento(params().get("evento"), params().get("accion")); }  // ✎ de una cita en moticias.com/agenda/
   if (params().get("agenda_envio")) { vista = "agenda"; document.querySelectorAll("#nav button").forEach(b => b.classList.toggle("on", b.dataset.v === "agenda")); return agAbrirEnvio(params().get("agenda_envio")); }  // enlace del aviso «evento propuesto»
@@ -324,7 +365,16 @@ function verMiClave() {
     if ($("#cn1").value !== $("#cn2").value) return aviso("Las dos contraseñas nuevas no coinciden", true);
     try { await api("mi_clave", {actual: $("#ca").value, nueva: $("#cn1").value}); aviso("Contraseña cambiada"); ir(vista); } catch (e) { aviso(e.message, true); } };
 }
-$("#nav").onclick = ev => { const b = ev.target.closest("button"); if (b) { history.replaceState(null, "", location.pathname); ir(b.dataset.v); } };
+$("#nav").onclick = ev => { const b = ev.target.closest("button"); if (b) { history.replaceState(null, "", location.pathname); cierraMenu(); ir(b.dataset.v); } };
+// Menú agrupado (cambio menu-agrupado, 7-12-2026): un grupo sin ninguna opción para el rol no se pinta; abrir un grupo cierra los demás;
+// se cierra al elegir, al pulsar fuera y con Esc. Funciona también sin este código: son <details>.
+function ajustaGrupos() { document.querySelectorAll("#nav .grupo").forEach(g => { g.hidden = ![...g.querySelectorAll("button")].some(b => !b.hidden); }); }
+function cierraMenu(salvo) { document.querySelectorAll("#nav details[open]").forEach(d => { if (d !== salvo) d.open = false; }); }
+const enMovil = () => matchMedia("(max-width:760px)").matches;  // en el móvil, «Menú» abre una hoja con todos los grupos desplegados
+document.querySelectorAll("#nav .grupo").forEach(g => g.addEventListener("toggle", () => { if (g.open && !enMovil()) document.querySelectorAll("#nav .grupo[open]").forEach(o => { if (o !== g) o.open = false; }); }));
+$("#nav .abre-menu").addEventListener("toggle", ev => { if (ev.target.open) document.querySelectorAll("#nav .grupo").forEach(g => g.open = true); });
+document.addEventListener("pointerdown", ev => { const n = $("#nav"); if (!n.contains(ev.target)) cierraMenu(); else if (!enMovil() && !ev.target.closest(".grupo")) document.querySelectorAll("#nav .grupo[open]").forEach(o => o.open = false); });
+document.addEventListener("keydown", ev => { if (ev.key === "Escape") cierraMenu(); });
 function ir(v) { vista = v; app.className = ""; const qb = $("#q-bloque"); if (qb) qb.remove(); document.body.classList.remove("q-con-bloque"); document.querySelectorAll("#nav button").forEach(b => b.classList.toggle("on", b.dataset.v === v)); ({inicio:verInicio, agenda:verAgenda, cola:verCola, seo:verSeo, piezas:verPiezas, noticia:verNoticia, productos:verProductos, anuncios:verAnuncios, seguimiento:verSeguimiento, crm:verCrm, prensa:verPrensa, suscriptores:verSuscriptores, equipo:verEquipo, restaurar:verRestaurar})[v](); scrollTo(0,0); }
 
 function avisoConfig() {
