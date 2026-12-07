@@ -63,7 +63,8 @@
       "superadmin",
       "editor",
       "comercial"
-     ]
+     ],
+     "ejemplo": "llega el aviso de una huelga de autobuses; el editor jefe la confirma y la redacción la publica en la hora siguiente."
     },
     {
      "titulo": "Nueva columna",
@@ -80,7 +81,8 @@
      "papeles": [
       "superadmin",
       "editor"
-     ]
+     ],
+     "ejemplo": "se cambió por error el titular de una pieza; se vuelve a la versión de ayer y queda constancia."
     }
    ]
   },
@@ -111,6 +113,29 @@
      "ir": "/gestor/?vista=seo",
      "papeles": [
       "superadmin"
+     ],
+     "ejemplo": "el domingo se pregunta a cuatro asistentes de IA por el transporte a demanda y se mira si citan moticias.com."
+    }
+   ]
+  },
+  {
+   "id": "prensa",
+   "titulo": "Gabinete de prensa",
+   "funciones": [
+    {
+     "titulo": "Sala de prensa para clientes",
+     "texto": "Para clientes, sin cuenta del gestor: suben su nota, el asesor la puntúa con honestidad y se publica en moticias.com; la difusión a medios se contrata aparte.",
+     "ir": "/prensa/"
+    },
+    {
+     "titulo": "Prensa: medios, periodistas y envíos",
+     "texto": "La base de medios y periodistas, las notas de los clientes, los envíos y el informe de repercusión con impactos comprobados.",
+     "ir": "/gestor/?vista=prensa",
+     "papeles": [
+      "superadmin",
+      "editor",
+      "comercial",
+      "oficina"
      ]
     }
    ]
@@ -200,6 +225,70 @@
    "papeles": [
     "superadmin"
    ]
+  },
+  {
+   "id": "difundir-nota",
+   "titulo": "Difundir la nota de un cliente",
+   "palabras": [
+    "nota",
+    "prensa",
+    "cliente",
+    "difusion",
+    "medios",
+    "repercusion"
+   ],
+   "papeles": [
+    "superadmin",
+    "oficina"
+   ],
+   "pasos": [
+    {
+     "texto": "El cliente sube su nota en la **sala de prensa** y el asesor la puntúa.",
+     "ir": "/prensa/"
+    },
+    {
+     "texto": "En **Prensa**, revisa la nota y el borrador de envío: medios y periodistas de la base que encajan con su tema.",
+     "ir": "/gestor/?vista=prensa"
+    },
+    {
+     "texto": "Apruébalo y envía. Solo el editor jefe, o la oficina en las notas pagadas."
+    },
+    {
+     "texto": "Después, en **Prensa**, mira las coberturas: el informe de repercusión solo cuenta impactos comprobados.",
+     "ir": "/gestor/?vista=prensa"
+    }
+   ]
+  }
+ ],
+ "ecosistema": {
+  "que_es": "Medio profesional del transporte de personas y sala de prensa del sector. Pone en valor la escucha sectorial para dar credibilidad a la comunicación saliente y crear canales de prensa y redes. También vigila noticias, cambios regulatorios, buenas prácticas e innovación, y trabaja el SEO y la visibilidad en asistentes de IA.",
+  "relaciones": [
+   {
+    "con": "Amarantia",
+    "como": "Gabinete de prensa en común: escucha, notas y difusión."
+   },
+   {
+    "con": "buq",
+    "como": "Turismo y eventos."
+   },
+   {
+    "con": "MUFMI",
+    "como": "Movilidad rural y transporte a demanda."
+   },
+   {
+    "con": "Clientes de cada sector",
+    "como": "Sus notas de prensa y su difusión."
+   }
+  ]
+ },
+ "ejemplos": [
+  {
+   "titulo": "Un operador anuncia una línea nueva",
+   "texto": "Sube su nota a la sala de prensa; se publica en moticias.com, marcada como comunicado, y la oficina prepara su difusión a los medios que cubren su comunidad."
+  },
+  {
+   "titulo": "Sale un real decreto del sector",
+   "texto": "El barrido lo detecta en el BOE, la redacción escribe la pieza desde la fuente primaria y entra en la edición del día."
   }
  ]
 }
