@@ -8,7 +8,7 @@ GUION = json.loads((RAIZ / "app/public/gestor/guia/moticias.json").read_text(enc
 # Solo tras entrar: la llamada va justo después de pintar la cuenta, dentro de arrancar().
 assert "pintarCuenta(est);\n  cargarGuia(est.rol);" in HTML
 assert "<script src=\"/gestor/guia/guia.js\"" not in HTML, "la guía no se carga sin sesión"
-assert (RAIZ / "app/public/gestor/guia/guia.js").read_text(encoding="utf-8").startswith("/*! Guía común del ecosistema")
+assert (RAIZ / "app/public/gestor/guia/guia.js").read_text(encoding="utf-8").startswith("/*! Guía interactiva")
 
 # Cada rol del gestor tiene su entrada en el guion.
 roles = re.search(r"const ROL_PANTALLA = \{([^}]*)\}", HTML).group(1)
@@ -21,3 +21,10 @@ for ir in re.findall(r'"ir":\s*"([^"]+)"', json.dumps(GUION)):
     m = re.search(r"vista=(\w+)", ir)
     assert m and m.group(1) in vistas, f"{ir} no abre ninguna vista del gestor"
 print("guía del gestor: bien")
+
+# Nada de lo que llega al navegador nombra cómo se coordina el grupo por dentro (decisión de Rainer, 07-12-2026).
+for f in ("app/public/gestor/index.html", "app/public/gestor/guia/guia.js", "app/public/gestor/guia/moticias.json"):
+    t = (RAIZ / f).read_text(encoding="utf-8").lower()
+    for mal in ("movo-es/centro", "centro de coordinaci", "del ecosistema"):
+        assert mal not in t, f"{f} nombra «{mal}»"
+print("guía del gestor: discreción bien")
