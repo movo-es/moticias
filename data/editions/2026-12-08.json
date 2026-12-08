@@ -1,0 +1,146 @@
+{
+ "analysis_id": "el-segundo-semestre-lo-decide-otro-h3b0",
+ "boe_range": [
+  "2026-12-08",
+  "2026-12-08"
+ ],
+ "boe_series": {
+  "2026-11-23": {
+   "disp": 2,
+   "lic": 12,
+   "total": 21
+  },
+  "2026-11-24": {
+   "disp": 1,
+   "lic": 4,
+   "total": 11
+  },
+  "2026-11-25": {
+   "disp": 0,
+   "lic": 6,
+   "total": 9
+  },
+  "2026-11-26": {
+   "disp": 12,
+   "lic": 15,
+   "total": 36
+  },
+  "2026-11-27": {
+   "disp": 4,
+   "lic": 13,
+   "total": 24
+  },
+  "2026-11-28": {
+   "disp": 2,
+   "lic": 0,
+   "total": 2
+  },
+  "2026-11-30": {
+   "disp": 3,
+   "lic": 11,
+   "total": 17
+  },
+  "2026-12-01": {
+   "disp": 2,
+   "lic": 6,
+   "total": 9
+  },
+  "2026-12-02": {
+   "disp": 1,
+   "lic": 4,
+   "total": 9
+  },
+  "2026-12-03": {
+   "disp": 1,
+   "lic": 7,
+   "total": 16
+  },
+  "2026-12-04": {
+   "disp": 4,
+   "lic": 8,
+   "total": 23
+  },
+  "2026-12-05": {
+   "disp": 0,
+   "lic": 0,
+   "total": 1
+  },
+  "2026-12-07": {
+   "disp": 2,
+   "lic": 0,
+   "total": 2
+  },
+  "2026-12-08": {
+   "disp": 2,
+   "lic": 0,
+   "total": 2
+  }
+ },
+ "closed_at": "07:38",
+ "date": "2026-12-08",
+ "document": {
+  "date": "2026-12-08",
+  "kicker": "Sentencia · Tribunal Constitucional",
+  "ref": "BOE-A-2026-25832",
+  "source": "Tribunal Constitucional / BOE",
+  "summary": "Qué es: la sentencia del Pleno del Tribunal Constitucional que estima el amparo de USO contra los servicios mínimos fijados por la Secretaría de Estado de Transportes en la huelga de asistencia en tierra de Ryanair e Ihandling de 2022.\nQué decide: declara vulnerado el derecho de huelga (art. 28.2 de la Constitución) y anula la resolución de 27 de octubre de 2022 y la sentencia 121/2025 del Tribunal Supremo; queda firme la de la Audiencia Nacional de 13 de noviembre de 2023.\nPor qué: la resolución dejaba a las empresas un margen amplio para designar a los trabajadores que cubrían los servicios mínimos, sin criterios concretos fijados por la autoridad.\nPrecedente: aplica la sentencia 62/2026, de 22 de septiembre, sobre la huelga de tripulantes de cabina de Ryanair.\nDónde mirar: los fundamentos sobre motivación, proporcionalidad e imparcialidad, y el voto particular de Enrique Arnaldo Alcubilla.",
+  "title": "Pleno. Sentencia 74/2026, de 3 de noviembre de 2026 (recurso de amparo 1894-2025)",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25832"
+ },
+ "lead_id": "el-constitucional-obliga-a-transportes-a-concretar-quien-cub-h2zt",
+ "note_metodologica": "Edición nº 32 de MOTICIAS, cerrada a las 07:38 (CET) del martes 8 de diciembre de 2026, festividad de la Inmaculada Concepción. Seis piezas: cinco noticias y un análisis de la redacción. Fuentes primarias: las sentencias 74/2026 y 62/2026 del Tribunal Constitucional, el Real Decreto-ley 45/2026 y las resoluciones del Congreso sobre decretos-leyes, todas en el BOE; el calendario de convocatorias del Fondo de Innovación de la Comisión Europea; las notas de la Junta de Andalucía del 1 y el 4 de diciembre, y la nota de Gasunie y la página del incidente de la región de seguridad de Rotterdam-Rijnmond. Barrido del BOE: número 304, del 8 de diciembre, con dos referencias de transporte. La pieza sobre el pedido de aviones de Air Europa se apoya en medios especializados citados en el texto: no se ha localizado la nota oficial de la aerolínea ni la del fabricante, buscadas en sus salas de prensa. El análisis corresponde al ámbito de Regulación y gobernanza, según la rotación. La búsqueda de noticias y los borradores se apoyan en herramientas de inteligencia artificial bajo supervisión editorial.",
+ "number": 32,
+ "ticker": [
+  {
+   "ref": "BOE-A-2026-25832",
+   "text": "El Constitucional anula los servicios mínimos de Transportes en la huelga de asistencia en tierra de Ryanair e Ihandling de 2022",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25832"
+  },
+  {
+   "ref": "BOE-A-2026-25806",
+   "text": "Enaire publica su convenio de cooperación educativa con la Universidad de Alcalá",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25806"
+  },
+  {
+   "ref": "BOE-A-2026-25707",
+   "text": "Marina Mercante convoca las pruebas de practicaje para siete plazas en seis puertos; solicitudes en un mes",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25707"
+  },
+  {
+   "ref": "BOE-A-2026-25631",
+   "text": "Transportes corrige la orden que adapta a las reglas de ayudas de Estado las ayudas al ferrocarril de 2026",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25631"
+  },
+  {
+   "ref": "BOE-B-2026-40256",
+   "text": "Transportes resuelve las ayudas de 2026 a la formación en el transporte por carretera; listas en su sede electrónica",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40256"
+  },
+  {
+   "ref": "BOE-B-2026-40039",
+   "text": "Transportes licita por 73,12 M€ la concesión de autobús Madrid–Valencia: ocho años y ofertas hasta el 21 de enero",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40039"
+  },
+  {
+   "ref": "BOE-A-2026-25480",
+   "text": "Costes tipo de 2025 para compensar el transporte de mercancías industriales con Canarias",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25480"
+  },
+  {
+   "ref": "BOE-A-2026-25481",
+   "text": "Costes tipo de 2025 para compensar el transporte de mercancías agrícolas con Canarias",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25481"
+  },
+  {
+   "ref": "BOE-B-2026-40040",
+   "text": "Adif licita por 5,63 M€ el suministro de gasóleo B en sus instalaciones",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40040"
+  },
+  {
+   "ref": "BOE-B-2026-40045",
+   "text": "Adif licita por 5,15 M€ el tratamiento de terraplenes inestables de la línea 400 entre los pp.kk. 378 y 382",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40045"
+  }
+ ],
+ "ticker_label": "Boletines"
+}
