@@ -1,0 +1,146 @@
+{
+ "analysis_id": "lo-previsible-en-dos-lotes-fm46",
+ "boe_range": [
+  "2026-12-09",
+  "2026-12-09"
+ ],
+ "boe_series": {
+  "2026-11-24": {
+   "disp": 1,
+   "lic": 4,
+   "total": 11
+  },
+  "2026-11-25": {
+   "disp": 0,
+   "lic": 6,
+   "total": 9
+  },
+  "2026-11-26": {
+   "disp": 12,
+   "lic": 15,
+   "total": 36
+  },
+  "2026-11-27": {
+   "disp": 4,
+   "lic": 13,
+   "total": 24
+  },
+  "2026-11-28": {
+   "disp": 2,
+   "lic": 0,
+   "total": 2
+  },
+  "2026-11-30": {
+   "disp": 3,
+   "lic": 11,
+   "total": 17
+  },
+  "2026-12-01": {
+   "disp": 2,
+   "lic": 6,
+   "total": 9
+  },
+  "2026-12-02": {
+   "disp": 1,
+   "lic": 4,
+   "total": 9
+  },
+  "2026-12-03": {
+   "disp": 1,
+   "lic": 7,
+   "total": 16
+  },
+  "2026-12-04": {
+   "disp": 4,
+   "lic": 8,
+   "total": 23
+  },
+  "2026-12-05": {
+   "disp": 0,
+   "lic": 0,
+   "total": 1
+  },
+  "2026-12-07": {
+   "disp": 2,
+   "lic": 0,
+   "total": 2
+  },
+  "2026-12-08": {
+   "disp": 2,
+   "lic": 0,
+   "total": 2
+  },
+  "2026-12-09": {
+   "disp": 7,
+   "lic": 7,
+   "total": 23
+  }
+ },
+ "closed_at": "07:42",
+ "date": "2026-12-09",
+ "document": {
+  "date": "2026-12-09",
+  "kicker": "Carreteras · Evaluación ambiental",
+  "ref": "BOE-B-2026-40345",
+  "source": "Ministerio de Transportes y Movilidad Sostenible / BOE",
+  "summary": "Qué es: la resolución de 13 de noviembre de 2026 del secretario de Estado de Transportes, publicada por la Demarcación de Carreteras del Estado en Asturias, que cierra la información pública del estudio informativo del acceso norte a Oviedo.\nQué decide: aprueba el expediente de información pública, pero declara que no es posible la aprobación definitiva del estudio ni la elección de una alternativa.\nPor qué: la declaración de impacto ambiental de 3 de julio de 2026 (BOE-A-2026-15829) fue desfavorable por los posibles impactos sobre el patrimonio cultural, la población, la geología y la hidrología.\nContexto: el estudio se encargó el 3 de agosto de 2017 para conectar seis barrios del norte y el oeste de Oviedo con las autovías A-63, A-66 y AS-II.\nDónde mirar: el punto 2 de la resolución y, en la declaración ambiental, el análisis de alternativas y la respuesta del promotor de diciembre de 2024.",
+  "title": "Resolución del Secretario de Estado de Transportes y Movilidad Sostenible sobre el estudio informativo «Acceso Norte a Oviedo» (clave EI4-O-23)",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40345"
+ },
+ "lead_id": "la-venta-de-billetes-madrid-sevilla-se-aplaza-al-17-de-dicie-t6bs",
+ "note_metodologica": "Edición nº 33, cerrada a las 07:42 (CET) del 9 de diciembre de 2026. Cinco piezas: cuatro noticias y un análisis, este a la espera de la aprobación del editor jefe. Fuentes primarias: BOE núm. 305 (resolución sobre el estudio informativo del acceso norte a Oviedo) y BOE del 20 de julio (declaración de impacto ambiental), informe IPN/CNMC/049/26 de la CNMC, Comisión Europea, ministerio federal de Transportes de Alemania, Reglamento (UE) 2023/2405 en el DOUE, aviso de incidencias de Adif y nota de octubre de Renfe. Periodo barrido en el BOE: 9 de diciembre (núm. 305). La pieza sobre el aplazamiento de la venta de billetes entre Madrid y Sevilla se apoya en medios especializados citados en el texto, porque no se localizó comunicado de los operadores ni nota oficial; el aviso de Adif y el BOE dan el contexto oficial. Las piezas sobre el informe de la CNMC (publicado el 4 de diciembre) y sobre la ayuda europea al queroseno sintético (autorizada el 3 de diciembre) recogen hechos de hasta siete días que MOTICIAS no había publicado, con su fecha en el primer párrafo. El análisis corresponde al ámbito Autobús y carretera, según la rotación. La búsqueda de fuentes y los borradores se apoyan en herramientas de inteligencia artificial bajo supervisión editorial.",
+ "number": 33,
+ "ticker": [
+  {
+   "ref": "BOE-B-2026-40345",
+   "text": "Transportes no puede aprobar el acceso norte a Oviedo: la declaración ambiental de julio fue desfavorable",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40345"
+  },
+  {
+   "ref": "BOE-A-2026-25898",
+   "text": "El puerto de Barcelona delega en su presidente el concurso del suministro eléctrico a buques aprobado el 25-11",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25898"
+  },
+  {
+   "ref": "BOE-B-2026-40315",
+   "text": "Adif licita por 1,15 M€ la vigilancia de las obras de señalización de la C-5 de Cercanías Madrid; ofertas hasta el 22-1",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40315"
+  },
+  {
+   "ref": "BOE-B-2026-40316",
+   "text": "Adif formaliza por 3,81 M€ la reposición de cerramientos en las líneas 430 y 436, en Córdoba",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40316"
+  },
+  {
+   "ref": "BOE-B-2026-40317",
+   "text": "Adif adjudica en cinco lotes la medición de sus indicadores de 2026 a 2029",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40317"
+  },
+  {
+   "ref": "BOE-B-2026-40343",
+   "text": "El puerto de Huelva otorga a Sertego por seis años la recepción de desechos MARPOL",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40343"
+  },
+  {
+   "ref": "BOE-B-2026-40344",
+   "text": "Impala Terminals Huelva obtiene la licencia de recepción de residuos de carga en sus instalaciones",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40344"
+  },
+  {
+   "ref": "BOE-A-2026-25899",
+   "text": "AESA exime a Elche de pedir acuerdo previo en materia de servidumbres aeronáuticas",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25899"
+  },
+  {
+   "ref": "BOE-A-2026-25900",
+   "text": "AESA exime a Santa Pola de pedir acuerdo previo en materia de servidumbres aeronáuticas",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25900"
+  },
+  {
+   "ref": "BOE-A-2026-25897",
+   "text": "El puerto de Gijón delega en la presidencia la contratación de la urbanización del muelle Romualdo Alvargonzález",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25897"
+  }
+ ],
+ "ticker_label": "Boletines"
+}
