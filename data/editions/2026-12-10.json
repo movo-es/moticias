@@ -1,0 +1,146 @@
+{
+    "date": "2026-12-10",
+    "number": 34,
+    "ticker": [
+        {
+            "ref": "BOE-B-2026-40460",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40460",
+            "text": "Barcelona aprueba trasladar la terminal multipropósito de Port Nou del muelle Adosado al Príncipe de España"
+        },
+        {
+            "ref": "BOE-B-2026-40434",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40434",
+            "text": "Adif AV licita el control de obras de la base de mantenimiento Lorca–Almería de la alta velocidad Murcia–Almería"
+        },
+        {
+            "ref": "BOE-B-2026-40435",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40435",
+            "text": "Adif AV licita la vigilancia del montaje de vía del tramo Lorca–Vera de la alta velocidad Murcia–Almería"
+        },
+        {
+            "ref": "BOE-B-2026-40462",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40462",
+            "text": "Expropiaciones para suprimir tres pasos a nivel de la línea León–A Coruña en Lugo"
+        },
+        {
+            "ref": "BOE-B-2026-40433",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40433",
+            "text": "Adif formaliza con la UTE Rincón de Soto el suministro de traviesas para la variante de la línea Castejón–Logroño"
+        },
+        {
+            "ref": "BOE-B-2026-40436",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40436",
+            "text": "Adif licita la reposición de cerramientos de la línea Alcázar de San Juan–Cádiz en Alcázar"
+        },
+        {
+            "ref": "BOE-B-2026-40461",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40461",
+            "text": "Barcelona otorga a Barcelona Container Depot Service un depósito de contenedores vacíos en la ronda del Port"
+        },
+        {
+            "ref": "BOE-B-2026-40463",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40463",
+            "text": "Almería abre competencia de proyectos para un centro de abonos líquidos de J. Ronco en el puerto"
+        },
+        {
+            "ref": "BOE-B-2026-40458",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40458",
+            "text": "Transportes aprueba el proyecto contra el ruido de la M-40 entre los kilómetros 23 y 46"
+        },
+        {
+            "ref": "BOE-B-2026-40459",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40459",
+            "text": "Transportes aprueba el modificado nº 2 de la A-68 entre El Burgo de Ebro y Fuentes de Ebro"
+        }
+    ],
+    "lead_id": "transportes-aclara-el-deca-cargador-y-transportista-siguen-r-d3ca",
+    "document": {
+        "ref": "BOE-B-2026-40460",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40460",
+        "date": "2026-12-10",
+        "title": "Anuncio de la Autoridad Portuaria de Barcelona sobre la modificación sustancial de la concesión de Terminal Port Nou, S.A. (Exp. 075/2026-SGSJC)",
+        "kicker": "Puertos · Concesiones",
+        "source": "Autoridad Portuaria de Barcelona / BOE",
+        "summary": "Qué es: el anuncio del acuerdo de 25 de noviembre de 2026 del consejo de administración de la Autoridad Portuaria de Barcelona, firmado por su presidente el 3 de diciembre.\nQué decide: aprueba la modificación sustancial de la concesión de Terminal Port Nou, S.A., otorgada en 1999, para trasladar su terminal multipropósito del muelle Adosado al Príncipe de España, con más superficie y más edificación.\nCifras: 106.732 m² (121.315 m² durante tres meses como máximo), quince años y ocho meses de plazo y 1.346.136,58 euros anuales de tasa de ocupación.\nContexto: el acuerdo de 2018 entre el puerto y el Ayuntamiento ligó a la salida de Port Nou del Adosado el fin de los cruceros en la terminal Sur del muelle Barcelona.\nDónde mirar: las tasas de actividad —por TEU, por tonelada y con un coeficiente del 40 % para los vehículos que embarcan— y el pie de recursos."
+    },
+    "boe_range": [
+        "2026-12-10",
+        "2026-12-10"
+    ],
+    "closed_at": "07:42",
+    "boe_series": {
+        "2026-11-25": {
+            "lic": 6,
+            "disp": 0,
+            "total": 9
+        },
+        "2026-11-26": {
+            "lic": 15,
+            "disp": 12,
+            "total": 36
+        },
+        "2026-11-27": {
+            "lic": 13,
+            "disp": 4,
+            "total": 24
+        },
+        "2026-11-28": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-11-30": {
+            "lic": 11,
+            "disp": 3,
+            "total": 17
+        },
+        "2026-12-01": {
+            "lic": 6,
+            "disp": 2,
+            "total": 9
+        },
+        "2026-12-02": {
+            "lic": 4,
+            "disp": 1,
+            "total": 9
+        },
+        "2026-12-03": {
+            "lic": 7,
+            "disp": 1,
+            "total": 16
+        },
+        "2026-12-04": {
+            "lic": 8,
+            "disp": 4,
+            "total": 23
+        },
+        "2026-12-05": {
+            "lic": 0,
+            "disp": 0,
+            "total": 1
+        },
+        "2026-12-07": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-12-08": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-12-09": {
+            "lic": 7,
+            "disp": 7,
+            "total": 23
+        },
+        "2026-12-10": {
+            "lic": 4,
+            "disp": 3,
+            "total": 13
+        }
+    },
+    "analysis_id": "el-surco-es-para-quien-esta-listo-h5s1",
+    "ticker_label": "Boletines",
+    "note_metodologica": "Edición nº 34, cerrada a las 07:42 (CET) del 10 de diciembre de 2026. Cinco piezas: cuatro noticias y un análisis; la noticia sobre la respuesta sindical por la jubilación anticipada de los conductores espera la aprobación del editor jefe. Fuentes primarias: BOE núm. 306 (concesión de Terminal Port Nou y anuncios de Adif y Adif Alta Velocidad), Resolución de 5 de junio de 2026 sobre los documentos electrónicos de control, Ley 9/2025, Real Decreto 402/2025, nota de prensa de IATA del 8 de diciembre, resoluciones de la Office of Rail and Road del 4 de diciembre, notas de la CNMC de 2020, acuerdo de cruceros del puerto de Barcelona de 2018 y nota de Aena. Periodo barrido en el BOE: 10 de diciembre (núm. 306). Los criterios del Ministerio de Transportes sobre el DeCA se conocen por la organización del sector que los difundió y por dos medios especializados, citados en el texto. La pieza sobre la reunión sindical del 9 de diciembre se apoya en medios especializados citados en el texto, junto a la convocatoria oficial del sindicato y el BOE. El análisis parte de una decisión del regulador británico del 4 de diciembre, con su fecha en el primer párrafo, y corresponde al ámbito Ferrocarril, según la rotación. La búsqueda de fuentes y los borradores se apoyan en herramientas de inteligencia artificial bajo supervisión editorial."
+}

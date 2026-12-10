@@ -1,0 +1,186 @@
+{
+    "id": "el-surco-es-para-quien-esta-listo-h5s1",
+    "geo": {
+        "lat": 51.5321,
+        "lon": -0.1233,
+        "place": "Londres (St Pancras)"
+    },
+    "why": "La resolución fija un criterio sobre cómo se reparte la capacidad en una línea liberalizada cuando las solicitudes llegan en momentos distintos y con grados de preparación distintos, una cuestión que España tendrá que resolver cuando venzan los acuerdos marco de 2020.",
+    "date": "2026-12-10",
+    "kind": "analisis",
+    "modo": "tierra",
+    "next": "LSPH debe aclarar en su próxima declaración sobre la red el trato de las solicitudes que se solapan; Virgin empezará a operar el 1 de octubre de 2030 y Trenitalia France necesita asegurar un depósito. En España, los acuerdos marco de 2020 se firmaron por hasta diez años renovables.",
+    "risk": "rutinaria",
+    "tags": [
+        "Office of Rail and Road",
+        "HS1",
+        "Virgin Trains",
+        "Trenitalia",
+        "Eurostar",
+        "CNMC",
+        "Adif",
+        "acuerdos marco"
+    ],
+    "image": {
+        "alt": "Tren Frecciarossa 1000 de Iryo, filial de Trenitalia en España, en una vía de alta velocidad de Madrid (imagen de archivo)",
+        "src": "img/iryo-frecciarossa-109.jpg",
+        "credit": "Javier Perez Montes",
+        "source": "https://commons.wikimedia.org/wiki/File:Iryo_Class_109_-_Frecciarossa_1000_-_Parque_Lineal_del_Manzanares_-_Section_II_-_Madrid_03.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "tren-viajeros"
+    ],
+    "scope": "Ferrocarril",
+    "temas": [
+        "analisis",
+        "regulacion"
+    ],
+    "title": "El surco es para quien está listo",
+    "actors": "Office of Rail and Road (regulador británico); London St Pancras Highspeed (gestor de HS1); Virgin Trains; Trenitalia France; Eurostar; Alstom; en España, Adif Alta Velocidad, la CNMC, Renfe, Ilsa (Iryo) y Rielsfera (Ouigo).",
+    "author": "G. Jordan",
+    "kicker": "Análisis · Ferrocarril",
+    "status": "publicado",
+    "body_md": "El regulador ferroviario británico, la Office of Rail and Road (ORR), rechazó el 4 de diciembre los recursos de Trenitalia France y de Eurostar contra el acuerdo marco que da a Virgin Trains hasta 20 circulaciones diarias de ida y vuelta por la línea de alta velocidad HS1 durante diez años, desde el 1 de octubre de 2030. La enseñanza no se queda en el canal de la Mancha: en una línea con competencia, la capacidad no la gana quien la pide, sino quien demuestra antes que puede usarla.\n\n## La decisión\n\nLa ORR publicó dos resoluciones el mismo día en su [página de recursos de acceso](https://www.orr.gov.uk/rail-guidance-compliance/network-access/access-management-appeals), dictadas al amparo del reglamento 32 de las normas británicas de acceso de 2016. Trenitalia France planteó siete motivos —trato desigual, falta de diligencia, discriminación, opacidad del procedimiento— y no prosperó ninguno. Eurostar planteó cinco, con la misma suerte. El regulador no dio instrucciones al gestor de la línea, London St Pancras Highspeed (LSPH), pero le recomendó aclarar en su próxima declaración sobre la red cómo tratará una solicitud de capacidad que se solape con otra anterior aún no aprobada.\n\nVirgin tiene ya el acuerdo marco preaprobado desde agosto, según [Railin](https://www.railin.net/es/noticias/virgin-trains-gana-recurso-orr/): 13 pares diarios a París, 4 a Bruselas y 3 a Ámsterdam, con un arranque escalonado de seis frecuencias por sentido entre octubre de 2030 y marzo de 2031.\n\n## La madurez\n\n**El criterio.** La [resolución sobre Trenitalia France](https://www.orr.gov.uk/sites/default/files/2026-12/2026-12-04-orr-determination-tf-reg-32-appeal.pdf) acepta que el gestor valore la madurez operativa de cada solicitante antes de avanzar en su expediente. Las diferencias de trato entre Virgin y Trenitalia, dice la ORR, respondían a que cada solicitud estaba en una fase procesal y probatoria distinta, no a que se les aplicaran reglas distintas. Tampoco exige que las solicitudes en competencia se evalúen a la vez.\n\n**El taller.** Trenitalia France presentó su solicitud en abril de 2025 para empezar a operar en 2029, un año antes que Virgin. En enero de 2026 seguía sin asegurar el acceso a su depósito previsto, en Maisons-Alfort, y el regulador considera razonable que LSPH lo tuviera en cuenta. Virgin, en cambio, llegó con un acuerdo vinculante con Alstom para doce trenes Avelia Stream y un contrato de mantenimiento con Eurostar en el depósito londinense de Temple Mills, según Railin.\n\n**El límite.** La ORR también marca dónde termina el margen del gestor:\n\n>> «Un acuerdo marco no aprobado no podía tratarse, a todos los efectos, como un contrato de acceso existente» (traducción de la redacción).\n\nEs decir, el gestor puede dar peso a una solicitud avanzada, pero no puede dar por asignada la capacidad antes de tiempo. Entre esos dos extremos está la zona que la declaración sobre la red de HS1 no regula, y que la ORR pide escribir.\n\n## El regulador\n\nLa resolución no castiga ni premia a nadie: ordena el procedimiento. Para un operador que quiera entrar en una línea ajena, el mensaje es práctico. El expediente de capacidad no es un trámite que se gana con la fecha de registro, sino una carrera de pruebas —trenes contratados, taller, autorizaciones— en la que el gestor puede medir quién va más adelantado. Para el gestor, el mensaje es otro: si no escribe antes cómo resolverá los solapamientos, cada adjudicación acabará en un recurso.\n\n## España\n\nEl precedente español es de 2020. La CNMC informó en abril de los acuerdos marco de Adif Alta Velocidad con [Ilsa y Rielsfera](https://cnmc.es/prensa/acuerdo-marco-adif-ilsa-rielsfera-20200407) —las sociedades que operan como Iryo y Ouigo—, por hasta diez años renovables en los corredores Madrid–Barcelona, Madrid–Levante y Madrid–Sur, con 23 y 14 trenes comprometidos. Concluyó que Adif no discriminó en el proceso de adjudicación y aceptó el plazo largo porque los candidatos acreditaban inversiones y riesgos.\n\nEn mayo informó del de [Renfe](https://cnmc.es/prensa/acuerdo-marco-adifAV-renfe-liberalizacion-20200507), también a diez años. La CNMC recordó entonces que el artículo 38 de la Ley del Sector Ferroviario fija cinco años para los acuerdos marco, salvo causas excepcionales, y las encontró en el contrato de servicio público de Renfe, su flota y la amortización del material. La liberalización empezó el 14 de diciembre de 2020.\n\n**La comparación.** España repartió la capacidad de la liberalización con acuerdos marco cuya duración se justificó con inversiones, y con un regulador que informó de cada uno antes de que empezaran a contar. El Reino Unido llega al mismo punto por la vía del recurso: es el regulador quien, a posteriori, dice qué pruebas podía pedir el gestor. Lo que la ORR echa en falta en HS1 —una regla escrita para las solicitudes que se solapan— es lo que conviene tener escrito antes de que en España se reparta la capacidad de la siguiente generación de acuerdos.\n\n## Lo que toca\n\nDos hitos fijan el calendario. El primero es la próxima revisión de la declaración sobre la red de HS1, que debe incorporar la recomendación de la ORR antes de que llegue otra solicitud que se solape. El segundo, el 1 de octubre de 2030, cuando empieza a contar el acuerdo de Virgin; Trenitalia France, que aspiraba a operar desde 2029, necesita antes un depósito. En España, los acuerdos de 2020 se informaron por hasta diez años renovables: su renovación y la capacidad que liberen serán la siguiente prueba de que el procedimiento se escribe antes de que lleguen los recursos.",
+    "section": "analisis",
+    "sources": [
+        {
+            "url": "https://www.orr.gov.uk/sites/default/files/2026-12/2026-12-04-orr-determination-tf-reg-32-appeal.pdf",
+            "kind": "oficial",
+            "title": "ORR determination: appeal by Trenitalia France under Regulation 32 (4 December 2026) (en inglés)",
+            "outlet": "Office of Rail and Road",
+            "accessed": "2026-12-10",
+            "published": "2026-12-04"
+        },
+        {
+            "url": "https://www.orr.gov.uk/rail-guidance-compliance/network-access/access-management-appeals",
+            "kind": "oficial",
+            "title": "Access management appeals: determinations on the appeals by Trenitalia France and Eurostar International (en inglés)",
+            "outlet": "Office of Rail and Road",
+            "accessed": "2026-12-10",
+            "published": "2026-12-04"
+        },
+        {
+            "url": "https://cnmc.es/prensa/acuerdo-marco-adif-ilsa-rielsfera-20200407",
+            "kind": "oficial",
+            "title": "La CNMC informa sobre los acuerdos marco de Adif AV con ILSA y Rielsfera",
+            "outlet": "CNMC",
+            "accessed": "2026-12-10",
+            "published": "2020-04-07"
+        },
+        {
+            "url": "https://cnmc.es/prensa/acuerdo-marco-adifAV-renfe-liberalizacion-20200507",
+            "kind": "oficial",
+            "title": "La CNMC informa sobre el acuerdo marco de Adif AV con Renfe",
+            "outlet": "CNMC",
+            "accessed": "2026-12-10",
+            "published": "2020-05-07"
+        },
+        {
+            "url": "https://www.railin.net/es/noticias/virgin-trains-gana-recurso-orr/",
+            "kind": "medios",
+            "title": "Virgin Trains gana el pulso por la High Speed 1: el ORR tumba los recursos de Eurostar y Trenitalia",
+            "outlet": "Railin",
+            "accessed": "2026-12-10",
+            "published": "2026-12-09"
+        },
+        {
+            "url": "https://www.railjournal.com/news/trenitalia-and-eurostar-lose-track-access-appeals/",
+            "kind": "medios",
+            "title": "Trenitalia and Eurostar lose track access appeals (en inglés)",
+            "outlet": "Railway Journal",
+            "accessed": "2026-12-10",
+            "published": ""
+        }
+    ],
+    "submodo": "ferrocarril",
+    "summary": "La ORR rechazó el 4 de diciembre los recursos de Trenitalia France y Eurostar contra la capacidad de Virgin Trains en HS1: el gestor puede valorar quién está más preparado, pero no dar por asignada capacidad antes de tiempo. España adjudicó la suya en 2020 con acuerdos marco de hasta diez años.",
+    "campaign": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Capacidad de Virgin en HS1",
+            "value": "hasta 20 circulaciones diarias de ida y vuelta",
+            "source": "Railin, 09-12-2026; ORR"
+        },
+        {
+            "label": "Vigencia del acuerdo marco de Virgin",
+            "value": "10 años desde el 1-10-2030",
+            "source": "Railin y Railway Journal"
+        },
+        {
+            "label": "Motivos de recurso rechazados",
+            "value": "7 de Trenitalia France y 5 de Eurostar",
+            "source": "ORR, resoluciones de 04-12-2026"
+        },
+        {
+            "label": "Duración legal ordinaria de un acuerdo marco en España",
+            "value": "5 años, salvo causas excepcionales",
+            "source": "Ley del Sector Ferroviario, art. 38 (CNMC, 07-05-2020)"
+        },
+        {
+            "label": "Acuerdos marco de Ilsa y Rielsfera",
+            "value": "hasta 10 años renovables; 23 y 14 trenes",
+            "source": "CNMC, 07-04-2020"
+        },
+        {
+            "label": "Inicio de la liberalización en España",
+            "value": "14-12-2020",
+            "source": "CNMC, 07-05-2020"
+        }
+    ],
+    "key_fact": "20 circulaciones diarias de ida y vuelta para Virgin en HS1 durante diez años desde el 1-10-2030",
+    "subtitle": "El regulador británico avala que el gestor de la alta velocidad del canal de la Mancha valore la madurez de cada operador al repartir capacidad, y le pide escribir cómo resolverá las solicitudes que se solapan",
+    "timeline": [
+        {
+            "date": "2020-04-07",
+            "text": "La CNMC informa de los acuerdos marco de Adif AV con Ilsa y Rielsfera"
+        },
+        {
+            "date": "2020-05-07",
+            "text": "La CNMC informa del acuerdo marco de Adif AV con Renfe, a diez años"
+        },
+        {
+            "date": "2020-12-14",
+            "text": "Empieza la liberalización del transporte de viajeros por ferrocarril en España"
+        },
+        {
+            "date": "2025-04",
+            "text": "Trenitalia France solicita capacidad en HS1"
+        },
+        {
+            "date": "2026-09-24",
+            "text": "La ORR recibe el recurso de Trenitalia France"
+        },
+        {
+            "date": "2026-12-04",
+            "text": "La ORR rechaza los recursos de Trenitalia France y Eurostar"
+        },
+        {
+            "date": "2030-10-01",
+            "text": "Empieza a contar el acuerdo marco de Virgin Trains en HS1"
+        }
+    ],
+    "relevance": "MEDIA",
+    "seo_title": "HS1: el regulador avala repartir capacidad por madurez",
+    "subsector": "ferrocarril",
+    "event_date": "2026-12-04",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 3,
+    "review_note": "Análisis de la redacción sobre resoluciones públicas de un regulador y notas de la CNMC; no atribuye conducta indebida a nadie y no toca empresas del grupo.",
+    "territorios": [
+        "ue",
+        "estado"
+    ],
+    "firma_motivo": "relevancia no ALTA",
+    "published_at": "2026-12-10T07:23:00+01:00",
+    "relevance_for": "Gestores de infraestructura y operadores de alta velocidad en competencia, reguladores ferroviarios, fabricantes y mantenedores de material, y responsables de la política de liberalización.",
+    "published_time": "07:23",
+    "tipo_contenido": "editorial",
+    "seo_description": "La ORR rechaza los recursos de Trenitalia France y Eurostar contra la capacidad de Virgin en HS1 y pide reglas para las solicitudes que se solapan.",
+    "taxonomia_manual": true,
+    "motivo_importante": "",
+    "importancia_agente": 3
+}
