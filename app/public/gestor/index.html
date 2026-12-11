@@ -18,6 +18,11 @@ nav[hidden]{display:none}
 #cuenta .c-btn{display:flex;align-items:center;gap:8px;background:none;border:0;color:#fff;padding:0;min-width:0;font:inherit}
 .cuenta-icono{flex:none;width:28px;height:28px;border-radius:50%;background:var(--acc);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
 .cuenta-icono.sin{background:#3a3a3a}
+/* «Ver como…» (cambio ver-como, 11-12-2026; norma común del centro, docs/normas/ver-como.md) */
+#banda-como{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:8px 16px;background:#fff3cd;color:#5c4300;border-bottom:1px solid #e6c766;font-size:14px}
+#banda-como[hidden]{display:none}
+#banda-como button{font:inherit;font-weight:700;color:#5c4300;background:#fff;border:1px solid #c9a227;border-radius:999px;padding:4px 14px;min-height:32px;cursor:pointer}
+.como-lista{list-style:none;padding:0;display:grid;gap:12px}.como-lista li p{margin:4px 0 0}
 #cuenta .c-txt{font-size:13px;color:#ddd;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}#cuenta .c-txt b{color:#fff;font-size:13px}
 #cuenta .c-cuerpo{display:flex;align-items:center;gap:6px}
 #cuenta .c-cuerpo .c-txt{display:none}
@@ -181,6 +186,7 @@ body.q-con-bloque{padding-bottom:80px}
   </div>
 </nav>
 <div id="cuenta" role="navigation" aria-label="Cuenta"></div></header>
+<div id="banda-como" role="status" hidden></div>
 <main id="app"><div class="vacio">Cargando…</div></main>
 <div id="aviso"></div>
 <script>
@@ -302,7 +308,7 @@ async function arrancar() {
   if (!est.configurado) { app.innerHTML = `<div class="card"><h1>Falta configurar</h1><p>Añade en Vercel la variable <b>GESTOR_CLAVE_SUPERADMIN</b> y vuelve a desplegar.</p></div>`; return; }
   yo = est.rol; if (!yo) return login();
   window._est = est;
-  $("#nav").hidden = false; pintarCuenta(est);
+  $("#nav").hidden = false; pintarCuenta(est); pintarBandaComo(est);
   cargarGuia(est.rol);
   $("#nav").querySelector('[data-v="suscriptores"]').hidden = !puede("suscriptores");
   $("#nav").querySelector('[data-v="equipo"]').hidden = !puede("equipo");
@@ -338,9 +344,10 @@ function pintarCuenta(est) {
   const dentro = est && est.rol;
   const icono = personal ? `<span class="cuenta-icono" aria-hidden="true">${E(est.nombre.trim().charAt(0).toUpperCase())}</span>` : `<span class="cuenta-icono sin" aria-hidden="true">${SILUETA}</span>`;
   const txt = personal ? `<b>${E(est.nombre)}</b> · ${E(ROL_PANTALLA[est.rol] || est.rol)}` : dentro ? "Has entrado sin tu cuenta" : "";
-  const acc = personal ? `<button type="button" class="c-acc" data-c="clave">Contraseña</button><button type="button" class="c-acc" data-c="salir">Salir</button>`
+  const vc = est && est.puede_ver_como ? `<button type="button" class="c-acc" data-c="como">Ver como…</button>` : "";
+  const acc = vc + (personal ? `<button type="button" class="c-acc" data-c="clave">Contraseña</button><button type="button" class="c-acc" data-c="salir">Salir</button>`
     : dentro ? `<button type="button" class="c-acc" data-c="entrar">Entrar con mi cuenta</button><button type="button" class="c-acc" data-c="salir">Salir</button>`
-    : `<button type="button" class="c-acc" data-c="entrar">Entrar</button>`;
+    : `<button type="button" class="c-acc" data-c="entrar">Entrar</button>`);
   c.dataset.sesion = personal ? est.rol : dentro ? "sin-cuenta" : "fuera";
   c.classList.remove("abierta");
   c.innerHTML = `<button type="button" class="c-btn" aria-label="Cuenta" aria-expanded="false">${icono}${txt ? `<span class="c-txt">${txt}</span>` : ""}</button>
@@ -348,9 +355,35 @@ function pintarCuenta(est) {
   const btn = c.querySelector(".c-btn");
   btn.onclick = () => { const ab = c.classList.toggle("abierta"); btn.setAttribute("aria-expanded", ab ? "true" : "false"); };
   c.querySelectorAll("[data-c]").forEach(b => b.onclick = () => { c.classList.remove("abierta"); btn.setAttribute("aria-expanded", "false");
-    ({clave: verMiClave, salir: salir, entrar: () => { login(dentro ? "Has entrado con la contraseña común. Entra con tu correo y tu contraseña para trabajar con tu cuenta." : ""); const e = $("#email"); if (e) e.focus(); }})[b.dataset.c](); });
+    ({clave: verMiClave, salir: salir, como: verComo, entrar: () => { login(dentro ? "Has entrado con la contraseña común. Entra con tu correo y tu contraseña para trabajar con tu cuenta." : ""); const e = $("#email"); if (e) e.focus(); }})[b.dataset.c](); });
 }
 document.addEventListener("click", ev => { const c = $("#cuenta"); if (c && !c.contains(ev.target) && c.classList.contains("abierta")) { c.classList.remove("abierta"); const b = c.querySelector(".c-btn"); if (b) b.setAttribute("aria-expanded", "false"); } });
+// ---------- «Ver como…» (cambio ver-como, 11-12-2026) ----------
+// El editor jefe usa el gestor como editor, comercial u oficina: ve y puede lo mismo que ese perfil; lo que guarde queda a su
+// nombre con «viendo como». Lo decide el servidor (galleta firmada, dos horas); aquí solo se elige y se sale.
+const COMO_PARA = {editor: "Propone piezas y encargos, trabaja la cola, el CRM y la prensa, y restaura versiones.",
+  comercial: "Lleva el CRM, los contratos y los suscriptores, y propone temas.", oficina: "Atiende el CRM y los suscriptores y aprueba las notas de prensa pagadas de clientes."};
+function pintarBandaComo(est) {
+  const b = $("#banda-como"); if (!b) return;
+  if (!est || !est.como) { b.hidden = true; b.innerHTML = ""; return; }
+  const hasta = new Date(est.como.hasta * 1000).toLocaleTimeString("es-ES", {hour: "2-digit", minute: "2-digit", timeZone: "Europe/Madrid"});
+  b.innerHTML = `<span>Estás viendo el gestor como <b>${E(est.como.nombre)}</b>. Lo que hagas queda a tu nombre. Se acaba sola a las ${E(hasta)}.</span><button type="button" id="como-salir">Salir de «Ver como»</button>`;
+  b.hidden = false;
+  $("#como-salir").onclick = () => cambiarComo("");
+}
+async function cambiarComo(perfil) {
+  try { await api("ver_como", {perfil}); } catch (e) { return aviso(e.message, true); }
+  location.href = location.pathname;
+}
+function verComo() {
+  const est = window._est || {};
+  document.querySelectorAll("#nav button").forEach(b => b.classList.remove("on"));
+  const lista = Object.entries(est.perfiles_como || {}).map(([k, n]) => `<li><button type="button" class="b" data-como="${E(k)}">Ver como ${E(n)}</button><p class="mute">${E(COMO_PARA[k] || "")}</p></li>`).join("");
+  app.innerHTML = `<div class="card"><h1>Ver como…</h1><p>Usa el gestor como lo usaría cada perfil, para entenderlo, dar soporte, formar o supervisar. Verás y podrás exactamente lo mismo que ese perfil. Lo que hagas queda a tu nombre, con la marca «viendo como». Se acaba sola a las dos horas.</p>
+  ${est.como ? `<p>Ahora estás viendo como <b>${E(est.como.nombre)}</b>. <button type="button" class="b" data-como="">Salir de «Ver como»</button></p>` : ""}
+  <ul class="como-lista">${lista}</ul><p class="mute">Mientras dure, moticias.com no te enseña las herramientas del editor jefe.</p></div>`;
+  app.querySelectorAll("[data-como]").forEach(b => b.onclick = () => cambiarComo(b.dataset.como));
+}
 async function salir() { try { await api("salir", {}); } catch (e) {} yo = null; window._est = null; login("Sesión cerrada. En moticias.com ya no verás las herramientas del editor jefe."); }
 function verMiClave() {
   document.querySelectorAll("#nav button").forEach(b => b.classList.remove("on"));
