@@ -1,0 +1,2 @@
+- [x] 1.1 Servidor: galleta `gestor_como` firmada (`como_firmar`, `como_aplicar`, `cookie_como`), acción `ver_como` y `yo` con `como` y `puede_ver_como`. Verificado: `tests/test_ver_como.py` (6) y prueba en local del gestor (entrar, ver como editor, 403 en equipo, salir).
+- [x] 1.2 Página del gestor: «Ver como…» en la cuenta, franja ámbar y pantalla para elegir.

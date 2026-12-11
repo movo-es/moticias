@@ -42,3 +42,17 @@ El gestor SHALL tener una sola barra arriba (marca · menú · cuenta) con el me
 #### Escenario: Direcciones de siempre
 - **WHEN** se abre `?vista=crm` o un enlace de aviso
 - **THEN** se abre esa pantalla y su grupo queda marcado
+
+
+<!-- Del cambio `ver-como`, archivado el 2026-12-11 -->
+
+### Requisito: Ver como…
+El editor jefe SHALL poder usar el gestor como Editor, Comercial u Oficina, nunca como superadministrador. Mientras dura, el servidor SHALL darle exactamente los permisos de ese perfil, y lo que guarde SHALL quedar a su nombre con «viendo como». Una franja SHALL decirlo en el gestor, con «Salir». Se SHALL acabar sola a las dos horas y SHALL valer solo para su sesión. Inicio y salida SHALL quedar en el registro del gestor.
+
+#### Escenario: Mirar como editor
+- **WHEN** el editor jefe elige «Ver como Editor»
+- **THEN** el gestor le enseña y le deja hacer lo mismo que a un editor, y pedir el equipo le contesta que no
+
+#### Escenario: Otro perfil no puede
+- **WHEN** la oficina intenta empezar una vista
+- **THEN** el servidor contesta 403

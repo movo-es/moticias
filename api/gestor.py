@@ -55,6 +55,11 @@ BRANCH = os.environ.get("GITHUB_BRANCH", "main")
 COOKIE = "gestor"
 MARCA = "moticias_jefe"  # galleta visible en todo moticias.com: solo dice «hay un editor jefe»; la sesión de verdad es COOKIE
 DIAS_SESION = 90
+# «Ver como…» (cambio ver-como, 11-12-2026; norma común del ecosistema, movo-es/centro docs/normas/ver-como.md): el editor
+# jefe usa el gestor como editor, comercial u oficina. Galleta aparte, firmada y atada a su sesión; dura dos horas.
+COMO = "gestor_como"
+COMO_SEGUNDOS = 2 * 3600
+COMO_PERFILES = ("editor", "comercial", "oficina")
 VERTICAL = "movilidad"
 ORIGEN_SITIO = os.environ.get("ORIGEN_SITIO", "https://www.moticias.com")
 
@@ -100,7 +105,7 @@ def sesion_de(valor):
     if not hmac.compare_digest(sig, _firma("%s.%s" % (sujeto, exp))) or int(exp) <= time.time():
         return None
     if sujeto in ("superadmin", "oficina"):
-        return {"perfil": sujeto, "nombre": "Acceso común (%s)" % sujeto, "id": None, "permisos": EQ.PERFILES[sujeto]["permisos"]}
+        return {"perfil": sujeto, "nombre": "Acceso común (%s)" % sujeto, "id": None, "permisos": EQ.PERFILES[sujeto]["permisos"], "sujeto": sujeto}
     if sujeto.startswith("p-"):
         try:
             _, pid, ver = sujeto.split("-")
@@ -109,8 +114,40 @@ def sesion_de(valor):
         datos, _ = equipo()
         per = EQ.buscar(datos, pid=pid)
         if per and per.get("estado") == "activa" and str(per.get("version") or 0) == ver and per.get("perfil") in EQ.PERFILES:
-            return {"perfil": per["perfil"], "nombre": per.get("nombre"), "id": pid, "permisos": EQ.PERFILES[per["perfil"]]["permisos"]}
+            return {"perfil": per["perfil"], "nombre": per.get("nombre"), "id": pid, "permisos": EQ.PERFILES[per["perfil"]]["permisos"], "sujeto": sujeto}
     return None
+
+
+def como_firmar(sujeto, perfil):
+    """Galleta de «Ver como»: el perfil elegido, atado a la sesión de quien lo pide y con dos horas de vida."""
+    msg = "como-%s-%s.%d" % (perfil, sujeto, int(time.time()) + COMO_SEGUNDOS)
+    return msg + "." + _firma(msg)
+
+
+def como_aplicar(ses, valor):
+    """Si quien ha entrado es el superadministrador y la galleta de «Ver como» es suya y vale, devuelve su sesión con el
+    perfil y los permisos del perfil elegido; su nombre queda, con la marca «viendo como», en todo lo que registre.
+    En cualquier otro caso devuelve la sesión tal cual."""
+    if not ses or ses.get("perfil") != "superadmin" or not valor:
+        return ses
+    try:
+        cuerpo, exp, sig = valor.rsplit(".", 2)
+        _, perfil, sujeto = cuerpo.split("-", 2)
+    except ValueError:
+        return ses
+    if (not hmac.compare_digest(sig, _firma("%s.%s" % (cuerpo, exp))) or int(exp) <= time.time()
+            or sujeto != ses.get("sujeto") or perfil not in COMO_PERFILES):
+        return ses
+    nombre_perfil = EQ.PERFILES[perfil]["nombre"]
+    return dict(ses, perfil=perfil, permisos=EQ.PERFILES[perfil]["permisos"],
+                nombre="%s (viendo como %s)" % (ses.get("nombre") or "superadmin", nombre_perfil),
+                como={"perfil": perfil, "nombre": nombre_perfil, "hasta": int(exp)}, real=ses)
+
+
+def cookie_como(valor):
+    if valor:
+        return "%s=%s; Path=/; Max-Age=%d; HttpOnly; Secure; SameSite=Lax" % (COMO, valor, COMO_SEGUNDOS)
+    return "%s=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax" % COMO
 
 
 def cookie_sesion(sujeto):
@@ -2740,7 +2777,8 @@ class handler(BaseHTTPRequestHandler):
 
     def _ses(self):
         c = self._galletas()
-        return sesion_de(c[COOKIE].value) if COOKIE in c else None
+        ses = sesion_de(c[COOKIE].value) if COOKIE in c else None
+        return como_aplicar(ses, c[COMO].value if COMO in c else None)
 
     def _host(self):
         return self.headers.get("X-Forwarded-Host") or self.headers.get("Host") or "app.moticias.com"
@@ -2862,6 +2900,8 @@ class handler(BaseHTTPRequestHandler):
                                     cookie=None if jefe else cookie_marca(False, self._host()))
             cab = self._cab()
             r = {"rol": ses and ses["perfil"], "nombre": ses and ses["nombre"], "permisos": ses and ses["permisos"],
+                 "como": ses and ses.get("como"), "puede_ver_como": bool(ses and (ses.get("real") or ses)["perfil"] == "superadmin"),
+                 "perfiles_como": {k: EQ.PERFILES[k]["nombre"] for k in COMO_PERFILES},
                  "configurado": bool(_claves()["superadmin"]), "escritura": bool(os.environ.get("GITHUB_TOKEN")),
                  "ghost": bool(os.environ.get("GHOST_ADMIN_KEY")), "oficina": bool(_claves()["oficina"]), "bd": BD.configurada(), "barrido": bool(os.environ.get("RUTINA_BARRIDO_TOKEN")), "brevo": bool(os.environ.get("BREVO_API_KEY")),
                  "ia": bool(os.environ.get("AI_GATEWAY_API_KEY") or cab.get("x-vercel-oidc-token") or os.environ.get("VERCEL_OIDC_TOKEN"))}
@@ -3133,11 +3173,25 @@ class handler(BaseHTTPRequestHandler):
             return self._enviar(200, {"rol": p["perfil"], "nombre": p.get("nombre")},
                                 self._galletas_entrada(p["perfil"], "p-%s-%s" % (p["id"], p.get("version") or 0)))
         if a == "salir":
-            return self._enviar(200, {"rol": None}, ["%s=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax" % COOKIE, cookie_marca(False, self._host())])
+            return self._enviar(200, {"rol": None}, ["%s=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax" % COOKIE, cookie_marca(False, self._host()), cookie_como(None)])
         if not ses:
             return self._enviar(401, {"error": "sin sesión"})
         if self.headers.get("X-Gestor") != "1":  # protección CSRF: solo la página del gestor envía esta cabecera
             return self._enviar(403, {"error": "petición no válida"})
+        if a == "ver_como":  # «Ver como…»: solo quien ha entrado como superadministrador; nunca como superadministrador
+            real = ses.get("real") or ses
+            if real["perfil"] != "superadmin":
+                return self._enviar(403, {"error": "solo el editor jefe puede ver el gestor como otro perfil"})
+            perfil = str(d.get("perfil") or "")
+            if perfil == "":  # salir
+                if ses.get("como"):
+                    BD.registrar(real.get("nombre") or "superadmin", "ver_como_terminar", ses["como"]["perfil"])
+                return self._enviar(200, {"como": None}, [cookie_como(None), cookie_marca(True, self._host())])
+            if perfil not in COMO_PERFILES:
+                return self._enviar(400, {"error": "ese perfil no se puede elegir"})
+            BD.registrar(real.get("nombre") or "superadmin", "ver_como_empezar", perfil)
+            return self._enviar(200, {"como": {"perfil": perfil, "nombre": EQ.PERFILES[perfil]["nombre"]}},
+                                [cookie_como(como_firmar(real["sujeto"], perfil)), cookie_marca(False, self._host())])
         per = ses["permisos"]
         if a == "mi_clave":  # «Contraseña» del icono de la cuenta (cambio cuenta-siempre-visible): solo cuentas personales
             if not ses.get("id"):
