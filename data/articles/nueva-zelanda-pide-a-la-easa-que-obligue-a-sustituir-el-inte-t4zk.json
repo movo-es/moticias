@@ -1,0 +1,197 @@
+{
+    "id": "nueva-zelanda-pide-a-la-easa-que-obligue-a-sustituir-el-inte-t4zk",
+    "geo": {
+        "lat": 50.9416,
+        "lon": 6.9583,
+        "place": "Colonia (Agencia de la Unión Europea para la Seguridad Aérea)"
+    },
+    "why": "Si la EASA acepta la recomendación, la inspección de los paneles que hoy exige su directiva se convertiría en sustitución obligatoria en las flotas de todos los operadores europeos, con efecto en la planificación de mantenimiento y en la disponibilidad de repuestos.",
+    "date": "2026-12-11",
+    "kind": "noticia",
+    "modo": "aire",
+    "next": "La EASA debe responder a la recomendación 036/26. Airbus y Safran trabajan en un interruptor rediseñado que, según la información publicada, llegaría en 2027. El 6 de noviembre de 2027 vence el plazo de la directiva para inspeccionar los paneles no listados.",
+    "risk": "rutinaria",
+    "tags": [
+        "EASA",
+        "Airbus",
+        "Safran",
+        "TAIC",
+        "Air New Zealand",
+        "directivas de aeronavegabilidad",
+        "AESA"
+    ],
+    "image": {
+        "alt": "Airbus A320 de Iberia Express en aproximación, uno de los modelos de la familia afectada por la directiva (imagen de archivo)",
+        "src": "img/iberia-sevilla.jpg",
+        "credit": "Linus Follert",
+        "source": "https://www.flickr.com/photos/53768742@N02/25182408830",
+        "license": "CC BY-SA 2.0"
+    },
+    "medio": "aire",
+    "modos": [
+        "aerolineas"
+    ],
+    "temas": [
+        "seguridad",
+        "regulacion"
+    ],
+    "title": "Nueva Zelanda pide a la EASA que obligue a sustituir el interruptor de fuego de motor de 13.651 Airbus",
+    "actors": "La Comisión de Investigación de Accidentes de Transporte de Nueva Zelanda (TAIC), autora del informe; la Agencia de la Unión Europea para la Seguridad Aérea (EASA), destinataria de la recomendación 036/26; Airbus, destinatario de la 037/26; Safran Electronics & Defense, fabricante del panel; Air New Zealand, operadora del avión; la Agencia Estatal de Seguridad Aérea (AESA), que supervisa en España el cumplimiento de las directivas.",
+    "author": "G. Jordan",
+    "kicker": "Seguridad aérea · Aerolíneas",
+    "status": "publicado",
+    "body_md": "La Comisión de Investigación de Accidentes de Transporte de Nueva Zelanda (TAIC) [publicó el 10 de diciembre su informe final](https://taic.org.nz/inquiry/ao-2024-007) sobre la parada no comandada de un motor de un Airbus A320neo de Air New Zealand en diciembre de 2024. Pide a la Agencia de la Unión Europea para la Seguridad Aérea (EASA) que identifique los interruptores de fuego de motor con riesgo de liberarse solos y obligue a sustituirlos lo antes posible. Según cifras de Airbus recogidas en el informe, 13.651 aviones de las familias A320, A330, A340, A350 y A380 llevaban en mayo de 2026 interruptores del mismo diseño, fabricados por Safran.\n\n## Los hechos\n\nEl 1 de diciembre de 2024, el A320neo de matrícula ZK-NHA, en ruta entre Wellington y Sídney, perdió el motor número 2 sin que la tripulación lo ordenara. Según [informó entonces la radio pública neozelandesa](https://www.rnz.co.nz/news/national/580784/defective-switch-caused-air-nz-airbus-a320-emergency-landing-in-auckland-report), el avión hizo un aterrizaje de emergencia en Auckland. La TAIC considera prácticamente seguro que la causa fue la liberación espontánea del interruptor de fuego de ese motor: el mando del panel superior de la cabina que, al accionarse, corta el motor y arma la extinción de incendios. En el A320, ese panel reúne los mandos de fuego de los dos motores y de la unidad auxiliar de potencia.\n\nEl informe identifica cuatro factores de diseño que aumentan la probabilidad de esa liberación: una resistencia a la torsión baja, la variación en la posición del pestillo, la vulnerabilidad del pasador de retención a deformarse en su chaflán y la falta de redundancia. No determina qué desplazó el pasador, aunque considera muy improbable que lo causara una caída del panel.\n\nLa comisión documenta otros seis episodios en el mundo: cinco en aviones de la familia A320 y uno en un A350, en 2026. Durante la investigación, Air New Zealand retiró los paneles afectados a principios de diciembre de 2024 y Airbus alertó a los operadores el 18 de ese mes, según [la nota de la TAIC sobre su informe provisional](https://taic.org.nz/news/taic-identifies-component-defect-linked-airbus-a320-engine-shutdowns).\n\n## Las recomendaciones\n\nLa TAIC aprobó el informe el 24 de noviembre y emitió el 25 dos recomendaciones. La 036/26 pide a la EASA las medidas necesarias para identificar los interruptores en riesgo y exigir su sustitución lo antes posible. La 037/26 pide a Airbus completar con Safran Electronics & Defense la revisión del diseño; la comisión notifica a Safran que esa recomendación requiere su participación.\n\nUna recomendación anterior, la 045/25, de julio de 2025, se dirigió a la autoridad de aviación civil neozelandesa para que trabajara con la EASA en la identificación y sustitución de los componentes defectuosos. Fue aceptada. La TAIC no atribuye culpas ni responsabilidades: su función es evitar que los sucesos se repitan.\n\n## El marco legal\n\nEn la Unión Europea, la EASA certifica el diseño de los aviones de Airbus y emite las directivas de aeronavegabilidad que lo corrigen. Su cumplimiento es obligatorio para los operadores dentro del régimen de aeronavegabilidad continuada del Reglamento (UE) 1321/2014; en España lo supervisa la Agencia Estatal de Seguridad Aérea (AESA).\n\nPara los A318, A319, A320 y A321 rige la [directiva 2025-0274R1](https://ad.easa.europa.eu/blob/EASA_AD_2025_0274R1.pdf/AD_2025-0274R1_1), en vigor desde el 14 de julio de 2026, que revisa la original del 16 de diciembre de 2025. Describe la condición insegura —un interruptor de fuego que se libera solo y provoca la parada del motor en vuelo, con riesgo de controlabilidad reducida— y ordena sobre los paneles de Safran afectados sustituir en seis meses, contados desde el 6 de noviembre de 2025, los que tienen número de serie listado, e inspeccionar el resto en 24 meses desde esa fecha, con sustitución si aparecen daños. Prohíbe instalar paneles de la lista y obliga a comunicar a Airbus el resultado de cada inspección.\n\nPara el A350, la EASA sometió a consulta en julio de 2026 una propuesta de directiva, la [PAD 26-087](https://ad.easa.europa.eu/blob/EASA_PAD_26_087.pdf/PAD_26-087_1), tras una parada en vuelo causada por un interruptor que se liberó solo; según la TAIC, la directiva 2026-0177 rige para ese modelo desde el 28 de septiembre.\n\n## Las cifras\n\n- **13.651 aviones** con interruptores del mismo diseño en las familias A320, A330, A340, A350 y A380, según datos de Airbus de mayo de 2026.\n- **11.244 aviones** de la familia A320 en servicio a mediados de 2026, según la web de Airbus citada por la TAIC.\n- **7 liberaciones espontáneas** documentadas, contando la del ZK-NHA.\n- **125 paneles** con número de serie listado para sustitución obligatoria en la directiva de la EASA.\n- **4 debilidades** de diseño identificadas por la TAIC.\n- **6 de noviembre de 2027**: fin del plazo para inspeccionar los paneles no listados.\n\n## Qué cambia para las aerolíneas\n\nHoy, la regla obligatoria es la directiva de la EASA: inspección visual, retirada de los paneles dañados y prohibición de instalar los de la lista. La TAIC sostiene que eso no basta, porque una inspección visual puede no detectar el daño interno del mecanismo. Si la EASA asume la recomendación, la inspección pasaría a ser sustitución en toda la flota afectada, una carga de mantenimiento y de repuestos para todos los operadores europeos de Airbus.\n\nAirbus recordó las instrucciones que publicó con Safran en 2024 para identificar y sustituir las piezas dañadas, y Safran afirmó que informó a los operadores y emitió boletines de inspección en coordinación con Airbus y la EASA desde ese año, [según recogió Associated Press](https://www.1news.co.nz/2026/12/10/probe-finds-design-problem-with-an-airbus-jet-switch-that-killed-air-nz-engine-mid-flight/) el 10 de diciembre. Airbus consideró extremadamente improbable una parada simultánea de los dos motores por esta causa, y prevé disponer del componente rediseñado en 2027, [según publicó Hosteltur](https://www.hosteltur.com/180514_alertan-de-un-posible-fallo-en-el-sistema-antiincendios-de-mas-de-13600-airbus.html) el 11 de diciembre. No se ha ordenado ninguna inmovilización de aviones. Las directivas fijan plazos de inspección y sustitución dentro del mantenimiento, sin detener las flotas.\n\n## Lo que hay que vigilar\n\nTres fechas y una respuesta. La respuesta es la de la EASA a la recomendación 036/26: si convierte la inspección en sustitución obligatoria y con qué plazo. Las fechas son la llegada del interruptor rediseñado, prevista en 2027; el 6 de noviembre de 2027, fin del plazo de inspección de la directiva vigente; y la próxima revisión de las directivas de la familia A320 y del A350, que fijará si los paneles nuevos sustituyen a los actuales.",
+    "section": "aire",
+    "sources": [
+        {
+            "url": "https://taic.org.nz/inquiry/ao-2024-007",
+            "kind": "oficial",
+            "title": "AO-2024-007: Airbus A320-271N neo, ZK-NHA, uncommanded engine shutdown, Wellington–Sydney, 1 December 2024 (informe final y recomendaciones) (en inglés)",
+            "outlet": "TAIC (Nueva Zelanda)",
+            "accessed": "2026-12-11",
+            "published": "2026-12-10"
+        },
+        {
+            "url": "https://taic.org.nz/news/taic-identifies-component-defect-linked-airbus-a320-engine-shutdowns",
+            "kind": "oficial",
+            "title": "TAIC identifies component defect linked to Airbus A320 engine shutdowns (en inglés)",
+            "outlet": "TAIC (Nueva Zelanda)",
+            "accessed": "2026-12-11",
+            "published": ""
+        },
+        {
+            "url": "https://ad.easa.europa.eu/blob/EASA_AD_2025_0274R1.pdf/AD_2025-0274R1_1",
+            "kind": "oficial",
+            "title": "Airworthiness Directive 2025-0274R1: Airbus A318, A319, A320 y A321, ATA 26, panel de fuego (en inglés)",
+            "outlet": "EASA",
+            "accessed": "2026-12-11",
+            "published": "2026-07-07"
+        },
+        {
+            "url": "https://ad.easa.europa.eu/blob/EASA_PAD_26_087.pdf/PAD_26-087_1",
+            "kind": "oficial",
+            "title": "Proposed Airworthiness Directive 26-087: Airbus A350, panel de control de incendios (en inglés)",
+            "outlet": "EASA",
+            "accessed": "2026-12-11",
+            "published": "2026-07-21"
+        },
+        {
+            "url": "https://www.1news.co.nz/2026/12/10/probe-finds-design-problem-with-an-airbus-jet-switch-that-killed-air-nz-engine-mid-flight/",
+            "kind": "medios",
+            "title": "Probe finds design problem with an Airbus jet switch that killed Air NZ engine mid-flight (en inglés)",
+            "outlet": "1News (Associated Press)",
+            "accessed": "2026-12-11",
+            "published": "2026-12-10"
+        },
+        {
+            "url": "https://www.hosteltur.com/180514_alertan-de-un-posible-fallo-en-el-sistema-antiincendios-de-mas-de-13600-airbus.html",
+            "kind": "medios",
+            "title": "Alertan de un posible fallo en el sistema antiincendios de más de 13.600 Airbus",
+            "outlet": "Hosteltur",
+            "accessed": "2026-12-11",
+            "published": "2026-12-11"
+        },
+        {
+            "url": "https://www.rnz.co.nz/news/national/580784/defective-switch-caused-air-nz-airbus-a320-emergency-landing-in-auckland-report",
+            "kind": "medios",
+            "title": "Defective switch caused Air NZ Airbus A320 emergency landing in Auckland - report (en inglés)",
+            "outlet": "RNZ",
+            "accessed": "2026-12-11",
+            "published": "2025-12-04"
+        }
+    ],
+    "submodo": "aerolineas",
+    "summary": "La Comisión de Investigación de Accidentes de Transporte de Nueva Zelanda publicó el 10 de diciembre su informe final sobre la parada no comandada de un motor de un A320neo de Air New Zealand en 2024. Concluye que la causó la liberación espontánea del interruptor de fuego del motor, identifica cuatro debilidades de diseño y pide a la EASA que obligue a sustituir cuanto antes los interruptores en riesgo. Según Airbus, 13.651 aviones de cinco familias llevaban en mayo de 2026 piezas del mismo diseño.",
+    "featured": 2,
+    "key_data": [
+        {
+            "label": "Aviones con el mismo interruptor",
+            "value": "13.651 (familias A320, A330, A340, A350 y A380)",
+            "source": "TAIC, informe final AO-2024-007, con datos de Airbus de mayo de 2026"
+        },
+        {
+            "label": "Episodios documentados",
+            "value": "7 liberaciones espontáneas; la última, en un A350 en 2026",
+            "source": "TAIC, informe final AO-2024-007"
+        },
+        {
+            "label": "Recomendaciones",
+            "value": "036/26 (a la EASA) y 037/26 (a Airbus), de 25-11-2026",
+            "source": "TAIC, 10-12-2026"
+        },
+        {
+            "label": "Directiva vigente (familia A320)",
+            "value": "AD 2025-0274R1, en vigor desde el 14-07-2026",
+            "source": "EASA"
+        },
+        {
+            "label": "Sustitución obligatoria",
+            "value": "125 paneles con número de serie listado, en 6 meses desde el 06-11-2025",
+            "source": "EASA, AD 2025-0274R1; TAIC"
+        },
+        {
+            "label": "Plazo de inspección",
+            "value": "24 meses desde el 06-11-2025 para los paneles no listados",
+            "source": "EASA, AD 2025-0274R1"
+        }
+    ],
+    "key_fact": "13.651 aviones Airbus con interruptores de fuego del mismo diseño (mayo de 2026)",
+    "subtitle": "El informe final sobre la parada de un motor de un A320neo en 2024 atribuye el fallo a debilidades de diseño del componente de Safran; la directiva europea vigente exige sustituir 125 paneles identificados e inspeccionar el resto antes de noviembre de 2027",
+    "timeline": [
+        {
+            "date": "2024-12-01",
+            "text": "Parada no comandada del motor 2 del A320neo ZK-NHA entre Wellington y Sídney"
+        },
+        {
+            "date": "2024-12-18",
+            "text": "Airbus alerta a los operadores"
+        },
+        {
+            "date": "2025-07-02",
+            "text": "La TAIC emite la recomendación 045/25 a la autoridad neozelandesa"
+        },
+        {
+            "date": "2025-12-16",
+            "text": "Entra en vigor la directiva 2025-0274 de la EASA para la familia A320"
+        },
+        {
+            "date": "2026-07-14",
+            "text": "Entra en vigor la revisión 2025-0274R1"
+        },
+        {
+            "date": "2026-09-28",
+            "text": "Entra en vigor la directiva 2026-0177 para el A350, según la TAIC"
+        },
+        {
+            "date": "2026-11-25",
+            "text": "La TAIC emite las recomendaciones 036/26 y 037/26"
+        },
+        {
+            "date": "2026-12-10",
+            "text": "La TAIC publica el informe final"
+        },
+        {
+            "date": "2027-11-06",
+            "text": "Fin del plazo de la EASA para inspeccionar los paneles no listados"
+        }
+    ],
+    "relevance": "ALTA",
+    "seo_title": "Nueva Zelanda pide a la EASA cambiar el interruptor de fuego",
+    "subsector": "aéreo",
+    "event_date": "2026-12-10",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Rutinaria: se apoya en la ficha oficial del informe final de la TAIC y en las directivas de la EASA; describe hallazgos técnicos de una investigación que no atribuye culpas ni responsabilidades; las declaraciones de Airbus y Safran se atribuyen a la agencia que las recogió.",
+    "territorios": [
+        "ue",
+        "internacional"
+    ],
+    "published_at": "2026-12-11T07:22:00+01:00",
+    "relevance_for": "Direcciones de operaciones, mantenimiento y aeronavegabilidad continuada de las aerolíneas con flota Airbus; organizaciones de mantenimiento; AESA; arrendadores de aviones; tripulaciones técnicas y sus asociaciones profesionales.",
+    "published_time": "07:22",
+    "tipo_contenido": "noticia",
+    "seo_description": "El informe final de la TAIC sobre un A320neo de Air New Zealand pide a la EASA sustituir el interruptor de fuego de motor que llevan 13.651 aviones Airbus.",
+    "taxonomia_manual": true,
+    "importancia_agente": 4
+}

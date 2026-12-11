@@ -1,0 +1,146 @@
+{
+    "date": "2026-12-11",
+    "number": 35,
+    "ticker": [
+        {
+            "ref": "BOE-B-2026-40562",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40562",
+            "text": "Adif somete a información pública las expropiaciones de la nueva estación de Cercanías de Jerez"
+        },
+        {
+            "ref": "BOE-B-2026-40533",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40533",
+            "text": "Adif licita la calibración de los nuevos sistemas embarcados de sus trenes auscultadores"
+        },
+        {
+            "ref": "BOE-B-2026-40559",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40559",
+            "text": "Motril otorga 25 años para una terminal de servicios a cruceros y 79.107 m² a Noatum para carga rodada"
+        },
+        {
+            "ref": "BOE-B-2026-40561",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40561",
+            "text": "Baleares saca a concurso la instalación náutico-deportiva de 33.352 m² del puerto de Eivissa"
+        },
+        {
+            "ref": "BOE-B-2026-40534",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40534",
+            "text": "Adif abrirá el 15 de diciembre las ofertas económicas del contrato de servicios en estaciones"
+        },
+        {
+            "ref": "BOE-B-2026-40532",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40532",
+            "text": "Adif compra detectores de tensión de corriente continua en dos lotes"
+        },
+        {
+            "ref": "BOE-B-2026-40560",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40560",
+            "text": "Moeve gana el concurso del suministro de combustible del puerto pesquero de Motril"
+        },
+        {
+            "ref": "BOE-B-2026-40531",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40531",
+            "text": "Inse Rail vigilará las obras de señalización ferroviaria de la Zona Franca de Barcelona"
+        },
+        {
+            "ref": "BOE-B-2026-40558",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40558",
+            "text": "Indalcem pide 2.327 m² en el muelle de las Azucenas de Motril para expedir cemento"
+        },
+        {
+            "ref": "BOE-A-2026-26057",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26057",
+            "text": "Transportes convoca 25 plazas de acceso libre en el Cuerpo Especial Facultativo de Marina Civil"
+        }
+    ],
+    "lead_id": "vencido-el-plazo-de-los-planes-de-movilidad-al-trabajo-sigue-pq7m",
+    "document": {
+        "ref": "AO-2024-007",
+        "url": "https://taic.org.nz/inquiry/ao-2024-007",
+        "date": "2026-12-10",
+        "title": "Informe final de la Comisión de Investigación de Accidentes de Transporte de Nueva Zelanda sobre la parada no comandada de un motor del A320neo ZK-NHA (1 de diciembre de 2024)",
+        "kicker": "Seguridad aérea · Investigación",
+        "source": "Comisión de Investigación de Accidentes de Transporte de Nueva Zelanda (TAIC)",
+        "summary": "Qué es: el informe final de la comisión neozelandesa de investigación de accidentes sobre la parada de un motor de un A320neo de Air New Zealand entre Wellington y Sídney.\nQué concluye: la causa fue, casi con seguridad, la liberación espontánea del interruptor de fuego del motor 2, favorecida por cuatro debilidades de diseño del componente.\nA quién pide qué: a la EASA, que obligue a sustituir cuanto antes los interruptores en riesgo (recomendación 036/26); a Airbus, que complete con Safran su rediseño (037/26).\nCifras: 13.651 aviones de las familias A320, A330, A340, A350 y A380 llevaban en mayo de 2026 interruptores del mismo diseño; siete episodios documentados en el mundo.\nQué vigilar: la respuesta de la EASA, cuya directiva vigente da hasta noviembre de 2027 para inspeccionar los paneles, y el interruptor rediseñado, previsto para 2027."
+    },
+    "boe_range": [
+        "2026-12-11",
+        "2026-12-11"
+    ],
+    "closed_at": "07:39",
+    "boe_series": {
+        "2026-11-26": {
+            "lic": 15,
+            "disp": 12,
+            "total": 36
+        },
+        "2026-11-27": {
+            "lic": 13,
+            "disp": 4,
+            "total": 24
+        },
+        "2026-11-28": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-11-30": {
+            "lic": 11,
+            "disp": 3,
+            "total": 17
+        },
+        "2026-12-01": {
+            "lic": 6,
+            "disp": 2,
+            "total": 9
+        },
+        "2026-12-02": {
+            "lic": 4,
+            "disp": 1,
+            "total": 9
+        },
+        "2026-12-03": {
+            "lic": 7,
+            "disp": 1,
+            "total": 16
+        },
+        "2026-12-04": {
+            "lic": 8,
+            "disp": 4,
+            "total": 23
+        },
+        "2026-12-05": {
+            "lic": 0,
+            "disp": 0,
+            "total": 1
+        },
+        "2026-12-07": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-12-08": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-12-09": {
+            "lic": 7,
+            "disp": 7,
+            "total": 23
+        },
+        "2026-12-10": {
+            "lic": 4,
+            "disp": 3,
+            "total": 13
+        },
+        "2026-12-11": {
+            "lic": 5,
+            "disp": 2,
+            "total": 10
+        }
+    },
+    "analysis_id": "tarifa-contenida-mapa-intacto-r6wd",
+    "ticker_label": "Boletines",
+    "note_metodologica": "Edición nº 35, cerrada a las 07:39 (CET) del 11 de diciembre de 2026. Cuatro piezas: tres noticias y un análisis; la actualidad del día no dio para más piezas con fuente primaria. Fuentes primarias: texto consolidado de la Ley 9/2025, de Movilidad Sostenible, y Real Decreto-ley 7/2026 en el BOE; comunicado de la Asociación de Transportes Públicos Urbanos y Metropolitanos del 7 de septiembre; informe final AO-2024-007 de la Comisión de Investigación de Accidentes de Transporte de Nueva Zelanda y directivas de aeronavegabilidad de la EASA; notas del Consejo de Gobierno de la Comunidad de Madrid de 9 de diciembre de 2026, 19 de noviembre de 2025 y 19 de febrero de 2025, y adenda del convenio entre el Consorcio Regional de Transportes y Renfe Viajeros publicada en el BOCM; Documento de Regulación Aeroportuaria 2027-2031 y Ley 18/2014 en el BOE, y comunicados de Ryanair y de Aena. Periodo barrido en el BOE: 11 de diciembre (núm. 307). La advertencia de la asociación del transporte público sobre el registro de los planes de movilidad al trabajo se conoce por un medio especializado citado en el texto, porque la asociación no la ha publicado en su web; el anuncio de crecimiento de Ryanair del 10 de diciembre que trata el análisis, también. El análisis corresponde al ámbito Aéreo, según la rotación. La búsqueda de fuentes y los borradores se apoyan en herramientas de inteligencia artificial bajo supervisión editorial."
+}

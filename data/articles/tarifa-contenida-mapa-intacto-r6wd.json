@@ -1,0 +1,182 @@
+{
+    "id": "tarifa-contenida-mapa-intacto-r6wd",
+    "geo": {
+        "lat": 40.4983,
+        "lon": -3.5676,
+        "place": "Madrid (aeropuerto Adolfo Suárez Madrid-Barajas)"
+    },
+    "why": "El precio regulado de los aeropuertos españoles está fijado hasta 2031. A partir de ahora, la distribución territorial de la capacidad no puede explicarse por el DORA, sino por la demanda y por los incentivos comerciales que Aena decida ofrecer.",
+    "date": "2026-12-11",
+    "kind": "analisis",
+    "modo": "aire",
+    "next": "Ryanair anunciará más aeropuertos en las próximas semanas. La temporada de verano empieza el 28 de marzo de 2027, con la nueva base de Bilbao. Aena puede fijar incentivos comerciales plurianuales o extraordinarios conforme al apartado 7.3.2 del DORA III.",
+    "risk": "rutinaria",
+    "tags": [
+        "Ryanair",
+        "Aena",
+        "DORA 2027-2031",
+        "tasas aeroportuarias",
+        "aeropuertos regionales",
+        "Madrid-Barajas"
+    ],
+    "image": {
+        "alt": "Boeing 737-800 de Ryanair rodando en el aeropuerto de Gran Canaria (imagen de archivo)",
+        "src": "img/ryanair-737-las-palmas.jpg",
+        "credit": "Handelsgeselschaft",
+        "source": "https://commons.wikimedia.org/wiki/File:9H-QAU_Boeing_737-8AS_Ryanair_Las_Palmas.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "aire",
+    "modos": [
+        "aeropuertos",
+        "aerolineas"
+    ],
+    "scope": "Aéreo",
+    "temas": [
+        "analisis"
+    ],
+    "title": "Tarifa contenida, mapa intacto",
+    "actors": "Ryanair y su consejero delegado, Eddie Wilson; Aena y su presidente, Maurici Lucena; el Consejo de Ministros, que aprobó el DORA 2027-2031; la Dirección General de Aviación Civil, que lo elaboró; la CNMC, que aprueba cada año el índice tarifario; los aeropuertos regionales de la red.",
+    "author": "G. Jordan",
+    "kicker": "Análisis · Aéreo",
+    "status": "publicado",
+    "body_md": "Ryanair anunció el 10 de diciembre que el próximo verano crecerá en España: 2,7 millones de plazas más, un 6 %, después de dos años de recortes. Lo atribuye a que la subida de tasas que planteaba Aena para 2027-2031 quedó en el 1,65 % del quinquenio. Las plazas van a Madrid, Bilbao, Alicante y Málaga; no a los aeropuertos regionales de los que se retiró, [según publicó Hosteltur](https://www.hosteltur.com/180504_ryanair-cambia-de-estrategia-vuelve-a-crecer-en-espana-con-27-millones-de-plazas-mas-el-proximo-verano.html).\n\n## La regla\n\n**El techo.** El Consejo de Ministros aprobó el 15 de septiembre el [Documento de Regulación Aeroportuaria 2027-2031](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19507), publicado en el BOE del 19. Fija el ingreso máximo anual por pasajero (IMAP) de la red de Aena en 10,52 euros para 2026 y lo lleva a 10,69 euros en 2031, con una variación de +0,33 % al año. De ahí sale el 1,65 % que cita la aerolínea.\n\nEn abril, Ryanair describía la propuesta de Aena como [una subida del 21 % más la inflación](https://corporate.ryanair.com/spanish/dia-d-para-los-aeropuertos-regionales-espanoles-que-pierden-rutas-turistas-y-puestos-de-trabajo-mientras-el-gobierno-se-embolsa-834-millones-de-euros-en-dividendos-y-destina-800-millones-de-euros-a/). Entre esa cifra y la aprobada está toda la disputa de los dos últimos años, y el Gobierno la resolvió a favor de la contención.\n\n**El matiz.** El DORA es un techo de ingresos regulados por pasajero para toda la red, no una tarifa por aeropuerto. Aplica la caja doble de la [Ley 18/2014](https://www.boe.es/buscar/act.php?id=BOE-A-2014-10517): las tasas cubren solo los servicios aeroportuarios básicos, sin subvenciones cruzadas de la actividad comercial. Cada año, Aena fija el ingreso ajustado (artículo 33 de la ley) y la CNMC aprueba, a propuesta de Aena, el índice aplicable a las tarifas de ese ejercicio. El punto de partida de 10,52 euros es el ingreso por pasajero de 2026, que la CNMC aprobó por resolución de 13 de noviembre de 2025, según recoge el propio DORA.\n\n## El mapa\n\n**Dónde crece.** Madrid suma 335.000 asientos, un 7 %, hasta 5,3 millones; Bilbao estrena base en marzo; Alicante y Málaga también ganan capacidad. La aerolínea prevé 64 millones de pasajeros anuales en España, un 5 % más. En Barajas ya había anunciado en septiembre [un 6 % más de plazas para el invierno](https://corporate.ryanair.com/?p=31320), 3,4 millones.\n\n**Dónde no.** Desde el verano de 2024, Ryanair retiró unos 3 millones de plazas en España. Según su propio balance de abril, dejó de volar a Asturias, Valladolid, Jerez, Tenerife Norte y Vigo, y recortó un 79 % en Santiago, un 45 % en Zaragoza y un 41 % en Santander. Entonces ofrecía crecer un 40 %, con 33 aviones más con base en España, cinco bases regionales nuevas y 77 millones de pasajeros en 2031, si las tasas eran competitivas. Las tasas ya están fijadas; las bases regionales no aparecen.\n\n>> Con la tarifa fijada hasta 2031, el mapa regional ya no se puede explicar por el DORA.\n\nLa conclusión es incómoda para los dos lados. Para Ryanair, porque el argumento de la tasa explicaba los recortes regionales y no explica que el crecimiento vaya a los aeropuertos que ya llena. Para Aena, porque el techo contenido no basta para devolver tráfico a los aeropuertos pequeños de su red.\n\n## La palanca\n\n**Los incentivos.** El instrumento para esos aeropuertos no es el IMAP. El apartado 7.3.2 del DORA III permite a Aena establecer, por decisión propia, incentivos comerciales plurianuales o extraordinarios para estimular la demanda, recuperar tráfico, abrir rutas o reforzar las existentes, con criterios objetivos, transparentes y no discriminatorios y sin alterar las tasas reguladas.\n\nAena ya defendía en septiembre de 2025 que esa vía funciona. En un [comunicado de su presidente, Maurici Lucena](https://www.aena.es/es/prensa/comunicado-del-presidente-y-consejero-delegado-de-aena-maurici-lucena---sobre-el-anuncio-de-ryanair.html), sostuvo que en sus aeropuertos regionales las aerolíneas pagaban unos 2 euros por cada pasajero adicional respecto de 2023, frente a una tarifa media de 10,35 euros en 2025, y atribuyó la supresión de rutas a la búsqueda de precios más altos en otros mercados. Ryanair lo niega: en abril calificaba los aeropuertos regionales de infrautilizados en casi un 70 %.\n\n**El dinero.** El DORA reconoce 9.991,1 millones de inversión en 2027-2031 y prevé pasar de 338,8 millones de pasajeros en 2027 a 363,5 millones en 2031. El crecimiento previsto se apoya sobre todo en los grandes aeropuertos, donde Ryanair acaba de poner sus plazas. El incentivo para el aeropuerto pequeño es un coste comercial que Aena decide; la tasa contenida es una regla que ya no admite cambios sin causa excepcional.\n\n## Las regiones\n\n**Otros operadores.** La salida de una aerolínea no deja necesariamente vacío un aeropuerto. En aquel comunicado, Aena citó que Vueling recuperó la ruta Valladolid–Barcelona tras su supresión por Ryanair, y recordó que el aeropuerto de Castellón, propiedad de la Generalitat Valenciana y modelo que Wilson había presentado como su favorito en enero de 2025, perdió 11,6 millones de euros en 2023.\n\n**Los gobiernos autonómicos.** Para las comunidades con aeropuertos pequeños, la cuestión deja de ser regulatoria. Las tasas son las que son hasta 2031; lo que puede cambiar es el incentivo que Aena ofrezca por pasajero adicional y la demanda que genere cada destino. Es un terreno comercial, en el que el DORA solo pone condiciones: criterios objetivos, transparencia y respeto a las normas de competencia.\n\n## Lo que toca\n\nTres comprobaciones. La primera, los aeropuertos que Ryanair añadirá en las próximas semanas, según anunció: si alguno de los que abandonó vuelve, el argumento de la tasa queda confirmado; si no, el reparto es comercial. La segunda, el esquema de incentivos de Aena para 2027, que dirá si la red quiere recuperar tráfico regional o le basta con crecer donde ya hay demanda. La tercera llega el 28 de marzo de 2027, primer día de la temporada de verano: la apertura de la base de Bilbao medirá si el crecimiento anunciado se convierte en vuelos.",
+    "section": "analisis",
+    "sources": [
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19507",
+            "kind": "oficial",
+            "title": "Resolución de 16 de septiembre de 2026, de la Dirección General de Aviación Civil, por la que se publica el Acuerdo del Consejo de Ministros que aprueba el DORA 2027-2031",
+            "outlet": "BOE",
+            "accessed": "2026-12-11",
+            "published": "2026-09-19"
+        },
+        {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-10517",
+            "kind": "oficial",
+            "title": "Ley 18/2014, de 15 de octubre (texto consolidado; régimen del DORA y fijación anual de tarifas)",
+            "outlet": "BOE",
+            "accessed": "2026-12-11",
+            "published": "2014-10-17"
+        },
+        {
+            "url": "https://corporate.ryanair.com/spanish/dia-d-para-los-aeropuertos-regionales-espanoles-que-pierden-rutas-turistas-y-puestos-de-trabajo-mientras-el-gobierno-se-embolsa-834-millones-de-euros-en-dividendos-y-destina-800-millones-de-euros-a/",
+            "kind": "oficial",
+            "title": "Día D para los aeropuertos regionales españoles (comunicado de 27 de abril de 2026)",
+            "outlet": "Ryanair",
+            "accessed": "2026-12-11",
+            "published": "2026-04-27"
+        },
+        {
+            "url": "https://corporate.ryanair.com/?p=31320",
+            "kind": "oficial",
+            "title": "Ryanair lanza su programación de invierno 2026 para Madrid con cuatro nuevas rutas, 3,4 millones de plazas y un crecimiento del 6%",
+            "outlet": "Ryanair",
+            "accessed": "2026-12-11",
+            "published": "2026-09-29"
+        },
+        {
+            "url": "https://www.aena.es/es/prensa/comunicado-del-presidente-y-consejero-delegado-de-aena-maurici-lucena---sobre-el-anuncio-de-ryanair.html",
+            "kind": "oficial",
+            "title": "Comunicado del presidente y consejero delegado de Aena, Maurici Lucena, sobre el anuncio de Ryanair",
+            "outlet": "Aena",
+            "accessed": "2026-12-11",
+            "published": "2025-09-03"
+        },
+        {
+            "url": "https://www.hosteltur.com/180504_ryanair-cambia-de-estrategia-vuelve-a-crecer-en-espana-con-27-millones-de-plazas-mas-el-proximo-verano.html",
+            "kind": "medios",
+            "title": "Ryanair cambia de estrategia: vuelve a crecer en España con 2,7 millones de plazas más el próximo verano",
+            "outlet": "Hosteltur",
+            "accessed": "2026-12-11",
+            "published": "2026-12-10"
+        }
+    ],
+    "submodo": "aeropuertos",
+    "summary": "Ryanair anunció el 10 de diciembre 2,7 millones de plazas más en España para el verano de 2027 y lo atribuyó a que el DORA III limita la subida de tasas. El crecimiento va a los grandes aeropuertos. Con la tarifa fijada hasta 2031, el mapa regional depende ya de los incentivos comerciales de Aena.",
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Plazas adicionales de Ryanair en España",
+            "value": "2,7 millones en el verano de 2027 (+6 %)",
+            "source": "Ryanair, 10-12-2026, según Hosteltur"
+        },
+        {
+            "label": "Ingreso máximo por pasajero (IMAP)",
+            "value": "10,52 € (2026) → 10,69 € (2031); +0,33 % anual",
+            "source": "DORA 2027-2031, BOE-A-2026-19507"
+        },
+        {
+            "label": "Propuesta de Aena, según Ryanair",
+            "value": "+21 % más inflación en 2027-2031",
+            "source": "Ryanair, 27-04-2026"
+        },
+        {
+            "label": "Plazas retiradas desde 2024",
+            "value": "Unos 3 millones; Asturias, Valladolid, Jerez, Tenerife Norte y Vigo, al 100 %",
+            "source": "Ryanair, 27-04-2026"
+        },
+        {
+            "label": "Inversión reconocida 2027-2031",
+            "value": "9.991,1 millones de euros",
+            "source": "DORA 2027-2031, BOE-A-2026-19507"
+        },
+        {
+            "label": "Coste por pasajero adicional en aeropuertos regionales",
+            "value": "Unos 2 € frente a una tarifa media de 10,35 € (2025)",
+            "source": "Aena, comunicado de 03-09-2025"
+        }
+    ],
+    "key_fact": "IMAP de 10,52 € en 2026 a 10,69 € en 2031: +0,33 % anual",
+    "subtitle": "Ryanair vuelve a crecer en España con la subida de tasas de 2027-2031 fijada en un 0,33 % anual, pero las plazas van a Madrid, Bilbao, Alicante y Málaga; la palanca para los aeropuertos regionales no está en el DORA, sino en los incentivos que decide Aena",
+    "timeline": [
+        {
+            "date": "2025-09-03",
+            "text": "Aena responde a Ryanair y defiende sus tarifas e incentivos regionales"
+        },
+        {
+            "date": "2026-04-27",
+            "text": "Ryanair recorta otros 1,2 millones de plazas regionales y rechaza la propuesta de DORA de Aena"
+        },
+        {
+            "date": "2026-09-15",
+            "text": "El Consejo de Ministros aprueba el DORA 2027-2031"
+        },
+        {
+            "date": "2026-09-19",
+            "text": "El BOE publica el DORA: IMAP con +0,33 % anual"
+        },
+        {
+            "date": "2026-12-10",
+            "text": "Ryanair anuncia 2,7 millones de plazas más en España para el verano de 2027"
+        },
+        {
+            "date": "2027-01-01",
+            "text": "Entra en vigor el DORA 2027-2031"
+        },
+        {
+            "date": "2027-03-28",
+            "text": "Empieza la temporada de verano; Ryanair abre base en Bilbao en marzo"
+        }
+    ],
+    "relevance": "ALTA",
+    "seo_title": "Ryanair vuelve a crecer en España, pero no en las regionales",
+    "subsector": "aéreo",
+    "event_date": "2026-12-10",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Rutinaria: análisis con juicio propio apoyado en el DORA 2027-2031 y la Ley 18/2014 leídos en el BOE y en los comunicados propios de Ryanair y Aena; el anuncio del 10 de diciembre se cita por el medio que lo publicó; no atribuye conducta indebida a nadie y no toca el mercado de las empresas del grupo.",
+    "territorios": [
+        "estado"
+    ],
+    "firma_motivo": "sin motivo de importancia (`motivo_importante`)",
+    "published_at": "2026-12-11T07:27:00+01:00",
+    "relevance_for": "Aerolíneas y aeropuertos; gobiernos autonómicos y promotores turísticos con aeropuertos regionales; Aena y sus accionistas; reguladores aeroportuarios.",
+    "published_time": "07:27",
+    "tipo_contenido": "editorial",
+    "seo_description": "Ryanair suma 2,7 millones de plazas en España para el verano de 2027 con las tasas de Aena fijadas hasta 2031; el crecimiento no llega a las regionales.",
+    "taxonomia_manual": true,
+    "motivo_importante": "",
+    "importancia_agente": 4
+}
