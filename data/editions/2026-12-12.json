@@ -1,0 +1,146 @@
+{
+    "date": "2026-12-12",
+    "number": 36,
+    "ticker": [
+        {
+            "ref": "BOE-A-2026-26145",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26145",
+            "text": "AESA prorroga hasta octubre de 2028 el uso de aviones de matrícula extranjera en la extinción de incendios"
+        },
+        {
+            "ref": "BOE-B-2026-40719",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40719",
+            "text": "Huelva abre un mes para proyectos alternativos a una concesión de reparación naval en la Punta del Sebo"
+        },
+        {
+            "ref": "BOE-A-2026-26146",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26146",
+            "text": "Adif y la Universidad de Sevilla firman un convenio de prácticas externas"
+        },
+        {
+            "ref": "BOE-A-2026-26147",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26147",
+            "text": "El puerto de Barcelona firma un convenio de prácticas académicas externas"
+        },
+        {
+            "ref": "BOE-B-2026-40562",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40562",
+            "text": "Adif somete a información pública las expropiaciones de la nueva estación de Cercanías de Jerez"
+        },
+        {
+            "ref": "BOE-B-2026-40533",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40533",
+            "text": "Adif licita la calibración de los nuevos sistemas embarcados de sus trenes auscultadores"
+        },
+        {
+            "ref": "BOE-B-2026-40559",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40559",
+            "text": "Motril otorga 25 años para una terminal de servicios a cruceros y 79.107 m² a Noatum para carga rodada"
+        },
+        {
+            "ref": "BOE-B-2026-40561",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40561",
+            "text": "Baleares saca a concurso la instalación náutico-deportiva de 33.352 m² del puerto de Eivissa"
+        },
+        {
+            "ref": "BOE-B-2026-40534",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40534",
+            "text": "Adif abrirá el 15 de diciembre las ofertas económicas del contrato de servicios en estaciones"
+        },
+        {
+            "ref": "BOE-B-2026-40532",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40532",
+            "text": "Adif compra detectores de tensión de corriente continua en dos lotes"
+        }
+    ],
+    "lead_id": "la-aerolinea-tendra-que-devolver-el-billete-comprado-en-k3dw",
+    "document": {
+        "ref": "Reglamento (UE) 2026/2704",
+        "url": "https://eur-lex.europa.eu/eli/reg/2026/2704/oj",
+        "date": "2026-12-10",
+        "title": "Reglamento (UE) 2026/2704 del Parlamento Europeo y del Consejo, de 25 de noviembre de 2026, que modifica los Reglamentos 261/2004, 1107/2006, 1177/2010, 181/2011 y 2021/782 en lo que respecta a la garantía del cumplimiento de los derechos de los viajeros o pasajeros en la Unión",
+        "kicker": "Derechos de los pasajeros · Regulación europea",
+        "source": "Diario Oficial de la Unión Europea",
+        "summary": "Qué es: la reforma que modifica a la vez los cinco reglamentos europeos de derechos de los pasajeros de avión, tren, barco y autobús para garantizar su cumplimiento.\nQué cambia: los billetes de avión comprados a un intermediario se reembolsan en 14 días como máximo y, si el intermediario no paga, responde la aerolínea; barco y autobús tendrán formulario común, acuse de recibo en siete días laborables y respuesta motivada en un mes.\nA quién obliga: a aerolíneas, agencias y plataformas, navieras, empresas de autobús y ferroviarias, gestores de estaciones y terminales y organismos nacionales de aplicación.\nCifras: 652 votos a favor en el Parlamento Europeo; en vigor el 30 de diciembre de 2026; aplicable desde el 23 de octubre de 2027.\nQué vigilar: el formulario común que debe adoptar la Comisión y la dotación de los organismos nacionales, que podrán inspeccionar de oficio."
+    },
+    "boe_range": [
+        "2026-12-12",
+        "2026-12-12"
+    ],
+    "closed_at": "07:33",
+    "boe_series": {
+        "2026-11-27": {
+            "lic": 13,
+            "disp": 4,
+            "total": 24
+        },
+        "2026-11-28": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-11-30": {
+            "lic": 11,
+            "disp": 3,
+            "total": 17
+        },
+        "2026-12-01": {
+            "lic": 6,
+            "disp": 2,
+            "total": 9
+        },
+        "2026-12-02": {
+            "lic": 4,
+            "disp": 1,
+            "total": 9
+        },
+        "2026-12-03": {
+            "lic": 7,
+            "disp": 1,
+            "total": 16
+        },
+        "2026-12-04": {
+            "lic": 8,
+            "disp": 4,
+            "total": 23
+        },
+        "2026-12-05": {
+            "lic": 0,
+            "disp": 0,
+            "total": 1
+        },
+        "2026-12-07": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-12-08": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-12-09": {
+            "lic": 7,
+            "disp": 7,
+            "total": 23
+        },
+        "2026-12-10": {
+            "lic": 4,
+            "disp": 3,
+            "total": 13
+        },
+        "2026-12-11": {
+            "lic": 5,
+            "disp": 2,
+            "total": 10
+        },
+        "2026-12-12": {
+            "lic": 0,
+            "disp": 3,
+            "total": 4
+        }
+    },
+    "analysis_id": "treinta-minutos-desde-2010-h7xa",
+    "ticker_label": "Boletines",
+    "note_metodologica": "Edición nº 36, cerrada a las 07:33 (CET) del 12 de diciembre de 2026. Cinco piezas: cuatro noticias y un análisis; una de las noticias espera la aprobación del editor jefe. Fuentes primarias: Reglamento (UE) 2026/2704 en el Diario Oficial de la Unión Europea y su texto final del Consejo (PE-CONS 59/26); nota del Parlamento Europeo de 20 de octubre; notas del Centro Europeo del Consumidor en España; resumen oficial del Reglamento 1177/2010 publicado por Puertos del Estado; Estadística de Transporte de Personas del INE; anuncios de licitación del BOE y del Diario Oficial de la UE de la línea de alta velocidad Burgos–Vitoria y comunicado de FCC; resoluciones 1239/2026 y 1240/2026 del Tribunal Administrativo Central de Recursos Contractuales. Periodo barrido en el BOE: 12 de diciembre (núm. 308). Tres noticias se apoyan en medios citados en el texto: el desglose de octubre de la estadística del INE, cuya nota no fue accesible; la adjudicación del subtramo Piérnigas–Pancorbo, de la que no se localizó la nota de Adif; y los recursos de las organizaciones del autobús contra el concurso de Renfe, cuyos comunicados no están publicados en sus webs. El análisis corresponde al ámbito Marítimo y puertos, según la rotación. La búsqueda de fuentes y los borradores se apoyan en herramientas de inteligencia artificial bajo supervisión editorial."
+}
