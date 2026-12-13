@@ -1,0 +1,192 @@
+{
+    "id": "el-abono-se-cobra-en-diferido-6bku",
+    "geo": null,
+    "why": "Las ayudas a la bonificación de abonos se han convertido en una parte estable de la financiación del transporte público, pero se pagan con un año de desfase. Ese desfase lo financian los operadores, y el decreto de 2027 lo mantiene con un Gobierno en funciones y un recorte posible desde julio.",
+    "date": "2026-12-13",
+    "kind": "analisis",
+    "modo": "tierra",
+    "next": "La convalidación del Real Decreto-ley 45/2026, con plazo hasta el 24 de diciembre; la resolución que fije el anticipo de 2027; el plazo de justificación de 2026, del 1 de febrero al 30 de abril de 2027.",
+    "risk": "rutinaria",
+    "tags": [
+        "ATUC",
+        "ayudas al transporte público",
+        "Real Decreto-ley 45/2026",
+        "Real Decreto-ley 17/2025",
+        "abono único",
+        "Consorcio Regional de Transportes de Madrid",
+        "Ministerio de Transportes"
+    ],
+    "image": {
+        "alt": "Autobús articulado de Dbus en una parada frente al Ayuntamiento de San Sebastián (imagen de archivo)",
+        "src": "img/dbus-ayuntamiento-donostia.jpg",
+        "credit": "Unuaiga",
+        "source": "https://commons.wikimedia.org/wiki/File:Town_hall_of_Donostia-San_Sebasti%C3%A1n.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "autobus",
+        "metro-tranvia",
+        "tren-viajeros"
+    ],
+    "scope": "Movilidad urbana y tecnología",
+    "temas": [
+        "analisis",
+        "regulacion"
+    ],
+    "title": "El abono se cobra en diferido",
+    "actors": "ATUC y su secretario general, Jesús Herrero; Gobierno en funciones, con Carlos Cuerpo como destinatario de la carta; Ministerio de Transportes (Dirección General de Estrategias de Movilidad) y Ministerio de Hacienda; comunidades autónomas, entidades locales y consorcios de transporte; operadores públicos y privados.",
+    "author": "G. Jordan",
+    "kicker": "Análisis · Movilidad urbana y tecnología",
+    "status": "publicado",
+    "body_md": "La Asociación de Transportes Públicos Urbanos y Metropolitanos (ATUC) ha pedido por carta al Gobierno en funciones que liquide las ayudas a la bonificación de abonos de 2025 y de 2026: sus empresas llevan año y medio adelantando un descuento que el Estado paga después. No es un retraso administrativo. Es el diseño de las ayudas, y el decreto que las prorroga para 2027 lo repite.\n\n## La regla\n\n**El esquema.** El Real Decreto-ley 17/2025, de 23 de diciembre, que fija las ayudas de 2026, paga en dos fases (artículo 12): un anticipo, cuyo método de cálculo fija la Secretaría de Estado de Transportes, y una liquidación con cargo al presupuesto del año siguiente, tras la cuenta justificativa. Comunidades autónomas y entidades locales justifican entre el 1 de febrero y el 30 de abril de 2027 los títulos emitidos en 2026, y el pago final queda condicionado a que el órgano competente verifique esa justificación.\n\nEl Real Decreto-ley 45/2026, de 24 de noviembre, copia la fórmula para 2027: anticipo en 2027 y liquidación con cargo a 2028, con justificación entre febrero y abril de ese año. En el descuento general del 20 %, el anticipo de 2027 se calculará además solo sobre el primer semestre.\n\nLa lógica administrativa es comprensible: el Estado no paga lo que no se ha justificado. Lo discutible es que la justificación se abra un mes después de cerrado el ejercicio, dure tres meses y que el pago, cuando llega, se demore todavía más.\n\n## El dinero\n\nEl Consejo de Ministros del 1 de diciembre autorizó los compromisos de gasto que permiten pagar en 2027 la liquidación de 2026. Las cifras de su acuerdo, publicadas por el [Ministerio de Hacienda](https://www.hacienda.gob.es/eu-ES/Prensa/Noticias/Paginas/2026/20261201-NP-CM-CONFINANCION-TRANSPORTE-COLECTIVO.aspx), retratan el sistema: de un máximo de 710 millones de euros para comunidades y entidades locales, 232,3 millones se adelantan en 2026 y 477,7 millones se liquidan en 2027.\n\n>> Dos de cada tres euros del descuento de 2026 llegarán en 2027.\n\nSolo recibieron anticipo las entidades que lo pidieron expresamente con su solicitud, presentada hasta el 24 de marzo, y una parte de esos anticipos también se difiere a 2027 por la reducción proporcional que prevé la resolución de convocatoria.\n\nEl patrón no es nuevo. En marzo, Transportes daba por pagados en 2025 más de 1.550 millones de euros en ayudas al transporte público y avisaba de que la regularización y liquidación de ese ejercicio se abonaría «a lo largo de 2026», según su [nota de prensa](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes-movilidad-sostenible/Paginas/2026/090326-ayudas-transporte-publico.aspx). De esa cantidad, 363,7 millones fueron al transporte metropolitano —126,9 al Consorcio de Madrid y 149,3 a la autoridad metropolitana de Barcelona, entre otros—, 307,8 a Renfe y 66,6 a los concesionarios estatales de autobús. En octubre de 2025, la Comunidad de Madrid reclamaba 126,8 millones de euros de ayudas de 2025 todavía sin cobrar y recordaba que en años anteriores, a esa altura del año, ya se habría recibido al menos la mitad, según el [Consorcio Regional de Transportes](https://www.crtm.es/comunicacion/sala-de-prensa/noticias/noticias/09102025-la-comunidad-de-madrid-reclama-al-gobierno-central-el-pago-urgente-de-mas-de-126-millones-de-euros-del-abono-de-las-ayudas-para-el-transporte-publico-de-2025/?lang=en).\n\n## El operador\n\n**Quién adelanta.** El descuento lo aplica en taquilla, desde el 1 de enero, la empresa que presta el servicio, pública o privada. Si su autoridad no le compensa a tiempo —porque a su vez espera el dinero del Estado—, el operador financia la diferencia con su tesorería o con deuda. El Consorcio madrileño ya advertía en 2025 de tensiones de tesorería y del riesgo de no atender a tiempo sus obligaciones con los operadores.\n\nATUC lo resume en su carta, según publicó [Carrilbus](https://carrilbus.com/atuc-reclama-agilizar-el-pago-de-las-ayudas-al-transporte-pendientes-de-2025-y-2026) el 11 de diciembre: muchas empresas no han recibido las ayudas del segundo semestre de 2025, las de 2026 tampoco se han abonado y el Ministerio tiene desde hace meses la documentación para pagar. Su secretario general, Jesús Herrero, sostiene que esos recursos llevan año y medio anticipados. La carta va dirigida a Carlos Cuerpo, ministro de Economía del Gobierno en funciones.\n\nPara los concesionarios estatales de autobús, el decreto de 2027 prevé un anticipo en el primer semestre equivalente al 10 % de sus ingresos por venta de títulos de 2019 (artículo 2). Es un mecanismo más previsible, pero confirma la lógica: el Estado adelanta una parte y liquida el resto cuando cierra las cuentas.\n\n## La incertidumbre\n\nA la demora estructural se suma la política. El Real Decreto-ley 45/2026 habilita créditos extraordinarios de 445,7 millones de euros para comunidades y de 193,3 millones para entidades locales en el presupuesto vigente a 1 de enero de 2027 (artículo 18), pero tiene que convalidarlo la Diputación Permanente del Congreso antes del 24 de diciembre, dentro del plazo de treinta días hábiles que fija el artículo 86 de la Constitución, con un Gobierno en funciones desde las elecciones del 29 de noviembre y las nuevas Cortes convocadas para constituirse el día 23.\n\nSu disposición adicional sexta permite además al Consejo de Ministros recortar desde julio hasta diez puntos la financiación estatal del descuento general del 20 %. Las entidades podrán mantener el 20 % pagando la diferencia o rebajar el descuento. Un operador que cierre hoy su presupuesto de 2027 no sabe cuánto cobrará por el segundo semestre ni cuándo.\n\n## Lo que toca\n\nEl sistema de ayudas nació en 2022 como respuesta a la inflación y se ha prorrogado año a año por real decreto-ley. Lo provisional se ha vuelto permanente en la cuantía, pero no en la forma de pago. Tres arreglos están al alcance de cualquier Gobierno, en funciones o no: anticipos trimestrales calculados sobre las validaciones reales que las autoridades ya miden; compensación del coste financiero cuando la liquidación supere un plazo tasado; y un calendario de pagos publicado, con fechas, para que consorcios y empresas puedan planificar su tesorería.\n\nLo que hay que vigilar está en el calendario: la convalidación del Real Decreto-ley 45/2026, con plazo hasta el 24 de diciembre; la resolución que fije el método del anticipo de 2027 y la apertura, el 1 de febrero, del plazo para justificar 2026. Si el anticipo de 2027 vuelve a llegar en la segunda mitad del año, las empresas habrán financiado el descuento de tres ejercicios seguidos.\n",
+    "section": "analisis",
+    "sources": [
+        {
+            "url": "https://www.hacienda.gob.es/eu-ES/Prensa/Noticias/Paginas/2026/20261201-NP-CM-CONFINANCION-TRANSPORTE-COLECTIVO.aspx",
+            "kind": "oficial",
+            "title": "Autorizados compromisos de gasto para cofinanciar servicios de transporte colectivo (Consejo de Ministros de 1 de diciembre de 2026)",
+            "outlet": "Ministerio de Hacienda",
+            "accessed": "2026-12-13",
+            "published": "2026-12-01"
+        },
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-26459",
+            "kind": "oficial",
+            "title": "Real Decreto-ley 17/2025, de 23 de diciembre, de medidas de promoción del uso del transporte público mediante la bonificación de abonos y títulos multiviaje (BOE-A-2025-26459)",
+            "outlet": "BOE",
+            "accessed": "2026-12-13",
+            "published": "2025-12-24"
+        },
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24703",
+            "kind": "oficial",
+            "title": "Real Decreto-ley 45/2026, de 24 de noviembre, de medidas de promoción del uso del transporte público mediante la bonificación de abonos y títulos multiviaje en el año 2027 (BOE-A-2026-24703)",
+            "outlet": "BOE",
+            "accessed": "2026-12-13",
+            "published": "2026-11-25"
+        },
+        {
+            "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes-movilidad-sostenible/Paginas/2026/090326-ayudas-transporte-publico.aspx",
+            "kind": "oficial",
+            "title": "Transportes destinó en 2025 más de 1.550 millones para financiar el transporte público",
+            "outlet": "Ministerio de Transportes (La Moncloa)",
+            "accessed": "2026-12-13",
+            "published": "2026-03-09"
+        },
+        {
+            "url": "https://www.crtm.es/comunicacion/sala-de-prensa/noticias/noticias/09102025-la-comunidad-de-madrid-reclama-al-gobierno-central-el-pago-urgente-de-mas-de-126-millones-de-euros-del-abono-de-las-ayudas-para-el-transporte-publico-de-2025/?lang=en",
+            "kind": "oficial",
+            "title": "La Comunidad de Madrid reclama al Gobierno central el pago urgente de más de 126 millones de euros de las ayudas para el transporte público de 2025",
+            "outlet": "Consorcio Regional de Transportes de Madrid",
+            "accessed": "2026-12-13",
+            "published": "2025-10-09"
+        },
+        {
+            "url": "https://carrilbus.com/atuc-reclama-agilizar-el-pago-de-las-ayudas-al-transporte-pendientes-de-2025-y-2026",
+            "kind": "medios",
+            "title": "ATUC reclama agilizar el pago de las ayudas al transporte pendientes de 2025 y 2026",
+            "outlet": "Carrilbus",
+            "accessed": "2026-12-13",
+            "published": "2026-12-11"
+        }
+    ],
+    "submodo": "urbano",
+    "summary": "ATUC pide al Gobierno en funciones que pague las ayudas de 2025 y 2026. El retraso está en el diseño: de 710 millones para 2026, 477,7 se liquidarán en 2027, y el decreto de 2027 aplaza la liquidación a 2028. Quien adelanta el descuento es el operador.",
+    "campaign": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Ayudas de 2026 a comunidades y entidades locales",
+            "value": "710 millones de euros como máximo",
+            "source": "Ministerio de Hacienda, Consejo de Ministros de 1-12-2026"
+        },
+        {
+            "label": "Anticipo pagado en 2026",
+            "value": "232,3 millones de euros",
+            "source": "Ministerio de Hacienda, 1-12-2026"
+        },
+        {
+            "label": "Liquidación en 2027",
+            "value": "477,7 millones de euros (67 %)",
+            "source": "Ministerio de Hacienda, 1-12-2026"
+        },
+        {
+            "label": "Ayudas pagadas en 2025",
+            "value": "más de 1.550 millones de euros",
+            "source": "Ministerio de Transportes, 9-3-2026"
+        },
+        {
+            "label": "Créditos de 2027 para comunidades y entidades locales",
+            "value": "445,7 y 193,3 millones de euros",
+            "source": "Real Decreto-ley 45/2026, art. 18"
+        },
+        {
+            "label": "Recorte posible desde julio de 2027",
+            "value": "hasta 10 puntos de la parte estatal del descuento del 20 %",
+            "source": "Real Decreto-ley 45/2026, disposición adicional sexta"
+        }
+    ],
+    "key_fact": "477,7 millones de euros: liquidación en 2027 de las ayudas de 2026, de un máximo de 710",
+    "subtitle": "Dos tercios de la ayuda estatal de 2026 a comunidades y ayuntamientos se pagarán en 2027 y el decreto de 2027 repite el esquema; quien adelanta el descuento en taquilla es el operador",
+    "timeline": [
+        {
+            "date": "2025-10-08",
+            "text": "La Comunidad de Madrid reclama 126,8 millones de euros de ayudas de 2025"
+        },
+        {
+            "date": "2025-12-23",
+            "text": "El Real Decreto-ley 17/2025 fija las ayudas de 2026"
+        },
+        {
+            "date": "2026-03-09",
+            "text": "Transportes cifra en más de 1.550 millones lo pagado en 2025 y aplaza a 2026 la regularización"
+        },
+        {
+            "date": "2026-11-24",
+            "text": "El Real Decreto-ley 45/2026 prorroga las ayudas para 2027"
+        },
+        {
+            "date": "2026-12-01",
+            "text": "El Consejo de Ministros autoriza los compromisos de gasto para liquidar 2026 en 2027"
+        },
+        {
+            "date": "2026-12-11",
+            "text": "ATUC pide por carta que se paguen las ayudas pendientes de 2025 y 2026"
+        },
+        {
+            "date": "2026-12-24",
+            "text": "Fin del plazo para convalidar el Real Decreto-ley 45/2026"
+        },
+        {
+            "date": "2027-02-01",
+            "text": "Se abre el plazo para justificar las ayudas de 2026, hasta el 30 de abril"
+        },
+        {
+            "date": "2027-07-01",
+            "text": "Desde el segundo semestre, el Consejo de Ministros puede recortar hasta 10 puntos la parte estatal del descuento general"
+        }
+    ],
+    "relevance": "ALTA",
+    "seo_title": "Ayudas al abono: el Estado paga con un año de retraso",
+    "subsector": "urbano",
+    "event_date": "2026-12-11",
+    "fiabilidad": "primaria",
+    "author_note": "El editor jefe de MOTICIAS es cofundador de Movenbus, operador de transporte de viajeros. MOTICIAS no cubre operaciones propias de Movenbus y declara esta relación en toda pieza que toque su mercado.",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Rutinaria: análisis sobre el texto de los Reales Decretos-leyes 17/2025 (art. 12) y 45/2026 (arts. 2, 12, 18 y DA 6.ª), el acuerdo del Consejo de Ministros de 1-12-2026 publicado por Hacienda, la nota de Transportes de 9-3-2026 y la del Consorcio de Madrid de 2025; la carta de ATUC, de Carrilbus (11-12). No toca a empresas del grupo.",
+    "territorios": [
+        "estado"
+    ],
+    "fecha_limite": "2026-12-24",
+    "firma_motivo": "sin motivo de importancia (`motivo_importante`)",
+    "published_at": "2026-12-13T07:33:00+01:00",
+    "relevance_for": "Operadores de transporte urbano e interurbano, consorcios y autoridades de transporte, ayuntamientos y comunidades autónomas, entidades financieras del sector y responsables de presupuestos públicos.",
+    "published_time": "07:33",
+    "tipo_contenido": "editorial",
+    "seo_description": "De 710 millones de ayudas de 2026 a comunidades y ayuntamientos, 477,7 se liquidarán en 2027. ATUC pide pagar ya; el decreto de 2027 repite el esquema.",
+    "taxonomia_manual": true,
+    "motivo_importante": "",
+    "importancia_agente": 4
+}

@@ -98,7 +98,7 @@
     "submodo": "autobus",
     "summary": "El transporte público perdió en octubre un 1,1 % de usuarios respecto al mismo mes de 2025, con caídas del 1,3 % en el urbano y del 0,7 % en el interurbano, según la Estadística de Transporte de Personas del INE. Dentro del interurbano, el autobús ganó un 5,2 % y llegó a 91 millones de viajeros. El discrecional creció un 10,7 %, hasta 20 millones, y el especial —escolar y de trabajadores— cayó un 6,5 %. Las notas del INE de enero a agosto muestran un ferrocarril interurbano en descenso todos los meses.",
     "campaign": null,
-    "featured": 2,
+    "featured": 0,
     "key_data": [
         {
             "label": "Usuarios del transporte público, octubre",
