@@ -944,8 +944,16 @@ def voz_propuestas():
             continue
         if a.get("kind") != "opinion" or a.get("status") not in ("pendiente", "borrador", "publicado"):
             continue
-        if a.get("status") == "publicado" and not _programada(a.get("published_at")):
-            continue  # ya salió (se comparan instantes, no textos: 30-11-2026)
+        if a.get("status") in ("pendiente", "borrador"):
+            # El fichero del despliegue llega tarde: tras aprobar, la columna seguía en la lista hasta el siguiente despliegue
+            # (13-12-2026). Las pendientes son pocas: se leen frescas de GitHub.
+            fresca, _sha = leer(os.path.relpath(f, ROOT))
+            if fresca:
+                a = fresca
+            if a.get("kind") != "opinion" or a.get("status") not in ("pendiente", "borrador", "publicado"):
+                continue
+        if a.get("status") == "publicado":
+            continue  # aprobada (ya salió o programada): fuera de la lista de aprobables (Rainer, 13-12-2026); va en voz_programadas()
         img = a.get("image") or {}
         out.append({"id": a["id"], "title": a.get("title"), "subtitle": a.get("subtitle"), "enfoque": (a.get("voz") or {}).get("enfoque") or a.get("summary"),
                     "palabras": len((a.get("body_md") or "").split()), "status": a.get("status"), "published_at": a.get("published_at"),
@@ -970,6 +978,24 @@ def FOTOS_GHOST_URL(src):
     except (OSError, ValueError):
         m = {}
     return m.get(str(src)[4:]) or "https://raw.githubusercontent.com/%s/%s/portal/%s" % (REPO, BRANCH, urllib.parse.quote(str(src)))
+
+
+def voz_programadas():
+    """Las columnas aprobadas que aún no han salido (programadas): aparte de las aprobables, con «Ver» para retirarlas (13-12-2026)."""
+    out = []
+    for f in sorted(glob.glob(os.path.join(ROOT, "data", "articles", "*.json"))):
+        try:
+            a = json.load(open(f, encoding="utf-8"))
+        except ValueError:
+            continue
+        if a.get("kind") != "opinion" or a.get("status") not in ("pendiente", "borrador", "publicado"):
+            continue
+        if a.get("status") != "publicado":  # una recién aprobada: el despliegue aún no lo sabe
+            fresca, _sha = leer(os.path.relpath(f, ROOT))
+            a = fresca or a
+        if a.get("status") == "publicado" and _programada(a.get("published_at")):
+            out.append({"id": a["id"], "title": a.get("title"), "published_at": a.get("published_at")})
+    return sorted(out, key=lambda x: x["published_at"] or "")
 
 
 def voz_publicadas(n=5):
@@ -3026,7 +3052,7 @@ class handler(BaseHTTPRequestHandler):
             if a == "voz":
                 if "redaccion" not in per:
                     return self._enviar(403, {"error": "solo el editor jefe aprueba «La voz del editor»"})
-                return self._enviar(200, {"propuestas": voz_propuestas(), "lunes": proximo_lunes_8(), "publicadas": voz_publicadas(),
+                return self._enviar(200, {"propuestas": voz_propuestas(), "programadas": voz_programadas(), "lunes": proximo_lunes_8(), "publicadas": voz_publicadas(),
                                           "sin_web": subidas_fallidas(),
                                           "encargos": voz_encargos(), "palabras": _voz_cfg().get("palabras") or [700, 1100],
                                           "pagina": "https://%s%s" % (vertical().get("domain", "www.moticias.com"), _voz_cfg().get("pagina") or "/la-voz-del-editor/")})
