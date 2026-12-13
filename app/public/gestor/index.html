@@ -103,7 +103,7 @@ label{display:block;font-size:13px;color:var(--mute);margin:10px 0 4px}
 .leer .crono,.leer .fuentes{font-size:15px;padding-left:20px}.leer .crono li,.leer .fuentes li{margin-bottom:6px}
 .leer .fuentes .mute{display:block;font-family:system-ui,sans-serif;font-size:12px}
 .leer .nota{font-size:14px;color:var(--mute);border-top:1px solid var(--line);padding-top:10px;margin-top:20px}
-#aviso{position:fixed;left:12px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:9;background:#111;color:#fff;border-radius:10px;padding:12px 14px;font-size:14px;display:none}
+#aviso{position:fixed;left:12px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom));background:#111;color:#fff;border-radius:10px;padding:12px 14px;font-size:14px;display:none;z-index:2147483200}
 #aviso.err{background:var(--bad)}
 .vacio{text-align:center;color:var(--mute);padding:30px 10px}
 .li-prev{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:10px 0;background:#fff}
@@ -152,8 +152,9 @@ details summary{cursor:pointer;color:var(--mute);font-size:14px;padding:6px 0}
 .q-motivo{font-size:12px;color:var(--bad);padding:0 14px 10px;margin-top:-4px}
 .q-bloque{position:fixed;left:0;right:0;bottom:0;z-index:8;background:#fff;border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom));display:flex;gap:6px;align-items:center;overflow-x:auto}
 .q-bloque b{white-space:nowrap;font-size:14px}.q-bloque button{flex:none;white-space:nowrap;min-height:40px;padding:8px 12px;font-size:14px}
-.q-velo{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:20}
-.q-hoja{position:fixed;left:0;right:0;bottom:0;z-index:21;background:#fff;border-radius:16px 16px 0 0;max-height:86vh;overflow:auto;padding:16px 16px calc(16px + env(safe-area-inset-bottom));max-width:760px;margin:0 auto}
+/* Por encima de la guía interactiva (z-index 2147483001): con la guía abierta en el móvil, la hoja de «Aprobar» quedaba debajo y solo se veía el velo (13-12-2026). */
+.q-velo{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:2147483100}
+.q-hoja{position:fixed;left:0;right:0;bottom:0;z-index:2147483101;background:#fff;border-radius:16px 16px 0 0;max-height:86vh;overflow:auto;padding:16px 16px calc(16px + env(safe-area-inset-bottom));max-width:760px;margin:0 auto}
 .q-ops{display:flex;flex-wrap:wrap;gap:6px}.q-op{border:1px solid var(--line);background:#fff;border-radius:14px;padding:5px 11px;font-size:14px}.q-op.on{background:var(--ink);color:#fff;border-color:var(--ink)}.q-op:disabled{opacity:.45}
 .q-pie{display:flex;gap:8px;margin-top:16px}.q-pie button{flex:1}
 body.q-con-bloque{padding-bottom:80px}
@@ -539,12 +540,13 @@ function qVozEnganchar(){
       ${p.image ? `<label class="chk"><input type="checkbox" id="v-i"> Apruebo la imagen (${E(p.image.credit || "")}, ${E(p.image.license || "")})</label>` : ""}
       <label class="chk"><input type="radio" name="v-c" value="ahora"> Publicar ahora</label>
       <label class="chk"><input type="radio" name="v-c" value="lunes" checked> Programar para el ${E(qFechaLarga(Q.voz.lunes))}</label>
+      <p id="v-falta" hidden style="color:#b3261e;font-weight:600"></p>
       <div class="q-pie"><button class="b2" id="q-no">Cancelar</button><button class="b" id="q-si">Aprobar</button></div>`);
     c.querySelector("#q-no").onclick = qCerrar;
     c.querySelector("#q-si").onclick = async ev => {
       if (!p.image) return aviso("Sin imagen de portada no se puede aprobar: pídela con «Pedir imagen»", true);
       const t = c.querySelector("#v-t").checked, i = c.querySelector("#v-i").checked;
-      if (!t || !i) return aviso("Marca el texto y la imagen para aprobar", true);
+      if (!t || !i) { const f = c.querySelector("#v-falta"); f.hidden = false; f.textContent = !t && !i ? "Falta marcar las dos casillas: el texto y la imagen." : !t ? "Falta marcar la casilla del texto." : "Falta marcar la casilla de la imagen."; return; }
       const cuando = c.querySelector('input[name="v-c"]:checked').value;
       ev.target.disabled = true;
       try { const r = await api("redaccion", {id: p.id, accion: "publicar", texto_ok: true, imagen_ok: true, cuando});
