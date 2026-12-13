@@ -944,6 +944,14 @@ def voz_propuestas():
             continue
         if a.get("kind") != "opinion" or a.get("status") not in ("pendiente", "borrador", "publicado"):
             continue
+        if a.get("status") in ("pendiente", "borrador"):
+            # El fichero del despliegue llega tarde: tras aprobar, la columna seguía en la lista hasta el siguiente despliegue
+            # (13-12-2026). Las pendientes son pocas: se leen frescas de GitHub.
+            fresca, _sha = leer(os.path.relpath(f, ROOT))
+            if fresca:
+                a = fresca
+            if a.get("kind") != "opinion" or a.get("status") not in ("pendiente", "borrador", "publicado"):
+                continue
         if a.get("status") == "publicado" and not _programada(a.get("published_at")):
             continue  # ya salió (se comparan instantes, no textos: 30-11-2026)
         img = a.get("image") or {}
