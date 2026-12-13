@@ -488,6 +488,9 @@ function qVoz(){
       <div class="q-acc" style="padding:8px 0 0">${p.status === "publicado" ? `<a class="b2" href="?pieza=${encodeURIComponent(p.id)}">Ver</a>` :
         `${p.image ? `<button class="b" data-voz-ok="${E(p.id)}">Aprobar</button>` : `<button class="b" data-voz-img="${E(p.id)}">Pedir imagen</button>`}<a class="b2" href="?pieza=${encodeURIComponent(p.id)}&accion=editar">Leer y editar</a><button class="b2" data-voz-otra="${E(p.id)}">Pedir otra versión</button>`}</div>
     </div>`).join("")}
+    ${(V.programadas || []).map(x => `<div class="paso" style="display:block;padding:10px 0"><div class="q-t">${E(x.title)}</div>
+      <div class="mute" style="font-size:12px">Aprobada y programada: sale el ${E(qFechaLarga(x.published_at))}.</div>
+      <div class="q-acc" style="padding:8px 0 0"><a class="b2" href="?pieza=${encodeURIComponent(x.id)}">Ver o retirar</a></div></div>`).join("")}
     ${EN.map(e => `<div class="paso" style="display:block;padding:10px 0"><div class="q-t">${E(e.tema)}</div>
       <div class="mute" style="font-size:12px">${e.estado === "sin_fuentes" ? "La redacción no encontró fuente primaria: " + E(e.resultado || "") : e.estado === "en_curso" ? "La redacción la está escribiendo" : "Encargada a la redacción: llega en su próxima pasada (laborables, cada hora de 8 a 21)"}</div></div>`).join("")}
     ${!P.length && !EN.length ? `<p class="mute">No hay ninguna columna pendiente. Los sábados a las 8:00 la redacción te propone dos o tres.</p>` : ""}
