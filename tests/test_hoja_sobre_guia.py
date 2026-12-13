@@ -13,3 +13,10 @@ assert z(H, ".q-hoja") > z(H, ".q-velo"), "la hoja va encima de su velo"
 assert z(H, "#aviso") > z(H, ".q-hoja"), "los avisos se leen también con una hoja abierta"
 assert 'id="v-falta"' in H, "la hoja de Aprobar dice qué casilla falta"
 print("ok: hoja y avisos por encima de la guía")
+
+# La lista de «La voz del editor» lee las pendientes frescas de GitHub, no del despliegue (13-12-2026):
+# si no, una columna recién aprobada seguía saliendo como pendiente.
+API = open(R + "/api/gestor.py", encoding="utf-8").read()
+cuerpo = API.split("def voz_propuestas():", 1)[1].split("\ndef ", 1)[0]
+assert "leer(os.path.relpath(f, ROOT))" in cuerpo, "voz_propuestas tiene que leer frescas las pendientes"
+print("ok: la lista de pendientes lee de GitHub")
