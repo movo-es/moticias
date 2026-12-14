@@ -16,7 +16,13 @@
   "place": "Puerto de Barcelona"
  },
  "id": "cada-puerto-su-enchufe-4sax",
- "image": null,
+ "image": {
+  "alt": "Ferry de Trasmediterránea atracado en el puerto de Melilla (imagen de archivo)",
+  "credit": "Lord_SKY",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ferri_MV_Sorolla.jpg",
+  "src": "img/ferry-sorolla-melilla.jpg"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -175,5 +181,6 @@
  ],
  "tipo_contenido": "editorial",
  "title": "Cada puerto, su enchufe",
- "why": "La ley española quiere los servicios comerciales de los puertos en competencia; Barcelona usa el reglamento europeo de servicios portuarios para proponer un prestador único de la electricidad en muelle. Lo que decida será referencia para el resto del sistema."
+ "why": "La ley española quiere los servicios comerciales de los puertos en competencia; Barcelona usa el reglamento europeo de servicios portuarios para proponer un prestador único de la electricidad en muelle. Lo que decida será referencia para el resto del sistema.",
+ "seo_description": "Análisis: Barcelona propone un único prestador de electricidad a buques atracados, Gijón la da en concesión y Santander la tramita a petición de Iberdrola."
 }

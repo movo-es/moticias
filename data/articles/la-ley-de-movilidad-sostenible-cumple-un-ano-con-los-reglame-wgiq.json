@@ -217,5 +217,19 @@
  ],
  "tipo_contenido": "noticia",
  "title": "La Ley de Movilidad Sostenible cumple un año con los reglamentos que encargó al Gobierno sin aprobar",
- "why": "La ley fija para el mismo día obligaciones exigibles a las empresas, con multa de 101 a 2.000 euros, y mandatos al propio Gobierno sin consecuencia por incumplirlos. Los reglamentos pendientes deciden quién puede usar los datos de transporte y en qué condiciones se venden billetes de otros operadores, con un Gobierno en funciones que solo puede despachar lo ordinario."
+ "why": "La ley fija para el mismo día obligaciones exigibles a las empresas, con multa de 101 a 2.000 euros, y mandatos al propio Gobierno sin consecuencia por incumplirlos. Los reglamentos pendientes deciden quién puede usar los datos de transporte y en qué condiciones se venden billetes de otros operadores, con un Gobierno en funciones que solo puede despachar lo ordinario.",
+ "relacionadas": [
+  {
+   "id": "planes-de-movilidad-al-trabajo-el-plazo-vence-el-5-de-yepy",
+   "titulo": "Planes de movilidad al trabajo: el plazo vence el 5 de diciembre y no tenerlo puede costar las ayudas"
+  },
+  {
+   "id": "vencido-el-plazo-de-los-planes-de-movilidad-al-trabajo-sigue-pq7m",
+   "titulo": "Vencido el plazo de los planes de movilidad al trabajo, sigue sin abrir el registro estatal que los recoge"
+  },
+  {
+   "id": "transportes-licita-por-73-millones-el-autobus-madrid-valenci-jk8t",
+   "titulo": "Transportes licita por 73 millones el autobús Madrid–Valencia, tercer contrato del nuevo mapa concesional"
+  }
+ ]
 }

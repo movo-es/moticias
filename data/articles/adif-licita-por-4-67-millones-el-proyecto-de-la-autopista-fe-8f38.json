@@ -19,7 +19,13 @@
   "place": "Júndiz, Vitoria-Gasteiz"
  },
  "id": "adif-licita-por-4-67-millones-el-proyecto-de-la-autopista-fe-8f38",
- "image": null,
+ "image": {
+  "alt": "Terminal ferroviaria de mercancías con contenedores, vista desde el aire (imagen de archivo)",
+  "credit": "Mikel Arrazola",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bilbao_parke_mercancias.jpg",
+  "src": "img/bilbao-mercancias-terminal.jpg"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -172,5 +178,7 @@
  ],
  "tipo_contenido": "noticia",
  "title": "Adif licita por 4,67 millones el proyecto de la autopista ferroviaria Madrid–Valladolid–Burgos–Júndiz",
- "why": "Es el primer paso contractual para un servicio de autopista ferroviaria en el eje Madrid–Júndiz: sin proyecto no hay obra. Llega cuando el ETS2 empieza a encarecer el gasóleo y cuando los nuevos reglamentos de cánones bonifican el uso de las líneas de alta velocidad por las mercancías."
+ "why": "Es el primer paso contractual para un servicio de autopista ferroviaria en el eje Madrid–Júndiz: sin proyecto no hay obra. Llega cuando el ETS2 empieza a encarecer el gasóleo y cuando los nuevos reglamentos de cánones bonifican el uso de las líneas de alta velocidad por las mercancías.",
+ "seo_title": "Adif licita el proyecto de la autopista ferroviaria a Júndiz",
+ "seo_description": "Contrato de redacción de 4,67 millones y 36 meses, que premia la calidad técnica, para la autopista ferroviaria Madrid–Valladolid–Burgos–Júndiz."
 }

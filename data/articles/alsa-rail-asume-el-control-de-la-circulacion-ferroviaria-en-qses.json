@@ -18,7 +18,13 @@
   "place": "Puerto de Gijón (El Musel)"
  },
  "id": "alsa-rail-asume-el-control-de-la-circulacion-ferroviaria-en-qses",
- "image": null,
+ "image": {
+  "alt": "Locomotora de maniobras 310-039 de Adif (imagen de archivo)",
+  "credit": "Philmarin",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Adif_310-039.3-1..JPG",
+  "src": "img/adif-locomotora-310-039.jpg"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -183,5 +189,7 @@
  ],
  "tipo_contenido": "noticia",
  "title": "Alsa Rail asume el control de la circulación ferroviaria en el puerto de Gijón con un contrato de dos años",
- "why": "Una autoridad portuaria encarga a un operador ferroviario privado, que además tracciona trenes hacia el mismo puerto, el día a día de la función que la Ley 38/2015 le atribuye como administradora de su red interior; el modelo y sus garantías de neutralidad interesan a todos los puertos con tráfico ferroviario."
+ "why": "Una autoridad portuaria encarga a un operador ferroviario privado, que además tracciona trenes hacia el mismo puerto, el día a día de la función que la Ley 38/2015 le atribuye como administradora de su red interior; el modelo y sus garantías de neutralidad interesan a todos los puertos con tráfico ferroviario.",
+ "seo_title": "Puerto de Gijón: Alsa Rail asume la circulación ferroviaria",
+ "seo_description": "Contrato de dos años, en marcha desde el 13 de noviembre, para las estaciones Sur y de Aboño; la Autoridad Portuaria no ha dado el importe."
 }

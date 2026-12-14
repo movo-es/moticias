@@ -19,7 +19,13 @@
   "place": "Camargo (Cantabria)"
  },
  "id": "adif-licita-por-4-35-millones-los-proyectos-que-faltan-para-mpm1",
- "image": null,
+ "image": {
+  "alt": "Tren de Cercanías Civia de Renfe entrando en un andén (imagen de archivo)",
+  "credit": "Zarateman",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Majadahonda_-_Estaci%C3%B3n_de_Renfe_Cercan%C3%ADas_1.jpg",
+  "src": "img/cercanias-majadahonda-civia.jpg"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -204,5 +210,7 @@
  ],
  "tipo_contenido": "noticia",
  "title": "Adif licita por 4,35 millones los proyectos que faltan para la doble vía de Cercanías Torrelavega–Santander",
- "why": "Sin proyecto no hay obra: estos contratos son la condición para completar la doble vía de 29,5 kilómetros entre Torrelavega y Santander, una línea de vía única que comparten Cercanías, larga y media distancia y mercancías. La duplicación se tramita desde 2016 y avanza por tramos."
+ "why": "Sin proyecto no hay obra: estos contratos son la condición para completar la doble vía de 29,5 kilómetros entre Torrelavega y Santander, una línea de vía única que comparten Cercanías, larga y media distancia y mercancías. La duplicación se tramita desde 2016 y avanza por tramos.",
+ "seo_title": "Doble vía Torrelavega–Santander: Adif licita los proyectos",
+ "seo_description": "Contrato de 4,35 millones y 42 meses para los tramos Torrelavega–Renedo y Guarnizo–Muriedas y el cubrimiento de Camargo; ofertas hasta el 2 de febrero."
 }

@@ -15,7 +15,13 @@
   "place": "Puerto de Cartagena"
  },
  "id": "marina-mercante-impone-llevar-el-med-emre-volcado-a-cartagen-mfqq",
- "image": null,
+ "image": {
+  "alt": "Edificio de Obras del Puerto de Cartagena (imagen de archivo)",
+  "credit": "Jose Felipe Ortega (Wikimedia Commons)",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/w/index.php?curid=30373484",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Obras_del_Puerto%2C_Cartagena_%28side_view%29.jpg/1280px-Obras_del_Puerto%2C_Cartagena_%28side_view%29.jpg"
+ },
  "importancia": 4,
  "importancia_agente": 4,
  "key_data": [
@@ -177,5 +183,7 @@
  ],
  "tipo_contenido": "noticia",
  "title": "Marina Mercante impone llevar el Med Emre volcado a Cartagena como lugar de refugio pese al rechazo de Murcia",
- "why": "Es la aplicación más visible en años del poder del director general de la Marina Mercante para imponer un lugar de refugio frente a la oposición de una comunidad autónoma. Fija el perfil de puerto que el Estado considera apto para recibir un petrolero o quimiquero averiado y deja abiertas la cuestión de los costes y la de las causas del vuelco."
+ "why": "Es la aplicación más visible en años del poder del director general de la Marina Mercante para imponer un lugar de refugio frente a la oposición de una comunidad autónoma. Fija el perfil de puerto que el Estado considera apto para recibir un petrolero o quimiquero averiado y deja abiertas la cuestión de los costes y la de las causas del vuelco.",
+ "seo_title": "El Med Emre irá a Cartagena como lugar de refugio",
+ "seo_description": "Marina Mercante impone llevar el quimiquero, con unas 7.000 toneladas de gasóleo, a Cartagena pese al rechazo de Murcia; la descarga durará semanas."
 }

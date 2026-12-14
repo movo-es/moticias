@@ -201,5 +201,19 @@
     "tipo_contenido": "noticia",
     "seo_description": "Venció el 5 de diciembre el plazo de los planes de movilidad sostenible al trabajo y el registro estatal sigue sin abrir. Qué deben hacer las empresas.",
     "taxonomia_manual": true,
-    "importancia_agente": 4
+    "importancia_agente": 4,
+    "relacionadas": [
+        {
+            "id": "planes-de-movilidad-al-trabajo-el-plazo-vence-el-5-de-yepy",
+            "titulo": "Planes de movilidad al trabajo: el plazo vence el 5 de diciembre y no tenerlo puede costar las ayudas"
+        },
+        {
+            "id": "los-planes-de-movilidad-al-trabajo-vencen-el-sabado-con-un-g-1vpv",
+            "titulo": "Los planes de movilidad al trabajo vencen el sábado con un Gobierno en funciones y sin prórroga en el BOE"
+        },
+        {
+            "id": "la-ley-de-movilidad-sostenible-cumple-un-ano-con-los-reglame-wgiq",
+            "titulo": "La Ley de Movilidad Sostenible cumple un año con los reglamentos que encargó al Gobierno sin aprobar"
+        }
+    ]
 }

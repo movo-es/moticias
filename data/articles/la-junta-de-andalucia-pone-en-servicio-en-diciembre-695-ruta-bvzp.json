@@ -14,7 +14,13 @@
   "place": "Sevilla"
  },
  "id": "la-junta-de-andalucia-pone-en-servicio-en-diciembre-695-ruta-bvzp",
- "image": null,
+ "image": {
+  "alt": "Autocar circulando por una carretera (imagen de archivo)",
+  "credit": "sludgegulper",
+  "license": "CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/28179929@N08/3959363253",
+  "src": "img/irizar-fabrica.jpg"
+ },
  "importancia": 4,
  "importancia_agente": 4,
  "key_data": [
@@ -169,5 +175,6 @@
  ],
  "tipo_contenido": "noticia",
  "title": "La Junta de Andalucía pone en servicio en diciembre 695 rutas de autobús con las concesiones renovadas",
- "why": "Concentra en un solo mes la entrada en servicio de 695 rutas con contratos nuevos, el 78 % de las 889 adjudicadas o formalizadas. Llega cuando el Estado agota el plazo legal de su mapa concesional y cuando la adjudicación conforme al artículo 5 del Reglamento (CE) 1370/2007 rige desde el 3 de diciembre de 2019."
+ "why": "Concentra en un solo mes la entrada en servicio de 695 rutas con contratos nuevos, el 78 % de las 889 adjudicadas o formalizadas. Llega cuando el Estado agota el plazo legal de su mapa concesional y cuando la adjudicación conforme al artículo 5 del Reglamento (CE) 1370/2007 rige desde el 3 de diciembre de 2019.",
+ "seo_title": "Andalucía pone en servicio 695 rutas de autobús renovadas"
 }
