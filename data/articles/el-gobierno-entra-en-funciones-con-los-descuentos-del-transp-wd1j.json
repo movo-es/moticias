@@ -233,5 +233,21 @@
  ],
  "tipo_contenido": "noticia",
  "title": "El Gobierno entra en funciones con los descuentos del transporte de 2027 todavía sin convalidar",
- "why": "Los descuentos de 2027 están en vigor desde el 26 de noviembre, pero dependen de una convalidación que no es automática: la misma Diputación Permanente derogó el 12 de noviembre otro decreto-ley. Con el Gobierno en funciones, el ministerio no puede presentar proyectos de ley y cualquier decisión que no sea de despacho ordinario tendrá que acreditar su urgencia."
+ "why": "Los descuentos de 2027 están en vigor desde el 26 de noviembre, pero dependen de una convalidación que no es automática: la misma Diputación Permanente derogó el 12 de noviembre otro decreto-ley. Con el Gobierno en funciones, el ministerio no puede presentar proyectos de ley y cualquier decisión que no sea de despacho ordinario tendrá que acreditar su urgencia.",
+ "seo_title": "Descuentos del transporte 2027: decreto-ley sin convalidar",
+ "seo_description": "Gobierno en funciones y descuentos de 2027 sin convalidar: la Diputación Permanente puede hacerlo hasta el 23 de diciembre y el plazo vence el 24.",
+ "relacionadas": [
+  {
+   "id": "transportes-cubre-por-suplencia-la-secretaria-general-que-ge-ooj0",
+   "titulo": "Transportes cubre por suplencia la secretaría general que gestiona los descuentos, vacante desde septiembre"
+  },
+  {
+   "id": "descuentos-de-2027-el-boe-fija-un-20-en-abonos-un-50-joven-y-irhb",
+   "titulo": "Descuentos de 2027: el BOE fija un 20 % en abonos, un 50 % joven y 639 millones para comunidades y municipios"
+  },
+  {
+   "id": "el-segundo-semestre-lo-decide-otro-h3b0",
+   "titulo": "El segundo semestre lo decide otro"
+  }
+ ]
 }

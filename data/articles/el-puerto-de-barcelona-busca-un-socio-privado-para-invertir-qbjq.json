@@ -17,7 +17,13 @@
   "place": "Puerto de Barcelona"
  },
  "id": "el-puerto-de-barcelona-busca-un-socio-privado-para-invertir-qbjq",
- "image": null,
+ "image": {
+  "alt": "Vista panorámica del puerto de Málaga con sus dársenas (imagen de archivo)",
+  "credit": "Marku85",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Port_of_Malaga.jpg",
+  "src": "img/puerto-malaga-muelles.jpg"
+ },
  "importancia": 4,
  "importancia_agente": 4,
  "key_data": [
@@ -207,5 +213,7 @@
  ],
  "tipo_contenido": "noticia",
  "title": "El puerto de Barcelona busca un socio privado para invertir 150 millones en la conexión eléctrica de buques",
- "why": "Es el primer modelo de sociedad mixta para electrificar un gran puerto español entero, con el calendario de FuelEU Maritime, que obliga a conectarse desde 2030 a portacontenedores y buques de pasaje. Concentra en un solo contrato el despliegue que otros puertos fragmentan por terminal."
+ "why": "Es el primer modelo de sociedad mixta para electrificar un gran puerto español entero, con el calendario de FuelEU Maritime, que obliga a conectarse desde 2030 a portacontenedores y buques de pasaje. Concentra en un solo contrato el despliegue que otros puertos fragmentan por terminal.",
+ "seo_title": "Puerto de Barcelona: 150 millones para la conexión eléctrica",
+ "seo_description": "La Autoridad Portuaria busca un socio privado, con un 30 % público, para invertir 150 millones en la conexión eléctrica de buques y explotar el servicio."
 }

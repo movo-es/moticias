@@ -224,5 +224,17 @@
  ],
  "tipo_contenido": "noticia",
  "title": "Descuentos de 2027: el BOE fija un 20 % en abonos, un 50 % joven y 639 millones para comunidades y municipios",
- "why": "Fija las reglas económicas del transporte público de 2027 y, por primera vez, prevé reducir la ayuda estatal a mitad de año y evaluarla. Las administraciones titulares deben presupuestar con un segundo semestre abierto, y la referencia tarifaria del 24 de noviembre deja fuera de la compensación cualquier subida posterior."
+ "why": "Fija las reglas económicas del transporte público de 2027 y, por primera vez, prevé reducir la ayuda estatal a mitad de año y evaluarla. Las administraciones titulares deben presupuestar con un segundo semestre abierto, y la referencia tarifaria del 24 de noviembre deja fuera de la compensación cualquier subida posterior.",
+ "seo_title": "Descuentos del transporte 2027: 20 % en abonos y 50 % joven",
+ "seo_description": "El Real Decreto-ley 45/2026 fija un 20 % en abonos, un 50 % joven y 639 millones para comunidades y municipios, y permite recortar la ayuda estatal.",
+ "relacionadas": [
+  {
+   "id": "el-abono-se-cobra-en-diferido-6bku",
+   "titulo": "El abono se cobra en diferido"
+  },
+  {
+   "id": "el-segundo-semestre-lo-decide-otro-h3b0",
+   "titulo": "El segundo semestre lo decide otro"
+  }
+ ]
 }

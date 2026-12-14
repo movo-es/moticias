@@ -18,7 +18,13 @@
   "place": "Coimbra (Portugal)"
  },
  "id": "el-jurado-propone-adjudicar-a-un-consorcio-de-sacyr-el-segun-pkdk",
- "image": null,
+ "image": {
+  "alt": "Tren de alta velocidad junto al andén en Sevilla-Santa Justa (imagen de archivo)",
+  "credit": "CARLOS TEIXIDOR CADENAS",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:AVE_en_Sevilla,_en_la_estaci%C3%B3n_de_Santa_Justa,_tren_Serie_100_de_Renfe.JPG",
+  "src": "img/ave-santa-justa-sevilla.jpg"
+ },
  "importancia": 4,
  "importancia_agente": 4,
  "key_data": [
@@ -191,5 +197,7 @@
  ],
  "tipo_contenido": "noticia",
  "title": "El jurado propone adjudicar a un consorcio de Sacyr el segundo tramo de la alta velocidad Oporto–Lisboa",
- "why": "Es la segunda concesión de la alta velocidad portuguesa y la primera que lidera una empresa española. El informe excluye a la oferta rival por razones técnicas, no de precio, lo que fija un criterio para futuros concursos."
+ "why": "Es la segunda concesión de la alta velocidad portuguesa y la primera que lidera una empresa española. El informe excluye a la oferta rival por razones técnicas, no de precio, lo que fija un criterio para futuros concursos.",
+ "seo_title": "Alta velocidad Oporto–Lisboa: el jurado propone a Sacyr",
+ "seo_description": "La concesión, a 30 años, cubre unos 60 kilómetros entre Oiã y el entorno de Coimbra; la oferta rival, encabezada por Mota-Engil, queda excluida."
 }

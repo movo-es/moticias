@@ -226,5 +226,19 @@
  ],
  "tipo_contenido": "noticia",
  "title": "Transportes licita por 73 millones el autobús Madrid–Valencia, tercer contrato del nuevo mapa concesional",
- "why": "Es el tercer contrato del nuevo mapa concesional estatal y el primero que hace competir a los operadores por la subvención, además de por la tarifa. Sale con el Gobierno en funciones, a un día de que venza el plazo legal para aprobar el mapa completo, y en un eje donde el ciclo anterior dejó un concurso desierto y otro con una sola oferta."
+ "why": "Es el tercer contrato del nuevo mapa concesional estatal y el primero que hace competir a los operadores por la subvención, además de por la tarifa. Sale con el Gobierno en funciones, a un día de que venza el plazo legal para aprobar el mapa completo, y en un eje donde el ciclo anterior dejó un concurso desierto y otro con una sola oferta.",
+ "relacionadas": [
+  {
+   "id": "la-ley-de-movilidad-sostenible-cumple-un-ano-con-los-reglame-wgiq",
+   "titulo": "La Ley de Movilidad Sostenible cumple un año con los reglamentos que encargó al Gobierno sin aprobar"
+  },
+  {
+   "id": "la-junta-de-andalucia-pone-en-servicio-en-diciembre-695-ruta-bvzp",
+   "titulo": "La Junta de Andalucía pone en servicio en diciembre 695 rutas de autobús con las concesiones renovadas"
+  },
+  {
+   "id": "el-transporte-a-la-demanda-de-castilla-la-mancha-llega-a-354-kpwa",
+   "titulo": "El transporte a la demanda de Castilla-La Mancha llega a 354 núcleos, 86 más que hace un año"
+  }
+ ]
 }

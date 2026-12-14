@@ -203,5 +203,21 @@
  ],
  "tipo_contenido": "noticia",
  "title": "El Real Decreto-ley 41/2026 lleva el comercio de emisiones a navieras, aerolíneas y combustibles de carretera",
- "why": "Convierte en ley española la reforma europea de 2023 y le da dientes en el mar: un buque puede quedar fuera de los puertos españoles si su naviera no paga sus emisiones. Abre además el régimen de los combustibles de la carretera y condiciona el acceso al Fondo Social para el Clima."
+ "why": "Convierte en ley española la reforma europea de 2023 y le da dientes en el mar: un buque puede quedar fuera de los puertos españoles si su naviera no paga sus emisiones. Abre además el régimen de los combustibles de la carretera y condiciona el acceso al Fondo Social para el Clima.",
+ "seo_title": "Real Decreto-ley 41/2026: emisiones a navieras y aerolíneas",
+ "seo_description": "En vigor el 22 de noviembre, lleva el comercio de emisiones a navieras, aerolíneas y combustibles de carretera y permite expulsar buques de los puertos.",
+ "relacionadas": [
+  {
+   "id": "convalidado-el-real-decreto-ley-41-2026-que-lleva-el-comerci-vdv9",
+   "titulo": "Convalidado el decreto-ley que lleva el comercio de emisiones a navieras, aerolíneas y combustibles"
+  },
+  {
+   "id": "real-decreto-ley-32-2026-el-tope-de-precios-vence-el-10-h2vd",
+   "titulo": "Real Decreto-ley 32/2026: el tope de precios vence el 10 de noviembre y deja fuera a las aerolíneas"
+  },
+  {
+   "id": "londres-aplaza-en-europa-se-paga-xfti",
+   "titulo": "Londres aplaza, en Europa se paga"
+  }
+ ]
 }

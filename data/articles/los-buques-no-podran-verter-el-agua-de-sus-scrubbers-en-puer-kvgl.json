@@ -182,5 +182,21 @@
  ],
  "tipo_contenido": "noticia",
  "title": "Los buques no podrán verter el agua de sus scrubbers en puertos y aguas interiores desde julio de 2027",
- "why": "Convierte en una regla estatal única lo que hoy dependía de restricciones puerto a puerto —Algeciras, Almería, Barcelona, Cartagena, Huelva y Valencia, según el preámbulo— y obliga a los buques con scrubbers a cerrar el vertido o a usar combustible de bajo azufre en todas las aguas reguladas desde julio de 2027."
+ "why": "Convierte en una regla estatal única lo que hoy dependía de restricciones puerto a puerto —Algeciras, Almería, Barcelona, Cartagena, Huelva y Valencia, según el preámbulo— y obliga a los buques con scrubbers a cerrar el vertido o a usar combustible de bajo azufre en todas las aguas reguladas desde julio de 2027.",
+ "seo_title": "Scrubbers: prohibido verter su agua en puertos desde 2027",
+ "seo_description": "El Real Decreto 1006/2026 veta desde julio de 2027 las descargas de los scrubbers en puertos y aguas interiores y exige avisar 24 horas antes de la escala.",
+ "relacionadas": [
+  {
+   "id": "el-med-emre-queda-amarrado-en-escombreras-con-unas-7-000-ton-8es8",
+   "titulo": "El Med Emre queda amarrado en Escombreras con unas 7.000 toneladas de gasóleo y sin fugas detectadas"
+  },
+  {
+   "id": "marina-mercante-impone-llevar-el-med-emre-volcado-a-cartagen-mfqq",
+   "titulo": "Marina Mercante impone llevar el Med Emre volcado a Cartagena como lugar de refugio pese al rechazo de Murcia"
+  },
+  {
+   "id": "mar-bus-nautic-palma-arranque",
+   "titulo": "Palma estrena el Bus Nàutic: lanzadera marítima para cruceristas desde el 1 de noviembre"
+  }
+ ]
 }
