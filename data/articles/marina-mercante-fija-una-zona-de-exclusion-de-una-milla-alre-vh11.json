@@ -18,7 +18,13 @@
   "place": "Cartagena"
  },
  "id": "marina-mercante-fija-una-zona-de-exclusion-de-una-milla-alre-vh11",
- "image": null,
+ "image": {
+  "alt": "Puerto de Almería visto desde lo alto, con la estación marítima (imagen de archivo)",
+  "credit": "Televisible",
+  "license": "CC0 1.0",
+  "source": "https://commons.wikimedia.org/w/index.php?curid=87117812",
+  "src": "img/puerto-almeria-estacion-maritima.jpg"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -166,5 +172,7 @@
  ],
  "tipo_contenido": "noticia",
  "title": "Marina Mercante fija una zona de exclusión de una milla alrededor del remolque del Med Emre hasta Cartagena",
- "why": "Es la medida que ordena el tráfico en la fase más delicada del traslado de un buque volcado con unas 7.000 toneladas de gasóleo a bordo, a través del sistema de organización del tráfico de Cabo de Palos, y la segunda resolución de la Marina Mercante sobre el caso en tres días."
+ "why": "Es la medida que ordena el tráfico en la fase más delicada del traslado de un buque volcado con unas 7.000 toneladas de gasóleo a bordo, a través del sistema de organización del tráfico de Cabo de Palos, y la segunda resolución de la Marina Mercante sobre el caso en tres días.",
+ "seo_title": "Med Emre: zona de exclusión de una milla hasta Cartagena",
+ "seo_description": "La zona, en el BOE, rige hasta el amarre en Cartagena; el buque volcado entró el día 1 en aguas de la Capitanía Marítima, remolcado a unos dos nudos."
 }

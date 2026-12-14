@@ -10,7 +10,13 @@
  "featured": 0,
  "fiabilidad": "secundaria",
  "id": "el-gobierno-prorroga-a-2027-el-limite-de-125000-euros-que-ma-g780",
- "image": null,
+ "image": {
+  "alt": "Autovía de dos calzadas atravesando el campo (imagen de archivo)",
+  "credit": "MAMM Miguel Angel",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/160707757@N08/48717955963",
+  "src": "img/peaje-autopista.jpg"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -164,5 +170,7 @@
  ],
  "tipo_contenido": "noticia",
  "title": "El Gobierno prorroga a 2027 el límite de 125.000 euros que mantiene a los transportistas autónomos en módulos",
- "why": "El límite de 125.000 euros es el que decide si muchos transportistas autónomos pueden seguir tributando por módulos. Se prorroga año a año desde 2016: si no se renovara, miles de ellos pasarían por obligación a la estimación directa, con más cargas de gestión."
+ "why": "El límite de 125.000 euros es el que decide si muchos transportistas autónomos pueden seguir tributando por módulos. Se prorroga año a año desde 2016: si no se renovara, miles de ellos pasarían por obligación a la estimación directa, con más cargas de gestión.",
+ "seo_title": "Transportistas en módulos: límite de 125.000 euros en 2027",
+ "seo_description": "El real decreto-ley evita que el umbral de los transportistas autónomos vuelva a 75.000 euros y añade alivios en el IVA y los pagos fraccionados."
 }

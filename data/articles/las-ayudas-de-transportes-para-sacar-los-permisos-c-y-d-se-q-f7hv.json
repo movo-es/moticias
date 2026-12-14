@@ -14,7 +14,13 @@
  "fiabilidad": "primaria",
  "geo": null,
  "id": "las-ayudas-de-transportes-para-sacar-los-permisos-c-y-d-se-q-f7hv",
- "image": null,
+ "image": {
+  "alt": "Autocares de varias empresas aparcados en la estación de Pío XII de Donostia (imagen de archivo)",
+  "credit": "DONOSTIA KULTURA",
+  "license": "CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/43860468@N02/23463071659",
+  "src": "img/autocares-estacion-pio-xii-donostia.jpg"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -172,5 +178,7 @@
  ],
  "tipo_contenido": "noticia",
  "title": "Las ayudas de Transportes para sacar los permisos C y D se quedan sin crédito en la resolución provisional",
- "why": "Es la ayuda estatal específica para pagar los permisos profesionales y la resolución provisional muestra que la demanda superó el crédito: hay solicitudes desestimadas por falta de presupuesto en un programa que da, como mucho, para 166 ayudas del importe máximo."
+ "why": "Es la ayuda estatal específica para pagar los permisos profesionales y la resolución provisional muestra que la demanda superó el crédito: hay solicitudes desestimadas por falta de presupuesto en un programa que da, como mucho, para 166 ayudas del importe máximo.",
+ "seo_title": "Ayudas para los permisos C y D, sin crédito suficiente",
+ "seo_description": "El Real Decreto 1030/2025 reservó 500.000 euros para titulados de FP; hay solicitudes desestimadas por falta de crédito y diez días hábiles para alegar."
 }

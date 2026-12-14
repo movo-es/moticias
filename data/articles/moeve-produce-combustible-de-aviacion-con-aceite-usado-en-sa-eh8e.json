@@ -14,7 +14,13 @@
   "place": "Parque Energético San Roque (Cádiz)"
  },
  "id": "moeve-produce-combustible-de-aviacion-con-aceite-usado-en-sa-eh8e",
- "image": null,
+ "image": {
+  "alt": "Grúas pórtico de una terminal de contenedores del puerto de Algeciras (imagen de archivo)",
+  "credit": "jssz",
+  "license": "CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/54533793@N05/7050719921",
+  "src": "img/puerto-algeciras.jpg"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -158,5 +164,7 @@
  ],
  "tipo_contenido": "noticia",
  "title": "Moeve produce combustible de aviación con aceite usado en San Roque y suministra una mezcla con e-SAF para World2Fly",
- "why": "Añade capacidad de SAF en España con activos existentes y estrena una mezcla con combustible sintético en la proporción que el reglamento europeo exigirá en 2030."
+ "why": "Añade capacidad de SAF en España con activos existentes y estrena una mezcla con combustible sintético en la proporción que el reglamento europeo exigirá en 2030.",
+ "seo_title": "Moeve produce SAF con aceite usado en San Roque",
+ "seo_description": "La refinería adapta instalaciones existentes; el vuelo de World2Fly entre Madrid y Lisboa usó queroseno con un 4,8 % de SAF biológico y un 1,2 % sintético."
 }

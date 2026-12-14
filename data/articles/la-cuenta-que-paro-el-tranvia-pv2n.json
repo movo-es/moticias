@@ -16,7 +16,13 @@
   "place": "Jaén"
  },
  "id": "la-cuenta-que-paro-el-tranvia-pv2n",
- "image": null,
+ "image": {
+  "alt": "Autovía A-316 entre olivares, con la ciudad de Jaén al fondo (imagen de archivo)",
+  "credit": "orestescm76",
+  "license": "Dominio público",
+  "source": "https://www.flickr.com/photos/189854492@N03/50266752271",
+  "src": "img/b-8580ee7b4f83e7ec1bc98ad21801198a.jpg"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -206,5 +212,6 @@
  ],
  "tipo_contenido": "editorial",
  "title": "La cuenta que paró el tranvía",
- "why": "Es el caso más claro en España de infraestructura ferroviaria urbana terminada y sin servicio por falta de financiación de la explotación. Su reapertura pone a prueba si un reparto del déficit fijado por convenio basta para sostener un servicio con ingresos tarifarios muy por debajo del coste."
+ "why": "Es el caso más claro en España de infraestructura ferroviaria urbana terminada y sin servicio por falta de financiación de la explotación. Su reapertura pone a prueba si un reparto del déficit fijado por convenio basta para sostener un servicio con ingresos tarifarios muy por debajo del coste.",
+ "seo_description": "Análisis: Jaén prueba un tranvía que costó más de 128 millones y lleva quince años sin viajeros; el billete cubrirá un octavo del contrato de operación."
 }

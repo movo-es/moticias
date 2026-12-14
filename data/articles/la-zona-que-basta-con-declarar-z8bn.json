@@ -12,7 +12,13 @@
  "firma_motivo": "importancia 3 (hace falta 4 o más)",
  "geo": null,
  "id": "la-zona-que-basta-con-declarar-z8bn",
- "image": null,
+ "image": {
+  "alt": "Señal de la zona de bajas emisiones Madrid Central (imagen de archivo)",
+  "credit": "Diario de Madrid",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Madrid_acoge_unas_jornadas_internacionales_sobre_la_movilidad_del_futuro_cero_emisiones_01.jpg",
+  "src": "img/senal-madrid-central-zbe.jpg"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -199,5 +205,6 @@
  ],
  "tipo_contenido": "editorial",
  "title": "La zona que basta con declarar",
- "why": "La ayuda al transporte es la palanca estatal sobre las ciudades que no han implantado su zona de bajas emisiones, obligatoria desde 2023, y el decreto-ley de 2027 repite la fórmula de 2026: basta con declarar que funcionará durante el año."
+ "why": "La ayuda al transporte es la palanca estatal sobre las ciudades que no han implantado su zona de bajas emisiones, obligatoria desde 2023, y el decreto-ley de 2027 repite la fórmula de 2026: basta con declarar que funcionará durante el año.",
+ "seo_description": "Análisis: el Gobierno pide pruebas para dar por implantada una zona de bajas emisiones y le basta una declaración responsable para pagar ayudas de 2027."
 }

@@ -14,7 +14,13 @@
   "place": "Donostia/San Sebastián"
  },
  "id": "el-topo-ya-cruza-donostia-bajo-tierra-4-2-kilometros-y-tres-ef54",
- "image": null,
+ "image": {
+  "alt": "Autobús urbano de Dbus frente al Ayuntamiento de Donostia (imagen de archivo)",
+  "credit": "Unuaiga",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Town_hall_of_Donostia-San_Sebasti%C3%A1n.jpg",
+  "src": "img/dbus-ayuntamiento-donostia.jpg"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -169,5 +175,6 @@
  ],
  "tipo_contenido": "noticia",
  "title": "El Topo ya cruza Donostia bajo tierra: 4,2 kilómetros y tres estaciones nuevas en servicio desde el sábado",
- "why": "Convierte un ramal terminal en una línea pasante con cadencia de metro bajo el centro de Donostia, con una infraestructura financiada y gestionada íntegramente por la administración vasca."
+ "why": "Convierte un ramal terminal en una línea pasante con cadencia de metro bajo el centro de Donostia, con una infraestructura financiada y gestionada íntegramente por la administración vasca.",
+ "seo_title": "El Topo cruza Donostia bajo tierra: tres estaciones nuevas"
 }

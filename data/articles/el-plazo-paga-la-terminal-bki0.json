@@ -15,7 +15,13 @@
  "firma_motivo": "importancia 3 (hace falta 4 o más)",
  "geo": null,
  "id": "el-plazo-paga-la-terminal-bki0",
- "image": null,
+ "image": {
+  "alt": "Cruceros atracados y fondeados en el puerto de Palma (imagen de archivo)",
+  "credit": "hola-amic.com",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/84038166@N00/2554236956",
+  "src": "img/puerto-palma-muelle.jpg"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -197,5 +203,6 @@
  ],
  "tipo_contenido": "editorial",
  "title": "El plazo paga la terminal",
- "why": "El plazo es la moneda con la que los puertos pagan sus terminales de pasajeros, y su cálculo apenas se publica."
+ "why": "El plazo es la moneda con la que los puertos pagan sus terminales de pasajeros, y su cálculo apenas se publica.",
+ "seo_description": "Análisis: Cádiz y Barcelona financian sus terminales de cruceros con décadas de concesión y Baleares, con licencias cortas; el plazo es lo que más pesa."
 }

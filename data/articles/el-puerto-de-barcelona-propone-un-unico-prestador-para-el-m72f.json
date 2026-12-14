@@ -18,7 +18,13 @@
   "place": "Puerto de Barcelona"
  },
  "id": "el-puerto-de-barcelona-propone-un-unico-prestador-para-el-m72f",
- "image": null,
+ "image": {
+  "alt": "Vista aérea del puerto de Valencia con su dársena interior (imagen de archivo)",
+  "credit": "LAS NAVES - Centre d'Innovació",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/75616375@N02/9197668051",
+  "src": "img/puerto-valencia.jpg"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -169,5 +175,7 @@
  ],
  "tipo_contenido": "noticia",
  "title": "El puerto de Barcelona propone un único prestador para el suministro eléctrico a los buques atracados",
- "why": "Decide si la electricidad en el atraque será en Barcelona un servicio en competencia o en manos de un solo operador, en un momento en que los puertos españoles eligen modelos distintos para electrificar sus muelles."
+ "why": "Decide si la electricidad en el atraque será en Barcelona un servicio en competencia o en manos de un solo operador, en un momento en que los puertos españoles eligen modelos distintos para electrificar sus muelles.",
+ "seo_title": "Barcelona: un único prestador de electricidad para buques",
+ "seo_description": "La Autoridad Portuaria abre tres meses de alegaciones y se aparta del modelo de Gijón y Santander, que tramitan la electricidad a buques como concesión."
 }

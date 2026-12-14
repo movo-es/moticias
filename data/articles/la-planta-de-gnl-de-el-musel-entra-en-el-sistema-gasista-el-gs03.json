@@ -18,7 +18,13 @@
   "place": "Puerto de El Musel, Gijón"
  },
  "id": "la-planta-de-gnl-de-el-musel-entra-en-el-sistema-gasista-el-gs03",
- "image": null,
+ "image": {
+  "alt": "Grúas, barcos y naves del puerto de Huelva (imagen de archivo)",
+  "credit": "Jose A.",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Puerto_de_Huelva_-_instalaciones.jpg",
+  "src": "img/puerto-huelva-instalaciones.jpg"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -183,5 +189,7 @@
  ],
  "tipo_contenido": "noticia",
  "title": "La planta de GNL de El Musel entra en el sistema gasista el 1 de enero, trece años después de terminarse",
- "why": "Pone fin a una de las historias más largas de una infraestructura portuaria construida y sin uso pleno, y suma una terminal de GNL al sistema con capacidad abierta a terceros. Cambia el modelo de negocio de la planta y, con él, el tráfico de metaneros que puede atraer El Musel."
+ "why": "Pone fin a una de las historias más largas de una infraestructura portuaria construida y sin uso pleno, y suma una terminal de GNL al sistema con capacidad abierta a terceros. Cambia el modelo de negocio de la planta y, con él, el tráfico de metaneros que puede atraer El Musel.",
+ "seo_title": "GNL de El Musel: entra en el sistema gasista el 1 de enero",
+ "seo_description": "La Orden TED/1273/2026 cierra el régimen temporal de la terminal de Gijón, de Enagás y Reganosa, trece años después de terminarse."
 }
