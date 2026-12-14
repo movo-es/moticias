@@ -1,0 +1,146 @@
+{
+    "date": "2026-12-14",
+    "number": 38,
+    "ticker": [
+        {
+            "ref": "BOE-B-2026-40837",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40837",
+            "text": "Adif licita por 2,7 millones el refuerzo de un talud en la línea Castejón–Bilbao"
+        },
+        {
+            "ref": "BOE-B-2026-40832",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40832",
+            "text": "Adif licita por 4,37 millones la renovación de su oficina y plataforma de gobierno del dato"
+        },
+        {
+            "ref": "BOE-B-2026-40835",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40835",
+            "text": "Adif AV licita por 1,02 millones el proyecto de integración urbana y ferroviaria de la estación de Vila-real"
+        },
+        {
+            "ref": "BOE-A-2026-26218",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26218",
+            "text": "Puertos del Estado asigna uso complementario a 43.860 m² de reserva en la antigua cantera de Zierbena, en el puerto de Bilbao"
+        },
+        {
+            "ref": "BOE-B-2026-40836",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40836",
+            "text": "Adif adjudica por 889.380 euros la supresión del paso a nivel de Manzanos, en la línea Madrid–Hendaya"
+        },
+        {
+            "ref": "BOE-B-2026-40878",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40878",
+            "text": "Palma: la concesión de varada y botadura de los Muelles Comerciales pide prórroga de 9,45 años, hasta 2037"
+        },
+        {
+            "ref": "BOE-B-2026-40879",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40879",
+            "text": "Gijón: Astracón Logística pide 12.221 m² en La Figar para aparcar camiones y depositar contenedores"
+        },
+        {
+            "ref": "BOE-B-2026-40833",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40833",
+            "text": "Adif licita el control de las obras de terraplenes inestables de la línea 400"
+        },
+        {
+            "ref": "BOE-B-2026-40559",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40559",
+            "text": "Motril otorga 25 años para una terminal de servicios a cruceros y 79.107 m² a Noatum para carga rodada"
+        },
+        {
+            "ref": "BOE-B-2026-40561",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40561",
+            "text": "Baleares saca a concurso la instalación náutico-deportiva de 33.352 m² del puerto de Eivissa"
+        }
+    ],
+    "lead_id": "caf-suministrara-16-trenes-de-bateria-a-db-regio-para-la-lin-k192",
+    "document": {
+        "ref": "BEG, 10-12-2026",
+        "url": "https://beg.bahnland-bayern.de/de/pressemitteilungen/DB-Regio-behaelt-Regionalexpresszugverbindung-zwischen-Muenchen-und-Hof",
+        "date": "2026-12-10",
+        "title": "DB Regio behält Regionalexpresszugverbindung zwischen München und Hof",
+        "kicker": "Contratos de servicio público · Ferrocarril regional",
+        "source": "Bayerische Eisenbahngesellschaft (BEG)",
+        "summary": "Qué es: la nota de la autoridad que contrata el ferrocarril regional de Baviera por la que adjudica a DB Regio la red Expressverkehr Ostbayern (línea RE 2 Múnich–Ratisbona–Hof).\nContrato: de diciembre de 2028 a diciembre de 2043, con unos 2,2 millones de trenes-kilómetro al año y trenes cada dos horas.\nMaterial: hasta finales de 2031, coches de dos pisos con locomotora; después, trenes Civity de batería de CAF, sin cambio de locomotora en Ratisbona.\nTracción: los trenes cargan bajo catenaria entre Múnich y Ratisbona y en Hof para recorrer sin catenaria los 180 kilómetros intermedios.\nAntecedente: la licitación anterior de la red se anuló en otoño de 2024 por falta de ofertas económicamente aceptables."
+    },
+    "boe_range": [
+        "2026-12-14",
+        "2026-12-14"
+    ],
+    "closed_at": "07:36",
+    "boe_series": {
+        "2026-11-28": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-11-30": {
+            "lic": 11,
+            "disp": 3,
+            "total": 17
+        },
+        "2026-12-01": {
+            "lic": 6,
+            "disp": 2,
+            "total": 9
+        },
+        "2026-12-02": {
+            "lic": 4,
+            "disp": 1,
+            "total": 9
+        },
+        "2026-12-03": {
+            "lic": 7,
+            "disp": 1,
+            "total": 16
+        },
+        "2026-12-04": {
+            "lic": 8,
+            "disp": 4,
+            "total": 23
+        },
+        "2026-12-05": {
+            "lic": 0,
+            "disp": 0,
+            "total": 1
+        },
+        "2026-12-07": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-12-08": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-12-09": {
+            "lic": 7,
+            "disp": 7,
+            "total": 23
+        },
+        "2026-12-10": {
+            "lic": 4,
+            "disp": 3,
+            "total": 13
+        },
+        "2026-12-11": {
+            "lic": 5,
+            "disp": 2,
+            "total": 10
+        },
+        "2026-12-12": {
+            "lic": 0,
+            "disp": 3,
+            "total": 4
+        },
+        "2026-12-14": {
+            "lic": 18,
+            "disp": 1,
+            "total": 27
+        }
+    },
+    "analysis_id": "un-estudio-mas-para-teruel-4nk1",
+    "ticker_label": "Boletines",
+    "note_metodologica": "Edición nº 38 de MOTICIAS, cerrada a las 07:36 (CET) del lunes 14 de diciembre de 2026. Cinco piezas: cuatro noticias y un análisis. Periodo barrido en el BOE: el sumario del lunes 14 (núm. 309); el domingo no hubo BOE. Fuentes primarias abiertas en esta sesión: el BOE (anuncios de Adif, de Puertos del Estado y de las autoridades portuarias, el convenio de financiación de la línea 3 del metro de Sevilla y los antecedentes de la planificación ferroviaria de Teruel), notas del Consejo de Ministros, del Ministerio de Hacienda y de la Junta de Andalucía, el anuncio del cuarto tramo de la línea 3 del metro de Sevilla en el Diario Oficial de la UE, las notas de la autoridad de transporte de Baviera y de las empresas protagonistas, las previsiones de la asociación mundial de aeropuertos, las estadísticas del gestor de los aeropuertos españoles y el informe de seguimiento del plan director de infraestructuras de la región metropolitana de Barcelona; cada enlace lleva su fecha de publicación y la de consulta. Dos noticias se apoyan en un medio especializado citado en el texto para su hecho principal, a falta de la nota original: el quinto tramo de la línea 3 del metro de Sevilla y la información pública de la prolongación de la L3 del metro de Barcelona. El análisis corresponde al ámbito Infraestructuras, financiación y Europa, según la rotación; los datos de la licitación del estudio de Teruel también proceden de un medio citado en el texto. La búsqueda de fuentes y los borradores se apoyan en herramientas de inteligencia artificial bajo supervisión editorial."
+}

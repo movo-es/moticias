@@ -1,0 +1,195 @@
+{
+    "id": "caf-suministrara-16-trenes-de-bateria-a-db-regio-para-la-lin-k192",
+    "geo": {
+        "lat": 49.0134,
+        "lon": 12.1016,
+        "place": "Ratisbona (Baviera, Alemania)"
+    },
+    "why": "Es el primer contrato de trenes de DB Regio con CAF y la primera flota de baterías del regional bávaro. Además, consolida la batería como alternativa a esperar la electrificación en líneas largas: 180 kilómetros de autonomía en servicio comercial, sin catenaria, entre Ratisbona y Hof.",
+    "date": "2026-12-14",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "El nuevo contrato de servicio arranca en diciembre de 2028, pero DB Regio seguirá con el material actual hasta finales de 2031. La electrificación entre Ratisbona y Hof es un proyecto del Estado federal y de DB InfraGO aún en fase inicial de planificación. Ni la BEG ni CAF han publicado el importe del pedido.",
+    "risk": "rutinaria",
+    "tags": [
+        "CAF",
+        "DB Regio",
+        "BEG",
+        "Deutsche Bahn",
+        "trenes de batería",
+        "material rodante",
+        "Civity"
+    ],
+    "image": {
+        "alt": "Tren eléctrico de Cercanías de Renfe entrando en un andén de la estación de Majadahonda (imagen de archivo; no corresponde a los trenes de batería de CAF para Baviera)",
+        "src": "img/cercanias-majadahonda-civia.jpg",
+        "credit": "Zarateman",
+        "source": "https://commons.wikimedia.org/wiki/File:Majadahonda_-_Estaci%C3%B3n_de_Renfe_Cercan%C3%ADas_1.jpg",
+        "license": "CC0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "tren-viajeros"
+    ],
+    "temas": [
+        "empresas",
+        "concesiones"
+    ],
+    "title": "CAF suministrará 16 trenes de batería a DB Regio para la línea Múnich–Ratisbona–Hof",
+    "actors": "Bayerische Eisenbahngesellschaft (BEG), la sociedad del Estado libre de Baviera que contrata el ferrocarril regional; DB Regio, filial regional de Deutsche Bahn y adjudicataria; CAF, fabricante de los trenes; el ministro de Transportes de Baviera, Christian Bernreiter, que preside el consejo de supervisión de la BEG; la gerente de la BEG, Bärbel Fuchs, y Bastian Knabe, presidente de la dirección regional de DB Regio en Baviera.",
+    "author": "G. Jordan",
+    "kicker": "Material rodante · Ferrocarril regional",
+    "status": "publicado",
+    "body_md": "La Bayerische Eisenbahngesellschaft (BEG), la sociedad del Estado libre de Baviera que contrata el ferrocarril regional, adjudicó el 10 de diciembre a DB Regio la red Expressverkehr Ostbayern: la línea RE 2 entre Múnich, Ratisbona y Hof, de diciembre de 2028 a diciembre de 2043. El contrato trae un cambio de flota. Desde finales de 2031, DB Regio sustituirá los coches de dos pisos remolcados por locomotora por 16 trenes Civity de batería de CAF, el primer pedido de material que la filial regional de Deutsche Bahn hace al fabricante vasco, según la [sala de prensa de CAF](https://www.cafmobility.com/en/press-room/db-regio-caf-are-putting-battery-powered-trains-into-service-between-munich-regensburg-hof-in-germany/).\n\n## Los hechos\n\nLa BEG anunció la adjudicación en una [nota del 10 de diciembre](https://beg.bahnland-bayern.de/de/pressemitteilungen/DB-Regio-behaelt-Regionalexpresszugverbindung-zwischen-Muenchen-und-Hof). DB Regio, que ya explota la línea con un contrato de transición, la mantendrá durante quince años, con unos 2,2 millones de trenes-kilómetro al año y la misma oferta de hoy: un tren cada dos horas. Hasta finales de 2031 circulará con el material actual. Después entrarán los trenes de batería, accesibles sin escalones, que eliminan el cambio de locomotora en Ratisbona.\n\nCAF detalló el pedido el 11 de diciembre: 16 unidades eléctricas de batería (BEMU, por sus siglas en inglés) de su plataforma Civity, con 180 kilómetros de autonomía en servicio comercial sin catenaria. Ni la BEG ni CAF han publicado el importe del contrato.\n\n## El servicio\n\nLa RE 2 une Múnich con Hof por Landshut, Ratisbona, Schwandorf, Weiden y Marktredwitz: 319 kilómetros en unas tres horas y 35 minutos, según la [ficha de DB Regio](https://microsites.bahn.de/regional-de/regionen/bayern/ueber-uns/wir-und-unsere-partner/expressverkehr-ostbayern). DB Regio la explota desde el 10 de diciembre de 2023 con coches de dos pisos. Entre Múnich y Ratisbona los remolca una locomotora eléctrica de la serie 146; de Ratisbona a Hof, una diésel de la serie 218, porque esos 180 kilómetros no tienen catenaria.\n\nLa BEG no esconde que el servicio actual flojea: prevé una puntualidad de alrededor del 70 % en 2026. Recuerda también que la línea perdió su último Interregio hace unos 25 años y que DB Regio la recuperó hace tres.\n\n## La tecnología\n\nEl tren de batería resuelve la parte sin electrificar sin detenerse a cambiar de tracción. Cargará bajo la catenaria entre Múnich y Ratisbona y durante la inversión de marcha en Hof, y recorrerá con la energía almacenada los 180 kilómetros intermedios. La BEG habla de una autonomía de récord; CAF sostiene que su tren marca una nueva referencia para el regional en líneas sin electrificar.\n\n**La capacidad.** La BEG calcula que, con la composición completa de tres módulos, los nuevos trenes ofrecerán hasta un 40 % más de asientos que el material de hoy. CAF destaca zonas multiuso amplias y más aseos de lo habitual. Ninguna de las dos fuentes publica la velocidad máxima ni el número de plazas.\n\n## El procedimiento\n\nLa adjudicación llega al segundo intento. Según la BEG, la licitación anterior de la red se anuló en otoño de 2024 porque no llegaron ofertas económicamente aceptables. DB Regio, por su parte, publicó el 23 de febrero de 2024 en el Diario Oficial de la Unión Europea un [concurso](https://op.europa.eu/en/web/public-procurement/procurement-details/-/procurement/7acf4d48-3dd1-4e2c-adcc-39413a4cad6f) para el desarrollo, la fabricación, la entrega, la puesta en servicio y la homologación de los automotores de esta misma red, que figura anulado el 13 de marzo de 2025. Ninguna de las partes ha explicado por qué procedimiento se ha elegido ahora a CAF.\n\nEl marco es el de cualquier servicio ferroviario regional subvencionado en la Unión: un contrato de servicio público que adjudica la autoridad competente conforme al Reglamento (CE) 1370/2007. En este caso, el operador compra los trenes y el Estado libre de Baviera, a través de la BEG, paga el servicio.\n\n## Los actores\n\nEl ministro de Transportes de Baviera, Christian Bernreiter, que preside el consejo de supervisión de la BEG, presentó la adjudicación como el inicio de una nueva era del regional bávaro con trenes de batería. La gerente de la BEG, Bärbel Fuchs, subrayó que la oferta futura «corresponde en lo esencial al nivel actual», con trenes cada dos horas (traducción de la redacción). Bastian Knabe, presidente de la dirección regional de DB Regio en Baviera, afirmó que los nuevos trenes harán el viaje «más silencioso, más limpio y más cómodo» (traducción de la redacción).\n\n## Qué cambia para…\n\n**Los fabricantes.** CAF entra como proveedor de DB Regio y en el regional bávaro, donde no tenía trenes. Su experiencia previa con baterías en Alemania es el contrato con las autoridades de transporte VRR y NWL, en Renania del Norte-Westfalia, por 76 trenes, según la propia CAF; en el país ha vendido además tranvías y trenes ligeros a Essen, Hannover, Bonn y Friburgo. MOTICIAS contó el 6 de diciembre, en «CAF firma en México su mayor contrato de señalización», otro contrato del grupo fuera de España; el de Baviera no tiene importe público, pero abre un cliente que CAF no tenía.\n\n**Las autoridades.** El caso enseña una pauta útil para cualquier administración con líneas largas sin electrificar: la autoridad no espera a la catenaria; contrata el servicio con tren de batería y deja la electrificación para después. La de Ratisbona a Hof es un proyecto del Estado federal y de DB InfraGO que, según la BEG, está en una fase temprana de planificación.\n\n**El viajero.** Desaparece el cambio de locomotora en Ratisbona y el tren gana asientos, pero la frecuencia no mejora: seguirá siendo de un tren cada dos horas.\n\n## El calendario\n\n- 10 de diciembre de 2023: DB Regio empieza a explotar la RE 2 con un contrato de transición.\n- 23 de febrero de 2024: DB Regio publica en el Diario Oficial de la UE el concurso de trenes para la red.\n- Otoño de 2024: la BEG anula la licitación anterior de la red.\n- 13 de marzo de 2025: el concurso de trenes de DB Regio figura anulado.\n- 10 de diciembre de 2026: la BEG adjudica la red Expressverkehr Ostbayern a DB Regio.\n- 11 de diciembre de 2026: CAF anuncia los 16 trenes de batería.\n- Diciembre de 2028: arranca el nuevo contrato de servicio.\n- Finales de 2031: entran en servicio los Civity de batería.\n- Diciembre de 2043: termina el contrato.\n\n## Lo que hay que vigilar\n\nTres incógnitas. El importe y el alcance del pedido —si incluye mantenimiento—, que ninguna de las partes ha publicado. El comportamiento real de las baterías en 180 kilómetros con el invierno del noreste de Baviera, que solo dirán las pruebas previas a 2031. Y la electrificación entre Ratisbona y Hof: si el Estado federal la acelera, el tren de batería pasará de solución a puente.",
+    "section": "tierra",
+    "sources": [
+        {
+            "url": "https://beg.bahnland-bayern.de/de/pressemitteilungen/DB-Regio-behaelt-Regionalexpresszugverbindung-zwischen-Muenchen-und-Hof",
+            "kind": "oficial",
+            "title": "DB Regio behält Regionalexpresszugverbindung zwischen München und Hof (en alemán)",
+            "outlet": "BEG (Bayerische Eisenbahngesellschaft)",
+            "accessed": "2026-12-14",
+            "published": "2026-12-10"
+        },
+        {
+            "url": "https://www.cafmobility.com/en/press-room/db-regio-caf-are-putting-battery-powered-trains-into-service-between-munich-regensburg-hof-in-germany/",
+            "kind": "oficial",
+            "title": "DB Regio and CAF are putting battery-powered trains into service between Munich, Regensburg and Hof, in Germany (en inglés)",
+            "outlet": "CAF",
+            "accessed": "2026-12-14",
+            "published": "2026-12-11"
+        },
+        {
+            "url": "https://microsites.bahn.de/regional-de/regionen/bayern/ueber-uns/wir-und-unsere-partner/expressverkehr-ostbayern",
+            "kind": "oficial",
+            "title": "Expressverkehr Ostbayern: ficha del servicio RE 2 (en alemán)",
+            "outlet": "DB Regio Bayern",
+            "accessed": "2026-12-14",
+            "published": ""
+        },
+        {
+            "url": "https://op.europa.eu/en/web/public-procurement/procurement-details/-/procurement/7acf4d48-3dd1-4e2c-adcc-39413a4cad6f",
+            "kind": "oficial",
+            "title": "Netz Expressverkehr Ostbayern (Triebzüge): concurso de DB Regio AG (en inglés y alemán)",
+            "outlet": "Oficina de Publicaciones de la UE",
+            "accessed": "2026-12-14",
+            "published": "2024-02-23"
+        },
+        {
+            "url": "https://www.vialibre-ffe.com/noticias.asp?not=50872&cs=empr",
+            "kind": "medios",
+            "title": "CAF suministrará dieciséis trenes propulsados por baterías al operador alemán DB Regio",
+            "outlet": "Vía Libre",
+            "accessed": "2026-12-14",
+            "published": "2026-12-14"
+        },
+        {
+            "url": "https://www.democrata.es/en/economy/caf-will-supply-16-battery-trains-to-db-regio-for-a-line-in-bavaria-in-2031/",
+            "kind": "medios",
+            "title": "CAF will supply 16 battery trains to DB Regio for a line in Bavaria in 2031 (en inglés)",
+            "outlet": "Demócrata",
+            "accessed": "2026-12-14",
+            "published": "2026-12-11"
+        }
+    ],
+    "submodo": "ferrocarril",
+    "summary": "La autoridad que contrata el ferrocarril regional de Baviera (BEG) adjudicó el 10 de diciembre a DB Regio la red Expressverkehr Ostbayern, la línea RE 2 Múnich–Ratisbona–Hof, de diciembre de 2028 a diciembre de 2043. El operador estrenará a finales de 2031 dieciséis trenes Civity de batería de CAF, el primer pedido de material de DB Regio al fabricante vasco. Cargarán bajo catenaria entre Múnich y Ratisbona y harán con baterías los 180 kilómetros sin electrificar hasta Hof, donde hoy tira una locomotora diésel. La frecuencia seguirá siendo de dos horas.",
+    "campaign": null,
+    "featured": 1,
+    "key_data": [
+        {
+            "label": "Trenes",
+            "value": "16 Civity de batería (BEMU)",
+            "source": "CAF, 11-12-2026"
+        },
+        {
+            "label": "Autonomía sin catenaria",
+            "value": "180 km (Ratisbona–Hof)",
+            "source": "CAF, 11-12-2026"
+        },
+        {
+            "label": "Contrato de servicio",
+            "value": "Diciembre de 2028 a diciembre de 2043",
+            "source": "BEG, 10-12-2026"
+        },
+        {
+            "label": "Oferta anual",
+            "value": "Unos 2,2 millones de trenes-km",
+            "source": "BEG, 10-12-2026"
+        },
+        {
+            "label": "Recorrido de la RE 2",
+            "value": "319 km, unas 3 h 35 min",
+            "source": "DB Regio"
+        },
+        {
+            "label": "Asientos frente al material actual",
+            "value": "Hasta +40 %",
+            "source": "BEG, 10-12-2026"
+        },
+        {
+            "label": "Puntualidad prevista en 2026",
+            "value": "Alrededor del 70 %",
+            "source": "BEG, 10-12-2026"
+        },
+        {
+            "label": "Importe del pedido",
+            "value": "No publicado",
+            "source": "BEG y CAF"
+        }
+    ],
+    "key_fact": "180 km de autonomía en batería entre Ratisbona y Hof",
+    "subtitle": "Baviera renueva a DB Regio la red Expressverkehr Ostbayern hasta 2043; los Civity de batería recorrerán sin catenaria los 180 kilómetros entre Ratisbona y Hof desde finales de 2031",
+    "timeline": [
+        {
+            "date": "2023-12-10",
+            "text": "DB Regio empieza a explotar la RE 2 con un contrato de transición"
+        },
+        {
+            "date": "2024-02-23",
+            "text": "DB Regio publica en el Diario Oficial de la UE el concurso de trenes para la red"
+        },
+        {
+            "date": "2025-03-13",
+            "text": "El concurso de trenes de DB Regio figura anulado"
+        },
+        {
+            "date": "2026-12-10",
+            "text": "La BEG adjudica la red Expressverkehr Ostbayern a DB Regio hasta 2043"
+        },
+        {
+            "date": "2026-12-11",
+            "text": "CAF anuncia los 16 trenes Civity de batería"
+        },
+        {
+            "date": "2028-12",
+            "text": "Arranca el nuevo contrato de servicio"
+        },
+        {
+            "date": "2031-12",
+            "text": "Finales de 2031: entrada en servicio de los trenes de batería"
+        },
+        {
+            "date": "2043-12",
+            "text": "Fin del contrato de servicio"
+        }
+    ],
+    "relevance": "ALTA",
+    "seo_title": "CAF venderá 16 trenes de batería a DB Regio en Baviera",
+    "subsector": "ferrocarril",
+    "event_date": "2026-12-10",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 3,
+    "review_note": "Rutinaria: adjudicación y datos del servicio, de la nota de la BEG (10-12) y de la ficha de DB Regio; número de trenes, autonomía y primer pedido de DB Regio a CAF, de la sala de prensa de CAF (11-12); concurso de trenes anulado, del Diario Oficial de la UE. Sin importe publicado.",
+    "territorios": [
+        "ue"
+    ],
+    "published_at": "2026-12-14T07:28:00+01:00",
+    "relevance_for": "Fabricantes y proveedores de material rodante; operadores que preparan concursos de servicio público ferroviario; autoridades autonómicas que contratan servicios regionales en líneas sin electrificar, y Renfe y Adif en la planificación de la tracción que sustituya al diésel.",
+    "published_time": "07:28",
+    "tipo_contenido": "noticia",
+    "seo_description": "DB Regio seguirá en la línea Múnich–Ratisbona–Hof hasta 2043 y estrenará en 2031 dieciséis Civity de batería de CAF, con 180 km de autonomía sin catenaria.",
+    "taxonomia_manual": true,
+    "importancia_agente": 3
+}
