@@ -11,7 +11,13 @@
  "firma_motivo": "importancia 3 (hace falta 4 o más)",
  "geo": null,
  "id": "un-1-2-que-todavia-no-tiene-fabrica-ziwr",
- "image": null,
+ "image": {
+  "alt": "Interior de la terminal del aeropuerto de Palma (imagen de archivo)",
+  "credit": "Arne Müseler",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Spain_mallorca_airport_terminal.jpg",
+  "src": "img/aeropuerto-palma-terminal.jpg"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -161,5 +167,6 @@
  ],
  "tipo_contenido": "editorial",
  "title": "Un 1,2 % que todavía no tiene fábrica",
- "why": "La subcuota sintética de 2030 es la obligación más difícil de ReFuelEU y España no tiene aún capacidad industrial anunciada para cubrirla."
+ "why": "La subcuota sintética de 2030 es la obligación más difícil de ReFuelEU y España no tiene aún capacidad industrial anunciada para cubrirla.",
+ "seo_description": "Análisis: la primera mezcla comercial con combustible sintético en España adelanta la cuota europea de 2030; la industria se da hasta 2040."
 }
