@@ -1,0 +1,41 @@
+{
+ "ciudad": "Barcelona",
+ "comprobado_at": "2026-12-14",
+ "estado": "propuesto",
+ "fin": "2027-04-18",
+ "formato": "Feria",
+ "fuentes": [
+  {
+   "fecha": "2026-12-14",
+   "nota": "web del organizador: del 8 al 18 de abril de 2027, Recinto Gran Via; profesionales y prensa 8-9 abril, público 10-18 abril",
+   "url": "https://www.automobilebarcelona.com/"
+  },
+  {
+   "fecha": "2026-12-14",
+   "nota": "calendario AFE: 08/04-18/04/2027, bienal, organiza Fira de Barcelona",
+   "url": "https://www.afe.es/es/evento/7682-automobile-barcelona-salon-internacional-del-automovil-de-barcelona-8-y-9-de-abril-solo-profesionales"
+  }
+ ],
+ "geo": {
+  "lat": 41.39,
+  "lon": 2.17
+ },
+ "id": "2027-04-08-automobile-barcelona-2027",
+ "inicio": "2027-04-08",
+ "modalidad": "presencial",
+ "nota": "Días profesionales y de prensa, 8 y 9 de abril; público general, 10 a 18 de abril (web del salón). Precios sin publicar.",
+ "organizadores": [
+  "Fira de Barcelona"
+ ],
+ "origen": "barrido",
+ "precio": null,
+ "publico": "general",
+ "resumen": "El salón del automóvil de Barcelona cambia de recinto y se celebra en Gran Via. Los días 8 y 9 de abril son para profesionales y prensa; del 10 al 18 abre al público.",
+ "sede": "Fira Gran Via (L'Hospitalet de Llobregat)",
+ "tema": "autonomo",
+ "territorio": "cataluna",
+ "titulo": "Automobile Barcelona 2027 · Salón Internacional del Automóvil",
+ "titulo_corto": "Automobile Barcelona 2027",
+ "url_inscripcion": "https://www.automobilebarcelona.com/",
+ "url_oficial": "https://www.automobilebarcelona.com/"
+}

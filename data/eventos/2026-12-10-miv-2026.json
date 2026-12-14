@@ -1,7 +1,7 @@
 {
  "ciudad": "Valencia",
  "comprobado_at": "2026-12-07",
- "estado": "publicado",
+ "estado": "pasado",
  "fin": "2026-12-10",
  "formato": "Encuentro",
  "fuentes": [
@@ -26,6 +26,13 @@
  "precio": "Gratis para asociados; no asociados, 25 € + IVA",
  "publico": "profesional",
  "resumen": "Encuentro de innovación y movilidad sostenible del clúster valenciano de automoción y movilidad, para compartir experiencias y conocer las últimas tendencias del sector.",
+ "revised_at": "2026-12-14",
+ "revisiones": [
+  {
+   "fecha": "2026-12-14",
+   "que": "pasa a pasado (terminó el 2026-12-10)"
+  }
+ ],
  "sede": "La Harinera",
  "tema": "movilidad",
  "territorio": "comunidad-valenciana",
