@@ -279,7 +279,7 @@ def foto_publica(im):
     url = src if src.startswith("http") else None
     if not url and src:
         try:
-            url = json.load(open(os.path.join(ROOT, "portal", "img", "ghost-urls.json"), encoding="utf-8")).get(os.path.basename(src))
+            url = G.urls_fotos().get(os.path.basename(src))  # del disco o, en Vercel (sin portal/), del repositorio
         except Exception:
             url = None
     if not url:
@@ -955,12 +955,17 @@ def voz_propuestas():
         if a.get("status") == "publicado":
             continue  # aprobada (ya salió o programada): fuera de la lista de aprobables (Rainer, 13-12-2026); va en voz_programadas()
         img = a.get("image") or {}
+        if not isinstance(img, dict):
+            img = {"src": img}
+        ver = FOTOS_GHOST_URL(img.get("src")) if img else None
+        rota = str(img.get("src") or "").startswith("img/") and not ver  # la candidata no se encuentra: se trata como sin imagen (pedir otra), nunca foto rota
         out.append({"id": a["id"], "title": a.get("title"), "subtitle": a.get("subtitle"), "enfoque": (a.get("voz") or {}).get("enfoque") or a.get("summary"),
                     "palabras": len((a.get("body_md") or "").split()), "status": a.get("status"), "published_at": a.get("published_at"),
                     "fuentes": len(a.get("sources") or []),
                     "semana": (a.get("voz") or {}).get("semana"), "image": {"src": img.get("src"), "credit": img.get("credit"), "license": img.get("license"),
-                    "source_url": img.get("source_url") or img.get("url"), "alt": img.get("alt")} if img else None,
-                    "ghost": FOTOS_GHOST_URL(img.get("src"))})
+                    "source_url": img.get("source_url") or img.get("url"), "alt": img.get("alt")} if img and not rota else None,
+                    "foto_rota": ({"credit": img.get("credit"), "src": img.get("src")} if rota else None),
+                    "ghost": ver})
     return sorted(out, key=lambda x: (x["status"] != "pendiente", x["id"]))
 
 
@@ -973,11 +978,19 @@ def FOTOS_GHOST_URL(src):
         return src
     if not str(src).startswith("img/"):
         return None
+    # En Vercel el despliegue no lleva portal/ (.vercelignore): la lista se lee del repositorio. Antes se leía del disco, no
+    # estaba y se caía a la copia del repositorio, que no existe para las fotos que solo están en Ghost: foto rota en la
+    # cola (15-12-2026, «Sin foto»).
     try:
-        m = json.load(open(os.path.join(ROOT, "portal", "img", "ghost-urls.json"), encoding="utf-8"))
-    except (OSError, ValueError):
-        m = {}
-    return m.get(str(src)[4:]) or "https://raw.githubusercontent.com/%s/%s/portal/%s" % (REPO, BRANCH, urllib.parse.quote(str(src)))
+        url = G.urls_fotos().get(str(src)[4:])
+    except Exception:
+        url = None
+    if url:
+        return url
+    st, _r = gh("GET", "contents/portal/%s?ref=%s" % (urllib.parse.quote(str(src)), BRANCH))
+    if st == 200:
+        return "https://raw.githubusercontent.com/%s/%s/portal/%s" % (REPO, BRANCH, urllib.parse.quote(str(src)))
+    return None  # ni en Ghost ni en el repositorio: la foto no existe y la columna no se puede aprobar con ella
 
 
 def voz_programadas():
@@ -1256,6 +1269,10 @@ def accion_redaccion(ses, d, cabeceras):
             if a.get("kind") == "opinion":  # «La voz del editor»: texto e imagen aprobados expresamente
                 if not a.get("image"):  # ninguna columna sin imagen de portada (decisión de Rainer, 30-11-2026)
                     return 400, {"error": "esta columna no tiene imagen de portada y sin ella no sale: pide una con «Pedir imagen»"}
+                _im = a.get("image")
+                _src = _im.get("src") if isinstance(_im, dict) else _im
+                if str(_src or "").startswith("img/") and not FOTOS_GHOST_URL(_src):  # la candidata no existe: nunca sale con la foto rota (15-12-2026)
+                    return 400, {"error": "la imagen candidata de esta columna no se encuentra: pide otra con «Pedir imagen»"}
                 if not (d.get("texto_ok") and d.get("imagen_ok")):
                     return 400, {"error": "aprueba expresamente el texto y la imagen"}
                 # Sale el lunes a las 08:00 salvo que el editor jefe elija «Publicar ahora» (voz-desde-el-panel, 16-11-2026).
