@@ -1,0 +1,146 @@
+{
+    "date": "2026-12-15",
+    "number": 39,
+    "ticker": [
+        {
+            "ref": "BOE-B-2026-41051",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41051",
+            "text": "AP-68 en Zaragoza: Transportes formaliza con Avasa por 1,39 M€ actuaciones tras el fin de la concesión"
+        },
+        {
+            "ref": "BOE-B-2026-41046",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41046",
+            "text": "Transportes licita por 699.720 euros el estudio de viabilidad de la conexión de Teruel con la alta velocidad Madrid–Barcelona"
+        },
+        {
+            "ref": "BOE-B-2026-41050",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41050",
+            "text": "Adif AV licita por 3,74 M€ el cable de 66 kV para alimentar la estación de Chamartín (fase 1)"
+        },
+        {
+            "ref": "BOE-B-2026-41053",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41053",
+            "text": "Adif licita por 3,43 M€ la ampliación del paso inferior de la Cañada de la Horta, en Cieza, bajo la línea Chinchilla–Cartagena"
+        },
+        {
+            "ref": "BOE-B-2026-41096",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41096",
+            "text": "Cartagena abre información pública para prorrogar la concesión de Chane Terminal en Escombreras a cambio de inversión"
+        },
+        {
+            "ref": "BOE-B-2026-41095",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41095",
+            "text": "AESA da por cumplido el trámite ambiental de la urbanización de la zona de actividades complementarias del aeropuerto de Castellón"
+        },
+        {
+            "ref": "BOE-B-2026-41052",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41052",
+            "text": "Adif AV licita por 711.297 euros estabilizadores para los comprobadores de desvíos de alta velocidad (fase 2)"
+        },
+        {
+            "ref": "BOE-B-2026-41047",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41047",
+            "text": "Adif licita por 160.000 euros el mantenimiento de los limitadores de carga de sus grúas portacontenedores"
+        },
+        {
+            "ref": "BOE-B-2026-41048",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41048",
+            "text": "Adif AV fija para el 16 de diciembre la apertura de ofertas económicas del control de obras de la base de mantenimiento de Madrid-Sur"
+        },
+        {
+            "ref": "BOE-A-2026-26270",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26270",
+            "text": "Transportes convoca oposiciones al Cuerpo de Ingenieros Técnicos de Obras Públicas"
+        }
+    ],
+    "lead_id": "los-aeropuertos-de-aena-suman-22-97-millones-de-pasajeros-uikm",
+    "document": {
+        "ref": "Aena, informe de noviembre de 2026 (provisional)",
+        "url": "https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576875907199&ssbinary=true",
+        "date": "2026-12-14",
+        "title": "Informe estadístico mensual de tráfico de la red de Aena. Noviembre de 2026 (datos provisionales)",
+        "kicker": "Estadística · Aeropuertos",
+        "source": "Aena",
+        "summary": "Qué es: el informe mensual provisional del gestor de los aeropuertos españoles, difundido el 14 de diciembre.\nQué dice: 22.974.224 pasajeros en noviembre (+1,9 %), 197.909 operaciones (−0,1 %) y 111.708 toneladas de carga (−16 %).\nDónde: Madrid-Barajas (+9,2 %) y Sevilla (+14,2 %) suben; Barcelona-El Prat (−5,7 %), Tenerife Sur (−5,3 %) y Lanzarote (−6 %) bajan.\nAcumulado: 310.712.383 pasajeros de enero a noviembre (+3,9 %).\nQué falta: el informe no separa el tráfico nacional del internacional ni lleva fecha impresa."
+    },
+    "boe_range": [
+        "2026-12-15",
+        "2026-12-15"
+    ],
+    "closed_at": "07:43",
+    "boe_series": {
+        "2026-11-30": {
+            "lic": 11,
+            "disp": 3,
+            "total": 17
+        },
+        "2026-12-01": {
+            "lic": 6,
+            "disp": 2,
+            "total": 9
+        },
+        "2026-12-02": {
+            "lic": 4,
+            "disp": 1,
+            "total": 9
+        },
+        "2026-12-03": {
+            "lic": 7,
+            "disp": 1,
+            "total": 16
+        },
+        "2026-12-04": {
+            "lic": 8,
+            "disp": 4,
+            "total": 23
+        },
+        "2026-12-05": {
+            "lic": 0,
+            "disp": 0,
+            "total": 1
+        },
+        "2026-12-07": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-12-08": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-12-09": {
+            "lic": 7,
+            "disp": 7,
+            "total": 23
+        },
+        "2026-12-10": {
+            "lic": 4,
+            "disp": 3,
+            "total": 13
+        },
+        "2026-12-11": {
+            "lic": 5,
+            "disp": 2,
+            "total": 10
+        },
+        "2026-12-12": {
+            "lic": 0,
+            "disp": 3,
+            "total": 4
+        },
+        "2026-12-14": {
+            "lic": 18,
+            "disp": 1,
+            "total": 27
+        },
+        "2026-12-15": {
+            "lic": 11,
+            "disp": 4,
+            "total": 29
+        }
+    },
+    "analysis_id": "entrar-en-el-consorcio-es-ceder-la-tarifa-p4xe",
+    "ticker_label": "Boletines",
+    "note_metodologica": "Edición nº 39 de MOTICIAS, cerrada a las 07:43 (CET) del martes 15 de diciembre de 2026. Cinco piezas: cuatro noticias y un análisis. Periodo barrido en el BOE: el sumario del martes 15 (núm. 310). Fuentes primarias abiertas en esta sesión: el BOE (la formalización del contrato de la AP-68 en Zaragoza, los anuncios del Sector Ferroviario y de Adif, los reales decretos 730/2026, 54/2026 y 659/2022 y los textos consolidados de las leyes 9/2025, 9/2017, 40/2015 y 7/1985), el informe estadístico mensual y las notas del gestor de los aeropuertos españoles, las notas del Gobierno de Castilla-La Mancha, el BOIB, el registro de convenios del Govern balear y la nota del consorcio de transportes de Mallorca, la comunicación de la Comisión Europea sobre movilidad laboral justa, su estudio sobre conductores de terceros países y las notas de la organización mundial del transporte por carretera; cada enlace lleva su fecha de publicación y la de consulta. Dos piezas toman de un medio especializado, citado en el texto, parte de sus datos: la de los aeropuertos, la serie mensual de julio a septiembre, los pasajeros atribuidos a los vuelos extra y el balance del gestor de la navegación aérea; y el análisis, la firma y el contenido del protocolo de integración del autobús urbano de Palma en el consorcio insular, a falta de la nota oficial. El análisis corresponde al ámbito Regulación y gobernanza, según la rotación. La búsqueda de fuentes y los borradores se apoyan en herramientas de inteligencia artificial bajo supervisión editorial."
+}
