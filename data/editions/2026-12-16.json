@@ -1,0 +1,146 @@
+{
+    "date": "2026-12-16",
+    "number": 40,
+    "ticker": [
+        {
+            "ref": "BOE-B-2026-41221",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41221",
+            "text": "Chamartín-Clara Campoamor: Adif-AV abre información pública de las expropiaciones del proyecto global de transformación"
+        },
+        {
+            "ref": "BOE-B-2026-41191",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41191",
+            "text": "Adif licita por 4,13 M€ cerramientos en la línea 440 de la Red Convencional Sur"
+        },
+        {
+            "ref": "BOE-B-2026-41192",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41192",
+            "text": "Cercanías Madrid C-5: Adif licita por 3,02 M€ el control de la renovación de la señalización Atocha–Humanes"
+        },
+        {
+            "ref": "BOE-B-2026-41194",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41194",
+            "text": "Adif licita por 0,6 M€ el mantenimiento de puertas automáticas en estaciones del noroeste"
+        },
+        {
+            "ref": "BOE-B-2026-41223",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41223",
+            "text": "Puerto de Las Palmas: prorrogada un año la licencia del servicio portuario al pasaje"
+        },
+        {
+            "ref": "BOE-B-2026-41226",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41226",
+            "text": "Marín convoca el concurso de la licencia de practicaje"
+        },
+        {
+            "ref": "BOE-B-2026-41222",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41222",
+            "text": "Eivissa: desierto el concurso de la instalación náutico-deportiva de pequeñas y medianas esloras"
+        },
+        {
+            "ref": "BOE-B-2026-41225",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41225",
+            "text": "Málaga otorga una concesión portuaria a la Fundación Malagaport"
+        },
+        {
+            "ref": "BOE-B-2026-40039",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40039",
+            "text": "Concesión Madrid–Valencia del nuevo mapa estatal de autobús: 73,1 M€ y ocho años (4-12)"
+        },
+        {
+            "ref": "BOE-A-2026-24703",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24703",
+            "text": "Real Decreto-ley 45/2026: gratuidad de abonos en Canarias y Baleares en 2027 (25-11)"
+        }
+    ],
+    "lead_id": "flixbus-vendera-viajes-entre-ciudades-espanolas-en-su-linea-q3fx",
+    "document": {
+        "ref": "Reglamento (CE) 1073/2009",
+        "url": "https://www.legislation.gov.uk/eur/2009/1073/body/2009-10-21",
+        "date": "2009-10-21",
+        "title": "Reglamento (CE) n.º 1073/2009, sobre normas comunes de acceso al mercado internacional de los servicios de autocares y autobuses",
+        "kicker": "Documento del día · Autobús internacional",
+        "source": "Diario Oficial de la UE (texto en legislation.gov.uk)",
+        "summary": "Artículo 2.7: el cabotaje incluye recoger y dejar viajeros dentro de un Estado en un servicio regular internacional, si no es su objeto principal.\nArtículo 8.4: la autorización se concede salvo cinco supuestos; la letra d) protege la viabilidad de los servicios con contrato público, previo análisis detallado.\nArtículos 8.7 y 8.8: si los Estados no se ponen de acuerdo, decide la Comisión en cuatro meses.\nArtículo 15.c): el cabotaje regular solo cabe dentro del servicio internacional, nunca separado de él.\nArtículo 16.2: somete ese cabotaje a las normas del Estado de acogida sobre autorizaciones, licitaciones, rutas, frecuencias e itinerarios."
+    },
+    "boe_range": [
+        "2026-12-16",
+        "2026-12-16"
+    ],
+    "closed_at": "07:34",
+    "boe_series": {
+        "2026-12-01": {
+            "lic": 6,
+            "disp": 2,
+            "total": 9
+        },
+        "2026-12-02": {
+            "lic": 4,
+            "disp": 1,
+            "total": 9
+        },
+        "2026-12-03": {
+            "lic": 7,
+            "disp": 1,
+            "total": 16
+        },
+        "2026-12-04": {
+            "lic": 8,
+            "disp": 4,
+            "total": 23
+        },
+        "2026-12-05": {
+            "lic": 0,
+            "disp": 0,
+            "total": 1
+        },
+        "2026-12-07": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-12-08": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-12-09": {
+            "lic": 7,
+            "disp": 7,
+            "total": 23
+        },
+        "2026-12-10": {
+            "lic": 4,
+            "disp": 3,
+            "total": 13
+        },
+        "2026-12-11": {
+            "lic": 5,
+            "disp": 2,
+            "total": 10
+        },
+        "2026-12-12": {
+            "lic": 0,
+            "disp": 3,
+            "total": 4
+        },
+        "2026-12-14": {
+            "lic": 18,
+            "disp": 1,
+            "total": 27
+        },
+        "2026-12-15": {
+            "lic": 11,
+            "disp": 4,
+            "total": 29
+        },
+        "2026-12-16": {
+            "lic": 5,
+            "disp": 0,
+            "total": 12
+        }
+    },
+    "analysis_id": "la-concesion-no-se-defiende-en-abstracto-k8vb",
+    "ticker_label": "Boletines",
+    "note_metodologica": "Edición nº 40 de MOTICIAS, cerrada a las 07:34 (CET) del miércoles 16 de diciembre de 2026. Cinco piezas: cuatro noticias y un análisis. Periodo barrido en el BOE: el sumario del miércoles 16 (núm. 311), sin disposiciones de transporte y con ocho anuncios seleccionados. Fuentes primarias abiertas en esta sesión: el aviso de incidencias de Adif sobre la línea Madrid–Andalucía; el BOE (Real Decreto-ley 45/2026, Real Decreto-ley 32/2026, Ley 16/1987 de Ordenación de los Transportes Terrestres, licitación de la concesión Madrid–Valencia y anuncios del día); los textos de los Reglamentos (CE) 1073/2009 y 1008/2008; la ficha del auto T-388/25 R del Tribunal General; las notas del Gobierno de Canarias sobre la gratuidad y los carriles BUS-VAO, y la página de propiedad y control de la autoridad irlandesa de aviación. Dos noticias se apoyan en medios especializados citados en el texto porque no se localizó la nota de la empresa: la línea internacional de FlixBus con venta de trayectos interiores y la salida de Ryanair de su asociación europea. La búsqueda de noticias y los borradores se apoyan en inteligencia artificial bajo supervisión editorial."
+}

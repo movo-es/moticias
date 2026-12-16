@@ -98,7 +98,7 @@
     "submodo": "aeropuertos",
     "summary": "Los aeropuertos de Aena en España atendieron en noviembre 22.974.224 pasajeros, un 1,9 % más que en 2025, con las operaciones estancadas (−0,1 %) y la carga en caída (−16 %). Es el cuarto mes seguido de desaceleración. Madrid-Barajas y los aeropuertos andaluces crecen con los vuelos que las aerolíneas han añadido por el corte de la alta velocidad tras el accidente de Urda; El Prat, Tenerife Sur, Lanzarote y Palma bajan. De enero a noviembre, la red suma 310,7 millones de pasajeros (+3,9 %), por encima de lo que Aena esperaba en febrero.",
     "campaign": null,
-    "featured": 1,
+    "featured": 0,
     "key_data": [
         {
             "label": "Pasajeros en noviembre (red de Aena en España)",

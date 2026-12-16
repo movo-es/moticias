@@ -1,0 +1,197 @@
+{
+    "id": "la-concesion-no-se-defiende-en-abstracto-k8vb",
+    "geo": {
+        "lat": 40.4168,
+        "lon": -3.7038,
+        "place": "Madrid"
+    },
+    "why": "El valor de las concesiones del nuevo mapa estatal depende de la exclusiva. Si el cabotaje en líneas internacionales se consolida, el Estado necesitará defenderlas con análisis de viabilidad caso a caso, que hoy no ha preparado porque ha discutido el principio.",
+    "date": "2026-12-16",
+    "kind": "analisis",
+    "modo": "tierra",
+    "next": "Primera salida de la línea de FlixBus el 22 de diciembre; sentencia del Tribunal General en el asunto T-388/25, sin fecha; nuevas licitaciones del mapa concesional en el BOE, donde se verá si los pliegos reparten el riesgo de ingresos del cabotaje.",
+    "risk": "critica",
+    "tags": [
+        "FlixBus",
+        "Comisión Europea",
+        "Tribunal General de la UE",
+        "Ministerio de Transportes",
+        "cabotaje",
+        "concesiones de autobús",
+        "mapa concesional",
+        "Reglamento (CE) 1073/2009"
+    ],
+    "image": {
+        "alt": "Banderas de la UE ante el edificio Berlaymont, sede de la Comisión Europea en Bruselas (imagen de archivo)",
+        "src": "img/bruselas-parlamento.jpg",
+        "credit": "DesignRecipe",
+        "source": "https://www.flickr.com/photos/124913477@N08/14086693619",
+        "license": "CC BY 2.0",
+        "orig_src": "img/bruselas-parlamento.jpg"
+    },
+    "medio": "tierra",
+    "modos": [
+        "autobus"
+    ],
+    "scope": "Autobús y carretera",
+    "temas": [
+        "analisis",
+        "concesiones",
+        "regulacion"
+    ],
+    "title": "La concesión no se defiende en abstracto",
+    "actors": "El Ministerio de Transportes y Movilidad Sostenible, que defiende el sistema concesional y litiga en Luxemburgo; la Comisión Europea, que arbitra los desacuerdos entre Estados con el artículo 8.8 del reglamento; el Tribunal General de la UE (asunto T-388/25); FlixBus, que estrena el cabotaje en una línea Ámsterdam–Sevilla; y los concesionarios de las líneas estatales de autobús.",
+    "author": "Rainer Uphoff",
+    "kicker": "Análisis · Autobús y carretera",
+    "status": "pendiente",
+    "body_md": "FlixBus empezará a vender el 22 de diciembre billetes Madrid–Sevilla desde 12,99 euros dentro de una línea de autobús entre Ámsterdam y Sevilla. Lo hará sin concesión española, con una autorización neerlandesa y, según la compañía, con el aval de la Comisión Europea.\n\n## La regla\n\n**El Reglamento** (CE) 1073/2009 no abre los mercados nacionales de autobús, pero deja una rendija. Su artículo 2.7 llama cabotaje a recoger y dejar viajeros dentro de un mismo Estado en el curso de un servicio regular internacional, siempre que no sea el objeto principal del servicio. El artículo 15.c) lo permite a un transportista no residente, con una condición: no puede prestarse con independencia del servicio internacional. Y el 16.2 lo somete a las normas del Estado de acogida sobre autorizaciones, procedimientos de licitación, rutas, regularidad, continuidad, frecuencia e itinerarios.\n\n>> El cabotaje regular cabe en el reglamento; la discusión es quién pone las condiciones y hasta dónde.\n\n## La lectura española\n\n**El Estado** ha leído el artículo 16.2 como un veto. La Ley 16/1987, de Ordenación de los Transportes Terrestres, define los servicios regulares permanentes de viajeros de uso general como servicios públicos de titularidad de la Administración (artículo 69) y los reserva, como regla general, a quien obtiene la concesión (artículo 71). Si el cabotaje queda sujeto a las normas nacionales sobre autorizaciones y licitaciones, razona el Ministerio de Transportes, un Madrid–Sevilla vendido dentro de una línea internacional necesita el mismo título que una concesión.\n\nEsa es la posición que consta en el auto del Tribunal General de 2 de octubre de 2025. En el caso anterior —una línea con origen en Alemania y paradas en España—, la autoridad española aceptó el servicio internacional y se opuso al cabotaje, que a su juicio debía pasar por la legislación nacional y sus licitaciones. Discutió el principio, no el daño.\n\n## El árbitro\n\n**La Comisión** resolvió aquel desacuerdo con la Decisión C(2025) 2465, de 16 de abril de 2025, adoptada con el artículo 8.8 del reglamento, y no aceptó la negativa española. España la recurrió (asunto T-388/25) por infracción del artículo 91 del Tratado de Funcionamiento de la UE y del 16.2 del reglamento, y pidió suspenderla. El presidente del Tribunal General rechazó la suspensión por falta de urgencia. La decisión se aplica mientras el pleito sigue.\n\nLa línea de FlixBus es la segunda grieta y la más visible: siete paradas en España, trayectos en los ejes Madrid–Sevilla y Madrid–Burgos–Bilbao y precios de lanzamiento por debajo de 20 euros. No es una política aprobada por el legislador europeo. La Comisión propuso en 2017 abrir a operadores de otros Estados los servicios regulares nacionales de autocar de más de 100 kilómetros (COM(2017) 647), y esa reforma no ha llegado a aprobarse. Lo que no salió por la vía legislativa entra ahora línea a línea, por la vía de las autorizaciones.\n\n## El dinero\n\n**Las concesiones** se calculan sobre la exclusiva. El concesionario asume frecuencias mínimas, paradas que no son rentables y tarifas máximas a cambio de explotar solo la relación durante años. El Ministerio licita ahora el nuevo mapa concesional estatal: el 4 de diciembre publicó en el BOE la concesión Madrid–Valencia, con un valor estimado de 73.121.773 euros y ocho años de duración. Cada oferta de ese mapa se hace sobre una previsión de ingresos que el cabotaje internacional puede disputar justo en los tramos de más demanda, que son los que sostienen las paradas débiles del mismo contrato.\n\n**La asimetría** está en las obligaciones. El concesionario debe mantener la frecuencia y las paradas aunque la demanda baje; el operador internacional que hace cabotaje puede ajustar horarios y precios cuando quiera, porque su compromiso es con la línea internacional y no con el tráfico interior. Las normas del Estado de acogida que cita el artículo 16.2 —regularidad, continuidad, frecuencia, itinerarios— sirven para estrechar esa diferencia, pero el Estado tiene que dictarlas y aplicarlas a cada autorización.\n\nEl reglamento no deja al Estado sin defensas, pero las que ofrece exigen datos. El artículo 8.4.d) permite denegar una autorización si un análisis detallado demuestra que el servicio afectaría gravemente a la viabilidad de un servicio comparable con contrato de servicio público. La letra e) permite negarla si el objeto principal no es el tráfico entre Estados. Y para los servicios ya autorizados, el mismo artículo admite suspender o retirar la autorización, con el acuerdo de la Comisión y seis meses de preaviso, si el perjuicio grave nace de razones excepcionales que no pudieron preverse. Son herramientas de caso concreto: piden cifras de viajeros, ingresos y ocupación de cada concesión afectada.\n\n## Lo que toca\n\n**La estrategia** de litigar el principio tiene un riesgo evidente: si el Tribunal General da la razón a la Comisión, el Estado llegará al siguiente expediente sin el análisis de viabilidad que el reglamento le pide. Lo prudente es preparar ya ese análisis para las relaciones de más tráfico del mapa, medir la ocupación interior de las líneas internacionales autorizadas —la prueba del objeto principal se juega ahí— y decidir en los pliegos de las próximas concesiones cómo se reparte el riesgo de ingresos que introduce el cabotaje.\n\nHay que vigilar tres fechas: el 22 de diciembre, primera salida de la línea; la sentencia del asunto T-388/25, sin fecha conocida; y las próximas licitaciones del mapa concesional en el BOE, donde se verá si el Ministerio pone precio a la competencia que hoy combate en Luxemburgo.\n",
+    "section": "analisis",
+    "sources": [
+        {
+            "url": "https://www.legislation.gov.uk/eur/2009/1073/body/2009-10-21",
+            "kind": "oficial",
+            "title": "Reglamento (CE) n.º 1073/2009, sobre normas comunes de acceso al mercado internacional de los servicios de autocares y autobuses (en inglés)",
+            "outlet": "Diario Oficial de la UE (texto en legislation.gov.uk)",
+            "accessed": "2026-12-16",
+            "published": "2009-10-21"
+        },
+        {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025TO0388_INF",
+            "kind": "oficial",
+            "title": "Auto del presidente del Tribunal General, asunto T-388/25 R, España contra Comisión (en francés)",
+            "outlet": "EUR-Lex · Tribunal General de la UE",
+            "accessed": "2026-12-16",
+            "published": "2025-10-02"
+        },
+        {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-17803",
+            "kind": "oficial",
+            "title": "Ley 16/1987, de 30 de julio, de Ordenación de los Transportes Terrestres, texto consolidado (artículos 69 a 71)",
+            "outlet": "BOE",
+            "accessed": "2026-12-16",
+            "published": "1987-07-31"
+        },
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40039",
+            "kind": "oficial",
+            "title": "Anuncio de licitación de la concesión de servicio público de transporte regular de viajeros por carretera entre Madrid y Valencia (AC-CON-03/2026)",
+            "outlet": "BOE",
+            "accessed": "2026-12-16",
+            "published": "2026-12-04"
+        },
+        {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52017PC0647",
+            "kind": "oficial",
+            "title": "Propuesta de Reglamento que modifica el Reglamento (CE) 1073/2009, COM(2017) 647 (en inglés)",
+            "outlet": "EUR-Lex",
+            "accessed": "2026-12-16",
+            "published": "2017-11-08"
+        },
+        {
+            "url": "https://carrilbus.com/flixbus-estrenara-una-linea-internacional-que-unira-sevilla-con-amsterdam-y-permitira-viajes-nacionales-entre-siete-ciudades-espanolas",
+            "kind": "medios",
+            "title": "FlixBus estrenará una línea internacional que unirá Sevilla con Ámsterdam y permitirá viajes nacionales entre siete ciudades españolas",
+            "outlet": "Carrilbus",
+            "accessed": "2026-12-16",
+            "published": "2026-12-15"
+        },
+        {
+            "url": "https://www.elindependiente.com/economia/2026/12/15/flixbus-amsterdam-sevilla-concesiones-autobus/",
+            "kind": "medios",
+            "title": "FlixBus desafía el modelo concesional del autobús con una línea que conectará Ámsterdam y Sevilla",
+            "outlet": "El Independiente",
+            "accessed": "2026-12-16",
+            "published": "2026-12-15"
+        }
+    ],
+    "submodo": "autobus",
+    "summary": "FlixBus venderá desde el 22 de diciembre trayectos entre ciudades españolas dentro de una línea internacional, con autorización neerlandesa y aval de Bruselas. España combate el cabotaje regular por principio, con el artículo 16.2 del Reglamento 1073/2009. El propio reglamento le ofrece otra defensa: demostrar con datos el daño a cada concesión.",
+    "campaign": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Decisión de la Comisión que no aceptó la negativa española al cabotaje",
+            "value": "C(2025) 2465, de 16-04-2025",
+            "source": "Auto T-388/25 R, EUR-Lex"
+        },
+        {
+            "label": "Rechazo de la suspensión cautelar pedida por España",
+            "value": "2-10-2025",
+            "source": "Auto T-388/25 R, EUR-Lex"
+        },
+        {
+            "label": "Plazo para llevar un desacuerdo a la Comisión / para que decida",
+            "value": "2 meses / 4 meses",
+            "source": "Reglamento (CE) 1073/2009, art. 8.7 y 8.8"
+        },
+        {
+            "label": "Preaviso para suspender una autorización internacional por daño grave a un servicio público",
+            "value": "6 meses",
+            "source": "Reglamento (CE) 1073/2009, art. 8.4"
+        },
+        {
+            "label": "Valor estimado de la concesión Madrid–Valencia del nuevo mapa",
+            "value": "73.121.773 euros (8 años)",
+            "source": "BOE-B-2026-40039, 4-12-2026"
+        },
+        {
+            "label": "Billete Madrid–Sevilla en la línea internacional de FlixBus",
+            "value": "desde 12,99 euros",
+            "source": "FlixBus, en Carrilbus, 15-12-2026"
+        }
+    ],
+    "key_fact": "16-04-2025: la Comisión no acepta la negativa española al cabotaje regular (Decisión C(2025) 2465)",
+    "subtitle": "España combate por principio el cabotaje en las líneas internacionales de autobús; el Reglamento 1073/2009 le ofrece otra defensa, más eficaz y más exigente: demostrar con datos el daño a cada concesión",
+    "timeline": [
+        {
+            "date": "1987-07-31",
+            "text": "El BOE publica la Ley 16/1987, que reserva los servicios regulares de uso general a la concesión"
+        },
+        {
+            "date": "2009-10-21",
+            "text": "Reglamento (CE) 1073/2009: cabotaje regular solo dentro de un servicio internacional"
+        },
+        {
+            "date": "2017-11-08",
+            "text": "La Comisión propone abrir los servicios regulares nacionales de más de 100 kilómetros (COM(2017) 647)"
+        },
+        {
+            "date": "2025-04-16",
+            "text": "Decisión C(2025) 2465: la Comisión no acepta la negativa española al cabotaje en una línea con Alemania"
+        },
+        {
+            "date": "2025-10-02",
+            "text": "El presidente del Tribunal General rechaza la suspensión cautelar pedida por España"
+        },
+        {
+            "date": "2026-12-04",
+            "text": "El BOE publica la licitación de la concesión Madrid–Valencia"
+        },
+        {
+            "date": "2026-12-22",
+            "text": "Primera salida de la línea Ámsterdam–Sevilla con venta de trayectos interiores"
+        }
+    ],
+    "relevance": "ALTA",
+    "seo_title": "Cabotaje en autobús: la concesión se defiende con datos",
+    "subsector": "autobús",
+    "event_date": "2026-12-15",
+    "fiabilidad": "primaria",
+    "author_note": "Rainer Uphoff es cofundador de Movenbus, operador de transporte de viajeros. MOTICIAS no cubre operaciones propias de Movenbus y declara esta relación en toda pieza que toque su mercado.",
+    "author_role": "Editor jefe de MOTICIAS",
+    "importancia": 4,
+    "review_note": "Crítica: análisis que firma el editor jefe por src/firma.py (motivo: posición propia sobre la liberalización y el mapa concesional; cupo al 2,2 % antes de esta pieza); espera su aprobación. Documentos primarios (Reglamento (CE) 1073/2009, Ley 16/1987 en el BOE, auto T-388/25 R en EUR-Lex, propuesta COM(2017) 647 y licitación BOE-B-2026-40039); el hecho, de la compañía recogido por Carrilbus y El Independiente el 15-12-2026. Toca el mercado del autobús: lleva nota de intereses.",
+    "territorios": [
+        "estado",
+        "ue"
+    ],
+    "firma_motivo": "posición propia de MOTICIAS sobre un debate de Estado (financiación del transporte, liberalización, mapa concesional)",
+    "published_at": "2026-12-16T07:24:00+01:00",
+    "relevance_for": "Concesionarios de autobús estatales y autonómicos, la Dirección General de Transporte por Carretera y Ferrocarril, autoridades que licitan contratos de servicio público, plataformas y operadores de líneas internacionales, asociaciones empresariales del sector y abogados de transporte y competencia.",
+    "published_time": "07:24",
+    "tipo_contenido": "editorial",
+    "seo_description": "España combate por principio el cabotaje de FlixBus y otras líneas internacionales; el Reglamento 1073/2009 le exige probar el daño a cada concesión.",
+    "taxonomia_manual": true,
+    "motivo_importante": "posición propia de MOTICIAS sobre un debate de Estado (financiación del transporte, liberalización, mapa concesional)",
+    "importancia_agente": 5
+}
