@@ -319,7 +319,7 @@ Mantenimiento: la rutina diaria anota aquí (sección «Cambios detectados») to
   Análisis y campañas sobre descarbonización del transporte: CO2 de vehículos, aviación, marítimo, presupuesto UE.
   Nota: Verificado por WebFetch (lista de artículos sin fechas). El sitio devuelve 403 a clientes no navegador; /feed/ no verificable. Posible sección España: /es/
 
-## Prensa especializada (16)
+## Prensa especializada (20)
 
 - **Aviación Digital** — aire/ES · diaria
   https://aviaciondigital.com/
@@ -395,6 +395,73 @@ Mantenimiento: la rutina diaria anota aquí (sección «Cambios detectados») to
   Noticias de transporte turístico: aerolíneas, Aena, Renfe, cruceros, autocares; muy rápida en actualidad política.
   RSS/API: https://www.hosteltur.com/rss/transportes
   Nota: RSS de sección verificado (application/xml). 03/11/2026 22:18: dimisión de Óscar Puente por el accidente de Urda.
+- **Diario de Transporte** — tierra/ES · diaria
+  https://www.diariodetransporte.com/
+  Transporte por carretera de mercancías, logística, puertos y empresas del sector.
+  RSS/API: https://www.diariodetransporte.com/feed/
+  Nota: RSS verificado (16/12/2026). Alta en los sensores a petición de Rainer (cambio `fuentes-de-inspiracion`).
+- **Transporte 3** — tierra/ES · diaria
+  https://transporte3.com/
+  Vehículo industrial, transporte de mercancías por carretera, flotas y proveedores.
+  RSS/API: https://transporte3.com/feed/
+  Nota: RSS verificado (16/12/2026). Alta en los sensores a petición de Rainer (cambio `fuentes-de-inspiracion`).
+- **Viajeros (revista de Transporte 3)** — tierra/ES · diaria
+  https://revistaviajeros.com/
+  Autobús y autocar: operadores, carroceros, flotas, concursos y premios del sector de viajeros.
+  RSS/API: https://revistaviajeros.com/feed/
+  Nota: RSS verificado (16/12/2026). Alta en los sensores a petición de Rainer (cambio `fuentes-de-inspiracion`).
+- **elEconomista – Transporte (sección y revista digital)** — transversal/ES · diaria (sección) y mensual (revista)
+  https://www.eleconomista.es/
+  Información económica de transporte, logística, infraestructuras y movilidad; revista digital temática de transporte.
+  Nota: 16/12/2026: la web responde 403 a las lecturas automáticas (también su RSS), así que no entra en los sensores; la edición la encuentra por WebSearch y abre con WebFetch solo lo que pasa el filtro. Alta a petición de Rainer (cambio `fuentes-de-inspiracion`).
+
+## Tendencias de Europa, EE. UU. y Asia (lectura semanal; cambio `fuentes-de-inspiracion`, 16-12-2026)
+
+Medios de referencia de fuera de España para detectar tendencias y aprender, nunca para copiar (petición de Rainer, 16-12-2026). El servidor recoge sus titulares cada hora con los demás sensores (ids `int-` en `verticals → sensores.medios`), pero no entran en el repaso diario de la edición: los lee una vez por semana `/tendencias-semana`, que propone temas propios a la cola del editor. Todo tema que salga de aquí se escribe desde la fuente primaria; el medio extranjero no se cita salvo que sea la única fuente (las reglas de siempre). RSS verificados el 16/12/2026.
+
+- **Railway Gazette International** — Europa · ferrocarril
+  RSS/API: https://www.railwaygazette.com/news/feed/
+- **Passenger Transport** — Europa · transporte público
+  RSS/API: https://www.passengertransport.co.uk/feed/
+- **Sustainable Bus** — Europa · autobús
+  RSS/API: https://www.sustainable-bus.com/feed/
+- **electrive** — Europa · movilidad eléctrica
+  RSS/API: https://www.electrive.com/feed/
+- **Ville, Rail & Transports** — Europa · transporte público y ferrocarril
+  RSS/API: https://www.ville-rail-transports.com/feed/
+- **The Loadstar** — Europa · logística
+  RSS/API: https://theloadstar.com/feed/
+- **Air Cargo News** — Europa · carga aérea
+  RSS/API: https://www.aircargonews.net/feed/
+- **Seatrade Maritime** — Europa · marítimo
+  RSS/API: https://www.seatrade-maritime.com/rss.xml
+- **FlightGlobal** — Europa · aviación
+  RSS/API: https://www.flightglobal.com/feed/
+- **Aviation Week** — EE. UU. · aviación
+  RSS/API: https://aviationweek.com/rss.xml
+- **FreightWaves** — EE. UU. · logística y carretera
+  RSS/API: https://www.freightwaves.com/news/feed
+- **Transport Topics** — EE. UU. · carretera y gestión de flotas
+  RSS/API: https://www.ttnews.com/rss.xml
+- **TechCrunch Transportation** — EE. UU. · tecnología y movilidad
+  RSS/API: https://techcrunch.com/category/transportation/feed/
+- **Skift** — EE. UU. · viajes y turismo
+  RSS/API: https://skift.com/feed/
+- **Railway Gazette (Asia)** — Asia · ferrocarril
+  RSS/API: https://www.railwaygazette.com/asia/feed
+- **South China Morning Post** — Asia · general (filtrado)
+  RSS/API: https://www.scmp.com/rss/91/feed/
+  Nota: medio generalista; solo pasan los titulares de transporte, movilidad y logística (`filtro`).
+- **The Straits Times (Asia)** — Asia · general (filtrado)
+  RSS/API: https://www.straitstimes.com/news/asia/rss.xml
+  Nota: medio generalista; solo pasan los titulares de transporte, movilidad y logística (`filtro`).
+- **The Japan Times** — Asia · general (filtrado)
+  RSS/API: https://www.japantimes.co.jp/feed/
+  Nota: medio generalista; solo pasan los titulares de transporte, movilidad y logística (`filtro`).
+- **The Driven** — Asia-Pacífico · movilidad eléctrica
+  RSS/API: https://thedriven.io/feed/
+
+Probados y descartados el 16/12/2026: Lloyd's List, International Railway Journal, Politico Europe y DVZ (403 a lecturas automáticas); Intelligent Transport y Global Railway Review (sin RSS legible); Splash247 (rechaza la cabecera del servidor); Nikkei Asia (RSS sin titulares legibles); Mass Transit (sin RSS). Se pueden mirar a mano por WebSearch.
 
 ## Cambios detectados respecto a la lista inicial del proyecto
 

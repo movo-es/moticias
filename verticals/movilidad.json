@@ -3416,7 +3416,7 @@
   "dominios_compartidos_nota": "Dominios compartidos por muchos organismos: el CRM casa la cuenta por dominio y nombre (lista en src/agenda_gestor.py)."
  },
  "sensores": {
-  "nota": "Medios cuyos titulares recoge el servidor cada hora, de 06:00 a 23:00 (hora de Madrid), sin IA (decisión de Rainer, 21-11-2026). `grandes`: reglas para avisar de una posible gran noticia; cada regla es una lista de expresiones que deben aparecer todas en el titular, sin acentos.",
+  "nota": "Medios cuyos titulares recoge el servidor cada hora, de 06:00 a 23:00 (hora de Madrid), sin IA (decisión de Rainer, 21-11-2026). `grandes`: reglas para avisar de una posible gran noticia; cada regla es una lista de expresiones que deben aparecer todas en el titular, sin acentos. `uso: tendencias` (cambio fuentes-de-inspiracion, 16-12-2026): medios de Europa, EE. UU. y Asia que no entran en el repaso diario; los lee una vez por semana `/tendencias-semana` para detectar tendencias y proponer temas propios a la cola del editor. Sus ids empiezan por `int-`. `filtro`: en un medio generalista, solo pasan los titulares que casan con la expresión (sin acentos).",
   "horas": [
    6,
    23
@@ -3491,6 +3491,176 @@
     "id": "transporte-profesional",
     "nombre": "Transporte Profesional",
     "portada": "https://transporteprofesional.es/"
+   },
+   {
+    "id": "diario-de-transporte",
+    "nombre": "Diario de Transporte",
+    "rss": "https://www.diariodetransporte.com/feed/"
+   },
+   {
+    "id": "transporte3",
+    "nombre": "Transporte 3",
+    "rss": "https://transporte3.com/feed/"
+   },
+   {
+    "id": "revista-viajeros",
+    "nombre": "Viajeros",
+    "rss": "https://revistaviajeros.com/feed/"
+   },
+   {
+    "id": "int-railway-gazette",
+    "nombre": "Railway Gazette International",
+    "rss": "https://www.railwaygazette.com/news/feed/",
+    "uso": "tendencias",
+    "region": "Europa",
+    "tema": "ferrocarril"
+   },
+   {
+    "id": "int-passenger-transport",
+    "nombre": "Passenger Transport",
+    "rss": "https://www.passengertransport.co.uk/feed/",
+    "uso": "tendencias",
+    "region": "Europa",
+    "tema": "transporte público"
+   },
+   {
+    "id": "int-sustainable-bus",
+    "nombre": "Sustainable Bus",
+    "rss": "https://www.sustainable-bus.com/feed/",
+    "uso": "tendencias",
+    "region": "Europa",
+    "tema": "autobús"
+   },
+   {
+    "id": "int-electrive",
+    "nombre": "electrive",
+    "rss": "https://www.electrive.com/feed/",
+    "uso": "tendencias",
+    "region": "Europa",
+    "tema": "movilidad eléctrica"
+   },
+   {
+    "id": "int-ville-rail-transports",
+    "nombre": "Ville, Rail & Transports",
+    "rss": "https://www.ville-rail-transports.com/feed/",
+    "uso": "tendencias",
+    "region": "Europa",
+    "tema": "transporte público y ferrocarril"
+   },
+   {
+    "id": "int-the-loadstar",
+    "nombre": "The Loadstar",
+    "rss": "https://theloadstar.com/feed/",
+    "uso": "tendencias",
+    "region": "Europa",
+    "tema": "logística"
+   },
+   {
+    "id": "int-air-cargo-news",
+    "nombre": "Air Cargo News",
+    "rss": "https://www.aircargonews.net/feed/",
+    "uso": "tendencias",
+    "region": "Europa",
+    "tema": "carga aérea"
+   },
+   {
+    "id": "int-seatrade-maritime",
+    "nombre": "Seatrade Maritime",
+    "rss": "https://www.seatrade-maritime.com/rss.xml",
+    "uso": "tendencias",
+    "region": "Europa",
+    "tema": "marítimo"
+   },
+   {
+    "id": "int-flightglobal",
+    "nombre": "FlightGlobal",
+    "rss": "https://www.flightglobal.com/feed/",
+    "uso": "tendencias",
+    "region": "Europa",
+    "tema": "aviación"
+   },
+   {
+    "id": "int-aviation-week",
+    "nombre": "Aviation Week",
+    "rss": "https://aviationweek.com/rss.xml",
+    "uso": "tendencias",
+    "region": "EE. UU.",
+    "tema": "aviación"
+   },
+   {
+    "id": "int-freightwaves",
+    "nombre": "FreightWaves",
+    "rss": "https://www.freightwaves.com/news/feed",
+    "uso": "tendencias",
+    "region": "EE. UU.",
+    "tema": "logística y carretera"
+   },
+   {
+    "id": "int-transport-topics",
+    "nombre": "Transport Topics",
+    "rss": "https://www.ttnews.com/rss.xml",
+    "uso": "tendencias",
+    "region": "EE. UU.",
+    "tema": "carretera y gestión de flotas"
+   },
+   {
+    "id": "int-techcrunch-transporte",
+    "nombre": "TechCrunch Transportation",
+    "rss": "https://techcrunch.com/category/transportation/feed/",
+    "uso": "tendencias",
+    "region": "EE. UU.",
+    "tema": "tecnología y movilidad"
+   },
+   {
+    "id": "int-skift",
+    "nombre": "Skift",
+    "rss": "https://skift.com/feed/",
+    "uso": "tendencias",
+    "region": "EE. UU.",
+    "tema": "viajes y turismo"
+   },
+   {
+    "id": "int-railway-gazette-asia",
+    "nombre": "Railway Gazette (Asia)",
+    "rss": "https://www.railwaygazette.com/asia/feed",
+    "uso": "tendencias",
+    "region": "Asia",
+    "tema": "ferrocarril"
+   },
+   {
+    "id": "int-scmp",
+    "nombre": "South China Morning Post",
+    "rss": "https://www.scmp.com/rss/91/feed/",
+    "uso": "tendencias",
+    "region": "Asia",
+    "tema": "general (filtrado)",
+    "filtro": "\\b(rail(way)?s?|trains?|metro|subway|high-speed|airlines?|airports?|aviation|flights?|ports?|shipping|logistics?|freight|cargo|electric vehicles?|evs?|byd|transport(ation)?|bus(es)?|mobility|autonomous|robotaxis?|drones?)\\b"
+   },
+   {
+    "id": "int-straits-times",
+    "nombre": "The Straits Times (Asia)",
+    "rss": "https://www.straitstimes.com/news/asia/rss.xml",
+    "uso": "tendencias",
+    "region": "Asia",
+    "tema": "general (filtrado)",
+    "filtro": "\\b(rail(way)?s?|trains?|metro|subway|high-speed|airlines?|airports?|aviation|flights?|ports?|shipping|logistics?|freight|cargo|electric vehicles?|evs?|byd|transport(ation)?|bus(es)?|mobility|autonomous|robotaxis?|drones?)\\b"
+   },
+   {
+    "id": "int-japan-times",
+    "nombre": "The Japan Times",
+    "rss": "https://www.japantimes.co.jp/feed/",
+    "uso": "tendencias",
+    "region": "Asia",
+    "tema": "general (filtrado)",
+    "filtro": "\\b(rail(way)?s?|trains?|metro|subway|high-speed|airlines?|airports?|aviation|flights?|ports?|shipping|logistics?|freight|cargo|electric vehicles?|evs?|byd|transport(ation)?|bus(es)?|mobility|autonomous|robotaxis?|drones?)\\b"
+   },
+   {
+    "id": "int-the-driven",
+    "nombre": "The Driven",
+    "rss": "https://thedriven.io/feed/",
+    "uso": "tendencias",
+    "region": "Asia-Pacífico",
+    "tema": "movilidad eléctrica"
    }
   ],
   "grandes": [
