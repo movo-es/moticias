@@ -18,3 +18,9 @@ El panel ordena las propuestas por impacto. Título y descripción para buscador
 
 ### Requisito: Search Console
 Las cifras de Google entran solo con una cuenta de servicio de permiso restringido cuyas claves viven en Vercel; nunca en el repositorio.
+
+### Requisito: aviso a Bing de lo publicado (cambio `aviso-a-buscadores`, 16-12-2026)
+Cada pasada del cron `ghost_al_dia` manda a Bing las piezas publicadas o cambiadas en las últimas 48 horas según el mapa del sitio de Ghost, una sola vez por dirección y fecha de cambio, como mucho 20 por pasada y 90 al día. La clave (`BING_WEBMASTER_KEY`) vive solo en Vercel; sin ella no se manda nada y un fallo nunca para la publicación.
+
+### Requisito: propiedades verificadas
+moticias.com está verificada en Google Search Console (prefijo `https://www.moticias.com/`, etiqueta en la cabecera de Ghost, que no se borra) y dada de alta en Bing Webmaster, con el mapa del sitio enviado en los dos (16-12-2026).

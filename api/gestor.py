@@ -14,6 +14,7 @@ Variables de entorno (en Vercel, nunca en el repositorio):
   GHOST_URL, GHOST_ADMIN_KEY  para publicar al momento
   SUPABASE_URL, SUPABASE_ANON_KEY, MOTICIAS_BD_CLAVE  base privada del equipo y del CRM (src/bd.py)
   BREVO_API_KEY, PRENSA_REMITENTE, PRENSA_RESPONDER_A  envíos de prensa (src/prensa.py)
+  BING_WEBMASTER_KEY        clave de la API de Bing Webmaster: avisa a Bing de lo recién publicado (src/buscadores.py)
   CRON_SECRET               lo manda Vercel en sus crons (comprobar, prensa_cron y ghost_al_dia: moticias.com al día)
   AI_GATEWAY_API_KEY        opcional: sin ella la IA usa el token OIDC de Vercel; MODELO_IA (por defecto anthropic/claude-opus-5.5)
   RUTINA_BARRIDO_TOKEN      token del disparador de API de la tarea «MOTICIAS · batida de fin de semana (mañana)»
@@ -46,6 +47,7 @@ import prensa as PR  # noqa: E402  (prensa: medios, periodistas, envíos y cober
 import tipos as T  # noqa: E402
 import agenda_gestor as AG  # noqa: E402  (agenda de eventos: openspec agenda-de-eventos)
 import compartir as CP  # noqa: E402  (botón «Compartir en LinkedIn» de cada pieza; openspec compartir-en-linkedin)
+import buscadores as BU  # noqa: E402  (aviso a Bing de lo recién publicado; openspec aviso-a-buscadores)
 import restaurar as RS  # noqa: E402  (restauración desde el gestor; openspec restaurar-copia)  (tipos de contenido: marca y rel en un solo sitio; openspec tipos-de-contenido)
 
 REPO = os.environ.get("GITHUB_REPO", "movo-es/moticias")
@@ -2116,6 +2118,40 @@ def ghost_al_dia(solo=None):
             "portada_rehecha": solo_portada}
 
 
+def buscadores_al_dia():
+    """Cron ghost_al_dia (cambio aviso-a-buscadores, 16-12-2026): manda a Bing las piezas publicadas o cambiadas desde la
+    última pasada, leídas del mapa del sitio de Ghost. Lo ya avisado queda en gestor_registro («bing_aviso») con su huella
+    (dirección y fecha de cambio), así que nada se manda dos veces. Sin clave en Vercel no hace nada."""
+    conf = BU.ajustes(vertical())
+    clave = os.environ.get("BING_WEBMASTER_KEY")
+    if not conf["activo"]:
+        return {"ok": True, "apagado": True}
+    if not clave:
+        return {"ok": True, "sin_clave": True}
+    if not BD.configurada():
+        return {"ok": False, "error": "sin base privada: no sabría qué está avisado"}
+    ahora = datetime.datetime.now(datetime.timezone.utc)
+    desde = (ahora - datetime.timedelta(hours=conf["horas"] + 24)).isoformat(timespec="seconds")
+    previas = BD.leer("gestor_registro", select="detalle,at", accion="eq.bing_aviso", at="gte.%s" % desde, limit="1000")
+    avisadas, hoy = set(), 0
+    for f in previas:
+        d = f.get("detalle") or {}
+        if d.get("ok"):
+            avisadas.update(d.get("huellas") or [])
+            if (f.get("at") or "")[:10] == ahora.date().isoformat():
+                hoy += len(d.get("huellas") or [])
+    cabe = min(conf["por_pasada"], conf["por_dia"] - hoy)
+    if cabe <= 0:
+        return {"ok": True, "tope_del_dia": hoy}
+    filas = BU.leer_mapa(BU.bajar(conf["mapa"]))
+    elegidas = BU.elegir(filas, avisadas, ahora, conf["horas"], cabe, conf["sitio"])
+    if not elegidas:
+        return {"ok": True, "nuevas": 0}
+    ok, det = BU.enviar_bing(clave, conf["sitio"], [u for u, _ in elegidas])
+    BD.registrar("cron", "bing_aviso", None, {"ok": ok, "detalle": det, "huellas": [BU.huella(u, c) for u, c in elegidas]})
+    return {"ok": ok, "nuevas": len(elegidas), "detalle": det}
+
+
 def sensores_al_dia(forzar=False):
     """Cron `sensores` (decisión de Rainer, 21-11-2026): cada hora, de 06:00 a 23:00 (Madrid), baja sin IA los titulares de
     los medios monitorizados (`src/sensores_titulares.py`, `verticals → sensores`) y guarda los nuevos en la base privada
@@ -2877,6 +2913,10 @@ class handler(BaseHTTPRequestHandler):
                 r["socios"] = socios_al_dia()
             except Exception as e:  # noqa: BLE001
                 r["socios"] = {"ok": False, "error": str(e)[:300]}
+            try:  # aviso a Bing de lo recién publicado (cambio aviso-a-buscadores); nunca tumba la publicación
+                r["buscadores"] = buscadores_al_dia()
+            except Exception as e:  # noqa: BLE001
+                r["buscadores"] = {"ok": False, "error": str(e)[:300]}
             try:
                 r["indice"] = indice_al_dia()
                 if not r["indice"].get("cambiado") and not r.get("publicadas"):  # índice servido ya al día: comprobar secciones

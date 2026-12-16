@@ -2884,7 +2884,7 @@
   "frecuencia": "semanal: domingo 06:10 UTC (cron de Vercel seo_bateria); y a mano con «Pasar la batería ahora»",
   "search_console": {
    "conectado": false,
-   "propiedad": "sc-domain:moticias.com",
+   "propiedad": "https://www.moticias.com/",
    "variables": [
     "GSC_CLIENT_EMAIL",
     "GSC_PRIVATE_KEY"
@@ -2893,9 +2893,22 @@
     "Abre https://console.cloud.google.com/projectcreate y crea un proyecto llamado «moticias-seo».",
     "Activa la API de Search Console en https://console.cloud.google.com/apis/library/searchconsole.googleapis.com (botón «Habilitar»).",
     "Crea una cuenta de servicio en https://console.cloud.google.com/iam-admin/serviceaccounts/create (nombre «moticias-panel»; sin roles) y, dentro de ella, Claves → Agregar clave → JSON: se descarga un fichero.",
-    "En Search Console, https://search.google.com/search-console/users?resource_id=sc-domain%3Amoticias.com → Agregar usuario → el correo de la cuenta de servicio (termina en iam.gserviceaccount.com) con permiso «Restringido».",
+    "En Search Console, https://search.google.com/search-console/users?resource_id=https%3A%2F%2Fwww.moticias.com%2F → Agregar usuario → el correo de la cuenta de servicio (termina en iam.gserviceaccount.com) con permiso «Restringido».",
     "En Vercel, https://vercel.com/movo2/moticias-app/settings/environment-variables → crea GSC_CLIENT_EMAIL (el client_email del fichero) y GSC_PRIVATE_KEY (el private_key, tal cual) para Production, y pulsa Redeploy. El fichero no se sube a ningún sitio más."
-   ]
+   ],
+   "nota": "Propiedad de prefijo de URL verificada el 16-12-2026 con la cuenta de Google del editor jefe (etiqueta google-site-verification en Ghost → Settings → Code injection → Site header: no borrarla) y sitemap enviado. Falta la cuenta de servicio (GSC_CLIENT_EMAIL, GSC_PRIVATE_KEY) para que el panel lea las cifras.",
+   "verificado": "2026-12-16"
+  },
+  "bing": {
+   "decidido": "2026-12-16",
+   "cambio": "aviso-a-buscadores",
+   "regla": "Bing Webmaster dado de alta el 16-12-2026 importando desde Search Console. El cron ghost_al_dia avisa a Bing (API de envío de direcciones, clave BING_WEBMASTER_KEY en Vercel) de las piezas publicadas o cambiadas, leídas del mapa del sitio de Ghost; cada dirección y fecha de cambio se avisa una sola vez (gestor_registro, «bing_aviso»). DuckDuckGo, Yahoo, Ecosia y la búsqueda de ChatGPT tiran de Bing.",
+   "activo": true,
+   "sitio": "https://www.moticias.com/",
+   "mapa": "https://www.moticias.com/sitemap-posts.xml",
+   "horas": 48,
+   "por_pasada": 20,
+   "por_dia": 90
   }
  },
  "agenda": {
