@@ -2,4 +2,4 @@
 - [x] 1.2 `buscadores_al_dia()` en el cron `ghost_al_dia`, sin tumbar la publicación si falla.
 - [x] 1.3 Ajustes en el vertical y Search Console al día.
 - [x] 1.4 Comprobado contra el mapa del sitio real: 213 piezas leídas, 12 elegidas en 48 horas.
-- [ ] 1.5 Clave `BING_WEBMASTER_KEY` en Vercel y primera pasada vista en Bing (va a `docs/PENDIENTE.md` si no se cierra hoy).
+- [x] 1.5 Clave `BING_WEBMASTER_KEY` en Vercel (puesta por Rainer el 16-12-2026, secreta, Production). Falta ver la primera pasada: va a `docs/PENDIENTE.md`.

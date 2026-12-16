@@ -18,3 +18,4 @@ Lista de pendientes del proyecto (norma del centro, 07-12-2026): al fusionar un 
 - Preferencias en la ventana de suscripción de Ghost (Portal), que hoy no admite etiquetas (de `decisiones-20-11`).
 - Barridos que encarga un aviso de sensores en fin de semana: hoy esperan a las batidas de las 11:00 y las 17:30 (de `decisiones-20-11`).
 - Una sola caja de publicidad al final de las páginas de «La voz del editor»: idea de la propuesta n.º 17, sin decidir (cambia lo que ve el público).
+- Comprobar la primera pasada del aviso a Bing (de `aviso-a-buscadores`): una fila `bing_aviso` con `ok` en `gestor_registro` y las URL en Bing Webmaster → URL Submission. La clave está en Vercel desde el 16-12-2026.
