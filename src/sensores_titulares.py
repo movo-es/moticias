@@ -144,6 +144,9 @@ def recoger_medio(m, ahora):
                 break  # con el RSS basta; el archivo y la portada son el plan B
         except (urllib.error.URLError, ET.ParseError, TimeoutError, ValueError, OSError) as e:
             errores.append("%s: %s" % (via, str(getattr(e, "reason", None) or e)[:120]))
+    filtro = m.get("filtro")  # medios generalistas: solo los titulares del sector (expresión sobre el titular sin acentos)
+    if filtro:
+        out = [f for f in out if re.search(filtro, plano(f["titulo"]))]
     vistos, unicos = set(), []
     for f in out:
         if f["url"] not in vistos:
@@ -161,8 +164,8 @@ def recoger(v=None, ahora=None, solo=None):
         if solo and m["id"] != solo:
             continue
         filas, error = recoger_medio(m, ahora)
-        for f in filas:
-            f["grande"] = es_grande(f["titulo"], conf.get("grandes"))
+        for f in filas:  # los medios de tendencias (cambio fuentes-de-inspiracion) no disparan avisos de gran noticia
+            f["grande"] = m.get("uso") != "tendencias" and es_grande(f["titulo"], conf.get("grandes"))
         titulares += filas
         estado[m["id"]] = {"n": len(filas), "error": error}
     return titulares, estado
