@@ -1,0 +1,146 @@
+{
+    "date": "2026-12-17",
+    "number": 41,
+    "ticker": [
+        {
+            "ref": "BOE-A-2026-26419",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26419",
+            "text": "Eurocontrol fija para 2027 la tarifa de ruta en 68,46 euros en la España continental y 51,29 en Canarias"
+        },
+        {
+            "ref": "BOE-A-2026-26457",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26457",
+            "text": "Adif, el Gobierno de Cantabria y SICAN publican el convenio de la terminal intermodal de Llano de la Pasiega"
+        },
+        {
+            "ref": "BOE-B-2026-41340",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41340",
+            "text": "Adif adjudica por 29,8 millones el mantenimiento de la energía de tracción de la alta velocidad sur"
+        },
+        {
+            "ref": "BOE-B-2026-41336",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41336",
+            "text": "Adif adjudica a Vías y Construcciones por 16,9 millones la nueva estación de Tres Cantos Norte"
+        },
+        {
+            "ref": "BOE-B-2026-41338",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41338",
+            "text": "Adif licita por 7,2 millones el suministro y el mantenimiento de sus equipos de inspección de carril por ultrasonidos"
+        },
+        {
+            "ref": "BOE-B-2026-41339",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41339",
+            "text": "Adif adjudica a Cox T&I por 6,8 millones las comunicaciones de la estación de Santander"
+        },
+        {
+            "ref": "BOE-B-2026-41343",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41343",
+            "text": "Adif licita por 4,4 millones detectores de caída de objetos en los pasos superiores de la línea Teruel–Sagunto"
+        },
+        {
+            "ref": "BOE-B-2026-41349",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41349",
+            "text": "Adif licita por 3 millones el tratamiento del túnel de Otzaurte, en la línea Madrid–Hendaya"
+        },
+        {
+            "ref": "BOE-B-2026-41335",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41335",
+            "text": "Carreteras licita por 2,6 millones la supervisión de los contratos de conservación de la provincia de Madrid"
+        },
+        {
+            "ref": "BOE-B-2026-41388",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41388",
+            "text": "Transportes abre la información pública de las expropiaciones para suprimir dos pasos a nivel en Elche"
+        }
+    ],
+    "lead_id": "la-generalitat-anuncia-9-000-millones-para-ampliar-metrovale-bvbv",
+    "document": {
+        "ref": "BOE-A-2025-24545",
+        "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-24545",
+        "date": "2025-12-04",
+        "title": "Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible: título IV, contribución del Estado a la financiación de la movilidad sostenible",
+        "kicker": "Documento del día · Financiación del transporte",
+        "source": "BOE",
+        "summary": "Artículo 55: el Estado participará, mediante el FECMO, en la financiación del transporte colectivo urbano e interurbano, metros y tranvías incluidos.\nArtículo 56: el fondo se nutre de las cantidades que fijen cada año los Presupuestos Generales del Estado.\nArtículo 57: financia una parte de los costes operativos con criterios objetivos, estables y predecibles, y proyectos de inversión.\nArtículo 61: las ayudas a la inversión se convocan periódicamente en concurrencia competitiva.\nDisposición transitoria séptima: el fondo arranca con la ley de presupuestos que le apruebe su primer presupuesto."
+    },
+    "boe_range": [
+        "2026-12-17",
+        "2026-12-17"
+    ],
+    "closed_at": "07:35",
+    "boe_series": {
+        "2026-12-02": {
+            "lic": 4,
+            "disp": 1,
+            "total": 9
+        },
+        "2026-12-03": {
+            "lic": 7,
+            "disp": 1,
+            "total": 16
+        },
+        "2026-12-04": {
+            "lic": 8,
+            "disp": 4,
+            "total": 23
+        },
+        "2026-12-05": {
+            "lic": 0,
+            "disp": 0,
+            "total": 1
+        },
+        "2026-12-07": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-12-08": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-12-09": {
+            "lic": 7,
+            "disp": 7,
+            "total": 23
+        },
+        "2026-12-10": {
+            "lic": 4,
+            "disp": 3,
+            "total": 13
+        },
+        "2026-12-11": {
+            "lic": 5,
+            "disp": 2,
+            "total": 10
+        },
+        "2026-12-12": {
+            "lic": 0,
+            "disp": 3,
+            "total": 4
+        },
+        "2026-12-14": {
+            "lic": 18,
+            "disp": 1,
+            "total": 27
+        },
+        "2026-12-15": {
+            "lic": 11,
+            "disp": 4,
+            "total": 29
+        },
+        "2026-12-16": {
+            "lic": 5,
+            "disp": 0,
+            "total": 12
+        },
+        "2026-12-17": {
+            "lic": 21,
+            "disp": 2,
+            "total": 25
+        }
+    },
+    "analysis_id": "el-metro-se-planifica-a-veinte-anos-y-se-paga-convenio-a-con-pv7v",
+    "ticker_label": "Boletines",
+    "note_metodologica": "Edición nº 41 de MOTICIAS, cerrada a las 07:35 (CET) del jueves 17 de diciembre de 2026. Cinco piezas: cuatro noticias y un análisis, este último pendiente de la aprobación del editor jefe. Periodo barrido en el BOE: el sumario del jueves 17 (núm. 312), con dos disposiciones de transporte y doce referencias seleccionadas. Fuentes primarias abiertas en esta sesión: las notas de Ferrocarrils de la Generalitat Valenciana y del Ayuntamiento de València sobre el plan de Metrovalencia; las notas de la Autoridad Portuaria de la Bahía de Cádiz y los anuncios del concurso y de la adjudicación de su terminal de cruceros en el BOE; la nota de prensa de la compañía suministradora y el Reglamento (UE) 2023/2405 en el Diario Oficial de la UE; la nota de la Comunidad de Madrid, la ficha del FEDER y el convenio con Aena publicado en el Boletín Oficial de la Comunidad de Madrid sobre la línea 5 de metro; la Ley 9/2025 y el convenio de la línea 3 del metro de Sevilla en el BOE, y los anuncios del día. Dos noticias cuentan hechos del lunes 14 que MOTICIAS no había publicado: el plan de Metrovalencia y el primer cale de la línea 5. Todas las piezas se apoyan en fuentes primarias. La búsqueda de noticias y los borradores se apoyan en inteligencia artificial bajo supervisión editorial."
+}
