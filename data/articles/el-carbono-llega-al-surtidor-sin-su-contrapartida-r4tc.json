@@ -69,6 +69,11 @@
    "en": "2026-11-22T09:38+00:00",
    "origen": "manual",
    "por": "Rainer Uphoff"
+  },
+  {
+   "en": "2026-12-18T20:15:00+01:00",
+   "por": "redacción",
+   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)"
   }
  ],
  "scope": "Comercio de emisiones",
@@ -115,7 +120,7 @@
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24295"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "autobus",
  "subsector": "autobus",
  "subtitle": "El Real Decreto-ley 41/2026 pone precio al carbono del gasóleo y la gasolina y ya prevé medir cuánto se traslada al consumidor. Lo que no dice es cuánto vuelve al transporte",
@@ -144,5 +149,7 @@
   "propuesta": 1,
   "semana": "2026-W48"
  },
- "why": "Los combustibles del transporte por carretera entran en un mercado de emisiones propio cuyo coste la propia ley da por trasladado al consumidor, mientras el reparto del Fondo Social para el Clima no fija todavía un importe para el transporte."
+ "why": "Los combustibles del transporte por carretera entran en un mercado de emisiones propio cuyo coste la propia ley da por trasladado al consumidor, mientras el reparto del Fondo Social para el Clima no fija todavía un importe para el transporte.",
+ "published_at": "2026-11-23T08:00:00+01:00",
+ "review_note": "Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original."
 }

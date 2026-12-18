@@ -228,12 +228,17 @@
   "estado"
  ],
  "tipo_contenido": "noticia",
- "status": "pendiente",
+ "status": "publicado",
  "revisiones": [
   {
    "en": "2026-11-15T21:30+01:00",
    "por": "sistema",
    "accion": "sin estado y en borrador en Ghost desde su edición: pasa a la cola de aprobación del editor jefe"
+  },
+  {
+   "en": "2026-12-18T20:15:00+01:00",
+   "por": "redacción",
+   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)"
   }
  ],
  "medio": "tierra",
@@ -243,5 +248,6 @@
  "importancia_agente": 4,
  "fiabilidad": "primaria",
  "fecha_limite": "2026-11-07",
- "importancia": 4
+ "importancia": 4,
+ "review_note": "Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original."
 }

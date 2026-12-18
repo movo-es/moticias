@@ -79,7 +79,7 @@
  "reg_kind": "resolución",
  "relevance": "ALTA",
  "relevance_for": "Aerolíneas que operan en Madrid-Barajas, Aena y sus contratistas, Ministerio de Transportes, CNMC, asociaciones de compañías aéreas, despachos de regulación y analistas de infraestructuras.",
- "review_note": "Crítica: informa de un litigio abierto (recurso contencioso-administrativo de Air Europa ante el Supremo) apoyado en una sola fuente secundaria, Aviación Digital (21-11-2026); no se localizó comunicado de la aerolínea ni anuncio oficial del recurso (decisión del 20-11-2026). Todas las cifras proceden del DORA publicado en el BOE. Por el tope de tokens lleva cuatro fuentes, dos menos que el estándar; se omiten los datos de flota que da el medio por no poder comprobarlos.",
+ "review_note": "Crítica: informa de un litigio abierto (recurso contencioso-administrativo de Air Europa ante el Supremo) apoyado en una sola fuente secundaria, Aviación Digital (21-11-2026); no se localizó comunicado de la aerolínea ni anuncio oficial del recurso (decisión del 20-11-2026). Todas las cifras proceden del DORA publicado en el BOE. Por el tope de tokens lleva cuatro fuentes, dos menos que el estándar; se omiten los datos de flota que da el medio por no poder comprobarlos. Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original.",
  "risk": "critica",
  "section": "regulacion",
  "sources": [
@@ -116,7 +116,7 @@
    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "aeropuertos",
  "subsector": "aéreo",
  "subtitle": "El plan quinquenal de Aena compromete en Madrid 1.559,9 millones de inversión estratégica; 1.262,6 van a la ampliación de la T4 y su satélite",
@@ -170,5 +170,12 @@
  ],
  "tipo_contenido": "noticia",
  "title": "Air Europa lleva al Supremo el DORA 2027-2031 por el reparto de la inversión en Barajas",
- "why": "Es la primera impugnación conocida del DORA 2027-2031, el marco que fija hasta 2031 inversiones, calidad e ingresos por pasajero de toda la red de Aena, y ataca su pieza más cara: el reparto de la inversión en el primer aeropuerto de la red entre la T4 y las terminales 1, 2 y 3."
+ "why": "Es la primera impugnación conocida del DORA 2027-2031, el marco que fija hasta 2031 inversiones, calidad e ingresos por pasajero de toda la red de Aena, y ataca su pieza más cara: el reparto de la inversión en el primer aeropuerto de la red entre la T4 y las terminales 1, 2 y 3.",
+ "revisiones": [
+  {
+   "en": "2026-12-18T20:15:00+01:00",
+   "por": "redacción",
+   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)"
+  }
+ ]
 }

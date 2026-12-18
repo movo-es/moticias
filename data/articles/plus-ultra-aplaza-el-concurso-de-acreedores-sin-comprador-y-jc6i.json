@@ -78,7 +78,7 @@
  "published_time": "07:26",
  "relevance": "ALTA",
  "relevance_for": "Aerolíneas y operadores con rutas entre España y Latinoamérica, acreedores y arrendadores de aviones, agencias de viajes, trabajadores del sector aéreo, administraciones (SEPI y AESA) y pasajeros afectados.",
- "review_note": "Crítica: empresa con nombre en situación de insolvencia y reproches sindicales a su dirección; sin comunicado de la compañía, se apoya en Europa Press (El Independiente), Infobae y Qué! (que cita a Preferente), con el marco legal leído en el BOE; queda pendiente de aprobación del editor jefe.",
+ "review_note": "Crítica: empresa con nombre en situación de insolvencia y reproches sindicales a su dirección; sin comunicado de la compañía, se apoya en Europa Press (El Independiente), Infobae y Qué! (que cita a Preferente), con el marco legal leído en el BOE; queda pendiente de aprobación del editor jefe. Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original.",
  "risk": "critica",
  "section": "aire",
  "seo_description": "No presentó la solicitud prevista para el 4 de diciembre, no tiene fondos para pagar íntegra a su plantilla y negocia el despido de 659 personas.",
@@ -141,7 +141,7 @@
    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "aerolineas",
  "subsector": "aéreo",
  "subtitle": "La aerolínea, que no vuela desde el 23 de noviembre, no presentó la solicitud prevista para el 4 de diciembre; pilotos y tripulantes se personarán en el procedimiento y el despido de 659 trabajadores vuelve a la mesa el día 10",
@@ -191,5 +191,12 @@
  ],
  "tipo_contenido": "noticia",
  "title": "Plus Ultra aplaza el concurso de acreedores sin comprador y sin fondos para pagar íntegra a su plantilla",
- "why": "El rescate público de 2021, de 53 millones de euros, se juega en el concurso, y el retraso deja a 659 trabajadores sin calendario de cobro y a los pasajeros con billetes sin resolución."
+ "why": "El rescate público de 2021, de 53 millones de euros, se juega en el concurso, y el retraso deja a 659 trabajadores sin calendario de cobro y a los pasajeros con billetes sin resolución.",
+ "revisiones": [
+  {
+   "en": "2026-12-18T20:15:00+01:00",
+   "por": "redacción",
+   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)"
+  }
+ ]
 }
