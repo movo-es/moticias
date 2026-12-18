@@ -483,14 +483,15 @@ function qVoz(){
     ${P.map(p => `<div class="paso" style="display:block;padding:12px 0">
       ${p.ghost ? `<img src="${E(p.ghost)}" alt="${E((p.image || {}).alt || "")}" style="width:100%;max-height:200px;object-fit:cover;border-radius:8px;margin:0 0 6px" onerror="this.outerHTML='<div style=&quot;font-size:12px;color:#b3261e;font-weight:600&quot;>La imagen candidata no carga. Pide otra con «Pedir otra versión» o cámbiala en «Leer y editar» antes de aprobar.</div>'">` : ""}
       ${p.foto_rota ? `<div style="font-size:12px;color:#b3261e;font-weight:600">La imagen candidata (${E(p.foto_rota.credit || "sin crédito")}) no se encuentra. Pide otra con «Pedir imagen»: sin ella no se puede aprobar.</div>` : p.image ? `<div class="mute" style="font-size:12px">Imagen candidata: ${E(p.image.credit || "sin crédito")} · ${E(p.image.license || "sin licencia")}${p.image.source_url ? ` · <a href="${E(p.image.source_url)}" target="_blank" rel="noopener">origen</a>` : ""}</div>` : `<div style="font-size:12px;color:#b3261e">Sin imagen de portada: no se puede aprobar hasta que la tenga.</div>`}
+      ${qVozPedida(p)}
       <div class="q-t">${E(p.title)}</div>${p.enfoque ? `<div class="mute">Enfoque: ${E(p.enfoque)}</div>` : ""}
       <div class="mute" style="font-size:12px">${p.palabras} palabras · ${p.fuentes} ${p.fuentes === 1 ? "fuente" : "fuentes"} · ${p.status === "publicado" ? "Aprobada: sale el " + E(qFechaLarga(p.published_at)) : "Pendiente de tu aprobación"}</div>
       <div class="q-acc" style="padding:8px 0 0">${p.status === "publicado" ? `<a class="b2" href="?pieza=${encodeURIComponent(p.id)}">Ver</a>` :
-        `${p.image ? `<button class="b" data-voz-ok="${E(p.id)}">Aprobar</button>` : `<button class="b" data-voz-img="${E(p.id)}"${p.foto_rota ? ` data-rota="1"` : ""}>Pedir imagen</button>`}<a class="b2" href="?pieza=${encodeURIComponent(p.id)}&accion=editar">Leer y editar</a><button class="b2" data-voz-otra="${E(p.id)}">Pedir otra versión</button>`}</div>
+        `${p.image ? `<button class="b" data-voz-ok="${E(p.id)}">Aprobar</button>` : `<button class="b" data-voz-img="${E(p.id)}"${p.foto_rota ? ` data-rota="1"` : ""}>Pedir imagen</button>`}<button class="b2" data-voz-cambiar="${E(p.id)}">Cambiar imagen${(p.alternativas || []).length ? ` (${p.alternativas.length + (p.image ? 1 : 0)})` : ""}</button><a class="b2" href="?pieza=${encodeURIComponent(p.id)}&accion=editar">Leer y editar</a><button class="b2" data-voz-otra="${E(p.id)}">Pedir otra versión</button>`}</div>
     </div>`).join("")}
     ${(V.programadas || []).map(x => `<div class="paso" style="display:block;padding:10px 0"><div class="q-t">${E(x.title)}</div>
-      <div class="mute" style="font-size:12px">Aprobada y programada: sale el ${E(qFechaLarga(x.published_at))}.</div>
-      <div class="q-acc" style="padding:8px 0 0"><a class="b2" href="?pieza=${encodeURIComponent(x.id)}">Ver o retirar</a></div></div>`).join("")}
+      <div class="mute" style="font-size:12px">Aprobada y programada: sale el ${E(qFechaLarga(x.published_at))}.</div>${qVozPedida(x)}
+      <div class="q-acc" style="padding:8px 0 0"><a class="b2" href="?pieza=${encodeURIComponent(x.id)}">Ver o retirar</a><button class="b2" data-voz-cambiar="${E(x.id)}">Cambiar imagen</button></div></div>`).join("")}
     ${EN.map(e => `<div class="paso" style="display:block;padding:10px 0"><div class="q-t">${E(e.tema)}</div>
       <div class="mute" style="font-size:12px">${e.estado === "sin_fuentes" ? "La redacción no encontró fuente primaria: " + E(e.resultado || "") : e.estado === "en_curso" ? "La redacción la está escribiendo" : "Encargada a la redacción: llega en su próxima pasada (laborables, cada hora de 8 a 21)"}</div></div>`).join("")}
     ${!P.length && !EN.length ? `<p class="mute">No hay ninguna columna pendiente. Los sábados a las 8:00 la redacción te propone dos o tres.</p>` : ""}
@@ -498,6 +499,42 @@ function qVoz(){
       <div class="mute" style="font-size:12px;color:#b3261e">Aprobada, pero no ha llegado a la web${SW[x.id].error ? ": " + E(SW[x.id].error) : ""}. El gestor lo reintenta solo cada 20 minutos.</div>
       <div class="q-acc" style="padding:8px 0 0"><button class="b" data-voz-subir="${E(x.id)}">Subir a la web ahora</button></div></div>`).join("")}
     ${PU.some(x => !SW[x.id]) ? `<p class="mute" style="margin:10px 0 0">Publicadas: ${PU.filter(x => !SW[x.id]).map(x => `<a href="${E(x.url)}" target="_blank" rel="noopener">${E(x.title)}</a>`).join(" · ")} · <a href="${E(V.pagina)}" target="_blank" rel="noopener">ver la sección</a></p>` : ""}</div>`;
+}
+function qVozPedida(p){  // «Pedir otras imágenes» en curso
+  const q = p.imagen_pedida; if (!q) return "";
+  return `<div style="font-size:12px;color:#8a4b00;font-weight:600">Has rechazado esta imagen y pedido otras${q.pista ? `: «${E(q.pista)}»` : ""}. La redacción te deja alternativas para elegir en su próxima pasada.</div>`;
+}
+// Cambiar la imagen de una columna (cambio voz-cambiar-imagen, 18-12-2026; Rainer: «No hay manera de rechazar y elegir o que me
+// propongas otra imagen»): elegir entre las alternativas que dejó la redacción, o rechazar la candidata y pedir otras con una pista.
+function qVozImagen(id){
+  const V = Q.voz || {}, p = (V.propuestas || []).concat(V.programadas || []).find(x => x.id === id); if (!p) return;
+  const fig = (x, pie, boton) => `<div style="margin:0 0 14px">${x.ghost ? `<img src="${E(x.ghost)}" alt="${E(x.alt || "")}" style="width:100%;max-height:220px;object-fit:cover;border-radius:8px">` : ""}
+    <div class="mute" style="font-size:12px">${pie}${E(x.credit || "sin crédito")} · ${E(x.license || "sin licencia")}${x.source_url ? ` · <a href="${E(x.source_url)}" target="_blank" rel="noopener">origen</a>` : ""}</div>${boton || ""}</div>`;
+  const A = p.alternativas || [];
+  const c = qHoja(`<h2>Imagen de «${E(p.title)}»</h2>
+    ${p.image ? fig(Object.assign({ghost: p.ghost}, p.image), "<b>La de ahora:</b> ") : `<p style="color:#b3261e">Ahora no tiene imagen de portada.</p>`}
+    ${A.length ? `<h3 style="margin:6px 0 8px">Elige otra</h3>${A.map(x => fig(x, "", `<button class="b" data-elegir="${x.n}" style="margin-top:6px">Elegir esta</button>`)).join("")}`
+      : `<p class="mute">No hay otras imágenes propuestas para esta columna. Pide otras y la redacción te deja dos o tres para elegir aquí.</p>`}
+    <h3 style="margin:6px 0 8px">${A.length ? "¿Ninguna te convence?" : "Pedir otras"}</h3>
+    <label for="vi-pista">Qué imagen quieres (opcional)</label>
+    <textarea id="vi-pista" style="min-height:64px" placeholder="Ej.: una gasolinera de Repsol, de día y sin coches tapando los surtidores"></textarea>
+    <div class="q-pie"><button class="b2" id="q-no">Cerrar</button><button class="b" id="q-si">${p.image ? "Rechazar esta y pedir otras" : "Pedir imágenes"}</button></div>`);
+  c.querySelector("#q-no").onclick = qCerrar;
+  c.querySelectorAll("[data-elegir]").forEach(b => b.onclick = async () => {
+    b.disabled = true;
+    try { await api("redaccion", {id: p.id, accion: "imagen", elegir: Number(b.dataset.elegir)}); aviso("Imagen cambiada. Ya puedes aprobarla."); qCerrar(); verCola(); }
+    catch (e) { b.disabled = false; aviso(e.message, true); }
+  });
+  c.querySelector("#q-si").onclick = async ev => {
+    const pista = c.querySelector("#vi-pista").value.trim();
+    ev.target.disabled = true;
+    try {
+      if (p.image) await api("redaccion", {id: p.id, accion: "imagen", rechazar: true, pista});
+      await api("retoque", {pieza: p.id, instruccion: "La voz del editor (propuesta sin publicar): OTRAS IMÁGENES. " + (p.image ? "El editor jefe rechaza la imagen candidata (" + (p.image.credit || p.image.src || "") + "). " : "") +
+        (pista ? "Quiere: " + pista + ". " : "") + "Busca tres imágenes de portada distintas, con licencia libre y crédito, del sujeto concreto de la columna, sin rostros reconocibles ni marcas de agua, que no se repitan en la portada y que no estén entre las rechazadas (voz.imagenes_rechazadas). Pon la mejor en image y las otras en image_alternativas; la rechazada no vuelve. El texto no se toca."});
+      aviso("Pedidas: la redacción te deja otras imágenes para elegir en su próxima pasada"); qCerrar(); verCola();
+    } catch (e) { ev.target.disabled = false; aviso(e.message, true); }
+  };
 }
 function qVozNueva(modo){
   const V = Q.voz || {}, pal = V.palabras || [700, 1100];
@@ -540,12 +577,14 @@ function qVozEnganchar(){
     const c = qHoja(`<h2>Aprobar «${E(p.title)}»</h2><p class="mute">Sale firmada «Rainer Uphoff» y marcada «Opinión · La voz del editor».</p>
       ${p.fuentes ? "" : `<p class="mute" style="color:#b3261e">Esta columna no enlaza ninguna fuente. Si cita cifras, fechas o declaraciones, añade antes los enlaces en «Leer y editar».</p>`}
       <label class="chk"><input type="checkbox" id="v-t"> He leído el texto y lo apruebo</label>
-      ${p.image ? `<label class="chk"><input type="checkbox" id="v-i"> Apruebo la imagen (${E(p.image.credit || "")}, ${E(p.image.license || "")})</label>` : ""}
+      ${p.image ? `<label class="chk"><input type="checkbox" id="v-i"> Apruebo la imagen (${E(p.image.credit || "")}, ${E(p.image.license || "")})</label>
+      <p style="margin:-4px 0 8px 28px"><button class="b2" id="v-cambiar" type="button">No me gusta: cambiar imagen</button></p>` : ""}
       <label class="chk"><input type="radio" name="v-c" value="ahora"> Publicar ahora</label>
       <label class="chk"><input type="radio" name="v-c" value="lunes" checked> Programar para el ${E(qFechaLarga(Q.voz.lunes))}</label>
       <p id="v-falta" hidden style="color:#b3261e;font-weight:600"></p>
       <div class="q-pie"><button class="b2" id="q-no">Cancelar</button><button class="b" id="q-si">Aprobar</button></div>`);
     c.querySelector("#q-no").onclick = qCerrar;
+    const vc = c.querySelector("#v-cambiar"); if (vc) vc.onclick = () => { qCerrar(); qVozImagen(p.id); };
     c.querySelector("#q-si").onclick = async ev => {
       if (!p.image) return aviso("Sin imagen de portada no se puede aprobar: pídela con «Pedir imagen»", true);
       const t = c.querySelector("#v-t").checked, i = c.querySelector("#v-i").checked;
@@ -557,6 +596,7 @@ function qVozEnganchar(){
       catch (e) { ev.target.disabled = false; aviso(e.message, true); }
     };
   });
+  document.querySelectorAll("[data-voz-cambiar]").forEach(b => b.onclick = () => qVozImagen(b.dataset.vozCambiar));
   document.querySelectorAll("[data-voz-img]").forEach(b => b.onclick = async () => {  // ninguna columna sin imagen de portada (30-11-2026)
     b.disabled = true;
     try { await api("retoque", {pieza: b.dataset.vozImg, instruccion: "La voz del editor (propuesta sin publicar): " + (b.dataset.rota ? "la imagen candidata no se encuentra (ni en Ghost ni en el repositorio): sustitúyela. " : "") + "busca la imagen de portada, que es obligatoria: licencia libre con crédito, del sujeto concreto de la columna, sin rostros reconocibles y que no se repita en la portada. El texto no se toca."});
