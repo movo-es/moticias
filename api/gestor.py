@@ -2406,6 +2406,29 @@ def _cola_encargo(ses, t):
     return BD.insertar("encargos_gestor", fila)[0]
 
 
+QUIEN_AUTO = "Confirmación automática (regla del editor jefe, 18-12-2026)"
+
+
+def cola_confirmar_solos(max_n=40):
+    """Los temas del agente en la cola pasan solos a la redacción, sin esperar «Confirmar» (decisión de Rainer, 18-12-2026:
+    todo se publica solo y lo crítico se avisa para poder retirarlo). Lo «sin confirmar» sigue esperando una fuente mejor y lo que
+    proponen otros perfiles (`propuesto`) sigue esperando al editor jefe. La redacción horaria publica con las reglas de siempre."""
+    if not BD.configurada():
+        return {"ok": False, "error": "sin base"}
+    temas = BD.leer("cola_temas", select=COLA_CAMPOS + ",historial", estado="eq.nuevo", fiabilidad="in.(primaria,secundaria)",
+                    order="importancia.desc.nullslast,creado_at.asc", limit=str(max_n))
+    ses = {"perfil": "superadmin", "nombre": QUIEN_AUTO}
+    hechos = []
+    for t in temas:
+        e = _cola_encargo(ses, t)
+        BD.actualizar("cola_temas", {"id": "eq.%s" % t["id"]}, {"estado": "confirmado", "actualizado_at": _ahora_iso(),
+                                                              "historial": _hist(t, QUIEN_AUTO, "confirmado solo: encargo %s a la redacción" % e["id"])})
+        hechos.append(t["id"])
+    if hechos:
+        BD.registrar(QUIEN_AUTO, "cola_confirmar_solos", ",".join(map(str, hechos))[:200], {"n": len(hechos)})
+    return {"ok": True, "confirmados": hechos}
+
+
 def cola_accion(ses, d):
     if not BD.configurada():
         return 503, {"error": "la base privada no está conectada"}
@@ -3003,7 +3026,12 @@ class handler(BaseHTTPRequestHandler):
             sec = os.environ.get("CRON_SECRET")
             if not sec or not hmac.compare_digest(self.headers.get("Authorization") or "", "Bearer " + sec):
                 return self._enviar(401, {"error": "solo el cron"})
-            return self._enviar(200, reintentar_subidas())
+            r = reintentar_subidas()
+            try:
+                r = {"reintentos": r, "cola": cola_confirmar_solos()}
+            except Exception as e:  # noqa: BLE001
+                r = {"reintentos": r, "cola": {"ok": False, "error": str(e)[:300]}}
+            return self._enviar(200, r)
         if a == "copias_vigilar":  # Vercel Cron (diario): ¿hay copia reciente del Mac? Si no, correo a Rainer
             sec = os.environ.get("CRON_SECRET")
             if not sec or not hmac.compare_digest(self.headers.get("Authorization") or "", "Bearer " + sec):

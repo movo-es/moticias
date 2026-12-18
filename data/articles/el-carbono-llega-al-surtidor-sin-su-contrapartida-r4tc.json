@@ -75,6 +75,16 @@
    "por": "redacción (encargo del editor jefe en el gestor)",
    "accion": "propone otras imágenes",
    "pista": "mejor de Repsol"
+  },
+  {
+   "en": "2026-12-18T20:15:00+01:00",
+   "por": "redacción",
+   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)"
+  },
+  {
+   "en": "2026-12-18T22:40:00+01:00",
+   "por": "redacción",
+   "accion": "cambia la imagen a la de Repsol (Torreblanca) por petición del editor jefe; la de Esso queda como alternativa"
   }
  ],
  "scope": "Comercio de emisiones",
@@ -121,7 +131,7 @@
    "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24295"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "autobus",
  "subsector": "autobus",
  "subtitle": "El Real Decreto-ley 41/2026 pone precio al carbono del gasóleo y la gasolina y ya prevé medir cuánto se traslada al consumidor. Lo que no dice es cuánto vuelve al transporte",
@@ -151,6 +161,8 @@
   "semana": "2026-W48"
  },
  "why": "Los combustibles del transporte por carretera entran en un mercado de emisiones propio cuyo coste la propia ley da por trasladado al consumidor, mientras el reparto del Fondo Social para el Clima no fija todavía un importe para el transporte.",
+ "published_at": "2026-11-23T08:00:00+01:00",
+ "review_note": "Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original.",
  "image_alternativas": [
   {
    "alt": "Estación de servicio Repsol de la avenida de Sarrià (Barcelona), con el tótem de precios de los carburantes",

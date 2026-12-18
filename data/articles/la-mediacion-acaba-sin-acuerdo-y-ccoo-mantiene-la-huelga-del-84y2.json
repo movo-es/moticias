@@ -77,7 +77,7 @@
  "reg_kind": null,
  "relevance": "ALTA",
  "relevance_for": "Operadores de autobús regular, discrecional y urbano y empresas de mercancías por carretera; administraciones que fijan servicios mínimos; conductores profesionales; patronales y sindicatos del sector; cargadores y viajeros en la campaña de Navidad.",
- "review_note": "Crítica: conflicto laboral con organizaciones con nombre (CCOO, Seguridad Social, patronales) en el mercado del transporte de viajeros por carretera, en el que opera Movenbus; se apoya en las notas del convocante y en el BOE, con posiciones de terceros tomadas de prensa profesional. Espera la aprobación del editor jefe.",
+ "review_note": "Crítica: conflicto laboral con organizaciones con nombre (CCOO, Seguridad Social, patronales) en el mercado del transporte de viajeros por carretera, en el que opera Movenbus; se apoya en las notas del convocante y en el BOE, con posiciones de terceros tomadas de prensa profesional. Espera la aprobación del editor jefe. Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original.",
  "risk": "critica",
  "section": "tierra",
  "sources": [
@@ -154,7 +154,7 @@
    "url": "https://nexotrans.com/fenadismer-ve-inviable-que-el-actual-gobierno-apruebe-la-jubilacion-anticipada-de-los-conductores/"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "carretera",
  "subsector": "carretera",
  "subtitle": "El sindicato liga los paros al retraso de la comisión que debe evaluar la jubilación anticipada de los conductores; Fenadismer ve inviable que la apruebe el Gobierno saliente y ASTIC recurrirá el modelo",
@@ -221,5 +221,12 @@
  ],
  "tipo_contenido": "noticia",
  "title": "La mediación acaba sin acuerdo y CCOO mantiene la huelga del 23 y 24 de diciembre en la carretera",
- "why": "Lleva a la antevíspera de Navidad un conflicto que no depende de un convenio sino de un procedimiento administrativo con plazos tasados —un mes de dictamen, diez días de audiencia y un real decreto— que choca con el paso a un Gobierno en funciones tras el 29-N; el coste de la cotización adicional, además, separa a las patronales."
+ "why": "Lleva a la antevíspera de Navidad un conflicto que no depende de un convenio sino de un procedimiento administrativo con plazos tasados —un mes de dictamen, diez días de audiencia y un real decreto— que choca con el paso a un Gobierno en funciones tras el 29-N; el coste de la cotización adicional, además, separa a las patronales.",
+ "revisiones": [
+  {
+   "en": "2026-12-18T20:15:00+01:00",
+   "por": "redacción",
+   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)"
+  }
+ ]
 }

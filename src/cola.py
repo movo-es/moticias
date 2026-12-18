@@ -11,6 +11,8 @@ Reglas (decididas en la entrevista):
   /noticias-gestor): investiga en fuente primaria, escribe con el estándar de siempre y publica con las reglas de siempre
   (rutinaria directa; crítica o con su firma, vuelve «Para aprobar»). Sin fuente primaria vuelve a la cola «Sin fuente».
   En fin de semana espera al lunes, salvo importancia 5, que lanza la batida de grandes noticias.
+- Desde el 18-12-2026 los temas «nuevo» con fiabilidad primaria o secundaria se confirman solos (cron `web_reintentos`,
+  `cola_confirmar_solos` en api/gestor.py); «Confirmar» queda para lo que proponen otros perfiles.
 - Permisos: editor jefe todo; editor ve, propone, corrige etiquetas y sección, y archiva o recupera solo lo suyo;
   comercial ve (sin la solución del grupo) y propone; oficina no entra. Solo cuentan las correcciones de importancia del
   editor jefe para que el agente aprenda.

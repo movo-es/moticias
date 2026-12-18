@@ -75,7 +75,7 @@
  "published_time": "07:28",
  "relevance": "ALTA",
  "relevance_for": "Aerolíneas y sus acreedores, administradores concursales y despachos de reestructuración, responsables de ayudas públicas a empresas, sindicatos del sector aéreo y analistas de la conectividad aérea con Hispanoamérica.",
- "review_note": "Crítica: conflicto laboral y posible concurso de una empresa con nombre, con información sindical recogida por EFE, e implicaciones legales sobre la recuperación de un rescate público. Espera la aprobación del editor jefe.",
+ "review_note": "Crítica: conflicto laboral y posible concurso de una empresa con nombre, con información sindical recogida por EFE, e implicaciones legales sobre la recuperación de un rescate público. Espera la aprobación del editor jefe. Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original.",
  "risk": "critica",
  "scope": "Aéreo",
  "section": "analisis",
@@ -139,7 +139,7 @@
    "url": "https://www.vozpopuli.com/economia/plus-ultra-juzgado.html"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "aerolineas",
  "subsector": "aéreo",
  "subtitle": "Treinta y cuatro de los 53 millones que la SEPI prestó a Plus Ultra en 2021 son un préstamo participativo: si la aerolínea entra en concurso, la ley lo coloca detrás de todos los acreedores comunes",
@@ -201,5 +201,12 @@
  ],
  "tipo_contenido": "editorial",
  "title": "El acreedor que cobra el último",
- "why": "Es la primera prueba concursal de un rescate del fondo de solvencia en el transporte aéreo. La ley decide de antemano quién cobra primero: los trabajadores y los créditos públicos con privilegio, después los acreedores comunes y al final los créditos subordinados, entre ellos el préstamo participativo de la SEPI."
+ "why": "Es la primera prueba concursal de un rescate del fondo de solvencia en el transporte aéreo. La ley decide de antemano quién cobra primero: los trabajadores y los créditos públicos con privilegio, después los acreedores comunes y al final los créditos subordinados, entre ellos el préstamo participativo de la SEPI.",
+ "revisiones": [
+  {
+   "en": "2026-12-18T20:15:00+01:00",
+   "por": "redacción",
+   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)"
+  }
+ ]
 }
