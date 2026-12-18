@@ -457,5 +457,29 @@
   "width": 1024,
   "height": 640,
   "openverse_id": "698b6427-665d-46d8-9344-588004c3c3fa"
+ },
+ "repsol-torreblanca-estacion-servicio": {
+  "query": "Repsol gasolinera",
+  "title": "Gasolinera y estación de servicio Repsol (Torreblanca, Castellón)",
+  "creator": "Juan Emilio Prades Bel",
+  "license": "BY",
+  "license_version": "4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Gasolinera_y_estaci%C3%B3n_de_servicio_Repsol_(Torreblanca,_Castell%C3%B3n).jpg",
+  "provider": "wikimedia",
+  "width": 1280,
+  "height": 960
+ },
+ "repsol-sarria-totem-precios": {
+  "query": "Repsol gasolinera",
+  "title": "Gasolinera REPSOL Av de Sarriá, 126",
+  "creator": "Jordiferrer",
+  "license": "BY-SA",
+  "license_version": "4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Gasolinera_REPSOL_Av_de_Sarri%C3%A1,_126.jpg",
+  "provider": "wikimedia",
+  "width": 1280,
+  "height": 960
  }
 }

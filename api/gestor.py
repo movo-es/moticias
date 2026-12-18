@@ -956,19 +956,40 @@ def voz_propuestas():
                 continue
         if a.get("status") == "publicado":
             continue  # aprobada (ya salió o programada): fuera de la lista de aprobables (Rainer, 13-12-2026); va en voz_programadas()
-        img = a.get("image") or {}
-        if not isinstance(img, dict):
-            img = {"src": img}
-        ver = FOTOS_GHOST_URL(img.get("src")) if img else None
-        rota = str(img.get("src") or "").startswith("img/") and not ver  # la candidata no se encuentra: se trata como sin imagen (pedir otra), nunca foto rota
-        out.append({"id": a["id"], "title": a.get("title"), "subtitle": a.get("subtitle"), "enfoque": (a.get("voz") or {}).get("enfoque") or a.get("summary"),
+        out.append(dict({"id": a["id"], "title": a.get("title"), "subtitle": a.get("subtitle"), "enfoque": (a.get("voz") or {}).get("enfoque") or a.get("summary"),
                     "palabras": len((a.get("body_md") or "").split()), "status": a.get("status"), "published_at": a.get("published_at"),
                     "fuentes": len(a.get("sources") or []),
-                    "semana": (a.get("voz") or {}).get("semana"), "image": {"src": img.get("src"), "credit": img.get("credit"), "license": img.get("license"),
-                    "source_url": img.get("source_url") or img.get("url"), "alt": img.get("alt")} if img and not rota else None,
-                    "foto_rota": ({"credit": img.get("credit"), "src": img.get("src")} if rota else None),
-                    "ghost": ver})
+                    "semana": (a.get("voz") or {}).get("semana")}, **_imagenes_voz(a)))
     return sorted(out, key=lambda x: (x["status"] != "pendiente", x["id"]))
+
+
+def _ficha_imagen(img):
+    """Lo que el gestor enseña de una imagen: la candidata y cada alternativa, con su vista previa."""
+    if not isinstance(img, dict):
+        img = {"src": img}
+    return {"src": img.get("src"), "credit": img.get("credit"), "license": img.get("license"),
+            "source_url": img.get("source_url") or img.get("source") or img.get("url"), "alt": img.get("alt")}
+
+
+def _imagenes_voz(a):
+    """La imagen candidata de una columna, sus alternativas y lo que se ha rechazado (cambio voz-cambiar-imagen, 18-12-2026:
+    «No hay manera de rechazar y elegir o que me propongas otra imagen»). Las alternativas que no se encuentran no se ofrecen."""
+    img = a.get("image") or {}
+    if not isinstance(img, dict):
+        img = {"src": img}
+    ver = FOTOS_GHOST_URL(img.get("src")) if img else None
+    rota = str(img.get("src") or "").startswith("img/") and not ver  # la candidata no se encuentra: se trata como sin imagen (pedir otra), nunca foto rota
+    alts = []
+    for i, x in enumerate(a.get("image_alternativas") or []):
+        f = _ficha_imagen(x)
+        u = FOTOS_GHOST_URL(f["src"])
+        if u:
+            alts.append(dict(f, n=i, ghost=u))
+    voz = a.get("voz") or {}
+    return {"image": _ficha_imagen(img) if img and not rota else None,
+            "foto_rota": ({"credit": img.get("credit"), "src": img.get("src")} if rota else None),
+            "ghost": ver, "alternativas": alts,
+            "imagen_pedida": voz.get("imagen_pedida")}  # «Pedir otras» en curso: qué pidió y cuándo
 
 
 def FOTOS_GHOST_URL(src):
@@ -995,6 +1016,43 @@ def FOTOS_GHOST_URL(src):
     return None  # ni en Ghost ni en el repositorio: la foto no existe y la columna no se puede aprobar con ella
 
 
+def _cambiar_imagen_voz(a, d, quien):
+    """Elegir una alternativa (`elegir`: su número) o rechazar la candidata (`rechazar`, con `pista` opcional: qué imagen quiere).
+    La candidata que se deja no se pierde: pasa a las alternativas si se elige otra, o a las rechazadas si se rechaza, para que
+    la redacción no la vuelva a proponer. No escribe en disco; devuelve qué se hizo (o "")."""
+    voz = a.setdefault("voz", {})
+    alts = list(a.get("image_alternativas") or [])
+    if d.get("elegir") is not None:
+        try:
+            n = int(d.get("elegir"))
+            nueva = alts.pop(n)
+        except (ValueError, TypeError, IndexError):
+            raise ValueError("esa imagen ya no está entre las alternativas: recarga la cola")
+        nueva = nueva if isinstance(nueva, dict) else {"src": nueva}
+        if not FOTOS_GHOST_URL(nueva.get("src")):
+            raise ValueError("esa imagen no se encuentra: elige otra o pide otras")
+        if a.get("image"):
+            alts.insert(0, a["image"])
+        a["image"], a["image_alternativas"] = nueva, alts
+        voz.pop("imagen_pedida", None)
+        a.setdefault("revisiones", []).append({"en": R.ahora(), "por": quien, "accion": "elige otra imagen",
+                                               "imagen": nueva.get("src"), "credito": nueva.get("credit")})
+        return "elige otra imagen"
+    if d.get("rechazar"):
+        img = a.get("image")
+        src = (img.get("src") if isinstance(img, dict) else img) if img else None
+        pista = str(d.get("pista") or "").strip()[:300]
+        if src:
+            rech = voz.setdefault("imagenes_rechazadas", [])
+            if src not in rech:
+                rech.append(src)
+        voz["imagen_pedida"] = {"en": R.ahora(), "por": quien, "pista": pista}
+        a.setdefault("revisiones", []).append({"en": R.ahora(), "por": quien, "accion": "rechaza la imagen y pide otras",
+                                               "imagen": src, "pista": pista})
+        return "rechaza la imagen y pide otras"
+    return ""
+
+
 def voz_programadas():
     """Las columnas aprobadas que aún no han salido (programadas): aparte de las aprobables, con «Ver» para retirarlas (13-12-2026)."""
     out = []
@@ -1009,7 +1067,7 @@ def voz_programadas():
             fresca, _sha = leer(os.path.relpath(f, ROOT))
             a = fresca or a
         if a.get("status") == "publicado" and _programada(a.get("published_at")):
-            out.append({"id": a["id"], "title": a.get("title"), "published_at": a.get("published_at")})
+            out.append(dict({"id": a["id"], "title": a.get("title"), "published_at": a.get("published_at")}, **_imagenes_voz(a)))
     return sorted(out, key=lambda x: x["published_at"] or "")
 
 
@@ -1258,6 +1316,15 @@ def accion_redaccion(ses, d, cabeceras):
             if not hechos:
                 return 400, {"error": "no hay cambios"}
             mensaje = "Redacción: %s edita %s (%s)" % (quien, pid, ", ".join(hechos))
+        elif acc == "imagen":  # «La voz del editor»: elegir otra imagen o rechazar la candidata (voz-cambiar-imagen, 18-12-2026)
+            if a.get("kind") != "opinion":
+                return 400, {"error": "solo se cambia así la imagen de una columna de «La voz del editor»"}
+            if not (a.get("status") in ("pendiente", "borrador") or (a.get("status") == "publicado" and _programada(a.get("published_at")))):
+                return 400, {"error": "esta columna ya ha salido: cambia la imagen en «Leer y editar»"}
+            hechos = _cambiar_imagen_voz(a, d, quien)
+            if not hechos:
+                return 400, {"error": "no hay cambios"}
+            mensaje = "Redacción: %s %s en %s" % (quien, hechos, pid)
         elif acc == "retirar":
             R.retirar(a, quien, d.get("motivo"))
             estado, mensaje = "draft", "Redacción: %s retira %s" % (quien, pid)

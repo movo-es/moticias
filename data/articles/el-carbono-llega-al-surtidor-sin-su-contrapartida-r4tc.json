@@ -13,12 +13,12 @@
  "firma_editor_jefe": true,
  "id": "el-carbono-llega-al-surtidor-sin-su-contrapartida-r4tc",
  "image": {
-  "alt": "Marquesina iluminada de una estación de servicio al anochecer, con los surtidores bajo el techo y sin vehículos repostando",
-  "credit": "Daquella manera",
-  "license": "CC0 1.0",
-  "orig_src": "img/gasolinera-marquesina-anochecer.jpg",
-  "source": "https://www.flickr.com/photos/62518311@N00/69731386",
-  "src": "img/gasolinera-marquesina-anochecer.jpg"
+  "alt": "Estación de servicio Repsol en Torreblanca (Castellón), con la marquesina, los surtidores y un punto de recarga eléctrica, sin vehículos repostando",
+  "credit": "Juan Emilio Prades Bel",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gasolinera_y_estaci%C3%B3n_de_servicio_Repsol_(Torreblanca,_Castell%C3%B3n).jpg",
+  "src": "img/repsol-torreblanca-estacion-servicio.jpg",
+  "orig_src": "img/repsol-torreblanca-estacion-servicio.jpg"
  },
  "importancia": 4,
  "importancia_agente": 4,
@@ -69,6 +69,12 @@
    "en": "2026-11-22T09:38+00:00",
    "origen": "manual",
    "por": "Rainer Uphoff"
+  },
+  {
+   "en": "2026-12-18T19:55:00+01:00",
+   "por": "redacción (encargo del editor jefe en el gestor)",
+   "accion": "propone otras imágenes",
+   "pista": "mejor de Repsol"
   }
  ],
  "scope": "Comercio de emisiones",
@@ -144,5 +150,23 @@
   "propuesta": 1,
   "semana": "2026-W48"
  },
- "why": "Los combustibles del transporte por carretera entran en un mercado de emisiones propio cuyo coste la propia ley da por trasladado al consumidor, mientras el reparto del Fondo Social para el Clima no fija todavía un importe para el transporte."
+ "why": "Los combustibles del transporte por carretera entran en un mercado de emisiones propio cuyo coste la propia ley da por trasladado al consumidor, mientras el reparto del Fondo Social para el Clima no fija todavía un importe para el transporte.",
+ "image_alternativas": [
+  {
+   "alt": "Estación de servicio Repsol de la avenida de Sarrià (Barcelona), con el tótem de precios de los carburantes",
+   "credit": "Jordiferrer",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gasolinera_REPSOL_Av_de_Sarri%C3%A1,_126.jpg",
+   "src": "img/repsol-sarria-totem-precios.jpg",
+   "orig_src": "img/repsol-sarria-totem-precios.jpg"
+  },
+  {
+   "alt": "Marquesina iluminada de una estación de servicio al anochecer, con los surtidores bajo el techo y sin vehículos repostando",
+   "credit": "Daquella manera",
+   "license": "CC0 1.0",
+   "orig_src": "img/gasolinera-marquesina-anochecer.jpg",
+   "source": "https://www.flickr.com/photos/62518311@N00/69731386",
+   "src": "img/gasolinera-marquesina-anochecer.jpg"
+  }
+ ]
 }
