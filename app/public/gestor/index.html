@@ -581,7 +581,7 @@ function qTarjeta(t){
   const bloq = t.fiabilidad === "sin_confirmar";
   let acc = "";
   if (p === "papelera" || p === "archivo") { if (J || suyo) acc = `<button class="b2" data-a="recuperar">${p === "papelera" ? "Recuperar" : "Volver a la cola"}</button>` + (p === "archivo" ? `<button class="b2 bad" data-a="papelera">Borrar</button>` : ""); }
-  else if (p === "confirmados") { acc = t.pieza ? `<a class="b2" href="?pieza=${encodeURIComponent(t.pieza)}">${t.estado === "para_aprobar" && J ? "Leer y publicar" : "Ver la pieza"}</a>` : `<span class="mute" style="padding:8px 0">La redacción la escribe en su próxima pasada (laborables de 8 a 21).</span>`; }
+  else if (p === "confirmados") { acc = t.pieza ? `<a class="b2" href="?pieza=${encodeURIComponent(t.pieza)}">${t.estado === "para_aprobar" && J ? "Leer y publicar" : "Ver la pieza"}</a>` : `<span class="mute" style="padding:8px 0">La redacción la escribe en su próxima pasada (todos los días, de 8 a 21).</span>`; }
   else if (p === "publicados") { acc = t.pieza ? `<a class="b2" href="https://www.moticias.com/${encodeURIComponent(t.pieza)}/" target="_blank" rel="noopener">Ver en moticias.com</a>` : ""; }
   else {
     acc = (J ? `<button class="b" data-a="confirmar" ${bloq ? "disabled" : ""}>Confirmar</button>` : "")
