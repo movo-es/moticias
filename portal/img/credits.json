@@ -457,5 +457,18 @@
   "width": 1024,
   "height": 640,
   "openverse_id": "698b6427-665d-46d8-9344-588004c3c3fa"
+ },
+ "clara-campoamor-2025": {
+  "title": "Clara Campoamor in 2025 2",
+  "creator": "Olea",
+  "license": "by",
+  "license_version": "4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Clara_Campoamor_in_2025_2.jpg",
+  "provider": "wikimedia",
+  "width": 1280,
+  "height": 853,
+  "query": "clara campoamor salvamento",
+  "nota": "recortada"
  }
 }

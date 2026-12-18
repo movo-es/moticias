@@ -1,9 +1,26 @@
 {
- "estado": "pendiente",
+ "estado": "aplicado",
  "id": "2026-12-18-un-lugar-de-refugio-se-impone-pero-se-ex-c620",
  "instruccion": "La voz del editor (propuesta sin publicar): Mas objetiva, imagen mas relacionada con contenido",
  "pedido_en": "2026-12-18T18:49+00:00",
  "pedido_por": "superadmin",
  "pieza": "un-lugar-de-refugio-se-impone-pero-se-explica-antes-br3o",
- "resultado": null
+ "resultado": {
+  "cambios": [
+   "subtítulo",
+   "resumen",
+   "texto",
+   "cifras clave",
+   "fuentes",
+   "imagen"
+  ],
+  "en": "2026-12-18T20:23+01:00",
+  "fuentes": [
+   "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25341",
+   "https://www.boe.es/buscar/act.php?id=BOE-A-2004-2752",
+   "https://www.murcia.com/cartagena/noticias/2026/11/27-buque-med-emre.asp",
+   "https://theobjective.com/espana/2026-12-17/extraccion-toneladas-gasoleo-med-emre/"
+  ],
+  "resumen": "Columna rehecha con más objetividad: razones del Ministerio y de Murcia, auto del TSJ, lo que funcionó y lo que falta, y descarga iniciada el 17-12. Corrige que las razones técnicas sí se publicaron el 27-11. Imagen nueva: el remolcador Clara Campoamor."
+ }
 }
