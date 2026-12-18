@@ -1,0 +1,221 @@
+{
+    "id": "la-ue-acuerda-que-los-camiones-de-44-toneladas-crucen-fronte-w4hn",
+    "geo": {
+        "lat": 50.8449,
+        "lon": 4.3817,
+        "place": "Bruselas"
+    },
+    "why": "Elimina una contradicción que encarecía la exportación por carretera: el mismo camión podía llevar 44 toneladas a ambos lados de la frontera y solo 40 para cruzarla. A cambio, pone fecha al final de esa ventaja para el diésel.",
+    "date": "2026-12-18",
+    "kind": "noticia",
+    "modo": "logistica",
+    "next": "El Parlamento debe refrendar el acuerdo y las dos instituciones, adoptarlo formalmente tras la revisión jurídica. Después, los Estados dispondrán de dos años para transponerlo. Desde el 1 de diciembre de 2029, el pesaje a bordo será condición para el peso adicional de los vehículos nuevos de cero emisiones.",
+    "risk": "rutinaria",
+    "tags": [
+        "Consejo de la UE",
+        "Parlamento Europeo",
+        "Comisión Europea",
+        "pesos y dimensiones",
+        "44 toneladas",
+        "megacamiones",
+        "transporte internacional por carretera"
+    ],
+    "image": {
+        "alt": "Edificio Justus Lipsius, sede del Consejo de la Unión Europea en Bruselas (imagen de archivo)",
+        "src": "img/consejo-ue-justus-lipsius.jpg",
+        "credit": "JLogan",
+        "source": "https://commons.wikimedia.org/wiki/File:Justus_Lipsius_tout_le_nord-est_689.jpg",
+        "license": "CC BY 3.0",
+        "orig_src": "img/consejo-ue-justus-lipsius.jpg"
+    },
+    "medio": "tierra",
+    "modos": [
+        "mercancias-carretera",
+        "autobus"
+    ],
+    "temas": [
+        "regulacion"
+    ],
+    "title": "La UE permitirá que los camiones de 44 toneladas crucen fronteras, con fecha de caducidad para el diésel",
+    "actors": "El Consejo de la UE, bajo presidencia irlandesa; el Parlamento Europeo, que debe ratificar el texto; la Comisión Europea, autora de la propuesta de 2023; los Estados miembros, que conservan la última palabra sobre megacamiones; la Unión Internacional de Transportes por Carretera (IRU).",
+    "author": "G. Jordan",
+    "kicker": "Regulación · Pesos y dimensiones",
+    "status": "publicado",
+    "body_md": "El Consejo de la Unión Europea y el Parlamento Europeo alcanzaron el 16 de diciembre un acuerdo provisional para revisar la Directiva 96/53/CE, que fija los pesos y las dimensiones máximos de los vehículos pesados. Los conjuntos de 44 toneladas podrán cruzar las fronteras entre países que ya los autorizan en su tráfico interior. El permiso caduca por fases: los camiones de cinco ejes lo conservarán dos años desde que venza la transposición, los de seis, hasta el final de 2034, y desde el 1 de enero de 2035 solo lo tendrán los de cero emisiones y los del transporte intermodal.\n\n## Los hechos\n\nLa [nota del Consejo](https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/council-and-parliament-agree-on-updated-rules-for-weights-and-dimensions-of-heavy-duty-vehicles/) resume el pacto en cinco decisiones. La primera es la frontera: un Estado que permite pesos superiores en casa no podrá negárselos al tráfico internacional que cumpla sus condiciones nacionales.\n\nLa segunda es la compensación técnica. Un vehículo de cero emisiones podrá pesar más, para absorber baterías o depósitos de hidrógeno, y medir hasta 0,90 metros más, siempre que no aumente la longitud de carga. La tercera favorece al contenedor: 15 centímetros adicionales para los de 45 pies y metro y medio para los de 48.\n\nLa cuarta ordena los megacamiones, los conjuntos euromodulares. Cada Estado decide si los admite y en qué condiciones, y podrá hacer pruebas de hasta siete años. La quinta afecta al control: los vehículos con pesaje a bordo transmitirán el peso del conjunto a los agentes en carretera. Será obligatorio para beneficiarse del peso adicional de cero emisiones en los vehículos matriculados por primera vez desde el 1 de diciembre de 2029, y el dato solo servirá para señalar posibles excesos.\n\nLos permisos especiales pasarán a tramitarse por vía digital, con una ventanilla nacional en cada país y una web de la Comisión que las enlace.\n\n## El contexto\n\nHasta ahora la directiva fijaba en 40 toneladas, con excepciones para el transporte intermodal, el tope general del tráfico internacional. Más de la mitad de las mercancías de la Unión viaja por carretera, recuerda la [Comisión Europea](https://transport.ec.europa.eu/news-events/news/commission-welcomes-agreement-modernising-eu-rules-weights-and-dimensions-heavy-duty-vehicles-2026-12-16_en), que subraya otro cambio: los conjuntos más pesados o más largos podrán encadenar más de una frontera sin acuerdos bilaterales.\n\nLa negociación ha durado tres años y medio. La Comisión presentó su propuesta en julio de 2023. El Parlamento fijó posición el 12 de marzo de 2024, con la eurodiputada española Isabel García Muñoz como ponente. El Consejo tardó hasta el 4 de diciembre de 2025. Francia se resistió hasta el final a abrir la frontera a las 44 toneladas, [según Agence Europe](https://agenceurope.eu/en/bulletin/article/14006/18/from-2035-44-tonne-heavy-duty-vehicles-to-travel-between-eu-countries-only-if-they-are-zero-emission). El calendario distingue por ejes: un conjunto de seis reparte mejor la carga y castiga menos el firme.\n\n## El caso español\n\nEspaña llega con la norma interior ya cambiada. La [Orden PJC/780/2025](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-15231), de 21 de julio, elevó a 44 toneladas la masa máxima de los vehículos articulados de cinco o más ejes y de los trenes de carretera formados por un vehículo de motor de tres ejes y un remolque de dos o tres. El nuevo límite se aplica desde el 23 de octubre de 2025.\n\n**Los dos corredores.** Portugal y Francia también admiten 44 toneladas, de modo que los pasos de Irún, La Jonquera y la frontera portuguesa entran de lleno en el acuerdo, como recoge [Información Logística](https://informacionlogistica.com/la-ue-abre-las-fronteras-a-las-44-toneladas-con-plazo-y-condiciones/). Son cuatro toneladas más por viaje en mercancía densa, un 10 % sobre el conjunto cargado.\n\n**Los megacamiones.** La orden española permite conjuntos euromodulares de más peso y longitud por itinerarios autorizados. Nada obliga a Francia o a Portugal a recibirlos: el acuerdo deja esa decisión a cada Estado.\n\n## Autobuses y autocares\n\nLa directiva también regula los vehículos de viajeros, y la nota del Consejo no los menciona. La referencia disponible es la [posición negociadora](https://data.consilium.europa.eu/doc/document/ST-15611-2025-INIT/es/pdf) que el Consejo llevó a las conversaciones hace un año. Proponía sumar media tonelada al límite de 19,5 del autobús de dos ejes cuando fuera de cero emisiones, y dos toneladas al de 28 del articulado de tres ejes. También dejaba fuera de la directiva los autobuses con más de una articulación, que quedarían en manos de cada Estado.\n\nEse documento no es el acuerdo. El texto pactado existe como documento del Consejo de difusión restringida, sin versión pública, y los valores definitivos para los vehículos de viajeros no se conocerán hasta que se difunda. Un operador que prepare un pliego de autobuses eléctricos no debería dar por buenas esas cifras.\n\n## Qué cambia para el sector\n\n**Para el transportista**, la ventaja es inmediata y perecedera. Quien compre hoy una tractora para un conjunto de cinco ejes obtendrá dos años de 44 toneladas internacionales. Si el texto se publica en 2027, la transposición vencería en 2029 y ese permiso, en 2031, según el cálculo de MOTICIAS sobre los plazos del acuerdo. Invertir en seis ejes amplía el horizonte hasta 2034.\n\n**Para el cargador**, baja el número de viajes en materiales de construcción, líquidos, siderurgia o agroalimentario a granel. No cambia nada para la carga voluminosa, que llena el remolque antes de alcanzar el peso.\n\n**Para el titular de la carretera**, sube la exigencia sobre firmes y puentes. El acuerdo le permite limitar las ventajas a la capacidad de su infraestructura, una cláusula que obliga a tener inventario y criterio.\n\n**Para el ferrocarril**, la lectura es ambigua. Una carretera que carga un 10 % más compite mejor en los tráficos pesados, pero desde 2035 el transporte intermodal será una de las dos únicas vías para cruzar con 44 toneladas.\n\n## El calendario\n\n- 11 de julio de 2023: propuesta de la Comisión, COM(2023) 445.\n- 12 de marzo de 2024: posición del Parlamento en primera lectura.\n- 4 de diciembre de 2025: posición negociadora del Consejo.\n- 16 de diciembre de 2026: acuerdo provisional, con el respaldo del Consejo.\n- Dos años desde la publicación: plazo de transposición.\n- 1 de diciembre de 2029: pesaje a bordo como condición para el peso adicional de cero emisiones.\n- 31 de diciembre de 2034: último día de los conjuntos de seis ejes de combustión a 44 toneladas en tráfico internacional.\n\n## Lo que hay que vigilar\n\nEl Parlamento no ha votado. La IRU celebró que se retiren barreras antiguas; los fabricantes habían pedido a finales de noviembre que se rechazara el compromiso. Ese desacuerdo se medirá en el pleno, todavía sin fecha publicada. La segunda incógnita es el anexo, con los pesos por configuración de ejes y los de los autobuses. La tercera es española: el Gobierno deberá decidir si adapta de nuevo el Reglamento General de Vehículos y qué trato da en la red del Estado a los conjuntos que lleguen de Francia y Portugal.",
+    "doc_ref": "Directiva 96/53/CE · COM(2023) 445",
+    "section": "regulacion",
+    "sources": [
+        {
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/council-and-parliament-agree-on-updated-rules-for-weights-and-dimensions-of-heavy-duty-vehicles/",
+            "kind": "oficial",
+            "title": "Council and Parliament agree on updated rules for weights and dimensions of heavy-duty vehicles (en inglés)",
+            "outlet": "Consejo de la UE",
+            "accessed": "2026-12-18",
+            "published": "2026-12-16"
+        },
+        {
+            "url": "https://transport.ec.europa.eu/news-events/news/commission-welcomes-agreement-modernising-eu-rules-weights-and-dimensions-heavy-duty-vehicles-2026-12-16_en",
+            "kind": "oficial",
+            "title": "Commission welcomes agreement on modernising EU rules on weights and dimensions of heavy-duty vehicles (en inglés)",
+            "outlet": "Comisión Europea, DG Movilidad y Transportes",
+            "accessed": "2026-12-18",
+            "published": "2026-12-16"
+        },
+        {
+            "url": "https://data.consilium.europa.eu/doc/document/ST-15611-2025-INIT/es/pdf",
+            "kind": "oficial",
+            "title": "Propuesta de Directiva que modifica la Directiva 96/53/CE, documento ST 15611/25",
+            "outlet": "Consejo de la UE",
+            "accessed": "2026-12-18",
+            "published": ""
+        },
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-15231",
+            "kind": "oficial",
+            "title": "Orden PJC/780/2025, de 21 de julio, por la que se modifican los anexos II, IX, X y XVIII del Reglamento General de Vehículos (BOE-A-2025-15231)",
+            "outlet": "BOE",
+            "accessed": "2026-12-18",
+            "published": "2025-07-23"
+        },
+        {
+            "url": "https://agenceurope.eu/en/bulletin/article/14006/18/from-2035-44-tonne-heavy-duty-vehicles-to-travel-between-eu-countries-only-if-they-are-zero-emission",
+            "kind": "medios",
+            "title": "From 2035, 44-tonne heavy-duty vehicles to travel between EU countries only if they are 'zero-emission' (en inglés)",
+            "outlet": "Agence Europe",
+            "accessed": "2026-12-18",
+            "published": "2026-12-17"
+        },
+        {
+            "url": "https://informacionlogistica.com/la-ue-abre-las-fronteras-a-las-44-toneladas-con-plazo-y-condiciones/",
+            "kind": "medios",
+            "title": "La UE abre las fronteras a las 44 toneladas, con plazo y condiciones",
+            "outlet": "Información Logística",
+            "accessed": "2026-12-18",
+            "published": "2026-12-17"
+        },
+        {
+            "url": "https://www.guitrans.eus/2026/12/17/el-consejo-y-el-parlamento-europeos-alcanzan-un-acuerdo-provisional-que-contempla-el-transporte-transfronterizo-con-44-toneladas/",
+            "kind": "medios",
+            "title": "El Consejo y el Parlamento europeos alcanzan un acuerdo provisional que contempla el transporte transfronterizo con 44 toneladas",
+            "outlet": "Guitrans",
+            "accessed": "2026-12-18",
+            "published": "2026-12-17"
+        },
+        {
+            "url": "https://fleetintel.ai/eu-truck-weights-dimensions-coreper-16-december-final-deal/",
+            "kind": "medios",
+            "title": "EU truck weights and dimensions: Coreper to examine final deal on 16 December (en inglés)",
+            "outlet": "FleetIntel",
+            "accessed": "2026-12-18",
+            "published": "2026-12-15"
+        },
+        {
+            "url": "https://data.consilium.europa.eu/doc/document/ST-10214-2024-INIT/es/pdf",
+            "kind": "oficial",
+            "title": "Informe de situación sobre la propuesta de Directiva de pesos y dimensiones, documento ST 10214/24",
+            "outlet": "Consejo de la UE",
+            "accessed": "2026-12-18",
+            "published": ""
+        }
+    ],
+    "submodo": "logistica-tierra",
+    "summary": "El Consejo y el Parlamento Europeo cerraron el 16 de diciembre un acuerdo provisional para revisar la Directiva 96/53/CE. Los camiones de 44 toneladas podrán circular entre países que ya admiten ese peso, con un calendario que excluye primero a los cinco ejes y, desde 2035, a los de combustión fuera del transporte intermodal. Los vehículos de cero emisiones ganan peso y hasta 90 centímetros. España autoriza las 44 toneladas desde octubre de 2025. Faltan el voto del Parlamento y dos años de transposición.",
+    "campaign": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Peso máximo transfronterizo entre países que lo admiten",
+            "value": "44 toneladas",
+            "source": "Agence Europe, 17-12-2026, sobre el acuerdo del Consejo y el Parlamento"
+        },
+        {
+            "label": "Conjuntos de cinco ejes de combustión",
+            "value": "Dos años desde el fin de la transposición",
+            "source": "Consejo de la UE, 16-12-2026"
+        },
+        {
+            "label": "Conjuntos de seis ejes de combustión",
+            "value": "Hasta el 31-12-2034",
+            "source": "Consejo de la UE, 16-12-2026"
+        },
+        {
+            "label": "Longitud adicional para cero emisiones",
+            "value": "Hasta 0,90 m, sin aumentar la carga",
+            "source": "Consejo de la UE, 16-12-2026"
+        },
+        {
+            "label": "Contenedores de 45 y 48 pies",
+            "value": "+15 cm y +1,5 m",
+            "source": "Consejo de la UE, 16-12-2026"
+        },
+        {
+            "label": "Pesaje a bordo obligatorio para el peso adicional",
+            "value": "Vehículos matriculados desde el 1-12-2029",
+            "source": "Consejo de la UE, 16-12-2026"
+        },
+        {
+            "label": "44 toneladas en el tráfico interior español",
+            "value": "Desde el 23-10-2025",
+            "source": "Orden PJC/780/2025, BOE-A-2025-15231"
+        }
+    ],
+    "key_fact": "1 de enero de 2035: fin de las 44 toneladas transfronterizas para el diésel, salvo en transporte intermodal",
+    "reg_kind": "propuesta de directiva (acuerdo provisional)",
+    "subtitle": "Los conjuntos de cinco ejes tendrán dos años de margen y los de seis, hasta finales de 2034; el texto definitivo, con los valores para autobuses, sigue sin publicarse",
+    "timeline": [
+        {
+            "date": "2023-07-11",
+            "text": "La Comisión propone revisar la Directiva 96/53/CE, COM(2023) 445"
+        },
+        {
+            "date": "2024-03-12",
+            "text": "El Parlamento Europeo aprueba su posición en primera lectura"
+        },
+        {
+            "date": "2025-10-23",
+            "text": "Las 44 toneladas se aplican en el tráfico interior español"
+        },
+        {
+            "date": "2025-12-04",
+            "text": "El Consejo acuerda su posición negociadora"
+        },
+        {
+            "date": "2026-12-16",
+            "text": "Acuerdo provisional entre el Consejo y el Parlamento"
+        },
+        {
+            "date": "2029-12-01",
+            "text": "El pesaje a bordo condiciona el peso adicional de los vehículos nuevos de cero emisiones"
+        },
+        {
+            "date": "2034-12-31",
+            "text": "Último día de los seis ejes de combustión a 44 toneladas en tráfico internacional"
+        },
+        {
+            "date": "2035-01-01",
+            "text": "Solo cero emisiones e intermodal a 44 toneladas entre Estados"
+        }
+    ],
+    "authority": "Consejo de la UE y Parlamento Europeo",
+    "relevance": "ALTA",
+    "seo_title": "44 toneladas entre países de la UE: plazos y condiciones",
+    "subsector": "carretera",
+    "event_date": "2026-12-16",
+    "fiabilidad": "primaria",
+    "author_note": null,
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Rutinaria: nota oficial del Consejo de la UE y de la Comisión Europea, con la orden española del BOE; los valores para autobuses se presentan como la posición de 2025, no como el acuerdo.",
+    "territorios": [
+        "ue",
+        "estado"
+    ],
+    "published_at": "2026-12-18T07:21:59+01:00",
+    "relevance_for": "Transportistas con tráfico internacional, cargadores, operadores logísticos e intermodales, fabricantes de camiones y autobuses, titulares de carreteras y autoridades de inspección.",
+    "published_time": "07:21",
+    "tipo_contenido": "noticia",
+    "seo_description": "Acuerdo provisional de la UE: los camiones de 44 toneladas cruzarán fronteras, con plazos para cinco y seis ejes y solo cero emisiones desde 2035.",
+    "taxonomia_manual": true,
+    "motivo_importante": "",
+    "importancia_agente": 4
+}

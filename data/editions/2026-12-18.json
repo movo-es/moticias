@@ -1,0 +1,146 @@
+{
+    "date": "2026-12-18",
+    "number": 42,
+    "ticker": [
+        {
+            "ref": "BOE-A-2026-26554",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26554",
+            "text": "El Estado aportará 8.228 millones a Adif Alta Velocidad entre 2026 y 2030"
+        },
+        {
+            "ref": "BOE-A-2026-26555",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26555",
+            "text": "El Estado aportará 10.511 millones a Adif entre 2026 y 2030 para la red convencional"
+        },
+        {
+            "ref": "BOE-B-2026-41461",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41461",
+            "text": "Air Nostrum y Mel Air volarán con obligación de servicio público desde Badajoz a Madrid y Barcelona por 12,4 millones"
+        },
+        {
+            "ref": "BOE-B-2026-41463",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41463",
+            "text": "Adif adjudica por 7,5 millones la seguridad de los túneles de alta velocidad de Córdoba, Málaga y Granada"
+        },
+        {
+            "ref": "BOE-B-2026-41464",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41464",
+            "text": "Adif rehace por emergencia la subestación de Miranda de Ebro tras un incendio"
+        },
+        {
+            "ref": "BOE-B-2026-41466",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41466",
+            "text": "Adif licita por 4 millones la alimentación eléctrica de la señalización entre Badalona y Mataró"
+        },
+        {
+            "ref": "BOE-B-2026-41467",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41467",
+            "text": "Adif retrasa al 22 de diciembre la apertura de ofertas de la estación de A Coruña"
+        },
+        {
+            "ref": "BOE-B-2026-41495",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41495",
+            "text": "Adif inicia las expropiaciones para suprimir un paso a nivel en Guardo (Palencia)"
+        },
+        {
+            "ref": "BOE-B-2026-41498",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41498",
+            "text": "Pasaia desiste del concurso de la terminal polivalente del muelle de Lezo y aprueba pliegos nuevos"
+        },
+        {
+            "ref": "BOE-B-2026-41499",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41499",
+            "text": "Baleares cambia los pliegos del Bus Nàutic de Palma y reabre el plazo"
+        }
+    ],
+    "lead_id": "el-estado-compromete-18-739-millones-con-adif-y-adif-av-hast-j2fb",
+    "document": {
+        "ref": "BOE-A-2026-26554",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26554",
+        "date": "2026-12-18",
+        "title": "Convenio con ADIF-Alta Velocidad para la sostenibilidad económica de las infraestructuras ferroviarias que integran su red, 2026-2030",
+        "kicker": "Documento del día · Financiación ferroviaria",
+        "source": "BOE",
+        "summary": "Cláusula tercera: el mantenimiento sube de 513 millones de euros en 2026 a 629 en 2030 y los cánones se fijan con la metodología de la CNMC.\nCláusula cuarta: las aportaciones del Estado son importes máximos, con cargo a las partidas del Presupuesto de cada año.\nCláusula novena: cada ejercicio se liquida con informe de la Intervención General de la Administración del Estado.\nCláusula undécima: si desde 2027 las ventas no cubren la parte exigida de los costes, la entidad presentará un plan para gastar menos o ingresar más.\nAnexo, cuadros 2.1 y 9: 6.865 millones de inversión sin IVA y un máximo del 2,50 % de trenes de larga distancia con más de cinco minutos de retraso imputable en 2030."
+    },
+    "boe_range": [
+        "2026-12-18",
+        "2026-12-18"
+    ],
+    "closed_at": "07:38",
+    "boe_series": {
+        "2026-12-03": {
+            "lic": 7,
+            "disp": 1,
+            "total": 16
+        },
+        "2026-12-04": {
+            "lic": 8,
+            "disp": 4,
+            "total": 23
+        },
+        "2026-12-05": {
+            "lic": 0,
+            "disp": 0,
+            "total": 1
+        },
+        "2026-12-07": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-12-08": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-12-09": {
+            "lic": 7,
+            "disp": 7,
+            "total": 23
+        },
+        "2026-12-10": {
+            "lic": 4,
+            "disp": 3,
+            "total": 13
+        },
+        "2026-12-11": {
+            "lic": 5,
+            "disp": 2,
+            "total": 10
+        },
+        "2026-12-12": {
+            "lic": 0,
+            "disp": 3,
+            "total": 4
+        },
+        "2026-12-14": {
+            "lic": 18,
+            "disp": 1,
+            "total": 27
+        },
+        "2026-12-15": {
+            "lic": 11,
+            "disp": 4,
+            "total": 29
+        },
+        "2026-12-16": {
+            "lic": 5,
+            "disp": 0,
+            "total": 12
+        },
+        "2026-12-17": {
+            "lic": 21,
+            "disp": 2,
+            "total": 25
+        },
+        "2026-12-18": {
+            "lic": 7,
+            "disp": 2,
+            "total": 15
+        }
+    },
+    "analysis_id": "una-base-un-pliego-y-un-preconcurso-h8wr",
+    "ticker_label": "Boletines",
+    "note_metodologica": "Edición nº 42 de MOTICIAS, cerrada a las 07:38 (CET) del viernes 18 de diciembre de 2026. Siete piezas: seis noticias y un análisis. Periodo barrido en el BOE: el sumario del viernes 18 (núm. 313), con dos convenios de transporte y diez referencias seleccionadas. Fuentes primarias abiertas en esta sesión: los dos convenios ferroviarios publicados hoy en el BOE, con sus anexos, y los del periodo 2021-2025; las notas del Consejo de la Unión Europea y de la Comisión Europea sobre pesos y dimensiones, y la orden española de 2025; el informe anual y el registro de declaraciones del regulador francés del transporte; el anuncio de licitación de las concesiones andaluzas en el Diario Oficial de la Unión Europea, la nota del consorcio de transporte de Málaga y el informe de la Cámara de Cuentas de Andalucía; la resolución de la CNMC sobre los activos marítimos de Canarias y la nota de la naviera; la nota del fabricante ferroviario y la información oficial saudí; y, para el análisis, el borrador europeo de directrices de ayudas al transporte aéreo, el Reglamento (CE) 1008/2008 y la Ley Concursal. La noticia sobre la red de autobuses en Francia se apoya en el comunicado de las empresas tal como lo difundió la prensa citada en el texto, porque no se localizó publicado en sus webs; el mercado y las reglas proceden del regulador. La concesión Málaga–Algeciras entró en servicio el lunes 14 y MOTICIAS no la había contado. Los porcentajes y las sumas señalados como cálculo son de la redacción. La búsqueda de noticias y los borradores se apoyan en inteligencia artificial bajo supervisión editorial."
+}
