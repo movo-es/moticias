@@ -77,7 +77,7 @@
  "published_time": "07:27",
  "relevance": "ALTA",
  "relevance_for": "Empresas de autobús y autocar, especialmente pymes; grupos con flota grande; Renfe y Adif; administraciones que planifican cortes por obras; viajeros de líneas con obras programadas.",
- "review_note": "Crítica: trata el mercado del autobús en el que opera Movenbus y una disputa abierta entre Renfe y dos patronales ante el TACRC, con juicio sobre el diseño del concurso; lleva la nota de intereses.",
+ "review_note": "Crítica: trata el mercado del autobús en el que opera Movenbus y una disputa abierta entre Renfe y dos patronales ante el TACRC, con juicio sobre el diseño del concurso; lleva la nota de intereses. Publicada el 18-12-2026 por la regla del editor jefe de esa fecha: lo crítico se publica y se le avisa.",
  "risk": "critica",
  "scope": "Autobús y carretera",
  "section": "analisis",
@@ -133,7 +133,7 @@
    "url": "https://www.merca2.es/2026/03/17/renfe-alsa-avanza-autobuses-2360818/"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "autobus",
  "subsector": "autobús",
  "subtitle": "Renfe concentra en dos contratos de ocho años los cortes por obras, que se conocen con meses de antelación, y Anetra y Fenadismer vuelven al tribunal",
@@ -182,5 +182,12 @@
  ],
  "tipo_contenido": "editorial",
  "title": "Lo previsible, en dos lotes",
- "why": "El gasto en planes alternativos se ha multiplicado en cinco años y un tercio de los procedimientos quedaban desiertos. Cómo se reparta el nuevo contrato decide si ese mercado lo atienden muchas empresas medianas o una sociedad con capital público."
+ "why": "El gasto en planes alternativos se ha multiplicado en cinco años y un tercio de los procedimientos quedaban desiertos. Cómo se reparta el nuevo contrato decide si ese mercado lo atienden muchas empresas medianas o una sociedad con capital público.",
+ "revisiones": [
+  {
+   "en": "2026-12-18T10:24:58+01:00",
+   "por": "redacción horaria",
+   "accion": "publicar por instrucción del editor jefe (18-12-2026)"
+  }
+ ]
 }

@@ -1,0 +1,3 @@
+- [x] Publicar la pieza de la huelga del 15 de enero y las cinco de diciembre que siguen vigentes
+- [x] Cambiar la regla en CLAUDE.md, el vertical, las tareas, los comandos, el manual y las specs
+- [x] Pasar las pruebas sin red (agenda, comprobador y guía ya fallaban antes de este cambio)

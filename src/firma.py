@@ -7,8 +7,8 @@
 - Solo firman con su nombre las piezas importantes: análisis o reportajes con `relevance` ALTA que además cumplan uno de los
   `motivos_importante` del vertical (o que el editor jefe marque a mano con `firma_editor_jefe: true`).
 - Lo demás —noticias, reportajes, análisis corrientes y piezas críticas— lo firma la redacción («G. Jordan, Redactor
-  responsable»). Firmar y aprobar son cosas distintas: una pieza crítica sigue esperando la aprobación del editor jefe
-  (`status: pendiente`, `risk: critica`) aunque la firme la redacción.
+  responsable»). Desde el 18-12-2026 nada espera aprobación: una pieza crítica (`risk: critica`) se publica y se avisa al
+  editor jefe para que pueda retirarla.
 
 Uso:
   python3 -I src/firma.py informe [--fecha AAAA-MM-DD]       cupo de los últimos 30 días

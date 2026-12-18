@@ -9,17 +9,22 @@ moticias.com tiene un menú compacto con acceso directo a medios y sus modos, lo
 - ENTONCES se abre una hoja inferior con «Todo tierra» y cada modo con su número de piezas, y se cierra al tocar fuera o con Escape
 
 ### Requisito: La voz del editor
-Las columnas de opinión del editor jefe se marcan «Opinión · La voz del editor», van firmadas «Rainer Uphoff», tienen su página y no cuentan en su cupo de firma. Los sábados se proponen dos o tres; solo se publica lo que el editor jefe aprueba (texto e imagen), el lunes a las 08:00. Ninguna columna sale sin imagen de portada (decisión de Rainer, 30-11-2026).
+Las columnas de opinión del editor jefe se marcan «Opinión · La voz del editor», van firmadas «Rainer Uphoff», tienen su página y no cuentan en su cupo de firma. Los sábados se preparan dos o tres, que salen solas el lunes a las 08:00 con aviso previo al editor jefe (cambio `publicacion-automatica-con-aviso`, 18-12-2026). Ninguna columna sale sin imagen de portada (decisión de Rainer, 30-11-2026).
 
 #### Escenario: columna sin imagen
 - DADO una columna pendiente sin imagen de portada
 - CUANDO el editor jefe la abre en la tarjeta de «La voz del editor»
 - ENTONCES no puede aprobarla (el servidor también lo impide) y el gestor le ofrece «Pedir imagen», que encarga a la redacción buscarla
 
-#### Escenario: sin aprobación
-- DADO una propuesta del sábado
-- CUANDO el editor jefe no la aprueba
-- ENTONCES sigue en borrador y no se publica
+#### Escenario: sin respuesta del editor jefe
+- DADO una columna del sábado, con imagen, programada para el lunes y avisada
+- CUANDO el editor jefe no hace nada
+- ENTONCES se publica el lunes a las 08:00
+
+#### Escenario: retirada antes del lunes
+- DADO una columna programada
+- CUANDO el editor jefe pulsa «Retirar» en el gestor
+- ENTONCES vuelve a borrador en Ghost y no se publica
 
 #### Escenario: aprobación
 - DADO una propuesta con imagen
@@ -27,12 +32,12 @@ Las columnas de opinión del editor jefe se marcan «Opinión · La voz del edit
 - ENTONCES la pieza queda programada en Ghost para el lunes siguiente a las 08:00 (Europe/Madrid)
 
 ### Requisito: La voz del editor desde el gestor (cambio `voz-desde-el-panel`, 16-11-2026)
-La tarjeta «La voz del editor» está siempre arriba de la «Cola» del editor jefe. Desde ella encarga el borrador de una columna a la redacción (tema y enfoque) o la escribe él mismo; en los dos casos la columna queda pendiente. Al aprobar elige si sale en el momento o el lunes a las 08:00. Solo el editor jefe escribe, encarga y aprueba.
+La tarjeta «La voz del editor» está siempre arriba de la «Cola» del editor jefe. Desde ella encarga el borrador de una columna a la redacción (tema y enfoque) o la escribe él mismo; la encargada sale programada para el lunes, con aviso (18-12-2026); la que escribe él queda pendiente hasta que la publica. Al aprobar elige si sale en el momento o el lunes a las 08:00. Solo el editor jefe escribe, encarga y aprueba.
 
 #### Escenario: encargar el borrador
 - DADO el editor jefe en `app.moticias.com/gestor/?vista=cola&voz=nueva`
 - CUANDO escribe el tema y su enfoque y pulsa «Encargar»
-- ENTONCES queda un encargo para la redacción horaria, que deja en la tarjeta una propuesta pendiente con fuentes e imagen candidata y no publica nada
+- ENTONCES queda un encargo para la redacción horaria, que deja la columna con fuentes e imagen programada para el lunes a las 08:00 y avisa al editor jefe
 
 #### Escenario: escribirla él mismo
 - DADO un título y un texto de al menos 120 palabras

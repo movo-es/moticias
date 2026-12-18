@@ -185,7 +185,7 @@
   "editor_jefe_role": "Editor jefe de MOTICIAS",
   "approval": {
    "routine": "ninguna (publicación directa)",
-   "critical": "editor jefe, antes de publicar",
+   "critical": "ninguna (publicación directa) y aviso inmediato al editor jefe para que pueda retirarla (decisión de Rainer, 18-12-2026)",
    "quick_fix": "botón editar/retirar en el visor del editor"
   },
   "routine_requires": "al menos una fuente oficial, o dos fuentes profesionales de confianza (docs/fuentes.md) que coincidan",
@@ -199,7 +199,7 @@
   ],
   "firma_editor_jefe": {
    "decidido": "2026-11-09",
-   "regla": "El nombre del editor jefe firma como mucho el 10 % de las piezas de los últimos 30 días (objetivo 7 %), y solo las importantes. Todo lo demás, incluidas las piezas críticas que esperan su aprobación, lo firma la redacción. Firmar no es aprobar: la aprobación no cambia.",
+   "regla": "El nombre del editor jefe firma como mucho el 10 % de las piezas de los últimos 30 días (objetivo 7 %), y solo las importantes. Todo lo demás, incluidas las piezas críticas, lo firma la redacción. Nada espera su aprobación (18-12-2026): lo crítico y lo que lleva su nombre se publica y se le avisa.",
    "max_pct": 10,
    "objetivo_pct": 7,
    "ventana_dias": 30,
@@ -2756,11 +2756,11 @@
  "voz_del_editor": {
   "decidido": "2026-11-16",
   "cambio": "menu-y-voz-del-editor",
-  "regla": "Temas espinosos con el enfoque y el estilo del editor jefe, firmados «Rainer Uphoff» y marcados como opinión («Opinión · La voz del editor»). Los sábados a las 08:00 (Europe/Madrid) una tarea en la nube propone dos o tres temas según lo más debatido de la semana, cada uno con enfoque, borrador e imagen candidata con crédito y licencia. Texto e imagen necesitan siempre su aprobación (aprobar, editar o pedir otra versión); sin aprobación no se publica nada. Lo aprobado sale el lunes siguiente a las 08:00, programado en Ghost, o en el momento si el editor jefe elige «Publicar ahora».",
+  "regla": "Temas espinosos con el enfoque y el estilo del editor jefe, firmados «Rainer Uphoff» y marcados como opinión («Opinión · La voz del editor»). Los sábados a las 08:00 (Europe/Madrid) una tarea en la nube propone dos o tres temas según lo más debatido de la semana, cada uno con enfoque, borrador e imagen candidata con crédito y licencia. Salen solas el lunes siguiente a las 08:00, programadas en Ghost, y se avisa al editor jefe al prepararlas para que pueda editarlas o retirarlas antes (decisión de Rainer, 18-12-2026). Sin imagen de portada no sale ninguna. Las que escribe él mismo en el gestor las publica él.",
   "kind": "opinion",
   "tipo_contenido": "editorial",
   "autor": "Rainer Uphoff",
-  "publicar": "lunes 08:00 Europe/Madrid, o ahora si el editor jefe lo elige al aprobar",
+  "publicar": "lunes 08:00 Europe/Madrid, sin esperar aprobación y con aviso al editor jefe",
   "propuestas_por_semana": [
    2,
    3

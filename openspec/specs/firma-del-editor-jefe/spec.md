@@ -13,11 +13,11 @@ El nombre del editor jefe firma como mucho el `max_pct` (10 %) de las piezas pub
 
 #### Escenario: análisis importante con cupo
 - CUANDO el análisis es de relevancia ALTA, tiene `motivo_importante` y queda cupo hasta el objetivo
-- ENTONCES lo firma «Rainer Uphoff, Editor jefe de MOTICIAS» y queda `pendiente` hasta su aprobación.
+- ENTONCES lo firma «Rainer Uphoff, Editor jefe de MOTICIAS» y se publica, con aviso al editor jefe para que pueda retirarla (18-12-2026).
 
 #### Escenario: el editor jefe quiere firmar sin cupo
 - CUANDO el editor jefe pide en el gestor su firma y ya está en el tope del 10 %
 - ENTONCES el gestor se niega y lo dice; la firma sigue siendo de la redacción.
 
-### Requisito: firmar no es aprobar
-Una pieza crítica (`risk: critica`) espera la aprobación del editor jefe aunque la firme la redacción.
+### Requisito: nada espera aprobación
+Una pieza crítica (`risk: critica`) se publica sin esperar al editor jefe, la firme quien la firme, y se le avisa para que pueda retirarla (cambio `publicacion-automatica-con-aviso`, 18-12-2026).
