@@ -66,7 +66,7 @@
  "reg_kind": null,
  "relevance": "MEDIA",
  "relevance_for": "Operadores de transporte con venta digital y cuentas de cliente, Adif, delegados de protección de datos y responsables de ciberseguridad del sector, Ministerio de Transportes, AEPD y asociaciones de usuarios.",
- "review_note": "Crítica: trata de una violación de seguridad de datos personales y señala que Renfe cambió el alcance comunicado (implicaciones legales; atribuye conducta a una empresa con nombre). Fuente primaria: la notificación de Renfe; el relato de septiembre procede de El Español. Por el tope de tokens lleva cinco fuentes, una menos que el estándar.",
+ "review_note": "Crítica: trata de una violación de seguridad de datos personales y señala que Renfe cambió el alcance comunicado (implicaciones legales; atribuye conducta a una empresa con nombre). Fuente primaria: la notificación de Renfe; el relato de septiembre procede de El Español. Por el tope de tokens lleva cinco fuentes, una menos que el estándar. Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original.",
  "risk": "critica",
  "scope": "Movilidad urbana y tecnología",
  "section": "analisis",
@@ -112,7 +112,7 @@
    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-1192"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "ferrocarril",
  "subsector": "ferrocarril",
  "subtitle": "Renfe admite ahora que el acceso del 24 de septiembre pudo exponer DNI, NIE y contraseñas cifradas; en septiembre había hablado de nombres y correos",
@@ -156,5 +156,12 @@
  ],
  "tipo_contenido": "editorial",
  "title": "Dos meses para saber qué se llevaron",
- "why": "Es el primer reconocimiento público de que el ataque a Renfe alcanzó documentos de identidad y contraseñas, y muestra que la venta digital y las cuentas de cliente son ya infraestructura crítica del transporte, con obligaciones de notificación que no dependen de que se paren los trenes."
+ "why": "Es el primer reconocimiento público de que el ataque a Renfe alcanzó documentos de identidad y contraseñas, y muestra que la venta digital y las cuentas de cliente son ya infraestructura crítica del transporte, con obligaciones de notificación que no dependen de que se paren los trenes.",
+ "revisiones": [
+  {
+   "en": "2026-12-18T20:15:00+01:00",
+   "por": "redacción",
+   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)"
+  }
+ ]
 }

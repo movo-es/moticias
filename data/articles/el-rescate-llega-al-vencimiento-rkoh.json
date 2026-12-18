@@ -75,7 +75,7 @@
  "published_time": "07:42",
  "relevance": "ALTA",
  "relevance_for": "Aerolíneas, acreedores y gestores de fondos públicos, la SEPI y Cofides, AESA y la Dirección General de Aviación Civil, aeropuertos, agencias y turoperadores con billetes vendidos, y asesores de reestructuraciones.",
- "review_note": "Crítica: atribuye impagos y dificultades financieras a dos empresas con nombre, los datos de AlbaStar proceden de una sola fuente (Infobae, que cita al sindicato) y menciona una investigación judicial abierta; espera la aprobación del editor jefe.",
+ "review_note": "Crítica: atribuye impagos y dificultades financieras a dos empresas con nombre, los datos de AlbaStar proceden de una sola fuente (Infobae, que cita al sindicato) y menciona una investigación judicial abierta; espera la aprobación del editor jefe. Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original.",
  "risk": "critica",
  "scope": "Aéreo",
  "section": "analisis",
@@ -137,7 +137,7 @@
    "url": "https://www.infobae.com/espana/2026/11/17/la-aerolinea-espanola-que-recibio-15-millones-de-euros-publicos-y-ahora-se-niega-a-pagar-a-sus-trabajadores-el-dinero-era-publico-las-decisiones-fueron-privadas/"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "aerolineas",
  "subsector": "aéreo",
  "subtitle": "Plus Ultra recorta rutas y anuncia un despido colectivo con 19 millones de la SEPI vencidos desde marzo, y AlbaStar, apoyada con 15 millones del fondo de Cofides, ha dejado de volar: los fondos de 2020 y 2021 eran puentes temporales y hoy obligan al Estado a decidir cómo cobra",
@@ -198,5 +198,12 @@
  "tipo_contenido": "editorial",
  "title": "El rescate llega al vencimiento",
  "why": "Los fondos públicos creados en la pandemia llegan a sus vencimientos con dos aerolíneas en crisis: la decisión sobre el aplazamiento de Plus Ultra fijará cómo trata el Estado a sus deudores del sector y deja a la vista que el pasajero no tiene protección propia ante una insolvencia.",
- "fecha_limite": "2026-11-27"
+ "fecha_limite": "2026-11-27",
+ "revisiones": [
+  {
+   "en": "2026-12-18T20:15:00+01:00",
+   "por": "redacción",
+   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)"
+  }
+ ]
 }

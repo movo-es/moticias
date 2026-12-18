@@ -1,0 +1,4 @@
+- [x] 1.1 `cola_confirmar_solos` en el cron `web_reintentos` (compila; probado con la misma consulta en la base del 18-12-2026)
+- [x] 1.2 Confirmar los 70 temas que esperaban (encargos 12–81)
+- [x] 1.3 Publicar las 24 piezas pendientes con imagen
+- [x] 1.4 CLAUDE.md, cabecera de `src/cola.py` y spec `cola-del-editor`

@@ -75,7 +75,7 @@
  "published_time": "07:19",
  "relevance": "ALTA",
  "relevance_for": "Operadores de autobús y de mercancías por carretera, patronales y sindicatos del sector, administraciones titulares de concesiones, responsables de recursos humanos y de costes laborales, y equipos de relaciones institucionales que siguen la transición de Gobierno.",
- "review_note": "Crítica: análisis con juicio propio sobre la jubilación anticipada de los conductores profesionales y su coste para los operadores de autobús, mercado del transporte de viajeros por carretera en el que opera Movenbus; se apoya en siete normas y actos leídos en el BOE en esta sesión y no atribuye conductas a nadie. Espera la aprobación del editor jefe.",
+ "review_note": "Crítica: análisis con juicio propio sobre la jubilación anticipada de los conductores profesionales y su coste para los operadores de autobús, mercado del transporte de viajeros por carretera en el que opera Movenbus; se apoya en siete normas y actos leídos en el BOE en esta sesión y no atribuye conductas a nadie. Espera la aprobación del editor jefe. Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original.",
  "risk": "critica",
  "scope": "Autobús y carretera",
  "section": "analisis",
@@ -153,7 +153,7 @@
    "url": "https://trans.info/es/la-jubilacion-anticipada-de-los-conductores-se-atasca-y-ccoo-anuncia-huelgas-en-2026-y-2027-512815"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "autobus",
  "subsector": "autobús",
  "subtitle": "El Gobierno extendió en trece días los coeficientes de jubilación a todo el ferrocarril; los conductores profesionales esperan el informe de evaluación de su expediente, con CCOO en huelga el 23 y el 24 de diciembre y el calendario electoral en contra",
@@ -214,5 +214,12 @@
  ],
  "tipo_contenido": "editorial",
  "title": "El maquinista por decreto, el conductor por expediente",
- "why": "La jubilación anticipada de los conductores cambia a la vez la pirámide de edad de las plantillas y el coste de cotizar por ellas, y el expediente coincide con unas elecciones que pueden dejar que el silencio administrativo, desestimatorio, haga de resolución."
+ "why": "La jubilación anticipada de los conductores cambia a la vez la pirámide de edad de las plantillas y el coste de cotizar por ellas, y el expediente coincide con unas elecciones que pueden dejar que el silencio administrativo, desestimatorio, haga de resolución.",
+ "revisiones": [
+  {
+   "en": "2026-12-18T20:15:00+01:00",
+   "por": "redacción",
+   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)"
+  }
+ ]
 }

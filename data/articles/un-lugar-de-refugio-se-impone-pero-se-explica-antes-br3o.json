@@ -60,12 +60,17 @@
  "next": "Atraque y descarga del Med Emre en Escombreras en las próximas semanas; el recurso de Murcia sigue en el TSJ de Madrid; el nuevo Gobierno podrá revisar los planes de acogida.",
  "relevance": "ALTA",
  "relevance_for": "Autoridades portuarias y marítimas; comunidades autónomas costeras; navieras, aseguradoras y operadores de remolque y salvamento; industria portuaria de graneles líquidos.",
- "review_note": "Columna de opinión del editor jefe («La voz del editor»): espera su aprobación de texto e imagen en el gestor.",
+ "review_note": "Columna de opinión del editor jefe («La voz del editor»): espera su aprobación de texto e imagen en el gestor. Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original.",
  "revisiones": [
   {
    "accion": "propuesta de «La voz del editor» (tarea de los sábados); pendiente de la aprobación del editor jefe, texto e imagen",
    "en": "2026-12-05T08:00+01:00",
    "por": "redacción"
+  },
+  {
+   "en": "2026-12-18T20:15:00+01:00",
+   "por": "redacción",
+   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)"
   }
  ],
  "risk": "critica",
@@ -113,7 +118,7 @@
    "url": "https://www.iustel.com/diario_del_derecho_municipal/noticia.asp?ref_iustel=1271673"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "maritimo",
  "subsector": "maritimo",
  "subtitle": "La Marina Mercante impuso Cartagena como refugio del Med Emre y el TSJ de Madrid no lo ha frenado. La ley acierta al dar la decisión a una autoridad técnica; falla cuando los planes de acogida y la evaluación de cada caso no se conocen hasta la emergencia",
@@ -145,5 +150,6 @@
   "propuesta": 1,
   "semana": "2026-W50"
  },
- "why": "El caso Med Emre muestra que el sistema de lugares de refugio decide bien pero explica tarde, y el siguiente caso llegará a otro puerto y a otra comunidad."
+ "why": "El caso Med Emre muestra que el sistema de lugares de refugio decide bien pero explica tarde, y el siguiente caso llegará a otro puerto y a otra comunidad.",
+ "published_at": "2026-12-07T08:00:00+01:00"
 }

@@ -67,7 +67,7 @@
  "published_time": "07:44",
  "relevance": "ALTA",
  "relevance_for": "Directivos de operadores ferroviarios y de Adif, Administración de Transportes, sindicatos, fabricantes y mantenedores, y los equipos que preparan la política de transportes de la próxima legislatura.",
- "review_note": "Crítica por la firma: análisis que firma el editor jefe dentro del cupo (motivo: ley, real decreto o reglamento que cambia las reglas de un modo o del sistema). Se apoya en normas leídas hoy en el BOE y no atribuye conductas indebidas a nadie. Espera su aprobación.",
+ "review_note": "Crítica por la firma: análisis que firma el editor jefe dentro del cupo (motivo: ley, real decreto o reglamento que cambia las reglas de un modo o del sistema). Se apoya en normas leídas hoy en el BOE y no atribuye conductas indebidas a nadie. Espera su aprobación. Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original.",
  "risk": "critica",
  "scope": "Ferrocarril",
  "section": "analisis",
@@ -153,7 +153,7 @@
    "url": "https://www.vialibre-ffe.com/noticias.asp?not=50756&cs=oper"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "ferrocarril",
  "subsector": "ferrocarril",
  "subtitle": "La convalidación del Real Decreto-ley 34/2026 cierra el expediente jurídico de Urda; el mantenimiento y su financiación quedan en un comité consultivo y en manos del Gobierno que salga del 29 de noviembre",
@@ -215,5 +215,12 @@
  ],
  "tipo_contenido": "editorial",
  "title": "Una semana para el plan, una legislatura para pagarlo",
- "why": "Separa lo que ya es ley firme de lo que solo es encargo o anuncio, y fija las fechas en que se sabrá si el sistema ferroviario tiene un plan con mandato y dinero."
+ "why": "Separa lo que ya es ley firme de lo que solo es encargo o anuncio, y fija las fechas en que se sabrá si el sistema ferroviario tiene un plan con mandato y dinero.",
+ "revisiones": [
+  {
+   "en": "2026-12-18T20:15:00+01:00",
+   "por": "redacción",
+   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)"
+  }
+ ]
 }

@@ -71,7 +71,7 @@
  "published_time": "07:25",
  "relevance": "MEDIA",
  "relevance_for": "Direcciones de recursos humanos, de sostenibilidad y de servicios generales de empresas y administraciones obligadas; sindicatos; operadores de transporte colectivo de empresa y de movilidad compartida; consultoras y asesores laborales.",
- "review_note": "Crítica: análisis con juicio propio sobre la obligación de los planes de movilidad al trabajo, mercado de la línea de planes de movilidad del grupo; se apoya en seis normas leídas en el BOE en esta sesión y no atribuye conductas a nadie. Espera la aprobación del editor jefe.",
+ "review_note": "Crítica: análisis con juicio propio sobre la obligación de los planes de movilidad al trabajo, mercado de la línea de planes de movilidad del grupo; se apoya en seis normas leídas en el BOE en esta sesión y no atribuye conductas a nadie. Espera la aprobación del editor jefe. Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original.",
  "risk": "critica",
  "scope": "Movilidad urbana y tecnología",
  "section": "analisis",
@@ -125,7 +125,7 @@
    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "transversal",
  "subsector": "transversal",
  "subtitle": "A 23 días del plazo, los planes de movilidad al trabajo dependen más de la negociación con la plantilla y del reintegro de ayudas que de una sanción leve que exige probar un perjuicio",
@@ -179,5 +179,12 @@
  "importancia_agente": 3,
  "fiabilidad": "primaria",
  "fecha_limite": "2026-12-05",
- "importancia": 3
+ "importancia": 3,
+ "revisiones": [
+  {
+   "en": "2026-12-18T20:15:00+01:00",
+   "por": "redacción",
+   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)"
+  }
+ ]
 }
