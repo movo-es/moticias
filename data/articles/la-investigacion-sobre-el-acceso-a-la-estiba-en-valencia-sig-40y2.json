@@ -52,8 +52,8 @@
  ],
  "next": "La Policía no descarta nuevas detenciones. La instrucción no tiene fecha de cierre conocida.",
  "origen": "gestor",
- "published_at": "2026-12-19T15:07:00+01:00",
- "published_time": "15:07",
+ "published_at": "2026-12-19T17:40:00+01:00",
+ "published_time": "17:40",
  "relevance": "MEDIA",
  "relevance_for": "Empresas estibadoras, terminales, navieras, centros portuarios de empleo, sindicatos y autoridades portuarias.",
  "review_note": "Los hechos proceden del comunicado de la Policía Nacional y de la decisión del juez, leídos a través de varios medios que coinciden en las cifras. Son hechos investigados, no probados: la causa está en instrucción y no hay sentencia. No se nombra a los detenidos. No se han encontrado declaraciones de sus defensas.",
@@ -111,7 +111,7 @@
    "url": "https://www.diariodelpuerto.com/maritimo/mar-chao-pide-agilidad-para-resolver-la-operacion-contra-la-presunta-contratacion-irregular-de-estibadores-KF27118277"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "puertos",
  "subsector": "marítimo",
  "subtitle": "La Policía atribuye al grupo investigado la venta de plazas y la alteración de una selección de personal. El Centro Portuario de Empleo defiende a su equipo",

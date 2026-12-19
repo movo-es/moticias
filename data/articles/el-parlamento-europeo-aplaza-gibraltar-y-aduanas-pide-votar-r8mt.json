@@ -47,8 +47,8 @@
  ],
  "next": "No hay fecha para la votación. Las informaciones publicadas la sitúan, como pronto, en febrero de 2027.",
  "origen": "gestor",
- "published_at": "2026-12-19T15:07:00+01:00",
- "published_time": "15:07",
+ "published_at": "2026-12-19T17:40:00+01:00",
+ "published_time": "17:40",
  "relevance": "MEDIA",
  "relevance_for": "Agentes de aduanas, transitarios, transportistas de mercancías con destino a Gibraltar, navieras y empresas del Campo de Gibraltar.",
  "review_note": "El contenido del acuerdo, la aplicación provisional y la necesidad del consentimiento del Parlamento se han leído en el diario oficial de la UE y en el Observatorio Legislativo. El aplazamiento y la votación en comisión proceden de dos medios que coinciden. La petición de los agentes de aduanas procede de un solo medio; no se ha localizado el comunicado original.",
@@ -106,7 +106,7 @@
    "url": "https://www.democrata.es/en/politics/the-ppe-and-the-far-right-force-in-the-european-parliament-an-indefinite-postponement-of-the-agreement-on-gibraltar/"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "puertos",
  "subsector": "marítimo",
  "subtitle": "El acuerdo se aplica de forma provisional desde el 15 de julio. La votación de diciembre no se celebró y no se espera antes de febrero",
