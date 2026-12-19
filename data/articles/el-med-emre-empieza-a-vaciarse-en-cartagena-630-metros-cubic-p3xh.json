@@ -1,0 +1,148 @@
+{
+ "actors": "La Dirección General de la Marina Mercante, que autoriza; la Autoridad Portuaria de Cartagena; Ardentia Marine y Smit Salvage, a cargo del salvamento; el buque receptor, Lilium Theresa.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "La extracción de las 7.000 toneladas de gasóleo del *Med Emre* empezó el jueves 17 de diciembre en la dársena de Escombreras, en el puerto de Cartagena. La primera jornada acabó con [630 metros cúbicos](https://forbes.es/nautik/1092362/med-emre-trasvase-gasoil-cartagena/) bombeados y sin incidencias. El gasóleo pasa al buque tanque *Lilium Theresa*.\n\nLa Dirección General de la Marina Mercante [autorizó la operación](https://www.diariodelpuerto.com/maritimo/comienza-el-trasvase-del-gasoil-del-med-emre-en-cartagena-KG27125078), que propusieron las empresas contratadas por la propiedad del buque. Son la española Ardentia Marine y la neerlandesa Smit Salvage.\n\n## Cómo se vacía\n\nEl quimiquero está volcado, con la quilla hacia arriba, así que se trabaja desde el fondo del casco. Los técnicos han abierto orificios con válvulas de guillotina y por ellos meten las mangueras. Una bomba hidráulica aspira el gasóleo y lo lleva por el muelle hasta el otro barco.\n\nLos tanques se vacían por parejas, a razón de 10 a 12 horas cada una. A medida que sale el gasóleo [entra agua](https://theobjective.com/espana/2026-12-17/extraccion-toneladas-gasoleo-med-emre/), para que el casco no pierda el equilibrio. De noche no se empieza ningún tanque nuevo.\n\nAntes hubo que nivelar el buque, que llegó con unos 20 grados de escora. Ese trabajo terminó el martes 15. Tres barreras de contención rodean la zona.\n\n## Cuánto falta\n\nLas empresas calculan **seis o siete días** si el tiempo lo permite. El portavoz del Ministerio de Transportes, Manuel Pianelo, sitúa el final antes de Navidad.\n\nNo consta un dato de avance posterior al primer día. La comparación exacta tampoco es posible: la carga se ha dado en toneladas y lo extraído, en metros cúbicos.\n\n## Qué viene después\n\nVaciar la carga no cierra la emergencia. Quedan a bordo unas 160 toneladas de combustible propio, que se retirarán a continuación. Luego habrá que enderezar el casco y estudiar si compensa repararlo.\n\nEl *Med Emre* está volcado desde el 26 de noviembre. Ocurrió a unas 20 millas de Ibiza, con un muerto y 17 tripulantes rescatados. Marina Mercante impuso Cartagena como lugar de refugio contra el criterio del Gobierno de Murcia, y el buque está amarrado desde el 4 de diciembre. La investigación del accidente sigue en curso.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 20,
+ "event_date": "2026-12-17",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 37.5866,
+  "lon": -0.9846,
+  "place": "Puerto de Cartagena"
+ },
+ "id": "el-med-emre-empieza-a-vaciarse-en-cartagena-630-metros-cubic-p3xh",
+ "image": {
+  "alt": "Dársena del puerto de Cartagena, con una escultura de cola de ballena en el agua, muelles con palmeras y, al fondo, montes y grúas portuarias (imagen de archivo)",
+  "credit": "santiagolopezpastor",
+  "license": "CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/100759833@N05/45981093371",
+  "src": "https://live.staticflickr.com/4867/45981093371_f42f0cd291_b.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Gasóleo extraído el primer día",
+   "source": "Forbes, 18-12-2026, y PortalPortuario, 17-12-2026",
+   "value": "630 m³"
+  },
+  {
+   "label": "Carga a bordo",
+   "source": "Diario del Puerto, 17-12-2026",
+   "value": "unas 7.000 toneladas de gasóleo"
+  },
+  {
+   "label": "Duración prevista",
+   "source": "Diario del Puerto y The Objective, 17-12-2026",
+   "value": "6 o 7 días"
+  },
+  {
+   "label": "Combustible propio por retirar",
+   "source": "Forbes, 18-12-2026",
+   "value": "unas 160 toneladas"
+  }
+ ],
+ "key_fact": "630 m³ de gasóleo extraídos el primer día, de unas 7.000 toneladas",
+ "kicker": "Seguridad marítima · Puertos",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos",
+  "carga-maritima"
+ ],
+ "next": "Si se cumple el plazo, los tanques estarán vacíos hacia el 23 o el 24 de diciembre. Siguen la retirada del combustible propio y el enderezado del casco, sin fecha.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T13:18:24+01:00",
+ "published_time": "13:18",
+ "relevance": "MEDIA",
+ "relevance_for": "Autoridades portuarias, capitanías marítimas, empresas de salvamento y remolque, aseguradoras marítimas y operadores del puerto de Cartagena.",
+ "review_note": "No se ha encontrado nota escrita de Marina Mercante ni de la Autoridad Portuaria sobre el trasvase. La pieza se apoya en cuatro medios que coinciden y que recogen la comparecencia del portavoz del Ministerio en el puerto. El nombre de las empresas de salvamento y las 160 toneladas de combustible propio constan en uno de ellos; esta última cifra coincide con la publicada el 5 de diciembre.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "La extracción de las 7.000 toneladas de gasóleo del Med Emre empezó el 17 de diciembre en Cartagena: método, plazos, empresas y lo que falta.",
+ "seo_title": "Med Emre: así se extrae el gasóleo en Cartagena",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "medios",
+   "outlet": "Diario del Puerto",
+   "published": "2026-12-17",
+   "title": "Comienza el trasvase del gasoil del MED Emre en Cartagena",
+   "url": "https://www.diariodelpuerto.com/maritimo/comienza-el-trasvase-del-gasoil-del-med-emre-en-cartagena-KG27125078"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medios",
+   "outlet": "Forbes",
+   "published": "2026-12-18",
+   "title": "Med Emre: trasvase del gasóleo en Cartagena",
+   "url": "https://forbes.es/nautik/1092362/med-emre-trasvase-gasoil-cartagena/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medios",
+   "outlet": "The Objective",
+   "published": "2026-12-17",
+   "title": "Comienza la extracción del gasóleo del buque Med Emre",
+   "url": "https://theobjective.com/espana/2026-12-17/extraccion-toneladas-gasoleo-med-emre/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medios",
+   "outlet": "PortalPortuario",
+   "published": "2026-12-17",
+   "title": "Primera jornada de bombeo del Med Emre: 630 metros cúbicos",
+   "url": "https://portalportuario.cl/espana-extraen-630-metros-cubicos-de-gasoleo-desde-buque-siniestrado-med-emre-en-primera-jornada-de-bombeo"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "La carga pasa al buque tanque Lilium Theresa por orificios abiertos en el fondo del casco. La previsión es acabar antes de Navidad",
+ "summary": "La extracción de las 7.000 toneladas de gasóleo del quimiquero Med Emre empezó el jueves 17 de diciembre en la dársena de Escombreras, en Cartagena. El primer día salieron 630 metros cúbicos, que pasaron al buque tanque Lilium Theresa. Marina Mercante autorizó el plan de las empresas de salvamento, que calculan seis o siete días de trabajo si el tiempo acompaña. Después habrá que retirar el combustible propio y enderezar el casco. No consta un dato oficial de avance posterior a la primera jornada.",
+ "tags": [
+  "Med Emre",
+  "puerto de Cartagena",
+  "Escombreras",
+  "Marina Mercante",
+  "Smit Salvage",
+  "Ardentia Marine",
+  "lugar de refugio",
+  "contaminación marina"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "seguridad"
+ ],
+ "territorios": [
+  "murcia"
+ ],
+ "timeline": [
+  {
+   "date": "2026-11-26",
+   "text": "El buque queda volcado a unas 20 millas de Ibiza"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Amarre en el dique suroeste de Escombreras"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Termina la nivelación del casco"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "Empieza la extracción del gasóleo"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El Med Emre empieza a vaciarse en Cartagena: 630 metros cúbicos de gasóleo en la primera jornada",
+ "why": "Sacar la carga elimina el mayor riesgo de contaminación desde que el buque volcó. También pone a prueba la decisión de llevarlo a Cartagena como lugar de refugio."
+}

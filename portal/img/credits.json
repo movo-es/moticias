@@ -506,5 +506,19 @@
   "provider": "wikimedia",
   "width": 1280,
   "height": 655
+ },
+ "metro-madrid-tren-anden": {
+  "query": "Metro de Madrid train platform",
+  "title": "Metro de Madrid",
+  "creator": "jaakko.hakulinen",
+  "creator_url": "https://www.flickr.com/photos/30129139@N04",
+  "license": "BY",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://www.flickr.com/photos/30129139@N04/3641446549",
+  "provider": "flickr",
+  "width": 1024,
+  "height": 768,
+  "openverse_id": "1f6d7e0c-2469-4778-8115-a1fcd93f70cb"
  }
 }

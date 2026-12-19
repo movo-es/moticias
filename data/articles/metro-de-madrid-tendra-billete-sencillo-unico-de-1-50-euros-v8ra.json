@@ -1,0 +1,126 @@
+{
+ "actors": "El Consorcio Regional de Transportes de Madrid, que aprueba las tarifas; la Comunidad de Madrid; Metro de Madrid; el Ministerio de Transportes, que cofinancia los descuentos.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "El billete sencillo de Metro de Madrid costará 1,50 euros en toda la zona A desde el 1 de enero de 2027, se recorran las estaciones que se recorran. Sustituye a una tarifa que [iba de 1,50 a 2 euros](https://www.comunidad.madrid/noticias/2026/12/09/comunidad-madrid-fija-150-euros-billete-sencillo-metro-zona-mantiene-descuentos-transporte-publico-2027) según la distancia. Lo aprobó el Consejo de Administración del Consorcio Regional de Transportes, y la Comunidad de Madrid lo anunció el 9 de diciembre.\n\nEl viaje más largo baja 50 céntimos, un 25 %. El más corto cuesta lo mismo.\n\n## Lo que no cambia\n\nEl Consorcio mantiene el resto de precios en 2027:\n\n- **Abono de 30 días, zona A**: 32,70 euros, con la rebaja del 40 % ya aplicada.\n- **Zonas B1, B2 y B3**: 38,20, 43,20 y 49,20 euros. C1 y C2 cuestan lo mismo que B3.\n- **Abono Joven**, de 15 a 25 años: 10 euros al mes en todas las zonas.\n- **Diez viajes**, para Metro, EMT y Metro Ligero 1: 7,30 euros.\n- **Gratis** para menores de 14 años y mayores de 65.\n\nCon el título de diez, cada viaje sale a 73 céntimos: menos de la mitad que el sencillo. La rebaja beneficia sobre todo a quien usa el metro de forma ocasional.\n\n## Quién lo paga\n\nLa nota atribuye la financiación de los descuentos a la Comunidad, al resto de administraciones del Consorcio y al Ministerio de Transportes. No da importes ni el reparto. Tampoco cuantifica los ingresos que se pierden con el billete único.\n\nLa parte estatal depende del Real Decreto-ley 45/2026. La Diputación Permanente del Congreso [lo vota el martes 22](https://www.congreso.es/backoffice_doc/atp/orden_dia/DP_013_122026.pdf), como contó MOTICIAS.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 58,
+ "event_date": "2026-12-09",
+ "featured": 0,
+ "fecha_limite": "2027-01-01",
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "place": "Madrid"
+ },
+ "id": "metro-de-madrid-tendra-billete-sencillo-unico-de-1-50-euros-v8ra",
+ "image": {
+  "alt": "Tren del metro de Madrid entrando en movimiento en una estación (imagen de archivo)",
+  "credit": "jaakko.hakulinen",
+  "license": "CC BY 2.0",
+  "orig_src": "img/metro-madrid-tren-anden.jpg",
+  "source": "https://www.flickr.com/photos/30129139@N04/3641446549",
+  "src": "img/metro-madrid-tren-anden.jpg"
+ },
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Billete sencillo, zona A",
+   "source": "Comunidad de Madrid, 9-12-2026",
+   "value": "1,50 euros (antes, de 1,50 a 2)"
+  },
+  {
+   "label": "Diez viajes",
+   "source": "Comunidad de Madrid, 9-12-2026",
+   "value": "7,30 euros"
+  },
+  {
+   "label": "Abono de 30 días, zona A",
+   "source": "Comunidad de Madrid, 9-12-2026",
+   "value": "32,70 euros"
+  },
+  {
+   "label": "Abono Joven",
+   "source": "Comunidad de Madrid, 9-12-2026",
+   "value": "10 euros al mes"
+  }
+ ],
+ "key_fact": "1,50 euros por viaje, sin contar estaciones, en toda la zona A",
+ "kicker": "Tarifas · Metro",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "metro-tranvia"
+ ],
+ "next": "La tarifa se aplica el 1 de enero de 2027. El martes 22 de diciembre, el Congreso vota el decreto que financia la parte estatal de los descuentos de 2027.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T13:18:24+01:00",
+ "published_time": "13:18",
+ "relevance": "MEDIA",
+ "relevance_for": "Operadores y autoridades de transporte metropolitano, responsables de sistemas de billetaje, empresas de turismo y viajeros ocasionales.",
+ "review_note": "Precios, fecha y órgano que aprueba: nota oficial de la Comunidad de Madrid de 9-12-2026. El 25 % y los 73 céntimos por viaje son cálculos de MOTICIAS sobre esos precios. La nota no da el importe que aporta cada administración ni el efecto en los ingresos.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Desde el 1 de enero de 2027 el billete sencillo de Metro cuesta 1,50 euros en toda la zona A. Precios de abonos, diez viajes y gratuidades que se mantienen.",
+ "seo_title": "Metro de Madrid: billete sencillo a 1,50 euros en 2027",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Comunidad de Madrid",
+   "published": "2026-12-09",
+   "title": "La Comunidad de Madrid fija en 1,50 euros el billete sencillo de Metro en la zona A y mantiene los descuentos del transporte público en 2027",
+   "url": "https://www.comunidad.madrid/noticias/2026/12/09/comunidad-madrid-fija-150-euros-billete-sencillo-metro-zona-mantiene-descuentos-transporte-publico-2027"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Congreso de los Diputados",
+   "published": "2026-12-17",
+   "title": "Orden del día de la Diputación Permanente, sesión número 13",
+   "url": "https://www.congreso.es/backoffice_doc/atp/orden_dia/DP_013_122026.pdf"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "urbano",
+ "subsector": "urbano",
+ "subtitle": "Desaparece el precio por distancia, que llegaba a 2 euros. Los abonos y el título de diez viajes no cambian",
+ "summary": "El billete sencillo de Metro de Madrid costará 1,50 euros en toda la zona A desde el 1 de enero de 2027, sea cual sea el número de estaciones. Hasta ahora iba de 1,50 a 2 euros según la distancia. Lo aprobó el Consorcio Regional de Transportes, que mantiene el resto de tarifas, descuentos y gratuidades. El abono de 30 días de la zona A sigue en 32,70 euros y el título de diez viajes, en 7,30. La nota oficial no dice cuánto dejará de ingresar el sistema.",
+ "tags": [
+  "Metro de Madrid",
+  "Consorcio Regional de Transportes de Madrid",
+  "Comunidad de Madrid",
+  "tarifas del transporte",
+  "billete sencillo",
+  "Abono Transporte"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion"
+ ],
+ "territorios": [
+  "madrid"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-09",
+   "text": "La Comunidad de Madrid anuncia las tarifas de 2027"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "El Congreso vota el decreto de los descuentos estatales de 2027"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Entra en vigor el billete único de 1,50 euros"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Metro de Madrid tendrá un billete sencillo único de 1,50 euros en la zona A desde el 1 de enero",
+ "why": "El viajero ocasional paga un precio que conoce antes de llegar a la máquina. Para el sistema, es renunciar al cobro por distancia dentro de la ciudad en el título sin abono."
+}

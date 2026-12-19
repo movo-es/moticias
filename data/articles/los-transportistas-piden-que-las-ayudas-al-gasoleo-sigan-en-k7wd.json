@@ -1,0 +1,181 @@
+{
+ "actors": "Las organizaciones del Departamento de Mercancías del Comité Nacional del Transporte por Carretera, con Fenadismer; el Ministerio de Transportes y el Consejo de Ministros; la Comisión Europea, que autoriza el marco de ayudas.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Las organizaciones de mercancías del Comité Nacional del Transporte por Carretera (CNTC) han pedido al Ministerio de Transportes la prórroga inmediata de las ayudas al gasóleo, que terminan el 31 de diciembre. [Fenadismer](https://www.fenadismer.es/ayudas-al-diesel-los-transportistas-instan-al-gobierno-prorrogarlas-para-enero/), una de ellas, calcula que sin la prórroga el litro subiría 24 céntimos el 1 de enero.\n\nLa cifra suma los 20 céntimos de rebaja del Impuesto sobre Hidrocarburos y el IVA que les corresponde. La federación sostiene que el gasóleo cuesta hoy un 30 % más que a principios de año y que el combustible supera el 30 % de los costes de muchas empresas.\n\n## Qué vence\n\nEl [Real Decreto-ley 25/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20265) pone fin el 31 de diciembre a tres piezas distintas:\n\n- **La rebaja del impuesto** para cualquier conductor (artículo 15).\n- **La ayuda profesional** a camiones, autobuses y autocares con derecho a la devolución del gasóleo (artículo 28). En diciembre es de 5 céntimos por litro, como explicó MOTICIAS el día 13.\n- **La suspensión de la devolución ordinaria** del gasóleo profesional, que el decreto dejó en cero euros de octubre a diciembre (artículo 16). Si no se prorroga, esa devolución vuelve a su régimen general en enero.\n\nEl tercer punto compensa una parte de la subida para quien tiene derecho a la devolución. El cálculo de Fenadismer no lo menciona.\n\n## Qué permite Bruselas\n\nLa base europea ya está resuelta. La Comisión [amplió seis meses](https://ec.europa.eu/commission/presscorner/detail/da/ip_26_2576), hasta el 30 de junio de 2027, el marco temporal de ayudas de Estado por la crisis de Oriente Próximo. Caducaba el 31 de diciembre. La decisión es del 25 de noviembre, [según Agence Europe](https://agenceurope.eu/en/bulletin/article/13990/31/european-commission-extends-state-aid-framework-to-support-sectors-affected-by-middle-east-crisis).\n\nLas condiciones para el transporte por carretera son dos:\n\n- Compensación de hasta el **70 %** del sobrecoste del combustible.\n- Por la vía simplificada, hasta **50.000 euros** por beneficiario entre el 1 de enero y el 30 de junio. Quien cobró en 2026 puede volver a pedirla.\n\nConfebús y la IRU habían solicitado un año entero. Bruselas ha dado la mitad y [volverá a examinar la situación en primavera](https://trans.info/en/eu-extends-fuel-aid-framework-for-hauliers-into-2027-517792).\n\n## Qué falta\n\nFalta la norma española. Fenadismer afirma que el Gobierno estudia un decreto-ley para el Consejo de Ministros del lunes 21. Mantendría en enero la fiscalidad reducida de la gasolina y el gasóleo, y daría continuidad a las ayudas a transportistas y agricultores. El Gobierno no lo ha confirmado.\n\nEl marco europeo permite la ayuda, pero no la crea ni la paga. Si el lunes sale adelante, habrá que leer dos cosas en el BOE: si cubre solo enero o todo el semestre, y cuánto corresponde al profesional y cuánto a la rebaja general.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 31,
+ "event_date": "2026-12-17",
+ "featured": 0,
+ "fecha_limite": "2026-12-31",
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": null,
+ "id": "los-transportistas-piden-que-las-ayudas-al-gasoleo-sigan-en-k7wd",
+ "image": {
+  "alt": "Autobús repostando bajo la marquesina de una estación de servicio para vehículos pesados (imagen de archivo)",
+  "credit": "Coen",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Vainio_bus_refuelling_at_Neste_Truck_station_in_Hermanninranta,_Helsinki,_Finland,_2021_April.jpg",
+  "src": "img/autobus-repostando-diesel.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Fin de las ayudas vigentes",
+   "source": "Real Decreto-ley 25/2026, BOE de 30-9-2026",
+   "value": "31 de diciembre de 2026"
+  },
+  {
+   "label": "Subida prevista sin prórroga",
+   "source": "Fenadismer, 18-12-2026",
+   "value": "24 céntimos por litro, IVA incluido"
+  },
+  {
+   "label": "Ayuda profesional en diciembre",
+   "source": "Real Decreto-ley 25/2026, artículo 28, y tipos de la Agencia Tributaria",
+   "value": "5 céntimos por litro"
+  },
+  {
+   "label": "Nuevo límite del marco europeo",
+   "source": "Comisión Europea, IP/26/2576",
+   "value": "30 de junio de 2027"
+  },
+  {
+   "label": "Tope simplificado por beneficiario",
+   "source": "Agence Europe, 25-11-2026",
+   "value": "50.000 euros, del 1-1 al 30-6-2027"
+  }
+ ],
+ "key_fact": "24 céntimos por litro: lo que subiría el gasóleo el 1 de enero, según Fenadismer",
+ "kicker": "Fiscalidad · Transporte por carretera",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "mercancias-carretera",
+  "autobus"
+ ],
+ "next": "El lunes 21 de diciembre se reúne, según Fenadismer, el último Consejo de Ministros del año. Si no aprueba la prórroga ahí, las medidas decaen el 31 de diciembre.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T13:18:24+01:00",
+ "published_time": "13:18",
+ "relevance": "ALTA",
+ "relevance_for": "Empresas de camiones, autobuses y autocares, cargadores con cláusula de combustible en sus contratos y administraciones con contratos de transporte.",
+ "review_note": "La petición y los 24 céntimos son de Fenadismer y se atribuyen. Los vencimientos se han leído en el BOE. Del comunicado de la Comisión solo se pudo leer el encabezado; los topes y la fecha salen de dos medios que coinciden. El Consejo de Ministros del 21 de diciembre y su contenido no tienen confirmación oficial.",
+ "risk": "rutinaria",
+ "section": "regulacion",
+ "seo_description": "Las ayudas al gasóleo terminan el 31 de diciembre. Qué piden los transportistas, qué permite Bruselas hasta junio de 2027 y qué debe aprobar el Gobierno.",
+ "seo_title": "Ayudas al gasóleo en enero de 2027: qué vence y qué falta",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Fenadismer",
+   "published": "2026-12-18",
+   "title": "Ayudas al diésel: los transportistas instan al Gobierno a prorrogarlas para enero",
+   "url": "https://www.fenadismer.es/ayudas-al-diesel-los-transportistas-instan-al-gobierno-prorrogarlas-para-enero/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-09-30",
+   "title": "Real Decreto-ley 25/2026, de 29 de septiembre, artículos 15, 16 y 28",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20265"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Comisión Europea",
+   "published": "2026-11-25",
+   "title": "IP/26/2576: ampliación del marco de ayudas de Estado hasta junio de 2027",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/da/ip_26_2576"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medios",
+   "outlet": "The European Sting (reproduce el texto de la Comisión)",
+   "published": "2026-11-26",
+   "title": "La Comisión amplía el marco de ayudas de Estado hasta junio de 2027",
+   "url": "https://europeansting.com/2026/11/26/commission-prolongs-state-aid-framework-to-support-sectors-affected-by-middle-east-crisis-until-june-2027/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medios",
+   "outlet": "Agence Europe",
+   "published": "2026-11-25",
+   "title": "La Comisión amplía el marco de ayudas para los sectores afectados por la crisis de Oriente Próximo",
+   "url": "https://agenceurope.eu/en/bulletin/article/13990/31/european-commission-extends-state-aid-framework-to-support-sectors-affected-by-middle-east-crisis"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medios",
+   "outlet": "trans.info",
+   "published": "2026-12-04",
+   "title": "La UE amplía a 2027 el marco de ayudas al combustible para transportistas",
+   "url": "https://trans.info/en/eu-extends-fuel-aid-framework-for-hauliers-into-2027-517792"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medios",
+   "outlet": "Diario de Transporte",
+   "published": "2026-12-17",
+   "title": "Petición de prórroga de las ayudas al gasóleo en enero",
+   "url": "https://www.diariodetransporte.com/general/ministerios-y-leyes/fenadismer-y-otras-asociaciones-piden-al-gobierno-prorrogar-las-ayudas-al-gasoleo-en-enero/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "carretera",
+ "subsector": "carretera",
+ "subtitle": "La rebaja fiscal y la ayuda profesional acaban el 31 de diciembre. Fenadismer calcula una subida de 24 céntimos por litro",
+ "summary": "Las organizaciones de mercancías del Comité Nacional del Transporte por Carretera han pedido al Ministerio de Transportes que prorrogue ya las ayudas al gasóleo, que terminan el 31 de diciembre. Fenadismer calcula que, sin ellas, el litro subiría 24 céntimos el 1 de enero. La federación dice que el Gobierno estudia un decreto-ley para el Consejo de Ministros del lunes 21; no hay confirmación oficial. La Comisión Europea ya amplió hasta el 30 de junio de 2027 el marco que permite estas ayudas, con un tope simplificado de 50.000 euros por beneficiario.",
+ "tags": [
+  "ayudas al gasóleo",
+  "gasóleo profesional",
+  "Fenadismer",
+  "Comité Nacional del Transporte por Carretera",
+  "Real Decreto-ley 25/2026",
+  "ayudas de Estado",
+  "Comisión Europea"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion"
+ ],
+ "territorios": [
+  "estado",
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2026-09-29",
+   "text": "El Gobierno aprueba el Real Decreto-ley 25/2026, con ayudas hasta el 31 de diciembre"
+  },
+  {
+   "date": "2026-11-25",
+   "text": "La Comisión amplía el marco europeo de ayudas"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "Se conoce la petición de prórroga de las organizaciones de mercancías del CNTC"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Consejo de Ministros en el que, según Fenadismer, podría aprobarse la prórroga"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "Terminan la rebaja del impuesto y la ayuda profesional"
+  },
+  {
+   "date": "2027-06-30",
+   "text": "Fin del marco europeo ampliado"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Los transportistas piden que las ayudas al gasóleo sigan en enero y Bruselas ya lo permite hasta junio",
+ "why": "La rebaja del impuesto y la ayuda profesional vencen el mismo día. Sin una norma nueva antes de fin de año, el coste por litro cambia de golpe el 1 de enero."
+}
