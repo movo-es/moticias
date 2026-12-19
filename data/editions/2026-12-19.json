@@ -1,0 +1,146 @@
+{
+ "analysis_id": "el-pliego-que-se-escribe-dos-veces-j5pn",
+ "boe_range": [
+  "2026-12-19",
+  "2026-12-19"
+ ],
+ "boe_series": {
+  "2026-12-04": {
+   "disp": 4,
+   "lic": 8,
+   "total": 23
+  },
+  "2026-12-05": {
+   "disp": 0,
+   "lic": 0,
+   "total": 1
+  },
+  "2026-12-07": {
+   "disp": 2,
+   "lic": 0,
+   "total": 2
+  },
+  "2026-12-08": {
+   "disp": 2,
+   "lic": 0,
+   "total": 2
+  },
+  "2026-12-09": {
+   "disp": 7,
+   "lic": 7,
+   "total": 23
+  },
+  "2026-12-10": {
+   "disp": 3,
+   "lic": 4,
+   "total": 13
+  },
+  "2026-12-11": {
+   "disp": 2,
+   "lic": 5,
+   "total": 10
+  },
+  "2026-12-12": {
+   "disp": 3,
+   "lic": 0,
+   "total": 4
+  },
+  "2026-12-14": {
+   "disp": 1,
+   "lic": 18,
+   "total": 27
+  },
+  "2026-12-15": {
+   "disp": 4,
+   "lic": 11,
+   "total": 29
+  },
+  "2026-12-16": {
+   "disp": 0,
+   "lic": 5,
+   "total": 12
+  },
+  "2026-12-17": {
+   "disp": 2,
+   "lic": 21,
+   "total": 25
+  },
+  "2026-12-18": {
+   "disp": 2,
+   "lic": 7,
+   "total": 15
+  },
+  "2026-12-19": {
+   "disp": 4,
+   "lic": 0,
+   "total": 4
+  }
+ },
+ "closed_at": "07:35",
+ "date": "2026-12-19",
+ "document": {
+  "date": "2026-12-17",
+  "kicker": "Documento del día · Congreso de los Diputados",
+  "ref": "Diputación Permanente, sesión núm. 13",
+  "source": "Congreso de los Diputados",
+  "summary": "Sesión del martes 22 de diciembre, a las 10:00, la víspera de que se constituyan las nuevas Cortes.\nPunto 4: Real Decreto-ley 45/2026, con los descuentos del transporte público de 2027 y los avales para renovar la flota naviera (expediente 130/000076).\nPunto 2: Real Decreto-ley 43/2026, con medidas tributarias para los autónomos, entre ellas los límites de los módulos (expediente 130/000074).\nPuntos 1, 3 y 5: permisos laborales, créditos al consumo y pensiones.\nPuntos 6 y 7: informe de cuentas de la Diputación Permanente a la Cámara de la XVI Legislatura.",
+  "title": "Orden del día de la Diputación Permanente del Congreso, 22 de diciembre de 2026",
+  "url": "https://www.congreso.es/backoffice_doc/atp/orden_dia/DP_013_122026.pdf"
+ },
+ "lead_id": "el-tacrc-vuelve-a-suspender-el-concurso-de-autobuses-de-renf-s7kd",
+ "note_metodologica": "Edición nº 43 de MOTICIAS, cerrada a las 07:35 (CET) del sábado 19 de diciembre de 2026. Siete piezas: seis noticias y un análisis. Periodo barrido en el BOE: el sumario del sábado 19 (núm. 314), con muy poco transporte y dos referencias seleccionadas. Fuentes primarias abiertas en esta sesión: el orden del día de la Diputación Permanente del 22 de diciembre, el Reglamento del Congreso y el Real Decreto-ley 45/2026; las leyes de contratos del sector público y de los sectores especiales y la nota de las asociaciones que han recurrido el acuerdo marco de transporte alternativo por carretera; los anuncios de licitación y de formalización, la orden y el convenio de las rutas aéreas de Badajoz y la estadística provisional de Aena; el comunicado de las asociaciones europeas de aeropuertos y aerolíneas y el Reglamento (UE) 2025/1534; las conclusiones del Consejo Europeo de 16 de diciembre; el convenio, el estatuto y la ley de la autoridad que investiga los accidentes; y, para el análisis, seis anuncios de las autoridades portuarias de Baleares y de Pasaia y la Ley de Puertos. La resolución del tribunal de recursos contractuales no se ha podido leer: sus términos proceden de las asociaciones recurrentes, y el desglose del contrato, de una de ellas. La noticia sobre el remolque portuario en Ucrania se apoya en el comunicado de la compañía tal como lo difundió la prensa citada en el texto, porque no se localizó en su web. El contrato de Badajoz se publicó en el BOE del viernes 18 y las peticiones del sector aéreo son del jueves 17. Los porcentajes, los días y el coste por asiento señalados como cálculo son de la redacción. La búsqueda de noticias y los borradores se apoyan en inteligencia artificial bajo supervisión editorial.",
+ "number": 43,
+ "ticker": [
+  {
+   "ref": "BOE-A-2026-26623",
+   "text": "La Abogacía del Estado defenderá a la autoridad que investiga los accidentes de transporte",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26623"
+  },
+  {
+   "ref": "BOE-A-2026-26628",
+   "text": "La Autoridad Portuaria de Las Palmas usará el registro electrónico común del Estado",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26628"
+  },
+  {
+   "ref": "BOE-A-2026-26554",
+   "text": "El Estado aportará 8.228 millones a Adif Alta Velocidad entre 2026 y 2030",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26554"
+  },
+  {
+   "ref": "BOE-A-2026-26555",
+   "text": "El Estado aportará 10.511 millones a Adif entre 2026 y 2030 para la red convencional",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26555"
+  },
+  {
+   "ref": "BOE-B-2026-41461",
+   "text": "Air Nostrum y Mel Air volarán con obligación de servicio público desde Badajoz a Madrid y Barcelona por 12,4 millones",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41461"
+  },
+  {
+   "ref": "BOE-B-2026-41463",
+   "text": "Adif adjudica por 7,5 millones la seguridad de los túneles de alta velocidad de Córdoba, Málaga y Granada",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41463"
+  },
+  {
+   "ref": "BOE-B-2026-41466",
+   "text": "Adif licita por 4 millones la alimentación eléctrica de la señalización entre Badalona y Mataró",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41466"
+  },
+  {
+   "ref": "BOE-B-2026-41467",
+   "text": "Adif retrasa al 22 de diciembre la apertura de ofertas de la estación de A Coruña",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41467"
+  },
+  {
+   "ref": "BOE-B-2026-41498",
+   "text": "Pasaia desiste del concurso de la terminal polivalente del muelle de Lezo y aprueba pliegos nuevos",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41498"
+  },
+  {
+   "ref": "BOE-B-2026-41499",
+   "text": "Baleares cambia los pliegos del Bus Nàutic de Palma y reabre el plazo",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41499"
+  }
+ ],
+ "ticker_label": "Boletines"
+}
