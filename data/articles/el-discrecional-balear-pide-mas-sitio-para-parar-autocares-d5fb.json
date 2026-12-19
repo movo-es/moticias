@@ -1,0 +1,165 @@
+{
+ "actors": "La asociación empresarial del servicio discrecional de viajeros de Baleares y la federación balear de transportes (FEBT), que preside Rafael Roig; Confebus; el Govern balear, con su presidenta, Margalida Prohens, y el conseller de Mobilitat, José Luis Mateo; el Consell de Mallorca.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Las empresas de autocares discrecionales de Baleares quieren más plazas de estacionamiento y mejores espacios de subida y bajada de viajeros en aeropuertos, puertos y zonas turísticas. Lo pidieron el 9 de diciembre en la [asamblea de su asociación](https://okdiario.com/baleares/transporte-discrecional-baleares-reclama-mas-espacios-entrega-recogida-viajeros-autocares-zonas-turisticass-21368306), en Algaida (Mallorca), donde prepararon la temporada de 2027. La petición va dirigida a las administraciones en general. No consta una lista de puntos concretos ni un número de plazas.\n\n## El margen\n\nRafael Roig, presidente de la asociación y de la federación balear de transportes (FEBT), [describe una temporada buena](https://www.mallorcadiario.com/transportistas-baleares-denuncian-combustible-recambios-lastran-beneficios), parecida a la anterior, en la que los costes se han comido parte del resultado: combustible, reparaciones y recambios. Descarta que el sector esté en pérdidas.\n\nEn el convenio colectivo, la patronal ofrece una subida salarial del 6 % en los primeros años. La reunión con los sindicatos está prevista para enero. La asamblea trató también la falta de conductores, el absentismo y el intrusismo.\n\n## Las ayudas\n\nLa asociación pide que sigan las ayudas públicas y que se abran líneas que no topen con el régimen de minimis, la norma europea que limita cuánto puede recibir cada empresa en ayudas pequeñas.\n\nEl reparto de este año explica la queja. El Govern [completó en noviembre](https://canal4diario.com/illes-balears/2026/11/23/el-govern-completa-la-concesion-de-1-334-ayudas-al-sector-del-transporte-por-la-guerra-en-oriente-medio-por-un-importe-de-91-millones/) la concesión de 1.334 ayudas al transporte por el encarecimiento del combustible, por casi 9,1 millones de euros:\n\n- **Mercancías**: 556 ayudas y 5,8 millones.\n- **Desguace de vehículos pesados**: 87 ayudas y 2,26 millones.\n- **Discrecional de viajeros en autobús**: 61 ayudas y 395.535 euros.\n- **Taxi**: 535 ayudas y 114.380 euros.\n\nAl discrecional le corresponde alrededor del 4 % del dinero, unos 6.500 euros de media por ayuda.\n\nLa presidenta del Govern, Margalida Prohens, anunció en la asamblea otro decreto ley con ayudas por el combustible. No dio fecha ni importe.\n\n## El gasóleo\n\nEl presidente de Confebus, Rafael Barbadillo, reclamó al Gobierno central que prorrogue la bonificación al gasóleo profesional, que [termina el 31 de diciembre](https://www.economiademallorca.com/sectores-productivos/motor-transporte-y-logistica/transportistas-baleares-reclaman-mas-espacio-autobuses-zonas-turisticas-alertan-caida-rentab/20261209233035126657.html). Es la misma petición que han hecho los transportistas de mercancías, como contó MOTICIAS.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 50,
+ "event_date": "2026-12-09",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 39.5517,
+  "lon": 2.7388,
+  "place": "Palma"
+ },
+ "id": "el-discrecional-balear-pide-mas-sitio-para-parar-autocares-d5fb",
+ "image": {
+  "alt": "Terminal del aeropuerto de Palma, uno de los puntos de recogida de viajeros en Mallorca (imagen de archivo)",
+  "credit": "Arne Müseler",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Spain_mallorca_airport_terminal.jpg",
+  "src": "img/aeropuerto-palma-terminal.jpg"
+ },
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Ayudas al discrecional de viajeros",
+   "source": "Canal 4 Diario, 23-11-2026",
+   "value": "61, por 395.535 euros"
+  },
+  {
+   "label": "Total de ayudas al transporte en Baleares",
+   "source": "Canal 4 Diario, 23-11-2026",
+   "value": "1.334, por casi 9,1 millones de euros"
+  },
+  {
+   "label": "Oferta salarial de la patronal",
+   "source": "Mallorcadiario, 9-12-2026",
+   "value": "6 % en los primeros años del convenio"
+  }
+ ],
+ "key_fact": "61 ayudas y 395.535 euros para el discrecional de viajeros, de un total de casi 9,1 millones",
+ "kicker": "Autobús discrecional · Baleares",
+ "kind": "noticia",
+ "medio": "tierra",
+ "menciones": [
+  {
+   "cta": "Cómo trabaja Movenbus con operadores y contratantes",
+   "estado": "publicada",
+   "exclusividad": "compartida",
+   "motivo": "subsector autobús; sección tierra; autobús (cabecera); autobuses; autocar (cabecera); autocares; discrecional (cabecera); discrecionales",
+   "nombre": "Movenbus",
+   "origen": "automatica",
+   "posicion": "estandar",
+   "producto": "movenbus",
+   "propuesta_en": "2026-12-19T14:21+01:00",
+   "puntuacion": 12,
+   "texto": "Coordinar decenas de autocares de pymes distintas para un mismo contratante —un plan alternativo de transporte, una sustitución por obras, un gran evento— es el problema que resuelve Movenbus: una sola interlocución que agrupa operadores pequeños y medianos de toda España.",
+   "url": "https://movenbus.com?utm_source=moticias&utm_medium=contenido-patrocinado&utm_campaign=moticias-grupo-movenbus&utm_content=el-discrecional-balear-pide-mas-sitio-para-parar-autocares-d5fb"
+  }
+ ],
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "El Govern debe aprobar el decreto ley anunciado; no ha dado fecha. La bonificación estatal al gasóleo profesional termina el 31 de diciembre si no se prorroga. La patronal prevé reunirse en enero con los sindicatos por el convenio.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T14:25:00+01:00",
+ "published_time": "14:25",
+ "relevance": "MEDIA",
+ "relevance_for": "Empresas de autocares con actividad turística, gestores de aeropuertos y puertos, ayuntamientos turísticos, agencias y turoperadores que contratan traslados.",
+ "review_note": "No se encontró nota propia de la asociación ni del Govern sobre la asamblea; los hechos salen de varios medios que coinciden en fecha, peticiones y anuncios. El reparto de las ayudas procede de un medio balear que desglosa los datos del Govern. El 4 % y la media por ayuda son cálculos de MOTICIAS.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "La patronal balear del autocar pide más estacionamiento en aeropuertos, puertos y zonas turísticas. El discrecional recibió 395.535 euros de ayudas en 2026.",
+ "seo_title": "Autocares discrecionales en Baleares: piden más paradas",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Mallorcadiario",
+   "published": "2026-12-09",
+   "title": "Los transportistas de Baleares denuncian que el combustible y los recambios lastran sus beneficios",
+   "url": "https://www.mallorcadiario.com/transportistas-baleares-denuncian-combustible-recambios-lastran-beneficios"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "OKDiario",
+   "published": "2026-12-09",
+   "title": "El transporte discrecional de Baleares reclama más espacios de entrega y recogida de viajeros para autocares en zonas turísticas",
+   "url": "https://okdiario.com/baleares/transporte-discrecional-baleares-reclama-mas-espacios-entrega-recogida-viajeros-autocares-zonas-turisticass-21368306"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Economía de Mallorca",
+   "published": "2026-12-09",
+   "title": "Los transportistas de Baleares reclaman más espacio para los autobuses en las zonas turísticas y alertan de la caída de su rentabilidad",
+   "url": "https://www.economiademallorca.com/sectores-productivos/motor-transporte-y-logistica/transportistas-baleares-reclaman-mas-espacio-autobuses-zonas-turisticas-alertan-caida-rentab/20261209233035126657.html"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Canal 4 Diario",
+   "published": "2026-11-23",
+   "title": "El Govern completa la concesión de 1.334 ayudas al sector del transporte por la guerra en Oriente Medio por un importe de 9,1 millones",
+   "url": "https://canal4diario.com/illes-balears/2026/11/23/el-govern-completa-la-concesion-de-1-334-ayudas-al-sector-del-transporte-por-la-guerra-en-oriente-medio-por-un-importe-de-91-millones/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Nexotrans",
+   "published": "2026-12-16",
+   "title": "El transporte discrecional balear reclama más espacios para autocares y medidas para garantizar su rentabilidad",
+   "url": "https://nexotrans.com/transporte-discrecional-baleares-febt-autocares/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "autobus",
+ "subsector": "autobús",
+ "subtitle": "La patronal reclama también que sigan las ayudas. De los 9,1 millones concedidos este año por el combustible, al discrecional le corresponden 395.535 euros",
+ "summary": "La patronal balear del autocar discrecional pidió el 9 de diciembre, en su asamblea de Algaida, más plazas de estacionamiento y mejores puntos de subida y bajada de viajeros en aeropuertos, puertos y zonas turísticas. Quiere además que se mantengan las ayudas públicas y que haya líneas nuevas que no choquen con el límite europeo de minimis. El Govern anunció otro decreto ley por el precio del combustible, sin fecha ni importe. En la ronda de este año, el discrecional recibió 61 ayudas por 395.535 euros.",
+ "tags": [
+  "FEBT",
+  "Confebus",
+  "Govern balear",
+  "autobús discrecional",
+  "estacionamiento de autocares",
+  "ayudas al transporte",
+  "gasóleo profesional"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "baleares"
+ ],
+ "timeline": [
+  {
+   "date": "2026-11-23",
+   "text": "Se conoce el reparto completo de las 1.334 ayudas del Govern al transporte"
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Asamblea de la patronal del discrecional en Algaida"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "Termina la bonificación estatal al gasóleo profesional"
+  },
+  {
+   "date": "2027-01",
+   "text": "Reunión prevista con los sindicatos por el convenio"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El autocar discrecional balear pide más sitio para parar en puertos, aeropuertos y zonas turísticas",
+ "why": "El traslado en autocar depende de dónde se puede parar. Sin sitio para recoger y esperar, la empresa pierde horas de conductor y de vehículo en plena temporada."
+}
