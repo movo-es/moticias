@@ -494,5 +494,17 @@
   "provider": "wikimedia",
   "width": 1280,
   "height": 960
+ },
+ "puerto-santander-espera-ferri": {
+  "query": "Port of Santander",
+  "title": "Port of Santander, waiting for the ferry (recortada)",
+  "creator": "Mike McBey",
+  "license": "BY",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Port_of_Santander,_waiting_for_the_ferry.jpg",
+  "provider": "wikimedia",
+  "width": 1280,
+  "height": 655
  }
 }
