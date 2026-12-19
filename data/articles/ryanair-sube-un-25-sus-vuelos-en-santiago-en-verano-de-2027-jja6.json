@@ -1,0 +1,143 @@
+{
+ "actors": "Ryanair; el aeropuerto de Santiago-Rosalía de Castro; Aena, que lo gestiona.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Ryanair operará 36 vuelos semanales en Santiago de Compostela el próximo verano, un 25 % más, [según anunció el 15 de diciembre](https://corporate.ryanair.com/spanish/ryanair-lanza-su-programacion-de-verano-de-2027-para-santiago-con-una-nueva-ruta-a-varsovia-y-un-25-mas-de-vuelos-semanales/). Tendrá nueve rutas. La única nueva es Varsovia-Modlin, con dos vuelos por semana desde el 30 de marzo de 2027.\n\nEl resto del aumento son frecuencias en cinco rutas que ya opera: Alicante, Lanzarote, Bruselas, Dublín y Londres-Stansted. La aerolínea pone a la venta más de 420.000 plazas entre finales de marzo y finales de octubre. Prevé 413.000 pasajeros al año en el aeropuerto, un 18 % más. El comunicado no dice con qué periodo compara los dos porcentajes.\n\n## Lo que se perdió\n\nEn septiembre de 2025, Ryanair [anunció el cierre de su base en Santiago](https://www.hosteltur.com/171489_ryanair-cierra-la-base-de-santiago-y-abandona-vigo-y-tenerife-norte.html) para aquel invierno y lo atribuyó a las tasas de Aena. La nota de ahora no menciona la base. [Presenta el aumento como una recuperación](https://www.hosteltur.com/180623_ryanair-vuelve-a-apostar-por-santiago-y-recupera-parte-de-la-capacidad-perdida.html) de parte de la capacidad retirada en los dos últimos años, sin dar cifras de lo perdido.\n\nLa compañía lo vincula al límite de las tasas de Aena, un 1,65 % hasta 2031. Ese techo está en el [documento regulatorio 2027-2031](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19507), con un 0,33 % anual.\n\nComo contó MOTICIAS el 11 de diciembre, el aumento de plazas que Ryanair anunció para España iba a Madrid, Bilbao, Alicante y Málaga.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 36,
+ "event_date": "2026-12-15",
+ "featured": 0,
+ "fecha_limite": "2027-03-30",
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 42.8963,
+  "lon": -8.4151,
+  "place": "Aeropuerto de Santiago-Rosalía de Castro"
+ },
+ "id": "ryanair-sube-un-25-sus-vuelos-en-santiago-en-verano-de-2027-jja6",
+ "image": {
+  "alt": "Boeing 737-800 de Ryanair en el aeropuerto de Gran Canaria (imagen de archivo)",
+  "credit": "Handelsgeselschaft",
+  "license": "CC BY-SA 4.0",
+  "orig_src": "img/ryanair-737-las-palmas.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:9H-QAU_Boeing_737-8AS_Ryanair_Las_Palmas.jpg",
+  "src": "img/ryanair-737-las-palmas.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Vuelos semanales",
+   "source": "Ryanair, 15-12-2026",
+   "value": "36 (+25 %)"
+  },
+  {
+   "label": "Rutas",
+   "source": "Ryanair, 15-12-2026",
+   "value": "9, una nueva"
+  },
+  {
+   "label": "Plazas, marzo-octubre de 2027",
+   "source": "Ryanair, 15-12-2026",
+   "value": "más de 420.000"
+  },
+  {
+   "label": "Pasajeros anuales previstos",
+   "source": "Ryanair, 15-12-2026",
+   "value": "413.000 (+18 %)"
+  }
+ ],
+ "key_fact": "36 vuelos semanales y más de 420.000 plazas entre marzo y octubre de 2027",
+ "kicker": "Aerolíneas · Galicia",
+ "kind": "noticia",
+ "medio": "aire",
+ "modo": "aire",
+ "modos": [
+  "aerolineas"
+ ],
+ "next": "La ruta a Varsovia-Modlin empieza el 30 de marzo de 2027. La programación anunciada llega hasta finales de octubre.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Responsables de turismo y promoción de Galicia, aeropuertos regionales, aerolíneas competidoras y agencias con producto en Santiago.",
+ "review_note": "Vuelos, rutas, plazas y previsión de pasajeros proceden del comunicado de Ryanair de 15-12-2026; son datos y previsiones de la compañía. El comunicado no da el periodo de comparación, la lista completa de rutas ni el dato de capacidad perdida. El cierre de la base en 2025 se apoya en prensa profesional.",
+ "risk": "rutinaria",
+ "section": "aire",
+ "seo_description": "Ryanair sube un 25 % sus vuelos en Santiago en verano de 2027, con nueve rutas y una nueva a Varsovia-Modlin. No anuncia que reabra la base.",
+ "seo_title": "Ryanair en Santiago: 36 vuelos semanales en verano de 2027",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Ryanair",
+   "published": "2026-12-15",
+   "title": "Ryanair lanza su programación de verano de 2027 para Santiago con una nueva ruta a Varsovia y un 25 % más de vuelos semanales",
+   "url": "https://corporate.ryanair.com/spanish/ryanair-lanza-su-programacion-de-verano-de-2027-para-santiago-con-una-nueva-ruta-a-varsovia-y-un-25-mas-de-vuelos-semanales/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Hosteltur",
+   "published": "2026-12-17",
+   "title": "Ryanair vuelve a apostar por Santiago y recupera parte de la capacidad perdida",
+   "url": "https://www.hosteltur.com/180623_ryanair-vuelve-a-apostar-por-santiago-y-recupera-parte-de-la-capacidad-perdida.html"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Hosteltur",
+   "published": "2025-09-03",
+   "title": "Ryanair cierra la base de Santiago y abandona Vigo y Tenerife Norte",
+   "url": "https://www.hosteltur.com/171489_ryanair-cierra-la-base-de-santiago-y-abandona-vigo-y-tenerife-norte.html"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-09-19",
+   "title": "Documento de Regulación Aeroportuaria 2027-2031, BOE-A-2026-19507",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19507"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "aerolineas",
+ "subsector": "aéreo",
+ "subtitle": "Serán 36 vuelos semanales y nueve rutas. La compañía no anuncia la reapertura de la base que cerró en 2025",
+ "summary": "Ryanair programará 36 vuelos semanales en Santiago de Compostela en el verano de 2027, un 25 % más, con nueve rutas y más de 420.000 plazas. Estrena Varsovia-Modlin el 30 de marzo, dos veces por semana, y refuerza Alicante, Lanzarote, Bruselas, Dublín y Londres-Stansted. La nota no habla de reabrir la base cerrada en 2025 ni aclara con qué periodo compara el aumento.",
+ "tags": [
+  "Ryanair",
+  "aeropuerto de Santiago",
+  "Santiago de Compostela",
+  "Varsovia-Modlin",
+  "verano 2027",
+  "tasas aeroportuarias",
+  "Aena"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "galicia"
+ ],
+ "timeline": [
+  {
+   "date": "2025-09-03",
+   "text": "Ryanair anuncia el cierre de su base en Santiago"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Presenta la programación de verano de 2027"
+  },
+  {
+   "date": "2027-03-30",
+   "text": "Primer vuelo a Varsovia-Modlin"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Ryanair sube un 25 % sus vuelos en Santiago para el verano de 2027 y abre ruta a Varsovia",
+ "why": "La aerolínea devuelve vuelos a un aeropuerto regional donde había recortado, con el techo de las tasas fijado hasta 2031. Los repone sobre todo con frecuencias: solo una ruta es nueva."
+}

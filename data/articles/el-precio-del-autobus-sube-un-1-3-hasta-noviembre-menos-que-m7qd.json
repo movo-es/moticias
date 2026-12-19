@@ -1,0 +1,142 @@
+{
+ "actors": "La patronal de empresas de autocares Anetra, que hace el cálculo; el Instituto Nacional de Estadística, que publica el IPC; las empresas de autobús y sus clientes.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Viajar en autobús o autocar cuesta un 1,3 % más que al terminar 2025, según [los cálculos de la patronal Anetra](https://anetra-informa.es/noticias/el-transporte-en-autobus-y-autocar-sube-un-13-hasta-noviembre-frente-al-37-del-ipc-y-al-287-del-gasoleo/) con los datos del IPC hasta noviembre. El índice general acumula un 3,7 %. El gasóleo, un 28,7 %.\n\nEn noviembre los precios del autobús no se movieron respecto a octubre. Frente a noviembre de 2025 suben un 1,4 %. En junio esa tasa anual era del 6,7 %, más del doble que la del índice general.\n\n## Escolar y gasóleo\n\nLas rutas escolares van por otro camino. Acumulan un 4 % en el año, por encima del IPC general, con una subida del 3,3 % en septiembre, al empezar el curso.\n\nEl gasóleo bajó un 4,6 % en noviembre, pero seguía un 26,3 % por encima del mismo mes de 2025. Al cierre de junio, su subida acumulada era del 11,4 %. Anetra sostiene que el golpe es mayor en rutas escolares, de empresa y turísticas, que se contratan con antelación.\n\n## Qué confirma el INE\n\nLa [nota del Instituto Nacional de Estadística](https://www.ine.es/dyngs/Prensa/IPC1126.pdf), del 15 de diciembre, sitúa el IPC general de noviembre en el 4,0 % anual, con una bajada del 0,6 % en el mes. El grupo de transporte, que incluye los coches y el carburante de los particulares, sube un 6,5 % en un año. La nota no desglosa el autobús: ese detalle es de Anetra.\n\nEl IPC mide lo que pagan los hogares. No recoge lo que una empresa o una administración paga por un contrato.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 34,
+ "event_date": "2026-12-15",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "place": "España"
+ },
+ "id": "el-precio-del-autobus-sube-un-1-3-hasta-noviembre-menos-que-m7qd",
+ "image": {
+  "alt": "Autocares aparcados en la Estación Sur de Madrid (imagen de archivo)",
+  "credit": "Asqueladd",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/w/index.php?curid=37644949",
+  "src": "img/estacion-sur-autobuses-madrid.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Autobús y autocar, acumulado del año",
+   "source": "Anetra con datos del INE, 16-12-2026",
+   "value": "1,3 %"
+  },
+  {
+   "label": "IPC general, acumulado del año",
+   "source": "Anetra con datos del INE, 16-12-2026",
+   "value": "3,7 %"
+  },
+  {
+   "label": "Gasóleo, acumulado del año",
+   "source": "Anetra con datos del INE, 16-12-2026",
+   "value": "28,7 %"
+  },
+  {
+   "label": "Transporte escolar, acumulado del año",
+   "source": "Anetra con datos del INE, 16-12-2026",
+   "value": "4,0 %"
+  },
+  {
+   "label": "IPC general, tasa anual de noviembre",
+   "source": "INE, 15-12-2026",
+   "value": "4,0 %"
+  }
+ ],
+ "key_fact": "1,3 % el autobús; 28,7 % el gasóleo, de enero a noviembre",
+ "kicker": "Precios · Autobús",
+ "kind": "noticia",
+ "medio": "tierra",
+ "menciones": [
+  {
+   "cta": "Cómo trabaja Movenbus con operadores y contratantes",
+   "estado": "publicada",
+   "exclusividad": "compartida",
+   "motivo": "subsector autobus; sección tierra; autobús (cabecera); autocar (cabecera); autocares; transporte escolar (cabecera)",
+   "nombre": "Movenbus",
+   "origen": "automatica",
+   "posicion": "estandar",
+   "producto": "movenbus",
+   "propuesta_en": "2026-12-19T15:07+01:00",
+   "puntuacion": 10,
+   "texto": "Coordinar decenas de autocares de pymes distintas para un mismo contratante —un plan alternativo de transporte, una sustitución por obras, un gran evento— es el problema que resuelve Movenbus: una sola interlocución que agrupa operadores pequeños y medianos de toda España.",
+   "url": "https://movenbus.com?utm_source=moticias&utm_medium=contenido-patrocinado&utm_campaign=moticias-grupo-movenbus&utm_content=el-precio-del-autobus-sube-un-1-3-hasta-noviembre-menos-que-m7qd"
+  }
+ ],
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "Falta el IPC de diciembre, con el que se cerrará el dato del año.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Empresas de autobús y autocar, responsables de compras de transporte escolar y de empresa, agencias de viajes y administraciones que revisan contratos.",
+ "review_note": "Las cifras del autobús, el transporte escolar, el gasóleo y el acumulado del IPC son cálculos de la patronal Anetra con datos del INE. La nota del INE confirma las tasas generales y la del grupo de transporte, pero no detalla el autobús. El editor jefe de MOTICIAS es cofundador de Movenbus, que opera en el mercado del autobús discrecional.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Anetra calcula que el autobús sube un 1,3 % en 2026, frente al 3,7 % del IPC y el 28,7 % del gasóleo. El transporte escolar se encarece un 4 %.",
+ "seo_title": "El precio del autobús sube un 1,3 % hasta noviembre",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "otro",
+   "outlet": "Anetra",
+   "published": "2026-12-16",
+   "title": "El transporte en autobús y autocar sube un 1,3% hasta noviembre, frente al 3,7% del IPC y al 28,7% del gasóleo",
+   "url": "https://anetra-informa.es/noticias/el-transporte-en-autobus-y-autocar-sube-un-13-hasta-noviembre-frente-al-37-del-ipc-y-al-287-del-gasoleo/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "INE",
+   "published": "2026-12-15",
+   "title": "Índice de Precios de Consumo (IPC). Noviembre 2026",
+   "url": "https://www.ine.es/dyngs/Prensa/IPC1126.pdf"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "autobus",
+ "subsector": "autobus",
+ "subtitle": "El gasóleo acumula un 28,7 % en el mismo periodo. Las rutas escolares sí se encarecen más que el IPC: un 4 %",
+ "summary": "Los precios del transporte de viajeros en autobús y autocar acumulan una subida del 1,3 % en 2026 hasta noviembre, según los cálculos de la patronal Anetra con datos del IPC. El índice general sube un 3,7 % en ese periodo y el gasóleo, un 28,7 %. El transporte escolar va por delante, con un 4 %. El INE publicó el IPC de noviembre el 15 de diciembre: el índice general crece un 4,0 % en un año.",
+ "tags": [
+  "Anetra",
+  "IPC",
+  "INE",
+  "precio del gasóleo",
+  "transporte escolar",
+  "autocar"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-15",
+   "text": "El INE publica el IPC de noviembre"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "Anetra difunde su cálculo"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El precio del autobús sube un 1,3 % hasta noviembre, menos que la inflación, según la patronal Anetra",
+ "why": "El combustible sube mucho más deprisa que lo que paga el viajero. Anetra advierte de que las empresas con servicios contratados de antemano asumen ese coste hasta que pueden revisar la tarifa."
+}

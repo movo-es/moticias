@@ -1,0 +1,154 @@
+{
+ "actors": "La Unión Internacional de Ferrocarriles (UIC), que redacta las especificaciones; la Agencia de la Unión Europea para los Ferrocarriles (ERA), que las evalúa; Adif, con Renfe, en las pruebas españolas; Europe’s Rail, que financia el programa Morane 2.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "El FRMCS, la radio ferroviaria 5G que sustituirá al GSM-R, se probará en dos líneas españolas durante la primera mitad de 2027. Adif empezará [de enero a marzo](https://www.railin.net/es/noticias/flash/frmcs-la-uic-entrega-a-era-la-version-3-provisional/) entre Asunción Universidad y Matallana, en la red de ancho métrico de León. De abril a junio seguirá en la línea Albacete–Alicante, la [única de alta velocidad](https://www.adif.es/w/adif-adjudica-6m%E2%82%AC-primera-fase-pruebas-futuro-sistema-europeo-telecomunicaciones-ferroviarias) del proyecto europeo.\n\nLas especificaciones son todavía provisionales. La Unión Internacional de Ferrocarriles (UIC) entregó el 30 de noviembre la [versión 3 provisional](https://www.railjournal.com/infrastructure/frmcs-specifications-reach-milestone/) a la agencia ferroviaria europea, ERA.\n\n## El calendario europeo\n\nHabrá cinco pruebas de campo dentro del programa Morane 2, financiado por Europe's Rail. Las otras tres serán en Suecia, Países Bajos y Alemania. Deben [terminar en el verano de 2027](https://www.railjournal.com/infrastructure/frmcs-specifications-reach-milestone/).\n\nERA seguirá con su evaluación hasta junio. La versión definitiva se espera en septiembre, para incluirla en la norma técnica europea de control, mando y señalización de 2027, aplicable en 2028. Será la primera versión que se pueda instalar. En abril, la propia UIC situaba en [diciembre de 2027](https://uic.org/articles/frmcs-mega-meeting-aligning-next-steps) la entrega del conjunto ya aprobado por la agencia.\n\n## El tramo de León\n\nAdif eligió un recorrido de 25 kilómetros de la línea León–Guardo. En agosto de 2025 [adjudicó por 6 millones de euros](https://www.adif.es/w/adif-adjudica-6m%E2%82%AC-primera-fase-pruebas-futuro-sistema-europeo-telecomunicaciones-ferroviarias) la primera fase: torres, casetas, fibra óptica y energía. La segunda fase es la instalación del propio sistema. No hemos encontrado una nota de Adif que confirme que ha terminado.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 83,
+ "event_date": "2026-11-30",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 42.5987,
+  "lon": -5.5671,
+  "place": "León"
+ },
+ "id": "la-radio-5g-del-tren-se-probara-en-leon-y-albacete-alicante-t2mc",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Pruebas de campo en Europa",
+   "source": "International Railway Journal, 30-11-2026",
+   "value": "Cinco, dos de ellas en España"
+  },
+  {
+   "label": "Tramo de León",
+   "source": "Adif, 1-8-2025",
+   "value": "25 km"
+  },
+  {
+   "label": "Primera fase en León",
+   "source": "Adif, 1-8-2025",
+   "value": "6 millones de euros"
+  },
+  {
+   "label": "Versión 3 definitiva",
+   "source": "International Railway Journal, 30-11-2026",
+   "value": "Septiembre de 2027"
+  }
+ ],
+ "key_fact": "Dos de las cinco pruebas de campo europeas se harán en España",
+ "kicker": "Comunicaciones ferroviarias · FRMCS",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
+ "next": "Las pruebas empiezan en enero y acaban en el verano de 2027. ERA prolongará su evaluación hasta junio. La versión definitiva entrará en la norma técnica europea de control, mando y señalización, aplicable en 2028.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Administradores de infraestructura, operadores que tendrán que equipar sus trenes, fabricantes de señalización y telecomunicaciones, e ingenierías ferroviarias.",
+ "review_note": "Entrega a ERA y calendario europeo: dos medios ferroviarios que coinciden; la UIC había anunciado en abril la entrega para noviembre. Las dos líneas españolas están confirmadas por Adif en su nota de 1-8-2025. Los meses de cada prueba en España proceden de un solo medio especializado; no hemos localizado una nota de Adif con esas fechas.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Adif probará la radio ferroviaria 5G en León y en Albacete–Alicante en 2027. Calendario europeo, especificaciones y lo que falta por confirmar.",
+ "seo_title": "FRMCS: el relevo del GSM-R se probará en España en 2027",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "International Railway Journal",
+   "published": "2026-11-30",
+   "title": "FRMCS specifications reach milestone",
+   "url": "https://www.railjournal.com/infrastructure/frmcs-specifications-reach-milestone/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Railin",
+   "published": "2026-12-18",
+   "title": "FRMCS: la UIC entrega a ERA la versión 3 provisional",
+   "url": "https://www.railin.net/es/noticias/flash/frmcs-la-uic-entrega-a-era-la-version-3-provisional/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Adif",
+   "published": "2025-08-01",
+   "title": "Adif adjudica por 6M€ la primera fase para las pruebas del futuro sistema europeo de telecomunicaciones ferroviarias",
+   "url": "https://www.adif.es/w/adif-adjudica-6m%E2%82%AC-primera-fase-pruebas-futuro-sistema-europeo-telecomunicaciones-ferroviarias"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "UIC",
+   "published": "2026-04-22",
+   "title": "FRMCS Mega Meeting: Aligning the next steps",
+   "url": "https://uic.org/articles/frmcs-mega-meeting-aligning-next-steps"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "ferrocarril",
+ "subsector": "ferrocarril",
+ "subtitle": "La UIC ya ha entregado a la agencia ferroviaria europea la versión provisional de las especificaciones. La definitiva se espera en septiembre",
+ "summary": "La Unión Internacional de Ferrocarriles entregó el 30 de noviembre a la agencia ferroviaria europea, ERA, la versión 3 provisional de las especificaciones del FRMCS, la radio 5G que sustituirá al GSM-R. La versión definitiva se espera en septiembre de 2027. Antes habrá cinco pruebas de campo en Europa, dos de ellas en España. Adif probará de enero a marzo la línea de ancho métrico Asunción Universidad–Matallana, en León, y de abril a junio la de alta velocidad Albacete–Alicante.",
+ "tags": [
+  "FRMCS",
+  "GSM-R",
+  "Adif",
+  "UIC",
+  "ERA",
+  "5G ferroviario",
+  "Morane 2",
+  "Albacete–Alicante"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "tecnologia"
+ ],
+ "territorios": [
+  "estado",
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2025-08-01",
+   "text": "Adif anuncia la adjudicación de la primera fase en León"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "La UIC entrega a ERA la versión 3 provisional"
+  },
+  {
+   "date": "2027-01",
+   "text": "Empiezan las pruebas de campo; León, hasta marzo"
+  },
+  {
+   "date": "2027-04",
+   "text": "Pruebas en Albacete–Alicante, hasta junio"
+  },
+  {
+   "date": "2027-06",
+   "text": "Fin previsto de la evaluación de ERA"
+  },
+  {
+   "date": "2027-09",
+   "text": "Publicación prevista de la versión 3 definitiva"
+  },
+  {
+   "date": "2028",
+   "text": "Aplicación de la norma técnica europea que la incluirá"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "La radio 5G que sustituirá al GSM-R se probará en 2027 en León y entre Albacete y Alicante",
+ "why": "La versión de septiembre será la primera que se pueda instalar. Hasta entonces, administradores y operadores trabajan con un documento provisional."
+}

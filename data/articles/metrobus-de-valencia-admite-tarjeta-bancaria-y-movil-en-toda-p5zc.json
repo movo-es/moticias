@@ -1,0 +1,151 @@
+{
+ "actors": "La Generalitat Valenciana, con el conseller Vicente Martínez Mus; la Autoridad de Transporte Metropolitano de València (ATMV); CaixaBank; los operadores de Metrobús.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Metrobús, la red de autobuses metropolitanos de València, aceptará el pago directo con tarjeta bancaria y móvil en todos sus vehículos desde el 1 de enero de 2027. [Lo anunció la Generalitat](https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/la-generalitat-incorpora-el-pago-directo-con-tarjeta-bancaria-y-moviles-en-toda-la-red-de-metrobus-desde-el-1-de-enero) el 9 de diciembre. Lo presentó el conseller Vicente Martínez Mus, con CaixaBank y la Autoridad de Transporte Metropolitano de València.\n\nHay más de 500 validadoras instaladas, en el 100 % de la flota. Se puede validar [en cualquiera de las puertas](https://www.elperiodic.com/generalitat-incorpora-pago-directo-tarjeta-bancaria-dispositivos-moviles-toda-metrobus-partir-enero_1106629), sin registro, sin aplicación y sin tarjeta de transporte. La operación tarda menos de medio segundo. El sistema ya está en pruebas en la línea del aeropuerto.\n\nLas tarjetas Móbilis, los títulos SUMA y los demás billetes [siguen funcionando](https://www.autobusesyautocares.com/texto-diario/mostrar/6131807/comunidad-valenciana-implantara-pago-tarjeta-movil-toda-red-metrobus).\n\n## Lo que falta por saber\n\nLa información publicada no dice qué tarifa se cobra al pagar con tarjeta bancaria. Tampoco si ese pago permite transbordos o si una misma tarjeta sirve para varios viajeros.\n\n## El antecedente\n\nLa autoridad de transporte adjudicó [en mayo de 2023](https://valenciaplaza.com/valenciaplaza/adjudicado-el-contrato-para-pagar-en-metrobus-con-tarjetas-telefonos-y-relojes-inteligentes) un contrato de 4,8 millones de euros para renovar el sistema de billetes e informar de la llegada de los autobuses en las paradas. Ya preveía validadoras nuevas en toda la flota y el pago con tarjeta bancaria.\n\nLa flota de la red pasa, según la Generalitat, de 116 a 192 vehículos: el 84 % eléctricos y el 16 % híbridos.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 62,
+ "event_date": "2026-12-09",
+ "featured": 0,
+ "fecha_limite": "2027-01-01",
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 39.4699,
+  "lon": -0.3763,
+  "place": "València"
+ },
+ "id": "metrobus-de-valencia-admite-tarjeta-bancaria-y-movil-en-toda-p5zc",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Entrada en servicio",
+   "source": "Generalitat Valenciana, recogido por Valencia Plaza, 9-12-2026",
+   "value": "1 de enero de 2027"
+  },
+  {
+   "label": "Validadoras instaladas",
+   "source": "Valencia Plaza, 9-12-2026",
+   "value": "más de 500"
+  },
+  {
+   "label": "Flota de Metrobús",
+   "source": "Valencia Plaza, 9-12-2026",
+   "value": "de 116 a 192 vehículos"
+  },
+  {
+   "label": "Contrato de 2023",
+   "source": "Valencia Plaza, 3-5-2023",
+   "value": "4,8 millones de euros"
+  }
+ ],
+ "key_fact": "Más de 500 validadoras en el 100 % de los autobuses",
+ "kicker": "Pago sin contacto · Metrobús",
+ "kind": "noticia",
+ "medio": "tierra",
+ "menciones": [
+  {
+   "cta": "Conocer Avionline",
+   "estado": "propuesta",
+   "exclusividad": "compartida",
+   "motivo": "subsector autobus; sección tierra; «autoridad de transporte» (cabecera); billetaje; red de autobuses; modo revisión: espera aprobación en el gestor",
+   "nombre": "Avionline · innovación en movilidad",
+   "origen": "automatica",
+   "posicion": "referencia",
+   "producto": "avionline",
+   "propuesta_en": "2026-12-19T15:07+01:00",
+   "puntuacion": 10,
+   "texto": "Avionline diseña, digitaliza y opera sistemas de transporte público para consorcios, cabildos y ayuntamientos: red, horarios, billetaje y gestión, llave en mano.",
+   "url": "https://avionline.es?utm_source=moticias&utm_medium=contenido-patrocinado&utm_campaign=moticias-grupo&utm_content=metrobus-de-valencia-admite-tarjeta-bancaria-y-movil-en-toda-p5zc"
+  }
+ ],
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "El pago se activa el 1 de enero de 2027. Queda por conocer qué precio se cobra con la tarjeta bancaria y si da derecho a transbordo.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Autoridades de transporte metropolitano, operadores de autobús, proveedores de sistemas de pago y viajeros ocasionales del área de València.",
+ "review_note": "Las fechas y cifras proceden del anuncio de la Generalitat, consultado a través de la prensa que lo recoge. No consta la tarifa aplicable al pago con tarjeta bancaria. El contrato de 2023 se cita como antecedente.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Metrobús admite tarjeta bancaria y móvil en toda la red desde el 1 de enero de 2027. Cómo funciona, qué títulos siguen valiendo y qué falta por saber.",
+ "seo_title": "Metrobús València: pago con tarjeta desde el 1 de enero",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Valencia Plaza",
+   "published": "2026-12-09",
+   "title": "La Generalitat incorpora el pago directo con tarjeta bancaria y móviles en toda la red de Metrobús desde el 1 de enero",
+   "url": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/la-generalitat-incorpora-el-pago-directo-con-tarjeta-bancaria-y-moviles-en-toda-la-red-de-metrobus-desde-el-1-de-enero"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "elperiodic.com",
+   "published": "2026-12-09",
+   "title": "La Generalitat incorpora el pago directo con tarjeta bancaria y dispositivos móviles en toda la red de Metrobús a partir del 1 de enero",
+   "url": "https://www.elperiodic.com/generalitat-incorpora-pago-directo-tarjeta-bancaria-dispositivos-moviles-toda-metrobus-partir-enero_1106629"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Autobuses & Autocares",
+   "published": "2026-12-14",
+   "title": "La Comunidad Valenciana implantará el pago con tarjeta y móvil en toda la red de Metrobús",
+   "url": "https://www.autobusesyautocares.com/texto-diario/mostrar/6131807/comunidad-valenciana-implantara-pago-tarjeta-movil-toda-red-metrobus"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Valencia Plaza",
+   "published": "2023-05-03",
+   "title": "Adjudicado el contrato para pagar en Metrobús con tarjetas, teléfonos y relojes inteligentes",
+   "url": "https://valenciaplaza.com/valenciaplaza/adjudicado-el-contrato-para-pagar-en-metrobus-con-tarjetas-telefonos-y-relojes-inteligentes"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "autobus",
+ "subsector": "autobus",
+ "subtitle": "Hay más de 500 validadoras instaladas. La Generalitat no ha detallado qué tarifa se aplica a ese pago",
+ "summary": "Los viajeros de Metrobús podrán pagar con tarjeta bancaria o con el móvil en todos los autobuses de la red desde el 1 de enero de 2027. La Generalitat Valenciana lo anunció el 9 de diciembre. Hay más de 500 validadoras instaladas, no hace falta registro ni aplicación, y las tarjetas Móbilis y los títulos SUMA siguen valiendo. El sistema lo impulsan la Autoridad de Transporte Metropolitano de València y CaixaBank. La información publicada no aclara la tarifa.",
+ "tags": [
+  "Metrobús",
+  "Generalitat Valenciana",
+  "Autoridad de Transporte Metropolitano de València",
+  "pago sin contacto",
+  "CaixaBank",
+  "billetaje"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "tecnologia"
+ ],
+ "territorios": [
+  "comunidad-valenciana"
+ ],
+ "timeline": [
+  {
+   "date": "2023-05-03",
+   "text": "La autoridad de transporte adjudica el nuevo sistema de billetes"
+  },
+  {
+   "date": "2026-12-09",
+   "text": "La Generalitat anuncia el pago con tarjeta en toda la red"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Empieza a funcionar"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Metrobús de València admitirá tarjeta bancaria y móvil en toda la red desde el 1 de enero",
+ "why": "El viajero ocasional sube sin comprar antes un título. Para la autoridad de transporte, es una forma de pago común a toda la red."
+}

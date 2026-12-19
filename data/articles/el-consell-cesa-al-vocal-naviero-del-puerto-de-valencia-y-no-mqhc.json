@@ -1,0 +1,156 @@
+{
+ "actors": "Consell de la Generalitat Valenciana; Asociación Naviera Valenciana; Autoridad Portuaria de Valencia; Ignacio Ballester, nuevo vocal.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "El Consell de la Generalitat Valenciana aprobó el 18 de diciembre el relevo del vocal que representa al sector naviero en el consejo de la Autoridad Portuaria de Valencia. El nuevo vocal es [Ignacio Ballester](https://www.diarioelcanal.com/la-generalitat-nombra-a-ignacio-ballester-vocal-del-consejo-de-administracion-del-puerto-de-valencia/), subdirector general de MSC España y vicepresidente de la Asociación Naviera Valenciana, la entidad que lo propuso.\n\nSustituye al [vocal anterior](https://valenciaplaza.com/valenciaplaza/empresas1/un-directivo-de-msc-releva-a-gustavo-ferrer-en-el-consejo-de-la-autoridad-portuaria-de-valencia), en prisión provisional desde el 11 de diciembre por la investigación sobre el acceso a la estiba en el puerto. La causa está en instrucción y rige la presunción de inocencia.\n\n## Dos explicaciones\n\n**El Consell** pidió el 14 de diciembre a la asociación que propusiera el cese inmediato. Alegó [la gravedad de los hechos investigados](https://www.elespanol.com/valencia/20261214/asociacion-naviera-valenciana-aparta-consejero-autoridad-portuaria-prision-red-narcoestibadores/1003744493515_0.html) y la necesidad de proteger la reputación del puerto.\n\n**La Asociación Naviera** trasladó su propuesta ese mismo día. La presentó como una [decisión organizativa](https://www.diariodelpuerto.com/maritimo/la-asociacion-naviera-valenciana-activa-el-relevo-de-gustavo-ferrer-en-el-consejo-de-la-apv-GE27105300) que no prejuzga ninguna situación. La vocalía se alterna entre estibadoras y consignatarias, y la asociación dice que adelantó el turno para no perder la voz del sector en el consejo. Ballester ya había ocupado el puesto [entre 2024 y 2026](https://interdiario.es/2026/12/14/la-naviera-valenciana-recupera-la-alternancia-entre-msc-y-cosco-y-propone-a-ignacio-ballester).\n\nCSP Spain, la filial de terminales de Cosco de la que es vicepresidente el vocal cesado, lo ha suspendido de forma temporal. La empresa vincula los hechos a su actividad en el Centro Portuario de Empleo, no a sus funciones en la compañía. MOTICIAS no ha encontrado declaraciones públicas del vocal cesado ni de su defensa.\n\n## El trámite\n\nLa [Ley de Puertos](https://www.boe.es/buscar/act.php?id=BOE-A-2011-16467) reserva el cese de estos vocales a la comunidad autónoma, a propuesta de la entidad a la que representan (artículo 30.2). Por eso el Consell necesitaba a la asociación. El cese surte efecto [cuando se publique](https://www.valenciaextra.com/es/sociedad/la-autoridad-portuaria-de-valencia-renueva-su-consejo-ignacio-ballester-vicepresidente-de-la-asociacion-naviera-valenciana-releva-a-gustavo-ferrer-como-vocal-del-sector-portuario_607434_102.html) en el Diari Oficial de la Generalitat Valenciana. El nombramiento, un día después.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 71,
+ "event_date": "2026-12-18",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 39.4475,
+  "lon": -0.323,
+  "place": "Autoridad Portuaria de Valencia"
+ },
+ "id": "el-consell-cesa-al-vocal-naviero-del-puerto-de-valencia-y-no-mqhc",
+ "image": {
+  "alt": "Dársena interior del puerto de Valencia (imagen de archivo)",
+  "credit": "LAS NAVES - Centre d'Innovació",
+  "license": "CC BY 2.0",
+  "orig_src": "img/puerto-valencia.jpg",
+  "source": "https://www.flickr.com/photos/75616375@N02/9197668051",
+  "src": "img/puerto-valencia.jpg"
+ },
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Petición del Consell",
+   "source": "Diario del Puerto, 14-12-2026",
+   "value": "14 de diciembre de 2026"
+  },
+  {
+   "label": "Acuerdo de cese y nombramiento",
+   "source": "Valencia Plaza, 18-12-2026",
+   "value": "18 de diciembre de 2026"
+  }
+ ],
+ "key_fact": "Cuatro días entre la petición del Consell y el relevo",
+ "kicker": "Puertos · Gobierno portuario",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "Falta la publicación en el Diari Oficial de la Generalitat Valenciana, que hace efectivos el cese y el nombramiento.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Navieras, consignatarias y estibadoras, concesionarios del puerto de Valencia y responsables de gobierno de las autoridades portuarias.",
+ "review_note": "El acuerdo del Consell, la propuesta de la asociación y las posiciones de ambas partes se apoyan en varios medios que coinciden. La regla del cese se ha leído en la Ley de Puertos consolidada en el BOE. No se han encontrado declaraciones del vocal cesado ni de su defensa. La causa judicial sigue abierta, sin sentencia.",
+ "risk": "critica",
+ "section": "mar",
+ "seo_description": "El Consell cesa al vocal naviero de la Autoridad Portuaria de Valencia y nombra a Ignacio Ballester. Qué alegan la Generalitat y la asociación.",
+ "seo_title": "Relevo en el consejo del puerto de Valencia",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "El Canal",
+   "published": "2026-12-18",
+   "title": "La Generalitat nombra a Ignacio Ballester vocal del Consejo de Administración del puerto de Valencia",
+   "url": "https://www.diarioelcanal.com/la-generalitat-nombra-a-ignacio-ballester-vocal-del-consejo-de-administracion-del-puerto-de-valencia/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Valencia Plaza",
+   "published": "2026-12-18",
+   "title": "Un directivo de MSC releva a Gustavo Ferrer en el consejo de la Autoridad Portuaria de Valencia",
+   "url": "https://valenciaplaza.com/valenciaplaza/empresas1/un-directivo-de-msc-releva-a-gustavo-ferrer-en-el-consejo-de-la-autoridad-portuaria-de-valencia"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Valencia Extra",
+   "published": "2026-12-18",
+   "title": "La Autoridad Portuaria de Valencia renueva su Consejo",
+   "url": "https://www.valenciaextra.com/es/sociedad/la-autoridad-portuaria-de-valencia-renueva-su-consejo-ignacio-ballester-vicepresidente-de-la-asociacion-naviera-valenciana-releva-a-gustavo-ferrer-como-vocal-del-sector-portuario_607434_102.html"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Diario del Puerto",
+   "published": "2026-12-14",
+   "title": "La Asociación Naviera Valenciana activa el relevo de Gustavo Ferrer en el Consejo de la APV",
+   "url": "https://www.diariodelpuerto.com/maritimo/la-asociacion-naviera-valenciana-activa-el-relevo-de-gustavo-ferrer-en-el-consejo-de-la-apv-GE27105300"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "El Español",
+   "published": "2026-12-14",
+   "title": "Asociación Naviera Valenciana aparta a su consejero en la Autoridad Portuaria",
+   "url": "https://www.elespanol.com/valencia/20261214/asociacion-naviera-valenciana-aparta-consejero-autoridad-portuaria-prision-red-narcoestibadores/1003744493515_0.html"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Interdiario",
+   "published": "2026-12-14",
+   "title": "La Naviera Valenciana recupera la alternancia entre MSC y Cosco y propone a Ignacio Ballester",
+   "url": "https://interdiario.es/2026/12/14/la-naviera-valenciana-recupera-la-alternancia-entre-msc-y-cosco-y-propone-a-ignacio-ballester"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2011-10-20",
+   "title": "Real Decreto Legislativo 2/2011, texto refundido de la Ley de Puertos del Estado y de la Marina Mercante (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-16467"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "La Generalitat alegó la gravedad de los hechos que se investigan. La Asociación Naviera habla de una decisión organizativa que no prejuzga",
+ "summary": "El Consell aprobó el 18 de diciembre el cese del vocal del sector naviero en la Autoridad Portuaria de Valencia, en prisión provisional por la investigación sobre la estiba. Lo sustituye Ignacio Ballester, directivo de MSC España, a propuesta de la Asociación Naviera Valenciana. La Generalitat alegó la gravedad de los hechos investigados. La asociación presentó el relevo como una decisión organizativa que no prejuzga nada. La causa está en instrucción.",
+ "tags": [
+  "Autoridad Portuaria de Valencia",
+  "Asociación Naviera Valenciana",
+  "Ignacio Ballester",
+  "Generalitat Valenciana",
+  "MSC",
+  "gobierno portuario"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "comunidad-valenciana"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-11",
+   "text": "El juez acuerda la prisión provisional del entonces vocal"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "El Consell pide el cese y la Asociación Naviera Valenciana propone el relevo"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "El Consell aprueba el cese y nombra a Ignacio Ballester"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El Consell cesa al vocal naviero del puerto de Valencia y nombra a Ignacio Ballester en su lugar",
+ "why": "El consejo decide, entre otras cosas, las concesiones del puerto. El sector naviero conserva su representación mientras avanza la causa judicial."
+}

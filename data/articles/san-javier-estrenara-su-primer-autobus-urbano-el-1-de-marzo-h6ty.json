@@ -1,0 +1,139 @@
+{
+ "actors": "El Ayuntamiento de San Javier; la UTE Costa Cálida Bus, formada por 25 Osona Bus y Autocares Sánchez Ortuño; la Oficina Nacional de Evaluación, del Ministerio de Hacienda.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "San Javier, en la Región de Murcia, pondrá en marcha el 1 de marzo de 2027 el primer servicio de autobús urbano de su historia. El [presupuesto municipal de 2027](https://www.murcia.com/sanjavier/noticias/2026/12/02-san-javier-aprueba-el-presupuesto-mas-alto-de-su-historia-por-un-total-de-73184050-06-euros-con-un-i.asp), aprobado el 2 de diciembre, reserva 550.000 euros como aportación anual.\n\nHabrá cinco líneas, de lunes a domingo, de 7:00 a 23:00. Dos son circulares entre San Javier y Santiago de la Ribera. Las pedanías tendrán hasta siete servicios diarios con el centro.\n\n## El contrato\n\nEl pleno [lo adjudicó el 15 de septiembre](https://murciaplaza.com/murciaplaza/mar-menor3/san-javier-adjudica-el-servicio-publico-de-autobus-cinco-lineas-a-partir-del-mes-de-marzo) a la UTE Costa Cálida Bus, formada por 25 Osona Bus y Autocares Sánchez Ortuño. Se presentaron cuatro ofertas. La ganadora rebajó un 10,10 % el presupuesto de licitación. El Ayuntamiento le pagará 5.930.905 euros por el déficit de explotación, en nueve anualidades hasta 2034.\n\nEl concurso era por [ocho años y con cinco autobuses híbridos](https://murciaplaza.com/murciaplaza/mar-menor3/la-batalla-por-gestionar-el-nuevo-servicio-de-autobus-urbano-de-san-javier-entra-en-su-fase-decisiva), según la prensa regional. El adjudicatario debe construir además las cocheras.\n\n## El aviso de Hacienda\n\nLa Oficina Nacional de Evaluación [examinó el proyecto en marzo](https://www.hacienda.gob.es/rsc/one/informes-one/informe-one-8-2026.pdf), antes de la adjudicación. Contaba entonces con cuatro líneas y unos 417.896 viajes al año. La aportación pública, estimada en 6,5 millones, suponía el 68,34 % de los ingresos.\n\nSu conclusión fue que «no existe transferencia de riesgo operacional suficiente» para considerarlo una concesión. Recomendó vigilar los compromisos de las ofertas y, si el riesgo no se trasladaba, replantearlo como contrato de servicios. Las fuentes consultadas no recogen si el Ayuntamiento hizo cambios a raíz del informe.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 73,
+ "event_date": "2026-12-02",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 37.8061,
+  "lon": -0.8374,
+  "place": "San Javier"
+ },
+ "id": "san-javier-estrenara-su-primer-autobus-urbano-el-1-de-marzo-h6ty",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Compensación municipal hasta 2034",
+   "source": "Murcia Plaza, 15-9-2026",
+   "value": "5.930.905 euros"
+  },
+  {
+   "label": "Aportación en 2027",
+   "source": "Ayuntamiento de San Javier, 2-12-2026",
+   "value": "550.000 euros"
+  },
+  {
+   "label": "Valor estimado del contrato",
+   "source": "Oficina Nacional de Evaluación, 27-3-2026",
+   "value": "9.552.056,23 euros, sin IVA"
+  },
+  {
+   "label": "Demanda prevista",
+   "source": "Oficina Nacional de Evaluación, 27-3-2026",
+   "value": "417.896 viajes al año"
+  }
+ ],
+ "key_fact": "Cinco líneas, todos los días, de 7:00 a 23:00",
+ "kicker": "Concesión · Autobús urbano",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "El servicio debe empezar el 1 de marzo de 2027. La adjudicataria tiene que aportar los autobuses y construir una nave para guardarlos y mantenerlos.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Ayuntamientos medianos que estudian un servicio urbano propio, operadores de autobús y responsables de contratación pública.",
+ "review_note": "El inicio, las líneas y los 550.000 euros proceden de la nota del Ayuntamiento sobre el presupuesto de 2027. El valor estimado, la demanda y la valoración del riesgo, del informe de la Oficina Nacional de Evaluación. La adjudicación y su importe, de la prensa regional; no se ha localizado el anuncio oficial. No consta si el contrato cambió tras el informe.",
+ "risk": "rutinaria",
+ "section": "licitaciones",
+ "seo_description": "Cinco líneas diarias desde el 1 de marzo de 2027, con 5,9 millones de compensación municipal. Qué objetó la Oficina Nacional de Evaluación.",
+ "seo_title": "San Javier: primer autobús urbano en marzo de 2027",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Oficina Nacional de Evaluación (Ministerio de Hacienda)",
+   "published": "2026-03-27",
+   "title": "Informe 26008: explotación integral del servicio público de transporte colectivo urbano de San Javier",
+   "url": "https://www.hacienda.gob.es/rsc/one/informes-one/informe-one-8-2026.pdf"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Ayuntamiento de San Javier (nota en Murcia.com)",
+   "published": "2026-12-02",
+   "title": "San Javier aprueba el presupuesto más alto de su historia por un total de 73.184.050,06 euros",
+   "url": "https://www.murcia.com/sanjavier/noticias/2026/12/02-san-javier-aprueba-el-presupuesto-mas-alto-de-su-historia-por-un-total-de-73184050-06-euros-con-un-i.asp"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Murcia Plaza",
+   "published": "2026-09-15",
+   "title": "San Javier adjudica el servicio público de autobús: cinco líneas a partir del mes de marzo",
+   "url": "https://murciaplaza.com/murciaplaza/mar-menor3/san-javier-adjudica-el-servicio-publico-de-autobus-cinco-lineas-a-partir-del-mes-de-marzo"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Murcia Plaza",
+   "published": "2026-06-19",
+   "title": "La batalla por gestionar el nuevo servicio de autobús urbano de San Javier entra en su fase decisiva",
+   "url": "https://murciaplaza.com/murciaplaza/mar-menor3/la-batalla-por-gestionar-el-nuevo-servicio-de-autobus-urbano-de-san-javier-entra-en-su-fase-decisiva"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "autobus",
+ "subsector": "autobus",
+ "subtitle": "El Ayuntamiento compensará a la concesionaria con 5,9 millones hasta 2034. La Oficina Nacional de Evaluación cuestionó el reparto del riesgo",
+ "summary": "San Javier, en la Región de Murcia, tendrá autobús urbano por primera vez desde el 1 de marzo de 2027. Serán cinco líneas diarias, de 7:00 a 23:00. El pleno adjudicó el servicio el 15 de septiembre a la UTE Costa Cálida Bus, con una compensación municipal de 5,93 millones de euros hasta 2034, y ha reservado 550.000 en el presupuesto de 2027. La Oficina Nacional de Evaluación había concluido en marzo que el contrato no trasladaba suficiente riesgo al concesionario.",
+ "tags": [
+  "San Javier",
+  "UTE Costa Cálida Bus",
+  "autobús urbano",
+  "concesión de servicios",
+  "Oficina Nacional de Evaluación",
+  "Autocares Sánchez Ortuño"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones"
+ ],
+ "territorios": [
+  "murcia"
+ ],
+ "timeline": [
+  {
+   "date": "2026-03-27",
+   "text": "La Oficina Nacional de Evaluación aprueba su informe"
+  },
+  {
+   "date": "2026-09-15",
+   "text": "El pleno adjudica el servicio"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "El pleno aprueba el presupuesto de 2027, con 550.000 euros para el autobús"
+  },
+  {
+   "date": "2027-03-01",
+   "text": "Inicio previsto del servicio"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "San Javier estrenará su primer autobús urbano el 1 de marzo de 2027",
+ "why": "La aportación municipal sostiene el servicio: cubriría algo más de dos tercios de los ingresos, según las previsiones del proyecto. Por eso el reparto del riesgo entre Ayuntamiento y operador centra el informe de Hacienda."
+}

@@ -1,0 +1,145 @@
+{
+ "actors": "FeSMC-UGT; Puertos del Estado y las 28 autoridades portuarias; los ministerios de Hacienda y de Transportes; CSIF, que reclama lo mismo en Algeciras.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "UGT movilizará al personal de Puertos del Estado y de las autoridades portuarias en el primer trimestre de 2027 si no se desbloquean ocho millones de euros del convenio. Lo [anunció el 15 de diciembre](https://www.democrata.es/en/economy/ugt-proposes-to-paralyze-the-ports-in-2027-if-eight-million-from-the-agreement-are-not-released/) y no descarta paros. No ha dado fechas, y en las fuentes consultadas no consta ninguna convocatoria.\n\nEl dinero corresponde a promoción profesional, acuerdos de empresa y productividad. Según el sindicato, algunas autoridades portuarias gastan más de lo presupuestado y [lo cubren con esa parte de la masa salarial](https://www.diariodetransporte.com/otros-transportes/transporte-maritimo-y-puertos/ugt-anuncia-movilizaciones-en-los-puertos-durante-el-primer-trimestre-de-2027/). Sitúa el origen del problema en 2023 y reprocha a Hacienda y a Transportes que se pasen la responsabilidad.\n\nEs la versión sindical. No se ha localizado respuesta de los ministerios ni de Puertos del Estado.\n\n## Otro sindicato, la misma queja\n\nCSIF [pidió el 14 de diciembre](https://www.csif.es/es/articulo/cadiz/general/101732) a Hacienda que libere los fondos de desarrollo profesional en el puerto de Algeciras. Los da por congelados desde 2024. La explicación que atribuye a la Administración es que no se han producido los ahorros previstos. Según CSIF, la dirección de la autoridad portuaria respalda la petición y su presidente ha escrito al de Puertos del Estado.\n\n## No es el conflicto de Valencia\n\nLa huelga que CCOO y UGT preparan para enero en Valencia, que contó MOTICIAS, afecta a empresas privadas: navieras, consignatarias y estibadoras de esa provincia. Aquí se trata del [III Convenio colectivo](https://boe.es/boe/dias/2019/06/15/pdfs/BOE-A-2019-9021.pdf) de Puertos del Estado y las 28 autoridades portuarias, que son organismos públicos.\n\nEse convenio termina el 31 de diciembre de 2026. Su artículo 2 mantiene en vigor el articulado hasta que se firme otro, así que el 1 de enero no deja un vacío. UGT ya prepara el cuarto.\n\nHay además un juicio señalado para el 9 de febrero y un recurso contencioso-administrativo. Las dos informaciones consultadas no coinciden en el objeto exacto del juicio.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 33,
+ "event_date": "2026-12-15",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "place": "Madrid"
+ },
+ "id": "ugt-avisa-de-paros-en-las-autoridades-portuarias-en-2027-p4xn",
+ "image": {
+  "alt": "Vista general del puerto de Málaga, una de las 28 autoridades portuarias (imagen de archivo)",
+  "credit": "Marku85",
+  "license": "CC BY-SA 2.0",
+  "orig_src": "img/puerto-malaga-muelles.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Port_of_Malaga.jpg",
+  "src": "img/puerto-malaga-muelles.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Cantidad bloqueada",
+   "source": "UGT, citada por Demócrata y Diario de Transporte",
+   "value": "8 millones de euros"
+  },
+  {
+   "label": "Ámbito del convenio",
+   "source": "BOE, 15-6-2019, artículo 3",
+   "value": "Puertos del Estado y 28 autoridades portuarias"
+  },
+  {
+   "label": "Fin de vigencia del convenio",
+   "source": "BOE, 15-6-2019, artículo 2",
+   "value": "31 de diciembre de 2026, con prórroga hasta que haya otro"
+  }
+ ],
+ "key_fact": "Ocho millones de euros bloqueados, según UGT; sin fechas de paro",
+ "kicker": "Relaciones laborales · Puertos",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "El 9 de febrero hay un juicio señalado por el conflicto. UGT pedirá una reunión al próximo titular de Transportes.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Autoridades portuarias, navieras, terminales, consignatarios, operadores de ferris y cargadores.",
+ "review_note": "El anuncio de UGT procede de dos medios; no se ha localizado el comunicado del sindicato. La reclamación de CSIF y el convenio se han leído en su fuente original. No consta la versión de Hacienda, Transportes ni Puertos del Estado, ni el desglose de los ocho millones. Los dos medios describen de forma distinta el objeto del juicio del 9 de febrero.",
+ "risk": "critica",
+ "section": "mar",
+ "seo_description": "UGT reclama ocho millones del convenio de Puertos del Estado y las 28 autoridades portuarias y no descarta paros en el primer trimestre de 2027.",
+ "seo_title": "UGT avisa de paros en los puertos del Estado en 2027",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2019-06-15",
+   "title": "III Convenio colectivo de Puertos del Estado y Autoridades Portuarias (BOE-A-2019-9021)",
+   "url": "https://boe.es/boe/dias/2019/06/15/pdfs/BOE-A-2019-9021.pdf"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "sindicato",
+   "outlet": "CSIF",
+   "published": "2026-12-14",
+   "title": "CSIF reclama el desbloqueo de los fondos destinados al desarrollo profesional de los trabajadores de la APBA",
+   "url": "https://www.csif.es/es/articulo/cadiz/general/101732"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Demócrata",
+   "published": "2026-12-15",
+   "title": "UGT proposes to paralyze the ports in 2027 if eight million from the agreement are not released (en inglés)",
+   "url": "https://www.democrata.es/en/economy/ugt-proposes-to-paralyze-the-ports-in-2027-if-eight-million-from-the-agreement-are-not-released/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Diario de Transporte",
+   "published": "2026-12-16",
+   "title": "UGT anuncia movilizaciones en los puertos durante el primer trimestre de 2027",
+   "url": "https://www.diariodetransporte.com/otros-transportes/transporte-maritimo-y-puertos/ugt-anuncia-movilizaciones-en-los-puertos-durante-el-primer-trimestre-de-2027/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "El conflicto afecta al personal de Puertos del Estado y de las 28 autoridades portuarias. No hay fechas ni convocatoria, y es distinto del que afecta a empresas privadas en Valencia",
+ "summary": "UGT anunció el 15 de diciembre movilizaciones en Puertos del Estado y las autoridades portuarias durante el primer trimestre de 2027, y no descarta paros. Reclama que se desbloqueen ocho millones de euros del convenio, destinados a promoción profesional, acuerdos de empresa y productividad. El sindicato atribuye el bloqueo a que algunas autoridades portuarias cubren con esa masa salarial sus excesos de gasto. No hay calendario ni convocatoria. El conflicto es distinto del que afecta a navieras, consignatarias y estibadoras de Valencia. El convenio termina el 31 de diciembre, aunque sigue aplicándose hasta que haya otro.",
+ "tags": [
+  "UGT",
+  "CSIF",
+  "Puertos del Estado",
+  "autoridades portuarias",
+  "convenio colectivo",
+  "huelga"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2019-06-15",
+   "text": "El BOE publica el III Convenio colectivo de Puertos del Estado y Autoridades Portuarias"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "CSIF reclama los fondos en el puerto de Algeciras"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "UGT anuncia movilizaciones para el primer trimestre de 2027"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "Termina la vigencia pactada del convenio"
+  },
+  {
+   "date": "2027-02-09",
+   "text": "Juicio señalado"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "UGT avisa de paros en las autoridades portuarias en el primer trimestre de 2027 por ocho millones del convenio",
+ "why": "Este personal gestiona los servicios comunes del puerto. Un paro en las autoridades portuarias alcanzaría a toda la red estatal, no a una sola terminal."
+}

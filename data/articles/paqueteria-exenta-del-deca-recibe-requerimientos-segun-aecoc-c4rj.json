@@ -1,0 +1,130 @@
+{
+ "actors": "AECOC, asociación de fabricantes y distribuidores; la Subdirección General de Inspección del Ministerio de Transportes; cargadores, transportistas y empresas de paquetería.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Empresas de paquetería y de reparto urbano han recibido en las últimas semanas requerimientos sancionadores por el documento electrónico de control (DeCA), aunque su actividad está exenta. [Lo afirma AECOC](https://www.cadenadesuministro.es/logistica/aecoc-detecta-sanciones-por-interpretaciones-dudosas-en-uso-deca-en-distribucion-urbana-mercancias_1520300_102.html), la asociación de fabricantes y distribuidores, que lo atribuye a dudas sobre el alcance de la norma. No dice cuántas son.\n\nLa asociación ha pedido a la Subdirección General de Inspección que refuerce sus criterios sobre distribución urbana y comercio electrónico al consumidor. El Ministerio de Transportes ya trasladó al sector el 9 de diciembre que la paquetería no necesita el documento, [como contó MOTICIAS](https://www.moticias.com/transportes-aclara-el-deca-cargador-y-transportista-siguen-r-d3ca/).\n\n## Quién hace el documento\n\nAECOC consultó a profesionales que se han formado con ella en los dos últimos meses, [más de 2.000](https://www.diariodelpuerto.com/carretera/aecoc-alerta-de-las-dudas-operativas-que-genera-el-nuevo-documento-digital-de-transporte-BF27112164). Estas son sus respuestas:\n\n- El 63 % dice que el DeCA lo genera su proveedor de transporte. El 37 % lo emite como cargador.\n- El 68 % señala la calidad de los datos y el reparto de papeles en la emisión como principal preocupación ante un control en carretera.\n- El 32 % cita la [disponibilidad y la lectura del archivo en ruta](https://www.todotransporte.com/texto-diario/mostrar/6136554/68-empresas-pide-coordinacion-evitar-sanciones-deca), y el 13 %, su custodia durante un año.\n- El 78 % considera que la aplicación correcta depende de la coordinación entre las empresas de la cadena.\n\nEl primer dato importa porque la norma obliga por igual al cargador contractual y al transportista efectivo. Encargar el documento al transportista no libra al cargador de responder.\n\nLa muestra tiene un sesgo que conviene conocer: son alumnos de la propia asociación, que además ofrece una plataforma para generar el documento. La usan más de 260 empresas.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 52,
+ "event_date": "2026-12-15",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": null,
+ "id": "paqueteria-exenta-del-deca-recibe-requerimientos-segun-aecoc-c4rj",
+ "image": {
+  "alt": "Calle de un polígono industrial con plazas de estacionamiento (imagen de archivo)",
+  "credit": "horrapics",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/84096608@N00/5036148012",
+  "src": "img/poligono-industrial-congost-iii.jpg"
+ },
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "El documento lo genera el transportista",
+   "source": "AECOC, en Cadena de Suministro, 16-12-2026",
+   "value": "63 %"
+  },
+  {
+   "label": "Lo emite el cargador",
+   "source": "AECOC, en Cadena de Suministro, 16-12-2026",
+   "value": "37 %"
+  },
+  {
+   "label": "Preocupación por datos y emisión",
+   "source": "AECOC, en Cadena de Suministro, 16-12-2026",
+   "value": "68 %"
+  },
+  {
+   "label": "Profesionales formados y consultados",
+   "source": "AECOC, en Diario del Puerto, 15-12-2026",
+   "value": "más de 2.000"
+  }
+ ],
+ "key_fact": "El 63 % dice que el documento lo genera su proveedor de transporte",
+ "kicker": "Documentos de control · Distribución urbana",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "mercancias-carretera"
+ ],
+ "next": "Queda por ver si la Inspección publica criterios más detallados. No consta su respuesta a AECOC.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Empresas de paquetería y reparto urbano, cargadores del gran consumo, comercio electrónico y transportistas.",
+ "review_note": "Datos y afirmaciones de AECOC recogidos por tres medios profesionales; no se ha localizado la nota original. Dos de ellos presentan el 68 % como empresas que temen sanciones y el tercero, como la principal preocupación ante un control: aquí se sigue esta última lectura. No consta el número de empresas con requerimientos ni la versión de la Inspección. La exención de la paquetería se contó el 10 de diciembre.",
+ "risk": "rutinaria",
+ "section": "regulacion",
+ "seo_description": "AECOC dice que empresas de paquetería exentas del DeCA reciben requerimientos sancionadores y pide a la Inspección criterios claros para el reparto urbano.",
+ "seo_title": "DeCA: requerimientos a paquetería exenta, según AECOC",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Cadena de Suministro",
+   "published": "2026-12-16",
+   "title": "Aecoc detecta sanciones por interpretaciones dudosas en el uso del DeCA en la distribución urbana de mercancías",
+   "url": "https://www.cadenadesuministro.es/logistica/aecoc-detecta-sanciones-por-interpretaciones-dudosas-en-uso-deca-en-distribucion-urbana-mercancias_1520300_102.html"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Diario del Puerto",
+   "published": "2026-12-15",
+   "title": "AECOC alerta de las dudas operativas que genera el nuevo documento digital de transporte",
+   "url": "https://www.diariodelpuerto.com/carretera/aecoc-alerta-de-las-dudas-operativas-que-genera-el-nuevo-documento-digital-de-transporte-BF27112164"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Todotransporte",
+   "published": "2026-12-17",
+   "title": "El 68% de las empresas pide coordinación para evitar las sanciones con el DeCA",
+   "url": "https://www.todotransporte.com/texto-diario/mostrar/6136554/68-empresas-pide-coordinacion-evitar-sanciones-deca"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "carretera",
+ "subsector": "carretera",
+ "subtitle": "La asociación pide a la Inspección criterios más claros para el reparto urbano. El 63 % de los profesionales consultados deja el documento en manos del transportista",
+ "summary": "AECOC asegura que empresas de paquetería y distribución urbana, exentas del documento de control electrónico (DeCA), han recibido requerimientos sancionadores por dudas sobre el alcance de la norma. La asociación ha pedido a la Subdirección General de Inspección que refuerce sus criterios sobre reparto urbano y comercio electrónico. En su consulta a profesionales, el 68 % sitúa en la calidad de los datos y en quién emite el documento su mayor preocupación ante un control. AECOC no dice cuántas empresas hay afectadas.",
+ "tags": [
+  "AECOC",
+  "DeCA",
+  "Ministerio de Transportes",
+  "paquetería",
+  "distribución urbana",
+  "documentos de control",
+  "inspección del transporte"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-10-05",
+   "text": "El documento de control pasa a ser obligatorio en formato digital"
+  },
+  {
+   "date": "2026-12-09",
+   "text": "La Inspección aclara al sector que la paquetería está exenta"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "AECOC difunde su consulta y avisa de los requerimientos"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Empresas de paquetería exentas del DeCA reciben requerimientos sancionadores, según AECOC",
+ "why": "El ministerio ya había dicho que la paquetería no necesita el documento. Si los requerimientos siguen, la aclaración no ha llegado a todos los que controlan."
+}

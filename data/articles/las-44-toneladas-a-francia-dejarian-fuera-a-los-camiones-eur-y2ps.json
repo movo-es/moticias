@@ -1,0 +1,135 @@
+{
+ "actors": "La Federación Nacional de Asociaciones de Transporte de España (Fenadismer); el Consejo de la UE y el Parlamento Europeo, autores del acuerdo; las autoridades francesas; el Gobierno español.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Fenadismer avisa de que muchos camiones españoles no podrán aprovechar las 44 toneladas para cruzar a Francia. El motivo es el motor: las autoridades francesas exigen Euro VI a esos conjuntos, [según la federación](https://www.fenadismer.es/44-tns-el-acuerdo-alcanzado-en-la-ue-perjudicara-al-transporte-espanol/), y en España pueden circular vehículos Euro V o anteriores.\n\nEl acuerdo provisional entre el Consejo de la UE y el Parlamento Europeo, [que explicó MOTICIAS](https://www.moticias.com/la-ue-acuerda-que-los-camiones-de-44-toneladas-crucen-fronte-w4hn/), abre la frontera entre los países que ya admiten ese peso. Pone una condición: respetar las normas internas de cada uno. Ahí nace la desventaja que denuncia la federación, porque los Estados comparten la cifra de 44 toneladas, pero no los requisitos técnicos.\n\n## La diferencia española\n\nLa [orden que autorizó las 44 toneladas en España](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-15231), de julio de 2025, las concede por tipo de vehículo y número de ejes. No fija ninguna categoría de emisiones para el motor. Un camión francés Euro VI cumple en España; uno español Euro V no cumpliría en Francia, si el requisito es el que describe Fenadismer.\n\nFenadismer no cuantifica cuántos vehículos quedarían fuera. Habla de buena parte de la flota.\n\n## Lo que propone\n\nLa federación ya [rechazó en mayo](https://elmercantil.com/2026/05/18/fenadismer-rechaza-la-autorizacion-del-transporte-transfronterizo-de-44-toneladas/) abrir la frontera a las 44 toneladas por este mismo motivo. Mantiene la alternativa que defendía entonces: si la diferencia no desaparece, que el peso adicional se reserve desde el primer día a los camiones eléctricos, para compensar el de las baterías.\n\nEl acuerdo prevé llegar a ese punto en 2035, con la excepción del transporte intermodal. Hasta entonces, los conjuntos de seis ejes con motor de combustión conservan el permiso hasta el 31 de diciembre de 2034, y los de cinco, dos años desde que venza el plazo para adaptar las leyes nacionales.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 85,
+ "event_date": "2026-12-18",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": null,
+ "id": "las-44-toneladas-a-francia-dejarian-fuera-a-los-camiones-eur-y2ps",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Motor exigido en Francia para 44 toneladas",
+   "source": "Fenadismer, 18-12-2026",
+   "value": "Euro VI"
+  },
+  {
+   "label": "Motor exigido en España",
+   "source": "Orden PJC/780/2025, BOE-A-2025-15231",
+   "value": "ninguna categoría en la orden"
+  },
+  {
+   "label": "Fin del permiso para seis ejes de combustión",
+   "source": "Fenadismer, 18-12-2026",
+   "value": "31 de diciembre de 2034"
+  }
+ ],
+ "key_fact": "España no exige categoría de motor para las 44 toneladas; Francia pide Euro VI, según Fenadismer",
+ "kicker": "Pesos y dimensiones · España y Francia",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "logistica",
+ "modos": [
+  "mercancias-carretera"
+ ],
+ "next": "El acuerdo es provisional y falta su ratificación. Fenadismer anuncia que pedirá al Gobierno y a los eurodiputados españoles que defiendan al sector en la tramitación.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Transportistas con tráfico internacional, cargadores que exportan por Irún y La Jonquera, fabricantes y vendedores de camiones usados.",
+ "review_note": "Posición y datos de Fenadismer: su nota del 18-12-2026, recogida por varios medios del sector. La norma española, comprobada en el BOE. El requisito francés se atribuye a la federación: no se ha contrastado en la norma francesa. La federación fecha el acuerdo el 17 de diciembre; la nota del Consejo citada en la pieza anterior es del 16. No hay datos sobre cuántos camiones quedarían fuera.",
+ "risk": "rutinaria",
+ "section": "logistica",
+ "seo_description": "Fenadismer avisa de que Francia exige motor Euro VI para las 44 toneladas y España no. Parte de la flota española quedaría fuera del acuerdo europeo.",
+ "seo_title": "44 toneladas a Francia: el problema de los camiones Euro V",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Fenadismer",
+   "published": "2026-12-18",
+   "title": "44 tns: El acuerdo alcanzado en la UE perjudicará al transporte español",
+   "url": "https://www.fenadismer.es/44-tns-el-acuerdo-alcanzado-en-la-ue-perjudicara-al-transporte-espanol/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2025-07-23",
+   "title": "Orden PJC/780/2025, de 21 de julio, que modifica el Reglamento General de Vehículos",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-15231"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Cadena de Suministro",
+   "published": "2026-12-18",
+   "title": "Fenadismer teme que la nueva Directiva de pesos y dimensiones perjudique al transporte internacional español",
+   "url": "https://www.cadenadesuministro.es/transporte-carretera/fenadismer-teme-que-la-nueva-directiva-de-pesos-y-dimensiones-perjudique-al-transporte-internacional-espanol_1520399_102.html"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "El Mercantil",
+   "published": "2026-05-18",
+   "title": "Fenadismer rechaza la autorización del transporte transfronterizo de 44 toneladas",
+   "url": "https://elmercantil.com/2026/05/18/fenadismer-rechaza-la-autorizacion-del-transporte-transfronterizo-de-44-toneladas/"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "logistica-tierra",
+ "subsector": "carretera",
+ "subtitle": "El acuerdo europeo abre la frontera a quien cumpla las normas de cada país, y Francia pide motor Euro VI. La federación propone reservar el peso extra a los eléctricos",
+ "summary": "Fenadismer sostiene que el acuerdo europeo para que los camiones de 44 toneladas crucen fronteras perjudicará a los transportistas españoles. Francia exige motor Euro VI a esos conjuntos, según la federación, mientras que España los admite con Euro V o inferior. Parte de la flota española no podría entrar con ese peso. Si no se corrige, propone reservar desde el principio el tonelaje extra a los camiones de cero emisiones. Pedirá apoyo al Gobierno y a los eurodiputados españoles.",
+ "tags": [
+  "Fenadismer",
+  "44 toneladas",
+  "pesos y dimensiones",
+  "Euro VI",
+  "transporte internacional por carretera",
+  "Francia"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion"
+ ],
+ "territorios": [
+  "estado",
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2025-07-23",
+   "text": "El BOE publica la orden que autoriza las 44 toneladas en España"
+  },
+  {
+   "date": "2026-05-18",
+   "text": "Fenadismer rechaza abrir la frontera a las 44 toneladas"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "Acuerdo provisional entre el Consejo de la UE y el Parlamento Europeo"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "Fenadismer avisa del efecto en los camiones Euro V"
+  },
+  {
+   "date": "2035-01-01",
+   "text": "Solo cero emisiones e intermodal podrán cruzar con 44 toneladas"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Las 44 toneladas hacia Francia dejarían fuera a los camiones Euro V españoles, avisa Fenadismer",
+ "why": "El acuerdo abre la frontera francesa a un peso que España ya permite. Si el requisito de motor se mantiene, la ventaja será para las flotas más nuevas."
+}

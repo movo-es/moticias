@@ -1,0 +1,198 @@
+{
+ "actors": "Ryanair, Jet2 y Virgin Atlantic; su proveedor de pagos, APEXX Global; Wizz Air; LOT y su grupo, PGL; las autoridades de protección de datos a las que dicen haber avisado.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Cuatro aerolíneas europeas han confirmado en pocos días la exposición de datos de clientes. Una quinta, LOT, ha comunicado un acceso a datos suyos sin aclarar si son de pasajeros. Tres casos, los de Ryanair, Jet2 y Virgin Atlantic, parten de una misma empresa externa: el procesador de pagos APEXX Global. Los de Wizz Air y LOT son independientes.\n\nEn las declaraciones consultadas, ninguna dice cuántos afectados hay en España.\n\n## Con origen en APEXX\n\n- **Ryanair**: unos 500.000 pasajeros. Quedaron expuestos nombres, datos de contacto y referencias de reserva; no los datos de pago, [según la compañía](https://www.itv.com/news/2026-12-11/half-a-million-ryanair-customers-hit-by-data-breach). Afirma que sus propios sistemas no se vieron afectados, que APEXX ha dejado de procesar sus pagos y que ha avisado a las autoridades de protección de datos.\n- **Jet2**: [unos 75.000 clientes](https://www.irishnews.com/news/ireland/ryanair-and-jet2-hit-by-data-breach-involving-575000-passengers-HEIFBNALB5LPRA3EMJCBQLBHBQ/). En 23 casos se accedió también a datos de pago. La empresa dice que ha contactado con los 23 y que lo ha notificado a la autoridad británica de protección de datos.\n- **Virgin Atlantic**: [alrededor de 100 clientes](https://airwaysmag.com/new-post/virgin-atlantic-apexx-data-breach), sin datos de pago comprometidos, según la aerolínea.\n\nEl acceso a la base de datos de APEXX se produjo en torno al 3 de diciembre, [según el aviso de Ryanair a sus clientes](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/). APEXX reconoce el incidente, asegura que está contenido y mantiene abierta la investigación.\n\n## Incidentes aparte\n\n- **Wizz Air**: detectó el 10 de diciembre un acceso a [correos de clientes y contraseñas cifradas (hash)](https://ynetnews.com/article/s1u00fg5xqg). Descarta que afecte a tarjetas. No da el número de afectados y [dice haber informado a la autoridad húngara de protección de datos](https://www.money.pl/gospodarka/wizz-air-informuje-o-incydencie-dane-klientow-w-niepowolanych-rekach-7360771189348832a.html).\n- **LOT**: su grupo, PGL, comunicó que los atacantes usaron [credenciales obtenidas en el proveedor que gestiona sus reclamaciones](https://pgl.pl/centrum-prasowe/informacja-o-incydencie-bezpieczenstwa-u-zewnetrznego-dostawcy-pll-lot/) para acceder a parte de los datos de la aerolínea. No dice si incluyen datos de pasajeros.\n\n## Para el viajero\n\nRyanair ha desactivado los cambios por internet de nombre, fecha, hora o ruta en las reservas afectadas, que pasan por atención al cliente. Pide desconfiar de mensajes inesperados sobre la reserva. Wizz Air recomienda cambiar la contraseña.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 65,
+ "event_date": "2026-12-11",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": null,
+ "id": "ryanair-y-jet2-confirman-datos-de-575-000-clientes-expuestos-ppc8",
+ "image": {
+  "alt": "Interior de la T4 de Madrid-Barajas (imagen de archivo)",
+  "credit": "dalbera",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/72746018@N00/4684560779",
+  "src": "img/aeropuerto-terminal.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Ryanair",
+   "source": "Ryanair, recogido por ITV News, 11-12-2026",
+   "value": "unos 500.000 pasajeros; sin datos de pago"
+  },
+  {
+   "label": "Jet2",
+   "source": "Jet2, recogido por The Irish News, 12-12-2026",
+   "value": "unos 75.000 clientes; 23 con datos de pago"
+  },
+  {
+   "label": "Virgin Atlantic",
+   "source": "Virgin Atlantic, recogido por Airways, 13-12-2026",
+   "value": "unos 100 clientes; sin datos de pago"
+  },
+  {
+   "label": "Wizz Air",
+   "source": "Wizz Air, recogido por Ynet, 12-12-2026",
+   "value": "sin cifra; correos y contraseñas cifradas"
+  },
+  {
+   "label": "LOT",
+   "source": "Grupo PGL, 12-12-2026",
+   "value": "sin cifra; no aclara si hay datos de pasajeros"
+  }
+ ],
+ "key_fact": "Unos 500.000 clientes de Ryanair y 75.000 de Jet2, según las propias aerolíneas",
+ "kicker": "Ciberseguridad · Aerolíneas",
+ "kind": "noticia",
+ "medio": "aire",
+ "modo": "aire",
+ "modos": [
+  "aerolineas"
+ ],
+ "next": "La investigación de APEXX sigue abierta. Wizz Air no ha dado el número de afectados y LOT no ha precisado qué datos se llevaron. No consta que una autoridad haya anunciado actuaciones.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Aerolíneas y agencias que contratan pagos o reclamaciones a terceros, responsables de seguridad y protección de datos, y clientes de las cinco compañías.",
+ "review_note": "Cada cifra es la que atribuye a cada aerolínea la prensa que recoge su declaración; en el caso de LOT, el comunicado de su grupo. No constan cifras de afectados en España ni pronunciamientos de autoridades de protección de datos. Sobre Virgin Atlantic, un medio británico incluyó los datos de pago entre los expuestos; otras fuentes, que citan a la aerolínea, lo descartan. La suma de 575.000 corresponde solo a Ryanair y Jet2. La investigación sigue abierta.",
+ "risk": "critica",
+ "section": "aire",
+ "seo_description": "Qué confirma cada aerolínea: Ryanair, Jet2 y Virgin Atlantic, por su proveedor de pagos APEXX; Wizz Air y LOT, por incidentes distintos y sin cifra.",
+ "seo_title": "Ryanair y Jet2: datos de 575.000 clientes expuestos",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Grupo PGL (LOT)",
+   "published": "2026-12-12",
+   "title": "Informacja o incydencie bezpieczeństwa u zewnętrznego dostawcy PLL LOT",
+   "url": "https://pgl.pl/centrum-prasowe/informacja-o-incydencie-bezpieczenstwa-u-zewnetrznego-dostawcy-pll-lot/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "ITV News",
+   "published": "2026-12-11",
+   "title": "Half a million Ryanair customers hit by data breach",
+   "url": "https://www.itv.com/news/2026-12-11/half-a-million-ryanair-customers-hit-by-data-breach"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "BleepingComputer",
+   "published": "2026-12-11",
+   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+   "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "The Irish News",
+   "published": "2026-12-12",
+   "title": "Ryanair and Jet2 hit by data breach involving 575,000 passengers",
+   "url": "https://www.irishnews.com/news/ireland/ryanair-and-jet2-hit-by-data-breach-involving-575000-passengers-HEIFBNALB5LPRA3EMJCBQLBHBQ/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "ITV News",
+   "published": "2026-12-12",
+   "title": "Ryanair and Jet2 hit by data breach involving 575,000 passengers",
+   "url": "https://www.itv.com/news/2026-12-12/ryanair-and-jet2-hit-by-data-breach-involving-575000-passengers"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "LBC",
+   "published": "2026-12-12",
+   "title": "Over 500,000 Jet2, Ryanair, Virgin Atlantic and Wizz Air passengers hit by data breach",
+   "url": "https://www.lbc.co.uk/article/data-breach-hits-airline-passengers-5HjdpLY_2/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Ynet",
+   "published": "2026-12-12",
+   "title": "Wizz Air confirms data breach, urges customers to change passwords ahead of holiday travel",
+   "url": "https://ynetnews.com/article/s1u00fg5xqg"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Money.pl",
+   "published": "2026-12-12",
+   "title": "Wizz Air informuje o incydencie. Dane klientów w niepowołanych rękach",
+   "url": "https://www.money.pl/gospodarka/wizz-air-informuje-o-incydencie-dane-klientow-w-niepowolanych-rekach-7360771189348832a.html"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Airways",
+   "published": "2026-12-13",
+   "title": "Virgin Atlantic Says APEXX Breach Affected About 100 Customers",
+   "url": "https://airwaysmag.com/new-post/virgin-atlantic-apexx-data-breach"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "SecurityWeek",
+   "published": "2026-12-14",
+   "title": "Five European Airlines Disclose Customer Data Breaches",
+   "url": "https://securityweek.com/five-european-airlines-disclose-customer-data-breaches"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "aerolineas",
+ "subsector": "aéreo",
+ "subtitle": "Virgin Atlantic, con un centenar de afectados, usaba el mismo proveedor. Wizz Air y LOT comunican incidentes distintos y no dan cifras",
+ "summary": "Ryanair y Jet2 han confirmado que datos de unos 500.000 y 75.000 clientes quedaron expuestos en un incidente de su proveedor de pagos, APEXX Global. Virgin Atlantic, cliente de la misma empresa, cifra sus afectados en un centenar. Solo Jet2 reconoce accesos a datos de pago, en 23 casos. Wizz Air comunicó un incidente distinto, sin número de afectados. LOT informó de otro y no aclara si incluye datos de pasajeros. No constan cifras de España.",
+ "tags": [
+  "Ryanair",
+  "Jet2",
+  "Virgin Atlantic",
+  "Wizz Air",
+  "LOT",
+  "APEXX Global",
+  "ciberseguridad",
+  "protección de datos"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "tecnologia",
+  "seguridad"
+ ],
+ "territorios": [
+  "estado",
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-03",
+   "text": "Fecha aproximada del acceso a la base de datos de APEXX, según Ryanair"
+  },
+  {
+   "date": "2026-12-10",
+   "text": "Wizz Air detecta un acceso no autorizado"
+  },
+  {
+   "date": "2026-12-11",
+   "text": "Ryanair comunica la exposición de datos"
+  },
+  {
+   "date": "2026-12-12",
+   "text": "Se conocen los casos de Jet2, Virgin Atlantic y LOT"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Ryanair y Jet2 confirman datos de unos 575.000 clientes expuestos en un proveedor de pagos",
+ "why": "En cuatro de los cinco casos, la entrada fue un proveedor externo. Una referencia de reserva unida a un nombre y un contacto facilita la suplantación de la aerolínea."
+}

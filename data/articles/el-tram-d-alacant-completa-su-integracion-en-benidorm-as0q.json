@@ -1,0 +1,136 @@
+{
+ "actors": "Ferrocarrils de la Generalitat Valenciana (FGV), que ha hecho la obra; la Generalitat Valenciana, que la paga; el Ayuntamiento de Benidorm.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Los nuevos cruces del TRAM d'Alacant en Benidorm están en servicio [desde el martes 15 de diciembre](https://www.vialibre-ffe.com/noticias.asp?not=50873&cs=oper). Con ellos termina la obra que ha adaptado a la circulación tranviaria el kilómetro de vía entre la estación de Benidorm y la de Benidorm Intermodal, en la línea 9.\n\nFerrocarrils de la Generalitat Valenciana (FGV) ha tardado ocho meses, con [5,6 millones de euros de la Generalitat](https://www.benidorm.org/en/news/tram-infrastructure-works-between-benidorm-tram-station-and-intermodal-hub-have-been-completed-investment-56-million). Según el Ayuntamiento, las líneas 1 y 9 mantuvieron el servicio durante los trabajos.\n\n## Los tres cruces\n\n- **Avenida de Andalucía**: desaparece el paso a nivel con barreras.\n- **Avenida de Beniardá**: cruce para vehículos y peatones.\n- **Estación Intermodal**: paso de acceso restringido, pensado para emergencias y transporte público.\n\nLos tres se regulan con semáforos. La obra añade unos 2.000 metros cuadrados ajardinados y una senda peatonal.\n\n## El resto de la línea\n\nLa actuación sigue a la duplicación y electrificación entre Hospital Vila y Benidorm, hecha en 2025 por más de 40 millones de euros. La Generalitat cifra en más de 800 millones la inversión prevista entre 2026 y 2030. Las fuentes consultadas no dicen si la adaptación cambia frecuencias o tiempos de viaje.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 74,
+ "event_date": "2026-12-15",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 38.545,
+  "lon": -0.131,
+  "place": "Benidorm"
+ },
+ "id": "el-tram-d-alacant-completa-su-integracion-en-benidorm-as0q",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Inversión",
+   "source": "Ayuntamiento de Benidorm, 11-12-2026",
+   "value": "5,6 M€"
+  },
+  {
+   "label": "Tramo adaptado",
+   "source": "Ayuntamiento de Benidorm, 11-12-2026",
+   "value": "1 km"
+  },
+  {
+   "label": "Duración de la obra",
+   "source": "Ayuntamiento de Benidorm, 11-12-2026",
+   "value": "8 meses"
+  },
+  {
+   "label": "Doble vía y electrificación Hospital Vila-Benidorm (2025)",
+   "source": "Vía Libre, 15-12-2026",
+   "value": "más de 40 M€"
+  }
+ ],
+ "key_fact": "5,6 millones de euros para un kilómetro de vía adaptado a tranvía",
+ "kicker": "Obras · Tranvía",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "metro-tranvia"
+ ],
+ "next": "Quedan remates de jardinería. No consta si cambian las frecuencias o los tiempos de viaje de la línea 9.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Operadores de tranvía, responsables de movilidad urbana, servicios de emergencia y empresas de señalización viaria.",
+ "review_note": "Importe, plazo, cruces y continuidad del servicio: Ayuntamiento de Benidorm, 11-12-2026. La puesta en servicio del día 15 y la inversión de 2025: Vía Libre, 15-12-2026. Algunas versiones redondean la inversión a 5 millones. No consta el efecto en frecuencias ni en tiempos de viaje.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "FGV termina la adaptación a tranvía del tramo entre Benidorm y Benidorm Intermodal: 5,6 millones, tres cruces con semáforo y un paso a nivel menos.",
+ "seo_title": "TRAM d'Alacant en Benidorm: fin de la obra y tres cruces",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Ayuntamiento de Benidorm",
+   "published": "2026-12-11",
+   "title": "TRAM infrastructure works between the Benidorm TRAM station and the Intermodal hub have been completed, with an investment of 5.6 million",
+   "url": "https://www.benidorm.org/en/news/tram-infrastructure-works-between-benidorm-tram-station-and-intermodal-hub-have-been-completed-investment-56-million"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Ayuntamiento de Benidorm",
+   "published": "2026-07-13",
+   "title": "TRAM track urban integration and double-tracking project to add three new signalised crossings and an emergency vehicle crossing",
+   "url": "https://www.benidorm.org/en/news/tram-track-urban-integration-and-double-tracking-project-add-three-new-signalised-crossings-and-emergency-vehicle-crossing"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Alicante Plaza",
+   "published": "2026-12-11",
+   "title": "FGV concluye las obras de integración del TRAM d’Alacant en Benidorm tras invertir 5 millones de euros",
+   "url": "https://alicanteplaza.es/alicanteplaza/marinabaixa/fgv-concluye-las-obras-las-obras-de-integracion-del-tram-dalacant-en-benidorm-tras-invertir-5-millones-de-euros"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Vía Libre",
+   "published": "2026-12-15",
+   "title": "Finalizan las obras de integración del TRAM d’Alacant en Benidorm",
+   "url": "https://www.vialibre-ffe.com/noticias.asp?not=50873&cs=oper"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "urbano",
+ "subsector": "urbano",
+ "subtitle": "FGV ha adaptado a tranvía el kilómetro entre la estación de Benidorm y la Intermodal, con 5,6 millones de la Generalitat",
+ "summary": "El TRAM d'Alacant estrenó el 15 de diciembre tres cruces con semáforo en Benidorm, con los que termina la adaptación a tranvía del kilómetro entre la estación de Benidorm y la Intermodal. La obra de FGV ha costado 5,6 millones de euros, elimina el paso a nivel con barreras de la avenida de Andalucía y abre un paso para emergencias y transporte público.",
+ "tags": [
+  "TRAM d'Alacant",
+  "FGV",
+  "Benidorm",
+  "Generalitat Valenciana",
+  "tranvía",
+  "pasos a nivel",
+  "línea 9 del TRAM"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras"
+ ],
+ "territorios": [
+  "comunidad-valenciana"
+ ],
+ "timeline": [
+  {
+   "date": "2025",
+   "text": "Duplicación y electrificación entre Hospital Vila y Benidorm"
+  },
+  {
+   "date": "2026-05",
+   "text": "Empieza la obra de integración"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Se abren los tres cruces con semáforo"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El TRAM d'Alacant completa su integración en Benidorm: tres cruces con semáforo y un paso a nivel con barreras menos",
+ "why": "La vía se adapta a la calle sin soterrarse: en la avenida de Andalucía, el semáforo sustituye a las barreras, y emergencias y transporte público ganan un paso propio."
+}

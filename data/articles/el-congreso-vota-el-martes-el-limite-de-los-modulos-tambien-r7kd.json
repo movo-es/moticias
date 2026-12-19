@@ -1,0 +1,193 @@
+{
+ "actors": "La Diputación Permanente del Congreso, que vota; el Gobierno en funciones, que aprobó el decreto; la Agencia Tributaria, que gestiona Verifactu y las renuncias; Fenadismer, que alerta de la incertidumbre.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "La Diputación Permanente del Congreso decide el martes 22 de diciembre, a partir de las diez, si convalida o deroga el [Real Decreto-ley 43/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701). De ese voto dependen los límites de facturación del régimen de módulos y el nuevo plazo de Verifactu. El decreto es el [segundo punto del orden del día](https://www.congreso.es/backoffice_doc/atp/orden_dia/DP_013_122026.pdf).\n\nEstá en vigor desde el 26 de noviembre. Mantiene en 250.000 euros el tope general de ingresos para tributar por módulos y en 125.000 el de las operaciones facturadas a empresas y profesionales. Sin prórroga, la ley del IRPF los deja en 150.000 y 75.000.\n\n## El ejercicio de 2026\n\nLa prórroga no se limita al año que viene: el texto se aplica «para los ejercicios 2016 a 2027». La última redacción anterior [solo llegaba a 2024](https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764), porque el Congreso derogó los dos decretos que habían incluido 2026: el [16/2025](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2024), el 27 de enero, y el [2/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-4667), el 26 de febrero. Un rechazo el martes dejaría sin esa cobertura también el ejercicio que ahora se cierra, según la lectura de MOTICIAS de los textos del BOE.\n\n## Verifactu\n\nEl decreto retrasa la adaptación de los programas de facturación hasta que sea obligatoria la factura electrónica para el conjunto de empresas y profesionales: el [6 de octubre de 2028](https://sede.agenciatributaria.gob.es/Sede/iva/factura-electronica/calendario-implantacion.html), según el calendario de la Agencia Tributaria. Los plazos que sustituye eran el [1 de enero de 2027](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24446) para los contribuyentes del impuesto de sociedades y el 1 de julio para los demás.\n\n## Todo o nada\n\nLas medidas no se votan por separado. En el mismo texto va la prórroga del impuesto a la banca, que [divide a los grupos, según Nexotrans](https://nexotrans.com/fenadismer-prorroga-modulos-2027-verifactu/). La federación de transportistas Fenadismer advierte de que un rechazo arrastraría todo lo demás, incluidas la declaración anual de IVA y la rebaja de los pagos fraccionados que [contó MOTICIAS en noviembre](https://www.moticias.com/el-gobierno-prorroga-a-2027-el-limite-de-125000-euros-que-ma-g780/).\n\nEl decreto abrió además un plazo para renunciar a los módulos en 2027 o volver a ellos. Termina el 31 de diciembre, nueve días después de la votación.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 39,
+ "event_date": "2026-11-25",
+ "featured": 0,
+ "fecha_limite": "2026-12-22",
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": null,
+ "id": "el-congreso-vota-el-martes-el-limite-de-los-modulos-tambien-r7kd",
+ "image": {
+  "alt": "Palacio de la Moncloa, sede de la Presidencia del Gobierno, que aprobó el decreto (imagen de archivo)",
+  "credit": "Yeray Díaz Zbida",
+  "license": "CC BY 2.0",
+  "orig_src": "img/palacio-moncloa.jpg",
+  "source": "https://commons.wikimedia.org/w/index.php?curid=147555138",
+  "src": "img/palacio-moncloa.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Límite de facturación a empresas",
+   "source": "Real Decreto-ley 43/2026, art. 2, y Ley 35/2006, art. 31",
+   "value": "125.000 euros (75.000 sin prórroga)"
+  },
+  {
+   "label": "Límite general de ingresos",
+   "source": "Real Decreto-ley 43/2026, art. 2, y Ley 35/2006, art. 31",
+   "value": "250.000 euros (150.000 sin prórroga)"
+  },
+  {
+   "label": "Adaptación a Verifactu",
+   "source": "Real Decreto-ley 43/2026, disp. final primera, y Agencia Tributaria, 13-10-2026",
+   "value": "6 de octubre de 2028"
+  },
+  {
+   "label": "Renuncia o vuelta a los módulos para 2027",
+   "source": "Real Decreto-ley 43/2026, disp. transitoria única",
+   "value": "hasta el 31 de diciembre de 2026"
+  }
+ ],
+ "key_fact": "125.000 euros facturados a empresas: el tope de los módulos en 2026 y 2027, si el decreto se convalida",
+ "kicker": "Fiscalidad · Autónomos del transporte",
+ "kind": "noticia",
+ "medio": "varios",
+ "modo": "transversal",
+ "modos": [],
+ "next": "La sesión empieza a las diez del martes 22. El plazo para convalidar vence el 24. Quien quiera renunciar a los módulos para 2027, o volver a ellos, tiene hasta el 31 de diciembre.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Transportistas autónomos en módulos, gestorías y asesores fiscales, empresas de transporte con programas de facturación propios y cargadores que contratan a autónomos.",
+ "review_note": "Límites, plazos y efectos: textos del BOE. Fecha de la votación: orden del día del Congreso. Calendario de la factura electrónica: Agencia Tributaria. La advertencia de Fenadismer y el vencimiento del día 24, de dos medios del sector. Corrección: la pieza de MOTICIAS del 25 de noviembre daba por vigente el Real Decreto-ley 16/2025, que el Congreso había derogado el 27 de enero; el límite de 2026 depende también del decreto que se vota ahora. No consta qué votarán los grupos.",
+ "risk": "rutinaria",
+ "section": "regulacion",
+ "seo_description": "El Real Decreto-ley 43/2026 fija el límite de módulos en 125.000 euros para 2026 y 2027 y aplaza Verifactu a octubre de 2028. Se vota el 22 de diciembre.",
+ "seo_title": "Módulos y Verifactu: el Congreso vota el 22 de diciembre",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-11-25",
+   "title": "Real Decreto-ley 43/2026, de 24 de noviembre (impuesto a la banca, medidas tributarias para autónomos y competitividad)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Congreso de los Diputados",
+   "published": "2026-12-17",
+   "title": "Orden del día de la Diputación Permanente, sesión número 13",
+   "url": "https://www.congreso.es/backoffice_doc/atp/orden_dia/DP_013_122026.pdf"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-11-25",
+   "title": "Ley 35/2006, del IRPF, texto consolidado (artículo 31 y disposición transitoria trigésima segunda)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-01-28",
+   "title": "Resolución de 27 de enero de 2026, acuerdo de derogación del Real Decreto-ley 16/2025",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2024"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-02-28",
+   "title": "Resolución de 26 de febrero de 2026, acuerdo de derogación del Real Decreto-ley 2/2026",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-4667"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2025-12-03",
+   "title": "Real Decreto-ley 15/2025, de 2 de diciembre (plazos anteriores de Verifactu)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-24446"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Agencia Tributaria",
+   "published": "2026-10-13",
+   "title": "Factura electrónica: calendario de implantación",
+   "url": "https://sede.agenciatributaria.gob.es/Sede/iva/factura-electronica/calendario-implantacion.html"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Nexotrans",
+   "published": "2026-12-15",
+   "title": "Fenadismer alerta de que la prórroga de los módulos para 2027 sigue en el aire",
+   "url": "https://nexotrans.com/fenadismer-prorroga-modulos-2027-verifactu/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Transporte Profesional",
+   "published": "2026-12-12",
+   "title": "La prórroga del límite de módulos para 2027 sigue en el aire a la espera de su convalidación por el Congreso",
+   "url": "https://transporteprofesional.es/legislacion-normativa-transporte-logistica/la-prorroga-del-limite-de-modulos-para-2027-sigue-en-el-aire-a-la-espera-de-su-convalidacion-por-el-congreso"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "transversal",
+ "subsector": "transversal",
+ "subtitle": "El Real Decreto-ley 43/2026 fija el tope en 125.000 euros para 2026 y 2027 y lleva Verifactu a octubre de 2028. Se aprueba o se rechaza entero",
+ "summary": "La Diputación Permanente del Congreso vota el 22 de diciembre si convalida el Real Decreto-ley 43/2026. La norma mantiene en 2026 y 2027 los límites que permiten a muchos transportistas autónomos tributar por módulos y aplaza la adaptación a Verifactu hasta octubre de 2028. Si el voto es negativo, decae entero. El año en curso también depende de él: los dos decretos anteriores que cubrían 2026 fueron derogados en enero y febrero.",
+ "tags": [
+  "régimen de módulos",
+  "Verifactu",
+  "Real Decreto-ley 43/2026",
+  "Diputación Permanente",
+  "Fenadismer",
+  "autónomos del transporte",
+  "IRPF"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-01-27",
+   "text": "El Congreso deroga el Real Decreto-ley 16/2025, que prorrogaba los límites hasta 2026"
+  },
+  {
+   "date": "2026-02-26",
+   "text": "El Congreso deroga el Real Decreto-ley 2/2026, con la misma prórroga"
+  },
+  {
+   "date": "2026-11-25",
+   "text": "El BOE publica el Real Decreto-ley 43/2026"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "La Diputación Permanente vota su convalidación"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "Vence el plazo de convalidación"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "Último día para renunciar a los módulos en 2027 o volver a ellos"
+  },
+  {
+   "date": "2028-10-06",
+   "text": "Nueva fecha de adaptación a Verifactu, si el decreto se convalida"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El Congreso vota el martes el límite de los módulos: también está en juego el de 2026",
+ "why": "Un autónomo que factura a empresas entre 75.000 y 125.000 euros al año puede seguir en módulos o quedar fuera según lo que se vote el martes."
+}

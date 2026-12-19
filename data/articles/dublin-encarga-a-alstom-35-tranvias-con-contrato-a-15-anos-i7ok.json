@@ -1,0 +1,116 @@
+{
+ "actors": "Transport Infrastructure Ireland (TII), que contrata; Alstom, fabricante; Luas, la red de tranvía de Dublín.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Transport Infrastructure Ireland (TII), la agencia pública irlandesa de infraestructuras de transporte, ha adjudicado a Alstom [35 tranvías de 40 metros para Dublín](https://www.tii.ie/news/tii-news/transport-infrastructure-ireland-and-alstom-announce-contract-award-for-supply-of-next-generation-trams-for-dublin/) por unos 200 millones de euros. Sustituirán en 2029 a la flota de la Línea Roja del Luas, la red de tranvía de la ciudad. Las dos partes lo anunciaron el 15 de diciembre.\n\nSon unos 5,7 millones por vehículo, según nuestro cálculo sobre esas cifras redondeadas.\n\n## El contrato\n\nEl pedido es el primero de un contrato con quince años de vigencia y un valor máximo potencial de 1.000 millones. TII podrá comprar más vehículos para renovar o ampliar la flota y para futuros proyectos. El pedido cerrado es el de los 35 primeros. Alstom lo describe como [un acuerdo marco](https://www.alstom.com/press-releases-news/2026/12/alstom-strengthens-its-leadership-irelands-tram-market-eur200-million-order-35-next-generation-trams-transport-infrastructure-ireland) que cubre vehículos y servicios asociados.\n\nTII eligió la oferta económicamente más ventajosa. Ninguna de las dos notas dice quién más concurrió, dónde se fabricarán los tranvías ni con qué ritmo se entregarán.\n\n## La red\n\nLos tranvías serán de la gama Citadis, de piso bajo en toda su longitud. Alstom suministró los 81 vehículos que hoy circulan en Dublín, así que conserva al cliente. Las líneas Roja y Verde sumaron más de 60 millones de viajes en 2025, unos 165.000 al día.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 82,
+ "event_date": "2026-12-15",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 53.3498,
+  "lon": -6.2603,
+  "place": "Dublín"
+ },
+ "id": "dublin-encarga-a-alstom-35-tranvias-con-contrato-a-15-anos-i7ok",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Pedido inicial",
+   "source": "TII, 15-12-2026",
+   "value": "35 tranvías de 40 m, unos 200 M€"
+  },
+  {
+   "label": "Valor máximo potencial",
+   "source": "TII, 15-12-2026",
+   "value": "1.000 M€ en 15 años"
+  },
+  {
+   "label": "Flota actual del Luas",
+   "source": "Alstom, 15-12-2026",
+   "value": "81 vehículos, todos de Alstom"
+  },
+  {
+   "label": "Viajes en 2025",
+   "source": "Alstom, 15-12-2026",
+   "value": "más de 60 millones"
+  }
+ ],
+ "key_fact": "35 tranvías por unos 200 millones de euros, con un techo de 1.000 millones en quince años",
+ "kicker": "Material rodante · Tranvía",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "metro-tranvia"
+ ],
+ "next": "Los nuevos tranvías deben relevar a la flota de la Línea Roja en 2029. No hay calendario de entregas ni de pedidos posteriores.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Autoridades de transporte que preparan compras de tranvías, operadores de metro ligero, fabricantes de material rodante y sus proveedores.",
+ "review_note": "Adjudicación, importes y plazo: nota de Transport Infrastructure Ireland de 15-12-2026. Flota actual y viajeros: nota de Alstom del mismo día. El precio por vehículo es un cálculo de MOTICIAS sobre cifras redondeadas. No constan los demás licitadores, la planta de fabricación ni el calendario de entregas.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Transport Infrastructure Ireland renueva la Línea Roja del Luas con 35 Citadis en 2029. El contrato dura 15 años y puede llegar a 1.000 millones.",
+ "seo_title": "Dublín compra 35 tranvías a Alstom por 200 millones",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Transport Infrastructure Ireland",
+   "published": "2026-12-15",
+   "title": "Transport Infrastructure Ireland and Alstom announce contract award for supply of next generation trams for Dublin",
+   "url": "https://www.tii.ie/news/tii-news/transport-infrastructure-ireland-and-alstom-announce-contract-award-for-supply-of-next-generation-trams-for-dublin/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Alstom",
+   "published": "2026-12-15",
+   "title": "Alstom strengthens its leadership in Ireland’s tram market with a €200 million order for 35 next-generation trams",
+   "url": "https://www.alstom.com/press-releases-news/2026/12/alstom-strengthens-its-leadership-irelands-tram-market-eur200-million-order-35-next-generation-trams-transport-infrastructure-ireland"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "urbano",
+ "subsector": "urbano",
+ "subtitle": "Los nuevos Citadis, de 40 metros, sustituirán en 2029 a la flota de la Línea Roja del Luas",
+ "summary": "La agencia pública irlandesa TII ha adjudicado a Alstom 35 tranvías Citadis de 40 metros por unos 200 millones de euros. Sustituirán en 2029 a la flota de la Línea Roja del Luas de Dublín. El pedido abre un contrato de quince años con un valor máximo potencial de 1.000 millones, que permite comprar más vehículos. Se anunció el 15 de diciembre.",
+ "tags": [
+  "Alstom",
+  "Transport Infrastructure Ireland",
+  "Luas",
+  "Dublín",
+  "tranvía",
+  "Citadis",
+  "material rodante"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-15",
+   "text": "TII y Alstom anuncian la adjudicación"
+  },
+  {
+   "date": "2029",
+   "text": "Sustitución de la flota de la Línea Roja"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Dublín encarga a Alstom 35 tranvías por unos 200 millones, dentro de un contrato a quince años que puede llegar a 1.000",
+ "why": "Un solo concurso cubre la renovación inmediata y deja abiertas las compras de quince años. La administración gana flexibilidad; los competidores del adjudicatario, menos ocasiones de entrar en esa red."
+}

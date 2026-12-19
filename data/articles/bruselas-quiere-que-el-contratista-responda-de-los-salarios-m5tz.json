@@ -1,0 +1,130 @@
+{
+ "actors": "La Comisión Europea, autora de la propuesta; la Federación Europea de Trabajadores del Transporte, cuya secretaria general es Livia Spera; la Unión Internacional de Transporte por Carretera (IRU), de las empresas; el Parlamento Europeo y el Consejo, que negocian ahora.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "La Comisión Europea propuso el 15 de diciembre que los trabajadores puedan reclamar al contratista los salarios que les deba su empresa, si esta es subcontratista directa suya. La medida forma parte de la [Ley de Empleos de Calidad](https://commission.europa.eu/news-and-media/news/job-improving-peoples-working-conditions-2026-12-15_en) y se aplicaría en la construcción, la agricultura, la limpieza y el transporte por carretera y el almacenamiento.\n\nLa Federación Europea de Trabajadores del Transporte (ETF) la recibió el mismo día como [una oportunidad perdida](https://www.etf-europe.org/news/quality-jobs-act-missed-opportunity). Pedía una responsabilidad solidaria que alcanzara a toda la cadena de subcontratación.\n\n## Lo que dice el texto\n\nLa [propuesta de directiva, COM(2026) 1190](https://employment-social-affairs.ec.europa.eu/document/download/2e4e1407-74c5-4b47-a36b-b5c86b7dbd83_en?filename=2026_Quality+Jobs+Act.pdf), deja varias salidas a los Estados:\n\n- **Regla general** (artículo 24): el contratista responde, junto con la empresa, del salario neto pendiente de los empleados de su subcontratista directo. También puede responder de las cotizaciones impagadas.\n- **Alternativa** (artículo 24.4): el Estado puede adoptar otras medidas adecuadas en lugar de esa regla.\n- **Exención** (artículo 25): puede librar al contratista que haya cumplido las obligaciones de control que fije la ley nacional.\n- **Antifraude** (artículo 26): si se interpone un intermediario para eludir la responsabilidad, esta sube al contratista siguiente.\n\nLa ETF critica ese margen. Sostiene que las excepciones nacionales no funcionan en el transporte, donde el negocio y el empleo cruzan fronteras. Critica además que las reglas sobre gestión algorítmica exijan menos que la directiva de plataformas digitales.\n\nTambién las empresas señalan el riesgo de normas distintas en cada país. La IRU advierte de que los operadores internacionales [tendrían que moverse entre varias versiones nacionales](https://trans.info/en/eu-quality-jobs-act-forwarders-driver-wages-521230) de la misma directiva.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 38,
+ "event_date": "2026-12-15",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 50.8449,
+  "lon": 4.3817,
+  "place": "Bruselas"
+ },
+ "id": "bruselas-quiere-que-el-contratista-responda-de-los-salarios-m5tz",
+ "image": {
+  "alt": "Banderas de la UE ante el edificio Berlaymont, sede de la Comisión Europea en Bruselas (imagen de archivo)",
+  "credit": "DesignRecipe",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/124913477@N08/14086693619",
+  "src": "img/bruselas-parlamento.jpg"
+ },
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Sectores incluidos",
+   "source": "COM(2026) 1190, art. 23 y anexo V",
+   "value": "construcción, transporte por carretera y almacenamiento, agricultura y limpieza"
+  },
+  {
+   "label": "Alcance",
+   "source": "COM(2026) 1190, art. 24",
+   "value": "salario neto y cotizaciones del subcontratista directo"
+  },
+  {
+   "label": "Plazo de transposición propuesto",
+   "source": "trans.info, 18-12-2026",
+   "value": "dos años desde la entrada en vigor"
+  }
+ ],
+ "key_fact": "La responsabilidad llega solo hasta quien contrató directamente a la empresa del conductor",
+ "kicker": "Empleo · Subcontratación en carretera",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "mercancias-carretera",
+  "carretera"
+ ],
+ "next": "El Parlamento Europeo y el Consejo deben negociar el texto. Una vez en vigor, los Estados tendrían dos años para llevarlo a su legislación. La ETF anuncia que presentará sus prioridades a ambas instituciones.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Operadores de transporte y transitarios que subcontratan, empresas de almacenaje, sindicatos, inspecciones de trabajo y asesores laborales.",
+ "review_note": "Contenido de la propuesta: texto de la Comisión Europea, COM(2026) 1190, y su nota del 15-12-2026. Posición sindical: comunicado de la ETF del mismo día. La postura de la IRU y el plazo de transposición, de un medio especializado. La ETF habla del transporte en general, no solo de la carretera.",
+ "risk": "rutinaria",
+ "section": "regulacion",
+ "seo_description": "Bruselas propone que el contratista responda de los salarios impagados por su subcontratista en la carretera. La ETF pedía incluir a toda la cadena.",
+ "seo_title": "Salarios impagados en la carretera: la propuesta de la UE",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Comisión Europea",
+   "published": "2026-12-15",
+   "title": "Propuesta de directiva, Ley de Empleos de Calidad, COM(2026) 1190 final",
+   "url": "https://employment-social-affairs.ec.europa.eu/document/download/2e4e1407-74c5-4b47-a36b-b5c86b7dbd83_en?filename=2026_Quality+Jobs+Act.pdf"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Comisión Europea",
+   "published": "2026-12-15",
+   "title": "On the job: improving people's working conditions",
+   "url": "https://commission.europa.eu/news-and-media/news/job-improving-peoples-working-conditions-2026-12-15_en"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "sindicato",
+   "outlet": "Federación Europea de Trabajadores del Transporte (ETF)",
+   "published": "2026-12-15",
+   "title": "Quality Jobs Act: a missed opportunity",
+   "url": "https://www.etf-europe.org/news/quality-jobs-act-missed-opportunity"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "trans.info",
+   "published": "2026-12-18",
+   "title": "The carrier doesn't pay the driver, so the forwarder pays? The EU plan worrying freight forwarders",
+   "url": "https://trans.info/en/eu-quality-jobs-act-forwarders-driver-wages-521230"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "carretera",
+ "subsector": "carretera",
+ "subtitle": "La propuesta de Ley de Empleos de Calidad alcanza al transporte por carretera, pero cada país podrá sustituir o limitar esa responsabilidad",
+ "summary": "La Comisión Europea propuso el 15 de diciembre que el contratista responda de los salarios que deje a deber su subcontratista directo en cuatro ámbitos, entre ellos el transporte por carretera y el almacenamiento. La Federación Europea de Trabajadores del Transporte (ETF) lo considera una oportunidad perdida: pedía que respondiera toda la cadena y critica que los Estados puedan apartarse de la regla. El texto pasa ahora al Parlamento Europeo y al Consejo.",
+ "tags": [
+  "Comisión Europea",
+  "ETF",
+  "Ley de Empleos de Calidad",
+  "subcontratación",
+  "conductores profesionales",
+  "IRU",
+  "responsabilidad solidaria"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion"
+ ],
+ "territorios": [
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-15",
+   "text": "La Comisión presenta la propuesta y la ETF la critica"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Bruselas quiere que el contratista responda de los salarios impagados en la carretera; al sindicato europeo no le basta",
+ "why": "Un operador que subcontrata a un transportista podría tener que pagar los salarios y las cotizaciones que este no abone a sus conductores."
+}

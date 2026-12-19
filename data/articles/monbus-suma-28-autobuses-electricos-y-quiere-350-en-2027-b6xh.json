@@ -1,0 +1,157 @@
+{
+ "actors": "Monbus y su presidente, Raúl López; el fabricante chino Yutong.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Monbus ha incorporado 28 autobuses eléctricos de Yutong, fabricados en Zhengzhou (China). Los presentó [el sábado 12 de diciembre en su sede de Lugo](https://www.galiciapress.es/articulo/lugo/2026-12-12/6129873-monbus-presenta-lugo-28-autobuses-electricos). Un medio del sector sitúa el anuncio en Santiago y cifra la inversión [entre 12 y 15 millones de euros](https://www.autobusesyautocares.com/texto-diario/mostrar/6131744/monbus-adquiere-28-autobuses-electricos-yutong). A partir de esa horquilla, cada autobús sale por unos 430.000 a 535.000 euros, según un cálculo propio.\n\n## El ritmo\n\nEl grupo tenía seis autobuses eléctricos a finales de 2024 y prevé [cerrar este año con 159](https://www.galiciapress.es/articulo/lugo/2026-12-12/6129873-monbus-presenta-lugo-28-autobuses-electricos). Su presidente, Raúl López, quiere 350 a finales de 2027. Son 191 más en doce meses.\n\nParte de ese crecimiento irá a líneas interurbanas. Monbus prepara [25 autocares Yutong IC15E](https://www.diarimes.com/es/tarragona/261214/monbus-incorporara-autobuses-electricos-rutas-tarragona_246914.html), de 14,9 metros, para las rutas de Barcelona a Manresa, Igualada, Tarragona y Vilafranca. No consta cuándo empezarán.\n\n## Dónde irán los 28\n\nLas fuentes no coinciden. Una dice que irán a [líneas urbanas de Galicia](https://www.autobusesyautocares.com/texto-diario/mostrar/6131744/monbus-adquiere-28-autobuses-electricos-yutong). Otra recoge que la empresa [no detalló el destino](https://www.galiciapress.es/articulo/lugo/2026-12-12/6129873-monbus-presenta-lugo-28-autobuses-electricos) y señala su parecido con los vehículos de la nueva red de Santiago.\n\nEsa red, que presta el grupo Monbus, arrancó el 15 de diciembre con [28 eléctricos nuevos](https://www.autobusesyautocares.com/texto-diario/mostrar/6135760/santiago-estrena-nuevo-servicio-transporte-urbano), como contó MOTICIAS. Las fuentes consultadas no confirman que sean los mismos.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 61,
+ "event_date": "2026-12-12",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 43.0097,
+  "lon": -7.5568,
+  "place": "Lugo"
+ },
+ "id": "monbus-suma-28-autobuses-electricos-y-quiere-350-en-2027-b6xh",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Autobuses incorporados",
+   "source": "Galiciapress, 12-12-2026",
+   "value": "28, de Yutong"
+  },
+  {
+   "label": "Inversión",
+   "source": "Autobuses & Autocares, 14-12-2026",
+   "value": "Entre 12 y 15 millones de euros"
+  },
+  {
+   "label": "Flota eléctrica a finales de 2024",
+   "source": "Galiciapress, 12-12-2026",
+   "value": "6"
+  },
+  {
+   "label": "Prevista para finales de 2026",
+   "source": "Galiciapress, 12-12-2026",
+   "value": "159"
+  },
+  {
+   "label": "Objetivo para finales de 2027",
+   "source": "Galiciapress, 12-12-2026",
+   "value": "350"
+  }
+ ],
+ "key_fact": "De 6 autobuses eléctricos a finales de 2024 a 159 previstos para el cierre de 2026",
+ "kicker": "Flotas · Autobús eléctrico",
+ "kind": "noticia",
+ "medio": "tierra",
+ "menciones": [
+  {
+   "cta": "Cómo trabaja Movenbus con operadores y contratantes",
+   "estado": "propuesta",
+   "exclusividad": "compartida",
+   "motivo": "subsector autobús; sección tierra; autobús (cabecera); autobuses (cabecera); autocares (cabecera); flota; flotas (cabecera); tope semanal alcanzado: queda como propuesta",
+   "nombre": "Movenbus",
+   "origen": "automatica",
+   "posicion": "estandar",
+   "producto": "movenbus",
+   "propuesta_en": "2026-12-19T15:07+01:00",
+   "puntuacion": 12,
+   "texto": "Coordinar decenas de autocares de pymes distintas para un mismo contratante —un plan alternativo de transporte, una sustitución por obras, un gran evento— es el problema que resuelve Movenbus: una sola interlocución que agrupa operadores pequeños y medianos de toda España.",
+   "url": "https://movenbus.com?utm_source=moticias&utm_medium=contenido-patrocinado&utm_campaign=moticias-grupo-movenbus&utm_content=monbus-suma-28-autobuses-electricos-y-quiere-350-en-2027-b6xh"
+  }
+ ],
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "Monbus prevé cerrar diciembre con 159 eléctricos y 2027 con 350. Faltan la fecha de entrada en servicio de los 25 autocares de Cataluña y el destino confirmado de los 28.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Operadores de autobús que preparan ofertas con flota eléctrica, ayuntamientos y comunidades que licitan contratos, fabricantes y empresas de recarga.",
+ "review_note": "Dos medios coinciden en el número de autobuses, el fabricante y las previsiones de flota. No hemos localizado una nota de la empresa. La inversión figura en uno solo. El coste por autobús y la diferencia de 191 vehículos son cálculos de MOTICIAS. Las fuentes discrepan sobre el lugar del anuncio y el destino de los vehículos.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Monbus incorpora 28 autobuses eléctricos de Yutong, prevé cerrar 2026 con 159 y se fija 350 para 2027. Inversión, destino y lo que no consta.",
+ "seo_title": "Monbus: 28 autobuses eléctricos más y 350 en 2027",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Galiciapress",
+   "published": "2026-12-12",
+   "title": "Monbus presenta en Lugo 28 autobuses eléctricos",
+   "url": "https://www.galiciapress.es/articulo/lugo/2026-12-12/6129873-monbus-presenta-lugo-28-autobuses-electricos"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Autobuses & Autocares",
+   "published": "2026-12-14",
+   "title": "Monbus adquiere 28 autobuses eléctricos de Yutong",
+   "url": "https://www.autobusesyautocares.com/texto-diario/mostrar/6131744/monbus-adquiere-28-autobuses-electricos-yutong"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Diari Més",
+   "published": "2026-12-14",
+   "title": "Monbus incorporará autobuses eléctricos en rutas de Tarragona",
+   "url": "https://www.diarimes.com/es/tarragona/261214/monbus-incorporara-autobuses-electricos-rutas-tarragona_246914.html"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Autobuses & Autocares",
+   "published": "2026-12-17",
+   "title": "Santiago estrena nuevo servicio de transporte urbano",
+   "url": "https://www.autobusesyautocares.com/texto-diario/mostrar/6135760/santiago-estrena-nuevo-servicio-transporte-urbano"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "autobus",
+ "subsector": "autobús",
+ "subtitle": "El grupo gallego prevé acabar 2026 con 159; a finales de 2024 tenía seis",
+ "summary": "Monbus presentó el 12 de diciembre 28 autobuses eléctricos del fabricante chino Yutong. La prensa del sector sitúa la inversión entre 12 y 15 millones de euros. El grupo prevé cerrar 2026 con 159 vehículos eléctricos, frente a los seis de finales de 2024, y su presidente, Raúl López, fija el objetivo en 350 para finales de 2027. También prepara 25 autocares eléctricos para líneas interurbanas de Cataluña. La empresa no detalló dónde circularán los 28.",
+ "tags": [
+  "Monbus",
+  "Yutong",
+  "autobús eléctrico",
+  "Raúl López",
+  "renovación de flotas",
+  "Galicia"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "estado",
+  "galicia"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-12",
+   "text": "Monbus presenta los 28 autobuses eléctricos"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Arranca la nueva red urbana de Santiago, con 28 eléctricos"
+  },
+  {
+   "date": "2027-12",
+   "text": "Objetivo de 350 autobuses eléctricos en el grupo"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Monbus suma 28 autobuses eléctricos de Yutong y quiere llegar a 350 a finales de 2027",
+ "why": "El objetivo para 2027 supone más que duplicar en un año la flota eléctrica prevista para el cierre de 2026. Da una referencia del ritmo de compra de un gran grupo español."
+}

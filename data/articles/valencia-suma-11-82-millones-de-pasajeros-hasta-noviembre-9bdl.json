@@ -1,0 +1,139 @@
+{
+ "actors": "Aena, que gestiona el aeropuerto y publica los datos; Wizz Air, con base en Valencia desde noviembre.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "El aeropuerto de Valencia registró 11.819.554 pasajeros entre enero y noviembre de 2026, un 7,9 % más que en los mismos meses del año anterior, [según los datos que Aena difundió el 14 de diciembre](https://www.aena.es/doc/detalleprensa/261214-vlc-estadisticas-noviembre.pdf). Hasta noviembre de 2025 llevaba [10.954.107](https://www.aena.es/doc/detalleprensa/251212-vlc-estadisticas-noviembre.pdf).\n\nLa cifra no incluye diciembre. En todo 2025 pasaron por Valencia [11.847.527 viajeros](https://www.aena.es/doc/detalleprensa/260113-aena-estadisticas-2025.pdf). Faltaban 27.973 para igualarlos, menos de lo que el aeropuerto movió de media en un día de noviembre.\n\nEn ese periodo hubo 90.745 operaciones, entre aterrizajes y despegues, un 5,5 % más. La red de Aena en España creció un 3,9 % en pasajeros.\n\n## Solo noviembre\n\nNoviembre cerró con 925.550 pasajeros, un 6,3 % más, y 7.471 operaciones, un 3,6 % más. El tráfico internacional sumó 682.663 viajeros, con una subida del 5,5 %. El nacional creció más, un 8,3 %, hasta 240.924.\n\nItalia fue el primer mercado exterior, con 186.583 pasajeros. La siguen Países Bajos (64.241), Francia (62.813), Reino Unido (57.396) y Polonia (30.245).\n\n## Nuevas rutas\n\nWizz Air [abrió base en Valencia el 2 de noviembre](https://www.hosteltur.com/180605_el-aeropuerto-de-valencia-suma-22-nuevas-rutas-de-aerolineas-y-alcanza-los-1182-millones-de-pasajeros.html) con dos aviones. El ayuntamiento la había anunciado en julio con [siete rutas nuevas](https://www.valencia.es/cas/actualidad/-/content/nueva-base-permanente-wizz-air-val%C3%A8ncia), cinco nacionales y dos internacionales. La nota de Aena no atribuye el crecimiento a ninguna aerolínea.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 54,
+ "event_date": "2026-12-14",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 39.4893,
+  "lon": -0.4816,
+  "place": "Aeropuerto de Valencia (Manises)"
+ },
+ "id": "valencia-suma-11-82-millones-de-pasajeros-hasta-noviembre-9bdl",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Pasajeros, enero-noviembre de 2026",
+   "source": "Aena, 14-12-2026",
+   "value": "11.819.554 (+7,9 %)"
+  },
+  {
+   "label": "Pasajeros, noviembre de 2026",
+   "source": "Aena, 14-12-2026",
+   "value": "925.550 (+6,3 %)"
+  },
+  {
+   "label": "Operaciones, enero-noviembre de 2026",
+   "source": "Aena, 14-12-2026",
+   "value": "90.745 (+5,5 %)"
+  },
+  {
+   "label": "Pasajeros, año 2025 completo",
+   "source": "Aena, 13-1-2026",
+   "value": "11.847.527"
+  }
+ ],
+ "key_fact": "11.819.554 pasajeros de enero a noviembre de 2026",
+ "kicker": "Aeropuertos · Tráfico",
+ "kind": "noticia",
+ "medio": "aire",
+ "modo": "aire",
+ "modos": [
+  "aeropuertos"
+ ],
+ "next": "Aena tiene que publicar el dato de diciembre, que dirá en cuánto queda el año completo. El de 2025 salió el 13 de enero.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Aerolíneas, responsables de turismo de la Comunitat Valenciana, proveedores aeroportuarios y planificadores de infraestructuras.",
+ "review_note": "Pasajeros, operaciones y mercados: notas de Aena de 14-12-2026, 12-12-2025 y 13-1-2026. El acumulado es de enero a noviembre; no es el total del año. La distancia con 2025, la comparación con la media diaria y la proporción de tráfico internacional son cálculos propios. Aena no detalla en su nota cuántas rutas nuevas ha tenido el aeropuerto.",
+ "risk": "rutinaria",
+ "section": "aire",
+ "seo_description": "Valencia registró 11.819.554 pasajeros de enero a noviembre de 2026, un 7,9 % más. Está a 27.973 del total de 2025, a falta de diciembre.",
+ "seo_title": "Aeropuerto de Valencia: 11,82 millones hasta noviembre",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Aena",
+   "published": "2026-12-14",
+   "title": "El Aeropuerto de Valencia supera los 11,8 millones de pasajeros a un mes para finalizar el año",
+   "url": "https://www.aena.es/doc/detalleprensa/261214-vlc-estadisticas-noviembre.pdf"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Aena",
+   "published": "2025-12-12",
+   "title": "El Aeropuerto de Valencia roza los 11 millones de pasajeros registrados hasta noviembre y ya supera los viajeros de todo 2024",
+   "url": "https://www.aena.es/doc/detalleprensa/251212-vlc-estadisticas-noviembre.pdf"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Aena",
+   "published": "2026-01-13",
+   "title": "Los aeropuertos del Grupo Aena superan los 384,8 millones de pasajeros en 2025",
+   "url": "https://www.aena.es/doc/detalleprensa/260113-aena-estadisticas-2025.pdf"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Ayuntamiento de València",
+   "published": "2026-07-08",
+   "title": "Wizz Air elige València para abrir su nueva base operativa con dos aviones permanentes y el estreno de siete rutas",
+   "url": "https://www.valencia.es/cas/actualidad/-/content/nueva-base-permanente-wizz-air-val%C3%A8ncia"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Hosteltur",
+   "published": "2026-12-16",
+   "title": "El aeropuerto de Valencia suma 22 nuevas rutas de aerolíneas y alcanza los 11,82 millones de pasajeros",
+   "url": "https://www.hosteltur.com/180605_el-aeropuerto-de-valencia-suma-22-nuevas-rutas-de-aerolineas-y-alcanza-los-1182-millones-de-pasajeros.html"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "aeropuertos",
+ "subsector": "aéreo",
+ "subtitle": "A falta de diciembre, está a unos 28.000 viajeros del total de 2025. La red española de Aena crece la mitad",
+ "summary": "El aeropuerto de Valencia registró 11.819.554 pasajeros de enero a noviembre de 2026, un 7,9 % más que en el mismo periodo de 2025, según Aena. Está a 27.973 viajeros del total del año pasado, sin contar todavía diciembre. Solo en noviembre pasaron 925.550, un 6,3 % más. El tráfico internacional supuso casi tres de cada cuatro viajeros del mes y el nacional fue el que más creció.",
+ "tags": [
+  "aeropuerto de Valencia",
+  "Aena",
+  "Wizz Air",
+  "tráfico aéreo",
+  "Valencia",
+  "pasajeros"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "comunidad-valenciana"
+ ],
+ "timeline": [
+  {
+   "date": "2026-11-02",
+   "text": "Wizz Air abre base en Valencia"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "Aena publica los datos hasta noviembre"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El aeropuerto de Valencia suma 11,82 millones de pasajeros hasta noviembre, un 7,9 % más",
+ "why": "Valencia crece al doble de ritmo que la red española de Aena y tiene al alcance superar el total de 2025."
+}

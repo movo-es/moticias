@@ -1,0 +1,143 @@
+{
+ "actors": "La Oficina del Comisionado del Gobierno para el Corredor Atlántico, que dirige José Antonio Sebastián Ruiz; Puertos del Estado, con Gustavo Santana; los puertos portugueses y la asociación de transitarios APAT.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "España y Portugal van a estudiar qué mercancías de los puertos del Corredor Atlántico pueden moverse en tren y en qué condiciones. Lo acordaron en una [jornada de trabajo en Lisboa](https://www.galiciapress.es/articulo/economia/2026-12-11/6129251-corredor-atlantico-estudiara-tren-mercancias-12-puertos) que se conoció el 11 de diciembre. Las informaciones consultadas no precisan el día de la reunión.\n\nEl estudio lo dirige la Oficina del Comisionado del Gobierno para el Corredor Atlántico. Colaboran Puertos del Estado, los puertos portugueses y la [asociación de transitarios de Portugal](https://eco.sapo.pt/2026/12/11/portugal-e-espanha-avancam-com-estudo-de-transporte-ferroviario-de-mercadorias/), APAT.\n\n## Qué se estudia\n\nSon los doce puertos de la red básica del corredor: A Coruña, Gijón, Santander, Bilbao, Huelva, Algeciras, Sevilla, Las Palmas, Tenerife, Lisboa, Oporto y Sines.\n\nEl trabajo medirá volúmenes, frecuencias, costes, tiempos de tránsito y fiabilidad. Se detendrá en las autopistas ferroviarias, los trenes que llevan semirremolques de camión, y en cómo combinarlas con los barcos de carga rodada de corta distancia. Habrá [entrevistas con empresas](https://www.galiciapress.es/articulo/economia/2026-12-11/6129251-corredor-atlantico-estudiara-tren-mercancias-12-puertos).\n\n## El dinero\n\nNo se ha informado de lo que cuesta el estudio. Las conclusiones ayudarán a escoger proyectos que puedan pedir fondos del Mecanismo Conectar Europa.\n\nEn Lisboa, el presidente de Puertos del Estado, Gustavo Santana, citó otro instrumento, de ámbito español: el Fondo Financiero de Accesibilidad Terrestre Portuaria. Prevé [unas 60 actuaciones por 1.931 millones de euros](https://transporteprofesional.es/ultimas-noticias/alianza-entre-espana-y-portugal-para-impulsar-el-ferrocarril-de-mercancias-en-los-puertos-del-corredor-atlantico) hasta 2031. Esa cifra no es el presupuesto de este acuerdo.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 55,
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 38.7071,
+  "lon": -9.1355,
+  "place": "Lisboa"
+ },
+ "id": "espana-y-portugal-estudiaran-que-carga-de-12-puertos-ir-tren-n4tb",
+ "image": {
+  "alt": "Terminal ferroviaria de mercancías en Bilbao, uno de los puertos del estudio (imagen de archivo)",
+  "credit": "Mikel Arrazola",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bilbao_parke_mercancias.jpg",
+  "src": "img/bilbao-mercancias-terminal.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Puertos incluidos",
+   "source": "Galiciapress, 11-12-2026",
+   "value": "12: nueve españoles y tres portugueses"
+  },
+  {
+   "label": "Fin del estudio",
+   "source": "ECO, 11-12-2026",
+   "value": "Verano de 2027"
+  },
+  {
+   "label": "Horizonte de la red básica",
+   "source": "Galiciapress, 11-12-2026",
+   "value": "2030"
+  },
+  {
+   "label": "Fondo español de accesos terrestres a puertos",
+   "source": "Transporte Profesional, 15-12-2026",
+   "value": "1.931 millones de euros y unas 60 actuaciones hasta 2031"
+  }
+ ],
+ "key_fact": "Doce puertos, nueve españoles y tres portugueses; conclusiones en el verano de 2027",
+ "kicker": "Corredor Atlántico · Ferrocarril de mercancías",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "logistica",
+ "modos": [
+  "tren-mercancias"
+ ],
+ "next": "El estudio recogerá entrevistas con empresas del sector y acabará en el verano de 2027 con una lista de actuaciones prioritarias. El horizonte de la red básica del corredor es 2030.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Autoridades portuarias, operadores ferroviarios de mercancías, transitarios, navieras de carga rodada, cargadores y transportistas con tráfico entre España y Portugal.",
+ "review_note": "La pieza se apoya en medios profesionales de los dos países que recogen las comunicaciones del comisionado español y de la asociación portuguesa APAT, y que coinciden en participantes, puertos y plazo. No hemos podido abrir el comunicado original. No constan el día de la reunión, el presupuesto del estudio ni quién lo redactará.",
+ "risk": "rutinaria",
+ "section": "logistica",
+ "seo_description": "España y Portugal estudiarán qué carga de doce puertos atlánticos puede pasar al tren. Quién participa, qué se mide y cuándo habrá conclusiones.",
+ "seo_title": "Tren de mercancías en 12 puertos del Corredor Atlántico",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Galiciapress",
+   "published": "2026-12-11",
+   "title": "El Corredor Atlántico estudiará el tren de mercancías en 12 puertos",
+   "url": "https://www.galiciapress.es/articulo/economia/2026-12-11/6129251-corredor-atlantico-estudiara-tren-mercancias-12-puertos"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "ECO",
+   "published": "2026-12-11",
+   "title": "Portugal e Espanha avançam com estudo de transporte ferroviário de mercadorias",
+   "url": "https://eco.sapo.pt/2026/12/11/portugal-e-espanha-avancam-com-estudo-de-transporte-ferroviario-de-mercadorias/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Supply Chain Magazine",
+   "published": "2026-12-11",
+   "title": "Portugal e Espanha estudam como levar mais carga por ferrovia em 12 portos",
+   "url": "https://www.supplychainmagazine.pt/2026/12/11/portugal-e-espanha-estudam-como-levar-mais-carga-por-ferrovia-em-12-portos/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Transporte Profesional",
+   "published": "2026-12-15",
+   "title": "Alianza entre España y Portugal para impulsar el ferrocarril de mercancías en los puertos del Corredor Atlántico",
+   "url": "https://transporteprofesional.es/ultimas-noticias/alianza-entre-espana-y-portugal-para-impulsar-el-ferrocarril-de-mercancias-en-los-puertos-del-corredor-atlantico"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "logistica-tierra",
+ "subsector": "ferrocarril de mercancías",
+ "subtitle": "El trabajo lo dirige el comisionado español del Corredor Atlántico y terminará en el verano de 2027. No hay todavía obras ni servicios comprometidos",
+ "summary": "El comisionado del Gobierno para el Corredor Atlántico dirigirá un estudio sobre el tren de mercancías en los doce puertos de la red básica del corredor, nueve españoles y tres portugueses. Participan Puertos del Estado, los puertos portugueses y la asociación de transitarios de Portugal, APAT. Se acordó en una jornada de trabajo en Lisboa, conocida el 11 de diciembre. Debe identificar los tráficos con más posibilidades de pasar al ferrocarril, con atención a las autopistas ferroviarias, y terminará en el verano de 2027. No se ha informado de su presupuesto.",
+ "tags": [
+  "Corredor Atlántico",
+  "Puertos del Estado",
+  "APAT",
+  "autopistas ferroviarias",
+  "ferrocarril de mercancías",
+  "Mecanismo Conectar Europa",
+  "Portugal"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras"
+ ],
+ "territorios": [
+  "estado",
+  "pt-iberoamerica"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-11",
+   "text": "Se conoce el acuerdo, alcanzado en una jornada de trabajo en Lisboa"
+  },
+  {
+   "date": "2027",
+   "text": "Fin previsto del estudio, en verano"
+  },
+  {
+   "date": "2030",
+   "text": "Horizonte de desarrollo de la red básica del corredor"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "España y Portugal estudiarán qué mercancías de doce puertos atlánticos pueden pasar al tren",
+ "why": "Sus conclusiones servirán para elegir los proyectos que pidan dinero europeo del Mecanismo Conectar Europa. También dirán qué tráficos tienen más posibilidades de dejar la carretera y en qué condiciones."
+}

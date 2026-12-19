@@ -1,0 +1,124 @@
+{
+ "actors": "Avianca y su matriz, el Grupo Abra; Air China; los aeropuertos de Madrid-Barajas y Barcelona-El Prat, como puntos de enlace.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Avianca vende billetes entre Colombia y Pekín con conexión en Madrid, Barcelona y Londres. [Lo anunció el 14 de diciembre su matriz, el Grupo Abra](https://s21.q4cdn.com/607585163/files/doc_news/Abra-Group-expands-connectivity-between-Latin-America-and-Asia-through-the-partnership-between-Avianca-and-Air-China-2026.pdf). La aerolínea colombiana opera el tramo hasta Europa con sus Boeing 787 y Air China, el de Europa a Pekín.\n\nNo hay, por tanto, un avión de Avianca a China ni una ruta nueva en Barajas o El Prat. Es código compartido: [Avianca vende con su propio código plazas en vuelos de Air China](https://www.portafolio.co/negocios/empresas/avianca-llega-por-primera-vez-a-china-vendera-vuelos-a-pekin-via-madrid-barcelona-y-londres-con-air-china-508248). El pasajero compra un solo billete, factura una vez y recoge la maleta en destino.\n\nEl grupo lo presenta como la llegada de Avianca a China por primera vez en su historia. Una publicación especializada en programación aérea ya recogía el [código de Avianca en los vuelos de Air China a Pekín desde principios de agosto](https://www.aeroroutes.com/eng/260812-mfnw26focjfk), con las mismas tres ciudades.\n\n## El papel de España\n\nDos de los tres puntos de enlace son españoles. Air China suma cerca de 60 vuelos semanales entre Europa y Pekín. El comunicado no separa los que salen de España, no da previsión de pasajeros y no menciona permisos.\n\nLas dos compañías pertenecen a Star Alliance. Los socios de sus programas de fidelización pueden acumular y canjear millas en ambas redes.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 53,
+ "event_date": "2026-12-14",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 40.4983,
+  "lon": -3.5676,
+  "place": "Aeropuerto de Madrid-Barajas"
+ },
+ "id": "avianca-vende-vuelos-a-pekin-via-madrid-y-barcelona-qwe9",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Puntos de enlace",
+   "source": "Grupo Abra, 14-12-2026",
+   "value": "Madrid, Barcelona y Londres"
+  },
+  {
+   "label": "Vuelos de Air China entre Europa y Pekín",
+   "source": "Grupo Abra, 14-12-2026",
+   "value": "cerca de 60 semanales"
+  }
+ ],
+ "key_fact": "Avianca no volará a China: pone su código en vuelos de Air China",
+ "kicker": "Aerolíneas · Conexiones",
+ "kind": "noticia",
+ "medio": "aire",
+ "modo": "aire",
+ "modos": [
+  "aerolineas"
+ ],
+ "next": "Los billetes están a la venta. No se han comunicado frecuencias adicionales en Madrid ni en Barcelona.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Aerolíneas con red en Latinoamérica y Asia, gestores aeroportuarios, agencias de viajes de empresa y responsables de turismo de Madrid y Barcelona.",
+ "review_note": "Rutas, operador de cada tramo y condiciones del billete: comunicado del Grupo Abra fechado el 14-12-2026 y publicado el 16. La venta ya abierta, de prensa económica colombiana. El código compartido vigente desde agosto, de una publicación especializada en programación aérea. No constan previsiones de pasajeros ni detalles sobre derechos de tráfico.",
+ "risk": "rutinaria",
+ "section": "aire",
+ "seo_description": "Avianca vende billetes a Pekín con enlace en Madrid, Barcelona y Londres. El tramo a China lo opera Air China en código compartido: no hay ruta nueva.",
+ "seo_title": "Avianca vende vuelos a Pekín vía Madrid y Barcelona",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Grupo Abra",
+   "published": "2026-12-16",
+   "title": "Abra Group expands connectivity between Latin America and Asia through the partnership between Avianca and Air China",
+   "url": "https://s21.q4cdn.com/607585163/files/doc_news/Abra-Group-expands-connectivity-between-Latin-America-and-Asia-through-the-partnership-between-Avianca-and-Air-China-2026.pdf"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Portafolio",
+   "published": "2026-12-14",
+   "title": "Avianca llega por primera vez a China: venderá vuelos a Pekín vía Madrid, Barcelona y Londres con Air China",
+   "url": "https://www.portafolio.co/negocios/empresas/avianca-llega-por-primera-vez-a-china-vendera-vuelos-a-pekin-via-madrid-barcelona-y-londres-con-air-china-508248"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "AeroRoutes",
+   "published": "2026-08-12",
+   "title": "avianca Expands Air China Codeshare From Aug 2026",
+   "url": "https://www.aeroroutes.com/eng/260812-mfnw26focjfk"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Hosteltur",
+   "published": "2026-12-16",
+   "title": "Avianca conectará por primera vez Colombia y China, y lo hará vía Madrid y Barcelona",
+   "url": "https://www.hosteltur.com/180602_avianca-conectara-por-primera-vez-colombia-y-china-y-lo-hara-via-madrid-y-barcelona.html"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "aerolineas",
+ "subsector": "aéreo",
+ "subtitle": "Es un acuerdo de código compartido: la aerolínea colombiana vuela hasta Europa y la china hace el resto",
+ "summary": "Avianca vende billetes a Pekín con enlace en Madrid, Barcelona y Londres. La aerolínea colombiana opera el tramo hasta Europa y Air China, el de Europa a la capital china, en código compartido. No supone una ruta nueva ni un vuelo de Avianca a China. El Grupo Abra, matriz de Avianca, lo anunció el 14 de diciembre. No da previsión de pasajeros por los aeropuertos españoles.",
+ "tags": [
+  "Avianca",
+  "Air China",
+  "Grupo Abra",
+  "código compartido",
+  "Star Alliance",
+  "aeropuerto de Madrid-Barajas",
+  "aeropuerto de Barcelona-El Prat"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "madrid",
+  "cataluna",
+  "pt-iberoamerica"
+ ],
+ "timeline": [
+  {
+   "date": "2026-08",
+   "text": "El código de Avianca aparece en vuelos de Air China a Pekín desde Madrid, Barcelona y Londres"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "El Grupo Abra anuncia la venta de billetes a Pekín"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Avianca vende vuelos a Pekín con enlace en Madrid y Barcelona, en aviones de Air China",
+ "why": "El viaje entre Colombia y China se puede comprar en un solo billete con escala en España. Los vuelos que lo hacen posible ya existían."
+}

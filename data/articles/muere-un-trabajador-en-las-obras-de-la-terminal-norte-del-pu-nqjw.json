@@ -1,0 +1,126 @@
+{
+ "actors": "Autoridad Portuaria de Valencia, promotora de la obra; Guardia Civil, que investiga; la unión temporal de Acciona Construcción, Jan de Nul y Bertolín, adjudicataria.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Un trabajador murió por aplastamiento el lunes 14 de diciembre en las obras de la futura terminal norte de contenedores del puerto de Valencia. La Autoridad Portuaria de Valencia lo [confirmó](https://www.diariodelpuerto.com/maritimo/fallece-un-trabajador-en-las-obras-de-la-terminal-norte-de-valencia-MF27118141) dos días después. Ha dicho que se activaron los protocolos previstos y que las causas se están investigando.\n\nEl accidente ocurrió hacia [las 12:30](https://www.eldiario.es/comunitat-valenciana/valencia/muere-trabajador-obras-ampliacion-norte-puerto-valencia-segundo-cuatro-meses_1_13740772.html). El equipo sanitario de urgencia que acudió solo pudo certificar la muerte. La víctima trabajaba para una [subcontrata](https://www.telecinco.es/noticias/sucesos/20261217/investigan-muerte-trabajador-obras-puerto-valencia_18_020991271.html), cuyo nombre no se ha hecho público.\n\n## La investigación\n\nLa Guardia Civil debe determinar qué pasó. La Autoridad Portuaria ha abierto además una investigación interna. Ninguna de las dos tiene conclusiones conocidas.\n\n## El accidente anterior\n\nEs la segunda muerte en la obra en menos de cuatro meses. El 24 de agosto falleció otro trabajador tras caer al agua. No consta ninguna relación entre los dos accidentes.\n\nLa obra está adjudicada a una unión temporal de Acciona Construcción, Jan de Nul y Bertolín. MOTICIAS no ha localizado declaraciones públicas de las empresas sobre el accidente de diciembre.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 35,
+ "event_date": "2026-12-14",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 39.4405,
+  "lon": -0.302,
+  "place": "Ampliación norte del puerto de Valencia"
+ },
+ "id": "muere-un-trabajador-en-las-obras-de-la-terminal-norte-del-pu-nqjw",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Accidente",
+   "source": "elDiario.es, 16-12-2026",
+   "value": "14 de diciembre de 2026, hacia las 12:30"
+  },
+  {
+   "label": "Accidente mortal anterior",
+   "source": "elDiario.es, 16-12-2026",
+   "value": "24 de agosto de 2026"
+  }
+ ],
+ "key_fact": "Segundo accidente mortal en la obra desde agosto",
+ "kicker": "Puertos · Seguridad laboral",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "La investigación de la Guardia Civil y la interna de la Autoridad Portuaria. Ninguna tiene fecha de conclusión publicada.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Autoridades portuarias, constructoras de obra marítima, responsables de prevención y coordinación de seguridad, y sindicatos.",
+ "review_note": "El fallecimiento y la investigación los confirmó la Autoridad Portuaria de Valencia a varios medios, que coinciden en fecha y lugar. La investigación está en curso y las causas no se conocen. No se ha encontrado un comunicado oficial publicado ni declaraciones de las empresas.",
+ "risk": "critica",
+ "section": "logistica",
+ "seo_description": "Segundo accidente mortal en cuatro meses en la ampliación norte del puerto de Valencia. La Guardia Civil investiga las circunstancias.",
+ "seo_title": "Muere un trabajador en la terminal norte de Valencia",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Diario del Puerto",
+   "published": "2026-12-16",
+   "title": "Fallece un trabajador en las obras de la Terminal Norte de Valencia",
+   "url": "https://www.diariodelpuerto.com/maritimo/fallece-un-trabajador-en-las-obras-de-la-terminal-norte-de-valencia-MF27118141"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "elDiario.es",
+   "published": "2026-12-16",
+   "title": "Muere un trabajador en las obras de la ampliación norte del Puerto de Valencia, el segundo en cuatro meses",
+   "url": "https://www.eldiario.es/comunitat-valenciana/valencia/muere-trabajador-obras-ampliacion-norte-puerto-valencia-segundo-cuatro-meses_1_13740772.html"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Telecinco",
+   "published": "2026-12-17",
+   "title": "Investigan la muerte de un trabajador de 61 años en las obras del Puerto de Valencia: es el segundo accidente mortal en cuatro meses",
+   "url": "https://www.telecinco.es/noticias/sucesos/20261217/investigan-muerte-trabajador-obras-puerto-valencia_18_020991271.html"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Valencia Plaza",
+   "published": "2024-12-13",
+   "title": "La travesía de la terminal norte del Puerto un año después del desbloqueo: la obra avanza por el mar",
+   "url": "https://valenciaplaza.com/valenciaplaza/la-travesia-de-la-terminal-norte-del-puerto-tras-un-ano-del-desbloqueo-la-obra-avanza-desde-el-mar"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "El accidente ocurrió el 14 de diciembre. La Guardia Civil investiga las circunstancias",
+ "summary": "Un trabajador de una subcontrata murió por aplastamiento el 14 de diciembre en las obras de la terminal norte del puerto de Valencia. La Autoridad Portuaria confirmó el fallecimiento y ha abierto una investigación interna. La Guardia Civil investiga las circunstancias, sin conclusiones por ahora. Es el segundo accidente mortal en la obra desde el 24 de agosto.",
+ "tags": [
+  "puerto de Valencia",
+  "terminal norte de Valencia",
+  "Autoridad Portuaria de Valencia",
+  "accidente laboral",
+  "seguridad laboral",
+  "obra portuaria"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras",
+  "seguridad"
+ ],
+ "territorios": [
+  "comunidad-valenciana"
+ ],
+ "timeline": [
+  {
+   "date": "2026-08-24",
+   "text": "Muere un trabajador de la obra tras caer al agua"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "Muere un segundo trabajador por aplastamiento"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "La Autoridad Portuaria confirma el fallecimiento"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Muere un trabajador en las obras de la terminal norte del puerto de Valencia, el segundo en cuatro meses",
+ "why": "Son dos muertes en menos de cuatro meses en la misma obra. Las dos investigaciones abiertas deben aclarar cómo ocurrió la última."
+}

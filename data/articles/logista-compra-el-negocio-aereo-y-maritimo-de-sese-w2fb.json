@@ -1,0 +1,135 @@
+{
+ "actors": "Logista Integral, compradora; Sesé, vendedora; la CNMV, que recibió la comunicación; los reguladores que deben autorizar la operación.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Logista ha acordado comprar el negocio de transporte aéreo y marítimo de mercancías de Sesé. La operación incluye el manejo de carga en aeropuertos. La compañía [lo comunicó a la CNMV](https://www.cnmv.es/portal/Otra-Informacion-Relevante/Resultado-OIR?nreg=44031) el 14 de diciembre.\n\nLa compra tiene dos partes. Logista adquirirá primero [el 75 % del capital](https://forbes.es/ultima-hora/1087340/logista-compra-el-negocio-de-transporte-aereo-y-maritimo-de-sese/) y después, de forma progresiva, el 25 % restante. Espera cerrar hacia febrero de 2027, cuando tomará el control. Antes necesita las autorizaciones de los reguladores.\n\nEl negocio ingresó cerca de 120 millones de euros en 2025, con un ebitda normalizado de 10,5 millones. Es un margen próximo al 9 %, según el cálculo de MOTICIAS. El precio no se ha hecho público.\n\nSesé aporta la actividad de transitario, que organiza envíos internacionales por aire y mar. El perímetro comprende también trámites de aduanas y gestión de pedidos. Logista lo suma a su oferta por carretera y [se diversifica](https://www.alimarket.es/logistica/noticia/435914/logista-entra-en-forwarding-de-la-mano-de-sese): buena parte de su negocio depende todavía de la distribución de tabaco.\n\nLas informaciones consultadas no detallan la plantilla ni las oficinas que cambian de manos.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 67,
+ "event_date": "2026-12-14",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "place": "Madrid"
+ },
+ "id": "logista-compra-el-negocio-aereo-y-maritimo-de-sese-w2fb",
+ "image": {
+  "alt": "Carga de un contenedor aéreo en la bodega de un avión (imagen de archivo)",
+  "credit": "Jamesshliu",
+  "license": "CC BY-SA 3.0",
+  "orig_src": "img/carga-aerea-uld-cargador.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Aircraft_cargo_(ULD)_loader_in_operaton.jpg",
+  "src": "img/carga-aerea-uld-cargador.jpg"
+ },
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Participación inicial",
+   "source": "Forbes y Diario del Puerto, 14-12-2026",
+   "value": "75 % del capital"
+  },
+  {
+   "label": "Ingresos del negocio en 2025",
+   "source": "Forbes y Diario del Puerto, 14-12-2026",
+   "value": "cerca de 120 millones de euros"
+  },
+  {
+   "label": "Ebitda normalizado en 2025",
+   "source": "Forbes y Diario del Puerto, 14-12-2026",
+   "value": "10,5 millones de euros"
+  }
+ ],
+ "key_fact": "75 % del capital en una primera fase; precio no revelado",
+ "kicker": "Empresas · Logística",
+ "kind": "noticia",
+ "medio": "varios",
+ "modo": "logistica",
+ "modos": [
+  "carga-aerea",
+  "carga-maritima"
+ ],
+ "next": "Faltan las autorizaciones. Logista tomará el control cuando se cierre la operación, hacia febrero de 2027.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Transitarios, operadores logísticos, cargadores con tráfico internacional, agentes de carga aérea y accionistas de Logista.",
+ "review_note": "El acuerdo y su fecha constan en el registro de la CNMV. Las cifras, la participación y el calendario proceden de varios medios que recogen la comunicación de la empresa; el documento completo no se ha podido abrir. El precio no se ha publicado. El margen es un cálculo de MOTICIAS.",
+ "risk": "rutinaria",
+ "section": "logistica",
+ "seo_description": "Logista adquiere el 75 % del transitario aéreo y marítimo de Sesé, con 120 millones de ingresos. Cierre previsto hacia febrero de 2027; precio sin revelar.",
+ "seo_title": "Logista compra el negocio aéreo y marítimo de Sesé",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "CNMV",
+   "published": "2026-12-14",
+   "title": "Logista Integral, S.A.: otra información relevante, registro 44031",
+   "url": "https://www.cnmv.es/portal/Otra-Informacion-Relevante/Resultado-OIR?nreg=44031"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Forbes España",
+   "published": "2026-12-14",
+   "title": "Logista compra el negocio de transporte aéreo y marítimo de Sesé",
+   "url": "https://forbes.es/ultima-hora/1087340/logista-compra-el-negocio-de-transporte-aereo-y-maritimo-de-sese/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Diario del Puerto",
+   "published": "2026-12-14",
+   "title": "Logista adquiere el negocio de transporte aéreo y marítimo de Sesé",
+   "url": "https://www.diariodelpuerto.com/logistica/logista-adquiere-el-negocio-de-transporte-aereo-y-maritimo-de-sese-ME27104282"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Alimarket",
+   "published": "2026-12-14",
+   "title": "Logista entra en forwarding de la mano de Sesé",
+   "url": "https://www.alimarket.es/logistica/noticia/435914/logista-entra-en-forwarding-de-la-mano-de-sese"
+  }
+ ],
+ "status": "publicado",
+ "submodo": null,
+ "subsector": "logística",
+ "subtitle": "Adquiere primero el 75 % y llegará por fases al 100 %. No ha revelado el precio y espera cerrar hacia febrero de 2027",
+ "summary": "Logista ha acordado comprar el negocio de transporte aéreo y marítimo de mercancías de Sesé y su actividad de manejo de carga en aeropuertos. Lo comunicó a la CNMV el 14 de diciembre. Adquirirá primero el 75 % del capital y después, por fases, el 25 % restante. El negocio ingresó cerca de 120 millones de euros en 2025, con un ebitda normalizado de 10,5 millones. El precio no se ha hecho público. El cierre se espera hacia febrero de 2027 y depende de las autorizaciones de los reguladores.",
+ "tags": [
+  "Logista",
+  "Grupo Sesé",
+  "CNMV",
+  "transitarios",
+  "carga aérea",
+  "transporte marítimo",
+  "fusiones y adquisiciones"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-14",
+   "text": "Logista comunica el acuerdo a la CNMV"
+  },
+  {
+   "date": "2027-02",
+   "text": "Cierre previsto, sujeto a autorizaciones"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Logista compra el negocio de transporte aéreo y marítimo de Sesé, que factura unos 120 millones",
+ "why": "Logista añade el transporte internacional por aire y mar a su oferta por carretera y reduce su dependencia del tabaco."
+}

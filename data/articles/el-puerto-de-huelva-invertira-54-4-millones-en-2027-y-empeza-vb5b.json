@@ -1,0 +1,122 @@
+{
+ "actors": "Autoridad Portuaria de Huelva, presidida por Alberto Santana.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "La Autoridad Portuaria de Huelva invertirá más de [54,4 millones de euros](https://www.puertohuelva.com/2026/12/17/el-puerto-de-huelva-aprueba-una-inversion-de-mas-de-54-millones-de-euros-para-2027/) en 2027. Su consejo de administración aprobó el plan de empresa el 17 de diciembre, en la última sesión del año. La previsión para el periodo 2026-2030 supera los 261 millones.\n\n## Las obras\n\nLa nota cita cuatro actuaciones, sin decir cuánto cuesta cada una:\n\n- el inicio del soterramiento de la avenida de Hispanoamérica, dentro de la remodelación del Muelle de Levante;\n- el desarrollo de la zona de actividades logísticas en la Punta del Sebo, cuya concesión por 50 años contó MOTICIAS en noviembre;\n- los primeros trabajos para habilitar el canal de navegación para nuevos tráficos;\n- una terminal de graneles líquidos al sur del Muelle Ingeniero Juan Gonzalo.\n\nTampoco precisa los plazos ni la financiación.\n\n## El tráfico\n\nEl puerto movió más de 29,1 millones de toneladas hasta noviembre, un 5,2 % más que un año antes. El aumento viene de los graneles: los líquidos suben un 4,57 %, por encima de 21,5 millones de toneladas, y los sólidos un 13,85 %, con más de 5,5 millones.\n\nLa mercancía general baja un 6,4 %. Los [contenedores caen un 27,57 %](https://elmercantil.com/2026/12/17/huelva-aprueba-su-plan-de-empresa-2027/), a 103.200 TEU, y las unidades de carga rodada del Muelle Sur, un 17,4 %, a 25.100. Los automóviles en régimen de mercancía crecen un 46 % y superan los 50.000.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 84,
+ "event_date": "2026-12-17",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 37.215,
+  "lon": -6.94,
+  "place": "Puerto de Huelva"
+ },
+ "id": "el-puerto-de-huelva-invertira-54-4-millones-en-2027-y-empeza-vb5b",
+ "image": {
+  "alt": "Grúas y barcos en el puerto de Huelva (imagen de archivo)",
+  "credit": "Jose A.",
+  "license": "CC BY 2.0",
+  "orig_src": "img/puerto-huelva-instalaciones.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Puerto_de_Huelva_-_instalaciones.jpg",
+  "src": "img/puerto-huelva-instalaciones.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Inversión en 2027",
+   "source": "Autoridad Portuaria de Huelva, 17-12-2026",
+   "value": "más de 54,4 M€"
+  },
+  {
+   "label": "Planificación 2026-2030",
+   "source": "Autoridad Portuaria de Huelva, 17-12-2026",
+   "value": "más de 261 M€"
+  },
+  {
+   "label": "Tráfico hasta noviembre",
+   "source": "Autoridad Portuaria de Huelva, 17-12-2026",
+   "value": "más de 29,1 millones de toneladas (+5,2 %)"
+  },
+  {
+   "label": "Contenedores hasta noviembre",
+   "source": "Autoridad Portuaria de Huelva, 17-12-2026",
+   "value": "más de 103.200 TEU (−27,57 %)"
+  }
+ ],
+ "key_fact": "Más de 54,4 millones en 2027 y más de 261 entre 2026 y 2030",
+ "kicker": "Puertos · Plan de empresa",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "Las licitaciones de 2027 dirán el presupuesto y el plazo de cada obra.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Constructoras de obra marítima y civil, operadores de graneles, navieras de carga rodada y contenedor, y empresas logísticas de Huelva.",
+ "review_note": "Inversión, actuaciones y tráficos: nota de la Autoridad Portuaria de Huelva de 17-12-2026, con las mismas cifras en la prensa del sector. No constan el importe de cada obra, los plazos ni la financiación.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "El plan de empresa 2027 del puerto de Huelva: soterramiento, zona logística, canal de navegación y terminal de graneles. Tráfico y cifras.",
+ "seo_title": "Puerto de Huelva: 54,4 millones de inversión en 2027",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Autoridad Portuaria de Huelva",
+   "published": "2026-12-17",
+   "title": "El Puerto de Huelva aprueba una inversión de más de 54 millones de euros para 2027",
+   "url": "https://www.puertohuelva.com/2026/12/17/el-puerto-de-huelva-aprueba-una-inversion-de-mas-de-54-millones-de-euros-para-2027/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "El Mercantil",
+   "published": "2026-12-17",
+   "title": "Huelva aprueba su Plan de Empresa 2027 para impulsar su capacidad y crecimiento",
+   "url": "https://elmercantil.com/2026/12/17/huelva-aprueba-su-plan-de-empresa-2027/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "El plan hasta 2030 supera los 261 millones. El puerto crece un 5,2 % por los graneles y pierde contenedores",
+ "summary": "La Autoridad Portuaria de Huelva ha aprobado una inversión de más de 54,4 millones de euros para 2027, dentro de una planificación que supera los 261 millones hasta 2030. Incluye el inicio del soterramiento de la avenida de Hispanoamérica, la zona logística de la Punta del Sebo, el canal de navegación y una terminal de graneles líquidos. No hay desglose por obra. El tráfico crece un 5,2 % hasta noviembre, con los contenedores a la baja.",
+ "tags": [
+  "puerto de Huelva",
+  "Autoridad Portuaria de Huelva",
+  "plan de empresa",
+  "Muelle de Levante",
+  "ZAL de Huelva",
+  "graneles líquidos"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras"
+ ],
+ "territorios": [
+  "andalucia"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-17",
+   "text": "El consejo aprueba el Plan de Empresa 2027"
+  },
+  {
+   "date": "2027",
+   "text": "Inicio previsto del soterramiento de la avenida de Hispanoamérica"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El puerto de Huelva invertirá 54,4 millones en 2027 y empezará a soterrar la avenida de Hispanoamérica",
+ "why": "El puerto invierte en suelo logístico y en acceso para nuevos tráficos cuando sus contenedores y su carga rodada retroceden."
+}

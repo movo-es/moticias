@@ -1,0 +1,126 @@
+{
+ "actors": "Puertos del Estado; las autoridades portuarias, que proponen cada valoración; los ministerios de Transportes, que la aprueba, y de Hacienda, que informa.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Puertos del Estado presentó el 15 de diciembre unas [recomendaciones comunes](https://www.cadenadesuministro.es/transporte-maritimo/puertos-estado-desarrolla-marco-comun-valoraciones-terrenos-portuarios_1520306_102.html) para valorar los terrenos y la lámina de agua de los puertos de interés general. De ese valor depende lo que paga cada año quien ocupa suelo portuario: terminales, almacenes, astilleros o puertos deportivos.\n\nLa [guía](https://www.diarioelcanal.com/puertos-del-estado-lanza-una-guia-para-facilitar-las-valoraciones-de-terreno-en-los-puertos/) reúne criterios y métodos, con aportaciones de las autoridades portuarias y del Ministerio de Hacienda. El organismo busca valoraciones más homogéneas entre puertos, trámites más ágiles e informes con mayor seguridad jurídica. Se presenta como marco de referencia. No cambia la ley ni actualiza por sí sola ninguna tasa.\n\n## Cómo funciona la tasa\n\nLa [Ley de Puertos](https://www.boe.es/buscar/act.php?id=BOE-A-2011-16467) fija que la base de la tasa de ocupación es el valor del bien ocupado, calculado con criterios de mercado (artículo 175). Sobre el terreno y el agua se aplica un porcentaje anual (artículo 176):\n\n- **5,5 %** para la actividad portuaria: terminales, servicios, pesca y náutica deportiva.\n- **6,5 %** para actividades auxiliares, como la logística y el almacenaje.\n- **7,5 %** para los usos de puerto y ciudad.\n\nCon esos tipos, cada millón de euros de valor supone 55.000 euros anuales a una terminal y 65.000 a un almacén logístico. El cálculo es de MOTICIAS, sin bonificaciones ni reducciones.\n\n## Quién aprueba\n\nCada autoridad portuaria propone su valoración y la somete a información pública durante al menos 20 días. La aprueba el ministro por orden, con informes de Hacienda y de Puertos del Estado. Puede revisarse cada cinco años y debe hacerse al menos cada diez (artículo 177).\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 47,
+ "event_date": "2026-12-15",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 40.4637,
+  "lon": -3.6094,
+  "place": "Madrid, sede de Puertos del Estado"
+ },
+ "id": "puertos-del-estado-unifica-los-criterios-para-valorar-el-sue-1uov",
+ "image": {
+  "alt": "Muelle y almacén en el puerto de Ceuta (imagen de archivo)",
+  "credit": "Yassine Abbadi",
+  "license": "CC BY 2.0",
+  "orig_src": "/_blob/133d958a27c9ea1ea08887eba4e2436f",
+  "source": "https://www.flickr.com/photos/38812695@N06/24941963285",
+  "src": "img/b-133d958a27c9ea1ea08887eba4e2436f.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Tipo anual, actividad portuaria",
+   "source": "Ley de Puertos, art. 176",
+   "value": "5,5 % del valor del terreno y del agua"
+  },
+  {
+   "label": "Tipo anual, actividades auxiliares y logísticas",
+   "source": "Ley de Puertos, art. 176",
+   "value": "6,5 %"
+  },
+  {
+   "label": "Tipo anual, usos puerto-ciudad",
+   "source": "Ley de Puertos, art. 176",
+   "value": "7,5 %"
+  },
+  {
+   "label": "Revisión obligatoria de las valoraciones",
+   "source": "Ley de Puertos, art. 177",
+   "value": "al menos cada 10 años"
+  }
+ ],
+ "key_fact": "El 5,5 % del valor del terreno al año: la tasa de una terminal",
+ "kicker": "Puertos · Tasas y concesiones",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "Los criterios podrán verse en las próximas valoraciones, que salen a información pública puerto a puerto.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Concesionarios de terminales, operadores logísticos en suelo portuario, puertos deportivos, autoridades portuarias y sus asesores.",
+ "review_note": "La presentación de la guía y su contenido general proceden de dos medios profesionales que recogen la información de Puertos del Estado. El régimen de la tasa se ha leído en la Ley de Puertos consolidada en el BOE. MOTICIAS no ha analizado el detalle metodológico de la guía. Los ejemplos por millón de euros son cálculos propios.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "Puertos del Estado publica recomendaciones para valorar terrenos portuarios, base de la tasa de ocupación. Cómo se calcula y quién la aprueba.",
+ "seo_title": "Puertos: criterios comunes para valorar suelo y agua",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Cadena de Suministro",
+   "published": "2026-12-16",
+   "title": "Puertos del Estado desarrolla un marco común para las valoraciones de terrenos portuarios",
+   "url": "https://www.cadenadesuministro.es/transporte-maritimo/puertos-estado-desarrolla-marco-comun-valoraciones-terrenos-portuarios_1520306_102.html"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "El Canal",
+   "published": "2026-12-15",
+   "title": "Puertos del Estado lanza una guía para facilitar las valoraciones de terreno en los puertos",
+   "url": "https://www.diarioelcanal.com/puertos-del-estado-lanza-una-guia-para-facilitar-las-valoraciones-de-terreno-en-los-puertos/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2011-10-20",
+   "title": "Real Decreto Legislativo 2/2011, texto refundido de la Ley de Puertos del Estado y de la Marina Mercante (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-16467"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "Una guía de recomendaciones para las autoridades portuarias. El valor aprobado es la base de la tasa de ocupación",
+ "summary": "Puertos del Estado ha presentado unas recomendaciones para que las autoridades portuarias valoren con los mismos criterios los terrenos y la lámina de agua de los puertos de interés general. Ese valor es la base de la tasa de ocupación que pagan las concesiones: el 5,5 % anual en la actividad portuaria y el 6,5 % en la logística. La guía no modifica la ley ni las valoraciones vigentes.",
+ "tags": [
+  "Puertos del Estado",
+  "tasa de ocupación",
+  "concesiones portuarias",
+  "valoración de terrenos",
+  "Ley de Puertos",
+  "autoridades portuarias"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-15",
+   "text": "Puertos del Estado presenta las recomendaciones"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Puertos del Estado unifica los criterios para valorar el suelo y el agua que pagan las concesiones",
+ "why": "La tasa de ocupación es un coste fijo de toda concesión. El método con que se valora el suelo decide su importe durante años."
+}

@@ -1,0 +1,180 @@
+{
+ "actors": "El Centro General de Transporte, brazo ejecutivo de la Comisión Real de La Meca y los Santos Lugares, que adjudica; el consorcio de Saudi Alqaid, Moventis y Waskita; el consorcio Mawgif, en el segundo lote.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Moventis se ha adjudicado, con Saudi Alqaid y Waskita, dos de los tres lotes de Wasel Al-Haram, el proyecto que ordena el acceso en autobús a la Gran Mezquita de La Meca. El Centro General de Transporte, dependiente de la Comisión Real de la ciudad, [lo anunció el 9 de noviembre](https://www.spa.gov.sa/en/N2721546). El consorcio lleva el primero y el tercero. El segundo es del consorcio Mawgif.\n\n## Qué incluye\n\nEl proyecto tiene 19 estaciones y aparcamientos en siete corredores y una flota de 3.200 autobuses. Espera [205 millones de viajeros al año](https://tradearabia.com/News/489376/GTC-signs-$1.51bn-in-deals-for-%E2%80%98Wasel-Al-Haram%E2%80%99-project) entre los tres lotes. El visitante deja el coche fuera de la zona central y [sigue en autobús](https://www.saudigulfprojects.com/2026/11/wasel-al-haram-makkah-1-51-billion-transport-ppp-alqaid-moventis-waskita-mawgif/).\n\nLa parte del consorcio de Moventis, según [la información publicada en España](https://empresaexterior.com/moventis-se-adjudica-un-macrocontrato-de-transporte-de-1-000-millones-de-euros-en-la-meca/), son 12 de esas instalaciones y más de 2.000 autobuses, unos 1.000 de ellos nuevos. El contrato dura siete años y puede llegar a diez.\n\n## De dónde salen los 1.000 millones\n\nLa cifra oficial es de 5.664 millones de riales, unos 1.510 millones de dólares, y cubre los tres lotes. La fuente oficial habla de financiación privada completa y no da el valor de cada lote.\n\nEn España se ha difundido un contrato de 1.000 millones de euros para Moventis. La información más detallada los describe como [ingresos previstos del contrato](https://empresaexterior.com/moventis-se-adjudica-un-macrocontrato-de-transporte-de-1-000-millones-de-euros-en-la-meca/) en los dos lotes, no como inversión. Corresponden al consorcio. No consta qué parte toca a Moventis, y no hemos encontrado una nota de la empresa que confirme la cifra.\n\nMoventis opera la red urbana de La Meca con un consorcio hispano-saudí [desde 2022](https://moventis.com/es/news/moventia-inicia-la-operacion-del-servicio-de-transporte-urbano-de-la-meca/), en un contrato que llega hasta 2030.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 60,
+ "event_date": "2026-11-09",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 21.4225,
+  "lon": 39.8262,
+  "place": "La Meca"
+ },
+ "id": "moventis-y-dos-socios-ganan-dos-lotes-en-la-meca-k7wd",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Valor de los acuerdos, tres lotes",
+   "source": "Agencia de Prensa Saudí, 9-11-2026; TradeArabia, 9-11-2026",
+   "value": "5.664 millones de riales (unos 1.510 millones de dólares)"
+  },
+  {
+   "label": "Lotes del consorcio de Moventis",
+   "source": "Agencia de Prensa Saudí, 9-11-2026",
+   "value": "Primero y tercero, de tres"
+  },
+  {
+   "label": "Instalaciones y flota del proyecto",
+   "source": "Agencia de Prensa Saudí, 9-11-2026",
+   "value": "19 estaciones y aparcamientos; 3.200 autobuses"
+  },
+  {
+   "label": "Ingresos previstos en los dos lotes",
+   "source": "Empresa Exterior, 4-12-2026",
+   "value": "1.000 millones de euros, sin confirmación oficial"
+  },
+  {
+   "label": "Duración",
+   "source": "Empresa Exterior, 4-12-2026",
+   "value": "Siete años, ampliables a diez"
+  }
+ ],
+ "key_fact": "5.664 millones de riales para los tres lotes; el consorcio de Moventis tiene el primero y el tercero",
+ "kicker": "Autobús · Contratos internacionales",
+ "kind": "noticia",
+ "medio": "tierra",
+ "menciones": [
+  {
+   "cta": "Conocer Avionline",
+   "estado": "propuesta",
+   "exclusividad": "compartida",
+   "motivo": "subsector autobús; sección tierra; «autoridad de transporte» (cabecera); consorcio (cabecera); modo revisión: espera aprobación en el gestor",
+   "nombre": "Avionline · innovación en movilidad",
+   "origen": "automatica",
+   "posicion": "referencia",
+   "producto": "avionline",
+   "propuesta_en": "2026-12-19T15:07+01:00",
+   "puntuacion": 10,
+   "texto": "Avionline diseña, digitaliza y opera sistemas de transporte público para consorcios, cabildos y ayuntamientos: red, horarios, billetaje y gestión, llave en mano.",
+   "url": "https://avionline.es?utm_source=moticias&utm_medium=contenido-patrocinado&utm_campaign=moticias-grupo&utm_content=moventis-y-dos-socios-ganan-dos-lotes-en-la-meca-k7wd"
+  },
+  {
+   "cta": "Cómo trabaja Movenbus con operadores y contratantes",
+   "estado": "propuesta",
+   "exclusividad": "compartida",
+   "motivo": "subsector autobús; sección tierra; autobús (cabecera); autobuses (cabecera); lotes (cabecera); flota; tope semanal alcanzado: queda como propuesta",
+   "nombre": "Movenbus",
+   "origen": "automatica",
+   "posicion": "estandar",
+   "producto": "movenbus",
+   "propuesta_en": "2026-12-19T15:07+01:00",
+   "puntuacion": 10,
+   "texto": "Coordinar decenas de autocares de pymes distintas para un mismo contratante —un plan alternativo de transporte, una sustitución por obras, un gran evento— es el problema que resuelve Movenbus: una sola interlocución que agrupa operadores pequeños y medianos de toda España.",
+   "url": "https://movenbus.com?utm_source=moticias&utm_medium=contenido-patrocinado&utm_campaign=moticias-grupo-movenbus&utm_content=moventis-y-dos-socios-ganan-dos-lotes-en-la-meca-k7wd"
+  }
+ ],
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "Según la información publicada en España, las obras del consorcio acabarán a finales de 2027. Falta que las partes publiquen el valor de cada lote y el peso de Moventis en la sociedad.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Operadores españoles de autobús con negocio exterior, ingenierías y fabricantes de vehículos, entidades que financian concesiones y empresas de gestión de aparcamientos.",
+ "review_note": "Adjudicatarios, lotes, importe en riales, estaciones y flota: agencia oficial saudí, 9-11-2026. La equivalencia en dólares y los viajeros previstos: prensa económica del Golfo que cita a esa agencia. Los 1.000 millones de euros, las 12 instalaciones, los 2.000 autobuses y el fin de obras proceden de prensa española y no tienen confirmación oficial localizada. No constan el valor de cada lote ni la participación de Moventis en el consorcio.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Qué ha ganado Moventis en La Meca con Alqaid y Waskita, cuánto vale el proyecto Wasel Al-Haram y a qué corresponden los 1.000 millones de euros.",
+ "seo_title": "Moventis gana dos lotes de transporte en La Meca",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Agencia de Prensa Saudí (SPA)",
+   "published": "2026-11-09",
+   "title": "General Transport Center Signs SAR5.664 Billion in Agreements for ‘Wasel Al-Haram’ Project",
+   "url": "https://www.spa.gov.sa/en/N2721546"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "TradeArabia",
+   "published": "2026-11-09",
+   "title": "GTC signs $1.51bn in deals for ‘Wasel Al-Haram’ project",
+   "url": "https://tradearabia.com/News/489376/GTC-signs-$1.51bn-in-deals-for-%E2%80%98Wasel-Al-Haram%E2%80%99-project"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Saudi Gulf Projects",
+   "published": "2026-11-09",
+   "title": "Makkah Signs $1.51B Wasel Al-Haram Transport PPP Deals",
+   "url": "https://www.saudigulfprojects.com/2026/11/wasel-al-haram-makkah-1-51-billion-transport-ppp-alqaid-moventis-waskita-mawgif/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Empresa Exterior",
+   "published": "2026-12-04",
+   "title": "Moventis gana un contrato de 1.000 millones en Arabia Saudí",
+   "url": "https://empresaexterior.com/moventis-se-adjudica-un-macrocontrato-de-transporte-de-1-000-millones-de-euros-en-la-meca/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Moventis",
+   "published": "2022-03-10",
+   "title": "Moventia inicia la operación del servicio de transporte urbano de La Meca",
+   "url": "https://moventis.com/es/news/moventia-inicia-la-operacion-del-servicio-de-transporte-urbano-de-la-meca/"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "autobus",
+ "subsector": "autobús",
+ "subtitle": "El proyecto completo suma 5.664 millones de riales, unos 1.510 millones de dólares, con financiación privada. El reparto por lotes no es público",
+ "summary": "El consorcio de la saudí Alqaid, la española Moventis y la indonesia Waskita se ha adjudicado dos de los tres lotes de Wasel Al-Haram, el sistema de aparcamientos, estaciones y autobuses hacia la Gran Mezquita de La Meca. La autoridad de transporte de la ciudad anunció el 9 de noviembre acuerdos por 5.664 millones de riales, unos 1.510 millones de dólares, para los tres lotes. No ha publicado el valor de cada uno. Los 1.000 millones de euros difundidos en España corresponden, según esas informaciones, a los ingresos del consorcio en sus dos lotes.",
+ "tags": [
+  "Moventis",
+  "Wasel Al-Haram",
+  "La Meca",
+  "Saudi Alqaid",
+  "Waskita",
+  "Arabia Saudí",
+  "colaboración público-privada",
+  "autobús urbano"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "internacional"
+ ],
+ "timeline": [
+  {
+   "date": "2022-03-10",
+   "text": "Moventia anuncia el inicio de la red urbana de autobuses de La Meca"
+  },
+  {
+   "date": "2026-11-09",
+   "text": "El Centro General de Transporte anuncia los acuerdos de los tres lotes"
+  },
+  {
+   "date": "2027",
+   "text": "Fin de las obras del consorcio, a finales de año, según la información publicada en España"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Moventis y dos socios llevarán dos de los tres lotes del transporte a la Gran Mezquita de La Meca",
+ "why": "Moventis ya opera autobuses urbanos en La Meca. Este proyecto añade la construcción y la explotación de estaciones y aparcamientos, con el capital a cargo del sector privado."
+}

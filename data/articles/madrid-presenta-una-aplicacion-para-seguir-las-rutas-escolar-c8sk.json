@@ -1,0 +1,144 @@
+{
+ "actors": "La Dirección General de Infraestructuras y Servicios de la Comunidad de Madrid; Madrid Digital, la agencia tecnológica autonómica; la asociación de empresas de autocar Aetram; Nunsys, adjudicataria de la plataforma.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "La Comunidad de Madrid ha presentado a las empresas de autocar una aplicación para seguir en tiempo real las rutas escolares. Lo hizo el 2 de diciembre, en una [jornada en línea organizada por Aetram](https://www.aetram.es/ultimas-noticias/aetram-comunidad-madrid-desarrollan-webinar-informativa-sobre), la asociación madrileña del sector, con Madrid Digital y la Dirección General de Infraestructuras y Servicios.\n\nLa aplicación funciona en iOS y Android. Transmite la posición GPS del vehículo, identifica al conductor y al autocar de cada empresa, y registra el inicio, el final y los puntos de control de la ruta. Su propósito es mejorar la información a las familias. No se ha explicado cómo la recibirán.\n\n## El efecto en los concursos\n\nAetram destaca otro anuncio de la Administración: la geolocalización se incorporará gradualmente como criterio de valoración en los próximos pliegos. [Otra información de la misma jornada](https://carrilbus.com/aetram-acerca-al-sector-del-transporte-escolar-la-nueva-herramienta-de-geolocalizacion-en-tiempo-real-de-la-comunidad-de-madrid) lo presenta solo como una posibilidad. No consta un documento de la Comunidad que lo concrete.\n\nLa próxima convocatoria, llamada Pluri27, [arrancará a principios de 2027](https://carrilbus.com/aetram-traslada-a-la-comunidad-de-madrid-las-principales-inquietudes-del-transporte-escolar-en-el-arranque-del-curso) con un mínimo de 50 lotes. La Comunidad estudia además contratos de tres años, ampliables de forma excepcional por otros dos.\n\n## El contrato\n\nLa agencia digital de la Comunidad formalizó en julio el [contrato de una plataforma de geolocalización de rutas escolares](https://contratos-publicos.comunidad.madrid/contrato-publico/plataforma-geolocalizacion-rutas-escolares). Lo ganó Nunsys, entre cinco ofertas, por 49.551,84 euros sin impuestos y 36 meses. La nota de Aetram no precisa si es la herramienta que se presentó en la jornada.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 63,
+ "event_date": "2026-12-02",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "place": "Madrid"
+ },
+ "id": "madrid-presenta-una-aplicacion-para-seguir-las-rutas-escolar-c8sk",
+ "image": {
+  "alt": "Autocares aparcados en una dársena de San Sebastián (imagen de archivo)",
+  "credit": "DONOSTIA KULTURA",
+  "license": "CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/43860468@N02/23463071659",
+  "src": "img/autocares-estacion-pio-xii-donostia.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Plataforma de geolocalización",
+   "source": "Portal de contratación de la Comunidad de Madrid",
+   "value": "49.551,84 euros sin impuestos (59.957,73 con impuestos)"
+  },
+  {
+   "label": "Duración del contrato",
+   "source": "Portal de contratación de la Comunidad de Madrid",
+   "value": "36 meses"
+  },
+  {
+   "label": "Próxima convocatoria escolar",
+   "source": "Carril Bus, 29-9-2026",
+   "value": "mínimo de 50 lotes"
+  }
+ ],
+ "key_fact": "Posición GPS del autocar y conductor identificado en cada ruta",
+ "kicker": "Transporte escolar · Madrid",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "La siguiente convocatoria de rutas escolares está prevista para principios de 2027. Los pliegos dirán si la geolocalización puntúa y cuánto.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Empresas de transporte escolar de la Comunidad de Madrid, centros educativos, familias y proveedores de sistemas de gestión de flotas.",
+ "review_note": "La jornada, las funciones de la aplicación y el anuncio sobre los pliegos proceden de la nota de Aetram. El contrato de la plataforma, del portal de contratación de la Comunidad de Madrid, expediente ECON/000012/2026. Los datos de la próxima convocatoria, de la prensa del sector. No consta una nota de la Comunidad de Madrid sobre el criterio de valoración. El editor jefe de MOTICIAS es cofundador de Movenbus, que opera en el mercado del autobús discrecional.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "La Comunidad de Madrid presenta una aplicación GPS para el transporte escolar. La geolocalización podría puntuar en los concursos de 2027.",
+ "seo_title": "Madrid seguirá las rutas escolares en tiempo real",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "otro",
+   "outlet": "Aetram",
+   "published": "2026-12-09",
+   "title": "AETRAM y la Comunidad de Madrid desarrollan un Webinar informativo sobre la nueva herramienta de geolocalización de rutas escolares en tiempo real",
+   "url": "https://www.aetram.es/ultimas-noticias/aetram-comunidad-madrid-desarrollan-webinar-informativa-sobre"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Portal de la Contratación Pública de la Comunidad de Madrid",
+   "published": "2026-07-22",
+   "title": "Plataforma de geolocalización de rutas escolares (ECON/000012/2026)",
+   "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/plataforma-geolocalizacion-rutas-escolares"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Carril Bus",
+   "published": "2026-12-09",
+   "title": "AETRAM acerca al sector del transporte escolar la nueva herramienta de geolocalización en tiempo real de la Comunidad de Madrid",
+   "url": "https://carrilbus.com/aetram-acerca-al-sector-del-transporte-escolar-la-nueva-herramienta-de-geolocalizacion-en-tiempo-real-de-la-comunidad-de-madrid"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Carril Bus",
+   "published": "2026-09-29",
+   "title": "AETRAM traslada a la Comunidad de Madrid las principales inquietudes del transporte escolar en el arranque del curso",
+   "url": "https://carrilbus.com/aetram-traslada-a-la-comunidad-de-madrid-las-principales-inquietudes-del-transporte-escolar-en-el-arranque-del-curso"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Nexotrans",
+   "published": "2026-12-15",
+   "title": "Aetram y la Comunidad de Madrid impulsan la geolocalización de rutas escolares",
+   "url": "https://nexotrans.com/geolocalizacion-rutas-escolares-madrid-aetram/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "autobus",
+ "subsector": "autobus",
+ "subtitle": "La geolocalización se irá incorporando como criterio de valoración en los próximos pliegos, según la asociación Aetram",
+ "summary": "La Comunidad de Madrid ha presentado a las empresas de autocar una aplicación que sigue por GPS las rutas escolares e identifica al conductor y al vehículo. La jornada, en línea, fue el 2 de diciembre. Según la asociación Aetram, la Administración anunció que la geolocalización entrará de forma gradual como criterio de valoración en los próximos pliegos. La agencia digital de la Comunidad contrató en julio una plataforma para ese fin por 49.551,84 euros, sin impuestos.",
+ "tags": [
+  "transporte escolar",
+  "Comunidad de Madrid",
+  "Madrid Digital",
+  "Aetram",
+  "geolocalización",
+  "Nunsys"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "tecnologia"
+ ],
+ "territorios": [
+  "madrid"
+ ],
+ "timeline": [
+  {
+   "date": "2026-07-22",
+   "text": "Se publica la formalización del contrato de la plataforma"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Presentación de la aplicación a las empresas"
+  },
+  {
+   "date": "2027",
+   "text": "Convocatoria Pluri27 de rutas escolares, prevista a principios de año"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Madrid presenta una aplicación para seguir las rutas escolares en tiempo real",
+ "why": "Si el seguimiento por GPS puntúa en los concursos, las empresas que no lo tengan resuelto partirán con desventaja en la próxima convocatoria."
+}

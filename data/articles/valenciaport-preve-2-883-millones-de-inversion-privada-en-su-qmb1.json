@@ -1,0 +1,124 @@
+{
+ "actors": "Autoridad Portuaria de Valencia y su presidenta, Mar Chao; terminales y concesionarios de Valencia, Sagunto y Gandía.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Las empresas privadas invertirán más de [2.883 millones de euros](https://interdiario.es/2026/12/16/mar-chao-llama-a-la-unidad-de-la-comunidad-portuaria-ante-los-retos-y-las-inversiones-de-2027) hasta 2030 en los puertos de Valencia, Sagunto y Gandía, según la previsión de la Autoridad Portuaria de Valencia. La dio su presidenta, Mar Chao, el 16 de diciembre, en el [encuentro navideño](https://www.diarioelcanal.com/el-puerto-de-valencia-marca-maximos-de-inversion-en-medio-de-los-efectos-sobre-su-reputacion/) con la comunidad portuaria. La cifra deja fuera la zona de actividades logísticas (ZAL) de Valencia.\n\nLa cifra es una previsión. Las crónicas del acto no recogen el reparto por puertos, terminales o concesiones, ni aclaran si la suma incluye la futura terminal norte de contenedores.\n\n## El ritmo\n\nLa inversión privada de 2026 ronda los 113 millones de euros, según la propia presidenta. Repartidos por igual en los cuatro años que van de 2027 a 2030, los 2.883 millones serían unos 720 al año: más de seis veces lo de este ejercicio. El cálculo es de MOTICIAS y supone que todo el importe está por ejecutar.\n\n## La inversión pública\n\nLa Autoridad Portuaria espera cerrar 2026 con [224,5 millones invertidos](https://elmercantil.com/2026/12/16/puerto-valencia-record-ejecucion-presupuesto/) y un 84 % del presupuesto ejecutado, que Chao calificó de récord. Cerca de 176,5 millones corresponden a la terminal norte: casi ocho de cada diez euros.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 32,
+ "event_date": "2026-12-16",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 39.444,
+  "lon": -0.318,
+  "place": "Puerto de Valencia"
+ },
+ "id": "valenciaport-preve-2-883-millones-de-inversion-privada-en-su-qmb1",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Inversión privada prevista hasta 2030",
+   "source": "Mar Chao, 16-12-2026, en Interdiario y El Canal",
+   "value": "más de 2.883 M€, sin la ZAL"
+  },
+  {
+   "label": "Inversión privada en 2026",
+   "source": "Mar Chao, 16-12-2026, en Interdiario y El Canal",
+   "value": "en torno a 113 M€"
+  },
+  {
+   "label": "Inversión pública en 2026",
+   "source": "El Mercantil, 16-12-2026",
+   "value": "224,5 M€"
+  },
+  {
+   "label": "Parte destinada a la terminal norte",
+   "source": "Interdiario, 16-12-2026",
+   "value": "cerca de 176,5 M€"
+  }
+ ],
+ "key_fact": "2.883 millones de euros de inversión privada prevista hasta 2030",
+ "kicker": "Puertos · Inversión privada",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "Queda por conocer el reparto por terminales y concesiones, y si la cifra incluye la terminal norte.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Operadores de terminales, navieras, inversores en concesiones portuarias, constructoras y cargadores.",
+ "review_note": "Las cifras proceden de la intervención pública de la presidenta de la Autoridad Portuaria el 16-12-2026, recogida por varios medios profesionales que coinciden. No se ha encontrado una nota oficial con el desglose. El ritmo anual y la proporción de la terminal norte son cálculos de MOTICIAS.",
+ "risk": "rutinaria",
+ "section": "logistica",
+ "seo_description": "La Autoridad Portuaria de Valencia cifra en 2.883 millones la inversión privada hasta 2030. En 2026 fueron unos 113. No hay desglose por terminal.",
+ "seo_title": "Valenciaport prevé 2.883 M€ de inversión privada a 2030",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Interdiario",
+   "published": "2026-12-16",
+   "title": "Mar Chao llama a la unidad de la comunidad portuaria ante los retos y las inversiones de 2027",
+   "url": "https://interdiario.es/2026/12/16/mar-chao-llama-a-la-unidad-de-la-comunidad-portuaria-ante-los-retos-y-las-inversiones-de-2027"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "El Canal",
+   "published": "2026-12-16",
+   "title": "El puerto de Valencia marca máximos de inversión en medio de los efectos sobre su reputación",
+   "url": "https://www.diarioelcanal.com/el-puerto-de-valencia-marca-maximos-de-inversion-en-medio-de-los-efectos-sobre-su-reputacion/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "El Mercantil",
+   "published": "2026-12-16",
+   "title": "El puerto de Valencia logra un récord de ejecución tras invertir 224 millones en 2026",
+   "url": "https://elmercantil.com/2026/12/16/puerto-valencia-record-ejecucion-presupuesto/"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "La presidenta de la Autoridad Portuaria da la cifra sin desglose por terminal. No incluye la zona logística de Valencia",
+ "summary": "La Autoridad Portuaria de Valencia prevé más de 2.883 millones de euros de inversión privada hasta 2030 en Valencia, Sagunto y Gandía, sin contar la zona logística. Lo dijo su presidenta, Mar Chao, el 16 de diciembre. No hay desglose por terminal ni concesión. La inversión privada de 2026 ronda los 113 millones; la pública cerrará el año en 224,5, en su mayor parte para la terminal norte.",
+ "tags": [
+  "Valenciaport",
+  "Autoridad Portuaria de Valencia",
+  "Mar Chao",
+  "inversión privada",
+  "terminal norte de Valencia",
+  "puerto de Sagunto"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones",
+  "infraestructuras"
+ ],
+ "territorios": [
+  "comunidad-valenciana"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-16",
+   "text": "La presidenta de la Autoridad Portuaria da la previsión ante la comunidad portuaria"
+  },
+  {
+   "date": "2030",
+   "text": "Horizonte de la inversión privada prevista"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Valenciaport prevé 2.883 millones de inversión privada en sus tres puertos hasta 2030",
+ "why": "La previsión exige multiplicar el ritmo actual de inversión privada. Sin desglose, no se puede comprobar qué parte está ya contratada."
+}

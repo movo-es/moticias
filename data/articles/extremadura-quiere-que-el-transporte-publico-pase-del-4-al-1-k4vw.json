@@ -1,0 +1,132 @@
+{
+ "actors": "La Junta de Extremadura, a través de su Dirección General de Movilidad y Transportes; la Administración General del Estado, a la que el plan asigna la mayor parte de la inversión; los operadores de autobús y tren de la región.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "El transporte público debe pasar del 4 % al 15 % de los desplazamientos en Extremadura en 2030. El director general de Movilidad y Transportes de la Junta, Cristóbal Maza Olivera, [defendió ese objetivo](https://www.autobusesyautocares.com/texto-diario/mostrar/6135824/transporte-publico-extremeno-prepara-pasar-4-15-2030) ante la Comisión de Infraestructuras, Transporte y Vivienda de la Asamblea. El 4 % es la cuota que recogía el diagnóstico inicial del plan regional.\n\nMaza situó la dificultad en los hábitos: hay que usar más el autobús y el tren en una región donde la población está muy repartida y el coche resulta casi imprescindible para muchos vecinos.\n\n## Lo que dice el plan\n\nLa meta está en el [Plan Extremeño de Movilidad Sostenible](https://extremadura.ccoo.es/d0e265950c001e1407195e65f33313aa000068.pdf). Para 2030 fija tres cuotas:\n\n- **Transporte público**: 15 %.\n- **Movilidad activa**, a pie y en bicicleta: 48 %.\n- **Vehículo privado**: 37 %.\n\nEl presupuesto suma 1.890,7 millones de euros hasta 2030. La Junta pone 315,7 millones. Los otros 1.575 corresponden a la Administración General del Estado, el 83 % del total según el cálculo de MOTICIAS. El calendario del documento situaba en los dos primeros años, 2025 y 2026, alrededor del 43 % del gasto.\n\nEl plan se firmó [el 28 de marzo de 2025](https://mujerextremadura.es/noticias/actualidad/17374-el-plan-extremeno-de-movilidad-sostenible-preve-movilizar-1890-millones-hasta-2030.html) y contempla 77 actuaciones.\n\n## Cómo se medirá\n\nLos indicadores generales de movilidad se actualizan cada dos años. La revisión global está prevista para finales de 2027. No consta en las fuentes consultadas una medición de la cuota posterior al diagnóstico, ni cuánto se ha ejecutado del presupuesto.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 26,
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 38.9161,
+  "lon": -6.3437,
+  "place": "Mérida"
+ },
+ "id": "extremadura-quiere-que-el-transporte-publico-pase-del-4-al-1-k4vw",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Cuota del transporte público de partida",
+   "source": "Autobuses & Autocares, 17-12-2026",
+   "value": "4 %"
+  },
+  {
+   "label": "Objetivo para 2030",
+   "source": "Plan Extremeño de Movilidad Sostenible",
+   "value": "15 %"
+  },
+  {
+   "label": "Cuota del vehículo privado en 2030",
+   "source": "Plan Extremeño de Movilidad Sostenible",
+   "value": "37 %"
+  },
+  {
+   "label": "Presupuesto hasta 2030",
+   "source": "Plan Extremeño de Movilidad Sostenible",
+   "value": "1.890,7 millones de euros"
+  },
+  {
+   "label": "Aportación de la Junta",
+   "source": "Plan Extremeño de Movilidad Sostenible",
+   "value": "315,7 millones de euros"
+  }
+ ],
+ "key_fact": "Del 4 % al 15 % de cuota en 2030",
+ "kicker": "Movilidad regional · Extremadura",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "El plan prevé una revisión global a finales de 2027 y un informe final en 2030.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Operadores de autobús con servicios en Extremadura, ayuntamientos, diputaciones y planificadores de movilidad en territorios de baja densidad.",
+ "review_note": "El objetivo del 15 %, las demás cuotas, el presupuesto y la revisión de 2027 proceden del Plan Extremeño de Movilidad Sostenible, consultado en la copia que publica CCOO Extremadura. El 4 % de partida y la comparecencia, de la prensa profesional; la información no precisa el día de la sesión. El 83 % es un cálculo de MOTICIAS.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Extremadura quiere que el transporte público pase del 4 % al 15 % de los desplazamientos en 2030. Qué prevé el plan, cuánto cuesta y quién lo paga.",
+ "seo_title": "Extremadura: 15 % de transporte público en 2030",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Junta de Extremadura (copia en CCOO Extremadura)",
+   "published": "",
+   "title": "Plan Extremeño de Movilidad Sostenible (PEMS) 2030",
+   "url": "https://extremadura.ccoo.es/d0e265950c001e1407195e65f33313aa000068.pdf"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Autobuses & Autocares",
+   "published": "2026-12-17",
+   "title": "El transporte público extremeño se prepara para pasar del 4% al 15% en 2030",
+   "url": "https://www.autobusesyautocares.com/texto-diario/mostrar/6135824/transporte-publico-extremeno-prepara-pasar-4-15-2030"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Mujer Extremadura",
+   "published": "2025-03-28",
+   "title": "El Plan Extremeño de Movilidad Sostenible prevé movilizar 1.890 millones hasta 2030",
+   "url": "https://mujerextremadura.es/noticias/actualidad/17374-el-plan-extremeno-de-movilidad-sostenible-preve-movilizar-1890-millones-hasta-2030.html"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "autobus",
+ "subsector": "autobus",
+ "subtitle": "El plan regional prevé 1.890 millones, pero el 83 % de ese dinero depende del Estado",
+ "summary": "La Junta de Extremadura mantiene el objetivo de que el transporte público llegue al 15 % de los desplazamientos en 2030. El diagnóstico de partida lo situaba en el 4 %. Lo expuso en la Asamblea el director general de Movilidad y Transportes, Cristóbal Maza Olivera. La meta figura en el Plan Extremeño de Movilidad Sostenible, que suma 1.890,7 millones hasta 2030: 315,7 de la Junta y 1.575 de la Administración General del Estado.",
+ "tags": [
+  "Junta de Extremadura",
+  "Plan Extremeño de Movilidad Sostenible",
+  "Cristóbal Maza Olivera",
+  "reparto modal",
+  "transporte público",
+  "autobús interurbano"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion"
+ ],
+ "territorios": [
+  "extremadura"
+ ],
+ "timeline": [
+  {
+   "date": "2025-03-28",
+   "text": "Firma del Plan Extremeño de Movilidad Sostenible"
+  },
+  {
+   "date": "2027",
+   "text": "Revisión global del plan, prevista a finales de año"
+  },
+  {
+   "date": "2030",
+   "text": "Año fijado para alcanzar el 15 %"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Extremadura quiere llevar el transporte público del 4 % al 15 % de los desplazamientos en 2030",
+ "why": "El objetivo equivale a casi cuadruplicar la cuota de partida en una región extensa y poco poblada. El plan le pone cifra y fecha, y con ellas se podrá medir si se cumple."
+}

@@ -1,0 +1,119 @@
+{
+ "actors": "Autoridad Portuaria de Santander, que invierte; Iberdrola Clientes, titular de la concesión de suministro eléctrico a buques.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "La Autoridad Portuaria de Santander invertirá [11.071.305 euros](https://www.puertosantander.es/es/noticias/el-consejo-de-administracion-aprueba-una-inversion-de-mas-de-once-millones-de-euros-para) en las instalaciones que permitirán a los buques conectarse a la red eléctrica mientras están atracados. Su consejo de administración aprobó el proyecto, llamado OPS-Santander, el 17 de diciembre. El plazo de ejecución es de 24 meses. La nota no dice cuándo empieza la obra ni con qué fondos se paga.\n\n## La obra\n\nHabrá siete puntos de conexión para cuatro tipos de buque: carga rodada, ferris, portacontenedores y cruceros. El proyecto comprende:\n\n- una línea subterránea de 55 kV entre la subestación actual del puerto y una nueva, dedicada a este servicio;\n- una red de media tensión de 20 kV hasta los muelles de Maliaño, Raos 3, Raos 8 y Raos 8 Sur;\n- un cruce submarino entre la nueva subestación y Maliaño.\n\nLa Autoridad Portuaria presenta la inversión como respuesta a dos reglamentos europeos, AFIR y FuelEU Maritime, que imponen obligaciones de suministro eléctrico en puerto a partir de 2030.\n\n## La concesión de Iberdrola\n\nEl mismo consejo otorgó el 30 de septiembre a [Iberdrola Clientes](https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-32783) una concesión de 35 años para construir y explotar instalaciones de suministro a buques en los muelles Almirante, Maliaño, Raos 3 y Raos 8. La concesionaria pagará, entre otras tasas, 0,25 céntimos de euro por cada kilovatio hora suministrado.\n\nLa nota de diciembre no menciona a Iberdrola. Tampoco aclara qué parte de la infraestructura pone el puerto y cuál la concesionaria.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 22,
+ "event_date": "2026-12-17",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 43.436,
+  "lon": -3.824,
+  "place": "Puerto de Santander (Raos)"
+ },
+ "id": "santander-aprueba-11-millones-para-dar-electricidad-a-los-bu-1w7d",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Inversión aprobada",
+   "source": "Autoridad Portuaria de Santander, 17-12-2026",
+   "value": "11.071.305 euros"
+  },
+  {
+   "label": "Puntos de conexión",
+   "source": "Autoridad Portuaria de Santander, 17-12-2026",
+   "value": "7"
+  },
+  {
+   "label": "Plazo de ejecución",
+   "source": "Autoridad Portuaria de Santander, 17-12-2026",
+   "value": "24 meses"
+  },
+  {
+   "label": "Concesión de suministro a Iberdrola Clientes",
+   "source": "BOE-B-2026-32783, 9-10-2026",
+   "value": "35 años"
+  }
+ ],
+ "key_fact": "11.071.305 euros para siete puntos de conexión eléctrica en los muelles",
+ "kicker": "Puertos · Electrificación",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "Falta conocer la licitación de la obra, su fecha de inicio y el reparto de la instalación entre el puerto y la concesionaria.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Navieras con escala en Santander, empresas de obra eléctrica, operadores de suministro en puerto y otras autoridades portuarias.",
+ "review_note": "Importe, plazo, muelles y alcance: nota de la Autoridad Portuaria de Santander de 17-12-2026. Concesión a Iberdrola Clientes: BOE de 9-10-2026. No constan la financiación, la fecha de licitación ni la relación entre la obra aprobada y la concesión.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "Siete puntos de conexión para buques, línea de 55 kV y 24 meses de plazo: el proyecto OPS del puerto de Santander y la concesión de Iberdrola.",
+ "seo_title": "Santander invierte 11 millones en electrificar sus muelles",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Autoridad Portuaria de Santander",
+   "published": "2026-12-17",
+   "title": "El Consejo de Administración aprueba una inversión de más de once millones de euros para electrificar los muelles",
+   "url": "https://www.puertosantander.es/es/noticias/el-consejo-de-administracion-aprueba-una-inversion-de-mas-de-once-millones-de-euros-para"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-10-09",
+   "title": "Acuerdo del Consejo de Administración de la Autoridad Portuaria de Santander por la que se otorga concesión administrativa a Iberdrola Clientes, S.A.U. (BOE-B-2026-32783)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-32783"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "El proyecto incluye una línea de 55 kV, una subestación y un cruce submarino. El plazo es de 24 meses, sin fecha de inicio",
+ "summary": "La Autoridad Portuaria de Santander ha aprobado una inversión de 11.071.305 euros para que los buques atracados puedan conectarse a la red eléctrica. Son siete puntos de conexión para carga rodada, ferris, portacontenedores y cruceros, con una línea de 55 kV y una nueva subestación. El plazo es de 24 meses. En septiembre, el puerto otorgó a Iberdrola Clientes una concesión de 35 años para prestar ese suministro.",
+ "tags": [
+  "Puerto de Santander",
+  "Autoridad Portuaria de Santander",
+  "OPS",
+  "electrificación de muelles",
+  "Iberdrola",
+  "FuelEU Maritime"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras"
+ ],
+ "territorios": [
+  "cantabria"
+ ],
+ "timeline": [
+  {
+   "date": "2026-09-30",
+   "text": "El consejo otorga a Iberdrola Clientes la concesión para el suministro eléctrico a buques"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "El consejo aprueba la inversión del proyecto OPS-Santander"
+  },
+  {
+   "date": "2030",
+   "text": "Empiezan a aplicarse las obligaciones europeas de suministro eléctrico en puerto, según la Autoridad Portuaria"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Santander aprueba 11 millones para dar electricidad a los buques atracados en siete puntos de conexión",
+ "why": "Prepara los muelles para las obligaciones europeas de 2030 y cubre desde el principio cuatro tráficos, incluidos ferris y carga rodada."
+}

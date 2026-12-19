@@ -1,0 +1,159 @@
+{
+ "actors": "El Parlamento Europeo, que tiene que dar su consentimiento; los grupos PPE, ECR y Patriotas por Europa, que pidieron aplazar; el Consejo de la UE; el Colegio de Agentes de Aduanas de Algeciras y La Línea.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Los agentes de aduanas de Algeciras y La Línea de la Concepción quieren que el Parlamento Europeo vote cuanto antes el acuerdo sobre Gibraltar. Su colegio profesional [lo pidió el 15 de diciembre](https://www.diariodelpuerto.com/maritimo/los-agentes-de-aduanas-de-algeciras-reclaman-al-parlamento-europeo-una-pronta-ratificacion-del-acuerdo-sobre-gibraltar-HF27112225), después de que se aplazara la votación prevista para el pleno del 14 al 17 de diciembre.\n\nEl aplazamiento lo lograron los populares europeos, los conservadores de ECR y Patriotas por Europa, [según Euronews](https://es.euronews.com/2026/12/10/pp-y-vox-se-alian-en-bruselas-para-aplazar-el-acuerdo-de-gibraltar) y [Demócrata](https://www.democrata.es/en/politics/the-ppe-and-the-far-right-force-in-the-european-parliament-an-indefinite-postponement-of-the-agreement-on-gibraltar/). El texto había superado el 1 de diciembre la votación en comisión, con 59 votos a favor, 16 en contra y seis abstenciones. No hay nueva fecha, y ninguno de los dos medios la espera antes de febrero.\n\n## Qué se aplica hoy\n\nEl acuerdo funciona de forma provisional [desde el 15 de julio de 2026](https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81120) y hasta que entre en vigor. El aplazamiento no cambia eso. Pero el Consejo solo puede concluirlo [si el Parlamento da su consentimiento](https://oeil.europarl.europa.eu/oeil/en/procedure-document-summary/pdf?id=1909873).\n\nPara las mercancías, [el texto](https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81104) crea una unión aduanera entre la UE y Gibraltar. Los puestos aduaneros designados son tres, todos en España:\n\n- La Línea de la Concepción.\n- Algeciras.\n- Sagunto.\n\nPor ahora, la regla general es que la mercancía entre y salga de Gibraltar por tierra. Los productos de la Unión despachados en Algeciras son una excepción: pueden ir por mar, en ruta directa y con llegada en un máximo de dos horas.\n\n## Qué reclaman\n\nEl colegio sostiene que la ratificación debió llegar antes de la aplicación provisional. Recuerda que los profesionales de los dos lados de la frontera han tenido que adaptarse a los nuevos procedimientos, y pide estabilidad. No da cifras de tráfico ni de coste.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 56,
+ "event_date": "2026-12-15",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 36.1408,
+  "lon": -5.4562,
+  "place": "Algeciras"
+ },
+ "id": "el-parlamento-europeo-aplaza-gibraltar-y-aduanas-pide-votar-r8mt",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Votación en comisión",
+   "source": "Euronews y Demócrata, 9 y 10-12-2026",
+   "value": "59 a favor, 16 en contra, 6 abstenciones"
+  },
+  {
+   "label": "Puestos aduaneros designados en España",
+   "source": "Acuerdo UE-Reino Unido, anexo 21, DOUE de 14-7-2026",
+   "value": "La Línea, Algeciras y Sagunto"
+  },
+  {
+   "label": "Aplicación provisional",
+   "source": "Decisión (UE) 2026/1732 del Consejo",
+   "value": "desde el 15 de julio de 2026"
+  }
+ ],
+ "key_fact": "Votación aplazada, sin nueva fecha; el régimen aduanero sigue en aplicación provisional",
+ "kicker": "Aduanas · Gibraltar",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "No hay fecha para la votación. Las informaciones publicadas la sitúan, como pronto, en febrero de 2027.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Agentes de aduanas, transitarios, transportistas de mercancías con destino a Gibraltar, navieras y empresas del Campo de Gibraltar.",
+ "review_note": "El contenido del acuerdo, la aplicación provisional y la necesidad del consentimiento del Parlamento se han leído en el diario oficial de la UE y en el Observatorio Legislativo. El aplazamiento y la votación en comisión proceden de dos medios que coinciden. La petición de los agentes de aduanas procede de un solo medio; no se ha localizado el comunicado original.",
+ "risk": "rutinaria",
+ "section": "regulacion",
+ "seo_description": "Los agentes de aduanas de Algeciras piden votar ya el acuerdo sobre Gibraltar, en aplicación provisional desde julio. Qué cambia para las mercancías.",
+ "seo_title": "Gibraltar: el Parlamento Europeo aplaza el voto del acuerdo",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Diario Oficial de la Unión Europea (BOE)",
+   "published": "2026-07-14",
+   "title": "Acuerdo respecto a Gibraltar entre la Unión Europea y Euratom y el Reino Unido",
+   "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81104"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Diario Oficial de la Unión Europea (BOE)",
+   "published": "2026-07-14",
+   "title": "Decisión (UE) 2026/1732 del Consejo, sobre la firma y la aplicación provisional del acuerdo",
+   "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81120"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Parlamento Europeo",
+   "published": "2026-07-15",
+   "title": "Observatorio Legislativo: resumen del procedimiento 2026/0058(NLE) (en inglés)",
+   "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-document-summary/pdf?id=1909873"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Diario del Puerto",
+   "published": "2026-12-15",
+   "title": "Los agentes de aduanas de Algeciras reclaman al Parlamento Europeo una pronta ratificación del Acuerdo sobre Gibraltar",
+   "url": "https://www.diariodelpuerto.com/maritimo/los-agentes-de-aduanas-de-algeciras-reclaman-al-parlamento-europeo-una-pronta-ratificacion-del-acuerdo-sobre-gibraltar-HF27112225"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Euronews",
+   "published": "2026-12-10",
+   "title": "PP y Vox se alían en Bruselas para aplazar el acuerdo de Gibraltar",
+   "url": "https://es.euronews.com/2026/12/10/pp-y-vox-se-alian-en-bruselas-para-aplazar-el-acuerdo-de-gibraltar"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Demócrata",
+   "published": "2026-12-09",
+   "title": "The PPE and the far right force in the European Parliament an indefinite postponement of the agreement on Gibraltar (en inglés)",
+   "url": "https://www.democrata.es/en/politics/the-ppe-and-the-far-right-force-in-the-european-parliament-an-indefinite-postponement-of-the-agreement-on-gibraltar/"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "El acuerdo se aplica de forma provisional desde el 15 de julio. La votación de diciembre no se celebró y no se espera antes de febrero",
+ "summary": "El Colegio de Agentes de Aduanas de Algeciras y La Línea pidió el 15 de diciembre al Parlamento Europeo que vote cuanto antes el acuerdo entre la Unión y el Reino Unido sobre Gibraltar. La votación, prevista para el pleno del 14 al 17 de diciembre, se aplazó a petición de los populares, los conservadores y los Patriotas. No se espera antes de febrero. El acuerdo crea una unión aduanera y se aplica de forma provisional desde el 15 de julio, con Algeciras, La Línea y Sagunto como puestos aduaneros designados. El aplazamiento no suspende esa aplicación.",
+ "tags": [
+  "Gibraltar",
+  "agentes de aduanas",
+  "puerto de Algeciras",
+  "Parlamento Europeo",
+  "unión aduanera",
+  "La Línea de la Concepción"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion"
+ ],
+ "territorios": [
+  "andalucia",
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2026-07-14",
+   "text": "El diario oficial de la UE publica el acuerdo"
+  },
+  {
+   "date": "2026-07-15",
+   "text": "Empieza la aplicación provisional"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "El acuerdo supera la votación en comisión del Parlamento Europeo"
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Se conoce que la votación del pleno se aplaza"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Los agentes de aduanas piden una votación rápida"
+  },
+  {
+   "date": "2027-02",
+   "text": "Mes más temprano en que se espera la votación, según la prensa"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El Parlamento Europeo aplaza el voto sobre Gibraltar y los agentes de aduanas de Algeciras piden que decida ya",
+ "why": "Las empresas ya han cambiado sus trámites para un régimen que sigue siendo provisional. Sin el voto del Parlamento, el acuerdo no puede entrar en vigor."
+}

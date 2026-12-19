@@ -1,0 +1,123 @@
+{
+ "actors": "La Comunidad de Madrid, que encarga el proyecto; Metro de Madrid; el Ayuntamiento y los vecinos de Leganés, que podrán alegar al trazado.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "La Comunidad de Madrid ha empezado a redactar el proyecto constructivo que llevará la línea 11 de Metro [desde La Fortuna hasta el casco urbano de Leganés](https://www.comunidad.madrid/noticias/2026/12/17/comunidad-madrid-continua-ampliacion-linea-11-metro-tramo-une-barrio-fortuna-leganes), en el entorno de Poza del Agua. El encargo cuesta 2,1 millones de euros. Lo anunció el 17 de diciembre.\n\nLa prolongación mide algo más de tres kilómetros y conectará la línea 11 con la 12, MetroSur. La primera mueve más de 6,5 millones de viajeros al año; la segunda, más de 54 millones.\n\n## El calendario\n\n- **Primer semestre de 2027**: información pública de la propuesta de trazado.\n- **Comienzos de 2028**: proyecto terminado. Después se licitará la obra.\n\nLa nota no da el coste de la construcción, el número de estaciones ni una fecha de apertura. En septiembre, cuando se presentó la prolongación, la Comunidad solo hablaba de [estudiarla](https://www.crtm.es/comunicacion/sala-de-prensa/noticias/noticias/10092026-diaz-ayuso-anuncia-la-mayor-expansion-de-metro-de-los-proximos-anos-con-32-nuevos-kilometros-hacia-las-tablas-mostoles-y-leganes/?lang=es).\n\n## El resto de la línea 11\n\nPor el otro extremo siguen las obras entre Plaza Elíptica y Conde de Casal, cuyo túnel debe acabar en 2027. Las estaciones de Madrid Río, Comillas y Palos de la Frontera superan el 65 % de ejecución.\n\nLa Comunidad licitará también en 2027 el proyecto de ampliación de la línea 10, de Puerta del Sur, en Alcorcón, a Manuela Malasaña, en Móstoles.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 87,
+ "event_date": "2026-12-17",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 40.343,
+  "lon": -3.775,
+  "place": "Leganés"
+ },
+ "id": "madrid-redacta-el-proyecto-de-la-linea-11-hasta-leganes-33fv",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Redacción del proyecto",
+   "source": "Comunidad de Madrid, 17-12-2026",
+   "value": "2,1 M€"
+  },
+  {
+   "label": "Longitud de la prolongación",
+   "source": "Comunidad de Madrid, 17-12-2026",
+   "value": "algo más de 3 km"
+  },
+  {
+   "label": "Viajeros de la línea 11",
+   "source": "Comunidad de Madrid, 17-12-2026",
+   "value": "más de 6,5 millones al año"
+  },
+  {
+   "label": "Viajeros de MetroSur",
+   "source": "Comunidad de Madrid, 17-12-2026",
+   "value": "más de 54 millones al año"
+  }
+ ],
+ "key_fact": "2,1 millones de euros para el proyecto; la nota no da el coste de la obra",
+ "kicker": "Infraestructuras · Metro",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "metro-tranvia"
+ ],
+ "next": "Información pública del trazado en el primer semestre de 2027, plazo para presentar alegaciones. Proyecto terminado a comienzos de 2028 y, después, licitación.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Ingenierías y constructoras, Ayuntamiento de Leganés, propietarios de suelo en el trazado y operadores de autobús del sur de Madrid.",
+ "review_note": "Importe, longitud, viajeros y calendario: nota de la Comunidad de Madrid de 17-12-2026. El anuncio previo: Consorcio Regional de Transportes, 10-9-2026. No constan el coste de la obra, el número de estaciones, el punto de enlace con MetroSur ni la fecha de apertura.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Madrid redacta por 2,1 millones el proyecto de la línea 11 entre La Fortuna y Leganés. Trazado a información pública en 2027 y licitación desde 2028.",
+ "seo_title": "Línea 11 de Metro a Leganés: plazos del proyecto",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Comunidad de Madrid",
+   "published": "2026-12-17",
+   "title": "La Comunidad de Madrid continúa la ampliación de la Línea 11 de Metro en el tramo que une el barrio de La Fortuna con Leganés",
+   "url": "https://www.comunidad.madrid/noticias/2026/12/17/comunidad-madrid-continua-ampliacion-linea-11-metro-tramo-une-barrio-fortuna-leganes"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Consorcio Regional de Transportes de Madrid",
+   "published": "2026-09-10",
+   "title": "Díaz Ayuso anuncia la mayor expansión de Metro de los próximos años, con 32 nuevos kilómetros hacia Las Tablas, Móstoles y Leganés",
+   "url": "https://www.crtm.es/comunicacion/sala-de-prensa/noticias/noticias/10092026-diaz-ayuso-anuncia-la-mayor-expansion-de-metro-de-los-proximos-anos-con-32-nuevos-kilometros-hacia-las-tablas-mostoles-y-leganes/?lang=es"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "urbano",
+ "subsector": "urbano",
+ "subtitle": "Son algo más de tres kilómetros. El trazado saldrá a información pública en el primer semestre de 2027 y la obra no se licitará antes de 2028",
+ "summary": "La Comunidad de Madrid ha empezado a redactar, por 2,1 millones de euros, el proyecto para prolongar la línea 11 de Metro desde La Fortuna hasta el casco urbano de Leganés. Son algo más de tres kilómetros y enlazará con MetroSur. El trazado irá a información pública en el primer semestre de 2027 y el proyecto debe estar listo a comienzos de 2028. La nota no da el coste de la obra ni fecha de apertura.",
+ "tags": [
+  "Metro de Madrid",
+  "línea 11 del metro de Madrid",
+  "Comunidad de Madrid",
+  "Leganés",
+  "MetroSur",
+  "La Fortuna"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras"
+ ],
+ "territorios": [
+  "madrid"
+ ],
+ "timeline": [
+  {
+   "date": "2026-09-10",
+   "text": "La Comunidad anuncia que estudiará la prolongación a Leganés"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "Anuncia el inicio del proyecto constructivo"
+  },
+  {
+   "date": "2027",
+   "text": "Información pública del trazado, en el primer semestre"
+  },
+  {
+   "date": "2028",
+   "text": "Proyecto terminado, a comienzos de año; después, licitación de la obra"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Madrid empieza el proyecto para llevar la línea 11 de Metro de La Fortuna al casco urbano de Leganés",
+ "why": "La línea 11 llega hoy a La Fortuna, un barrio de Leganés, sin alcanzar el casco urbano ni MetroSur. La prolongación cerraría ese hueco."
+}

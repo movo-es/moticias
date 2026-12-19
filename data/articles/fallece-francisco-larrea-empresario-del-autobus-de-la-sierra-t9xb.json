@@ -1,0 +1,137 @@
+{
+ "actors": "Francisco Larrea Segovia; la empresa Francisco Larrea, S.A., con sede en Moralzarzal; el Ayuntamiento de Moralzarzal; la Comunidad de Madrid.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Francisco Larrea Segovia, empresario del transporte de viajeros por carretera en la Sierra de Madrid, [falleció el martes 15 de diciembre](https://www.madridiario.es/fallece-francisco-larrea-responsable-empresa-buses-sierra). Estaba al frente de la compañía Francisco Larrea, con sede en Moralzarzal.\n\nEntró en el negocio a principios de los años sesenta, con la línea Moralzarzal–Madrid. Había entonces [un solo viaje al día](https://lavozdelasierra.es/2026/12/16/moralzarzal-propondra-dar-el-nombre-de-francisco-larrea-a-su-estacion-de-autobuses/): salida a las siete de la mañana y regreso a las siete de la tarde. Con los años pasó a cuatro.\n\nLa empresa, que sitúa su origen en 1929, adoptó el nombre de Francisco Larrea en 1982. Creció con conexiones entre Madrid, Collado Villalba, Cerceda, Mataelpino y El Boalo, y con servicios urbanos, escolares y turísticos. En 2017 tenía [70 vehículos, 140 empleados y 170 servicios diarios](https://carrilbus.com/fallece-francisco-larrea-un-empresario-emblematico-y-muy-querido-en-el-sector-del-autobus) a Madrid, según una entrevista de aquel año.\n\nLarrea era administrador único de la sociedad desde 2013. En abril de 2026 la compañía acordó con el grupo Avanza concurrir juntos al concurso del corredor de la A-6 y la Sierra, [sin cambios en la propiedad](https://aquienlasierra.es/moralzarzal/fallece-francisco-larrea-referente-historico-del-transporte-de-viajeros-en-la-sierra-de-madrid).\n\nEl consejero de Transportes de la Comunidad de Madrid trasladó sus condolencias. El Ayuntamiento de Moralzarzal propondrá al pleno que la estación de autobuses lleve su nombre.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 41,
+ "event_date": "2026-12-15",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 40.6787,
+  "lon": -3.9697,
+  "place": "Moralzarzal"
+ },
+ "id": "fallece-francisco-larrea-empresario-del-autobus-de-la-sierra-t9xb",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Origen de la empresa",
+   "source": "Madridiario, 16-12-2026",
+   "value": "1929"
+  },
+  {
+   "label": "Nombre actual desde",
+   "source": "Madridiario, 16-12-2026",
+   "value": "1982"
+  },
+  {
+   "label": "Flota en 2017",
+   "source": "Carril Bus, 16-12-2026, con datos de una entrevista de 2017",
+   "value": "70 vehículos"
+  }
+ ],
+ "key_fact": "La empresa, con origen en 1929, lleva su nombre desde 1982",
+ "kicker": "Necrológica · Autobús",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "El equipo de gobierno de Moralzarzal llevará al próximo pleno ordinario la propuesta de llamar a la terminal Estación de Autobuses Francisco Larrea.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Empresas de autobús, administraciones y profesionales del transporte interurbano de la Comunidad de Madrid.",
+ "review_note": "La fecha del fallecimiento y la trayectoria coinciden en la prensa local y sectorial consultada. Los datos de flota y plantilla son de 2017. La denominación de la estación es una propuesta pendiente del pleno municipal.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Francisco Larrea Segovia dirigió la empresa de autobuses de Moralzarzal que une la Sierra de Madrid con la capital. Falleció el 15 de diciembre de 2026.",
+ "seo_title": "Fallece Francisco Larrea, empresario del autobús",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Madridiario",
+   "published": "2026-12-16",
+   "title": "Fallece Francisco Larrea, creador de la histórica empresa de autobuses de la Sierra",
+   "url": "https://www.madridiario.es/fallece-francisco-larrea-responsable-empresa-buses-sierra"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "La Voz de la Sierra",
+   "published": "2026-12-16",
+   "title": "Moralzarzal propondrá dar el nombre de Francisco Larrea a su estación de autobuses",
+   "url": "https://lavozdelasierra.es/2026/12/16/moralzarzal-propondra-dar-el-nombre-de-francisco-larrea-a-su-estacion-de-autobuses/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Aquí en la Sierra",
+   "published": "2026-12-15",
+   "title": "Fallece Francisco Larrea, referente histórico del transporte de viajeros en la Sierra de Madrid",
+   "url": "https://aquienlasierra.es/moralzarzal/fallece-francisco-larrea-referente-historico-del-transporte-de-viajeros-en-la-sierra-de-madrid"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Carril Bus",
+   "published": "2026-12-16",
+   "title": "Fallece Francisco Larrea, un empresario emblemático y muy querido en el sector del autobús",
+   "url": "https://carrilbus.com/fallece-francisco-larrea-un-empresario-emblematico-y-muy-querido-en-el-sector-del-autobus"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "autobus",
+ "subsector": "autobus",
+ "subtitle": "Dirigió la compañía de Moralzarzal que lleva su nombre desde 1982 y que une la Sierra con la capital",
+ "summary": "Francisco Larrea Segovia, al frente de la empresa de autobuses Francisco Larrea, falleció el martes 15 de diciembre de 2026. Se incorporó al negocio a principios de los años sesenta, con la línea Moralzarzal–Madrid, que entonces hacía un viaje de ida y vuelta al día. La compañía, cuyo origen se remonta a 1929, presta hoy servicios interurbanos, urbanos, escolares y turísticos. El Ayuntamiento de Moralzarzal propondrá que la estación de autobuses lleve su nombre.",
+ "tags": [
+  "Francisco Larrea",
+  "Moralzarzal",
+  "Sierra de Madrid",
+  "autobús interurbano",
+  "Avanza"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "madrid"
+ ],
+ "timeline": [
+  {
+   "date": "1929",
+   "text": "Origen de la empresa"
+  },
+  {
+   "date": "1982",
+   "text": "La compañía adopta el nombre de Francisco Larrea"
+  },
+  {
+   "date": "2013",
+   "text": "Larrea, administrador único"
+  },
+  {
+   "date": "2026-04",
+   "text": "Acuerdo con Avanza para el concurso de la A-6"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Fallece Francisco Larrea Segovia"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Fallece Francisco Larrea, empresario del autobús de la Sierra de Madrid",
+ "why": "Su empresa es uno de los operadores históricos de los corredores de la Sierra de Madrid."
+}

@@ -1,0 +1,151 @@
+{
+ "actors": "La Subdirección General de Inspección del Ministerio de Transportes; la Guardia Civil y las comunidades autónomas, que controlan en carretera; el Comité Nacional del Transporte por Carretera, al que se presentó el plan.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "El Ministerio de Transportes prevé controlar en 2027 al menos 3.457.586 jornadas de trabajo de conductores, sobre un parque de 512.235 vehículos obligados a llevar tacógrafo. Las cifras del plan de inspección las han adelantado [Transporte Profesional](https://transporteprofesional.es/ultimas-noticias/asi-seran-las-inspecciones-al-transporte-de-mercancias-por-carretera-en-2027) y [Transporte al Día](https://www.transportealdia.es/el-plan-de-inspeccion-de-transportes-2027-reforzara-el-control-del-deca-y-la-revision-de-precios-del-transporte/). Según este último, la Subdirección General de Inspección [lo presentó el 2 de diciembre](https://www.transportealdia.es/transportes-inspecciona-las-facturas-para-comprobar-si-se-aplica-la-clausula-de-revision-por-combustible/) al Comité Nacional del Transporte por Carretera.\n\nDe esas jornadas, 1.037.276 se revisarán en la carretera y 1.728.793 mediante requerimientos a las empresas. Cómo se controlará el resto no se detalla.\n\n## De dónde sale la cifra\n\nEl volumen es el mínimo legal. La [resolución de 2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-4517) que aplica la directiva europea obliga a controlar el 3 % de las jornadas: al menos el 30 % en carretera y el 50 % en los locales de las empresas. Con las 225 jornadas por vehículo que usaba el [plan de 2025](https://asgtrans.com/data/eshop/asgtrans/uploads/docs/noticias/espa%C3%B1a/250130_sgitcyf_planinspeccioncarretera2025.pdf), el cálculo de MOTICIAS da exactamente esos números.\n\nEn 2025 el parque era de 490.481 vehículos y el mínimo, de 3.310.747 jornadas. El aumento, un 4,4 %, viene de que hay más vehículos con tacógrafo.\n\n## Qué se mirará\n\n- **Documento de control electrónico (DeCA)**: que esté bien cumplimentado y disponible. Ministerio, Guardia Civil y comunidades coordinarán criterios.\n- **Viajeros**: la hoja de ruta electrónica, que los agentes podrán comprobar en carretera.\n- **Combustible**: que la factura recoja la revisión del precio. No aplicarla es infracción.\n- **Pagos**: el plazo máximo de 60 días.\n- **Tacógrafo**: manipulaciones y uso indebido del modo «fuera de ámbito».\n- **Transporte encubierto**: servicios públicos hechos con autorización postal o como transporte privado complementario.\n- **Cooperativas de trabajo asociado**: falsos autónomos y facturación irregular.\n\nDesde julio de 2027, las administraciones tendrán además que poder recibir los datos del transporte de mercancías por el sistema europeo eFTI. Para las empresas será voluntario.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 29,
+ "event_date": "2026-12-02",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": null,
+ "id": "transportes-controlara-3-46-millones-de-jornadas-de-conducto-h3vq",
+ "image": {
+  "alt": "Autovía de dos calzadas sin tráfico (imagen de archivo)",
+  "credit": "MAMM Miguel Angel",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/160707757@N08/48717955963",
+  "src": "img/peaje-autopista.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Jornadas a controlar en 2027",
+   "source": "Transporte Profesional, 17-12-2026, y Transporte al Día, 18-12-2026",
+   "value": "al menos 3.457.586"
+  },
+  {
+   "label": "Vehículos con tacógrafo",
+   "source": "Transporte Profesional, 17-12-2026, y plan de 2025",
+   "value": "512.235 (490.481 en el plan de 2025)"
+  },
+  {
+   "label": "En carretera",
+   "source": "Transporte Profesional, 17-12-2026",
+   "value": "1.037.276 jornadas"
+  },
+  {
+   "label": "Con requerimientos a empresas",
+   "source": "Transporte Profesional, 17-12-2026",
+   "value": "1.728.793 jornadas"
+  },
+  {
+   "label": "Mínimo legal",
+   "source": "Resolución de 18 de marzo de 2022, BOE-A-2022-4517",
+   "value": "3 % de las jornadas"
+  }
+ ],
+ "key_fact": "3.457.586 jornadas de conducción, sobre 512.235 vehículos con tacógrafo",
+ "kicker": "Inspección · Transporte por carretera",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "mercancias-carretera"
+ ],
+ "next": "Falta que se publique el documento. El plan de 2025 lo aprobó la Comisión de Directores Generales de Transporte el 28 de enero de ese año; del de 2027 no consta la aprobación.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Empresas de transporte de mercancías y de viajeros, cargadores, operadores logísticos, cooperativas de transportistas y gestores de flota.",
+ "review_note": "Cifras y prioridades del plan de 2027: dos medios del sector que coinciden. No se ha localizado el documento en una publicación oficial. El mínimo legal, del BOE; los datos de 2025, de la copia del plan oficial que difunde una asociación de transportistas. La equivalencia con el mínimo y el 4,4 % son cálculos de MOTICIAS. El editor jefe de MOTICIAS es cofundador de Movenbus, que opera en el mercado del autobús discrecional.",
+ "risk": "rutinaria",
+ "section": "regulacion",
+ "seo_description": "Transportes prevé revisar al menos 3.457.586 jornadas de conductores en 2027. Documento electrónico, combustible, pagos y tacógrafo, entre las prioridades.",
+ "seo_title": "Plan de inspección del transporte 2027: qué se controlará",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Transporte Profesional",
+   "published": "2026-12-17",
+   "title": "Así serán las inspecciones al transporte de mercancías por carretera en 2027",
+   "url": "https://transporteprofesional.es/ultimas-noticias/asi-seran-las-inspecciones-al-transporte-de-mercancias-por-carretera-en-2027"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Transporte al Día",
+   "published": "2026-12-18",
+   "title": "El Plan de Inspección de Transportes 2027 reforzará el control del DeCA y la revisión de precios del transporte",
+   "url": "https://www.transportealdia.es/el-plan-de-inspeccion-de-transportes-2027-reforzara-el-control-del-deca-y-la-revision-de-precios-del-transporte/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Transporte al Día",
+   "published": "2026-12-07",
+   "title": "Transportes inspecciona las facturas para comprobar si se aplica la cláusula de revisión por combustible",
+   "url": "https://www.transportealdia.es/transportes-inspecciona-las-facturas-para-comprobar-si-se-aplica-la-clausula-de-revision-por-combustible/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2022-03-22",
+   "title": "Resolución de 18 de marzo de 2022, sobre controles mínimos de las jornadas de trabajo de los conductores (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-4517"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Ministerio de Transportes (copia difundida por Asgtrans)",
+   "published": "2025-01-30",
+   "title": "Plan de inspección del transporte por carretera 2025",
+   "url": "https://asgtrans.com/data/eshop/asgtrans/uploads/docs/noticias/espa%C3%B1a/250130_sgitcyf_planinspeccioncarretera2025.pdf"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "carretera",
+ "subsector": "carretera",
+ "subtitle": "El plan de inspección refuerza la vigilancia del documento de control electrónico y de la revisión del precio por el combustible. El volumen coincide con el mínimo legal",
+ "summary": "El Ministerio de Transportes prevé controlar en 2027 al menos 3.457.586 jornadas de trabajo de conductores profesionales, según dos medios del sector. La Inspección mirará si el documento de control electrónico está bien hecho, si la factura recoge la variación del combustible, los plazos de pago, los tacógrafos y el uso indebido del transporte privado. La cifra equivale al mínimo que exige la norma: el 3 % de las jornadas. MOTICIAS no ha localizado el plan en una publicación oficial.",
+ "tags": [
+  "Ministerio de Transportes",
+  "inspección del transporte",
+  "tacógrafo",
+  "DeCA",
+  "revisión del precio por combustible",
+  "tiempos de conducción",
+  "Comité Nacional del Transporte por Carretera"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2025-01-28",
+   "text": "Se aprueba el plan de inspección de 2025, con 3.310.747 jornadas como mínimo"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "La Inspección presenta el plan de 2027 al Comité Nacional del Transporte por Carretera"
+  },
+  {
+   "date": "2027-07",
+   "text": "Las administraciones deben poder recibir datos por el sistema europeo eFTI"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Transportes controlará al menos 3,46 millones de jornadas de conductores en 2027",
+ "why": "Indica qué papeles pedirá la Inspección. La mitad de las jornadas se revisará con requerimientos a las empresas, sin parar ningún camión."
+}

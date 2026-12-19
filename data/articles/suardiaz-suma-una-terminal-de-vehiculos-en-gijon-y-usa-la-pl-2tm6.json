@@ -1,0 +1,141 @@
+{
+ "actors": "Grupo Suardiaz; autoridades portuarias de Gijón y de Vigo; Ford, fabricante de los vehículos que se guardan en la PLISAN.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Suardiaz ha ampliado su capacidad para mover coches en el norte con dos espacios anunciados el 27 de noviembre. El mayor es una [terminal de carga rodada](https://suardiaz.com/en/blog/suardiaz-expands-automotive-logistics-in-gijon/) de 100.000 metros cuadrados en los muelles de La Osa, en el puerto de Gijón. El otro es una campa provisional en la plataforma logística de Salvaterra-As Neves (PLISAN), que da espacio al puerto de Vigo.\n\n## Gijón\n\nLa terminal de El Musel tiene además un almacén de 1.000 metros cuadrados y usa las dos rampas de carga rodada de la Autoridad Portuaria. Suardiaz situaba la primera operación a finales de noviembre, con la descarga de un buque de vehículos. La empresa no da la capacidad en número de coches ni indica con qué título y plazo ocupa el espacio.\n\n## Vigo\n\nLa Autoridad Portuaria de Vigo [autorizó](https://www.diarioelcanal.com/el-puerto-de-vigo-estrena-la-plisan-como-plataforma-logistica-de-automocion/) a Suardiaz a usar 10.000 metros cuadrados de la PLISAN. Allí lleva camionetas Ford Ranger fabricadas en Durban (Sudáfrica), que llegan por barco a la terminal de Bouzas. El permiso vence el [23 de enero de 2027](https://www.elespanol.com/treintayseis/economia/20261127/plisan-estrena-gran-apoyo-logistico-sector-automovilistico-vigo/1003744475577_0.html).\n\nEl motivo es [la falta de sitio](https://www.vigoe.es/vigo/local/de-sudafrica-a-salvaterra-con-parada-en-vigo-los-primeros-coches-ya-llegan-a-la-plisan/) en el puerto. Bouzas movió [538.050 vehículos](https://elmercantil.com/2026/11/27/suardiaz-puertos-de-vigo-y-gijon/) entre enero y octubre, después de cerrar 2025 con 671.665. El puerto proyecta un segundo silo para unos 4.000 coches.\n\nLa campa ocupa parte de los 60.000 metros cuadrados de explanada del apartadero ferroviario de la PLISAN. Su puesta en servicio está prevista a lo largo de 2027, sin fecha concreta.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 79,
+ "event_date": "2026-11-27",
+ "featured": 0,
+ "fecha_limite": "2027-01-23",
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 43.561,
+  "lon": -5.695,
+  "place": "El Musel, puerto de Gijón"
+ },
+ "id": "suardiaz-suma-una-terminal-de-vehiculos-en-gijon-y-usa-la-pl-2tm6",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Terminal de Gijón",
+   "source": "Suardiaz, 27-11-2026",
+   "value": "100.000 m² y almacén de 1.000 m²"
+  },
+  {
+   "label": "Campa provisional en la PLISAN",
+   "source": "El Español, 27-11-2026",
+   "value": "10.000 m², hasta el 23-1-2027"
+  },
+  {
+   "label": "Vehículos en Bouzas, enero-octubre de 2026",
+   "source": "El Mercantil, 27-11-2026",
+   "value": "538.050"
+  },
+  {
+   "label": "Vehículos en Bouzas en 2025",
+   "source": "El Mercantil, 27-11-2026",
+   "value": "671.665"
+  }
+ ],
+ "key_fact": "100.000 m² para vehículos en los muelles de La Osa, en El Musel",
+ "kicker": "Puertos · Logística de vehículos",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "El 23 de enero vence el permiso en la PLISAN. No consta si se prorrogará.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Fabricantes y distribuidores de automóviles, operadores de carga rodada, transportistas portavehículos y autoridades portuarias del noroeste.",
+ "review_note": "Los datos de Gijón son de la información corporativa de Suardiaz, recogida también por la prensa del sector. Los de la PLISAN y Bouzas proceden de medios que citan a la Autoridad Portuaria de Vigo. No constan el título de ocupación de la terminal de Gijón ni el número de vehículos almacenados en la PLISAN.",
+ "risk": "rutinaria",
+ "section": "logistica",
+ "seo_description": "Suardiaz anuncia 100.000 m² para vehículos en El Musel y usa 10.000 m² de la PLISAN hasta el 23 de enero para aliviar el puerto de Vigo.",
+ "seo_title": "Suardiaz: terminal de coches en Gijón y campa en la PLISAN",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Suardiaz",
+   "published": "2026-11-27",
+   "title": "SUARDIAZ Group expands automotive logistics operations with new RoRo terminal in Gijón",
+   "url": "https://suardiaz.com/en/blog/suardiaz-expands-automotive-logistics-in-gijon/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "El Mercantil",
+   "published": "2026-11-27",
+   "title": "Suardiaz refuerza su gestión logística de vehículos en los puertos de Vigo y Gijón",
+   "url": "https://elmercantil.com/2026/11/27/suardiaz-puertos-de-vigo-y-gijon/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "El Canal",
+   "published": "2026-11-30",
+   "title": "El puerto de Vigo estrena la PLISAN como plataforma logística de automoción",
+   "url": "https://www.diarioelcanal.com/el-puerto-de-vigo-estrena-la-plisan-como-plataforma-logistica-de-automocion/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "El Español",
+   "published": "2026-11-27",
+   "title": "La PLISAN se estrena como el «gran» apoyo logístico del sector automovilístico de Vigo",
+   "url": "https://www.elespanol.com/treintayseis/economia/20261127/plisan-estrena-gran-apoyo-logistico-sector-automovilistico-vigo/1003744475577_0.html"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "VigoÉ",
+   "published": "2026-11-27",
+   "title": "De Sudáfrica a Salvaterra con parada en Vigo: los primeros coches ya llegan a la Plisan",
+   "url": "https://www.vigoe.es/vigo/local/de-sudafrica-a-salvaterra-con-parada-en-vigo-los-primeros-coches-ya-llegan-a-la-plisan/"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "100.000 metros cuadrados en El Musel y 10.000 en Salvaterra-As Neves, estos con permiso hasta el 23 de enero",
+ "summary": "Suardiaz anunció el 27 de noviembre una terminal de carga rodada de 100.000 metros cuadrados en El Musel, en Gijón, y empezó a usar 10.000 en la PLISAN de Salvaterra-As Neves para guardar vehículos que llegan al puerto de Vigo. El permiso en la PLISAN vence el 23 de enero de 2027. Bouzas, la terminal de coches de Vigo, movió 538.050 vehículos hasta octubre.",
+ "tags": [
+  "Suardiaz",
+  "puerto de Gijón",
+  "El Musel",
+  "PLISAN",
+  "puerto de Vigo",
+  "carga rodada",
+  "logística del automóvil"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras"
+ ],
+ "territorios": [
+  "asturias",
+  "galicia"
+ ],
+ "timeline": [
+  {
+   "date": "2026-11-27",
+   "text": "Suardiaz anuncia la terminal de Gijón y empieza a operar en la PLISAN"
+  },
+  {
+   "date": "2027-01-23",
+   "text": "Vence la autorización temporal en la PLISAN"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Suardiaz suma una terminal de vehículos en Gijón y usa la PLISAN para aliviar el puerto de Vigo",
+ "why": "Vigo saca coches fuera del puerto porque le falta suelo, y Gijón ofrece una superficie grande para ese mismo tráfico."
+}

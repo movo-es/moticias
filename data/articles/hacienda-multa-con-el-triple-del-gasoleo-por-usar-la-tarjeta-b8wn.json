@@ -1,0 +1,133 @@
+{
+ "actors": "La Agencia Tributaria, que tramita los expedientes; la Federación Nacional de Asociaciones de Transporte de España (Fenadismer), que los denuncia; el Ministerio de Hacienda, al que pide que revise el criterio.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "La Agencia Tributaria está abriendo expedientes sancionadores a transportistas que repostaron con la tarjeta de gasóleo profesional de un camión ya dado de baja, [según denunció Fenadismer el 15 de diciembre](https://www.fenadismer.es/graves-sanciones-de-hacienda-a-transportistas-por-el-uso-indebido-de-las-tarjetas-de-gasoleo-profesional/). La federación habla de multitud de afectados en las últimas semanas, pero no da una cifra.\n\nEl caso que describe es este: la empresa da de baja un camión en Tráfico, no lo comunica al censo del gasóleo profesional ni anula la tarjeta, y después la usa por descuido en otro vehículo de su flota. Siempre según la federación, Hacienda reclama la devolución de lo cobrado, con intereses, y añade una multa del triple del combustible repostado.\n\n## Lo que dice la ley\n\nLa cuantía no es una interpretación de la Inspección. El [artículo 52 bis de la Ley de Impuestos Especiales](https://www.boe.es/buscar/act.php?id=BOE-A-1992-28741) castiga con el triple del importe de la compra, y un mínimo de 3.000 euros, a quien use la tarjeta «con objeto de simular una adquisición de gasóleo» que genere una devolución indebida.\n\nEl desacuerdo está en si un descuido encaja en esa frase. Fenadismer sostiene que no hay fraude y ve desproporcionado calcular la multa sobre todo el combustible, cuando la devolución es de 4,9 céntimos por litro. Con esa cifra, 1.000 litros dan derecho a 49 euros, según el cálculo de MOTICIAS. Y esa devolución está [a cero hasta el 31 de diciembre](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20265).\n\nLa [orden que regula el procedimiento](https://www.boe.es/buscar/act.php?id=BOE-A-2022-16192) limita cada tarjeta al vehículo que figura en ella y da diez días para comunicar cualquier cambio en los datos del censo.\n\n## Lo que pide el sector\n\nLa federación reclama al Ministerio de Hacienda que revise cómo aplica las sanciones y que habilite un mecanismo para regularizar los errores formales.\n\nLa queja llega tras la de la ayuda al gasóleo, que [se quedó en 5 céntimos por litro en diciembre](https://www.moticias.com/la-ayuda-al-gasoleo-profesional-se-queda-en-5-centimos-en-di-pnyk/), como contó MOTICIAS.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 51,
+ "event_date": "2026-12-15",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": null,
+ "id": "hacienda-multa-con-el-triple-del-gasoleo-por-usar-la-tarjeta-b8wn",
+ "image": {
+  "alt": "Estación de servicio en una ciudad (imagen de archivo)",
+  "credit": "Jordiferrer",
+  "license": "CC BY-SA 4.0",
+  "orig_src": "img/repsol-sarria-totem-precios.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Gasolinera_REPSOL_Av_de_Sarri%C3%A1,_126.jpg",
+  "src": "img/repsol-sarria-totem-precios.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Multa",
+   "source": "Ley 38/1992, art. 52 bis.8",
+   "value": "triple del importe de la compra, mínimo 3.000 euros"
+  },
+  {
+   "label": "Devolución ordinaria",
+   "source": "Fenadismer, 15-12-2026",
+   "value": "4,9 céntimos por litro"
+  },
+  {
+   "label": "Plazo para comunicar cambios al censo",
+   "source": "Orden HFP/941/2022, art. 2",
+   "value": "10 días"
+  }
+ ],
+ "key_fact": "Multa del triple del importe repostado, con un mínimo de 3.000 euros",
+ "kicker": "Fiscalidad · Gasóleo profesional",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "mercancias-carretera"
+ ],
+ "next": "No consta respuesta del Ministerio de Hacienda. La orden que regula la devolución da diez días para comunicar al censo cualquier cambio en los datos.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Transportistas con vehículos en el censo del gasóleo profesional, gestorías, emisores de tarjetas y empresas de autobuses con derecho a la devolución.",
+ "review_note": "Los expedientes y su motivo: nota de Fenadismer del 15-12-2026, recogida por la prensa del sector; es la versión de la federación. No consta el número de afectados ni una respuesta de la Agencia Tributaria. La sanción y los plazos, comprobados en la Ley 38/1992 y en la Orden HFP/941/2022. El ejemplo de 1.000 litros es un cálculo de MOTICIAS.",
+ "risk": "critica",
+ "section": "regulacion",
+ "seo_description": "Fenadismer denuncia multas del triple del gasóleo repostado con la tarjeta de un camión dado de baja. Qué dice la ley y qué plazo hay para comunicarlo.",
+ "seo_title": "Multas por la tarjeta de gasóleo profesional de una baja",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Fenadismer",
+   "published": "2026-12-15",
+   "title": "Graves sanciones de Hacienda a transportistas por el uso indebido de las tarjetas de gasóleo profesional",
+   "url": "https://www.fenadismer.es/graves-sanciones-de-hacienda-a-transportistas-por-el-uso-indebido-de-las-tarjetas-de-gasoleo-profesional/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-09-30",
+   "title": "Ley 38/1992, de Impuestos Especiales, texto consolidado (artículo 52 bis)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28741"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2022-10-05",
+   "title": "Orden HFP/941/2022, de 3 de octubre, devolución parcial por el gasóleo de uso profesional (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-16192"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-09-30",
+   "title": "Real Decreto-ley 25/2026, de 29 de septiembre (devolución del gasóleo profesional a cero hasta el 31 de diciembre)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20265"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Nexotrans",
+   "published": "2026-12-16",
+   "title": "Fenadismer denuncia graves sanciones de Hacienda por errores en las tarjetas de gasóleo profesional",
+   "url": "https://nexotrans.com/fenadismer-denuncia-graves-sanciones-de-hacienda-por-errores-en-las-tarjetas-de-gasoleo-profesional/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "carretera",
+ "subsector": "carretera",
+ "subtitle": "La federación pide revisar el criterio y poder regularizar los errores. El triple, con un mínimo de 3.000 euros, está escrito en la Ley de Impuestos Especiales",
+ "summary": "Fenadismer denuncia que la Agencia Tributaria está sancionando a transportistas que repostaron con la tarjeta de gasóleo profesional de un camión ya dado de baja en Tráfico. Además de devolver lo cobrado con intereses, afrontan una multa del triple del combustible. La federación habla de errores administrativos y pide una vía para regularizarlos. La cuantía la fija la Ley de Impuestos Especiales para quien simula una compra de gasóleo. No consta cuántos expedientes hay.",
+ "tags": [
+  "gasóleo profesional",
+  "Agencia Tributaria",
+  "Fenadismer",
+  "Ley de Impuestos Especiales",
+  "sanciones tributarias",
+  "transportistas autónomos"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-15",
+   "text": "Fenadismer denuncia los expedientes sancionadores"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Hacienda multa con el triple del gasóleo repostado a quien usa la tarjeta de un camión dado de baja, según Fenadismer",
+ "why": "Una baja sin comunicar puede costar mucho más que la ayuda cobrada: la devolución ordinaria es de 4,9 céntimos por litro y la multa mínima, de 3.000 euros."
+}

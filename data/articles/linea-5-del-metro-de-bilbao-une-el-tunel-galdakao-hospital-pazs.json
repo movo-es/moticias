@@ -1,0 +1,124 @@
+{
+ "actors": "Euskal Trenbide Sarea (ETS), que ejecuta la obra; el Gobierno Vasco y la Diputación Foral de Bizkaia, que la financian a partes iguales.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Las dos excavaciones del tramo Galdakao-Hospital de la línea 5 del metro de Bilbao se encontraron el lunes 14 de diciembre. El cale se produjo [a unos 14 metros de profundidad, bajo la N-240](https://www.irekia.euskadi.eus/es/news/115006-cale-del-tramo-galdakao-hospital-confirma-buena-marcha-los-trabajos-construccion-linea), entre el hospital de Usansolo y la rotonda de acceso a la AP-8. Ejecuta la obra Euskal Trenbide Sarea (ETS), el gestor ferroviario vasco.\n\nCon este encuentro, el 82 % de los 6,2 kilómetros del túnel de línea está excavado en avance, la primera fase de la perforación. Quedan unos 1,1 kilómetros, según nuestro cálculo.\n\n## Lo que falta\n\n- **Galdakao-Hospital**: 170 metros de túnel hasta el final del tramo, cerca de la mitad de la caverna de la estación y toda la destroza, la parte inferior de la sección, a nivel de vía. El revestimiento ya ha empezado.\n- **Aperribai-Galdakao**: en la estación de Galdakao hay 35 de 92 metros excavados y sostenidos.\n- **Sarratu-Aperribai**: ha comenzado la estación de Aperribai y se prepara la de Azbarren. Las mercancías ya circulan por el trazado definitivo en la zona de Larrazabal.\n\n## Plazo y dinero\n\nLa línea unirá Basauri con el hospital de Usansolo por Galdakao, con cinco estaciones. La pagan a medias el Gobierno Vasco y la Diputación Foral de Bizkaia. La nota oficial no da importe ni fecha de puesta en servicio. La prensa local [la sitúa en 2030](https://bilbaohiria.com/bizkaia/linea-5-metro-bilbao-cale-galdakao-hospital-usansolo), sin día concreto.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 70,
+ "event_date": "2026-12-14",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 43.224,
+  "lon": -2.818,
+  "place": "Usansolo, Galdakao"
+ },
+ "id": "linea-5-del-metro-de-bilbao-une-el-tunel-galdakao-hospital-pazs",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Túnel de línea excavado en avance",
+   "source": "Gobierno Vasco, 14-12-2026",
+   "value": "82 % de 6,2 km"
+  },
+  {
+   "label": "Túnel pendiente en Galdakao-Hospital",
+   "source": "Gobierno Vasco, 14-12-2026",
+   "value": "170 metros"
+  },
+  {
+   "label": "Estación de Galdakao",
+   "source": "Gobierno Vasco, 14-12-2026",
+   "value": "35 de 92 metros excavados"
+  },
+  {
+   "label": "Estaciones de la línea",
+   "source": "Gobierno Vasco, 14-12-2026",
+   "value": "5"
+  }
+ ],
+ "key_fact": "82 % de los 6,2 kilómetros del túnel de línea, excavado en avance",
+ "kicker": "Obras · Metro",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "metro-tranvia"
+ ],
+ "next": "Quedan el revestimiento del túnel, la caverna de la estación del hospital y la estación de Azbarren, cuyos trabajos previos se alargan durante 2027. Sin fecha oficial de apertura.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Constructoras e ingenierías de túneles, autoridades de transporte de Bizkaia, Euskotren, Metro Bilbao, ayuntamientos de Basauri y Galdakao y Osakidetza.",
+ "review_note": "Avance de la obra, tramos y financiación: nota del Gobierno Vasco de 14-12-2026. El horizonte de 2030 procede de dos medios locales; la nota oficial no da fecha ni presupuesto. Los 1,1 kilómetros pendientes son un cálculo de MOTICIAS.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "El túnel entre Galdakao y el hospital de Usansolo se encuentra bajo la N-240. Excavado en avance el 82 % de 6,2 km; qué falta y cuándo se espera abrir.",
+ "seo_title": "Línea 5 del metro de Bilbao: cale Galdakao-Hospital",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Irekia · Gobierno Vasco",
+   "published": "2026-12-14",
+   "title": "El “cale” del tramo Galdakao-Hospital confirma la buena marcha de los trabajos de construcción de la Línea 5",
+   "url": "https://www.irekia.euskadi.eus/es/news/115006-cale-del-tramo-galdakao-hospital-confirma-buena-marcha-los-trabajos-construccion-linea"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "BilbaoHiria",
+   "published": "2026-12-14",
+   "title": "La Línea 5 del metro de Bilbao solo tiene 1.100 metros de túnel por abrir tras unir Galdakao y el Hospital de Usansolo",
+   "url": "https://bilbaohiria.com/bizkaia/linea-5-metro-bilbao-cale-galdakao-hospital-usansolo"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Radio Nervión",
+   "published": "2026-12-14",
+   "title": "La Línea 5 de Metro Bilbao alcanza un hito clave con la unión de los dos túneles entre Galdakao y el Hospital de Usansolo",
+   "url": "https://www.radionervion.com/2026/12/14/la-linea-5-de-metro-bilbao-alcanza-un-hito-clave-con-la-union-de-los-dos-tuneles-entre-galdakao-y-el-hospital-de-usansolo/"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "urbano",
+ "subsector": "urbano",
+ "subtitle": "El 82 % de los 6,2 kilómetros de túnel está excavado en avance. El Gobierno Vasco no da fecha de apertura",
+ "summary": "Los dos frentes de excavación del tramo Galdakao-Hospital de la línea 5 del metro de Bilbao se encontraron el 14 de diciembre bajo la N-240. El 82 % de los 6,2 kilómetros del túnel de línea está excavado en avance. La línea tendrá cinco estaciones entre Basauri y el hospital de Usansolo. El Gobierno Vasco no da fecha de apertura; la prensa local apunta a 2030.",
+ "tags": [
+  "Metro Bilbao",
+  "línea 5 del metro de Bilbao",
+  "Euskal Trenbide Sarea",
+  "Gobierno Vasco",
+  "Diputación Foral de Bizkaia",
+  "Galdakao",
+  "túneles"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras"
+ ],
+ "territorios": [
+  "pais-vasco"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-14",
+   "text": "Cale del túnel del tramo Galdakao-Hospital"
+  },
+  {
+   "date": "2030",
+   "text": "Apertura de la línea, según la prensa local; sin fecha oficial"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "La línea 5 del metro de Bilbao une los dos frentes del túnel entre Galdakao y el hospital de Usansolo",
+ "why": "La línea llevará el metro a Galdakao y al hospital de Usansolo. El túnel entra en su parte final, aunque quedan por excavar la sección inferior de este tramo y parte de las estaciones."
+}

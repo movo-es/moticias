@@ -1,0 +1,117 @@
+{
+ "actors": "La EASA, que concede la aprobación y supervisa; Indra Sistemas; los proveedores de navegación aérea europeos, como clientes de estos equipos.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "La Agencia de la Unión Europea para la Seguridad Aérea (EASA) ha aprobado a Indra Sistemas como organización de diseño y producción de equipos de gestión del tránsito aéreo y navegación aérea. [Lo comunicó el 15 de diciembre](https://www.easa.europa.eu/en/node/144660). La aprobación se concede conforme al Reglamento de Ejecución (UE) 2023/1769.\n\nCubre varias categorías de equipos. La agencia cita el tratamiento de datos de vuelo, el de datos de vigilancia y las redes de seguridad basadas en tierra.\n\n## Qué se ha aprobado\n\nSe aprueba a la empresa como diseñadora y fabricante, bajo supervisión directa de la EASA. La nota no menciona la certificación de ningún producto concreto.\n\nIndra es la primera organización que recibe esta aprobación entre las que la EASA considera «complejas». No es la primera en términos absolutos: [Micro Elektronische Producten la obtuvo en marzo de 2025](https://www.easa.europa.eu/newsroom-and-events/press-releases/easa-issues-first-approval-atmans-design-or-production-organisation).\n\n## Qué cambia\n\nHasta ahora, un mismo sistema podía pasar evaluaciones repetidas en distintos países. La EASA sostiene que un certificado único las reemplaza, delimita las responsabilidades del fabricante y del proveedor de navegación aérea y agiliza los cambios menores.\n\nEl periodo transitorio termina el 12 de septiembre de 2028. Después, los equipos nuevos que necesiten certificado o declaración de conformidad, y las modificaciones de los que ya estén en servicio, tendrán que venir de una organización aprobada.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 37,
+ "event_date": "2026-12-15",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 50.9413,
+  "lon": 6.9583,
+  "place": "Colonia (Alemania), sede de la EASA"
+ },
+ "id": "la-easa-aprueba-a-indra-como-fabricante-de-control-aereo-pvgj",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Norma",
+   "source": "EASA, 15-12-2026",
+   "value": "Reglamento de Ejecución (UE) 2023/1769"
+  },
+  {
+   "label": "Fin del periodo transitorio",
+   "source": "EASA, 15-12-2026",
+   "value": "12 de septiembre de 2028"
+  }
+ ],
+ "key_fact": "Un solo certificado de la EASA sustituye a evaluaciones repetidas en cada país",
+ "kicker": "Navegación aérea · Certificación",
+ "kind": "noticia",
+ "medio": "aire",
+ "modo": "aire",
+ "modos": [
+  "aeropuertos"
+ ],
+ "next": "El periodo transitorio del nuevo marco termina el 12 de septiembre de 2028. Después, solo una organización aprobada podrá suministrar los equipos nuevos que necesiten certificado o declaración.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Proveedores de navegación aérea, fabricantes de sistemas de control, autoridades nacionales de seguridad aérea y responsables de compras tecnológicas.",
+ "review_note": "Alcance, norma y plazos: nota de la EASA de 15-12-2026. El precedente de 2025, de otra nota de la propia agencia. No se ha encontrado un comunicado de Indra. La EASA no indica el día exacto en que se concedió la aprobación ni detalla todas las categorías de equipos cubiertas.",
+ "risk": "rutinaria",
+ "section": "aire",
+ "seo_description": "Indra, primera organización «compleja» aprobada por la EASA para diseñar y producir equipos de control aéreo. La transición acaba en septiembre de 2028.",
+ "seo_title": "La EASA aprueba a Indra como fabricante de control aéreo",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "EASA",
+   "published": "2026-12-15",
+   "title": "First of Europe's major air traffic control system manufacturers approved under the new EU ATM/ANS equipment framework",
+   "url": "https://www.easa.europa.eu/en/node/144660"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "EASA",
+   "published": "2025-03-27",
+   "title": "EASA issues first approval for ATM/ANS Design or Production Organisation",
+   "url": "https://www.easa.europa.eu/newsroom-and-events/press-releases/easa-issues-first-approval-atmans-design-or-production-organisation"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "AviTrader",
+   "published": "2026-12-16",
+   "title": "Indra becomes first major ATM manufacturer to secure EASA approval",
+   "url": "https://avitrader.com/2026/12/16/indra-becomes-first-major-atm-manufacturer-to-secure-easa-approval/"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "aeropuertos",
+ "subsector": "aéreo",
+ "subtitle": "Es la primera de las organizaciones que la agencia clasifica como «complejas». El periodo transitorio acaba en septiembre de 2028",
+ "summary": "La EASA ha aprobado a Indra Sistemas como organización de diseño y producción de equipos de control y navegación aérea, conforme al Reglamento de Ejecución (UE) 2023/1769. Es la primera de las empresas que la agencia clasifica como «complejas» en lograrlo. La aprobación recae en la empresa; la nota no cita productos certificados. Desde el 12 de septiembre de 2028, los equipos nuevos sujetos a certificado o declaración tendrán que venir de una organización aprobada.",
+ "tags": [
+  "Indra",
+  "EASA",
+  "control aéreo",
+  "navegación aérea",
+  "certificación aeronáutica",
+  "gestión del tránsito aéreo"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "seguridad"
+ ],
+ "territorios": [
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2025-03-27",
+   "text": "La EASA comunica la primera aprobación de este tipo, a Micro Elektronische Producten"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "La EASA comunica la aprobación de Indra"
+  },
+  {
+   "date": "2028-09-12",
+   "text": "Termina el periodo transitorio"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "La EASA aprueba a Indra para diseñar y producir sistemas de control aéreo con el nuevo régimen europeo",
+ "why": "La evaluación de estos equipos pasa a un certificado válido en toda la UE. Indra lo tiene casi dos años antes de que acabe el periodo transitorio."
+}

@@ -1,0 +1,131 @@
+{
+ "actors": "El Gobierno de Gibraltar; CTL Maritime, del grupo MSC; Tallit Alliance; Gibraltar Cruise Terminal Ltd., la sociedad que desarrollará el proyecto.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "El Gobierno de Gibraltar firmó el 11 de diciembre el acuerdo para construir y explotar [una nueva terminal de cruceros](https://www.seatrade-cruise.com/ports-destinations/agreement-signed-to-develop-new-cruise-terminal-in-gibraltar). Los socios son CTL Maritime, empresa del grupo MSC, y Tallit Alliance. Una sociedad recién creada, Gibraltar Cruise Terminal Ltd., se encargará del proyecto y sustituirá la terminal actual.\n\nLo que está previsto:\n\n- Ampliar y mejorar el muelle oeste para que atraquen los cruceros más recientes.\n- Una zona comercial y un espacio para la oficina de turismo.\n- Nuevos accesos terrestres para viajeros y vehículos.\n- Paneles solares. El suministro eléctrico a los buques atracados se plantea para más adelante.\n\nLas obras [empezarán en 2027](https://cruiseindustrynews.com/cruise-news/2026/12/gibraltar-ctl-maritime-tallit-alliance-sign-agreement-for-new-cruise-terminal/) y se harán por fases, con el puerto abierto a los cruceros. Ninguna de las fuentes consultadas da la inversión, la duración del contrato, la capacidad ni la fecha de final.\n\n## Terminal abierta\n\nEl proceso empezó el 16 de enero, cuando el Gobierno gibraltareño [pidió propuestas](https://www.gibraltar.gov.gi/press-releases/expression-of-interest-development-and-operation-of-a-cruise-liner-terminal-at-the-port-of-gibraltar-11591) para reformar y gestionar la terminal. Fijó dos condiciones que importan a las demás navieras: la instalación debe seguir abierta a todas y sus tarifas tienen que ser competitivas con las de la zona.\n\nLa convocatoria no comprometía al Gobierno a adjudicar. Pedía además que el operador financiara toda la obra y pagara un canon.\n\n## El otro lado de la bahía\n\nCTL Maritime también participará en la explotación de la nueva terminal de cruceros de Cádiz, con el grupo mexicano ITM, como contó MOTICIAS. El grupo MSC tendrá así presencia en dos terminales cercanas al Estrecho.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 68,
+ "event_date": "2026-12-11",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 36.1478,
+  "lon": -5.3655,
+  "place": "Puerto de Gibraltar"
+ },
+ "id": "gibraltar-encarga-a-msc-y-tallit-su-terminal-de-cruceros-j9vs",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Inicio de las obras",
+   "source": "Seatrade Cruise News y Cruise Industry News, 11-12-2026",
+   "value": "2027"
+  },
+  {
+   "label": "Sociedad del proyecto",
+   "source": "Seatrade Cruise News, 11-12-2026",
+   "value": "Gibraltar Cruise Terminal Ltd."
+  }
+ ],
+ "key_fact": "Obras desde 2027; inversión, plazo y capacidad, sin publicar",
+ "kicker": "Cruceros · Gibraltar",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "Las obras empiezan en 2027, sin mes anunciado. Queda por conocer la inversión y la duración del contrato.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Navieras de cruceros, autoridades portuarias andaluzas, consignatarios, operadores de excursiones y turismo del Campo de Gibraltar.",
+ "review_note": "Las condiciones de la convocatoria se han leído en la web del Gobierno de Gibraltar. La firma y el contenido del acuerdo proceden de tres medios que recogen la nota oficial; esa nota no se ha podido abrir. No constan la inversión, la duración ni la capacidad.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "Gibraltar firma con CTL Maritime (MSC) y Tallit Alliance una nueva terminal de cruceros. Obras desde 2027, con un muelle ampliado para buques recientes.",
+ "seo_title": "Gibraltar: nueva terminal de cruceros con el grupo MSC",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Gobierno de Gibraltar",
+   "published": "2026-01-16",
+   "title": "Expression of Interest: Development and Operation of a Cruise Liner Terminal at the Port of Gibraltar (en inglés)",
+   "url": "https://www.gibraltar.gov.gi/press-releases/expression-of-interest-development-and-operation-of-a-cruise-liner-terminal-at-the-port-of-gibraltar-11591"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Seatrade Cruise News",
+   "published": "2026-12-11",
+   "title": "Agreement signed to develop new cruise terminal in Gibraltar (en inglés)",
+   "url": "https://www.seatrade-cruise.com/ports-destinations/agreement-signed-to-develop-new-cruise-terminal-in-gibraltar"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Cruise Industry News",
+   "published": "2026-12-11",
+   "title": "Gibraltar, CTL Maritime, Tallit Alliance sign agreement for new cruise terminal (en inglés)",
+   "url": "https://cruiseindustrynews.com/cruise-news/2026/12/gibraltar-ctl-maritime-tallit-alliance-sign-agreement-for-new-cruise-terminal/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "El Estrecho Digital",
+   "published": "2026-12-11",
+   "title": "Gibraltar signs an agreement with CTL Maritime and Tallit Alliance to build and operate a new cruise terminal (en inglés)",
+   "url": "https://www.elestrechodigital.com/en/2026/12/11/gibraltar-signs-agreement-with-ctl-maritime-and-tallit-alliance-to-build-and-operate-a-new-cruise-terminal"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "Sustituirá a la actual y ampliará el muelle para los buques más recientes. Las obras empezarán en 2027; no se conocen la inversión ni el plazo",
+ "summary": "El Gobierno de Gibraltar firmó el 11 de diciembre un acuerdo con CTL Maritime, del grupo MSC, y Tallit Alliance para construir y explotar una nueva terminal de cruceros. Una sociedad creada para ello, Gibraltar Cruise Terminal Ltd., reemplazará la terminal actual. El proyecto amplía el muelle oeste para recibir los buques más recientes e incluye zona comercial y paneles solares. Las obras empezarán en 2027, por fases y sin cerrar el puerto a los cruceros. No se han publicado la inversión, la duración del contrato ni la capacidad.",
+ "tags": [
+  "puerto de Gibraltar",
+  "cruceros",
+  "MSC",
+  "CTL Maritime",
+  "Tallit Alliance",
+  "terminal de cruceros"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras",
+  "empresas"
+ ],
+ "territorios": [
+  "andalucia",
+  "internacional"
+ ],
+ "timeline": [
+  {
+   "date": "2026-01-16",
+   "text": "El Gobierno de Gibraltar pide propuestas para la terminal"
+  },
+  {
+   "date": "2026-02-20",
+   "text": "Termina el plazo para presentarlas"
+  },
+  {
+   "date": "2026-12-11",
+   "text": "Firma del acuerdo con CTL Maritime y Tallit Alliance"
+  },
+  {
+   "date": "2027",
+   "text": "Inicio previsto de las obras"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Gibraltar firma con una filial de MSC y Tallit Alliance su nueva terminal de cruceros",
+ "why": "MSC gana otra terminal junto al Estrecho, donde su filial también explotará la de Cádiz. Las escalas que capte Gibraltar compiten con las de los puertos andaluces."
+}

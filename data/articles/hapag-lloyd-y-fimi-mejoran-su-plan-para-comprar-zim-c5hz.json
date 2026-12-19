@@ -1,0 +1,147 @@
+{
+ "actors": "Hapag-Lloyd; el fondo FIMI; ZIM y sus accionistas; el Gobierno de Israel, que tiene una acción especial en la naviera; el Estado alemán y la ciudad de Hamburgo.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Hapag-Lloyd y el fondo israelí FIMI presentaron el 14 de diciembre al Gobierno de Israel una propuesta revisada para comprar ZIM. El precio no se mueve: [4.200 millones de dólares, 35 por acción](https://gcaptain.com/hapag-lloyd-expands-israeli-fleet-pledge-in-push-to-secure-zim-takeover/). Cambia la parte que se quedaría en Israel.\n\nLa operación divide la naviera. El negocio internacional pasaría a Hapag-Lloyd. FIMI tendría el 100 % de una compañía separada, New ZIM, con sede en Haifa y dirección israelí. Esta es la mejora, [según Seatrade Maritime](https://www.seatrade-maritime.com/containers/hapag-lloyd-and-fimi-submit-revised-zim-offer):\n\n- **Flota**: 25 buques, 12 de ellos en propiedad. La oferta anterior sumaba 16.\n- **Servicios**: seis líneas en lugar de tres, con Extremo Oriente, norte de Europa y Adriático.\n- **Capital**: 1.000 millones de dólares, 300 millones más, y sin deuda.\n- **Empleo**: garantía para la plantilla actual hasta finales de 2028.\n\nEl Estado israelí tendría que autorizar a cualquier accionista que quisiera alcanzar el 10 % de New ZIM.\n\n## El aval\n\nAlemania y la ciudad de Hamburgo han mostrado su intención de respaldar con una garantía pública los compromisos de Hapag-Lloyd con New ZIM. No está formalizada. El consejero delegado de la naviera, Rolf Habben Jansen, [habla de una cobertura a diez años](https://www.calcalistech.com/ctechnews/article/wthrzws8o).\n\n## Lo que falta\n\nLos accionistas de ZIM aprobaron la venta en abril. Queda Israel, que conserva una acción especial en la naviera y tiene que dar su permiso. En septiembre, su Ministerio de Finanzas [se opuso a la operación](https://www.jpost.com/business-and-innovation/article-910082) por riesgos económicos y de seguridad, y señaló la presencia de Catar y Arabia Saudí en el capital de Hapag-Lloyd.\n\nHabben Jansen dice que confía en la aprobación, aunque admite que no tiene ningún acuerdo previo con el nuevo Gobierno.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 66,
+ "event_date": "2026-12-14",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 32.794,
+  "lon": 34.9896,
+  "place": "Haifa"
+ },
+ "id": "hapag-lloyd-y-fimi-mejoran-su-plan-para-comprar-zim-c5hz",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Precio",
+   "source": "gCaptain, 14-12-2026",
+   "value": "4.200 millones de dólares, 35 por acción"
+  },
+  {
+   "label": "Flota de New ZIM",
+   "source": "Seatrade Maritime, 14-12-2026",
+   "value": "25 buques, 12 en propiedad (antes, 16 en total)"
+  },
+  {
+   "label": "Capital de New ZIM",
+   "source": "Seatrade Maritime, 14-12-2026",
+   "value": "1.000 millones de dólares, sin deuda"
+  },
+  {
+   "label": "Plazo del contrato",
+   "source": "gCaptain, 14-12-2026",
+   "value": "17 de febrero de 2027, ampliable al 30 de junio"
+  }
+ ],
+ "key_fact": "New ZIM pasaría de 16 a 25 buques; el precio total sigue en 4.200 millones de dólares",
+ "kicker": "Navieras · Contenedores",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "carga-maritima"
+ ],
+ "next": "Decide el Gobierno israelí. ZIM espera cerrar en el primer trimestre de 2027; el plazo del contrato vence el 17 de febrero y puede ampliarse al 30 de junio.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Navieras, cargadores y transitarios con tráfico en el Mediterráneo oriental, terminales de contenedores e inversores del sector.",
+ "review_note": "La pieza se apoya en medios del sector que coinciden en los términos de la propuesta y en una entrevista con el consejero delegado de Hapag-Lloyd. No se ha podido abrir la nota de las compañías. No consta una respuesta del Gobierno israelí a la versión de diciembre.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "La propuesta del 14 de diciembre amplía a 25 buques la naviera que quedaría en Israel y suma un posible aval alemán. Falta el permiso del Gobierno israelí.",
+ "seo_title": "Hapag-Lloyd y FIMI mejoran su oferta por la naviera ZIM",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Seatrade Maritime",
+   "published": "2026-12-14",
+   "title": "Hapag-Lloyd and FIMI submit revised Zim offer (en inglés)",
+   "url": "https://www.seatrade-maritime.com/containers/hapag-lloyd-and-fimi-submit-revised-zim-offer"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "gCaptain",
+   "published": "2026-12-14",
+   "title": "Hapag-Lloyd expands Israeli fleet pledge in push to secure ZIM takeover (en inglés)",
+   "url": "https://gcaptain.com/hapag-lloyd-expands-israeli-fleet-pledge-in-push-to-secure-zim-takeover/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Calcalist",
+   "published": "2026-12-15",
+   "title": "Hapag-Lloyd CEO: \"This is our best and final offer for Zim\" (en inglés)",
+   "url": "https://www.calcalistech.com/ctechnews/article/wthrzws8o"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "The Jerusalem Post (Reuters)",
+   "published": "2026-09-29",
+   "title": "Hapag-Lloyd urges Israel to review improved offer for shipping services company ZIM (en inglés)",
+   "url": "https://www.jpost.com/business-and-innovation/article-910082"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": null,
+ "subsector": "marítimo",
+ "subtitle": "El precio no cambia. La oferta amplía la naviera que quedaría en Israel, cuyo Gobierno todavía tiene que autorizar la operación",
+ "summary": "Hapag-Lloyd y el fondo israelí FIMI presentaron el 14 de diciembre al Gobierno de Israel una propuesta revisada para comprar la naviera ZIM. El precio sigue en 4.200 millones de dólares. Lo que crece es New ZIM, la compañía que se separaría para FIMI: 25 buques en lugar de 16, seis servicios en lugar de tres y 1.000 millones de dólares de capital. Alemania y Hamburgo han mostrado intención de avalar los compromisos de Hapag-Lloyd, sin que la garantía esté cerrada. Los accionistas ya aprobaron la venta. Falta la autorización del Estado israelí, que en septiembre era contrario.",
+ "tags": [
+  "ZIM",
+  "Hapag-Lloyd",
+  "FIMI",
+  "Israel",
+  "transporte de contenedores",
+  "fusiones y adquisiciones"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "internacional"
+ ],
+ "timeline": [
+  {
+   "date": "2026-02",
+   "text": "Hapag-Lloyd acuerda la compra de ZIM"
+  },
+  {
+   "date": "2026-04",
+   "text": "Los accionistas de ZIM la aprueban"
+  },
+  {
+   "date": "2026-09-24",
+   "text": "Primera propuesta revisada"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "Segunda propuesta revisada, con New ZIM ampliada"
+  },
+  {
+   "date": "2027-02-17",
+   "text": "Vence el plazo inicial del contrato"
+  },
+  {
+   "date": "2027-06-30",
+   "text": "Límite si se amplía el plazo"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Hapag-Lloyd y FIMI mejoran su plan para comprar ZIM con más buques y un posible aval alemán",
+ "why": "Si Israel autoriza la venta, desaparece una de las navieras independientes de contenedores y Hapag-Lloyd gana tamaño."
+}

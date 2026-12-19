@@ -1,0 +1,176 @@
+{
+ "actors": "El Gobierno Vasco; el Ministerio de Transportes; Renfe, que opera los trenes; Adif y SNCF Réseau, gestores de las dos infraestructuras.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Los trenes de Cercanías de San Sebastián llegarán a Hendaya [el 22 de enero](https://forbes.es/ultima-hora/1086656/santano-afirma-que-hay-informacion-suficiente-para-que-el-proximo-gobierno-decida-sobre-la-conexion-del-tav/). Lo confirmó la consejera vasca de Movilidad Sostenible, Susana García Chueca, el 11 de diciembre, en una visita a la nueva estación de Irún con el secretario de Estado de Transportes, José Antonio Santano.\n\nLa C-1 va hoy de Brinkola a Irún. El tramo nuevo mide [unos dos kilómetros](https://www.railin.net/es/noticias/flash/cercanias-hendaya-22-de-enero-2027/). Según un medio ferroviario, será la primera vez que las Cercanías de Renfe presten servicio en Francia.\n\n## Por qué ahora\n\nEspaña y Francia pactaron en julio [aplazar la retirada de las vías de ancho ibérico](https://www.railin.net/es/noticias/flash/el-cercanias-llegara-a-hendaya-y-los-tgv-regresaran-a-irun/) de la estación de Hendaya. La parte francesa preveía pasar dos de ellas al ancho estándar, lo que habría dejado fuera a los trenes españoles de viajeros. Transportes obtuvo además la autorización para que las series 446 y 447 circulen por el tramo internacional.\n\nEl servicio estaba previsto para la segunda quincena de octubre. Llega [tres meses tarde](https://www.naiz.eus/en/hemeroteca/gara/editions/2026-12-10/hemeroteca_articles/tren-gehiagok-lotuko-dituzte-lapurdi-eta-gipuzkoa).\n\nEl acuerdo no resuelve el futuro a largo plazo. Lo que pase con el ancho ibérico en Hendaya dependerá de un proyecto piloto conjunto sobre la demanda, con un horizonte [superior a cuatro años](https://www.railin.net/es/noticias/flash/el-cercanias-llegara-a-hendaya-y-los-tgv-regresaran-a-irun/).\n\n## Lo que falta\n\nA 12 de diciembre no se habían publicado [horarios, frecuencias ni tarifas](https://www.merca2.es/2026/12/12/renfe-hendaya-tren-francia-2574049/). Tampoco se sabe si todos los trenes de la C-1 seguirán hasta Hendaya.\n\nEn sentido contrario, los regionales franceses que salen de Bayona deben llegar a Irún [en julio](https://www.berria.eus/euskal-herria/renferen-trenak-urtarrilaren-22an-iritsiko-dira-hendaiara_2167828_102.html), según la prensa vasca. Santano fue menos preciso: [a lo largo de 2027](https://forbes.es/ultima-hora/1086656/santano-afirma-que-hay-informacion-suficiente-para-que-el-proximo-gobierno-decida-sobre-la-conexion-del-tav/), con la negociación abierta.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 77,
+ "event_date": "2026-12-11",
+ "featured": 0,
+ "fecha_limite": "2027-01-22",
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 43.3532,
+  "lon": -1.7822,
+  "place": "Estación de Hendaya"
+ },
+ "id": "las-cercanias-de-san-sebastian-llegaran-a-hendaya-el-22-ene-w9rf",
+ "image": {
+  "alt": "Tren de Cercanías de la serie 446, una de las autorizadas hasta Hendaya, en Majadahonda (imagen de archivo)",
+  "credit": "Albergarri788",
+  "license": "CC0",
+  "orig_src": "img/cercanias-446-majadahonda.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:UT_446_en_Majadahonda.jpg",
+  "src": "img/cercanias-446-majadahonda.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Inicio del servicio",
+   "source": "Forbes España, 11-12-2026; Demócrata, 11-12-2026",
+   "value": "22 de enero de 2027"
+  },
+  {
+   "label": "Longitud de la ampliación",
+   "source": "Railin, 8-12-2026",
+   "value": "Unos 2 kilómetros"
+  },
+  {
+   "label": "Retraso sobre lo previsto",
+   "source": "Naiz, 10-12-2026",
+   "value": "Tres meses"
+  }
+ ],
+ "key_fact": "22 de enero de 2027: la C-1 sigue desde Irún hasta Hendaya",
+ "kicker": "Cercanías · Conexiones con Francia",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
+ "next": "El servicio empieza el 22 de enero. Antes deben publicarse horarios y tarifas. Los trenes regionales franceses llegarán a Irún en 2027; la prensa vasca habla de julio.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Viajeros entre Gipuzkoa y el País Vasco francés, empresas con plantilla a los dos lados de la frontera, Euskotren, operadores de autobús de la zona y autoridades de transporte transfronterizo.",
+ "review_note": "La fecha procede de declaraciones públicas de la consejera vasca de Movilidad Sostenible recogidas por varios medios, que coinciden. No hemos localizado una nota oficial del Gobierno Vasco, del Ministerio de Transportes ni de Renfe con la fecha. El acuerdo de julio y las series autorizadas se toman de prensa ferroviaria.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "La C-1 de Cercanías llegará a Hendaya el 22 de enero de 2027. Qué la hace posible, por qué se retrasó y qué falta por publicar.",
+ "seo_title": "Cercanías de San Sebastián a Hendaya desde el 22 de enero",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Forbes España",
+   "published": "2026-12-11",
+   "title": "Santano afirma que hay \"información suficiente\" para que el próximo Gobierno decida sobre la conexión del TAV",
+   "url": "https://forbes.es/ultima-hora/1086656/santano-afirma-que-hay-informacion-suficiente-para-que-el-proximo-gobierno-decida-sobre-la-conexion-del-tav/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Demócrata",
+   "published": "2026-12-11",
+   "title": "Santano pide decidir el enlace del TAV con Navarra",
+   "url": "https://www.democrata.es/economia/santano-ve-datos-suficientes-para-que-el-proximo-gobierno-decida-la-conexion-del-tav/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Railin",
+   "published": "2026-12-08",
+   "title": "Los trenes de Cercanías llegarán a Hendaya el 22 de enero",
+   "url": "https://www.railin.net/es/noticias/flash/cercanias-hendaya-22-de-enero-2027/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Railin",
+   "published": "2026-07-03",
+   "title": "El Cercanías llegará a Hendaya y los TGV regresarán a Irún",
+   "url": "https://www.railin.net/es/noticias/flash/el-cercanias-llegara-a-hendaya-y-los-tgv-regresaran-a-irun/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Berria",
+   "published": "2026-12-09",
+   "title": "Renferen trenak urtarrilaren 22an iritsiko dira Hendaiara",
+   "url": "https://www.berria.eus/euskal-herria/renferen-trenak-urtarrilaren-22an-iritsiko-dira-hendaiara_2167828_102.html"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Naiz",
+   "published": "2026-12-10",
+   "title": "Tren gehiagok lotuko dituzte Lapurdi eta Gipuzkoa",
+   "url": "https://www.naiz.eus/en/hemeroteca/gara/editions/2026-12-10/hemeroteca_articles/tren-gehiagok-lotuko-dituzte-lapurdi-eta-gipuzkoa"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Merca2",
+   "published": "2026-12-12",
+   "title": "Renfe Hendaya: los trenes regulares a Francia vuelven el 22 de enero tras siete años sin servicio",
+   "url": "https://www.merca2.es/2026/12/12/renfe-hendaya-tren-francia-2574049/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
+ "subsector": "ferrocarril",
+ "subtitle": "La línea C-1 se alarga unos dos kilómetros desde Irún, tres meses después de lo previsto. Horarios y tarifas, sin publicar",
+ "summary": "La línea C-1 de Cercanías de San Sebastián, que hoy termina en Irún, llegará a la estación francesa de Hendaya desde el 22 de enero de 2027. Lo confirmó el 11 de diciembre la consejera vasca de Movilidad Sostenible, Susana García Chueca, en una visita a la estación de Irún. Estaba previsto para octubre. Lo permite el acuerdo de julio entre Transportes, Adif y SNCF Réseau, que aplazó la retirada de las vías de ancho ibérico en Hendaya. No se han publicado horarios, frecuencias ni tarifas.",
+ "tags": [
+  "Cercanías San Sebastián",
+  "Hendaya",
+  "Renfe",
+  "Irún",
+  "SNCF Réseau",
+  "ancho ibérico",
+  "Gobierno Vasco",
+  "conexiones transfronterizas"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras"
+ ],
+ "territorios": [
+  "pais-vasco",
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2020",
+   "text": "El viajero que cruza la frontera en tren pasa a depender del transbordo a Euskotren"
+  },
+  {
+   "date": "2026-07",
+   "text": "España y Francia acuerdan aplazar la retirada del ancho ibérico en Hendaya"
+  },
+  {
+   "date": "2026-10",
+   "text": "Fecha prevista inicialmente para llegar a Hendaya"
+  },
+  {
+   "date": "2026-12-11",
+   "text": "La consejera vasca confirma la fecha en Irún"
+  },
+  {
+   "date": "2027-01-22",
+   "text": "La C-1 llega a Hendaya"
+  },
+  {
+   "date": "2027-07",
+   "text": "Llegada a Irún de los regionales franceses, según la prensa vasca"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Las Cercanías de San Sebastián cruzarán la frontera hasta Hendaya desde el 22 de enero",
+ "why": "Desde 2020, quien cruza la frontera en tren tiene que cambiar al Topo de Euskotren. En Hendaya, el viajero de Cercanías podrá pasar al tren regional francés hacia Bayona sin salir de la estación."
+}

@@ -1,0 +1,145 @@
+{
+ "actors": "Aetram, que preside David del Olmo; las empresas de autocar de la Comunidad de Madrid; los ayuntamientos que regulan las zonas de bajas emisiones; la inspección de transporte.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "La Asociación de Empresarios de Transporte en Autocar de Madrid, Aetram, celebró su [asamblea general el 16 de diciembre](https://www.aetram.es/ultimas-noticias/aetram-celebra-asamblea-general-presenta-principales-retos-para) en un hotel de Madrid. Entre sus peticiones está [intensificar la inspección](https://carrilbus.com/aetram-refuerza-su-peso-institucional-en-madrid-y-reclama-rentabilidad-mas-inspecciones-contra-la-competencia-desleal-y-neutralidad-tecnologica) de los autocares extranjeros que hacen cabotaje ilegal en la capital, es decir, transporte interior en España fuera de lo que permite la norma. Pide también limitar el tiempo que pueden permanecer, con Dinamarca como modelo.\n\nHay una segunda queja, dentro de casa. Las pymes de la asociación dicen que pierden mercado frente a operadores de Toledo, Cuenca y Andalucía que trabajan en Madrid con convenios más bajos.\n\n## Las otras peticiones\n\n- **Zonas de bajas emisiones**: normas homogéneas entre municipios y acceso para los autocares.\n- **Paradas**: más espacio en Madrid para subir, bajar y estacionar.\n- **Ayudas**: incentivos que no se reserven a los vehículos con etiqueta CERO.\n\nEl presidente, David del Olmo, destacó el convenio colectivo del sector, con cuatro años de vigencia.\n\n## A quién representa\n\nAetram dice reunir a 122 empresas y 1.656 autocares, algo más del 50 % del tejido empresarial del discrecional madrileño. Es una cifra de la propia asociación; no detalla el método. En 2027 [cumple 50 años](https://www.autobusesyautocares.com/texto-diario/mostrar/6138770/aetram-celebrara-50-aniversario-2027).\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 40,
+ "event_date": "2026-12-16",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "place": "Madrid"
+ },
+ "id": "aetram-pide-mas-inspeccion-al-cabotaje-ilegal-de-autocares-e-r3hn",
+ "image": {
+  "alt": "Autocar expuesto en una feria del sector (imagen de archivo)",
+  "credit": "Jaime Collado Roldán",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Irizar_i6.jpg",
+  "src": "img/irizar-i6-feria.jpg"
+ },
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Empresas asociadas",
+   "source": "Aetram, recogido por Carril Bus, 16-12-2026",
+   "value": "122"
+  },
+  {
+   "label": "Autocares",
+   "source": "Aetram, recogido por Carril Bus, 16-12-2026",
+   "value": "1.656"
+  },
+  {
+   "label": "Peso en el discrecional madrileño",
+   "source": "Aetram, 17-12-2026",
+   "value": "más del 50 % de las empresas"
+  },
+  {
+   "label": "Vigencia del convenio",
+   "source": "Aetram, 17-12-2026",
+   "value": "4 años"
+  }
+ ],
+ "key_fact": "122 empresas y 1.656 autocares, según la asociación",
+ "kicker": "Autobús discrecional · Madrid",
+ "kind": "noticia",
+ "medio": "tierra",
+ "menciones": [
+  {
+   "cta": "Cómo trabaja Movenbus con operadores y contratantes",
+   "estado": "publicada",
+   "exclusividad": "compartida",
+   "motivo": "subsector autobus; sección tierra; autobús (cabecera); autocar (cabecera); autocares (cabecera); discrecional (cabecera); pymes",
+   "nombre": "Movenbus",
+   "origen": "automatica",
+   "posicion": "estandar",
+   "producto": "movenbus",
+   "propuesta_en": "2026-12-19T15:07+01:00",
+   "puntuacion": 12,
+   "texto": "Coordinar decenas de autocares de pymes distintas para un mismo contratante —un plan alternativo de transporte, una sustitución por obras, un gran evento— es el problema que resuelve Movenbus: una sola interlocución que agrupa operadores pequeños y medianos de toda España.",
+   "url": "https://movenbus.com?utm_source=moticias&utm_medium=contenido-patrocinado&utm_campaign=moticias-grupo-movenbus&utm_content=aetram-pide-mas-inspeccion-al-cabotaje-ilegal-de-autocares-e-r3hn"
+  }
+ ],
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "Aetram cumple 50 años en 2027 y ha creado una comisión para preparar los actos. No consta una respuesta de las administraciones a sus peticiones.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Empresas de autobús discrecional y turístico, agencias y receptivos que contratan autocares en Madrid, ayuntamientos y servicios de inspección.",
+ "review_note": "La asamblea, la representatividad, el convenio y las peticiones sobre paradas y zonas de bajas emisiones constan en la web de Aetram. El número de empresas y autocares, la petición sobre el cabotaje y la queja de las pymes proceden de la prensa del sector. Son datos y posiciones de la asociación. El editor jefe de MOTICIAS es cofundador de Movenbus, que opera en el mercado del autobús discrecional.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "La asociación madrileña del autocar pide más inspección del cabotaje ilegal, normas comunes en las zonas de bajas emisiones y más espacio para estacionar.",
+ "seo_title": "Aetram pide inspeccionar el cabotaje ilegal en Madrid",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Aetram",
+   "published": "2026-12-17",
+   "title": "AETRAM celebra su Asamblea General y presenta sus principales retos estratégicos para 2027, año de su 50 aniversario",
+   "url": "https://www.aetram.es/ultimas-noticias/aetram-celebra-asamblea-general-presenta-principales-retos-para"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Carril Bus",
+   "published": "2026-12-16",
+   "title": "AETRAM refuerza su peso institucional en Madrid y reclama rentabilidad, más inspecciones contra la competencia desleal y neutralidad tecnológica",
+   "url": "https://carrilbus.com/aetram-refuerza-su-peso-institucional-en-madrid-y-reclama-rentabilidad-mas-inspecciones-contra-la-competencia-desleal-y-neutralidad-tecnologica"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Autobuses & Autocares",
+   "published": "2026-12-19",
+   "title": "Aetram celebrará su 50 aniversario en 2027",
+   "url": "https://www.autobusesyautocares.com/texto-diario/mostrar/6138770/aetram-celebrara-50-aniversario-2027"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "autobus",
+ "subsector": "autobus",
+ "subtitle": "La asociación reclama también normas comunes en las zonas de bajas emisiones y más sitio para parar y aparcar",
+ "summary": "La asociación madrileña de empresas de autocar, Aetram, pidió en su asamblea del 16 de diciembre más inspecciones a los autocares extranjeros que hacen cabotaje ilegal en la capital y un límite a su estancia. Reclama además reglas homogéneas en las zonas de bajas emisiones, más espacio para subir, bajar y estacionar, y ayudas que no se limiten a los vehículos con etiqueta CERO. Dice reunir a 122 empresas y 1.656 autocares, algo más de la mitad del transporte discrecional madrileño.",
+ "tags": [
+  "Aetram",
+  "David del Olmo",
+  "autobús discrecional",
+  "cabotaje",
+  "zonas de bajas emisiones",
+  "inspección de transporte"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "madrid"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-16",
+   "text": "Asamblea general de Aetram en Madrid"
+  },
+  {
+   "date": "2027",
+   "text": "Aetram cumple 50 años"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Aetram pide más inspecciones a los autocares extranjeros que hacen cabotaje ilegal en Madrid",
+ "why": "Son las peticiones con las que el sector madrileño del autocar llega a 2027. Afectan a quién puede operar en la capital, a dónde puede parar y a qué vehículos reciben ayudas."
+}

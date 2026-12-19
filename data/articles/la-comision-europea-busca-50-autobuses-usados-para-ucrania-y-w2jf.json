@@ -1,0 +1,146 @@
+{
+ "actors": "La Dirección General de Movilidad y Transportes de la Comisión Europea (DG MOVE); la organización internacional del transporte por carretera, IRU; la patronal Anetra; las empresas y autoridades de transporte que quieran donar.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "La Comisión Europea busca 50 autobuses usados para ciudades ucranianas próximas al frente. La patronal española [Anetra ha pasado la petición](https://anetra-informa.es/noticias/anetra-se-suma-al-llamamiento-de-la-comision-europea-para-donar-50-autobuses-a-ucrania/) a sus empresas asociadas, según informó el 15 de diciembre. Le llegó a través de la IRU, la organización internacional del transporte por carretera de la que forma parte.\n\nLos ataques rusos han dañado vehículos e infraestructuras, y los autobuses se destinarán a los desplazamientos diarios. [También se usan para evacuar a la población](https://caretbusnews.fr/les-infos/autobus/dg-move-lance-un-appel-pour-lukraine/).\n\n## Qué se puede donar\n\nValen autobuses y autocares diésel que la empresa haya dejado de utilizar, siempre que estén en buen estado y puedan circular. Cada empresa puede ofrecer uno o varios. Un llamamiento anterior, difundido en octubre por la red de ciudades Eurocities, [pedía vehículos Euro 5 y de unas 50 plazas](https://transinfo.pl/infobus/komisja-europejska-szuka-50-autobusow-dla-ukrainy-apel-do-polskich-przewoznikow/). Anetra no menciona esos requisitos.\n\nQuien quiera donar debe comunicar a la Dirección General de Movilidad y Transportes de la Comisión el número de vehículos, el tipo, el estado y la fecha en que estarían disponibles. La Comisión coordinará la logística con sus servicios de protección civil. No hay un plazo publicado.\n\n## El precedente\n\nLa campaña de autobuses escolares para Ucrania, lanzada en noviembre de 2022, [entregó más de 370](https://commission.europa.eu/topics/eu-solidarity-ukraine/eu-assistance-ukraine/school-buses-ukraine_en). La Comisión compró 100, por unos 14 millones de euros. Los otros 271 los donaron administraciones y organizaciones de transporte de 11 países de la UE.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 59,
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 50.8503,
+  "lon": 4.3517,
+  "place": "Bruselas"
+ },
+ "id": "la-comision-europea-busca-50-autobuses-usados-para-ucrania-y-w2jf",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Autobuses que se buscan",
+   "source": "Anetra, 15-12-2026",
+   "value": "50"
+  },
+  {
+   "label": "Entregados en la campaña anterior",
+   "source": "Comisión Europea",
+   "value": "más de 370"
+  },
+  {
+   "label": "Donados por 11 países",
+   "source": "Comisión Europea",
+   "value": "271"
+  }
+ ],
+ "key_fact": "50 autobuses para ciudades próximas al frente",
+ "kicker": "Ayuda a Ucrania · Autobús",
+ "kind": "noticia",
+ "medio": "tierra",
+ "menciones": [
+  {
+   "cta": "Cómo trabaja Movenbus con operadores y contratantes",
+   "estado": "propuesta",
+   "exclusividad": "compartida",
+   "motivo": "subsector autobus; sección tierra; autobús (cabecera); autobuses (cabecera); autocar; autocares (cabecera); tope semanal alcanzado: queda como propuesta",
+   "nombre": "Movenbus",
+   "origen": "automatica",
+   "posicion": "estandar",
+   "producto": "movenbus",
+   "propuesta_en": "2026-12-19T15:07+01:00",
+   "puntuacion": 10,
+   "texto": "Coordinar decenas de autocares de pymes distintas para un mismo contratante —un plan alternativo de transporte, una sustitución por obras, un gran evento— es el problema que resuelve Movenbus: una sola interlocución que agrupa operadores pequeños y medianos de toda España.",
+   "url": "https://movenbus.com?utm_source=moticias&utm_medium=contenido-patrocinado&utm_campaign=moticias-grupo-movenbus&utm_content=la-comision-europea-busca-50-autobuses-usados-para-ucrania-y-w2jf"
+  }
+ ],
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "Las empresas interesadas deben comunicar a la DG MOVE, con copia a la IRU, cuántos vehículos ofrecen, de qué tipo, en qué estado y desde cuándo.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Empresas de autobús y autocar con vehículos retirados o a punto de retirarse, operadores municipales y autoridades de transporte.",
+ "review_note": "La petición a las empresas españolas y las condiciones proceden de la nota de Anetra. El llamamiento de la Comisión lo confirma la prensa profesional de otros países. Las cifras de la campaña anterior son de la Comisión Europea. No consta plazo ni cuántos autobuses se han ofrecido.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "La Comisión Europea pide 50 autobuses diésel retirados pero aptos para circular. Anetra traslada la petición a sus empresas. Qué vehículos valen.",
+ "seo_title": "La UE busca 50 autobuses usados para Ucrania",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "otro",
+   "outlet": "Anetra",
+   "published": "2026-12-15",
+   "title": "ANETRA se suma al llamamiento de la Comisión Europea para donar 50 autobuses a Ucrania",
+   "url": "https://anetra-informa.es/noticias/anetra-se-suma-al-llamamiento-de-la-comision-europea-para-donar-50-autobuses-a-ucrania/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Comisión Europea",
+   "published": "",
+   "title": "School buses for Ukraine",
+   "url": "https://commission.europa.eu/topics/eu-solidarity-ukraine/eu-assistance-ukraine/school-buses-ukraine_en"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Car & Bus News",
+   "published": "2026-11-13",
+   "title": "DG MOVE lance un appel pour l’Ukraine",
+   "url": "https://caretbusnews.fr/les-infos/autobus/dg-move-lance-un-appel-pour-lukraine/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "TransInfo",
+   "published": "2026-11-15",
+   "title": "Komisja Europejska szuka 50 autobusów dla Ukrainy. Apel do polskich przewoźników",
+   "url": "https://transinfo.pl/infobus/komisja-europejska-szuka-50-autobusow-dla-ukrainy-apel-do-polskich-przewoznikow/"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "autobus",
+ "subsector": "autobus",
+ "subtitle": "Sirven vehículos diésel ya retirados del servicio, si están en buen estado y pueden circular",
+ "summary": "La Comisión Europea quiere reunir 50 autobuses usados para ciudades ucranianas próximas al frente. La patronal española Anetra ha trasladado la petición a sus empresas, a través de la organización internacional IRU. Valen autobuses y autocares diésel que ya no se usen, en buen estado y aptos para circular. Bruselas se encarga de coordinar el traslado. No hay plazo publicado. Una campaña anterior, la de autobuses escolares, entregó más de 370 vehículos.",
+ "tags": [
+  "Anetra",
+  "Comisión Europea",
+  "Ucrania",
+  "IRU",
+  "donación de autobuses",
+  "autobuses usados"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2022-11",
+   "text": "La UE lanza la campaña de autobuses escolares para Ucrania"
+  },
+  {
+   "date": "2026-11-13",
+   "text": "La prensa del sector recoge la petición de 50 autobuses"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Anetra informa de que la ha trasladado a sus empresas"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "La Comisión Europea busca 50 autobuses usados para Ucrania y Anetra lo pide a sus empresas",
+ "why": "Da un destino a autobuses que ya están fuera de servicio pero aún pueden circular. La empresa no tiene que buscar receptor ni organizar el traslado: lo coordina la Comisión."
+}

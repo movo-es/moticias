@@ -1,0 +1,132 @@
+{
+ "actors": "Nurminen Logistics, operador finlandés de logística ferroviaria; su responsable de operaciones y ventas ferroviarias internacionales, Marjut Linnajärvi.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Nurminen Logistics quiere poner en marcha en el primer semestre de 2027 un tren directo de mercancías entre Suecia y España. Saldrá [una vez por semana](https://www.nurminenlogistics.com/en/newsroom/nurminen-logistics-expands-spain-new-office-barcelona) y tardará unos tres días y medio entre las terminales de Örebro y Barcelona. La empresa finlandesa lo anunció el 25 de noviembre, junto con la apertura de una oficina en Barcelona el 5 de enero.\n\nEl tren llevará contenedores y cajas móviles, con cargas completas o parciales. La compañía piensa en alimentos y otros productos de consumo de venta rápida.\n\nSu ejemplo es un envío de Valencia a Estocolmo: camión hasta Barcelona, tren hasta Örebro y camión hasta el destino. Serían unos cinco días y medio de puerta a puerta.\n\n## El calendario se abre\n\nEn octubre, Nurminen dijo al mercado que el servicio empezaría [a principios de 2027](https://www.inderes.dk/en/releases/correction-release-nurminen-logistics-plcs-business-review-q3-2026-international-rail-business-returned-revenue-to-growth) y que ya había registrado una filial en Barcelona. La nota de noviembre habla del primer semestre. En aquel informe añadía que su mercado español abarca también Portugal.\n\nLa empresa ya opera trenes directos entre Suecia e Italia, el modelo que quiere repetir.\n\n## Lo que falta\n\nEl anuncio no concreta la terminal de Barcelona, la empresa que pondrá la tracción, la capacidad del tren ni los precios. Tampoco da una fecha para la primera salida.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 69,
+ "event_date": "2026-11-25",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 41.3874,
+  "lon": 2.1686,
+  "place": "Barcelona"
+ },
+ "id": "nurminen-prepara-un-tren-semanal-entre-barcelona-y-suecia-q3jv",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Frecuencia inicial",
+   "source": "Nurminen Logistics, 25-11-2026",
+   "value": "Una salida por semana"
+  },
+  {
+   "label": "Örebro–Barcelona",
+   "source": "Nurminen Logistics, 25-11-2026",
+   "value": "Unos 3,5 días"
+  },
+  {
+   "label": "Valencia–Estocolmo, puerta a puerta",
+   "source": "Nurminen Logistics, 25-11-2026",
+   "value": "Unos 5,5 días"
+  },
+  {
+   "label": "Inicio previsto",
+   "source": "Nurminen Logistics, 25-11-2026",
+   "value": "Primer semestre de 2027"
+  }
+ ],
+ "key_fact": "Una salida por semana y unos 3,5 días entre Barcelona y Örebro",
+ "kicker": "Ferrocarril de mercancías · Servicios internacionales",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "logistica",
+ "modos": [
+  "tren-mercancias"
+ ],
+ "next": "La oficina de Barcelona abre el 5 de enero de 2027. Queda por fijar la fecha del primer tren, prevista para el primer semestre.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Exportadores de alimentación y gran consumo, transitarios, operadores de transporte intermodal, terminales ferroviarias de Barcelona y empresas de transporte por carretera con tráfico nórdico.",
+ "review_note": "Servicio, tiempos, frecuencia y calendario: nota de la empresa de 25-11-2026 y su informe trimestral al mercado de 22-10-2026. Son planes de la compañía; el servicio no ha empezado. No constan la terminal concreta, la empresa de tracción, la capacidad ni los precios.",
+ "risk": "rutinaria",
+ "section": "logistica",
+ "seo_description": "Nurminen Logistics prepara un tren semanal entre Barcelona y Örebro para el primer semestre de 2027. Tiempos, tipo de carga y lo que falta por saber.",
+ "seo_title": "Tren de mercancías semanal Barcelona–Suecia en 2027",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Nurminen Logistics",
+   "published": "2026-11-25",
+   "title": "Nurminen Logistics expands into Spain with a new office in Barcelona",
+   "url": "https://www.nurminenlogistics.com/en/newsroom/nurminen-logistics-expands-spain-new-office-barcelona"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Nurminen Logistics (comunicado a la Bolsa, en Inderes)",
+   "published": "2026-10-22",
+   "title": "Correction release: Nurminen Logistics Plc’s Business Review Q3 2026",
+   "url": "https://www.inderes.dk/en/releases/correction-release-nurminen-logistics-plcs-business-review-q3-2026-international-rail-business-returned-revenue-to-growth"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Vía Libre",
+   "published": "2026-12-15",
+   "title": "Nurminen Logistics estrenará un servicio ferroviario de mercancías directo entre Suecia y España en 2027",
+   "url": "https://www.vialibre-ffe.com/noticias.asp?not=50859&cs=oper"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "logistica-tierra",
+ "subsector": "ferrocarril de mercancías",
+ "subtitle": "Unirá las terminales de Barcelona y Örebro en unos tres días y medio. El arranque se espera en el primer semestre",
+ "summary": "Nurminen Logistics prepara un tren directo de mercancías entre Suecia y España, con salida semanal y unos tres días y medio de viaje entre las terminales de Örebro y Barcelona. Quiere empezar en el primer semestre de 2027. Llevará contenedores y cajas móviles, con carga completa o parcial, y cuenta con alimentos y otros productos de consumo. La empresa finlandesa abrirá oficina en Barcelona el 5 de enero. No ha dicho en qué terminal operará, quién pondrá la tracción ni qué capacidad tendrá el tren.",
+ "tags": [
+  "Nurminen Logistics",
+  "Barcelona",
+  "Örebro",
+  "Suecia",
+  "tren de mercancías",
+  "transporte intermodal"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "estado",
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2026-10-22",
+   "text": "Nurminen comunica al mercado que ha registrado una filial en Barcelona"
+  },
+  {
+   "date": "2026-11-25",
+   "text": "Anuncia la oficina y las características del tren"
+  },
+  {
+   "date": "2027-01-05",
+   "text": "Apertura de la oficina de Barcelona"
+  },
+  {
+   "date": "2027-06",
+   "text": "Fin del plazo previsto para el arranque del servicio"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "La finlandesa Nurminen prepara un tren semanal de mercancías entre Barcelona y Suecia para 2027",
+ "why": "Ofrece una alternativa al camión de larga distancia entre el Mediterráneo y Escandinavia. La empresa incluye Portugal en el mercado que quiere atender."
+}

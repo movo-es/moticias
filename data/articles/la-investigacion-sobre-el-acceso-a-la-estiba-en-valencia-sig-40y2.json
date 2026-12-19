@@ -1,0 +1,152 @@
+{
+ "actors": "Policía Nacional; el juez de instrucción de Valencia; el Centro Portuario de Empleo de Valencia; la Autoridad Portuaria de Valencia; la patronal Asoport.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "La Policía Nacional mantiene [abierta la investigación](https://www.diariodelpuerto.com/maritimo/la-policia-mantiene-abierta-la-operacion-contra-la-presunta-contratacion-irregular-de-estibadores-LF27112900) sobre la presunta contratación irregular de estibadores en el puerto de Valencia y no descarta más detenciones. La operación se ejecutó el 9 de diciembre. Hay 37 detenidos: 34 en Valencia, dos en Tenerife y uno en Sevilla. La causa está en instrucción y rige la presunción de inocencia.\n\n## Qué investiga la Policía\n\nSegún el [comunicado policial](https://www.diariodelpuerto.com/maritimo/la-policia-nacional-da-a-conocer-los-detalles-de-la-operacion-contra-la-presunta-contratacion-irregular-de-estibadores-MF27111278) del 15 de diciembre, el grupo investigado habría controlado el acceso al trabajo portuario desde la formación hasta el empleo fijo. La Policía habla de pagos de entre 60.000 y 90.000 euros por entrar en el llamado cupo de empresa. También sostiene que se alteraron más de 80 resoluciones en un proceso con 500 aspirantes.\n\nLos delitos que cita son pertenencia a organización criminal, corrupción entre particulares, falsificación documental, coacciones y revelación de secretos. Hubo nueve registros. La investigación [empezó en 2025](https://www.telecinco.es/noticias/valencia/20261215/cae-organizacion-narcotraficantes-colocaba-personas-puestos-estrategicos-puerto_18_020967557.html), a partir de otra operación contra el narcotráfico en el puerto.\n\n## Qué ha decidido el juez\n\nDe los 37 detenidos, [13 pasaron a disposición judicial](https://infopuertos.com/spider-prision-cupula-centro-portuario-empleo-valencia/). El 11 de diciembre el juez acordó [prisión provisional sin fianza](https://elmercantil.com/2026/12/11/prision-estiba-puerto-valencia-narcos/) para cuatro, por riesgo de reiteración delictiva. Entre ellos hay dos responsables del Centro Portuario de Empleo de Valencia, la entidad que cede estibadores a las terminales. Los otros nueve quedaron en libertad provisional, con comparecencias mensuales.\n\n## Las respuestas\n\nEl Centro Portuario de Empleo expresó confianza en la integridad de su equipo directivo, pidió respeto a la presunción de inocencia y aseguró que su actividad sigue con normalidad. La presidenta de la Autoridad Portuaria, Mar Chao, [ofreció colaboración](https://www.diariodelpuerto.com/maritimo/mar-chao-pide-agilidad-para-resolver-la-operacion-contra-la-presunta-contratacion-irregular-de-estibadores-KF27118277) a las fuerzas de seguridad. Recordó que los centros de empleo son entidades privadas, ajenas a la estructura del puerto. MOTICIAS no ha encontrado declaraciones públicas de las defensas.\n\nLa asociación de empresas Asoport ha pedido, a raíz del caso, la plena liberalización de la estiba.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 48,
+ "event_date": "2026-12-09",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 39.444,
+  "lon": -0.318,
+  "place": "Puerto de Valencia"
+ },
+ "id": "la-investigacion-sobre-el-acceso-a-la-estiba-en-valencia-sig-40y2",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Detenidos",
+   "source": "Policía Nacional, en Diario del Puerto, 15-12-2026",
+   "value": "37"
+  },
+  {
+   "label": "En prisión provisional",
+   "source": "El Mercantil, 11-12-2026",
+   "value": "4"
+  },
+  {
+   "label": "En libertad provisional",
+   "source": "El Mercantil, 11-12-2026",
+   "value": "9"
+  },
+  {
+   "label": "Registros",
+   "source": "Policía Nacional, en Diario del Puerto, 15-12-2026",
+   "value": "9"
+  }
+ ],
+ "key_fact": "37 detenidos y cuatro en prisión provisional en una causa aún en instrucción",
+ "kicker": "Puertos · Estiba",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "La Policía no descarta nuevas detenciones. La instrucción no tiene fecha de cierre conocida.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Empresas estibadoras, terminales, navieras, centros portuarios de empleo, sindicatos y autoridades portuarias.",
+ "review_note": "Los hechos proceden del comunicado de la Policía Nacional y de la decisión del juez, leídos a través de varios medios que coinciden en las cifras. Son hechos investigados, no probados: la causa está en instrucción y no hay sentencia. No se nombra a los detenidos. No se han encontrado declaraciones de sus defensas.",
+ "risk": "critica",
+ "section": "mar",
+ "seo_description": "La Policía mantiene abierta la investigación sobre el acceso a la estiba en el puerto de Valencia. Cuatro detenidos están en prisión provisional.",
+ "seo_title": "Estiba en Valencia: 37 detenidos y causa abierta",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Diario del Puerto",
+   "published": "2026-12-15",
+   "title": "La Policía Nacional da a conocer los detalles de la operación contra la presunta contratación irregular de estibadores",
+   "url": "https://www.diariodelpuerto.com/maritimo/la-policia-nacional-da-a-conocer-los-detalles-de-la-operacion-contra-la-presunta-contratacion-irregular-de-estibadores-MF27111278"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Diario del Puerto",
+   "published": "2026-12-16",
+   "title": "La Policía mantiene abierta la operación contra la presunta contratación irregular de estibadores",
+   "url": "https://www.diariodelpuerto.com/maritimo/la-policia-mantiene-abierta-la-operacion-contra-la-presunta-contratacion-irregular-de-estibadores-LF27112900"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "El Mercantil",
+   "published": "2026-12-11",
+   "title": "La justicia decreta prisión provisional sin fianza para la cúpula de la estiba valenciana",
+   "url": "https://elmercantil.com/2026/12/11/prision-estiba-puerto-valencia-narcos/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Telecinco",
+   "published": "2026-12-15",
+   "title": "Cae una organización de narcotraficantes que colocaba a personas de su confianza en puestos estratégicos del Puerto de Valencia",
+   "url": "https://www.telecinco.es/noticias/valencia/20261215/cae-organizacion-narcotraficantes-colocaba-personas-puestos-estrategicos-puerto_18_020967557.html"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "InfoPuertos",
+   "published": "2026-12-13",
+   "title": "Cárcel para la cúpula del empleo portuario de Valencia por el caso Spider",
+   "url": "https://infopuertos.com/spider-prision-cupula-centro-portuario-empleo-valencia/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Diario del Puerto",
+   "published": "2026-12-16",
+   "title": "Mar Chao pide agilidad para resolver la operación contra la presunta contratación irregular de estibadores",
+   "url": "https://www.diariodelpuerto.com/maritimo/mar-chao-pide-agilidad-para-resolver-la-operacion-contra-la-presunta-contratacion-irregular-de-estibadores-KF27118277"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "La Policía atribuye al grupo investigado la venta de plazas y la alteración de una selección de personal. El Centro Portuario de Empleo defiende a su equipo",
+ "summary": "La Policía Nacional mantiene abierta la investigación sobre la presunta contratación irregular de estibadores en el puerto de Valencia. La operación del 9 de diciembre suma 37 detenidos. El juez ha enviado a cuatro a prisión provisional y ha dejado a otros nueve en libertad con comparecencias. La Policía habla de pagos por plazas y de una selección alterada. El Centro Portuario de Empleo defiende la integridad de su equipo. La causa está en instrucción.",
+ "tags": [
+  "estiba",
+  "puerto de Valencia",
+  "Centro Portuario de Empleo de Valencia",
+  "Policía Nacional",
+  "Asoport",
+  "Autoridad Portuaria de Valencia"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "comunidad-valenciana",
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-09",
+   "text": "La Policía Nacional ejecuta la operación"
+  },
+  {
+   "date": "2026-12-11",
+   "text": "El juez acuerda prisión provisional para cuatro detenidos y libertad provisional para nueve"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "La Policía difunde los detalles y mantiene abierta la investigación"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "La investigación sobre el acceso a la estiba en Valencia sigue abierta, con 37 detenidos y cuatro en prisión",
+ "why": "El centro de empleo es la vía por la que las terminales obtienen estibadores. La causa cuestiona cómo se ha entrado en esa plantilla y reabre el debate sobre el modelo de la estiba."
+}

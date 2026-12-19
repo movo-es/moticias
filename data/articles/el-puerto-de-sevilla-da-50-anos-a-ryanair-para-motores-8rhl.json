@@ -1,0 +1,167 @@
+{
+ "actors": "La Autoridad Portuaria de Sevilla, que otorga la concesión; Negocios Raiseber, filial de Ryanair y titular; Ryanair, que anuncia la inversión.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "El Consejo de Administración de la Autoridad Portuaria de Sevilla ha aprobado la concesión del suelo donde Ryanair instalará su centro de mantenimiento de motores. Son [96.364 metros cuadrados en el polígono Torrecuéllar](https://www.cadenadesuministro.es/transporte-maritimo/el-puerto-de-sevilla-da-luz-verde-a-la-concesion-para-el-nuevo-centro-de-motores-de-ryanair_1520401_102.html), en la Zona Franca, por 50 años. El titular es Negocios Raiseber, filial de la aerolínea. El acuerdo salió de la última reunión del año, [según se conoció el 17 de diciembre](https://www.diariodelpuerto.com/maritimo/sevilla-aprueba-la-concesion-para-el-centro-de-motores-de-ryanair-NG27124393).\n\n## El trámite\n\nLa Autoridad Portuaria abrió la [competencia de proyectos en el BOE del 8 de septiembre](https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-29133), con un mes para presentar solicitudes alternativas, y la [información pública el 15 de octubre](https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-33525). Los dos anuncios hablaban de una parcela de «unos 94.600 m²». La superficie concedida es unos 1.760 metros cuadrados mayor.\n\nEl objeto que figura en el BOE va más allá del taller. Incluye reparación, certificación y pruebas de motores, y también venta de repuestos, formación y desarrollo de software.\n\n## El proyecto\n\nRyanair [anunció la elección de Sevilla en noviembre](https://www.aviationpros.com/aircraft-maintenance-technology/mros-repair-shops/press-release/55419826/ryanair-announces-new-engine-mro-in-seville-with-500-million-investment). Calcula una inversión de 500 millones de euros, más de 600 empleos y unas 400 revisiones completas de motor al año. Prevé empezar a construir a principios de 2027 y operar en 2029.\n\nEn la misma sesión, el consejo concedió 17.487 metros cuadrados a Cox para su nueva sede y el [astillero de reparación de buques a AG Sevilla Shipyard](https://www.diarioelcanal.com/ryanair-tendra-un-centro-para-el-mantenimiento-de-motores-en-el-puerto-de-sevilla/), por 25 años prorrogables cinco más.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 23,
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 37.335,
+  "lon": -5.995,
+  "place": "Puerto de Sevilla"
+ },
+ "id": "el-puerto-de-sevilla-da-50-anos-a-ryanair-para-motores-8rhl",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Superficie",
+   "source": "Cadena de Suministro, 18-12-2026",
+   "value": "96.364 m²"
+  },
+  {
+   "label": "Plazo",
+   "source": "Diario del Puerto, 17-12-2026",
+   "value": "50 años"
+  },
+  {
+   "label": "Inversión prevista",
+   "source": "Ryanair, nota recogida por AviationPros, 19-11-2026",
+   "value": "500 millones de euros"
+  },
+  {
+   "label": "Empleo previsto",
+   "source": "Ryanair, nota recogida por AviationPros, 19-11-2026",
+   "value": "más de 600 puestos"
+  }
+ ],
+ "key_fact": "50 años de concesión sobre 96.364 m² en la Zona Franca del Puerto de Sevilla",
+ "kicker": "Concesiones · Mantenimiento aeronáutico",
+ "kind": "noticia",
+ "medio": "aire",
+ "modo": "aire",
+ "modos": [
+  "aerolineas"
+ ],
+ "next": "El otorgamiento debe publicarse en el BOE, donde constarán las tasas de ocupación y de actividad. Ryanair prevé iniciar las obras a principios de 2027 y la actividad en 2029.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Talleres y proveedores aeronáuticos, aerolíneas que contratan revisiones de motor, operadores y concesionarios del Puerto de Sevilla, y administraciones andaluzas.",
+ "review_note": "El expediente, el solicitante y el objeto proceden de dos anuncios del BOE (8-9-2026 y 15-10-2026). La aprobación, la superficie definitiva y el plazo, de medios profesionales que informan del consejo de la Autoridad Portuaria; su nota original no se ha podido consultar. Inversión, empleo y calendario son previsiones de Ryanair. No constan el día exacto de la sesión ni las tasas de la concesión. La diferencia de superficie es un cálculo propio.",
+ "risk": "rutinaria",
+ "section": "aire",
+ "seo_description": "El Puerto de Sevilla concede a una filial de Ryanair 96.364 m² por 50 años para su centro de motores. Obras en 2027, apertura prevista en 2029.",
+ "seo_title": "Ryanair: 50 años de concesión en el Puerto de Sevilla",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-09-08",
+   "title": "Anuncio de competencia de proyectos, Negocios Reiseber SL (C2026_33), BOE-B-2026-29133",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-29133"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-10-15",
+   "title": "Anuncio de información pública, Negocios Raiseber, S.L.U. (C2026_33), BOE-B-2026-33525",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-33525"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-07-31",
+   "title": "Resolución de otorgamiento de otra concesión del Puerto de Sevilla, BOE-B-2026-25787 (referencia del artículo 85.7 de la Ley de Puertos)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-25787"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Diario del Puerto",
+   "published": "2026-12-17",
+   "title": "Sevilla aprueba la concesión para el centro de motores de Ryanair",
+   "url": "https://www.diariodelpuerto.com/maritimo/sevilla-aprueba-la-concesion-para-el-centro-de-motores-de-ryanair-NG27124393"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "El Canal",
+   "published": "2026-12-17",
+   "title": "Ryanair tendrá un centro para el mantenimiento de motores en el puerto de Sevilla",
+   "url": "https://www.diarioelcanal.com/ryanair-tendra-un-centro-para-el-mantenimiento-de-motores-en-el-puerto-de-sevilla/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Cadena de Suministro",
+   "published": "2026-12-18",
+   "title": "El puerto de Sevilla da luz verde a la concesión para el nuevo centro de motores de Ryanair",
+   "url": "https://www.cadenadesuministro.es/transporte-maritimo/el-puerto-de-sevilla-da-luz-verde-a-la-concesion-para-el-nuevo-centro-de-motores-de-ryanair_1520401_102.html"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "AviationPros",
+   "published": "2026-11-19",
+   "title": "Ryanair Announces New Engine MRO in Seville with €500 Million Investment (nota de prensa)",
+   "url": "https://www.aviationpros.com/aircraft-maintenance-technology/mros-repair-shops/press-release/55419826/ryanair-announces-new-engine-mro-in-seville-with-500-million-investment"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "aerolineas",
+ "subsector": "aéreo",
+ "subtitle": "La aerolínea prevé empezar las obras a comienzos de 2027 y abrir en 2029, con 500 millones de inversión",
+ "summary": "La Autoridad Portuaria de Sevilla ha aprobado la concesión a Negocios Raiseber, filial de Ryanair, de 96.364 metros cuadrados en el polígono Torrecuéllar, en la Zona Franca, durante 50 años. Allí irá un centro de mantenimiento de motores de avión con una inversión prevista de 500 millones de euros y más de 600 empleos. La aerolínea quiere empezar las obras a principios de 2027 y operar en 2029.",
+ "tags": [
+  "Ryanair",
+  "Autoridad Portuaria de Sevilla",
+  "Puerto de Sevilla",
+  "mantenimiento de motores",
+  "concesiones portuarias",
+  "Zona Franca de Sevilla"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones"
+ ],
+ "territorios": [
+  "andalucia"
+ ],
+ "timeline": [
+  {
+   "date": "2026-09-08",
+   "text": "El BOE abre la competencia de proyectos"
+  },
+  {
+   "date": "2026-10-15",
+   "text": "El BOE publica la información pública"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "Se conoce la aprobación de la concesión"
+  },
+  {
+   "date": "2027",
+   "text": "Inicio previsto de las obras, a principios de año"
+  },
+  {
+   "date": "2029",
+   "text": "Entrada en servicio prevista"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El Puerto de Sevilla concede a Ryanair 96.364 metros cuadrados durante 50 años para su centro de motores",
+ "why": "La aerolínea ya tiene el suelo para un taller que prevé hacer unas 400 revisiones de motor al año. El puerto compromete casi diez hectáreas durante medio siglo."
+}

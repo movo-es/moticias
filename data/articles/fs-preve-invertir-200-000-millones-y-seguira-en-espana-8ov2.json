@@ -1,0 +1,165 @@
+{
+ "actors": "Ferrovie dello Stato Italiane y su consejero delegado, Gianpiero Strisciuglio; RFI, gestor de la red ferroviaria; Anas, de la viaria; Trenitalia, accionista mayoritario de Ilsa (Iryo).",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Ferrovie dello Stato (FS), el grupo ferroviario público italiano, prevé [invertir 200.000 millones de euros hasta 2036](https://www.fsitaliane.it/it/media/comunicati-stampa/2026/12/15/gruppofs-200-miliardi-investimenti-entro-2036-per-rilancio-ferrovie.html). Su consejero delegado, Gianpiero Strisciuglio, presentó el 15 de diciembre en Roma el plan industrial 2027-2031.\n\nFS gestiona también carreteras. Para Anas, con unos 33.000 kilómetros de red viaria, el plan prevé 43.200 millones en diez años; la nota no aclara si esa partida está dentro de los 200.000. El gestor ferroviario, RFI, invertirá 13.700 millones en 2027. A las estaciones irán 500 millones al año.\n\n## España\n\nLa nota del plan no cita a España ni a Iryo. Sí habló de ello Strisciuglio. Según [el medio corporativo del grupo](https://www.fsnews.it/it/focus-on/corporate/2026/12/16/ad-fs-strisciuglio-piano-industriale-core-business.html), confirmó la voluntad de mantener la presencia en el mercado español y de revisar su posicionamiento a la vista de cómo evolucione. No consta en qué consistirá esa revisión ni cuándo se hará. FS controla el 51 % de Ilsa, la sociedad que opera Iryo, [a través de Trenitalia](https://www.quotidiano.net/economia/la-strategia-di-business-di-iryo-in-profondo-rosso-bl3oos9l).\n\n## Fuera de Italia\n\n- **Alemania**: Frecciarossa Roma-Múnich y Milán-Múnich antes de que acabe el verano de 2027, con extensión a Nápoles y Berlín desde 2028.\n- **Francia**: 19 trenes nuevos de alta velocidad.\n- **París-Londres**: proyecto con posible arranque en 2030, según el medio del grupo.\n\n## Las cuentas\n\nPara 2031, FS se fija 23.400 millones de ingresos, 3.800 de ebitda y 600 de resultado neto. La deuda neta empezaría a bajar en 2028. La bruta llegó a 17.000 millones en 2025, [según publica la prensa italiana](https://www.avvenire.it/economia/strisciuglio-gruppo-fs-non-prevediamo-aumenti-dei-prezzi-dei-biglietti_117223).\n\nEn material rodante, el objetivo son 74 Frecciarossa de nueva generación en circulación en 2031.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": 21,
+ "event_date": "2026-12-15",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 41.9028,
+  "lon": 12.4964,
+  "place": "Roma"
+ },
+ "id": "fs-preve-invertir-200-000-millones-y-seguira-en-espana-8ov2",
+ "image": {
+  "alt": "Tren Frecciarossa 1000 de Iryo, operador controlado por el grupo FS, en una vía de alta velocidad (imagen de archivo)",
+  "credit": "Javier Perez Montes",
+  "license": "CC BY-SA 4.0",
+  "orig_src": "img/iryo-frecciarossa-109.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Iryo_Class_109_-_Frecciarossa_1000_-_Parque_Lineal_del_Manzanares_-_Section_II_-_Madrid_03.jpg",
+  "src": "img/iryo-frecciarossa-109.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Inversión del grupo hasta 2036",
+   "source": "FS, 15-12-2026",
+   "value": "200.000 M€"
+  },
+  {
+   "label": "Inversión de RFI en 2027",
+   "source": "FS, 15-12-2026",
+   "value": "13.700 M€"
+  },
+  {
+   "label": "Red viaria de Anas, diez años",
+   "source": "FS, 15-12-2026",
+   "value": "43.200 M€"
+  },
+  {
+   "label": "Resultado neto previsto en 2031",
+   "source": "FS, 15-12-2026",
+   "value": "600 M€"
+  },
+  {
+   "label": "Participación en Ilsa (Iryo)",
+   "source": "Quotidiano Nazionale, 28-10-2026",
+   "value": "51 %"
+  }
+ ],
+ "key_fact": "200.000 millones de euros de inversión en diez años",
+ "kicker": "Alta velocidad · Empresas",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
+ "next": "Los trenes a Múnich deben empezar antes de que acabe el verano de 2027. La revisión de la posición en España no tiene fecha publicada.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T15:07:00+01:00",
+ "published_time": "15:07",
+ "relevance": "MEDIA",
+ "relevance_for": "Operadores de alta velocidad en España, Adif, fabricantes de trenes, inversores y responsables de servicios ferroviarios internacionales.",
+ "review_note": "Inversión, plazos y objetivos económicos: nota oficial del grupo FS de 15-12-2026. Lo relativo a España: medio corporativo del grupo, de 16-12-2026, coincidente con Avvenire. El 51 % de Ilsa y la deuda bruta: prensa italiana. El grupo no ha publicado el documento completo del plan; no consta el reparto de los 200.000 millones ni el alcance de la revisión en España.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "El plan 2027-2031 del grupo italiano FS, accionista de Iryo: 200.000 millones de inversión, trenes a Múnich en 2027 y posición en España en revisión.",
+ "seo_title": "FS: 200.000 millones hasta 2036 y seguirá en España",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Gruppo FS",
+   "published": "2026-12-15",
+   "title": "Gruppo FS: 200 miliardi di investimenti entro il 2036 per il rilancio delle Ferrovie",
+   "url": "https://www.fsitaliane.it/it/media/comunicati-stampa/2026/12/15/gruppofs-200-miliardi-investimenti-entro-2036-per-rilancio-ferrovie.html"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "FS News",
+   "published": "2026-12-16",
+   "title": "AD FS Strisciuglio: «Per questo Piano Industriale ripartiamo dal nostro core business»",
+   "url": "https://www.fsnews.it/it/focus-on/corporate/2026/12/16/ad-fs-strisciuglio-piano-industriale-core-business.html"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Avvenire",
+   "published": "2026-12-15",
+   "title": "Strisciuglio (Gruppo Fs): non prevediamo aumenti dei prezzi dei biglietti",
+   "url": "https://www.avvenire.it/economia/strisciuglio-gruppo-fs-non-prevediamo-aumenti-dei-prezzi-dei-biglietti_117223"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Prima Pagina News",
+   "published": "2026-12-15",
+   "title": "Piano industriale FS, 200 miliardi di investimenti e conti da risanare",
+   "url": "https://www.primapaginanews.it/infrastrutture/piano-industriale-fs-200-miliardi-di-investimenti-e-conti-da-risanare-23848/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Quotidiano Nazionale",
+   "published": "2026-10-28",
+   "title": "Cos’è Iryo, la società ferroviaria coinvolta nell’incidente in Spagna",
+   "url": "https://www.quotidiano.net/economia/la-strategia-di-business-di-iryo-in-profondo-rosso-bl3oos9l"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
+ "subsector": "ferrocarril",
+ "subtitle": "El plan 2027-2031 lleva los Frecciarossa a Múnich en 2027 y 19 trenes nuevos a Francia. La nota oficial no menciona a Iryo",
+ "summary": "Ferrovie dello Stato (FS) presentó el 15 de diciembre su plan 2027-2031, con 200.000 millones de euros de inversión hasta 2036. Prevé Frecciarossa a Múnich en 2027 y 19 trenes nuevos para Francia. La nota oficial no cita a España. El consejero delegado dijo que el grupo seguirá en el país, donde controla el 51 % de Iryo, pero que revisará su posicionamiento.",
+ "tags": [
+  "Ferrovie dello Stato",
+  "Trenitalia",
+  "Iryo",
+  "Frecciarossa",
+  "alta velocidad",
+  "RFI",
+  "Gianpiero Strisciuglio"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas",
+  "infraestructuras"
+ ],
+ "territorios": [
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-15",
+   "text": "FS presenta en Roma el plan industrial 2027-2031"
+  },
+  {
+   "date": "2027",
+   "text": "Primeros Frecciarossa a Múnich, antes de que acabe el verano"
+  },
+  {
+   "date": "2028",
+   "text": "Extensión prevista a Nápoles y Berlín; la deuda neta empieza a bajar"
+  },
+  {
+   "date": "2031",
+   "text": "650 nuevas puestas en servicio en la red y 74 Frecciarossa de nueva generación"
+  },
+  {
+   "date": "2036",
+   "text": "Horizonte de los 200.000 millones"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El grupo italiano FS prevé invertir 200.000 millones hasta 2036 y seguirá en España, aunque revisará su posición",
+ "why": "El accionista de control de uno de los tres operadores de alta velocidad en España mantiene su presencia, pero deja abierta la forma. Las novedades internacionales concretas del plan están en Alemania y Francia."
+}
