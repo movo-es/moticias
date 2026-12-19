@@ -1,14 +1,21 @@
 # Capacidad: pieza (noticia, análisis, reportaje)
 
 ## Requisito: profundidad
-Toda pieza publicada tiene `body_md` de fondo (noticia 1.000–1.500 palabras; análisis 900–1.300; reportaje 1.800–2.500), `key_data` (4–8), `timeline` (4–10) y `sources` (6–12, al menos 2 oficiales con `published` y `accessed`).
+Toda pieza publicada tiene `body_md` (noticia cotidiana, sin mínimo de palabras; análisis 900–1.300; reportaje 1.800–2.500), `key_data` (4–8), `timeline` (4–10) y `sources` (6–12, al menos 2 oficiales con `published` y `accessed`).
 
 #### Escenario: pieza incompleta
 - CUANDO una pieza carece de `body_md`, `key_data` o `timeline`
 - ENTONCES no se publica.
 
+## Requisito: extensión según el tipo (decisión de Rainer, 19-12-2026, cambio `extension-por-tipo`)
+Las noticias cotidianas pueden ser mucho más cortas de mil palabras. Las mil palabras solo se exigen a los artículos, reportajes y columnas de fondo.
+
+#### Escenario: noticia cotidiana con pocos hechos
+- CUANDO los hechos verificados de una noticia se cuentan en pocas palabras
+- ENTONCES se publica con esa extensión, sin relleno, y el aviso al editor jefe no lo señala como un defecto.
+
 ## Requisito: estructura y bloques
-Título en tres niveles (`kicker`, `title` ≤ 110 caracteres, `subtitle`) y los cinco bloques (`summary` 60–110 palabras, `actors`, `relevance_for`, `why`, `next`) más `key_fact`. El cuerpo abre con el hecho (fecha, lugar, cifra, quién decide) y sigue con 5–8 secciones `##` de una a tres palabras; cierra con «Lo que hay que vigilar», sin moraleja.
+Título en tres niveles (`kicker`, `title` ≤ 110 caracteres, `subtitle`) y los cinco bloques (`summary` 60–110 palabras, `actors`, `relevance_for`, `why`, `next`) más `key_fact`. El cuerpo abre con el hecho (fecha, lugar, cifra, quién decide) y, en las piezas de fondo, sigue con 5–8 secciones `##` de una a tres palabras y cierra con «Lo que hay que vigilar», sin moraleja; una noticia corta lleva solo las secciones que ayuden a leerla, o ninguna.
 
 ## Requisito: «Guía rápida» al principio (decisión de Rainer, 30-11-2026)
 Los cinco bloques se publican como «Guía rápida» al principio de la pieza, antes del texto, en todas las piezas; su «De qué trata» es la respuesta directa (speakable) y no se repite aparte.

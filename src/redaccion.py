@@ -26,7 +26,7 @@ ENFOQUES = {
     "operadores": "Reescribe con el enfoque de un operador de transporte (autobús, ferrocarril, marítimo o aéreo): qué cambia en su cuenta de resultados, en sus contratos o en su operación, y qué tiene que hacer ahora.",
     "empresas": "Reescribe con el enfoque de una empresa o gran centro de trabajo (movilidad al trabajo, logística, viajes de empresa): qué le obliga o le conviene y en qué plazo.",
     "territorio": "Reescribe poniendo delante el territorio afectado: qué cambia en esa comunidad o ese municipio, para quién y desde cuándo.",
-    "directo": "Reescribe más directo y claro: titular que diga el hecho y su consecuencia, frases más cortas, sin bajar de 1.000 palabras de texto ni perder ningún dato.",
+    "directo": "Reescribe más directo y claro: titular que diga el hecho y su consecuencia, frases más cortas, sin relleno y sin perder ningún dato.",
     "titular": "Cambia solo el titular, el subtítulo y la respuesta directa para que digan mejor el hecho y por qué importa; deja lo demás igual.",
 }
 

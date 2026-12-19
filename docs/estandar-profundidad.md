@@ -1,6 +1,10 @@
 # MOTICIAS · Estándar de profundidad para cada pieza (edición nº 1, 4-11-2026)
 
-MOTICIAS es un portal profesional de transporte de personas (tierra, mar y aire) para decisores: directivos de operadores, administraciones, reguladores, consultores, juristas. Referencias de calidad: Railway Gazette, Flightglobal, Lloyd's List, Tagesspiegel Background. Las piezas de resumen de 350 palabras fueron rechazadas por el editor jefe por superficiales. Cada pieza es un reportaje de fondo con hechos verificados, cifras con fuente, marco legal exacto y calendario. No debe notarse que lo escribe una inteligencia artificial.
+MOTICIAS es un portal profesional de transporte de personas (tierra, mar y aire) para decisores: directivos de operadores, administraciones, reguladores, consultores, juristas. Referencias de calidad: Railway Gazette, Flightglobal, Lloyd's List, Tagesspiegel Background. Cada pieza lleva hechos verificados, cifras con fuente, marco legal exacto cuando lo hay y calendario.
+
+**Extensión (decisión de Rainer, 19-12-2026, cambio `extension-por-tipo`).** Las noticias cotidianas pueden ser mucho más cortas de mil palabras, sin mínimo: terminan cuando se acaban los hechos. Las mil palabras solo se exigen a los artículos, reportajes y columnas de fondo, cada uno con su horquilla (`docs/manual-operativo.md`, campo `body_md`). Una noticia corta no es un resumen superficial: dice qué ha pasado, quién decide, la cifra, la fuente y qué cambia. Nunca se rellena para ganar longitud ni se presenta la brevedad como un defecto en el aviso al editor jefe.
+
+ No debe notarse que lo escribe una inteligencia artificial.
 
 ## Entrada y salida (cuando se profundiza una pieza ya existente)
 
@@ -10,7 +14,7 @@ MOTICIAS es un portal profesional de transporte de personas (tierra, mar y aire)
 ```json
 {
   "id": "<mismo id>",
-  "body_md": "<reportaje en Markdown, 1.000–1.500 palabras (700–900 solo si los hechos verificables no dan para más)>",
+  "body_md": "<texto en Markdown; noticia cotidiana: sin mínimo, lo que pidan los hechos; reportaje o artículo de fondo: desde 1.000 palabras>",
   "key_data": [{"label": "Importe de licitación", "value": "51,54 M€ (IVA excluido)", "source": "BOE-B-2026-35338, 29-10-2026"}],
   "timeline": [{"date": "2026-10-29", "text": "Publicación del anuncio en el BOE"}],
   "sources": [{"kind": "oficial", "outlet": "BOE", "title": "…", "url": "https://…", "published": "2026-10-29", "accessed": "2026-11-04"}],
@@ -37,7 +41,7 @@ MOTICIAS es un portal profesional de transporte de personas (tierra, mar y aire)
 
 Markdown admitido: `##` para secciones, `**negrita**`, `*cursiva*`, enlaces `[texto](url)`, `>` cita con atribución, `>>` cita destacada (una por pieza como máximo), listas `- ` solo en «El calendario» y en «Las cifras». Sin tablas, sin `#` de primer nivel, sin líneas horizontales.
 
-Primer párrafo (sin título): el hecho en dos o tres frases, con fecha, lugar, importe o cifra principal y quién decide. Después, de cinco a ocho secciones con título de una a tres palabras, elegidas según la pieza:
+Primer párrafo (sin título): el hecho en dos o tres frases, con fecha, lugar, importe o cifra principal y quién decide. Después, en las piezas de fondo, de cinco a ocho secciones con título de una a tres palabras, elegidas según la pieza; en una noticia corta, solo las que ayuden a leerla, o ninguna:
 
 - **Los hechos**: qué se ha decidido, publicado o anunciado; con el documento exacto (referencia, fecha, órgano).
 - **El contexto**: antecedentes de la línea, contrato, norma o empresa; qué pasó antes y por qué se llega aquí; cifras del sector.
@@ -63,5 +67,5 @@ Profesional del sector que escribe para quien decide. Frases cortas. Párrafos d
 ## Comprobación final de cada pieza
 
 - Valida el JSON (`python3 -I -c "import json;json.load(open('…'))"`).
-- Cuenta palabras del `body_md`; comprueba que cada cifra del texto aparece respaldada en `sources` o `key_data`.
+- Cuenta palabras del `body_md` solo en las piezas de fondo; comprueba que cada cifra del texto aparece respaldada en `sources` o `key_data`.
 - Relee buscando las frases prohibidas y los tics de redacción automática; corrígelos.

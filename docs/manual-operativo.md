@@ -38,7 +38,7 @@ Colección `articles/{id}` — una pieza (noticia, análisis o reportaje):
 | `kicker`, `title`, `subtitle` | Tema general y sector · Título · Subtítulo (formato obligatorio) |
 | `summary`, `actors`, `relevance_for`, `why`, `next` | Los cinco bloques obligatorios: de qué trata, protagonistas, para quién es relevante, por qué importa, qué puede pasar ahora |
 | `key_fact` | El dato que sostiene la pieza (cifra, fecha, referencia) |
-| `body_md` | El reportaje de fondo en Markdown (## secciones, **negrita**, > cita, >> cita destacada). Obligatorio en toda pieza: 1.000–1.500 palabras en noticias, 900–1.300 en el análisis, 1.800–2.500 en reportajes. Los enlaces, solo `https://…`: el portal no convierte `[texto](#a-…)` |
+| `body_md` | El texto en Markdown (## secciones, **negrita**, > cita, >> cita destacada). Obligatorio en toda pieza. Extensión: noticias cotidianas, sin mínimo, lo que pidan los hechos (decisión de Rainer, 19-12-2026, cambio `extension-por-tipo`); análisis, 900–1.300 palabras; reportajes, 1.800–2.500. Los enlaces, solo `https://…`: el portal no convierte `[texto](#a-…)` |
 | `key_data` | Cifras clave: lista de `{label, value, source}` (4–8) que la página muestra en la columna lateral |
 | `timeline` | Cronología: lista de `{date, text}` (4–10) pasados y futuros; los futuros se marcan en color |
 | `scope` | Ámbito del análisis (rotación diaria) |
@@ -118,7 +118,7 @@ Forma: 900–1.300 palabras; entrada que fija el hecho en dos frases; después s
 Corre cada día a las 07:05 (hora de Madrid) en una sesión nueva. El texto completo está en `docs/tarea-edicion-diaria.md`; en Claude Code es el comando `/edicion-diaria`. Pasos:
 
 1. Lee este manual, `docs/estandar-profundidad.md` y `docs/ediciones.md`; lee en la base `settings/site`, la última `editions/*` y los `articles` de la última semana.
-2. Barrido de noticias (WebSearch y RSS de `portal/data/sources.json`): tierra, mar, aire, regulación, licitaciones (TED y PLACSP), nombramientos. Selección de 5 a 8 piezas nuevas con fuente primaria, cada una desarrollada como reportaje de fondo (1.000–1.500 palabras, cifras clave y cronología).
+2. Barrido de noticias (WebSearch y RSS de `portal/data/sources.json`): tierra, mar, aire, regulación, licitaciones (TED y PLACSP), nombramientos. Selección de 5 a 8 piezas nuevas con fuente primaria, cada una con cifras clave y cronología; las noticias cotidianas, tan cortas como pidan los hechos, y las mil palabras solo en las piezas de fondo.
 3. Barrido del BOE con la API de datos abiertos (`src/boe_sweep.py`): el BOE del día (sale hacia las 07:00–07:30; se espera hasta las 07:50) y los días no barridos desde el último `boe_range`. Filtro por departamento (Transportes) y palabras clave de transporte de viajeros; clasificación por modos; de 5 a 15 referencias curadas con nota; plazos a `agenda`; serie diaria para el gráfico. Boletines y plazos nuevos llevan `edicion` con la fecha del día.
 4. Análisis del día según el apartado 5.
 5. Fotos: Openverse (`license_type=commercial`, preferencia por Flickr), comprobación visual, `upload_asset` al artefacto y crédito en `image`.

@@ -1,0 +1,3 @@
+- [x] Cambiar la regla en CLAUDE.md, docs, comandos, specs y el enfoque «directo» del gestor
+- [x] Comprobar que no queda ningún texto vigente que exija mil palabras a una noticia
+- [x] Pasar las pruebas sin red
