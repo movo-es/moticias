@@ -125,3 +125,4 @@ Una línea por edición: fecha · número · apertura · análisis (ámbito) · 
 - 2026-12-19 · fuera de edición · desde el gestor · el-tranvia-de-vitoria-a-zabalgana-tres-tramos-en-obras-2027-dtn4 (encargo 86; a la espera de foto)
 - 2026-12-19 · fuera de edición · desde el gestor · madrid-redacta-el-proyecto-de-la-linea-11-hasta-leganes-33fv (encargo 87; a la espera de foto)
 - 2026-12-19 · corrección · el-gobierno-prorroga-a-2027-el-limite-de-125000-euros-que-ma-g780: el Real Decreto-ley 16/2025 estaba derogado desde el 27 de enero
+- 2026-12-19 · fuera de edición · a petición del editor jefe · renfe-y-aena-confirman-el-robo-de-datos-en-sus-sistemas-v6nd (crítica: robo de datos en empresas con nombre; avisos oficiales de Renfe y Aena)

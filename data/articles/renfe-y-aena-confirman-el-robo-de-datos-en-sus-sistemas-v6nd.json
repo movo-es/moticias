@@ -1,0 +1,158 @@
+{
+ "actors": "Renfe Viajeros y Aena; la Guardia Civil, en el caso de Renfe; la Policía Nacional, en el de Aena; la Agencia Española de Protección de Datos.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Renfe y Aena han confirmado en tres días dos robos de datos. En Renfe, los atacantes se llevaron [correos, teléfonos, números de la tarjeta Más Renfe y contraseñas cifradas](https://www.renfe.com/es/es/ayuda/notificacion-personas-afectadas) de usuarios registrados en su web. En Aena salió [información de varios repositorios de documentos](https://www.aena.es/es/prensa/comunicado-de-prensa-de-aena-del-16-12-2026.html). Ninguna de las dos ha dicho cuántas personas están afectadas.\n\nLas investigaciones [no han acreditado una conexión directa](https://www.infobae.com/espana/agencias/2026/12/18/una-oleada-de-ciberataques-golpea-a-empresas-espanolas-entre-ellas-renfe-aena-o-la-liga/) entre los ataques de estos días a empresas españolas, según EFE.\n\n## Renfe\n\nEl aviso es de Renfe Viajeros. El acceso empezó el 11 de diciembre, los datos salieron el 13 y la empresa lo detectó el 14. Lo hizo público [el viernes 18](https://www.infobae.com/espana/agencias/2026/12/18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-confirma-el-robo-de-datos-de-usuarios/).\n\nLas contraseñas estaban protegidas con un cifrado de un solo sentido (*hash*). Renfe dice que no le consta que afecte a tarjetas de crédito ni a documentos de identidad. Recomienda cambiar la contraseña cuanto antes y desconfiar de mensajes inesperados. Ha presentado denuncia ante la Guardia Civil y ha avisado a la Agencia Española de Protección de Datos.\n\nEs el segundo robo de datos en tres meses. El de septiembre, que contó MOTICIAS, se comunicó primero como una filtración de nombres y correos. En noviembre Renfe admitió que podía incluir DNI, viajes y contraseñas cifradas.\n\n## Aena\n\nAena tuvo conocimiento del incidente el 14 de diciembre y lo comunicó el 16. Habla de un acceso no autorizado de un agente externo. Los aeropuertos españoles funcionan con normalidad.\n\nSu comunicado no detalla qué documentos salieron. Un correo a clientes, recogido por [Xataka](https://www.xataka.com/seguridad/aena-seur-confirman-incidentes-seguridad-plena-oleada-ciberataques-empresas-espanolas) y [El Español](https://www.elespanol.com/invertia/observatorios/movilidad/20261216/ciberataque-aena-roban-datos-sin-ahora-pueda-determinar-volumen-cantidad-colectivos-afectados/1003744497698_0.html), concreta que hay datos de la plataforma de reservas de aparcamiento: nombre, apellidos, correo, teléfono y matrícula.\n\nEl gestor aeroportuario ha informado a la Policía Nacional, a la agencia de protección de datos y a los centros públicos de ciberseguridad.\n\n## Qué falta por saber\n\nLas dos investigaciones siguen abiertas. Aena no ha cerrado el volumen de datos ni los colectivos afectados. Ninguna de las dos explica cómo entraron los atacantes.\n",
+ "campaign": null,
+ "date": "2026-12-19",
+ "encargo_gestor": null,
+ "event_date": "2026-12-18",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "place": "España"
+ },
+ "id": "renfe-y-aena-confirman-el-robo-de-datos-en-sus-sistemas-v6nd",
+ "image": {
+  "alt": "Pantallas de salidas en una estación de tren (imagen de archivo)",
+  "credit": "VicunaR",
+  "license": "CC BY-SA 2.0",
+  "orig_src": "img/panel-informacion-estacion.jpg",
+  "source": "https://www.flickr.com/photos/144510328@N03/37403629930",
+  "src": "img/panel-informacion-estacion.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Datos expuestos en Renfe",
+   "source": "Renfe, aviso a personas afectadas",
+   "value": "Correo, teléfono, tarjeta Más Renfe y contraseña cifrada"
+  },
+  {
+   "label": "Personas afectadas",
+   "source": "Renfe y Aena",
+   "value": "Sin cifra en ninguno de los dos casos"
+  }
+ ],
+ "key_fact": "Segundo robo de datos en Renfe en tres meses",
+ "kicker": "Ciberseguridad · Renfe y Aena",
+ "kind": "noticia",
+ "medio": "varios",
+ "modo": "transversal",
+ "modos": [
+  "tren-viajeros",
+  "aeropuertos"
+ ],
+ "next": "Aena debe determinar el volumen de datos y los colectivos afectados. Renfe mantiene abierta su investigación. Ninguna ha dado una fecha.",
+ "origen": "gestor",
+ "published_at": "2026-12-19T17:43:00+01:00",
+ "published_time": "17:43",
+ "relevance": "ALTA",
+ "relevance_for": "Viajeros registrados en la web de Renfe, clientes de los aparcamientos de Aena, responsables de seguridad y de protección de datos de operadores y gestores de infraestructura.",
+ "review_note": "Datos expuestos, fechas y medidas en Renfe: su aviso a las personas afectadas, que no lleva fecha de publicación; la fecha del anuncio, de EFE. Incidente de Aena: su comunicado de 16-12-2026. Los datos de las reservas de aparcamiento proceden de un correo de Aena a sus clientes que citan dos medios; el comunicado no los menciona. No constan el número de afectados, la autoría ni la vía de entrada.",
+ "risk": "critica",
+ "section": "tierra",
+ "seo_description": "Qué datos se llevaron de Renfe y de Aena, qué recomiendan a los usuarios y qué falta por saber de los dos ciberataques de diciembre de 2026.",
+ "seo_title": "Renfe y Aena confirman el robo de datos: qué ha salido",
+ "sources": [
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Renfe",
+   "published": "",
+   "title": "Notificación a personas afectadas",
+   "url": "https://www.renfe.com/es/es/ayuda/notificacion-personas-afectadas"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "oficial",
+   "outlet": "Aena",
+   "published": "2026-12-16",
+   "title": "Comunicado de prensa de Aena del 16-12-2026",
+   "url": "https://www.aena.es/es/prensa/comunicado-de-prensa-de-aena-del-16-12-2026.html"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "EFE (en Infobae)",
+   "published": "2026-12-18",
+   "title": "Renfe sufrió un ciberataque el pasado viernes y confirma el robo de datos de usuarios",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/18/renfe-sufrio-un-ciberataque-el-pasado-viernes-y-confirma-el-robo-de-datos-de-usuarios/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "EFE (en Infobae)",
+   "published": "2026-12-18",
+   "title": "Una oleada de ciberataques golpea a empresas españolas, entre ellas Renfe, Aena o La Liga",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/18/una-oleada-de-ciberataques-golpea-a-empresas-espanolas-entre-ellas-renfe-aena-o-la-liga/"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "Xataka",
+   "published": "2026-12-16",
+   "title": "Aena y SEUR confirman incidentes de seguridad en plena oleada de ciberataques contra empresas españolas",
+   "url": "https://www.xataka.com/seguridad/aena-seur-confirman-incidentes-seguridad-plena-oleada-ciberataques-empresas-espanolas"
+  },
+  {
+   "accessed": "2026-12-19",
+   "kind": "medio",
+   "outlet": "El Español",
+   "published": "2026-12-16",
+   "title": "Ciberataque a Aena: roban datos sin que por ahora «se pueda determinar» ni el volumen ni la cantidad de colectivos afectados",
+   "url": "https://www.elespanol.com/invertia/observatorios/movilidad/20261216/ciberataque-aena-roban-datos-sin-ahora-pueda-determinar-volumen-cantidad-colectivos-afectados/1003744497698_0.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "transversal",
+ "subsector": "transversal",
+ "subtitle": "En Renfe salieron correos, teléfonos y contraseñas cifradas. En Aena, documentos internos y, según un correo a clientes, datos de reservas de aparcamiento",
+ "summary": "Renfe confirmó el 18 de diciembre el robo de correos, teléfonos, números de la tarjeta Más Renfe y contraseñas cifradas de usuarios registrados en su web. No le consta que afecte a tarjetas de crédito ni a documentos de identidad. Aena había comunicado el 16 un acceso no autorizado a varios repositorios de documentos, sin efecto en los aeropuertos. Ninguna de las dos da el número de afectados y las investigaciones siguen abiertas. No se ha acreditado una conexión entre los ataques.",
+ "tags": [
+  "Renfe",
+  "Aena",
+  "ciberseguridad",
+  "protección de datos",
+  "Más Renfe",
+  "Agencia Española de Protección de Datos"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "seguridad",
+  "tecnologia"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-11",
+   "text": "Empieza el acceso no autorizado a los sistemas de Renfe"
+  },
+  {
+   "date": "2026-12-13",
+   "text": "Salen los datos de usuarios de Renfe"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "Renfe detecta el acceso; Aena tiene conocimiento del suyo"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "Aena lo comunica"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "Renfe lo hace público"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Renfe y Aena confirman el robo de datos en sus sistemas y no dicen cuántas personas están afectadas",
+ "why": "Son el mayor operador ferroviario y el gestor de los aeropuertos del país. Un correo unido a un teléfono, una matrícula o un número de cliente sirve para suplantar a la empresa."
+}
