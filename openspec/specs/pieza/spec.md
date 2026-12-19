@@ -1,11 +1,22 @@
 # Capacidad: pieza (noticia, análisis, reportaje)
 
 ## Requisito: profundidad
-Toda pieza publicada tiene `body_md` (noticia cotidiana, sin mínimo de palabras; análisis 900–1.300; reportaje 1.800–2.500), `key_data` (4–8), `timeline` (4–10) y `sources` (6–12, al menos 2 oficiales con `published` y `accessed`).
+Toda pieza publicada tiene `body_md` (noticia cotidiana, sin mínimo de palabras; análisis 900–1.300; reportaje 1.800–2.500), `sources` con `published` y `accessed`, y los cinco bloques de la «Guía rápida». Las piezas de fondo llevan además `key_data` (4–8), `timeline` (4–10) y 6–12 fuentes, al menos 2 oficiales.
 
 #### Escenario: pieza incompleta
-- CUANDO una pieza carece de `body_md`, `key_data` o `timeline`
+- CUANDO una pieza carece de `body_md`, de fuente o de «Guía rápida», o una pieza de fondo carece de `key_data` o `timeline`
 - ENTONCES no se publica.
+
+## Requisito: mínimos de la noticia cotidiana (decisión de Rainer, 19-12-2026, cambio `minimos-por-tipo`)
+A la noticia cotidiana le basta una fuente primaria o, si no se encuentra ninguna, dos secundarias de confianza que coincidan. Lleva solo las cifras y fechas que haya. El nivel de verificabilidad es el mismo en toda pieza: cada dato se comprueba en una fuente abierta en la sesión, citada con enlace y fecha.
+
+#### Escenario: noticia con una sola nota oficial
+- CUANDO una noticia cotidiana se apoya en una fuente primaria y solo tiene una cifra
+- ENTONCES se publica con esa fuente y esa cifra, sin relleno.
+
+#### Escenario: dato que no se puede comprobar
+- CUANDO un dato de una noticia, por corta que sea, no aparece en ninguna fuente abierta
+- ENTONCES no se escribe.
 
 ## Requisito: extensión según el tipo (decisión de Rainer, 19-12-2026, cambio `extension-por-tipo`)
 Las noticias cotidianas pueden ser mucho más cortas de mil palabras. Las mil palabras solo se exigen a los artículos, reportajes y columnas de fondo.
@@ -18,7 +29,7 @@ Las noticias cotidianas pueden ser mucho más cortas de mil palabras. Las mil pa
 Título en tres niveles (`kicker`, `title` ≤ 110 caracteres, `subtitle`) y los cinco bloques (`summary` 60–110 palabras, `actors`, `relevance_for`, `why`, `next`) más `key_fact`. El cuerpo abre con el hecho (fecha, lugar, cifra, quién decide) y, en las piezas de fondo, sigue con 5–8 secciones `##` de una a tres palabras y cierra con «Lo que hay que vigilar», sin moraleja; una noticia corta lleva solo las secciones que ayuden a leerla, o ninguna.
 
 ## Requisito: «Guía rápida» al principio (decisión de Rainer, 30-11-2026)
-Los cinco bloques se publican como «Guía rápida» al principio de la pieza, antes del texto, en todas las piezas; su «De qué trata» es la respuesta directa (speakable) y no se repite aparte.
+Los cinco bloques se publican como «Guía rápida» al principio de la pieza, antes del texto, en todas las piezas, también las más cortas, para que el lector vea de un vistazo si le interesa; su «De qué trata» es la respuesta directa (speakable) y no se repite aparte.
 
 #### Escenario: pieza en moticias.com
 - CUANDO se publica o republica una pieza con los cinco bloques

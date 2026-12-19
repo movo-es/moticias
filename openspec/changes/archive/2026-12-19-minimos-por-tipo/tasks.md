@@ -1,0 +1,3 @@
+- [x] Cambiar la regla en CLAUDE.md, docs, comandos y specs
+- [x] Comprobar que la web se genera bien sin cifras clave ni cronología
+- [x] Pasar las pruebas sin red

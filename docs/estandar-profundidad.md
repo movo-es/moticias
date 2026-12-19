@@ -4,7 +4,14 @@ MOTICIAS es un portal profesional de transporte de personas (tierra, mar y aire)
 
 **Extensión (decisión de Rainer, 19-12-2026, cambio `extension-por-tipo`).** Las noticias cotidianas pueden ser mucho más cortas de mil palabras, sin mínimo: terminan cuando se acaban los hechos. Las mil palabras solo se exigen a los artículos, reportajes y columnas de fondo, cada uno con su horquilla (`docs/manual-operativo.md`, campo `body_md`). Una noticia corta no es un resumen superficial: dice qué ha pasado, quién decide, la cifra, la fuente y qué cambia. Nunca se rellena para ganar longitud ni se presenta la brevedad como un defecto en el aviso al editor jefe.
 
- No debe notarse que lo escribe una inteligencia artificial.
+No debe notarse que lo escribe una inteligencia artificial.
+
+## Mínimos según el tipo de pieza (decisión de Rainer, 19-12-2026, cambio `minimos-por-tipo`)
+
+- **Noticia cotidiana**: una fuente primaria o, si no se encuentra ninguna, dos secundarias de confianza que coincidan. `key_data` y `timeline` llevan solo las cifras y fechas que haya; si no hay, van como lista vacía. No se añaden fuentes, cifras ni fechas de relleno.
+- **Pieza de fondo** (artículo, análisis, reportaje): 4–8 cifras, 4–10 hitos y 6–12 fuentes, al menos dos oficiales.
+- **En todas, el mismo nivel de verificabilidad**: cada cifra, fecha, nombre y hecho se comprueba en una fuente abierta en la sesión, citada con enlace, fecha de publicación y fecha de lectura. Lo que no se puede comprobar no se escribe. Si una fuente discrepa, se dice.
+- **En todas, la lectura rápida**: titular, subtítulo, dato clave y la «Guía rápida» completa al principio (de qué trata, protagonistas, para quién es relevante, por qué importa, qué puede pasar ahora), en bloques breves, para que el lector vea de un vistazo si le interesa. El texto que sigue no la repite.
 
 ## Entrada y salida (cuando se profundiza una pieza ya existente)
 
@@ -23,9 +30,9 @@ MOTICIAS es un portal profesional de transporte de personas (tierra, mar y aire)
 }
 ```
 
-- `key_data`: de 4 a 8 cifras o datos duros (importes, plazos, kilómetros, viajeros, fechas, referencias normativas), cada uno con su fuente y fecha.
-- `timeline`: de 4 a 10 hitos fechados, pasados y futuros (AAAA-MM-DD; si solo se conoce el mes, AAAA-MM).
-- `sources`: TODAS las usadas, de 6 a 12, al menos 2 `oficial` (BOE, DOUE, EUR-Lex, ministerio, Moncloa, regulador, autoridad portuaria, Adif, Renfe, Aena, Puertos del Estado, CNMV, TED, PLACSP, Parlamento Europeo, Comisión, empresa en su web corporativa). Conserva las fuentes de la entrada que sigan siendo válidas. `published` = fecha de publicación del documento o artículo; `accessed` = la fecha de hoy.
+- `key_data`: en las piezas de fondo, de 4 a 8; en la noticia cotidiana, las que haya: cifras o datos duros (importes, plazos, kilómetros, viajeros, fechas, referencias normativas), cada uno con su fuente y fecha.
+- `timeline`: en las piezas de fondo, de 4 a 10; en la noticia cotidiana, los que haya: hitos fechados, pasados y futuros (AAAA-MM-DD; si solo se conoce el mes, AAAA-MM).
+- `sources`: TODAS las usadas; en las piezas de fondo, de 6 a 12 y al menos 2 `oficial`; en la noticia cotidiana, una primaria o dos secundarias de confianza que coincidan. Son `oficial` (BOE, DOUE, EUR-Lex, ministerio, Moncloa, regulador, autoridad portuaria, Adif, Renfe, Aena, Puertos del Estado, CNMV, TED, PLACSP, Parlamento Europeo, Comisión, empresa en su web corporativa). Conserva las fuentes de la entrada que sigan siendo válidas. `published` = fecha de publicación del documento o artículo; `accessed` = la fecha de hoy.
 - `fixes`: solo los bloques de la entrada que contengan un error o se queden cortos; omite los que estén bien. El `summary` no pasa de 110 palabras.
 - No cambies el `title` salvo error de hecho; si lo cambias, inclúyelo en `fixes.title` y explícalo en `notes`.
 
