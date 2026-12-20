@@ -1,0 +1,132 @@
+{
+ "actors": "UPS, el grupo estadounidense de paquetería y logística, y Boeing, el fabricante. FedEx y DHL, sus competidores, ya vuelan con el 777.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "UPS ha encargado a Boeing 20 cargueros 777 de largo radio. Son ocho 777F, el modelo en producción, y doce 777-8F, la versión siguiente. Lo anunciaron el 17 de diciembre [UPS](https://about.ups.com/us/en/newsroom/press-releases/customer-first/ups-adds-reach-and-capacity-with-20-boeing-777-aircraft-to-accel.html) y [Boeing](https://boeing.mediaroom.com/2026-12-17-UPS-Orders-20-Boeing-777-and-777-8-Freighters). UPS se reserva además opciones para otros ocho 777-8F. Ninguna de las dos notas da el importe.\n\n## Cuándo llegan\n\nEl primer 777F se entregará en 2028 y los ocho habrán llegado en 2029. Los 777-8F vendrán después; UPS no pone fecha. Ese modelo aún no está certificado: el objetivo es 2028, pero podría irse a 2029 o más tarde, según el análisis de [FreightWaves](https://www.freightwaves.com/news/ups-orders-boeing-777-freighter-aircraft-for-first-time).\n\n## Qué pueden llevar\n\nBoeing da al 777F un alcance de 5.000 millas náuticas (9.260 kilómetros) con 107 toneladas a bordo. Al 777-8F le atribuye una carga útil estructural de 118 toneladas y un 30 % menos de combustible y emisiones por tonelada que los aviones a los que sustituirá. Es una cifra del fabricante y la nota no dice con qué modelo compara.\n\n## Para qué los quiere\n\nEs el primer pedido de 777 de UPS. FedEx y DHL ya lo operan. La compañía quiere reforzar las grandes rutas comerciales internacionales y cita como clientes la sanidad, la alta tecnología, la industria y la automoción. No detalla rutas ni bases, así que no consta si habrá efecto en los aeropuertos españoles.\n\nUPS retiró este año sus 27 MD-11 y ha cubierto el hueco con aviones 767 y transportistas contratados, según FreightWaves. Las notas oficiales no presentan el pedido como su relevo.\n",
+ "campaign": null,
+ "date": "2026-12-20",
+ "encargo_gestor": 91,
+ "event_date": "2026-12-17",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 47.6062,
+  "lon": -122.3321,
+  "place": "Seattle (Estados Unidos)"
+ },
+ "id": "ups-encarga-20-cargueros-boeing-777-los-primeros-de-su-flota-k4ws",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Pedido en firme",
+   "source": "UPS, 17-12-2026",
+   "value": "20 cargueros: 8 777F y 12 777-8F"
+  },
+  {
+   "label": "Opciones",
+   "source": "UPS, 17-12-2026",
+   "value": "8 777-8F más"
+  },
+  {
+   "label": "Entrega de los 777F",
+   "source": "UPS, 17-12-2026",
+   "value": "Desde 2028; los ocho, en 2029"
+  },
+  {
+   "label": "Alcance del 777F con 107 toneladas",
+   "source": "Boeing, 17-12-2026",
+   "value": "9.260 km"
+  },
+  {
+   "label": "Carga útil estructural del 777-8F",
+   "source": "Boeing, 17-12-2026",
+   "value": "118 toneladas"
+  }
+ ],
+ "key_fact": "20 cargueros en firme: ocho 777F y doce 777-8F",
+ "kicker": "Carga aérea · Internacional",
+ "kind": "noticia",
+ "medio": "aire",
+ "modo": "logistica",
+ "modos": [
+  "carga-aerea"
+ ],
+ "next": "Falta la certificación del 777-8F, de la que dependen doce de los veinte aviones. Tampoco se sabe si UPS ejercerá las ocho opciones ni qué aviones retirará.",
+ "origen": "gestor",
+ "published_at": "2026-12-20T09:40:00+01:00",
+ "published_time": "09:40",
+ "relevance": "MEDIA",
+ "relevance_for": "Operadores de carga aérea y de paquetería urgente, transitarios y gestores de aeropuertos con tráfico de carga de largo radio.",
+ "review_note": "Pedido, reparto, opciones y entregas, de las notas de UPS y de Boeing. La previsión de certificación del 777-8F, la retirada de los MD-11 y la flota de los competidores proceden de FreightWaves. No constan el importe, las rutas ni los aviones que se sustituirán.",
+ "risk": "rutinaria",
+ "section": "logistica",
+ "seo_description": "Ocho 777F desde 2028 y doce 777-8F sin fecha: qué ha pedido UPS a Boeing, qué pueden llevar y qué falta por saber.",
+ "seo_title": "UPS encarga 20 cargueros Boeing 777",
+ "sources": [
+  {
+   "accessed": "2026-12-20",
+   "kind": "oficial",
+   "outlet": "UPS",
+   "published": "2026-12-17",
+   "title": "UPS adds reach and capacity with 20 Boeing 777 aircraft to accelerate customer growth",
+   "url": "https://about.ups.com/us/en/newsroom/press-releases/customer-first/ups-adds-reach-and-capacity-with-20-boeing-777-aircraft-to-accel.html"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "oficial",
+   "outlet": "Boeing",
+   "published": "2026-12-17",
+   "title": "UPS Orders 20 Boeing 777 and 777-8 Freighters",
+   "url": "https://boeing.mediaroom.com/2026-12-17-UPS-Orders-20-Boeing-777-and-777-8-Freighters"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "medio",
+   "outlet": "FreightWaves",
+   "published": "2026-12-17",
+   "title": "UPS orders Boeing 777 freighter aircraft for first time",
+   "url": "https://www.freightwaves.com/news/ups-orders-boeing-777-freighter-aircraft-for-first-time"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "logistica-aire",
+ "subsector": "carga aérea",
+ "subtitle": "Son ocho 777F, que llegarán entre 2028 y 2029, y doce 777-8F, todavía sin fecha; hay opciones para ocho más",
+ "summary": "UPS ha encargado a Boeing 20 cargueros de largo radio: ocho 777F, el modelo que se fabrica hoy, y doce 777-8F, la versión siguiente. Las dos empresas lo anunciaron el 17 de diciembre. El primer 777F llegará en 2028 y los ocho estarán entregados en 2029. Los 777-8F irán después, sin fecha publicada. UPS tiene además opciones para otros ocho. Ninguna de las dos da el importe.",
+ "tags": [
+  "UPS",
+  "Boeing",
+  "Boeing 777F",
+  "Boeing 777-8F",
+  "carga aérea",
+  "paquetería urgente"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "internacional"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-17",
+   "text": "UPS y Boeing anuncian el pedido"
+  },
+  {
+   "date": "2028",
+   "text": "Entrega prevista del primer 777F"
+  },
+  {
+   "date": "2029",
+   "text": "Los ocho 777F, entregados"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "UPS encarga 20 cargueros Boeing 777, los primeros de su flota",
+ "why": "UPS no tenía hasta ahora ningún 777 y sus dos grandes competidores, sí. El pedido suma capacidad de largo radio, pero no antes de 2028."
+}

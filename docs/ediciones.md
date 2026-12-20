@@ -131,3 +131,5 @@ Una línea por edición: fecha · número · apertura · análisis (ámbito) · 
 - 2026-12-20 · fuera de edición · desde el gestor · tuvisa-reserva-4-millones-para-autobuses-electricos-y-sube-e-q5vz (encargo 89; a la espera de foto)
 - 2026-12-20 · fuera de edición · desde el gestor · cuenca-sacara-a-concurso-su-autobus-urbano-antes-del-verano-h8nc (encargo 90; a la espera de foto)
 - 2026-12-20 · **Subida de la edición nº 44**: la pasada horaria de las 08:11 aplicó sobre `main` el parche 20261220-0735-edicion del proyecto de Claude (commit e719fdc); el lote 20261220-0740-edicion-diaria del buzón (2 partes de 7) ya no hace falta.
+- 2026-12-20 · fuera de edición · desde el gestor · ups-encarga-20-cargueros-boeing-777-los-primeros-de-su-flota-k4ws (encargo 91; a la espera de foto)
+- 2026-12-20 · fuera de edición · desde el gestor · el-corredor-atlantico-reune-en-un-portal-los-datos-de-trenes-q7hd (encargo 92; a la espera de foto)

@@ -1,0 +1,131 @@
+{
+ "actors": "La Oficina del Comisionado del Gobierno para el Corredor Atlántico, que dirige José Antonio Sebastián. Los datos son de Eurostat, el INE, Adif, Aena y Puertos del Estado, entre otros.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "El Corredor Atlántico ya tiene un portal público con sus datos de actividad. La Oficina del Comisionado del Gobierno ha puesto en marcha el Observatorio del Corredor Atlántico, que sigue el uso de la red básica española en tren, puertos y aeropuertos, según recogieron el 18 de diciembre [El Mercantil](https://elmercantil.com/2026/12/18/observatorio-corredor-atlantico/) y [Logística Profesional](https://www.logisticaprofesional.com/texto-diario/mostrar/6137992/comisionado-gobierno-corredor-atlantico-ofrece-web-toda-informacion-sobre-actividad-red-basica).\n\n## Lo que dicen los datos\n\nLas primeras series, que detalla [Railin](https://www.railin.net/es/noticias/flash/nace-el-portal-del-observatorio-del-corredor-atlantico/), van en direcciones distintas:\n\n- **Tren**: 38,28 millones de trenes-km en los cinco ejes entre enero y agosto de 2026, un 11,3 % menos que un año antes.\n- **Puertos**: 214,61 millones de toneladas en los nueve puertos hasta octubre, un 0,6 % más.\n- **Aeropuertos**: 99,45 millones de pasajeros en los cinco aeropuertos hasta octubre, un 4,1 % más.\n\nEl trenes-km mide cuánto circulan los trenes, no cuánta carga ni cuántos viajeros llevan. Las informaciones consultadas no explican la caída.\n\n## Qué se puede consultar\n\nEl portal mide también la mercancía de los puertos que se mueve en tren. Añade datos económicos y de población de las provincias y de 30 nodos urbanos, y compara España con Portugal, Francia, Alemania e Irlanda. Cada indicador lleva su fuente y su periodo, y las series se descargan en Excel.\n\nLos cinco ejes son Madrid-Badajoz-Lisboa, Madrid-Andalucía, Madrid-Alcázar-Córdoba-Sevilla-Cádiz, Venta de Baños-León-Ourense-Vigo y Madrid-Valladolid-León-Zamora-Galicia, según El Mercantil.\n\nEl comisionado, José Antonio Sebastián, defiende que hay que conocer cuánto se usan las infraestructuras del corredor, recoge [Ruta del Transporte](https://www.rutadeltransporte.com/multimodal/nace-el-observatorio-del-corredor-atlantico-una-herramienta-para-conocer-la-actividad-y-traficos-de-esta-red.html). La red básica debe estar lista en 2030.\n",
+ "campaign": null,
+ "date": "2026-12-20",
+ "encargo_gestor": 92,
+ "event_date": "2026-12-18",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "place": "España"
+ },
+ "id": "el-corredor-atlantico-reune-en-un-portal-los-datos-de-trenes-q7hd",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Actividad ferroviaria, enero-agosto de 2026",
+   "source": "Observatorio, según Railin, 19-12-2026",
+   "value": "38,28 millones de trenes-km (−11,3 %)"
+  },
+  {
+   "label": "Carga en los nueve puertos hasta octubre",
+   "source": "Observatorio, según Railin, 19-12-2026",
+   "value": "214,61 millones de toneladas (+0,6 %)"
+  },
+  {
+   "label": "Pasajeros en los cinco aeropuertos hasta octubre",
+   "source": "Observatorio, según Railin, 19-12-2026",
+   "value": "99,45 millones (+4,1 %)"
+  },
+  {
+   "label": "Nodos urbanos incluidos",
+   "source": "Logística Profesional, 18-12-2026",
+   "value": "30"
+  }
+ ],
+ "key_fact": "Cinco ejes ferroviarios, nueve puertos y cinco aeropuertos, en un solo portal",
+ "kicker": "Corredor Atlántico · España",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "logistica",
+ "modos": [
+  "tren-mercancias"
+ ],
+ "next": "Las series se actualizarán según el calendario de cada organismo. La red básica del corredor tiene 2030 como horizonte de ejecución.",
+ "origen": "gestor",
+ "published_at": "2026-12-20T09:40:00+01:00",
+ "published_time": "09:40",
+ "relevance": "MEDIA",
+ "relevance_for": "Autoridades portuarias, operadores ferroviarios, cargadores y comunidades autónomas del corredor que necesitan series comparables.",
+ "review_note": "No se han localizado la dirección del portal ni la nota oficial. La puesta en marcha y el contenido se apoyan en varios medios que coinciden y que parten del mismo comunicado. Las cifras de actividad proceden solo de Railin y no se han podido contrastar en el portal. No consta la causa del descenso ferroviario.",
+ "risk": "rutinaria",
+ "section": "logistica",
+ "seo_description": "El nuevo portal del Corredor Atlántico reúne los datos de cinco ejes ferroviarios, nueve puertos y cinco aeropuertos. Qué se puede consultar y qué dicen las primeras series.",
+ "seo_title": "Observatorio del Corredor Atlántico: primeros datos",
+ "sources": [
+  {
+   "accessed": "2026-12-20",
+   "kind": "medio",
+   "outlet": "Railin",
+   "published": "2026-12-19",
+   "title": "Nace el portal del Observatorio del Corredor Atlántico",
+   "url": "https://www.railin.net/es/noticias/flash/nace-el-portal-del-observatorio-del-corredor-atlantico/"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "medio",
+   "outlet": "El Mercantil",
+   "published": "2026-12-18",
+   "title": "El Corredor Atlántico lanza un observatorio para mostrar los datos de movilidad y tráficos",
+   "url": "https://elmercantil.com/2026/12/18/observatorio-corredor-atlantico/"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "medio",
+   "outlet": "Logística Profesional",
+   "published": "2026-12-18",
+   "title": "El comisionado del Gobierno para el Corredor Atlántico ofrece en una web toda la información sobre la actividad en la red básica",
+   "url": "https://www.logisticaprofesional.com/texto-diario/mostrar/6137992/comisionado-gobierno-corredor-atlantico-ofrece-web-toda-informacion-sobre-actividad-red-basica"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "medio",
+   "outlet": "Ruta del Transporte",
+   "published": "2026-12-18",
+   "title": "Nace el Observatorio del Corredor Atlántico, una herramienta para conocer la actividad y tráficos de esta red",
+   "url": "https://www.rutadeltransporte.com/multimodal/nace-el-observatorio-del-corredor-atlantico-una-herramienta-para-conocer-la-actividad-y-traficos-de-esta-red.html"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "logistica-tierra",
+ "subsector": "ferroviario",
+ "subtitle": "Cubre cinco ejes ferroviarios, nueve puertos y cinco aeropuertos, y compara España con otros cuatro países",
+ "summary": "La Oficina del Comisionado del Gobierno para el Corredor Atlántico ha abierto un portal con los datos de actividad de la red básica española: cinco ejes ferroviarios, nueve puertos y cinco aeropuertos. Se conoció el 18 de diciembre. Según los datos que recoge Railin, la actividad ferroviaria bajó un 11,3 % entre enero y agosto, mientras que los puertos suben un 0,6 % y los aeropuertos, un 4,1 % hasta octubre.",
+ "tags": [
+  "Corredor Atlántico",
+  "Observatorio del Corredor Atlántico",
+  "red transeuropea de transporte",
+  "datos abiertos",
+  "José Antonio Sebastián",
+  "puertos"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-18",
+   "text": "Se da a conocer el portal del Observatorio"
+  },
+  {
+   "date": "2030",
+   "text": "Horizonte de ejecución de la red básica del corredor"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El Corredor Atlántico reúne en un portal los datos de sus trenes, puertos y aeropuertos",
+ "why": "Permite seguir con una sola herramienta si la inversión en el corredor se traduce en más tráfico, y compararlo con los países vecinos."
+}
