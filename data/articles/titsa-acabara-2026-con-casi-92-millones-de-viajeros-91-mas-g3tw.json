@@ -1,0 +1,128 @@
+{
+ "actors": "TITSA, la empresa pública de guaguas, y el Cabildo de Tenerife, que preside Rosa Dávila.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "TITSA cerrará 2026 con casi 92 millones de viajeros, un nuevo récord para las guaguas de Tenerife. La presidenta del Cabildo, Rosa Dávila, dio la previsión el jueves 17 de diciembre en el Intercambiador de Santa Cruz. Son unos 5 millones más que en 2025, un 5 %, y 44 millones más que en 2022, el año anterior a la gratuidad, según [Sol del Sur Tenerife](https://www.soldelsurtenerife.com/cabildo3/titsa-bate-nuevo-record-92-millones-usuarios-97-viajeros-residentes/20261217134220112807.html) y [Autobuses & Autocares](https://www.autobusesyautocares.com/texto-diario/mostrar/6138761/titsa-bate-nuevo-record-92-millones-usuarios).\n\n## Quién viaja\n\nEl 97 % de los usuarios son residentes. Según los datos presentados, el 70 % son trabajadores y estudiantes y que el 81 % se mueve en guagua cinco o más días a la semana. Cerca del 30 % tiene entre 16 y 24 años. Es demanda diaria, no turística.\n\n## Lo que ha hecho falta\n\nAntes de la gratuidad, TITSA movía 48,2 millones de viajeros al año. Para atender casi el doble, el Cabildo cifra el esfuerzo de los tres últimos años en más de 145 millones de euros para cerca de 400 guaguas, 15 líneas nuevas, 234.000 frecuencias más al año y 500 profesionales más.\n\n## Quién paga\n\nEl viaje seguirá siendo gratis en 2027. El Cabildo sostuvo en noviembre que asume [casi el 60 % del coste](https://www.eldiario.es/canariasahora/tenerifeahora/politica/tenerife-mantendra-2027-gratuidad-transporte-publico-financiada-60-cabildo_1_13690087.html). La información consultada no da el importe en euros, que es la cifra necesaria para comparar el caso con otros.\n",
+ "campaign": null,
+ "date": "2026-12-20",
+ "encargo_gestor": 88,
+ "event_date": "2026-12-17",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 28.4636,
+  "lon": -16.2518,
+  "place": "Santa Cruz de Tenerife"
+ },
+ "id": "titsa-acabara-2026-con-casi-92-millones-de-viajeros-91-mas-g3tw",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Viajeros previstos en 2026",
+   "source": "Cabildo de Tenerife, según Sol del Sur Tenerife, 17-12-2026",
+   "value": "Casi 92 millones (+5 % sobre 2025)"
+  },
+  {
+   "label": "Aumento desde 2022",
+   "source": "Autobuses & Autocares, 19-12-2026",
+   "value": "44 millones (+91 %)"
+  },
+  {
+   "label": "Usuarios residentes",
+   "source": "Autobuses & Autocares, 19-12-2026",
+   "value": "97 %"
+  },
+  {
+   "label": "Inversión en guaguas en tres años",
+   "source": "Sol del Sur Tenerife, 17-12-2026",
+   "value": "Más de 145 M€ en casi 400 vehículos"
+  },
+  {
+   "label": "Parte de la gratuidad que asume el Cabildo en 2027",
+   "source": "elDiario.es, 24-11-2026",
+   "value": "Casi el 60 %"
+  }
+ ],
+ "key_fact": "Casi 92 millones de viajeros en 2026, 44 más que en 2022",
+ "kicker": "Autobús · Tenerife",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "La gratuidad sigue en 2027. Falta el dato definitivo de viajeros de 2026, porque el presentado en diciembre es todavía una previsión.",
+ "origen": "gestor",
+ "published_at": "2026-12-20T08:25:55+01:00",
+ "published_time": "08:25",
+ "relevance": "MEDIA",
+ "relevance_for": "Consorcios, cabildos y ayuntamientos que deciden sobre tarifas gratuitas o bonificadas, operadores de autobús y fabricantes de vehículos.",
+ "review_note": "Previsión del Cabildo de Tenerife recogida por dos medios que coinciden en las cifras principales. La nota oficial no se ha localizado en la web del Cabildo. El perfil de los viajeros y la inversión proceden solo de Sol del Sur Tenerife; el reparto de la financiación, de elDiario.es. No consta el importe de la gratuidad.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Las guaguas de Tenerife ganan 44 millones de viajeros desde 2022. Quién viaja, qué refuerzo ha hecho falta y quién paga la gratuidad en 2027.",
+ "seo_title": "TITSA: casi 92 millones de viajeros en 2026",
+ "sources": [
+  {
+   "accessed": "2026-12-20",
+   "kind": "medio",
+   "outlet": "Sol del Sur Tenerife",
+   "published": "2026-12-17",
+   "title": "Titsa bate, con la gratuidad, un nuevo récord con 92 millones de usuarios, cinco más que en 2025, y un 97% de viajeros residentes",
+   "url": "https://www.soldelsurtenerife.com/cabildo3/titsa-bate-nuevo-record-92-millones-usuarios-97-viajeros-residentes/20261217134220112807.html"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "medio",
+   "outlet": "Autobuses & Autocares",
+   "published": "2026-12-19",
+   "title": "Titsa bate un nuevo récord con 92 millones de usuarios",
+   "url": "https://www.autobusesyautocares.com/texto-diario/mostrar/6138761/titsa-bate-nuevo-record-92-millones-usuarios"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "medio",
+   "outlet": "elDiario.es · Tenerife Ahora",
+   "published": "2026-11-24",
+   "title": "Tenerife mantendrá en 2027 la gratuidad del transporte público, financiada en casi un 60% por el Cabildo",
+   "url": "https://www.eldiario.es/canariasahora/tenerifeahora/politica/tenerife-mantendra-2027-gratuidad-transporte-publico-financiada-60-cabildo_1_13690087.html"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "urbano",
+ "subsector": "urbano",
+ "subtitle": "El 97 % de los usuarios son residentes; el viaje gratis sigue en 2027 y el Cabildo dice pagar casi el 60 %",
+ "summary": "TITSA, la empresa pública de guaguas de Tenerife, cerrará 2026 con casi 92 millones de viajeros, según la previsión que presentó el Cabildo el 17 de diciembre. Son 5 millones más que en 2025 y 44 millones más que en 2022, el año anterior a la gratuidad. El 97 % de los usuarios son residentes. El viaje gratuito continuará en 2027. El Cabildo afirma que asume casi el 60 % de su coste.",
+ "tags": [
+  "TITSA",
+  "Cabildo de Tenerife",
+  "gratuidad del transporte público",
+  "autobús urbano e interurbano",
+  "demanda de viajeros",
+  "Tenerife"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "canarias"
+ ],
+ "timeline": [
+  {
+   "date": "2026-11-24",
+   "text": "El Cabildo confirma la gratuidad para 2027"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "Presentación de la previsión de viajeros de 2026"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "TITSA acabará 2026 con casi 92 millones de viajeros, un 91 % más que antes de la gratuidad",
+ "why": "Es uno de los casos más claros de lo que hace la gratuidad con la demanda. También de lo que cuesta atenderla: más vehículos, más frecuencias y más plantilla."
+}

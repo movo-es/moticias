@@ -1,0 +1,128 @@
+{
+ "actors": "Tuvisa, sociedad municipal que preside Izaskun Reyes, y el Ayuntamiento de Vitoria-Gasteiz.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Tuvisa, la empresa municipal de autobuses de Vitoria-Gasteiz, dedicará 4 millones de euros en 2027 a comprar autobuses eléctricos. Lo anunció el 16 de diciembre su presidenta, Izaskun Reyes, al [presentar un presupuesto de 37,4 millones](https://blogs.vitoria-gasteiz.org/medios/2026/12/16/el-presupuesto-de-tuvisa-para-2027-permitira-superar-el-40-de-flota-cero-emisiones-y-refuerza-el-transporte-a-demanda-a-los-concejos/), un 3,51 % más que el de 2026. Con esa compra, la empresa contará con 38 vehículos de cero emisiones, más del 40 % de su flota.\n\n## La flota\n\nLa edad media bajará de los 11 años. Es un promedio que esconde dos flotas: junto a los eléctricos seguirán circulando bastantes autobuses de más de 20 años, herencia de una compra masiva de 2006. El Ayuntamiento no dice cuántas unidades comprará con los 4 millones ni cuándo saldrá el concurso.\n\nLa partida de carburantes pasa de 2,32 a 2,05 millones de euros, cerca de un 12 % menos.\n\n## El transporte a demanda\n\nLa partida que más crece en proporción es pequeña. El servicio a demanda de los concejos, llamado BUX, sube de 180.000 a 250.000 euros, en torno a un 39 %, para respaldar su nuevo contrato. El personal sigue siendo el gasto mayor: 24,38 millones, con dos ofertas públicas de empleo.\n\n## Lo que falta\n\nLas cuentas de Tuvisa forman parte del [proyecto de presupuesto municipal de 532,8 millones](https://blogs.vitoria-gasteiz.org/medios/2026/12/11/el-gobierno-municipal-presenta-un-proyecto-de-presupuestos-realista-y-ambicioso-de-5328-millones/), que la Junta de Gobierno Local aprobó en sesión extraordinaria. Las notas municipales no dan fecha para su aprobación definitiva.\n",
+ "campaign": null,
+ "date": "2026-12-20",
+ "encargo_gestor": 89,
+ "event_date": "2026-12-16",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 42.8467,
+  "lon": -2.6716,
+  "place": "Vitoria-Gasteiz"
+ },
+ "id": "tuvisa-reserva-4-millones-para-autobuses-electricos-y-sube-e-q5vz",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Compra de autobuses eléctricos",
+   "source": "Ayuntamiento de Vitoria-Gasteiz, 16-12-2026",
+   "value": "4 M€"
+  },
+  {
+   "label": "Presupuesto de Tuvisa para 2027",
+   "source": "Ayuntamiento de Vitoria-Gasteiz, 16-12-2026",
+   "value": "37,4 M€ (+3,51 %)"
+  },
+  {
+   "label": "Vehículos de cero emisiones tras la compra",
+   "source": "Ayuntamiento de Vitoria-Gasteiz, 16-12-2026",
+   "value": "38, más del 40 % de la flota"
+  },
+  {
+   "label": "Transporte a demanda de los concejos",
+   "source": "Ayuntamiento de Vitoria-Gasteiz, 16-12-2026",
+   "value": "De 180.000 a 250.000 €"
+  },
+  {
+   "label": "Carburantes",
+   "source": "Ayuntamiento de Vitoria-Gasteiz, 16-12-2026",
+   "value": "De 2,32 a 2,05 M€"
+  }
+ ],
+ "key_fact": "4 M€ para eléctricos en un presupuesto de 37,4 M€",
+ "kicker": "Autobús urbano · Vitoria-Gasteiz",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "Falta la aprobación definitiva del presupuesto municipal, sin fecha en las notas consultadas. Después tendrá que llegar el concurso de los autobuses, cuyo número no se ha detallado.",
+ "origen": "gestor",
+ "published_at": "2026-12-20T08:25:55+01:00",
+ "published_time": "08:25",
+ "relevance": "MEDIA",
+ "relevance_for": "Fabricantes de autobuses eléctricos, operadores municipales, ayuntamientos con servicios a demanda en zona rural y proveedores de energía.",
+ "review_note": "Todas las cifras proceden de dos notas oficiales del Ayuntamiento de Vitoria-Gasteiz. No constan el número de autobuses que se comprarán, la fecha del concurso ni la de aprobación definitiva del presupuesto.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Vitoria llegará a 38 autobuses de cero emisiones en 2027 y sube un 39 % el transporte a demanda rural. Las cuentas de Tuvisa, partida a partida.",
+ "seo_title": "Tuvisa: 4 millones para autobuses eléctricos en 2027",
+ "sources": [
+  {
+   "accessed": "2026-12-20",
+   "kind": "oficial",
+   "outlet": "Ayuntamiento de Vitoria-Gasteiz",
+   "published": "2026-12-16",
+   "title": "El presupuesto de TUVISA para 2027 permitirá superar el 40% de flota cero emisiones y refuerza el transporte a demanda a los concejos",
+   "url": "https://blogs.vitoria-gasteiz.org/medios/2026/12/16/el-presupuesto-de-tuvisa-para-2027-permitira-superar-el-40-de-flota-cero-emisiones-y-refuerza-el-transporte-a-demanda-a-los-concejos/"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "oficial",
+   "outlet": "Ayuntamiento de Vitoria-Gasteiz",
+   "published": "2026-12-11",
+   "title": "El Gobierno municipal presenta un proyecto de presupuestos “realista y ambicioso” de 532,8 millones",
+   "url": "https://blogs.vitoria-gasteiz.org/medios/2026/12/11/el-gobierno-municipal-presenta-un-proyecto-de-presupuestos-realista-y-ambicioso-de-5328-millones/"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "medio",
+   "outlet": "Autobuses & Autocares",
+   "published": "2026-12-19",
+   "title": "Tuvisa invierte cuatro millones en la compra de autobuses eléctricos",
+   "url": "https://www.autobusesyautocares.com/texto-diario/mostrar/6138759/tuvisa-invierte-cuatro-millones-compra-autobuses-electricos"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "urbano",
+ "subsector": "urbano",
+ "subtitle": "Con la compra prevista en 2027, la empresa municipal de Vitoria llegará a 38 vehículos de cero emisiones, más del 40 % de la flota",
+ "summary": "Tuvisa, la empresa municipal de autobuses de Vitoria-Gasteiz, tendrá en 2027 un presupuesto de 37,4 millones de euros, un 3,51 % más. Reserva 4 millones para autobuses eléctricos, con los que llegará a 38 vehículos de cero emisiones. El transporte a demanda de los concejos pasa de 180.000 a 250.000 euros y la partida de carburantes baja de 2,32 a 2,05 millones. El proyecto de presupuesto municipal que incluye estas cuentas lo aprobó la Junta de Gobierno Local.",
+ "tags": [
+  "Tuvisa",
+  "Ayuntamiento de Vitoria-Gasteiz",
+  "autobuses eléctricos",
+  "transporte a demanda",
+  "renovación de flota",
+  "presupuestos 2027"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones"
+ ],
+ "territorios": [
+  "pais-vasco"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-11",
+   "text": "El Gobierno municipal presenta el proyecto de presupuesto de 2027"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "Tuvisa detalla sus cuentas"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Tuvisa reserva 4 millones para autobuses eléctricos y sube un 39 % el transporte a demanda rural",
+ "why": "La flota de cero emisiones pasará del 40 %, pero parte de los autobuses seguirá teniendo más de 20 años. Y el servicio a demanda de los concejos gana peso con un contrato nuevo."
+}

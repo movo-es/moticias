@@ -1,0 +1,151 @@
+{
+ "actors": "El Ayuntamiento de Cuenca, con Héctor Serrano como concejal de Movilidad, y Líneas Urbanas de Cuenca (LUC), la concesionaria actual.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Cuenca prevé sacar a concurso en mayo o junio de 2027 su autobús urbano, con una red de cinco líneas ordinarias, una de ellas circular, y mejor conexión con el hospital. El concejal de Movilidad, Héctor Serrano, da el trazado por casi cerrado. Antes lo revisarán los conductores, que comprobarán giros y maniobras, según [Voces de Cuenca](https://www.vocesdecuenca.com/cuenca/preven-licitar-en-junio-el-nuevo-mapa-del-bus-urbano-pendiente-de-oir-a-los-conductores-y-varios-ajustes/) y [Autobuses & Autocares](https://www.autobusesyautocares.com/texto-diario/mostrar/6138750/nuevo-mapa-autobus-urbano-cuenca-tendra-cinco-lineas).\n\n## Lo que no está decidido\n\nFaltan las frecuencias, los horarios, los autobuses de cada recorrido, las tarifas y el sistema de pago. El Ayuntamiento quiere completar el diseño entre marzo y abril.\n\nEl contrato vigente, de Líneas Urbanas de Cuenca (LUC), [termina en octubre de 2027](https://www.lasnoticiasdecuenca.es/cuenca/cuatro-empresas-optan-disenar-nuevo-contrato-del-transporte-urbano-cuenca-85022). El margen es mínimo: Voces de Cuenca habla de unos seis meses de procedimiento y sitúa la posible adjudicación en ese mismo mes. Si no se llega, cabe una prórroga de hasta medio año.\n\n## El coste\n\nEl mismo diario sitúa el coste del nuevo servicio en unos 4 millones de euros al año, frente a algo más de 2 millones del actual. Habla de un contrato de diez años, prorrogable otros cinco, con al menos 14 autobuses si se cuentan las dos lanzaderas a la estación del AVE. No son cifras de un pliego, que todavía no existe.\n\n## El antecedente\n\nEl último cambio de recorridos duró poco. El 1 de septiembre de 2025 la ciudad [estrenó un mapa nuevo](https://ayuntamiento.cuenca.es/noticia/este-lunes-1-de-septiembre-se-pone-en-marcha-el-nuevo-mapa-de-autobuses-urbanos-de-cuenca). El 16 [volvió al anterior](https://ayuntamiento.cuenca.es/noticia/el-martes-vuelve-el-anterior-mapa-de-autobuses-ampliando-su-cobertura-al-hospital-universitario;-a-los-barrios-de-cerro-de-la-estrella-fuente-del-oro-y-canadillas;-y-a-nuevas-vias-de-villa-roman), ampliado al Hospital Universitario y a varios barrios. La red que salga ahora a concurso no se podrá corregir en dos semanas: quedará fijada en un contrato.\n",
+ "campaign": null,
+ "date": "2026-12-20",
+ "encargo_gestor": 90,
+ "event_date": "2026-12-13",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 40.0704,
+  "lon": -2.1374,
+  "place": "Cuenca"
+ },
+ "id": "cuenca-sacara-a-concurso-su-autobus-urbano-antes-del-verano-h8nc",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Red prevista",
+   "source": "Autobuses & Autocares, 19-12-2026",
+   "value": "Cinco líneas ordinarias, una circular"
+  },
+  {
+   "label": "Licitación",
+   "source": "Voces de Cuenca, 13-12-2026",
+   "value": "Mayo o junio de 2027"
+  },
+  {
+   "label": "Fin del contrato actual",
+   "source": "Las Noticias de Cuenca, 26-3-2026",
+   "value": "Octubre de 2027"
+  },
+  {
+   "label": "Coste anual estimado",
+   "source": "Voces de Cuenca, 13-12-2026",
+   "value": "Unos 4 M€, frente a algo más de 2 M€"
+  }
+ ],
+ "key_fact": "Cinco líneas y concurso en mayo o junio de 2027",
+ "kicker": "Concesiones · Autobús urbano",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "El diseño debe quedar completo entre marzo y abril de 2027 y la licitación, publicada en mayo o junio. El contrato actual termina en octubre de ese año.",
+ "origen": "gestor",
+ "published_at": "2026-12-20T08:25:55+01:00",
+ "published_time": "08:25",
+ "relevance": "MEDIA",
+ "relevance_for": "Operadores de autobús urbano que estudien presentarse, fabricantes de vehículos pequeños eléctricos y ayuntamientos de tamaño medio que renuevan concesión.",
+ "review_note": "El número de líneas y el calendario proceden de dos medios que coinciden y que citan al concejal de Movilidad. El coste, la duración del contrato, la flota y la prórroga, solo de Voces de Cuenca. El antecedente de 2025 sale de dos notas municipales. No consta todavía una nota del Ayuntamiento ni un expediente de contratación sobre el nuevo contrato.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Cinco líneas, concurso en mayo o junio y un coste que casi se duplicaría. Qué se sabe del nuevo contrato de autobús urbano de Cuenca y qué falta.",
+ "seo_title": "Cuenca licitará su autobús urbano en 2027",
+ "sources": [
+  {
+   "accessed": "2026-12-20",
+   "kind": "medio",
+   "outlet": "Voces de Cuenca",
+   "published": "2026-12-13",
+   "title": "Prevén licitar en junio el nuevo mapa del bus urbano, pendiente de oír a los conductores y varios ajustes",
+   "url": "https://www.vocesdecuenca.com/cuenca/preven-licitar-en-junio-el-nuevo-mapa-del-bus-urbano-pendiente-de-oir-a-los-conductores-y-varios-ajustes/"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "medio",
+   "outlet": "Autobuses & Autocares",
+   "published": "2026-12-19",
+   "title": "El nuevo mapa del autobús urbano de Cuenca tendrá cinco líneas",
+   "url": "https://www.autobusesyautocares.com/texto-diario/mostrar/6138750/nuevo-mapa-autobus-urbano-cuenca-tendra-cinco-lineas"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "oficial",
+   "outlet": "Ayuntamiento de Cuenca",
+   "published": "2025-08-29",
+   "title": "Este lunes 1 de septiembre se pone en marcha el nuevo mapa de autobuses urbanos de Cuenca",
+   "url": "https://ayuntamiento.cuenca.es/noticia/este-lunes-1-de-septiembre-se-pone-en-marcha-el-nuevo-mapa-de-autobuses-urbanos-de-cuenca"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "oficial",
+   "outlet": "Ayuntamiento de Cuenca",
+   "published": "2025-09-12",
+   "title": "El martes vuelve el anterior mapa de autobuses ampliando su cobertura al Hospital Universitario",
+   "url": "https://ayuntamiento.cuenca.es/noticia/el-martes-vuelve-el-anterior-mapa-de-autobuses-ampliando-su-cobertura-al-hospital-universitario;-a-los-barrios-de-cerro-de-la-estrella-fuente-del-oro-y-canadillas;-y-a-nuevas-vias-de-villa-roman"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "medio",
+   "outlet": "Las Noticias de Cuenca",
+   "published": "2026-03-26",
+   "title": "Cuatro empresas optan a diseñar el nuevo contrato del transporte urbano",
+   "url": "https://www.lasnoticiasdecuenca.es/cuenca/cuatro-empresas-optan-disenar-nuevo-contrato-del-transporte-urbano-cuenca-85022"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "urbano",
+ "subsector": "urbano",
+ "subtitle": "El contrato actual termina en octubre de 2027; frecuencias, horarios y tarifas siguen sin decidir",
+ "summary": "El Ayuntamiento de Cuenca prevé licitar en mayo o junio de 2027 el nuevo contrato de autobús urbano, con cinco líneas ordinarias, una de ellas circular. El concejal de Movilidad, Héctor Serrano, da el diseño de recorridos por casi cerrado, a falta de que lo revisen los conductores. El contrato vigente, de Líneas Urbanas de Cuenca, acaba en octubre de 2027. En septiembre de 2025 la ciudad estrenó otro mapa y volvió al anterior a los quince días.",
+ "tags": [
+  "Ayuntamiento de Cuenca",
+  "Líneas Urbanas de Cuenca",
+  "autobús urbano",
+  "licitación",
+  "concesiones de autobús",
+  "Cuenca"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones"
+ ],
+ "territorios": [
+  "castilla-la-mancha"
+ ],
+ "timeline": [
+  {
+   "date": "2025-09-01",
+   "text": "Entra en servicio un mapa nuevo de autobuses"
+  },
+  {
+   "date": "2025-09-16",
+   "text": "Vuelve el mapa anterior, ampliado"
+  },
+  {
+   "date": "2027-04",
+   "text": "Fecha prevista para completar el diseño de la red"
+  },
+  {
+   "date": "2027-06",
+   "text": "Fecha límite prevista para publicar la licitación"
+  },
+  {
+   "date": "2027-10",
+   "text": "Termina el contrato con LUC"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Cuenca prevé sacar a concurso su autobús urbano en mayo o junio, con cinco líneas",
+ "why": "Es un contrato urbano que sale a concurso en 2027, y con un coste que, según la prensa local, casi se duplicaría. El último cambio de recorridos, en 2025, duró quince días."
+}
