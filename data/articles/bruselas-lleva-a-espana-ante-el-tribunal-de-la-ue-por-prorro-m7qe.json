@@ -1,0 +1,195 @@
+{
+ "actors": "La Comisión Europea, que demanda; el Estado, titular de las autopistas, a través del Ministerio de Transportes; las concesionarias Autopistas del Atlántico y Autopista Concesionaria Astur-Leonesa; la Xunta de Galicia, y la asociación de usuarios En Colectivo, que denunció el caso.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_note": null,
+ "author_role": "Redactor responsable",
+ "authority": "Comisión Europea",
+ "body_md": "La Comisión Europea decidió el miércoles 16 de diciembre llevar a España ante el Tribunal de Justicia de la Unión Europea por las prórrogas de dos autopistas de peaje del Estado: la AP-9, en Galicia, y la AP-66, entre León y Asturias. Bruselas sostiene que alargarlas sin concurso equivalió a adjudicar contratos nuevos. El peaje, de momento, no cambia.\n\n## Los hechos\n\nEl expediente es el INFR(2021)4052 y la decisión figura en el [comunicado IP/26/2690](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2690) de la Comisión. El argumento tiene dos partes. La primera: España amplió 25 años la concesión de la AP-9, hasta 2048, y 29 la de la AP-66, hasta 2050, sin licitación previa ni anuncio europeo, y eso fue una modificación sustancial. La segunda: después vendió las dos concesionarias, también sin ese procedimiento.\n\nLa Comisión recuerda que las normas europeas de contratación exigen procedimientos imparciales y transparentes, y que valen también para las concesiones, según recogen [Autopista](https://www.autopista.es/noticias-motor/peajes-ilegales-enfrentan-ue-con-espana-tribunal-justicia-tendra-actuar_337928_102.html) y [Transporte Profesional](https://transporteprofesional.es/ultimas-noticias/bruselas-denuncia-a-espana-por-prorrogar-los-peajes-de-la-ap-9-y-la-ap-66).\n\n## Los decretos\n\n**La AP-9.** El [Real Decreto 173/2000](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2000-2473), de 4 de febrero, aprobó un convenio con Autopistas del Atlántico. La concesionaria construía el acceso norte a Ferrol, de 9,1 kilómetros; los peajes contractuales bajaban a los que ya se cobraban, y quedaba libre de pago el tráfico interno del tramo Vigo–Teis–Puxeiros. El mismo convenio fijó una nueva fecha final:\n\n> «Se establece como fecha final del plazo de la concesión el día 18 de agosto del año 2048». Real Decreto 173/2000, convenio anexo.\n\n**La AP-66.** El [Real Decreto 392/2000](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2000-5251), de 17 de marzo, hizo lo mismo con la concesión León–Campomanes, de Autopista Concesionaria Astur-Leonesa: la llevó hasta el 17 de octubre de 2050.\n\nEn la AP-9, la obra nueva y la rebaja de los peajes contractuales no salieron del presupuesto, sino de añadir años de cobro. Es lo que Bruselas discute: nadie más pudo ofertar por esos años.\n\n## El contexto\n\nEl caso nació de una denuncia de usuarios de la AP-9 en julio de 2019. La Comisión abrió el procedimiento con una carta de emplazamiento en septiembre de 2021, envió otra en abril de 2024 y pasó al dictamen motivado el 17 de julio de 2025, con dos meses para responder. Llevar el asunto al Tribunal es el paso siguiente cuando la respuesta no la convence. No es una sentencia ni obliga a levantar las barreras.\n\n## El dinero\n\nLa discusión de fondo es cuánto costaría liberar la autopista gallega, y las cifras no se parecen. Según [Atlántico Diario](https://www.atlantico.net/galicia/europa-abre-via-judicial-espana-prorroga-ap9_1_20261216-4533647.html), el Ejecutivo saliente calculó unos 6.600 millones de euros; la Xunta, unos 2.355 millones, de los que 2.100 serían la indemnización a la concesionaria. El pleito no fija esa cantidad: si gana la Comisión, será el Estado quien tenga que corregir la infracción y resolver qué debe a quien tiene el contrato.\n\nEn las informaciones consultadas no consta la reacción del Ministerio de Transportes ni la de las concesionarias.\n\n## Lo que hay que vigilar\n\nLa demanda, cuando llegue a Luxemburgo, porque dirá con precisión qué pide la Comisión para dos contratos que siguen vivos. Y lo que haga el próximo Gobierno: puede defender unos decretos de hace 26 años o negociar antes de que haya sentencia. Los denunciantes calculan entre dos y cuatro años de procedimiento.",
+ "campaign": null,
+ "date": "2026-12-20",
+ "deadline": null,
+ "doc_ref": "INFR(2021)4052",
+ "event_date": "2026-12-16",
+ "featured": 2,
+ "fiabilidad": "primaria",
+ "geo": {
+  "lat": 42.2878,
+  "lon": -8.6603,
+  "place": "AP-9, Galicia"
+ },
+ "id": "bruselas-lleva-a-espana-ante-el-tribunal-de-la-ue-por-prorro-m7qe",
+ "image": {
+  "alt": "Autovía A-316 entre olivares, en la provincia de Jaén (imagen de archivo; no es una de las autopistas del caso)",
+  "credit": "orestescm76",
+  "license": "Dominio público",
+  "source": "https://www.flickr.com/photos/189854492@N03/50266752271",
+  "src": "img/b-8580ee7b4f83e7ec1bc98ad21801198a.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "AP-9: fin de la concesión",
+   "source": "Real Decreto 173/2000; Comisión Europea, 16-12-2026",
+   "value": "18 de agosto de 2048 (25 años más)"
+  },
+  {
+   "label": "AP-66: fin de la concesión",
+   "source": "Real Decreto 392/2000; Comisión Europea, 16-12-2026",
+   "value": "17 de octubre de 2050 (29 años más)"
+  },
+  {
+   "label": "Expediente",
+   "source": "Comisión Europea, IP/26/2690",
+   "value": "INFR(2021)4052"
+  },
+  {
+   "label": "Coste de liberar la AP-9, según quién calcule",
+   "source": "Atlántico Diario, 16-12-2026",
+   "value": "Unos 6.600 M€ (Ejecutivo saliente) o unos 2.355 M€ (Xunta)"
+  },
+  {
+   "label": "Duración calculada del pleito",
+   "source": "Denunciantes, según Atlántico Diario, 16-12-2026",
+   "value": "Entre dos y cuatro años"
+  }
+ ],
+ "key_fact": "25 y 29 años más de concesión, sin concurso",
+ "kicker": "Concesiones · Autopistas de peaje",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "carretera"
+ ],
+ "motivo_importante": "",
+ "next": "La Comisión debe presentar la demanda en Luxemburgo. Los denunciantes calculan entre dos y cuatro años de procedimiento. El Gobierno que salga de las Cortes que se constituyen el 23 de diciembre puede negociar antes de la sentencia.",
+ "published_at": "2026-12-20T07:27:37+01:00",
+ "published_time": "07:27",
+ "reg_kind": "procedimiento de infracción",
+ "relevance": "ALTA",
+ "relevance_for": "Transportistas, operadores de autobús y conductores que pagan esos peajes; concesionarias de autopistas y sus financiadores; la Xunta y el Principado; y administraciones que hayan prorrogado concesiones sin licitar.",
+ "review_note": "Crítica por litigio abierto contra el Estado que afecta a dos concesionarias con nombre. Se apoya en el anuncio oficial de la Comisión (titular y expediente), en los dos reales decretos del BOE y en cuatro medios que coinciden. No da por probada la infracción.",
+ "risk": "critica",
+ "section": "regulacion",
+ "seo_description": "La Comisión lleva a España al Tribunal de la UE por alargar sin concurso la AP-9 y la AP-66. Qué dicen los decretos y qué pasa con los peajes.",
+ "seo_title": "AP-9 y AP-66: Bruselas lleva a España al TJUE",
+ "sources": [
+  {
+   "accessed": "2026-12-20",
+   "kind": "oficial",
+   "outlet": "Comisión Europea",
+   "published": "2026-12-16",
+   "title": "La Comisión lleva a España ante el Tribunal de Justicia por dos concesiones de autopistas, IP/26/2690 (en inglés)",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2690"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2000-02-05",
+   "title": "Real Decreto 173/2000, de 4 de febrero: convenio con Autopistas del Atlántico",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2000-2473"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2000-03-18",
+   "title": "Real Decreto 392/2000, de 17 de marzo: concesión León-Campomanes",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2000-5251"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "medios",
+   "outlet": "Atlántico Diario",
+   "published": "2026-12-16",
+   "title": "Europa abre la vía judicial contra España por la prórroga de la AP-9",
+   "url": "https://www.atlantico.net/galicia/europa-abre-via-judicial-espana-prorroga-ap9_1_20261216-4533647.html"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "medios",
+   "outlet": "Autopista",
+   "published": "2026-12-17",
+   "title": "Los peajes «ilegales» enfrentan a la UE con España y el Tribunal de Justicia tendrá que actuar",
+   "url": "https://www.autopista.es/noticias-motor/peajes-ilegales-enfrentan-ue-con-espana-tribunal-justicia-tendra-actuar_337928_102.html"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "medios",
+   "outlet": "Transporte Profesional",
+   "published": "2026-12-20",
+   "title": "Bruselas denunciará a España por prorrogar los peajes de la AP-9 y la AP-66",
+   "url": "https://transporteprofesional.es/ultimas-noticias/bruselas-denuncia-a-espana-por-prorrogar-los-peajes-de-la-ap-9-y-la-ap-66"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "medios",
+   "outlet": "El Cotidiano",
+   "published": "2026-12-16",
+   "title": "Bruselas lleva a España ante la Justicia europea por las prórrogas de la AP-9 y la AP-66",
+   "url": "https://elcotidiano.es/bruselas-espana-tjue-prorrogas-ap9-ap66-diciembre-2026/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "carretera",
+ "subsector": "carretera",
+ "subtitle": "La Comisión discute los decretos de 2000 que alargaron 25 años la autopista gallega y 29 la de León a Asturias; el peaje no cambia mientras no haya sentencia o acuerdo",
+ "summary": "La Comisión Europea decidió el 16 de diciembre llevar a España ante el Tribunal de Justicia de la Unión Europea por prorrogar sin licitación las concesiones de la AP-9, en Galicia, hasta 2048, y de la AP-66, entre León y Asturias, hasta 2050. Considera que fueron modificaciones sustanciales equivalentes a adjudicar contratos nuevos y critica también la venta posterior de las dos concesionarias. La decisión no retira los peajes ni anula los contratos: abre un pleito que hereda el próximo Gobierno.",
+ "tags": [
+  "Comisión Europea",
+  "AP-9",
+  "AP-66",
+  "concesiones de autopistas",
+  "peajes",
+  "contratación pública",
+  "Ministerio de Transportes",
+  "Xunta de Galicia"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones",
+  "regulacion"
+ ],
+ "territorios": [
+  "galicia",
+  "asturias",
+  "castilla-y-leon",
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2000-02-05",
+   "text": "El BOE publica el Real Decreto 173/2000, que lleva la AP-9 hasta 2048"
+  },
+  {
+   "date": "2000-03-18",
+   "text": "El BOE publica el Real Decreto 392/2000, que lleva la AP-66 hasta 2050"
+  },
+  {
+   "date": "2019-07",
+   "text": "Denuncia de usuarios de la AP-9 ante la Comisión"
+  },
+  {
+   "date": "2021-09",
+   "text": "Primera carta de emplazamiento"
+  },
+  {
+   "date": "2024-04",
+   "text": "Segunda carta de emplazamiento"
+  },
+  {
+   "date": "2025-07-17",
+   "text": "Dictamen motivado, con dos meses para responder"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "La Comisión decide llevar a España ante el Tribunal de Justicia de la UE"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Bruselas lleva a España ante el Tribunal de la UE por prorrogar sin concurso los peajes de la AP-9 y la AP-66",
+ "why": "Pone ante el juez europeo una práctica española de hace un cuarto de siglo: pagar obras y rebajas de tarifa con más años de concesión. Si el Tribunal da la razón a Bruselas, el Estado tendrá que decidir qué hace con dos contratos que no terminan hasta 2048 y 2050."
+}

@@ -1,0 +1,146 @@
+{
+ "analysis_id": "un-registro-con-fecha-de-caducidad-n5gz",
+ "boe_range": [
+  "2026-12-20",
+  "2026-12-20"
+ ],
+ "boe_series": {
+  "2026-12-04": {
+   "disp": 4,
+   "lic": 8,
+   "total": 23
+  },
+  "2026-12-05": {
+   "disp": 0,
+   "lic": 0,
+   "total": 1
+  },
+  "2026-12-07": {
+   "disp": 2,
+   "lic": 0,
+   "total": 2
+  },
+  "2026-12-08": {
+   "disp": 2,
+   "lic": 0,
+   "total": 2
+  },
+  "2026-12-09": {
+   "disp": 7,
+   "lic": 7,
+   "total": 23
+  },
+  "2026-12-10": {
+   "disp": 3,
+   "lic": 4,
+   "total": 13
+  },
+  "2026-12-11": {
+   "disp": 2,
+   "lic": 5,
+   "total": 10
+  },
+  "2026-12-12": {
+   "disp": 3,
+   "lic": 0,
+   "total": 4
+  },
+  "2026-12-14": {
+   "disp": 1,
+   "lic": 18,
+   "total": 27
+  },
+  "2026-12-15": {
+   "disp": 4,
+   "lic": 11,
+   "total": 29
+  },
+  "2026-12-16": {
+   "disp": 0,
+   "lic": 5,
+   "total": 12
+  },
+  "2026-12-17": {
+   "disp": 2,
+   "lic": 21,
+   "total": 25
+  },
+  "2026-12-18": {
+   "disp": 2,
+   "lic": 7,
+   "total": 15
+  },
+  "2026-12-19": {
+   "disp": 4,
+   "lic": 0,
+   "total": 4
+  }
+ },
+ "closed_at": "07:28",
+ "date": "2026-12-20",
+ "document": {
+  "date": "2026-11-17",
+  "kicker": "Documento del día · Boletín Oficial del Estado",
+  "ref": "BOE-A-2026-24108",
+  "source": "Boletín Oficial del Estado",
+  "summary": "Es el encargo que hay detrás del plan de 26 medidas entregado el 18 de diciembre.\nDaba una semana desde la constitución del comité para el plan de acción y tres meses para el Libro Blanco.\nEl comité es un grupo de trabajo del artículo 22.3 de la Ley 40/2015, sin efectos frente a terceros.\nLa aprobación de sus documentos no es vinculante ni pone en vigor las medidas: corresponde a los órganos competentes.\nEl comité puede pedir datos e informes al Ministerio y, de forma expresa, a Adif y a Adif Alta Velocidad.",
+  "title": "Orden TRM/1232/2026, de 16 de noviembre, por la que se crea y regula el Comité de Asesoramiento Técnico del Sistema Ferroviario",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24108"
+ },
+ "lead_id": "el-comite-ferroviario-pide-auditar-toda-la-red-y-un-contrato-k4rv",
+ "note_metodologica": "Edición nº 44 de MOTICIAS, cerrada a las 07:28 (CET) del domingo 20 de diciembre de 2026. Seis piezas: cinco noticias y un análisis. Domingo: no hay BOE y el teletipo repite los boletines del sábado. Fuentes primarias abiertas en esta sesión: la orden que creó el comité de asesoramiento ferroviario, los convenios 2026-2030 del Estado con Adif y Adif Alta Velocidad y el real decreto de convocatoria de elecciones; los dos reales decretos del año 2000 que prorrogaron la AP-9 y la AP-66 y el anuncio de la Comisión Europea; la previsión de desplazamientos del Ministerio del Interior; la convocatoria sindical en los filtros de El Prat; y, para el análisis, tres reales decretos, una ley, el manual técnico de los vehículos de movilidad personal y tres páginas de la Dirección General de Tráfico. Se apoyan en medios citados en el texto, a falta de la nota original, el detalle del plan ferroviario, cuyo documento no se ha podido consultar; la aportación de la Comunidad de Madrid a la EMT; la previsión de viajeros en autobús, y los vuelos de Navidad. Las decisiones sobre las autopistas y sobre la EMT son del 16 de diciembre; el plan ferroviario, del 18. Los porcentajes, los días y los costes por viajero señalados como cálculo son de la redacción. El análisis corresponde al ámbito Movilidad urbana y tecnología, según la rotación. La búsqueda de noticias y los borradores se apoyan en inteligencia artificial bajo supervisión editorial.",
+ "number": 44,
+ "ticker": [
+  {
+   "ref": "BOE-A-2026-26623",
+   "text": "La Abogacía del Estado defenderá a la autoridad que investiga los accidentes de transporte",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26623"
+  },
+  {
+   "ref": "BOE-A-2026-26628",
+   "text": "La Autoridad Portuaria de Las Palmas usará el registro electrónico común del Estado",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26628"
+  },
+  {
+   "ref": "BOE-A-2026-26554",
+   "text": "El Estado aportará 8.228 millones a Adif Alta Velocidad entre 2026 y 2030",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26554"
+  },
+  {
+   "ref": "BOE-A-2026-26555",
+   "text": "El Estado aportará 10.511 millones a Adif entre 2026 y 2030 para la red convencional",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26555"
+  },
+  {
+   "ref": "BOE-B-2026-41461",
+   "text": "Air Nostrum y Mel Air volarán con obligación de servicio público desde Badajoz a Madrid y Barcelona por 12,4 millones",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41461"
+  },
+  {
+   "ref": "BOE-B-2026-41463",
+   "text": "Adif adjudica por 7,5 millones la seguridad de los túneles de alta velocidad de Córdoba, Málaga y Granada",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41463"
+  },
+  {
+   "ref": "BOE-B-2026-41466",
+   "text": "Adif licita por 4 millones la alimentación eléctrica de la señalización entre Badalona y Mataró",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41466"
+  },
+  {
+   "ref": "BOE-B-2026-41467",
+   "text": "Adif retrasa al 22 de diciembre la apertura de ofertas de la estación de A Coruña",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41467"
+  },
+  {
+   "ref": "BOE-B-2026-41498",
+   "text": "Pasaia desiste del concurso de la terminal polivalente del muelle de Lezo y aprueba pliegos nuevos",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41498"
+  },
+  {
+   "ref": "BOE-B-2026-41499",
+   "text": "Baleares cambia los pliegos del Bus Nàutic de Palma y reabre el plazo",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41499"
+  }
+ ],
+ "ticker_label": "Boletines"
+}

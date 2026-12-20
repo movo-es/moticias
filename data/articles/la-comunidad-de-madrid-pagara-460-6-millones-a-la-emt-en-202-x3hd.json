@@ -1,0 +1,161 @@
+{
+ "actors": "La Comunidad de Madrid y su Consorcio Regional de Transportes, que pagan; la EMT, empresa municipal que presta el servicio; el Ayuntamiento de Madrid; y Metro de Madrid.",
+ "amount": "460.600.000 €",
+ "author": "G. Jordan",
+ "author_note": null,
+ "author_role": "Redactor responsable",
+ "authority": "Comunidad de Madrid",
+ "body_md": "El Consejo de Gobierno de la Comunidad de Madrid aprobó el miércoles 16 de diciembre una aportación de 460,6 millones de euros para financiar en 2027 los autobuses de la Empresa Municipal de Transportes (EMT). Son 19,1 millones más que los 441,5 autorizados para 2026, un 4,3 %. En la misma sesión añadió 23,5 millones extraordinarios para Metro por el encarecimiento de la electricidad.\n\n## Cómo se calcula\n\nEl dinero sale del convenio que firmaron en diciembre de 2024 el Consorcio Regional de Transportes y la empresa municipal para el periodo 2024-2027. No es una cantidad cerrada: se fija cada año según lo que necesita la compañía y lo que se espera ingresar por billetes y abonos, de acuerdo con la información del Gobierno regional que publicaron [La Brújula del Norte](https://www.labrujuladelnorte.com/noticia/9996/comunidad/la-comunidad-de-madrid-financia-con-mas-de-460-millones-de-euros-el-servicio-de-autobuses-de-la-empresa-municipal-de-transportes-en-2027.html) y [Autobuses & Autocares](https://www.autobusesyautocares.com/texto-diario/mostrar/6138749/comunidad-madrid-financia-460-millones-emt-capital).\n\nLa EMT transportó en 2025 a más de 512 millones de viajeros, recorrió más de 101 millones de kilómetros y cerró el año con 2.150 autobuses y 229 líneas. Con esas cifras, la aportación de 2027 equivale a unos 0,90 euros por viajero y a unos 4,5 euros por kilómetro, según cálculo de la redacción. No es el coste completo: la empresa aprobó en octubre un presupuesto de [937,86 millones para 2027](https://www.elindependiente.com/espana/madrid/2026/10/30/madrid-impulsa-movilidad-sostenible-presupuesto-record-emt-2027/), de modo que la Comunidad cubre cerca de la mitad.\n\n## La luz\n\nEl gasto estimado de Metro en alta tensión para 2026 ha subido de 68,9 a 92,5 millones de euros, aunque consumirá menos de lo presupuestado. La causa es el precio, sobre todo desde julio. El dato interesa también al autobús: la EMT destinará en 2027 34,3 millones a 65 autobuses eléctricos y llegará a casi 600 vehículos de cero emisiones, cerca del 30 % de la flota. Cuanto más eléctrica es la flota, más pesa ese precio en el contrato.\n\n## Lo que hay que vigilar\n\nEl convenio termina con el ejercicio de 2027. El siguiente tendrá que decir quién asume una subida de la energía a mitad de año —el Consorcio, el Ayuntamiento o la tarifa— y si la aportación se sigue fijando ejercicio a ejercicio.",
+ "campaign": null,
+ "date": "2026-12-20",
+ "deadline": null,
+ "doc_ref": null,
+ "event_date": "2026-12-16",
+ "featured": 0,
+ "fiabilidad": "secundaria",
+ "geo": {
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "place": "Madrid"
+ },
+ "id": "la-comunidad-de-madrid-pagara-460-6-millones-a-la-emt-en-202-x3hd",
+ "image": {
+  "alt": "Autobús urbano articulado en una parada de San Sebastián (imagen de archivo; no es un vehículo de la EMT)",
+  "credit": "Unuaiga",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Town_hall_of_Donostia-San_Sebasti%C3%A1n.jpg",
+  "src": "img/dbus-ayuntamiento-donostia.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Aportación a la EMT en 2027",
+   "source": "Consejo de Gobierno de la Comunidad de Madrid, 16-12-2026",
+   "value": "460,6 M€ (+4,3 %)"
+  },
+  {
+   "label": "Aportación autorizada para 2026",
+   "source": "Comunidad de Madrid, 3-12-2025",
+   "value": "441,5 M€"
+  },
+  {
+   "label": "Extra para la electricidad de Metro",
+   "source": "Consejo de Gobierno de la Comunidad de Madrid, 16-12-2026",
+   "value": "23,5 M€"
+  },
+  {
+   "label": "Gasto de Metro en alta tensión, 2026",
+   "source": "La Brújula del Norte, 16-12-2026",
+   "value": "De 68,9 a 92,5 M€"
+  },
+  {
+   "label": "Viajeros de la EMT en 2025",
+   "source": "La Brújula del Norte, 16-12-2026",
+   "value": "Más de 512 millones"
+  },
+  {
+   "label": "Presupuesto de la EMT para 2027",
+   "source": "El Independiente, 30-10-2026",
+   "value": "937,86 M€"
+  }
+ ],
+ "key_fact": "460,6 M€ para la EMT en 2027, 19,1 más que en 2026",
+ "kicker": "Financiación · Autobús urbano",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus",
+  "metro-tranvia"
+ ],
+ "motivo_importante": "",
+ "next": "El convenio entre el Consorcio y la EMT cubre el periodo 2024-2027, así que el siguiente habrá que negociarlo durante 2027. Ese año la EMT prevé comprar 65 autobuses eléctricos por 34,3 millones.",
+ "published_at": "2026-12-20T07:27:37+01:00",
+ "published_time": "07:27",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Consorcios y ayuntamientos que financian autobús urbano, operadores municipales, responsables de comprar energía y fabricantes de autobuses.",
+ "review_note": "Rutinaria: acuerdo del Consejo de Gobierno recogido por dos medios que coinciden en todas las cifras. La nota oficial de 2026 no se localizó en la web de la Comunidad. El coste por viajero, por kilómetro y la proporción del presupuesto son cálculo de la redacción.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "La Comunidad de Madrid aportará 460,6 millones a los autobuses de la EMT en 2027 y 23,5 extra a Metro por la luz. Cuánto es por viajero.",
+ "seo_title": "EMT de Madrid: 460,6 millones de la Comunidad en 2027",
+ "sources": [
+  {
+   "accessed": "2026-12-20",
+   "kind": "oficial",
+   "outlet": "Comunidad de Madrid",
+   "published": "2025-12-03",
+   "title": "La Comunidad de Madrid aprueba 441,5 millones para la EMT en 2026 destinados a su flota de 2.215 autobuses",
+   "url": "https://www.comunidad.madrid/notas-prensa/2025/12/03/comunidad-madrid-aprueba-4415-millones-emt-2026-destinados-su-flota-2215-autobuses"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "medios",
+   "outlet": "La Brújula del Norte",
+   "published": "2026-12-16",
+   "title": "La Comunidad de Madrid financia con más de 460 millones de euros el servicio de autobuses de la Empresa Municipal de Transportes en 2027",
+   "url": "https://www.labrujuladelnorte.com/noticia/9996/comunidad/la-comunidad-de-madrid-financia-con-mas-de-460-millones-de-euros-el-servicio-de-autobuses-de-la-empresa-municipal-de-transportes-en-2027.html"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "medios",
+   "outlet": "Autobuses & Autocares",
+   "published": "2026-12-19",
+   "title": "La Comunidad de Madrid financia con 460 millones a la EMT de la capital",
+   "url": "https://www.autobusesyautocares.com/texto-diario/mostrar/6138749/comunidad-madrid-financia-460-millones-emt-capital"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "medios",
+   "outlet": "El Independiente",
+   "published": "2026-10-30",
+   "title": "Madrid impulsa la movilidad sostenible con un presupuesto récord para la EMT en 2027",
+   "url": "https://www.elindependiente.com/espana/madrid/2026/10/30/madrid-impulsa-movilidad-sostenible-presupuesto-record-emt-2027/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "autobus",
+ "subsector": "autobús",
+ "subtitle": "Es el último año del convenio 2024-2027 con el Consorcio de Transportes; la electricidad del metro ha pasado de 68,9 a 92,5 millones",
+ "summary": "El Consejo de Gobierno de la Comunidad de Madrid aprobó el 16 de diciembre 460,6 millones de euros para financiar en 2027 los autobuses de la EMT, 19,1 millones más que este año. Añadió una aportación extraordinaria de 23,5 millones para Metro, porque su gasto estimado en alta tensión de 2026 ha subido de 68,9 a 92,5 millones. La cifra de la EMT se fija cada año según las necesidades de la empresa y los ingresos por billetes y abonos, y 2027 es el último ejercicio del convenio vigente.",
+ "tags": [
+  "EMT Madrid",
+  "Comunidad de Madrid",
+  "Consorcio Regional de Transportes de Madrid",
+  "Metro de Madrid",
+  "autobús urbano",
+  "financiación del transporte público",
+  "electricidad"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones",
+  "empresas"
+ ],
+ "territorios": [
+  "madrid"
+ ],
+ "timeline": [
+  {
+   "date": "2024-12",
+   "text": "Convenio entre el Consorcio Regional de Transportes y la EMT para 2024-2027"
+  },
+  {
+   "date": "2025-12-03",
+   "text": "La Comunidad autoriza 441,5 millones para la EMT en 2026"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "Autoriza 460,6 millones para 2027 y 23,5 extraordinarios para Metro"
+  },
+  {
+   "date": "2027-12-31",
+   "text": "Termina el periodo del convenio"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "La Comunidad de Madrid pagará 460,6 millones a la EMT en 2027, un 4,3 % más, y 23,5 extra por la luz de Metro",
+ "why": "Con 512 millones de viajeros en 2025, la aportación equivale a unos 0,90 euros por viaje. Y enseña un riesgo que otros consorcios tendrán en sus cuentas: la electricidad, que ya mueve el metro y va a mover el autobús, se ha encarecido a mitad de ejercicio."
+}

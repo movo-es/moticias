@@ -1,0 +1,156 @@
+{
+ "actors": "Aena; las aerolíneas; CSIF, que convoca en el lote 4 de los filtros de El Prat, e I-SEC, la empresa que lo gestiona; USCA y CCOO, convocantes en las torres de Saerco; y el Gobierno, que fija los servicios mínimos.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_note": null,
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "Las aerolíneas han programado 133.648 vuelos en los aeropuertos españoles de Aena entre el 18 de diciembre y el 10 de enero, según los datos de la empresa que [publicó Andalucía Información](https://www.andaluciainformacion.es/espana/economia-aeropuertos-espanoles-aena-preven-133648-vuelos-navidad-huelga-controladores-saerco/202612191243213570467.html) el 19 de diciembre. Mañana, lunes 21, tiene que reanudarse además la huelga en los filtros de seguridad de Barcelona-El Prat, salvo acuerdo de última hora.\n\n## Los vuelos\n\nMadrid-Barajas concentra 30.175 y Barcelona-El Prat, 21.527. Les siguen Málaga-Costa del Sol, con 10.251; Gran Canaria, con 9.951, y Palma de Mallorca, con 7.604. Los aeropuertos canarios suman 32.423, casi uno de cada cuatro, según [Diario de Avisos](https://diariodeavisos.elespanol.com/2026/12/vuelos-canarias-navidad-huelga-controladores/). El día más cargado será el 27 de diciembre, con 6.230 operaciones; el más tranquilo, Navidad, con 4.185.\n\n## Los filtros de El Prat\n\nLa [convocatoria de CSIF](https://www.csif.es/es/articulo/barcelona/general/101283) abarca hasta el 7 de enero al personal del lote 4 de los filtros, que gestiona I-SEC. Afecta a unos 600 trabajadores, que pararon el 4 y el 5 de diciembre y tenían otro paro convocado el 8. El sindicato pide más descansos y otro reparto de los turnos. El Gobierno fijó servicios mínimos del 90 % y, aun así, hubo largas colas en los controles, [según Hosteltur](https://www.hosteltur.com/180466_nueva-huelga-de-vigilantes-de-seguridad-en-el-aeropuerto-de-barcelona-el-prat.html). La empresa dijo entonces que la negociación seguía abierta. A primera hora de hoy MOTICIAS no ha encontrado ningún anuncio de acuerdo.\n\n## Las torres\n\nSigue también la huelga indefinida de controladores de Saerco, convocada por USCA y CCOO desde abril, en Lanzarote, Sevilla, Fuerteventura, La Palma, A Coruña, Vigo, Jerez y Madrid-Cuatro Vientos. MOTICIAS detalló ayer sus servicios mínimos («Ocho torres de control pasan la Navidad en huelga, con mínimos de hasta el 86 % en los vuelos con las islas»).\n\n## Qué cambia para quien organiza viajes\n\nLos dos conflictos no se parecen. En las torres, los mínimos protegen un porcentaje de vuelos. En los filtros no se cancela nada: el avión sale a su hora aunque el pasajero siga en la cola. Para un grupo con autocar, eso significa adelantar la recogida.",
+ "campaign": null,
+ "date": "2026-12-20",
+ "deadline": null,
+ "doc_ref": null,
+ "event_date": "2026-12-19",
+ "featured": 0,
+ "fiabilidad": "secundaria",
+ "geo": {
+  "lat": 41.2974,
+  "lon": 2.0833,
+  "place": "Aeropuerto de Barcelona-El Prat"
+ },
+ "id": "aena-espera-133-648-vuelos-en-navidad-y-los-filtros-de-el-p-r8tc",
+ "image": {
+  "alt": "Fachada acristalada y cubierta ondulada de la Terminal 1 de Barcelona-El Prat (imagen de archivo)",
+  "credit": "ktanaka",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Barcelona_El_Prat_International_Airport_-_panoramio_(1).jpg",
+  "src": "img/aeropuerto-barcelona-el-prat-t1.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Vuelos programados, 18-12 a 10-1",
+   "source": "Aena, según Andalucía Información, 19-12-2026",
+   "value": "133.648"
+  },
+  {
+   "label": "Barcelona-El Prat",
+   "source": "Aena, según Andalucía Información, 19-12-2026",
+   "value": "21.527 vuelos"
+  },
+  {
+   "label": "Aeropuertos canarios",
+   "source": "Diario de Avisos, 19-12-2026",
+   "value": "32.423 vuelos"
+  },
+  {
+   "label": "Servicios mínimos en los filtros de El Prat en diciembre",
+   "source": "Hosteltur, 7-12-2026",
+   "value": "90 %"
+  }
+ ],
+ "key_fact": "133.648 vuelos entre el 18 de diciembre y el 10 de enero",
+ "kicker": "Operación de Navidad · Aeropuertos",
+ "kind": "noticia",
+ "medio": "aire",
+ "modo": "aire",
+ "modos": [
+  "aeropuertos",
+  "aerolineas"
+ ],
+ "motivo_importante": "",
+ "next": "La huelga de los filtros tiene que reanudarse el lunes 21 y está convocada hasta el 7 de enero. El día con más vuelos será el domingo 27 de diciembre.",
+ "published_at": "2026-12-20T07:27:37+01:00",
+ "published_time": "07:27",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Aerolíneas, agencias y organizadores de viajes en grupo, empresas de asistencia en tierra y responsables de seguridad aeroportuaria.",
+ "review_note": "Rutinaria: datos de Aena recogidos por dos medios y convocatoria oficial del sindicato; no atribuye incumplimientos a la empresa. No consta acuerdo a primera hora del 20 de diciembre.",
+ "risk": "rutinaria",
+ "section": "aire",
+ "seo_description": "Aena espera 133.648 vuelos hasta el 10 de enero. La huelga de los filtros de El Prat tiene que reanudarse el lunes 21. Fechas y cifras.",
+ "seo_title": "Vuelos de Navidad 2026 y huelga en El Prat",
+ "sources": [
+  {
+   "accessed": "2026-12-20",
+   "kind": "oficial",
+   "outlet": "CSIF",
+   "published": "2026-12-03",
+   "title": "CSIF convoca una huelga en los filtros de seguridad del aeropuerto de Barcelona",
+   "url": "https://www.csif.es/es/articulo/barcelona/general/101283"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "medios",
+   "outlet": "Andalucía Información / Europa Press",
+   "published": "2026-12-19",
+   "title": "Los aeropuertos de Aena en España esperan 133.648 vuelos esta Navidad pese a huelga de Saerco",
+   "url": "https://www.andaluciainformacion.es/espana/economia-aeropuertos-espanoles-aena-preven-133648-vuelos-navidad-huelga-controladores-saerco/202612191243213570467.html"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "medios",
+   "outlet": "Diario de Avisos",
+   "published": "2026-12-19",
+   "title": "Más de 32.000 vuelos en Canarias esta Navidad: tres aeropuertos afectados por una huelga",
+   "url": "https://diariodeavisos.elespanol.com/2026/12/vuelos-canarias-navidad-huelga-controladores/"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "medios",
+   "outlet": "Hosteltur",
+   "published": "2026-12-07",
+   "title": "Nueva huelga de vigilantes de seguridad en el aeropuerto de Barcelona-El Prat",
+   "url": "https://www.hosteltur.com/180466_nueva-huelga-de-vigilantes-de-seguridad-en-el-aeropuerto-de-barcelona-el-prat.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "aeropuertos",
+ "subsector": "aéreo",
+ "subtitle": "CSIF mantiene la convocatoria hasta el 7 de enero si no hay acuerdo; en diciembre hubo servicios mínimos del 90 % y colas",
+ "summary": "Las aerolíneas han programado 133.648 vuelos en los aeropuertos españoles de Aena entre el 18 de diciembre y el 10 de enero, con el máximo el día 27. La campaña coincide con dos conflictos: la huelga indefinida de controladores en ocho torres de Saerco y la de los filtros de seguridad de Barcelona-El Prat, convocada por CSIF hasta el 7 de enero y que tiene que reanudarse el lunes 21 si no hay acuerdo.",
+ "tags": [
+  "Aena",
+  "aeropuerto de Barcelona-El Prat",
+  "CSIF",
+  "I-SEC",
+  "huelga",
+  "Saerco",
+  "Navidad"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas",
+  "seguridad"
+ ],
+ "territorios": [
+  "estado",
+  "cataluna"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-04",
+   "text": "Primer paro en los filtros de El Prat"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Reanudación convocada de la huelga en los filtros, si no hay acuerdo"
+  },
+  {
+   "date": "2026-12-27",
+   "text": "Día con más vuelos de la campaña: 6.230"
+  },
+  {
+   "date": "2027-01-07",
+   "text": "Último día de la convocatoria en El Prat"
+  },
+  {
+   "date": "2027-01-10",
+   "text": "Fin del periodo de Navidad de Aena"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Aena espera 133.648 vuelos en Navidad, con huelga convocada en los filtros de El Prat desde el lunes",
+ "why": "El Prat concentra 21.527 vuelos de la campaña, el segundo aeropuerto de la red. Un conflicto en los filtros no cancela vuelos, pero puede dejar pasajeros en tierra, y eso obliga a ajustar horarios de llegada, conexiones y traslados."
+}

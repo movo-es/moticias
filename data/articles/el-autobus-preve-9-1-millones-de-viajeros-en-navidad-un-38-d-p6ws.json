@@ -1,0 +1,126 @@
+{
+ "actors": "Confebus, la patronal que hace el cálculo; las empresas de autobús, que refuerzan servicios; y la Dirección General de Tráfico, que organiza el dispositivo.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_note": "El editor jefe de MOTICIAS es cofundador de Movenbus, operador de transporte de viajeros. MOTICIAS no cubre operaciones propias de Movenbus y declara esta relación en toda pieza que toque su mercado.",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "Confebus, la patronal del transporte en autobús, prevé 9,1 millones de viajeros durante el dispositivo de Navidad, del 18 de diciembre al 6 de enero. Hace un año calculó [unos 8,3 millones](https://confebus.org/assets/uploads/docs/1766135652_3ffd9f9ed396dcdd5d4f.pdf): son 800.000 más, un 9,6 %. Las empresas reforzarán la oferta en torno a un 45 % sobre su operativa habitual, tres puntos por encima de la campaña pasada, según la previsión que [publicó Autobuses & Autocares](https://www.autobusesyautocares.com/texto-diario/mostrar/6138781/nueve-millones-viajeros-usaran-autobus-desplazarse-estas-navidades) el 19 de diciembre.\n\n## La cuenta\n\nLa referencia es la Dirección General de Tráfico, que espera [23,9 millones de desplazamientos de largo recorrido](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/Paginas/2026/171226-operacion-especial-navidad.aspx) por carretera entre las 15 horas del viernes 18 y la medianoche del 6 de enero; en la Navidad anterior previó 22,4 millones. Confebus compara sus viajeros con esos desplazamientos y obtiene una cuota del 38 %, un punto más que hace un año. Es una estimación de la patronal. La estadística oficial de viajeros la hace el INE y llegará después.\n\n## Los días\n\nTráfico ordena la campaña en tres fases: del 23 al 27 de diciembre, del 30 de diciembre al 3 de enero y el 5 y el 6 de enero. Habrá restricciones para camiones en tramos y horas determinados y más controles de alcohol y drogas.\n\nPara las empresas, el final de la campaña queda a nueve días de otra fecha: la huelga indefinida de conductores de autobús y de camión, convocada desde el 15 de enero, que MOTICIAS contó el 16 de diciembre («Siete sindicatos convocan huelga indefinida en el autobús y el camión desde el 15 de enero»).",
+ "campaign": null,
+ "date": "2026-12-20",
+ "deadline": null,
+ "doc_ref": null,
+ "event_date": "2026-12-19",
+ "featured": 0,
+ "fiabilidad": "secundaria",
+ "geo": null,
+ "id": "el-autobus-preve-9-1-millones-de-viajeros-en-navidad-un-38-d-p6ws",
+ "image": {
+  "alt": "Dársenas de la estación de autobuses de Santander, con un autocar junto a los andenes (imagen de archivo)",
+  "credit": "andynash",
+  "license": "CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/94611718@N00/15105736842",
+  "src": "img/b-9b2576a2f665ecc17ae92badf99e40d8.jpg"
+ },
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Viajeros previstos en autobús",
+   "source": "Confebus, según Autobuses & Autocares, 19-12-2026; Confebus, 19-12-2025",
+   "value": "9,1 millones (8,3 hace un año)"
+  },
+  {
+   "label": "Refuerzo de la oferta",
+   "source": "Confebus, según Autobuses & Autocares, 19-12-2026; Confebus, 19-12-2025",
+   "value": "En torno al 45 % (42 % hace un año)"
+  },
+  {
+   "label": "Desplazamientos de largo recorrido",
+   "source": "Ministerio del Interior, 17-12-2026; Confebus, 19-12-2025",
+   "value": "23,9 millones (22,4 hace un año)"
+  }
+ ],
+ "key_fact": "9,1 millones de viajeros previstos, un 9,6 % más",
+ "kicker": "Demanda · Autobús",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "motivo_importante": "",
+ "next": "El dispositivo termina el 6 de enero. El 15 empieza la huelga indefinida de conductores de autobús y camión que han convocado los sindicatos.",
+ "published_at": "2026-12-20T07:27:37+01:00",
+ "published_time": "07:27",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Operadores de líneas regulares y discrecionales, estaciones de autobuses, consorcios y responsables de tráfico.",
+ "review_note": "Rutinaria: previsión de una patronal, atribuida, recogida por un medio especializado; la base (desplazamientos) es nota oficial del Ministerio del Interior y la comparación, la nota de Confebus de 2025. La de 2026 no se localizó en su web. El 9,6 % es cálculo de la redacción.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Confebus prevé 9,1 millones de viajeros en autobús esta Navidad, con un 45 % más de oferta. Las fechas del dispositivo de Tráfico y la comparación.",
+ "seo_title": "Navidad en autobús: 9,1 millones de viajeros previstos",
+ "sources": [
+  {
+   "accessed": "2026-12-20",
+   "kind": "oficial",
+   "outlet": "La Moncloa / Ministerio del Interior",
+   "published": "2026-12-17",
+   "title": "Tráfico prevé 24 millones de desplazamientos por carretera durante las Navidades",
+   "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/Paginas/2026/171226-operacion-especial-navidad.aspx"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "oficial",
+   "outlet": "Confebus",
+   "published": "2025-12-19",
+   "title": "Comunicado sobre la Navidad 2025-2026",
+   "url": "https://confebus.org/assets/uploads/docs/1766135652_3ffd9f9ed396dcdd5d4f.pdf"
+  },
+  {
+   "accessed": "2026-12-20",
+   "kind": "medios",
+   "outlet": "Autobuses & Autocares",
+   "published": "2026-12-19",
+   "title": "Más de nueve millones de viajeros usarán el autobús para desplazarse estas Navidades",
+   "url": "https://www.autobusesyautocares.com/texto-diario/mostrar/6138781/nueve-millones-viajeros-usaran-autobus-desplazarse-estas-navidades"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "autobus",
+ "subsector": "autobús",
+ "subtitle": "La patronal calcula un refuerzo de la oferta del 45 %; Tráfico prevé 23,9 millones de desplazamientos de largo recorrido hasta el 6 de enero",
+ "summary": "Confebus calcula que 9,1 millones de personas viajarán en autobús en el dispositivo de Navidad, del 18 de diciembre al 6 de enero, frente a los 8,3 millones que estimó hace un año. La patronal lo traduce en un 38 % de los 23,9 millones de desplazamientos de largo recorrido por carretera que prevé la Dirección General de Tráfico y en un refuerzo de la oferta en torno al 45 %. Son previsiones del sector, no un recuento oficial.",
+ "tags": [
+  "Confebus",
+  "DGT",
+  "autobús interurbano",
+  "demanda de viajeros",
+  "Navidad"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-18",
+   "text": "Empieza el dispositivo especial de Navidad, a las 15 horas"
+  },
+  {
+   "date": "2027-01-06",
+   "text": "Termina el dispositivo, a medianoche"
+  },
+  {
+   "date": "2027-01-15",
+   "text": "Inicio convocado de la huelga indefinida de conductores de autobús y camión"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El autobús espera 9,1 millones de viajeros en Navidad, 800.000 más que hace un año, según Confebus",
+ "why": "Son fechas de máxima concentración de viajes y dan la foto del sector justo antes de la huelga de conductores convocada para enero."
+}
