@@ -19,7 +19,13 @@
   "place": "Muelle Adosado, puerto de Barcelona"
  },
  "id": "barcelona-lleva-hasta-2050-la-concesion-de-la-terminal-de-esmo",
- "image": null,
+ "image": {
+  "src": "img/puerto-barcelona-crucero-arcadia.jpg",
+  "alt": "Crucero atracado en el puerto de Barcelona",
+  "credit": "Ank Kumar",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2014-_MV_Arcadia_Cruise_Ship,_Port_of_Barcelona,_Spain_(_Ank_Kumar_)_04.jpg"
+ },
  "key_data": [
   {
    "label": "Superficie de la concesión revisada",

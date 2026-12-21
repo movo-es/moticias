@@ -17,7 +17,13 @@
   "place": "Usansolo, Galdakao"
  },
  "id": "linea-5-del-metro-de-bilbao-une-el-tunel-galdakao-hospital-pazs",
- "image": null,
+ "image": {
+  "src": "img/metro-bilbao-moyua.jpg",
+  "alt": "Boca de acceso acristalada de la estación de Moyua, en el metro de Bilbao",
+  "credit": "PA",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bilbao_-_Moyua_station.jpg"
+ },
  "importancia": 2,
  "importancia_agente": 2,
  "key_data": [
@@ -52,7 +58,7 @@
  ],
  "next": "Quedan el revestimiento del túnel, la caverna de la estación del hospital y la estación de Azbarren, cuyos trabajos previos se alargan durante 2027. Sin fecha oficial de apertura.",
  "origen": "gestor",
- "published_at": "2026-12-19T15:07:00+01:00",
+ "published_at": "2026-12-22T15:52:00+01:00",
  "published_time": "15:07",
  "relevance": "MEDIA",
  "relevance_for": "Constructoras e ingenierías de túneles, autoridades de transporte de Bizkaia, Euskotren, Metro Bilbao, ayuntamientos de Basauri y Galdakao y Osakidetza.",
@@ -87,7 +93,7 @@
    "url": "https://www.radionervion.com/2026/12/14/la-linea-5-de-metro-bilbao-alcanza-un-hito-clave-con-la-union-de-los-dos-tuneles-entre-galdakao-y-el-hospital-de-usansolo/"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "urbano",
  "subsector": "urbano",
  "subtitle": "El 82 % de los 6,2 kilómetros de túnel está excavado en avance. El Gobierno Vasco no da fecha de apertura",

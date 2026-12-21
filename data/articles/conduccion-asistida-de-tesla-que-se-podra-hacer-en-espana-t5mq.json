@@ -17,7 +17,13 @@
   "place": "España"
  },
  "id": "conduccion-asistida-de-tesla-que-se-podra-hacer-en-espana-t5mq",
- "image": null,
+ "image": {
+  "src": "img/tesla-model-3.jpg",
+  "alt": "Tesla Model 3 ante un concesionario de la marca",
+  "credit": "Wlb5V",
+  "license": "CC0 1.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_Standard.jpg"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -67,7 +73,7 @@
  ],
  "next": "La Comisión prevé cerrar el trámite a finales de enero. Tesla activará el sistema después y no ha dado fecha para España.",
  "origen": "gestor",
- "published_at": "2026-12-19T15:07:00+01:00",
+ "published_at": "2026-12-22T07:52:00+01:00",
  "published_time": "15:07",
  "relevance": "MEDIA",
  "relevance_for": "Gestores de flotas, empresas de alquiler y de VTC, aseguradoras, fabricantes, talleres y servicios jurídicos de empresas de transporte.",
@@ -174,7 +180,7 @@
    "url": "https://autonomiacocheselectricos.es/articulos/dgt-ley-vehiculo-autonomo-decreto-anfac-aucon/"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "carretera",
  "subsector": "carretera",
  "subtitle": "Los Estados la respaldaron el 15 de diciembre, pero falta la decisión de la Comisión, prevista para finales de enero. Para la DGT, en estos sistemas el conductor sigue siendo el responsable",

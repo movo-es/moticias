@@ -22,7 +22,13 @@
   "place": "Madrid (Ministerio de Transportes y Movilidad Sostenible)"
  },
  "id": "ley-9-2025-de-movilidad-sostenible-que-obliga-a-las-empresas-m4ds",
- "image": null,
+ "image": {
+  "credit": "horrapics",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/84096608@N00/5036148012",
+  "src": "img/poligono-industrial-congost-iii.jpg",
+  "alt": "Polígono industrial Congost"
+ },
  "importancia": 4,
  "importancia_agente": 4,
  "key_data": [

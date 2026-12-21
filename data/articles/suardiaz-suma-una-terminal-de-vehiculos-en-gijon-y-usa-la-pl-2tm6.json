@@ -17,7 +17,13 @@
   "place": "El Musel, puerto de Gijón"
  },
  "id": "suardiaz-suma-una-terminal-de-vehiculos-en-gijon-y-usa-la-pl-2tm6",
- "image": null,
+ "image": {
+  "src": "img/puerto-gijon-buques.jpg",
+  "alt": "Buques y grúas en el puerto de Gijón",
+  "credit": "Bafpg",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Buques_Puerto_de_Gij%C3%B3n.jpg"
+ },
  "importancia": 2,
  "importancia_agente": 2,
  "key_data": [
@@ -52,7 +58,7 @@
  ],
  "next": "El 23 de enero vence el permiso en la PLISAN. No consta si se prorrogará.",
  "origen": "gestor",
- "published_at": "2026-12-19T15:07:00+01:00",
+ "published_at": "2026-12-22T14:16:00+01:00",
  "published_time": "15:07",
  "relevance": "MEDIA",
  "relevance_for": "Fabricantes y distribuidores de automóviles, operadores de carga rodada, transportistas portavehículos y autoridades portuarias del noroeste.",
@@ -103,7 +109,7 @@
    "url": "https://www.vigoe.es/vigo/local/de-sudafrica-a-salvaterra-con-parada-en-vigo-los-primeros-coches-ya-llegan-a-la-plisan/"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "puertos",
  "subsector": "marítimo",
  "subtitle": "100.000 metros cuadrados en El Musel y 10.000 en Salvaterra-As Neves, estos con permiso hasta el 23 de enero",

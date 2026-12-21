@@ -17,7 +17,13 @@
   "place": "Puerto de Valencia"
  },
  "id": "valenciaport-preve-2-883-millones-de-inversion-privada-en-su-qmb1",
- "image": null,
+ "image": {
+  "credit": "Niels Johannes",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Encounter_(IMO_9255775)_Valencia_2021.jpg",
+  "src": "img/puerto-valencia-portacontenedores.jpg",
+  "alt": "Portacontenedores en el puerto de Valencia"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -52,7 +58,7 @@
  ],
  "next": "Queda por conocer el reparto por terminales y concesiones, y si la cifra incluye la terminal norte.",
  "origen": "gestor",
- "published_at": "2026-12-19T15:07:00+01:00",
+ "published_at": "2026-12-22T10:48:00+01:00",
  "published_time": "15:07",
  "relevance": "MEDIA",
  "relevance_for": "Operadores de terminales, navieras, inversores en concesiones portuarias, constructoras y cargadores.",
@@ -87,7 +93,7 @@
    "url": "https://elmercantil.com/2026/12/16/puerto-valencia-record-ejecucion-presupuesto/"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "puertos",
  "subsector": "marítimo",
  "subtitle": "La presidenta de la Autoridad Portuaria da la cifra sin desglose por terminal. No incluye la zona logística de Valencia",

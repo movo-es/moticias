@@ -17,7 +17,13 @@
   "place": "Lugo"
  },
  "id": "monbus-suma-28-autobuses-electricos-y-quiere-350-en-2027-b6xh",
- "image": null,
+ "image": {
+  "src": "img/yutong-e12-bergen.jpg",
+  "alt": "Autobús eléctrico Yutong E12, fotografiado en servicio en Bergen (Noruega)",
+  "credit": "Oleksandr Dede",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bergen,_Yutong_E12_%C4%8D._3117.jpg"
+ },
  "importancia": 2,
  "importancia_agente": 2,
  "key_data": [
@@ -73,7 +79,7 @@
  ],
  "next": "Monbus prevé cerrar diciembre con 159 eléctricos y 2027 con 350. Faltan la fecha de entrada en servicio de los 25 autocares de Cataluña y el destino confirmado de los 28.",
  "origen": "gestor",
- "published_at": "2026-12-19T15:07:00+01:00",
+ "published_at": "2026-12-22T13:28:00+01:00",
  "published_time": "15:07",
  "relevance": "MEDIA",
  "relevance_for": "Operadores de autobús que preparan ofertas con flota eléctrica, ayuntamientos y comunidades que licitan contratos, fabricantes y empresas de recarga.",
@@ -116,7 +122,7 @@
    "url": "https://www.autobusesyautocares.com/texto-diario/mostrar/6135760/santiago-estrena-nuevo-servicio-transporte-urbano"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "autobus",
  "subsector": "autobús",
  "subtitle": "El grupo gallego prevé acabar 2026 con 159; a finales de 2024 tenía seis",

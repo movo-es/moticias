@@ -17,7 +17,13 @@
   "place": "Zabalgana, Vitoria-Gasteiz"
  },
  "id": "el-tranvia-de-vitoria-a-zabalgana-tres-tramos-en-obras-2027-dtn4",
- "image": null,
+ "image": {
+  "src": "img/tranvia-vitoria-abechuko.jpg",
+  "alt": "Vías del tranvía de Vitoria-Gasteiz en el puente de Abetxuko",
+  "credit": "Zarateman",
+  "license": "CC0 1.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Vitoria_-_Abechuko,_Tranv%C3%ADa.jpg"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -52,7 +58,7 @@
  ],
  "next": "Licitación del tronco común antes del 31 de diciembre e inicio de las obras de Mariturri en las primeras semanas de 2027.",
  "origen": "gestor",
- "published_at": "2026-12-19T15:07:00+01:00",
+ "published_at": "2026-12-22T08:40:00+01:00",
  "published_time": "15:07",
  "relevance": "MEDIA",
  "relevance_for": "Constructoras e ingenierías de plataforma tranviaria, fabricantes de sistemas, Euskotren, responsables de tráfico y comercios del trazado.",
@@ -103,7 +109,7 @@
    "url": "https://zuk.eus/tranvia-zabalgana-obras-2027-tramos-calles/"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "urbano",
  "subsector": "urbano",
  "subtitle": "El Gobierno Vasco sacará a concurso los 2,4 kilómetros centrales antes de fin de año. El ramal de Mariturri empieza en las primeras semanas de 2027",

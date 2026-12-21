@@ -17,7 +17,13 @@
   "place": "Aeropuerto de Madrid-Barajas"
  },
  "id": "avianca-vende-vuelos-a-pekin-via-madrid-y-barcelona-qwe9",
- "image": null,
+ "image": {
+  "src": "img/avianca-a320neo.jpg",
+  "alt": "Airbus A320neo de Avianca en plataforma",
+  "credit": "Oleg Yunakov",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Airbus_A320-251N_-_Avianca_-_N942AV.jpg"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -42,7 +48,7 @@
  ],
  "next": "Los billetes están a la venta. No se han comunicado frecuencias adicionales en Madrid ni en Barcelona.",
  "origen": "gestor",
- "published_at": "2026-12-19T15:07:00+01:00",
+ "published_at": "2026-12-22T07:36:00+01:00",
  "published_time": "15:07",
  "relevance": "MEDIA",
  "relevance_for": "Aerolíneas con red en Latinoamérica y Asia, gestores aeroportuarios, agencias de viajes de empresa y responsables de turismo de Madrid y Barcelona.",
@@ -85,7 +91,7 @@
    "url": "https://www.hosteltur.com/180602_avianca-conectara-por-primera-vez-colombia-y-china-y-lo-hara-via-madrid-y-barcelona.html"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "aerolineas",
  "subsector": "aéreo",
  "subtitle": "Es un acuerdo de código compartido: la aerolínea colombiana vuela hasta Europa y la china hace el resto",

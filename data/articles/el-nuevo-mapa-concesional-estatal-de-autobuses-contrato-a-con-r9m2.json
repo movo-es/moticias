@@ -22,7 +22,13 @@
   "place": "Red estatal de autobús (Madrid)"
  },
  "id": "el-nuevo-mapa-concesional-estatal-de-autobuses-contrato-a-con-r9m2",
- "image": null,
+ "image": {
+  "credit": "calflier001",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:ALSA_coach_at_Frankfurt_am_Main_Hauptbahnhof_June_2012_(7407940424).jpg",
+  "src": "img/autocar-alsa-irizar.jpg",
+  "alt": "Autocar de línea con carrocería Irizar"
+ },
  "importancia": 4,
  "importancia_agente": 4,
  "key_data": [

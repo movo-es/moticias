@@ -17,7 +17,13 @@
   "place": "Unión Europea"
  },
  "id": "un-cuarto-de-los-autobuses-nuevos-de-la-ue-ya-son-de-cero-emisiones-z8qk",
- "image": null,
+ "image": {
+  "src": "img/bei-vitoria-irizar-ie-tram.jpg",
+  "alt": "Autobús eléctrico del BEI de Vitoria-Gasteiz bajo un punto de carga",
+  "credit": "Euskalkoli",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Autobus_BEi_Irizar_ieTram.jpg"
+ },
  "importancia": 2,
  "importancia_agente": 2,
  "key_data": [
@@ -52,7 +58,7 @@
  ],
  "next": "El dato de España no figura en lo difundido; habrá que consultarlo en la tabla de Eurostat. Las cifras de 2026 llegarán en el último trimestre de 2027.",
  "origen": "gestor",
- "published_at": "2026-12-21T08:20:00+01:00",
+ "published_at": "2026-12-22T15:04:00+01:00",
  "published_time": "08:20",
  "relevance": "MEDIA",
  "relevance_for": "Operadores de autobús urbano e interurbano, fabricantes y carroceros, autoridades de transporte que licitan flotas y gestores de fondos para la renovación del parque.",
@@ -79,7 +85,7 @@
    "url": "https://www.sustainable-bus.com/news/eurostat-share-electric-buses-25-percent-europe-2025/"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "autobus",
  "subsector": "autobús",
  "subtitle": "La cuota sube del 17,8 % al 24,8 % en un año, según Eurostat; Países Bajos y Dinamarca superan el 70 % y Chipre se queda en cero",

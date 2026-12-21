@@ -13,7 +13,13 @@
  "firma_motivo": "las noticias las firma la redacción",
  "geo": null,
  "id": "las-44-toneladas-a-francia-dejarian-fuera-a-los-camiones-eur-y2ps",
- "image": null,
+ "image": {
+  "src": "img/camion-autovia-a68.jpg",
+  "alt": "Camión articulado en la autovía A-68",
+  "credit": "Txemari",
+  "license": "CC0 1.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Autov%C3%ADa_A-68_-_50887599328.jpg"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -43,7 +49,7 @@
  ],
  "next": "El acuerdo es provisional y falta su ratificación. Fenadismer anuncia que pedirá al Gobierno y a los eurodiputados españoles que defiendan al sector en la tramitación.",
  "origen": "gestor",
- "published_at": "2026-12-19T15:07:00+01:00",
+ "published_at": "2026-12-22T09:44:00+01:00",
  "published_time": "15:07",
  "relevance": "MEDIA",
  "relevance_for": "Transportistas con tráfico internacional, cargadores que exportan por Irún y La Jonquera, fabricantes y vendedores de camiones usados.",
@@ -86,7 +92,7 @@
    "url": "https://elmercantil.com/2026/05/18/fenadismer-rechaza-la-autorizacion-del-transporte-transfronterizo-de-44-toneladas/"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "logistica-tierra",
  "subsector": "carretera",
  "subtitle": "El acuerdo europeo abre la frontera a quien cumpla las normas de cada país, y Francia pide motor Euro VI. La federación propone reservar el peso extra a los eléctricos",

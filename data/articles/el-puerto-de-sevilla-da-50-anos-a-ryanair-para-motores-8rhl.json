@@ -17,7 +17,13 @@
   "place": "Puerto de Sevilla"
  },
  "id": "el-puerto-de-sevilla-da-50-anos-a-ryanair-para-motores-8rhl",
- "image": null,
+ "image": {
+  "credit": "Handelsgeselschaft",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:9H-QAU_Boeing_737-8AS_Ryanair_Las_Palmas.jpg",
+  "src": "img/ryanair-737-las-palmas.jpg",
+  "alt": "Boeing 737 de Ryanair en el aeropuerto de Gran Canaria"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -52,7 +58,7 @@
  ],
  "next": "El otorgamiento debe publicarse en el BOE, donde constarán las tasas de ocupación y de actividad. Ryanair prevé iniciar las obras a principios de 2027 y la actividad en 2029.",
  "origen": "gestor",
- "published_at": "2026-12-19T15:07:00+01:00",
+ "published_at": "2026-12-22T08:24:00+01:00",
  "published_time": "15:07",
  "relevance": "MEDIA",
  "relevance_for": "Talleres y proveedores aeronáuticos, aerolíneas que contratan revisiones de motor, operadores y concesionarios del Puerto de Sevilla, y administraciones andaluzas.",
@@ -119,7 +125,7 @@
    "url": "https://www.aviationpros.com/aircraft-maintenance-technology/mros-repair-shops/press-release/55419826/ryanair-announces-new-engine-mro-in-seville-with-500-million-investment"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "aerolineas",
  "subsector": "aéreo",
  "subtitle": "La aerolínea prevé empezar las obras a comienzos de 2027 y abrir en 2029, con 500 millones de inversión",

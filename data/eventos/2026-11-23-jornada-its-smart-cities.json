@@ -1,6 +1,6 @@
 {
  "ciudad": "Madrid",
- "estado": "propuesto",
+ "estado": "retirado",
  "fin": "2026-11-23",
  "formato": "Jornada",
  "fuentes": [
@@ -29,6 +29,14 @@
  "origen": "barrido",
  "publico": "profesional",
  "resumen": "Jornada presencial del Comité ITS & Smart Cities de ITS España sobre sistemas inteligentes de transporte en la gestión de la movilidad urbana, con participación del Ayuntamiento de Madrid y del Consorcio Regional de Transportes.",
+ "revised_at": "2026-12-21",
+ "revisiones": [
+  {
+   "de": "propuesto",
+   "fecha": "2026-12-21",
+   "que": "retirado: pasó la fecha (2026-11-23) sin publicarse"
+  }
+ ],
  "sede": "Instituto de la Ingeniería de España",
  "tema": "movilidad",
  "territorio": "madrid",

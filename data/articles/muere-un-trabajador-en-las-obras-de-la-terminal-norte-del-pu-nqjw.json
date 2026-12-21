@@ -17,7 +17,13 @@
   "place": "Ampliación norte del puerto de Valencia"
  },
  "id": "muere-un-trabajador-en-las-obras-de-la-terminal-norte-del-pu-nqjw",
- "image": null,
+ "image": {
+  "credit": "LAS NAVES - Centre d'Innovació",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/75616375@N02/9197668051",
+  "src": "img/puerto-valencia.jpg",
+  "alt": "Vista del puerto y la marina de Valencia"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [

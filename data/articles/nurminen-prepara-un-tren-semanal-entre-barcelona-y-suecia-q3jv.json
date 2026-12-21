@@ -17,7 +17,13 @@
   "place": "Barcelona"
  },
  "id": "nurminen-prepara-un-tren-semanal-entre-barcelona-y-suecia-q3jv",
- "image": null,
+ "image": {
+  "src": "img/mercancias-miranda-de-ebro.jpg",
+  "alt": "Tren de contenedores de mercancías a su paso por Miranda de Ebro",
+  "credit": "José Ignacio Esnarriaga San José",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mercanc%C3%ADas_de_Continental-Rail_a_la_entrada_de_Miranda_de_Ebro.jpg"
+ },
  "importancia": 2,
  "importancia_agente": 2,
  "key_data": [
@@ -52,7 +58,7 @@
  ],
  "next": "La oficina de Barcelona abre el 5 de enero de 2027. Queda por fijar la fecha del primer tren, prevista para el primer semestre.",
  "origen": "gestor",
- "published_at": "2026-12-19T15:07:00+01:00",
+ "published_at": "2026-12-22T13:44:00+01:00",
  "published_time": "15:07",
  "relevance": "MEDIA",
  "relevance_for": "Exportadores de alimentación y gran consumo, transitarios, operadores de transporte intermodal, terminales ferroviarias de Barcelona y empresas de transporte por carretera con tráfico nórdico.",
@@ -87,7 +93,7 @@
    "url": "https://www.vialibre-ffe.com/noticias.asp?not=50859&cs=oper"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "logistica-tierra",
  "subsector": "ferrocarril de mercancías",
  "subtitle": "Unirá las terminales de Barcelona y Örebro en unos tres días y medio. El arranque se espera en el primer semestre",

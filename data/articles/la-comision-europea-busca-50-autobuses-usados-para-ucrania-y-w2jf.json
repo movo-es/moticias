@@ -17,7 +17,13 @@
   "place": "Bruselas"
  },
  "id": "la-comision-europea-busca-50-autobuses-usados-para-ucrania-y-w2jf",
- "image": null,
+ "image": {
+  "src": "img/autobus-man-leopolis.jpg",
+  "alt": "Autobús urbano en Leópolis (Ucrania)",
+  "credit": "ElectroLAZ12",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:MAN_A10_NL222_in_Lviv.jpg"
+ },
  "importancia": 2,
  "importancia_agente": 2,
  "key_data": [
@@ -63,7 +69,7 @@
  ],
  "next": "Las empresas interesadas deben comunicar a la DG MOVE, con copia a la IRU, cuántos vehículos ofrecen, de qué tipo, en qué estado y desde cuándo.",
  "origen": "gestor",
- "published_at": "2026-12-19T15:07:00+01:00",
+ "published_at": "2026-12-22T12:40:00+01:00",
  "published_time": "15:07",
  "relevance": "MEDIA",
  "relevance_for": "Empresas de autobús y autocar con vehículos retirados o a punto de retirarse, operadores municipales y autoridades de transporte.",
@@ -106,7 +112,7 @@
    "url": "https://transinfo.pl/infobus/komisja-europejska-szuka-50-autobusow-dla-ukrainy-apel-do-polskich-przewoznikow/"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "autobus",
  "subsector": "autobus",
  "subtitle": "Sirven vehículos diésel ya retirados del servicio, si están en buen estado y pueden circular",

@@ -17,7 +17,13 @@
   "place": "Mérida"
  },
  "id": "extremadura-quiere-que-el-transporte-publico-pase-del-4-al-1-k4vw",
- "image": null,
+ "image": {
+  "src": "img/tubasa-badajoz-autobus.jpg",
+  "alt": "Autobús urbano de Badajoz",
+  "credit": "Antonio Vera",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:380_Tubasa_-_Flickr_-_antoniovera1.jpg"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -57,7 +63,7 @@
  ],
  "next": "El plan prevé una revisión global a finales de 2027 y un informe final en 2030.",
  "origen": "gestor",
- "published_at": "2026-12-19T15:07:00+01:00",
+ "published_at": "2026-12-22T08:56:00+01:00",
  "published_time": "15:07",
  "relevance": "MEDIA",
  "relevance_for": "Operadores de autobús con servicios en Extremadura, ayuntamientos, diputaciones y planificadores de movilidad en territorios de baja densidad.",
@@ -92,7 +98,7 @@
    "url": "https://mujerextremadura.es/noticias/actualidad/17374-el-plan-extremeno-de-movilidad-sostenible-preve-movilizar-1890-millones-hasta-2030.html"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "autobus",
  "subsector": "autobus",
  "subtitle": "El plan regional prevé 1.890 millones, pero el 83 % de ese dinero depende del Estado",

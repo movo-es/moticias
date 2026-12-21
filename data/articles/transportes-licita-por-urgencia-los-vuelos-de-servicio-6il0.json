@@ -19,7 +19,13 @@
   "place": "Melilla"
  },
  "id": "transportes-licita-por-urgencia-los-vuelos-de-servicio-6il0",
- "image": null,
+ "image": {
+  "credit": "Barcex",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Canadair_CL-600-2B19_Regional_Jet_CRJ-200ER_-_Air_Nostrum_(Iberia_Regional)_-_EC-JEN_-_LEMD_-_200503051641.jpg",
+  "src": "img/crj200-air-nostrum-aproximacion.jpg",
+  "alt": "Avión CRJ200 de Air Nostrum en aproximación"
+ },
  "key_data": [
   {
    "label": "Valor estimado",
