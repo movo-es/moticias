@@ -11,3 +11,5 @@
 - [x] Tarea programada «MOTICIAS · base de prensa» (miércoles 15:30)
 - [ ] Variables en Vercel: BREVO_API_KEY, CRON_SECRET (y opcionales PRENSA_REMITENTE, PRENSA_RESPONDER_A); remitente verificado en Brevo
 - [ ] Primer envío de prueba a una dirección propia
+
+> Archivado el 22-12-2026. Lo que quedó sin marcar está hecho por otro cambio posterior, ya no aplica o figura en `docs/PENDIENTE.md`.

@@ -1,35 +1,63 @@
 # Política de privacidad
 
-Versión 1.0 · [fecha de publicación]
+**En pocas palabras.** Guardamos tu correo si te suscribes, y lo que tú escribas en nuestros formularios. No vendemos tus datos ni usamos publicidad que te siga por otras webs. Puedes pedir que te enseñemos, corrijamos o borremos lo que tenemos escribiendo a privacidad@avionline.es.
 
-**Responsable.** Avionline S.L., NIF B35946524, Calle Villalba Hervás, 9, 38002 Santa Cruz de Tenerife, España, privacidad@avionline.es. No hay delegado de protección de datos designado: las consultas se dirigen a la dirección anterior.
+**Responsable.** Avionline S.L., NIF B35946524, Calle Villalba Hervás, 9, 38002 Santa Cruz de Tenerife, España, privacidad@avionline.es. No hay delegado de protección de datos designado.
 
-## Qué datos tratamos y para qué
+## Qué datos tratamos, para qué y cuánto tiempo
 
-| Tratamiento | Datos | Finalidad | Base jurídica | Conservación |
-|---|---|---|---|---|
-| Suscripción (lector, profesional, corporativa) | Correo, nombre, organización, cargo, tipo de entidad; intereses declarados (modos, comunidades, si licita); aperturas y clics de los boletines; páginas visitadas con sesión iniciada | Enviar los boletines y alertas elegidos; personalizar la edición; gestionar el pago en los niveles de pago; medir el uso del servicio | Ejecución del contrato de suscripción (art. 6.1.b RGPD); consentimiento para cada tipo de boletín (art. 6.1.a) | Mientras dure la suscripción y 12 meses más; facturación, los plazos fiscales |
-| Ofertas de empresas del grupo (Movenbus, MUFMI, MOVO) | Los mismos de la suscripción | Comunicaciones comerciales de esas empresas | Consentimiento separado y revocable (art. 6.1.a RGPD; art. 21 LSSI) | Hasta la revocación |
-| Sala de prensa | Nombre, cargo, correo y teléfono profesional de quien remite un comunicado; la organización | Verificar al emisor, publicar el comunicado, responder, prestar los servicios de valoración y difusión contratados | Ejecución de contrato o medidas precontractuales (6.1.b); interés legítimo en identificar al emisor (6.1.f) | Mientras el comunicado esté publicado y 24 meses más |
-| «Quién decide» | Persona, cargo, organismo, fechas, fuente pública; correo y teléfono profesional publicados por el organismo | Base de referencia de cargos públicos y profesionales del sector para suscriptores | Interés legítimo (art. 6.1.f RGPD y art. 19 LOPDGDD: datos de contacto de cargos y profesionales en su función) | Mientras el cargo esté vigente y 5 años como histórico sin datos de contacto |
-| Alertas y comunicación de crisis (Amarantia, PLUS) | Los que el cliente carga en su plan (contactos internos, stakeholders, medios, público que optó) | Ejecutar el plan de comunicación del cliente | El cliente es responsable; Avionline S.L. actúa como encargado del tratamiento (art. 28 RGPD) con contrato firmado | Según el contrato de encargo |
-| Analítica | Páginas vistas y origen, sin identificar a la persona | Medir audiencia | Interés legítimo con herramienta sin cookies o consentimiento si se usan cookies | 14 meses |
-| Contacto | Correo y lo que se escriba | Responder | Interés legítimo | 12 meses |
+### Si te suscribes
+- **Datos:** tu correo y, si los das, tu nombre y los temas y regiones que marcas; también desde qué página te apuntaste.
+- **Para qué:** abrir tu cuenta de lector y enviarte la información a la que te apuntas.
+- **Por qué podemos hacerlo:** porque nos lo pides y das tu consentimiento (art. 6.1.a y 6.1.b del RGPD).
+- **Cuánto tiempo:** mientras sigas suscrito. Cada correo lleva un enlace para darte de baja.
 
-No se toman decisiones automatizadas con efectos jurídicos. La puntuación de interés de los suscriptores (qué temas lee alguien) sirve para ordenar contenidos y para que un comercial del grupo contacte a quien dio su consentimiento, nunca para denegar un servicio.
+### Si te apuntas desde una edición especial hecha con un socio
+- **Datos:** correo, nombre y empresa si los das, los intereses que marcas y la prueba de lo que aceptaste.
+- **Para qué:** enviarte esa edición. El socio solo recibe tus datos si marcas la casilla que lo permite, que nunca viene marcada.
+- **Por qué podemos hacerlo:** tu consentimiento (art. 6.1.a).
+- **Cuánto tiempo:** 36 meses, o antes si lo retiras.
 
-## Destinatarios
+### Si pides información en un anuncio
+- **Datos:** los que escribas en el formulario del anuncio.
+- **Para qué:** hacerlos llegar al anunciante, cuyo nombre se dice en el propio formulario.
+- **Por qué podemos hacerlo:** tu consentimiento (art. 6.1.a).
+- **Cuánto tiempo:** 12 meses; después se vacían los datos personales.
 
-Proveedores que tratan datos por cuenta de Avionline S.L. con contrato de encargo: Ghost Foundation (alojamiento del medio, miembros y boletines), Brevo (correo y SMS), Twilio (WhatsApp y voz, solo en alertas), Supabase (base de datos), Vercel (aplicación), Stripe (pagos, a través de Ghost o de MOVO), Anthropic (procesamiento de texto para valoraciones y búsqueda; sin uso de los datos para entrenar modelos según su contrato). Algunos están fuera del Espacio Económico Europeo: las transferencias se amparan en las cláusulas contractuales tipo de la Comisión Europea o en decisiones de adecuación (Marco de Privacidad de Datos UE-EE. UU. cuando el proveedor está certificado). No se ceden datos a terceros salvo obligación legal; las empresas del grupo solo reciben datos con consentimiento separado.
+### Si nos mandas un comunicado o un evento
+- **Datos:** nombre, cargo, correo y teléfono profesional de quien lo envía, y su organización.
+- **Para qué:** comprobar quién lo envía, publicarlo, contestar y prestar los servicios que contrates.
+- **Por qué podemos hacerlo:** porque nos lo pides (art. 6.1.b) y por nuestro interés legítimo en saber quién firma lo que publicamos (art. 6.1.f).
+- **Cuánto tiempo:** mientras el comunicado o el evento siga publicado y mientras puedan exigirse responsabilidades por él.
 
-## Derechos
+### Si eres periodista, organizas eventos o representas a una empresa del sector
+- **Datos:** datos profesionales de contacto que publica tu medio, tu empresa, tu organismo o tú mismo, con la fuente y la fecha en que los encontramos.
+- **Para qué:** enviarte información del sector relacionada con tu trabajo, comprobar los datos de la agenda y mantener la relación profesional.
+- **Por qué podemos hacerlo:** interés legítimo (art. 6.1.f del RGPD y art. 19 de la LOPDGDD).
+- **Cuánto tiempo:** mientras el dato siga siendo actual. Si pides que no te escribamos, conservamos solo lo justo para cumplirlo.
 
-Acceso, rectificación, supresión, oposición, limitación y portabilidad, y retirada del consentimiento en cualquier momento, escribiendo a privacidad@avionline.es con una copia de un documento que acredite la identidad. Quien figure en «Quién decide» puede oponerse al tratamiento de sus datos de contacto profesional desde la misma dirección. Reclamaciones: Agencia Española de Protección de Datos (aepd.es).
+### Si nos escribes
+- **Datos:** tu correo y lo que cuentes. **Para qué:** contestarte. **Por qué podemos hacerlo:** interés legítimo (art. 6.1.f). **Cuánto tiempo:** lo necesario para atenderte.
+
+### Al leer la web
+- **Datos:** páginas vistas, procedencia de la visita, tipo de aparato y si se ve o se pulsa un anuncio, sin saber quién eres.
+- **Para qué:** saber qué se lee e informar a los anunciantes con cifras totales.
+- **Por qué podemos hacerlo:** interés legítimo (art. 6.1.f). Más en la [Política de cookies](https://www.moticias.com/cookies/).
+
+No tomamos decisiones automáticas que tengan efectos legales sobre ti.
+
+## Quién más trata estos datos
+
+Empresas que nos prestan un servicio y actúan por encargo nuestro: Ghost Foundation (la web, las cuentas de lector y sus correos), Brevo (otros correos), Supabase (base de datos), Vercel (aplicación) y Anthropic (tratamiento de textos con inteligencia artificial, por ejemplo para valorar un comunicado). Algunas pueden tratar datos fuera del Espacio Económico Europeo; en ese caso, con las garantías que exige el RGPD: decisiones de adecuación o cláusulas contractuales tipo de la Comisión Europea. No cedemos datos a nadie más, salvo obligación legal o que tú lo aceptes en una casilla.
+
+## Tus derechos
+
+Puedes pedir acceso, rectificación, supresión, oposición, limitación y portabilidad, y retirar tu consentimiento cuando quieras, escribiendo a privacidad@avionline.es. Si tenemos dudas razonables sobre quién lo pide, te pediremos que lo acredites. Si crees que no lo hemos atendido bien, puedes reclamar ante la [Agencia Española de Protección de Datos](https://www.aepd.es/).
 
 ## Menores
 
-Los servicios se dirigen a profesionales; no se recogen datos de menores de 14 años a sabiendas.
+MOTICIAS se dirige a profesionales. No recogemos a sabiendas datos de menores de 14 años.
 
 ## Cambios
 
-Las versiones anteriores se conservan y se enlazan al pie.
+Si esta política cambia, lo diremos aquí con la fecha de la nueva versión.

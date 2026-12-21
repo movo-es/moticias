@@ -10,7 +10,16 @@ Lista de pendientes del proyecto (norma del centro, 07-12-2026): al fusionar un 
 - Probar «Otro enfoque con IA» en una pieza (de `editor-jefe-y-crm`).
 - Banners de texto: Rainer reenvía el ejemplo del formato (de `imagenes-de-banner`).
 
+- Páginas legales y boletín diario: escritos y apagados, esperan el sí de Rainer (`paginas_legales.activo` y `boletin_diario.activo` en `verticals/movilidad.json`; de `legales-boletin-y-agenda-al-dia`).
+- Comprobar que reciben correo redaccion@moticias.com, prensa@moticias.com y privacidad@avionline.es (de `publicar-en-ghost-v1`).
+- Primer envío de prueba de la base de prensa a una dirección propia (de `prensa-y-medios`).
+- Copia de seguridad en el Mac: no consta ninguna (tabla `copias_registro` vacía el 22-12-2026).
+
 ## Mejoras para más adelante
+- Alta gratuita con consentimientos separados y tema de Ghost versionado en `ghost/theme/` (de `publicar-en-ghost-v1`).
+- Partir el índice del buscador por años al pasar de 2 MB, previsto para 2028 (de `navegacion-y-buscador`).
+- Al abrir buq.es al público: activar su marca en `grupo.marcas` y publicar `src/ghost_grupo.py` (de `seguimiento-y-seo`).
+- Puerta para los sistemas de Amarantia y de moXo en `api/`, una sola con credencial por conexión (`docs/espejos/` de esos repositorios).
 - Mandar la invitación del equipo por correo desde el gestor, como ya se manda el de recuperar la contraseña (de `equipo-gestor`).
 - Estilo `.contenido-patrocinado` dentro del tema de Ghost (`ghost/theme/`); hoy va en línea y funciona (de `patrocinios-en-linea`).
 - Inventario verificado de fuentes de Portugal e Iberoamérica en `docs/fuentes.md` (de `decisiones-20-11`).

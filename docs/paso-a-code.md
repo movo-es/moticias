@@ -42,7 +42,7 @@ Entrevístame para el cambio <nombre> de MOTICIAS. Lee antes CLAUDE.md, docs/pas
 
 | Semana | Cambio | Entrevista |
 |---|---|---|
-| 46 (10–16 nov) | `publicar-en-ghost-v1` · `menciones-del-grupo-v1` | nº 1, hecha el 8-11 (`openspec/changes/publicar-en-ghost-v1/`): Code aplica `tasks.md` · sin entrevista (decidido el 8-11; v1 construida) |
+| 46 (10–16 nov) | `publicar-en-ghost-v1` · `menciones-del-grupo-v1` | nº 1, hecha el 8-11 (`openspec/changes/archive/2026-12-22-publicar-en-ghost-v1/`): Code aplica `tasks.md` · sin entrevista (decidido el 8-11; v1 construida) |
 | 47 | `notas-de-prensa-v1` | nº 10 (corta) |
 | 48 | `sala-de-redaccion-v1` · `buscador-bajo-demanda-v1` | nº 3 · nº 16 (corta) |
 | 49 | `sensores-v1` | sin entrevista |
@@ -63,7 +63,7 @@ Decisiones del 8-11 que ninguna entrevista vuelve a preguntar: sector = movilida
 Para los cambios de `plataforma-2027`, el mensaje de arranque lee además `docs/estrategia-2027.md § 4.x` y la spec en `openspec/changes/plataforma-2027/specs/<módulo>/`.
 
 ### Entrevista 1 · `publicar-en-ghost-v1` (fase 1) — HECHA el 8-11-2026
-Respuestas y tareas en `openspec/changes/publicar-en-ghost-v1/` (proposal, design, tasks, spec). Lo de abajo queda como guion original.
+Respuestas y tareas en `openspec/changes/archive/2026-12-22-publicar-en-ghost-v1/` (proposal, design, tasks, spec). Lo de abajo queda como guion original.
 Spec base: `openspec/specs/publicacion-ghost/spec.md` y `src/ghost_publish.py`.
 Decidir: plan de Ghost(Pro) contratado y subdominio final; dominio principal `www.moticias.com`; tema de Ghost (uno de serie adaptado o propio con huecos señalizados; recomendado: de serie con inyección de bloques por código hasta la fase 4); cómo se representan en Ghost las secciones y subsectores (etiquetas internas `#tierra` + etiquetas públicas); qué pasa con el portal-artefacto cuando Ghost esté en marcha (se mantiene como espejo un mes; después, solo hemeroteca); textos legales a nombre de Avionline S.L. (quién los redacta y dónde viven: `data/settings/legal.json`); `llms.txt`, sitemap y Search Console; cuándo entra el paso 7 quater (publicador) en la rutina diaria y en qué estado publica (`published` las rutinarias, `draft` las pendientes).
 Entregable: las 74 piezas en moticias.com, rutina publicando sola, variables de entorno en la tarea programada.
@@ -151,5 +151,5 @@ Contestar a las preguntas (una por una, en el móvil vale), leer el «Qué verá
 ## 5. Primer mensaje para la sesión de Code (pegar tal cual)
 
 ```
-Lee CLAUDE.md, docs/paso-a-code.md y docs/estrategia-2027.md § 5 y § 6. Confirma en cinco líneas qué es MOTICIAS, qué reglas no se rompen, qué cambios están abiertos y qué te toca esta semana. Si OpenSpec no está instalado, instálalo (sección 1, paso 3) y haz commit. La entrevista 1 ya está hecha: aplica openspec/changes/publicar-en-ghost-v1/tasks.md en orden, una tarea por commit con su verificación, y para y pregúntame solo si una tarea exige una decisión que no está en la propuesta. Las variables GHOST_URL y GHOST_ADMIN_KEY tienen que estar en el entorno; si no están, pídemelas y no las escribas nunca en el repositorio.
+Lee CLAUDE.md, docs/paso-a-code.md y docs/estrategia-2027.md § 5 y § 6. Confirma en cinco líneas qué es MOTICIAS, qué reglas no se rompen, qué cambios están abiertos y qué te toca esta semana. Si OpenSpec no está instalado, instálalo (sección 1, paso 3) y haz commit. La entrevista 1 ya está hecha: aplica openspec/changes/archive/2026-12-22-publicar-en-ghost-v1/tasks.md en orden, una tarea por commit con su verificación, y para y pregúntame solo si una tarea exige una decisión que no está en la propuesta. Las variables GHOST_URL y GHOST_ADMIN_KEY tienen que estar en el entorno; si no están, pídemelas y no las escribas nunca en el repositorio.
 ```

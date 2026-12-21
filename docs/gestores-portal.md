@@ -79,7 +79,7 @@ Todo se gestiona desde **Administrar**, que solo ve el superadministrador. Pesta
 - **Restaurar** (editor y editor jefe, 15-11-2026): versiones anteriores de piezas, publicidad y ediciones, y recuperación de fichas del CRM y de la base de prensa desde la copia interna de cada noche; siempre con aviso al editor jefe y deshacer (`docs/copia-de-seguridad.md § Restaurar desde el gestor`).
 - Módulo fijo «Análisis» en la portada (columna derecha en escritorio; segunda tarjeta en móvil). Solo análisis firmados por el editor jefe (etiqueta interna `#analisis-editor-jefe`, campo `dir` del índice), nunca por tema: los análisis de la redacción salen como «Análisis» (cambio `tipos-de-contenido`, 15-11-2026). Cada tarjeta lleva su marca de tipo. En móvil, sin textos de presentación ni resúmenes: foto, modo · territorio y titular.
 - Etiquetas de Ghost con slug fijo: `m-<submodo>`, `tema-<id>`, `t-<territorio>` (`ghost_publish.py --etiquetas` las crea; cada una con descripción, que sale en `llms.txt`).
-- Maqueta navegable: `openspec/changes/navegacion-y-buscador/maqueta/`.
+- Maqueta navegable: `openspec/changes/archive/2026-12-22-navegacion-y-buscador/maqueta/`.
 
 ## Editor jefe, publicidad por niveles y CRM (9 de noviembre de 2026, cambio `editor-jefe-y-crm`)
 - **Solo el editor jefe (superadministrador) publica.** Editor, comercial y oficina proponen (cajas y publicidad quedan «propuesta») y trabajan en el CRM; el servidor lo comprueba.

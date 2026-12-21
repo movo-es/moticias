@@ -351,7 +351,7 @@ def subir(v, rutas_ok=False):
          '<p class="ma-check"><input id="f-p1" name="permiso_tratamiento" type="checkbox" value="1" required> <label for="f-p1">%s *</label></p>' % E(PERMISOS["tratamiento"]),
          '<p class="ma-check"><input id="f-p2" name="permiso_boletin" type="checkbox" value="1"> <label for="f-p2">%s</label></p>' % E(PERMISOS["boletin"]),
          '<p class="ma-check"><input id="f-p3" name="permiso_comercial" type="checkbox" value="1"> <label for="f-p3">%s</label></p>' % E(PERMISOS["comercial"]),
-         '<p class="ma-nota">Responsable del tratamiento: %s. Puedes ejercer tus derechos escribiendo a privacidad@moticias.com. Más en <a href="%sprivacidad/">Privacidad</a>.</p>' % (E(c["formulario"]["responsable"]), BASE),
+         '<p class="ma-nota">Responsable del tratamiento: %s. Puedes ejercer tus derechos escribiendo a privacidad@avionline.es. Más en <a href="%sprivacidad/">Privacidad</a>.</p>' % (E(c["formulario"]["responsable"]), BASE),
          '</fieldset>',
          '<p class="ma-trampa" aria-hidden="true"><label for="f-web2">No rellenes este campo</label><input id="f-web2" name="web2" type="text" tabindex="-1" autocomplete="off"></p>',
          '<input type="hidden" name="t" value="">',

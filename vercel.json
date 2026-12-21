@@ -6,7 +6,7 @@
  "outputDirectory": "app/public",
  "functions": {
   "api/gestor.py": {
-   "includeFiles": "{src/**,verticals/**,data/**,portal/data/**,portal/img/**,portal/spain.js}",
+   "includeFiles": "{src/**,verticals/**,data/**,docs/legal/**,portal/data/**,portal/img/**,portal/spain.js}",
    "maxDuration": 300
   },
   "api/prensa.py": {

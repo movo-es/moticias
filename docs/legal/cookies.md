@@ -1,11 +1,21 @@
 # Política de cookies
 
-Versión 1.0 · [fecha de publicación]
+**En pocas palabras.** moticias.com usa solo lo necesario para funcionar y para contar visitas sin saber quién eres. No hay cookies de publicidad ni de seguimiento entre webs.
 
-moticias.com usa solo las cookies técnicas necesarias para que el sitio funcione: la sesión de los suscriptores que inician sesión (Ghost) y la preferencia de tema claro u oscuro. No hay cookies publicitarias ni de seguimiento entre sitios, y no hay muro de «pagar o aceptar cookies».
+## Qué se guarda en tu navegador
 
-Analítica: [opción A] se mide la audiencia con una herramienta sin cookies ni identificadores personales (Plausible o Umami), por lo que no se pide consentimiento; [opción B] si se activa una herramienta con cookies, se pedirá consentimiento previo con un aviso que permita rechazarlas con la misma facilidad que aceptarlas, y esta página listará cada cookie con su finalidad y duración.
+- **Sesión de lector.** Si entras con tu cuenta, una cookie técnica recuerda que has entrado. Sin ella no se puede iniciar sesión.
+- **Procedencia de la visita.** Mientras lees, el navegador recuerda desde qué página llegaste, para saber qué noticia te llevó a suscribirte. Se guarda solo en la pestaña y desaparece al cerrarla.
+- **Recuento de visitas.** La plataforma que publica la web (Ghost) cuenta las páginas vistas y puede guardar un identificador de visita en el almacenamiento de tu navegador. No lleva tu nombre ni tu correo.
 
-Contenido incrustado de terceros (vídeos, mapas) solo se carga al pulsar sobre él; al hacerlo, el tercero puede instalar sus propias cookies según su política.
+Los anuncios los servimos nosotros: contamos cuántas veces se ven y se pulsan, sin cookies y sin identificar a quien lee.
 
-Las cookies técnicas pueden borrarse desde la configuración del navegador; sin ellas no es posible iniciar sesión.
+## Cómo borrarlo
+
+Puedes borrar las cookies y los datos guardados de moticias.com desde los ajustes de tu navegador, cuando quieras. La web se sigue leyendo igual; solo tendrás que volver a entrar en tu cuenta si la tienes.
+
+## Enlaces y contenido de otros
+
+Las webs a las que enlazamos tienen sus propias cookies y sus propias políticas.
+
+Responsable: Avionline S.L. Más información en la [Política de privacidad](https://www.moticias.com/privacidad/).

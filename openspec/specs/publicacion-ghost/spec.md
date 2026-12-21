@@ -1,9 +1,26 @@
 # Capacidad: publicación en moticias.com (Ghost)
 
-Estado: pendiente. Decidido el 7-11-2026: Ghost(Pro), plan Publisher; cuenta creada. Sin requisitos activos hasta el cambio `publicar-en-ghost`.
+## Requisito: moticias.com se sirve desde Ghost
+Desde el 8-11-2026 moticias.com se sirve desde Ghost(Pro) en `https://www.moticias.com/` (canónico, con `www`); el dominio sin `www` redirige. Las piezas, páginas y el tema se publican desde el repositorio por la Admin API; el panel de Ghost no es un sitio donde editar.
 
-## Requisito previsto: publicación por API
-Cada pieza cerrada se publica como post de Ghost con etiqueta de sección (`#tierra`, `#mar`, `#aire`, `#regulacion`, `#licitaciones`, `#analisis`), URL en subdirectorio, metadatos Schema.org `NewsArticle`, fuentes al pie con fechas y trazabilidad; cada edición, un boletín. Mientras Rainer no active la aprobación previa, se publica directamente; con aprobación, queda en borrador y él publica desde el móvil.
+## Requisito: una pieza, un post, por su slug
+Cada pieza de `data/articles/<id>.json` con `status` distinto de `borrador` se proyecta en un post de Ghost cuyo `slug` es el `id`. El JSON guarda en `ghost` el `post_id`, la `url`, el `status`, `updated_at` y `html_hash`. Un post no se reenvía si su `html_hash` no cambió.
+
+#### Escenario: pieza corregida
+- CUANDO una pieza publicada cambia su `body_md` y añade `revised_at`
+- ENTONCES la siguiente publicación actualiza el post (no crea otro), conserva `published_at` original y el HTML muestra la nota de corrección al final.
+
+## Requisito: el estado lo dicta la regla editorial
+Toda pieza verificada y con imagen se publica sola, también las críticas y las que firma el editor jefe (decisión de Rainer, 18-12-2026); de estas se le avisa al momento con el enlace para retirarla. Entran como borrador las que no tienen imagen o están retiradas, y lo «sin confirmar» no se escribe.
+
+## Requisito: reconciliación sin borrados
+`--reconciliar` compara el repositorio con Ghost: crea lo que falta con su fecha original, actualiza lo cambiado, pasa a `draft` lo retirado y nunca borra. Deja un informe en `work/`.
+
+## Requisito: legibilidad por máquinas
+`llms.txt`, `llms-full.txt`, `robots.txt`, `sitemap.xml`, RSS y la versión `.md` de cada pieza los genera Ghost; el repositorio gobierna su contenido a través de la descripción del sitio, de las etiquetas de sección y del `custom_excerpt` de cada pieza. Cada pieza lleva Schema.org `NewsArticle` y la trazabilidad (fechas de hechos, documento oficial, consulta y redacción) visible.
+
+## Requisito: secretos
+`GHOST_URL` y `GHOST_ADMIN_KEY` solo como variables de entorno de la tarea programada y de Vercel. Sin ellos, el publicador se detiene con un mensaje claro y no publica nada.
 
 ## Requisito: cabecera sin número de edición (cambio `cabecera-sin-numero`, 15-11-2026)
 La cabecera de moticias.com muestra solo la fecha y la hora de la edición; el número no se enseña al lector y se conserva en `data/editions/` y en la etiqueta interna `<meta name="moticias-edicion">` de la página `edicion-hoy`, de la que lo lee el cron `ghost_al_dia`.

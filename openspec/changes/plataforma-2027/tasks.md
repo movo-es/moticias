@@ -19,7 +19,7 @@ Este cambio es el mapa; no se aplica entero. Cada fila es un cambio hijo (`opens
 
 ## Semana 46 (10–16 nov 2026)
 - [ ] `menciones-del-grupo-v1` (sin entrevista; dentro de la semana de Ghost): paso 7 quinquies en la rutina, `BREVO_API_KEY` y remitente `redaccion@moticias.com` verificado en Brevo, republicar las 6 piezas con mención, primer correo real al editor jefe. Verificación: el correo llega con enlaces que abren el fichero y el editor.
-- [ ] `publicar-en-ghost-v1` (entrevista 1 hecha el 8-11; `openspec/changes/publicar-en-ghost-v1/tasks.md`): tema versionado, 12 piezas reconciliadas en borrador, legales publicadas, alta con consentimientos, paso 7 quater en la rutina.
+- [ ] `publicar-en-ghost-v1` (entrevista 1 hecha el 8-11; `openspec/changes/archive/2026-12-22-publicar-en-ghost-v1/tasks.md`): tema versionado, 12 piezas reconciliadas en borrador, legales publicadas, alta con consentimientos, paso 7 quater en la rutina.
 
 ## Semana 47
 - [ ] `notas-de-prensa-v1` (entrevista corta, nº 10): sección `/notas-de-prensa/`, formulario en `app.moticias.com/prensa/enviar`, buzón `prensa@moticias.com` vaciado por `/prensa-buzon`, ficha de organización, primera nota publicada.

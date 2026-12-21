@@ -43,7 +43,7 @@ import bd as BD  # noqa: E402
 import redaccion as R  # noqa: E402
 import firma as F  # noqa: E402
 import seguimiento as S  # noqa: E402
-import prensa as PR  # noqa: E402  (prensa: medios, periodistas, envíos y coberturas; openspec/changes/prensa-y-medios/)
+import prensa as PR  # noqa: E402  (prensa: medios, periodistas, envíos y coberturas; openspec/changes/archive/2026-12-22-prensa-y-medios/)
 import tipos as T  # noqa: E402
 import agenda_gestor as AG  # noqa: E402  (agenda de eventos: openspec agenda-de-eventos)
 import compartir as CP  # noqa: E402  (botón «Compartir en LinkedIn» de cada pieza; openspec compartir-en-linkedin)
@@ -2774,6 +2774,85 @@ def ediciones_al_dia():
     return {"ok": True, "paginas": ED.al_dia(url, key, v)}
 
 
+def legales_al_dia():
+    """Cron ghost_al_dia: páginas legales de docs/legal/ (apagadas hasta el sí de Rainer; verticals → paginas_legales)."""
+    import ghost_legales as LG
+    url, key = os.environ.get("GHOST_URL"), os.environ.get("GHOST_ADMIN_KEY")
+    if not url or not key:
+        return {"ok": False, "error": "faltan GHOST_URL o GHOST_ADMIN_KEY"}
+    return LG.al_dia(url, key, vertical())
+
+
+PASOS_VIGILADOS = {"agenda": "la agenda de eventos", "ediciones": "las ediciones especiales", "socios": "el directorio de socios",
+                   "legales": "las páginas legales", "boletin": "el boletín diario", "buscadores": "el aviso a los buscadores"}
+
+
+def _fallo_de(x):
+    """El primer error que haya dentro del resultado de un paso del cron, o None si fue bien."""
+    if not isinstance(x, dict):
+        return None
+    if x.get("ok") is False:
+        return str(x.get("error") or x.get("detalle") or x.get("publicado") or "sin detalle")[:300]
+    return next((f for f in (_fallo_de(v) for v in x.values()) if f), None)
+
+
+def pasos_vigilar(r):
+    """Que un paso del cron no falle en silencio (22-12-2026): la agenda estuvo tres semanas sin rehacerse y nadie lo supo.
+    A la tercera vez que falla el mismo paso en un día, un correo; uno por paso y día."""
+    hoy, avisados = datetime.date.today().isoformat(), []
+    for paso, nombre in PASOS_VIGILADOS.items():
+        fallo = _fallo_de(r.get(paso))
+        if not fallo:
+            continue
+        print("cron ghost_al_dia · falla %s: %s" % (paso, fallo))
+        if not BD.configurada():
+            continue
+        n = len(BD.leer("gestor_registro", select="id", accion="eq.cron_fallo", objeto="eq." + paso, at="gte.%sT00:00:00Z" % hoy, limit="3"))
+        if n >= 3:
+            continue
+        BD.registrar("cron", "cron_fallo", paso, {"error": fallo})
+        if n == 2:
+            v = vertical()
+            M.enviar_correo("MOTICIAS · no se está actualizando " + nombre,
+                            "<p>El trabajo automático que mantiene moticias.com lleva hoy tres intentos fallidos con %s. La web sigue funcionando, pero "
+                            "esa parte puede estar atrasada.</p><p>Detalle técnico: %s</p>" % (html_esc(nombre), html_esc(fallo)),
+                            (v.get("productos") or {}).get("email") or [], M.remitentes_avisos(v))
+            avisados.append(paso)
+    return avisados
+
+
+def ajustes_al_dia():
+    """Cron ghost_al_dia: quita de Ghost los valores de fábrica que se veían en la web (redes «ghost» y el botón en inglés).
+    Solo toca esos valores exactos; lo que ponga una persona se queda."""
+    import ghost_publish as G
+    url, key = os.environ.get("GHOST_URL"), os.environ.get("GHOST_ADMIN_KEY")
+    if not url or not key:
+        return {"ok": False, "error": "faltan GHOST_URL o GHOST_ADMIN_KEY"}
+    dest = G.admin_base(url.rstrip("/")) + "/ghost/api/admin/settings/"
+    st, r = G.api("GET", dest, G.ghost_token(key))
+    if st != 200:
+        return {"ok": False, "error": "Ghost %s" % st}
+    hoy = {x.get("key"): x.get("value") for x in r.get("settings") or []}
+    fabrica = {"facebook": ("ghost", None), "twitter": ("@ghost", None), "portal_button_signup_text": ("Subscribe", "Suscríbete")}
+    cambios = [{"key": k, "value": bien} for k, (mal, bien) in fabrica.items() if hoy.get(k) == mal]
+    if not cambios:
+        return {"ok": True, "al_dia": True}
+    st, r = G.api("PUT", dest, G.ghost_token(key), {"settings": cambios})
+    return {"ok": st == 200, "cambiados": [c["key"] for c in cambios], "error": None if st == 200 else str(r)[:200]}
+
+
+def boletin_al_dia():
+    """Cron ghost_al_dia: el boletín diario (apagado hasta el sí de Rainer; verticals → boletin_diario)."""
+    import ghost_boletin as BL
+    url, key = os.environ.get("GHOST_URL"), os.environ.get("GHOST_ADMIN_KEY")
+    if not url or not key:
+        return {"ok": False, "error": "faltan GHOST_URL o GHOST_ADMIN_KEY"}
+    r = BL.al_dia(url, key, vertical())
+    if r.get("enviado") or not r.get("ok"):
+        print("boletín diario:", json.dumps(r, ensure_ascii=False))
+    return r
+
+
 def socios_al_dia():
     """Cron ghost_al_dia: publica o rehace el directorio de operadores de cada socio en «prototipo» o «activa»."""
     import operadores as OP
@@ -3056,10 +3135,20 @@ class handler(BaseHTTPRequestHandler):
                 r["socios"] = socios_al_dia()
             except Exception as e:  # noqa: BLE001
                 r["socios"] = {"ok": False, "error": str(e)[:300]}
+            for clave, paso in (("legales", legales_al_dia), ("boletin", boletin_al_dia), ("ajustes", ajustes_al_dia)):
+                try:
+                    if clave != "boletin" or (r.get("ok") and not r.get("publicadas")):  # el boletín, con la portada de hoy ya puesta
+                        r[clave] = paso()
+                except Exception as e:  # noqa: BLE001
+                    r[clave] = {"ok": False, "error": str(e)[:300]}
             try:  # aviso a Bing de lo recién publicado (cambio aviso-a-buscadores); nunca tumba la publicación
                 r["buscadores"] = buscadores_al_dia()
             except Exception as e:  # noqa: BLE001
                 r["buscadores"] = {"ok": False, "error": str(e)[:300]}
+            try:
+                r["pasos_avisados"] = pasos_vigilar(r)
+            except Exception as e:  # noqa: BLE001
+                r["pasos_avisados"] = str(e)[:200]
             try:
                 r["indice"] = indice_al_dia()
                 if not r["indice"].get("cambiado") and not r.get("publicadas"):  # índice servido ya al día: comprobar secciones

@@ -164,6 +164,9 @@ def menu(tx, piezas, base="https://www.moticias.com"):
 def textos(out):
     """(index.json, tipos.json) como texto, listos para escribir o subir."""
     ligero = {"generado": out["generado"], "piezas": {p["id"]: [p["tc"], p["mc"]] for p in out["piezas"]}, "menu": out.get("menu"), "ediciones": out.get("ediciones") or []}
+    import ghost_boletin  # el pie de la web enlaza las páginas legales y promete el boletín solo cuando existen (22-12-2026)
+    import ghost_legales
+    ligero["legales"], ligero["boletin"] = ghost_legales.enlaces(), ghost_boletin.cfg().get("activo") is True
     return json.dumps(out, ensure_ascii=False, separators=(",", ":")), json.dumps(ligero, ensure_ascii=False, separators=(",", ":"))
 
 

@@ -15,3 +15,5 @@
 - [ ] Republicar en Ghost las piezas firmadas por el editor jefe (nota de intereses con apellido) y todas para el JSON-LD nuevo (rutina de mañana o «Volver a subir»).
 - [x] Avionline y BUQ redactados a partir de avionline.es y buq.es (9-11-2026): Avionline activo «con revisión» (autoridades y consorcios de transporte, digitalización, redes, crisis); BUQ en borrador hasta que buq.es abra al público (hoy 401 y robots cerrado; anuncia «desde diciembre»).
 - [ ] Al abrir buq.es: `grupo.marcas[buq].publica: true`, producto `buq` activo, `python3 -I src/ghost_grupo.py --publicar` y bloque de organización de la cabecera.
+
+> Archivado el 22-12-2026. Lo que quedó sin marcar está hecho por otro cambio posterior, ya no aplica o figura en `docs/PENDIENTE.md`.

@@ -23,6 +23,7 @@
    7. Menú con submenús (cambio menu-y-voz-del-editor, 16-11-2026): Portada · La voz del editor (destacado fijo) · Tierra ▾ ·
       Mar ▾ · Aire ▾ · Logística ▾ · Temas ▾ · Regiones ▾ · Análisis. Datos y recuentos de tipos.json → menu. En el móvil la
       barra sigue en su sitio (no se pega arriba ni tapa los titulares) y los submenús se abren como hoja inferior.
+   11. Textos del tema que ya no son verdad y enlaces legales del pie (22-12-2026).
    9. Preferencias al apuntarse al boletín (20-11-2026): temas y regiones bajo el correo, como etiquetas del suscriptor en Ghost.
    10. Ediciones especiales co-branded (cambio ediciones-co-branded, 5-12-2026): la entrada temporal del menú («Noticias
        Feriabus» hasta el último día de la feria) y, en la página de la edición, las etiquetas del formulario y la prueba del
@@ -792,5 +793,32 @@
         try { fetch(API + "/api/gestor?a=edicion_alta", {method: "POST", headers: {"Content-Type": "text/plain"}, body: JSON.stringify(datos), keepalive: true}).catch(function () {}); } catch (e) {}
       }, true);  // en captura: las etiquetas están puestas antes de que Ghost lea el formulario
     });
+  })();
+  // ---------- 11. Textos del tema que ya no son verdad, y el pie legal (22-12-2026) ----------
+  // El tema no está versionado: lo que quedó viejo en él se corrige aquí, buscando el texto exacto (si alguien lo cambia en
+  // Ghost, esto no toca nada). Los enlaces legales y la promesa del boletín salen de tipos.json: solo cuando existen.
+  (function () {
+    var CAMBIOS = [
+      ["Ninguna pieza se publica sin al menos una fuente primaria", "Fuente original, siempre que exista", "De cada hecho buscamos el documento original —BOE, DOUE, ministerios, reguladores, empresas— y lo enlazamos con su fecha. Si no se encuentra, nos apoyamos en fuentes profesionales reputadas, citadas por su nombre, y la pieza lo dice. Lo que no está confirmado no se publica."],
+      ["las piezas críticas, el director, que las aprueba", "Firmas e IA con reglas", "Usamos inteligencia artificial para vigilar fuentes y redactar, con reglas editoriales escritas. Las noticias las firma la redacción; los análisis más importantes y «La voz del editor», el editor jefe, a quien se avisa de lo delicado para que pueda corregirlo o retirarlo. Los errores se corrigen con nota fechada."]
+    ];
+    [].forEach.call(d.querySelectorAll(".method p"), function (p) {
+      CAMBIOS.forEach(function (c) {
+        if (p.textContent.indexOf(c[0]) < 0) return;
+        var h = p.parentNode.querySelector("h3"); if (h) h.textContent = c[1];
+        p.textContent = c[2];
+      });
+    });
+    var pie = d.querySelector("footer.site"); if (!pie) return;
+    tiposJSON().then(function (j) {
+      if (!j) return;
+      var h4 = pie.querySelector(".subscribe h4");
+      if (j.boletin && h4) h4.textContent = h4.textContent.replace("cada mañana laborable", "cada mañana");
+      var fin = pie.querySelector(".end");
+      if (!fin || !j.legales || !j.legales.length || fin.querySelector(".mtx-legal")) return;
+      var s = d.createElement("span"); s.className = "mtx-legal";
+      s.innerHTML = j.legales.map(function (x) { return '<a href="/' + E(x.slug) + '/">' + E(x.nombre) + "</a>"; }).join(" · ");
+      fin.insertBefore(s, fin.lastElementChild);
+    }).catch(function () {});
   })();
 })();
