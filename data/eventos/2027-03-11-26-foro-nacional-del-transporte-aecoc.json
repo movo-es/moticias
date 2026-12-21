@@ -1,0 +1,36 @@
+{
+ "ciudad": "Madrid",
+ "comprobado_at": "2026-12-21",
+ "estado": "propuesto",
+ "fin": "2027-03-11",
+ "formato": "Foro",
+ "fuentes": [
+  {
+   "fecha": "2026-12-21",
+   "nota": "web del foro: 26.º Foro Nacional del Transporte, 11 de marzo de 2027, Kinépolis Ciudad de la Imagen (Pozuelo de Alarcón); precios con IVA",
+   "url": "https://www.aecoc.es/minisite/foro-nacional-del-transporte/"
+  }
+ ],
+ "geo": {
+  "lat": 40.42,
+  "lon": -3.7
+ },
+ "id": "2027-03-11-26-foro-nacional-del-transporte-aecoc",
+ "inicio": "2027-03-11",
+ "modalidad": "presencial",
+ "nota": null,
+ "organizadores": [
+  "AECOC"
+ ],
+ "origen": "barrido",
+ "precio": "Hasta el 10-02-2027, socios 526,35 € y no socios 792,55 € (IVA incluido); después, 598,95 € y 913,55 €",
+ "publico": "profesional",
+ "resumen": "Jornada anual de AECOC para cargadores, transportistas, operadores logísticos y administraciones: geopolítica, digitalización, falta de conductores, seguridad e infraestructuras del transporte de mercancías.",
+ "sede": "Kinépolis Ciudad de la Imagen (Pozuelo de Alarcón)",
+ "tema": "logistica",
+ "territorio": "madrid",
+ "titulo": "26.º Foro Nacional del Transporte AECOC",
+ "titulo_corto": "Foro Nacional del Transporte AECOC",
+ "url_inscripcion": "https://www.aecoc.es/minisite/foro-nacional-del-transporte/",
+ "url_oficial": "https://www.aecoc.es/minisite/foro-nacional-del-transporte/"
+}

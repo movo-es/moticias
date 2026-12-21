@@ -1,0 +1,41 @@
+{
+ "ciudad": "Madrid",
+ "comprobado_at": "2026-12-21",
+ "estado": "propuesto",
+ "fin": "2027-02-04",
+ "formato": "Congreso",
+ "fuentes": [
+  {
+   "fecha": "2026-12-21",
+   "nota": "noticia del organizador: 3 y 4 de febrero de 2027, Palacio Municipal de Congresos de IFEMA Madrid",
+   "url": "https://www.congresofaconauto.com/noticias/el-congreso-faconauto-2027-se-celebrara-en-ifema-madrid-los-3-y-4-de-febrero/"
+  },
+  {
+   "fecha": "2026-12-21",
+   "nota": "web del congreso: 3-4 febrero 2027, enlace de inscripción",
+   "url": "https://www.congresofaconauto.com/"
+  }
+ ],
+ "geo": {
+  "lat": 40.42,
+  "lon": -3.7
+ },
+ "id": "2027-02-03-congreso-faconauto-2027",
+ "inicio": "2027-02-03",
+ "modalidad": "presencial",
+ "nota": "Precio sin publicar.",
+ "organizadores": [
+  "Faconauto"
+ ],
+ "origen": "barrido",
+ "precio": null,
+ "publico": "profesional",
+ "resumen": "Congreso anual de los concesionarios oficiales de automóviles, que en 2027 se adelanta de marzo a febrero. Reúne a concesionarios, marcas y proveedores, con área de posventa.",
+ "sede": "Palacio Municipal de Congresos de IFEMA Madrid",
+ "tema": "autonomo",
+ "territorio": "madrid",
+ "titulo": "Congreso Faconauto 2027",
+ "titulo_corto": "Congreso Faconauto 2027",
+ "url_inscripcion": "https://myaccess.events/faconauto2027/faconauto-2027/register",
+ "url_oficial": "https://www.congresofaconauto.com/"
+}

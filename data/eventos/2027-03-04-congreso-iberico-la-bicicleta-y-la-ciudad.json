@@ -1,0 +1,43 @@
+{
+ "ciudad": "San Sebastián",
+ "comprobado_at": "2026-12-21",
+ "estado": "propuesto",
+ "fin": "2027-03-07",
+ "formato": "Congreso",
+ "fuentes": [
+  {
+   "fecha": "2026-12-21",
+   "nota": "web del congreso: del 4 al 7 de marzo de 2027, Kursaal; organiza ConBici, coorganizan Kalapie y FPCUB; tarifas",
+   "url": "https://congresoiberico.conbici.org/"
+  },
+  {
+   "fecha": "2026-12-21",
+   "nota": "web de ConBici: del 4 al 7 de marzo de 2027 en el Kursaal de Donostia-San Sebastián",
+   "url": "https://conbici.org/"
+  }
+ ],
+ "geo": {
+  "lat": 43.32,
+  "lon": -1.98
+ },
+ "id": "2027-03-04-congreso-iberico-la-bicicleta-y-la-ciudad",
+ "inicio": "2027-03-04",
+ "modalidad": "presencial",
+ "nota": "Con la colaboración de la Diputación Foral de Gipuzkoa.",
+ "organizadores": [
+  "ConBici",
+  "Kalapie",
+  "FPCUB"
+ ],
+ "origen": "barrido",
+ "precio": "General 60 € (80 € desde el 1-1-2027); reducida 15 € (30 €)",
+ "publico": "profesional",
+ "resumen": "Congreso de referencia de la movilidad ciclista en España y Portugal, para administraciones, empresas, entidades e investigadores. Abre con una ruta técnica a Zarautz y cierra por la Vía Verde del Urola.",
+ "sede": "Palacio de Congresos y Auditorio Kursaal",
+ "tema": "movilidad",
+ "territorio": "pais-vasco",
+ "titulo": "23.º Congreso Ibérico «La Bicicleta y la Ciudad»",
+ "titulo_corto": "Congreso Ibérico La Bicicleta y la Ciudad",
+ "url_inscripcion": "https://congresoiberico.conbici.org/producto/inscripcion-congreso-iberico-2027-2/",
+ "url_oficial": "https://congresoiberico.conbici.org/"
+}

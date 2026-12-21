@@ -1,0 +1,43 @@
+{
+ "ciudad": "Bilbao",
+ "comprobado_at": "2026-12-21",
+ "estado": "propuesto",
+ "fin": "2027-02-12",
+ "formato": "Encuentro",
+ "fuentes": [
+  {
+   "fecha": "2026-12-21",
+   "nota": "web del encuentro: 11 y 12 de febrero de 2027, Palacio Euskalduna (Bilbao); organizan DGT y FEMP con el Ayuntamiento de Bilbao; inscripción gratuita",
+   "url": "https://www.encuentrociudadesseguridadvialymovilidadsostenible.com/"
+  },
+  {
+   "fecha": "2026-12-21",
+   "nota": "nota de prensa de la DGT (18-12-2026): 11 y 12 de febrero, Bilbao",
+   "url": "https://www.dgt.es/comunicacion/notas-de-prensa/20261218-ix-encuentro-de-ciudades/"
+  }
+ ],
+ "geo": {
+  "lat": 43.26,
+  "lon": -2.93
+ },
+ "id": "2027-02-11-ix-encuentro-de-ciudades-seguridad-vial",
+ "inicio": "2027-02-11",
+ "modalidad": "presencial",
+ "nota": null,
+ "organizadores": [
+  "Dirección General de Tráfico (DGT)",
+  "Federación Española de Municipios y Provincias (FEMP)",
+  "Ayuntamiento de Bilbao"
+ ],
+ "origen": "barrido",
+ "precio": "Gratis con inscripción",
+ "publico": "profesional",
+ "resumen": "Encuentro nacional de ayuntamientos, diputaciones, comunidades autónomas y Administración General del Estado con expertos y empresas, con el lema «Moverse en la ciudad para vivir más y mejor». Programa provisional: micromovilidad y usuarios vulnerables, IA en la gestión del tráfico, vehículo autónomo en la ciudad, movilidad compartida y aplicación local de la Ley de Movilidad Sostenible.",
+ "sede": "Palacio Euskalduna",
+ "tema": "movilidad",
+ "territorio": "pais-vasco",
+ "titulo": "IX Encuentro de Ciudades por la Seguridad Vial y la Movilidad Sostenible",
+ "titulo_corto": "IX Encuentro de Ciudades (DGT)",
+ "url_inscripcion": "https://www.encuentrociudadesseguridadvialymovilidadsostenible.com/inscripciones/",
+ "url_oficial": "https://www.encuentrociudadesseguridadvialymovilidadsostenible.com/"
+}

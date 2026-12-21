@@ -1,12 +1,12 @@
 {
  "ciudad": "Madrid",
- "comprobado_at": "2026-12-14",
+ "comprobado_at": "2026-12-21",
  "estado": "publicado",
  "fin": "2027-01-24",
  "formato": "Feria",
  "fuentes": [
   {
-   "fecha": "2026-12-14",
+   "fecha": "2026-12-21",
    "nota": "web del organizador: 20-24 ene 2027",
    "url": "https://www.ifema.es/fitur"
   },
