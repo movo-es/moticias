@@ -567,7 +567,7 @@ def formulario(e):
         '<button class="ed-enviar" type="submit">Suscribirme gratis</button>'
         '<p data-members-success>Revisa tu correo: te hemos mandado un enlace para confirmar.</p><p data-members-error>No se ha podido enviar. Prueba otra vez en un momento.</p>'
         '<p class="ed-legal">Al suscribirte, Avionline S.L., editora de MOTICIAS, trata tu correo y lo que marques para mandarte los boletines y saber qué te interesa. '
-        'No cedemos tus datos a nadie salvo que marques la casilla de la cesión. Puedes acceder, corregir o borrar tus datos escribiendo a privacidad@moticias.com. '
+        'No cedemos tus datos a nadie salvo que marques la casilla de la cesión. Puedes acceder, corregir o borrar tus datos escribiendo a privacidad@avionline.es. '
         '<a href="%s/privacidad/">Política de privacidad</a>.</p></form></section>'
         % (E(e["titulo"]), E(s), E(c.get("version") or ""), E(ETQ_ORIGEN % s),
            ('<fieldset><legend>¿Qué te interesa? <small>(opcional)</small></legend>%s</fieldset>' % ints) if ints else "", ces, BASE))

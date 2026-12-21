@@ -31,7 +31,7 @@ de la cesión no sale y nadie cede nada. La suscripción a MOTICIAS funciona igu
 >
 > Al suscribirte, Avionline S.L., editora de MOTICIAS, trata tu correo y lo que marques para mandarte los boletines y saber qué te
 > interesa. No cedemos tus datos a nadie salvo que marques la casilla de la cesión. Puedes acceder, corregir o borrar tus datos
-> escribiendo a privacidad@moticias.com. Política de privacidad.
+> escribiendo a privacidad@avionline.es. Política de privacidad.
 
 ## Casilla de la cesión (solo con `cesion.activa: true`)
 
@@ -48,7 +48,7 @@ consentimientos dados con un texto anterior siguen valiendo para lo que decían.
 > Feriabus» con Feriabus). Si te suscribes desde una de ellas, apuntamos de qué edición vienes y lo que marcaste, para mandarte
 > lo que te interesa. Solo si marcas la casilla correspondiente entregamos tu nombre, empresa, correo e intereses al socio de esa
 > edición, que desde ese momento es responsable de lo que haga con ellos y te informa en su propia política. Guardamos la prueba
-> de tu consentimiento 36 meses. Puedes retirarlo cuando quieras escribiendo a privacidad@moticias.com; se lo comunicaremos al
+> de tu consentimiento 36 meses. Puedes retirarlo cuando quieras escribiendo a privacidad@avionline.es; se lo comunicaremos al
 > socio, pero lo que ya recibió lo tienes que pedir también a él.
 
 ## Lo que debe firmar el socio (antes de la primera descarga)

@@ -1,21 +1,39 @@
 # Cómo trabajamos
 
-Versión 1.0 · [fecha de publicación]
+**En pocas palabras.** Buscamos el documento original de cada hecho, lo comprobamos y lo contamos con nuestras palabras, con enlace a la fuente. Usamos inteligencia artificial con reglas fijas y un editor jefe que responde de lo publicado. Si nos equivocamos, lo corregimos a la vista.
 
-**Qué publicamos.** Noticias de fondo, análisis y referencia regulatoria del transporte de personas y mercancías por tierra, mar y aire en España y la Unión Europea, para quien decide: directivos de operadores, administraciones, reguladores, consultores y juristas.
+**Qué publicamos.** Noticias, análisis, columnas de opinión y referencia regulatoria del transporte de personas y mercancías por tierra, mar y aire, para quien decide: operadores, administraciones, consultores y juristas.
 
-**Fuentes.** Ninguna pieza se publica sin una fuente primaria enlazada (BOE, DOUE, ministerios, reguladores, autoridades portuarias, gestores de infraestructuras, empresas en su web corporativa o en el regulador bursátil). La prensa ayuda a encontrar, nunca es fuente única. Cada pieza lista todas sus fuentes con fecha de publicación y fecha de consulta, y un recuadro de trazabilidad con la fecha de los hechos y la hora real de redacción. Las cifras llevan unidad, fecha y origen; lo que no consta, se dice que no consta.
+## Fuentes
 
-**Firmas y aprobación.** Las piezas rutinarias (una fuente oficial, o dos fuentes profesionales de confianza que coinciden) las firma el redactor responsable. Las que atribuyen responsabilidad a personas o empresas con nombre, las que se apoyan en una sola fuente o las que pueden tener consecuencias legales las firma y aprueba el editor jefe antes de publicarse. Las investigaciones de accidentes se citan como investigaciones en curso.
+- De cada hecho buscamos la fuente primaria: boletín oficial, regulador, plataforma de contratación, ministerio o nota de la propia empresa u organismo.
+- Si no se encuentra ninguna accesible, nos apoyamos en fuentes profesionales reputadas, citadas por su nombre, y lo decimos en la pieza.
+- Lo que no está confirmado no se publica.
+- Cada pieza lista sus fuentes con enlace y fecha. Lo que no consta, se dice que no consta.
 
-**Tecnología.** La redacción usa sistemas de inteligencia artificial para monitorizar fuentes, redactar borradores y mantener la base de datos, bajo reglas editoriales públicas y supervisión editorial. Lo que no se verifica en fuente primaria no se publica. El código y las reglas están versionados.
+## Quién firma y quién responde
 
-**Comunicados.** La sala de prensa publica los comunicados que remiten empresas y organismos, tal como llegan, marcados como «Comunicado de empresa · no es contenido editorial». Un comunicado nunca se convierte en noticia sin verificación independiente. Los servicios de valoración y difusión de comunicados son de pago y no influyen en la cobertura editorial.
+- Las noticias las firma la redacción. Los análisis y reportajes más importantes y las columnas de «La voz del editor» los firma el editor jefe, Rainer Uphoff.
+- Las piezas se publican cuando cumplen las reglas, sin esperar una aprobación una a una. De las delicadas se avisa en el momento al editor jefe, que puede corregirlas o retirarlas.
+- La investigación de un accidente se cita siempre como investigación en curso.
 
-**Publicidad y patrocinios.** Señalizados siempre, nunca sobre la apertura ni dentro del texto. Un patrocinador no elige temas ni revisa piezas.
+## Inteligencia artificial
 
-**Declaración de intereses.** El editor jefe es cofundador de Movenbus y participa en MUFMI y MOVO. MOTICIAS no cubre operaciones propias de Movenbus y declara esta relación en toda pieza que toque su mercado. Las soluciones del grupo aparecen, cuando aparecen, señalizadas y fuera del texto editorial, igual que las de terceros.
+La redacción usa inteligencia artificial para vigilar fuentes, redactar y ordenar la información, con reglas editoriales escritas. No puede añadir cifras, citas ni fechas que no estén en una fuente abierta y enlazada. Avionline S.L. es responsable de lo que se publica.
 
-**Correcciones.** Las correcciones se anotan al final de la pieza, con fecha y explicación, y se listan en la página de correcciones. Para pedir una: redaccion@moticias.com.
+## Comunicados, publicidad y patrocinios
 
-**Fotos.** Solo con licencia libre (Creative Commons o dominio público) y crédito visible; del sujeto concreto de la pieza; sin rostros reconocibles ni fotos de agencias.
+- Los comunicados de empresas y organismos se marcan como nota de prensa y no se convierten en noticia sin comprobarlos por separado. Pagar por difundirlos no influye en lo que publicamos.
+- El contenido patrocinado va en cajas con su etiqueta, separadas de los párrafos. Quien paga no elige temas ni revisa noticias.
+
+## Declaración de intereses
+
+El editor jefe es cofundador de Movenbus y participa en MUFMI y MOVO. MOTICIAS no cubre operaciones propias de Movenbus y declara esta relación en toda pieza que toque su mercado. Los servicios del grupo están en [Empresas del grupo](https://www.moticias.com/empresas-del-grupo/).
+
+## Fotos
+
+Solo con licencia libre y con su crédito. Si la foto no es del lugar o del momento de la noticia, el pie lo dice.
+
+## Correcciones
+
+Se anotan al final de la pieza, con su fecha. Para pedir una, escribe a redaccion@moticias.com.

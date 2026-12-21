@@ -23,3 +23,9 @@ Ningún hecho publicado en los siete días anteriores vuelve como noticia; una n
 
 ## Requisito: verificación y registro
 Antes del aviso: la edición, la apertura y el análisis existen; todas las piezas del día tienen estado, fuentes con URL y fecha, kicker, título, subtítulo y los cinco bloques; los enlaces oficiales responden; `featured: 1` solo en una pieza; ningún cuerpo contiene `](#`. Después: línea en `docs/ediciones.md`, hemeroteca y `data/` al día, `git push`, aviso corto.
+
+## Requisito: arranque que avisa (cambio `fin-de-semana-barrido-y-arranque`)
+La rutina comprueba al empezar que puede subir a `main` y qué claves tiene, y avisa en ese momento si falta algo. Si no puede subir, deja el trabajo en el buzón del repositorio, que el cron `aplicar_buzon` sube a `main`.
+
+## Requisito: barrido a demanda
+El editor jefe y los editores piden «Iniciar barrido de noticias ahora» desde el gestor o el menú de moticias.com. El pedido queda en la base privada (`barridos_pedidos`) y lo atiende la siguiente pasada de la redacción horaria, que avisa siempre del resultado. No hay batidas aparte de fin de semana desde el 22-11-2026: la edición y la redacción trabajan todos los días.

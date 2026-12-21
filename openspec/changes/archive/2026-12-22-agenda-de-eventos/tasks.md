@@ -49,3 +49,5 @@ Coordinación con otras sesiones abiertas: la migración de este cambio es la **
 - [ ] 7.1 Documentación (punto 9 de la propuesta) y spec viva.
 - [ ] 7.2 Commit `agenda-de-eventos`, `push` a `main`, migración aplicada, despliegue de Vercel comprobado, `moticias.com/agenda/` revisada en móvil.
 - [ ] 7.3 Archivar el cambio y poner al día el «Estado» de `CLAUDE.md`.
+
+> Archivado el 22-12-2026. Lo que quedó sin marcar está hecho por otro cambio posterior, ya no aplica o figura en `docs/PENDIENTE.md`.

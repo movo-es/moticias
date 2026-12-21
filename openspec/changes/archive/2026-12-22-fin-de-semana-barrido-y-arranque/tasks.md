@@ -33,3 +33,5 @@
 - [ ] 3.1 Martes 10-11: arranque sin avisos, commit de G. Jordan en `main`, moticias.com al día.
 - [ ] 3.2 Sábado 14-11: las dos batidas corren; sin novedades no avisan; `data/reserva/` en `main` si hay algo.
 - [ ] 3.3 Botón: barrido de prueba con la pista «prueba»; el gestor da la hora y llega el aviso.
+
+> Archivado el 22-12-2026. Lo que quedó sin marcar está hecho por otro cambio posterior, ya no aplica o figura en `docs/PENDIENTE.md`.

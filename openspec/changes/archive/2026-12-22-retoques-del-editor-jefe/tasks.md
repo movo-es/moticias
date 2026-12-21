@@ -5,3 +5,5 @@
 - [x] Tarea programada «MOTICIAS · retoques del editor jefe» (laborables 8–21, cada hora)
 - [ ] Variables `GHOST_URL` y `GHOST_ADMIN_KEY` en la tarea (las pone Rainer)
 - [ ] Primer retoque real atendido de principio a fin; archivar el cambio
+
+> Archivado el 22-12-2026. Lo que quedó sin marcar está hecho por otro cambio posterior, ya no aplica o figura en `docs/PENDIENTE.md`.

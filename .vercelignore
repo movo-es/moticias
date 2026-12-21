@@ -1,7 +1,10 @@
-portal/
+portal/*
+!portal/spain.js
+!portal/data
 hemeroteca/
 ghost/
-docs/
+docs/*
+!docs/legal
 openspec/
 supabase/
 work/

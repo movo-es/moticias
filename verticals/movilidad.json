@@ -3909,6 +3909,25 @@
    "filtro.primero": "Lista de territorios: la edición abre con la pieza más reciente de esos territorios de los últimos 10 días, aunque no tenga foto. Sin ninguna, abre como siempre."
   }
  },
+ "paginas_legales": {
+  "nota": "Páginas legales de moticias.com desde docs/legal/ (src/ghost_legales.py, cron ghost_al_dia). activo: true solo con el sí de Rainer al texto; entonces se publican y el pie de la web las enlaza.",
+  "activo": false,
+  "version": "2026-12-22",
+  "paginas": [
+   {"slug": "aviso-legal", "nombre": "Aviso legal", "fichero": "docs/legal/aviso-legal.md", "descripcion": "Quién edita moticias.com, intereses declarados, publicidad, propiedad intelectual y cómo pedir una corrección."},
+   {"slug": "privacidad", "nombre": "Privacidad", "fichero": "docs/legal/privacidad.md", "descripcion": "Qué datos guarda MOTICIAS, para qué, cuánto tiempo y cómo pedir que se corrijan o se borren."},
+   {"slug": "cookies", "nombre": "Cookies", "fichero": "docs/legal/cookies.md", "descripcion": "Qué guarda moticias.com en tu navegador y cómo borrarlo."},
+   {"slug": "como-trabajamos", "nombre": "Cómo trabajamos", "fichero": "docs/legal/como-trabajamos.md", "descripcion": "Fuentes, firmas, inteligencia artificial, publicidad y correcciones en MOTICIAS."}
+  ]
+ },
+ "boletin_diario": {
+  "nota": "La edición de la mañana por correo (src/ghost_boletin.py, cron ghost_al_dia). Escribe a los suscriptores: activo: true solo con el sí de Rainer. Horas de Madrid.",
+  "activo": false,
+  "newsletter": "default-newsletter",
+  "desde": "08:00",
+  "hasta": "11:00",
+  "maximo": 12
+ },
  "redes": {
   "decidido": "2026-11-17",
   "cambio": "compartir-en-linkedin",

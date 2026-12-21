@@ -15,3 +15,5 @@
 - [ ] Formulario de pieza bajo demanda enlazado desde «Pídela» (depende del cambio `plataforma-2027 › buscador-bajo-demanda`).
 - [ ] Partir el índice por años cuando pase de 2 MB (previsto para 2028).
 - [ ] Archivar el cambio cuando el tema esté en producción con los menús y el buscador.
+
+> Archivado el 22-12-2026. Lo que quedó sin marcar está hecho por otro cambio posterior, ya no aplica o figura en `docs/PENDIENTE.md`.

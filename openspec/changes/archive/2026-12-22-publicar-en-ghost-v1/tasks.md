@@ -20,3 +20,5 @@
 - [ ] 7. Descripciones para `llms.txt`: descripción del sitio y de las siete etiquetas de sección tomadas de `ghost/llms.txt`; `ghost/README.md` actualizado («Ghost 6 genera llms.txt; esto es el texto de referencia»). Verificación: `https://www.moticias.com/llms.txt` refleja las descripciones nuevas.
 - [ ] 8. Rutina: paso 7 quater en `.claude/commands/edicion-diaria.md` y en `docs/tarea-edicion-diaria.md` (publicar con `ghost_publish.py --date <hoy>` tras cerrar; línea del registro con «publicadas N, en borrador M»); el paso 7 quinquies (menciones y correo al editor jefe) ya está escrito en `docs/tarea-edicion-diaria.md` y va después del publicador; `docs/manual-operativo.md` § 6 y `docs/arquitectura.md` (`ghost/theme/`, campo `ghost`). Verificación: una ejecución en seco de la rutina muestra el paso.
 - [ ] 9. Spec: fundir `openspec/changes/publicar-en-ghost-v1/specs/publicacion-ghost/spec.md` en `openspec/specs/publicacion-ghost/spec.md`; `CLAUDE.md` § Estado. Archivar el cambio.
+
+> Archivado el 22-12-2026. Lo que quedó sin marcar está hecho por otro cambio posterior, ya no aplica o figura en `docs/PENDIENTE.md`.

@@ -1,0 +1,7 @@
+- [x] Agenda: `portal/spain.js` en el despliegue y prueba que lo vigila
+- [x] Aviso cuando un paso del cron falla tres veces en un día
+- [x] Textos legales al día, publicador y enlaces del pie (apagados)
+- [x] Boletín diario (apagado)
+- [x] Ajustes de fábrica de Ghost
+- [x] Pruebas, specs y `docs/PENDIENTE.md`
+- [x] Cierre de siete cambios terminados
