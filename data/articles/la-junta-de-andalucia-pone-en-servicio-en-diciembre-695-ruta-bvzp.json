@@ -176,5 +176,20 @@
  "tipo_contenido": "noticia",
  "title": "La Junta de Andalucía pone en servicio en diciembre 695 rutas de autobús con las concesiones renovadas",
  "why": "Concentra en un solo mes la entrada en servicio de 695 rutas con contratos nuevos, el 78 % de las 889 adjudicadas o formalizadas. Llega cuando el Estado agota el plazo legal de su mapa concesional y cuando la adjudicación conforme al artículo 5 del Reglamento (CE) 1370/2007 rige desde el 3 de diciembre de 2019.",
- "seo_title": "Andalucía pone en servicio 695 rutas de autobús renovadas"
+ "seo_title": "Andalucía pone en servicio 695 rutas de autobús renovadas",
+ "seo_description": "La Junta pone en servicio en diciembre 695 rutas de autobús con las concesiones renovadas; ya suman 889 y Fomento prepara un nuevo mapa concesional.",
+ "relacionadas": [
+  {
+   "id": "andalucia-estrena-la-concesion-malaga-algeciras-la-mayor-de-v9q2",
+   "titulo": "Andalucía estrena la concesión Málaga–Algeciras, la mayor de su red de autobús, licitada por 146 millones"
+  },
+  {
+   "id": "el-nuevo-mapa-concesional-estatal-de-autobuses-contrato-a-con-r9m2",
+   "titulo": "El nuevo mapa concesional estatal de autobuses, contrato a contrato"
+  },
+  {
+   "id": "licitaciones-y-concesiones-de-autobus-quien-las-convoca-donde-78w3",
+   "titulo": "Licitaciones de autobús en España: quién las convoca, dónde se publican y cómo seguirlas"
+  }
+ ]
 }

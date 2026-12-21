@@ -182,5 +182,20 @@
  "tipo_contenido": "editorial",
  "title": "Seis meses de certeza para el autobús",
  "why": "La forma de financiar los descuentos decide la caja y la planificación de los operadores de autobús. La ley previó subvenciones de tres años; la práctica sigue siendo un decreto-ley anual que ahora añade un recorte posible a mitad de ejercicio.",
- "seo_description": "Análisis: el transporte público encadena otro año de decreto-ley, con la tarifa anclada en 2025, liquidaciones a año vencido y un recorte posible en julio."
+ "seo_description": "Análisis: el transporte público encadena otro año de decreto-ley, con la tarifa anclada en 2025, liquidaciones a año vencido y un recorte posible en julio.",
+ "seo_title": "Ayudas al autobús: seis meses de certeza por decreto-ley",
+ "relacionadas": [
+  {
+   "id": "primero-la-evaluacion-despues-la-tijera-3c3b",
+   "titulo": "Primero la evaluación, después la tijera"
+  },
+  {
+   "id": "el-congreso-vota-el-martes-los-descuentos-del-transporte-de-q4nb",
+   "titulo": "El Congreso vota el martes los descuentos del transporte de 2027, un día antes de constituirse las Cortes"
+  },
+  {
+   "id": "descuentos-de-2027-el-boe-fija-un-20-en-abonos-un-50-joven-y-irhb",
+   "titulo": "Descuentos de 2027: el BOE fija un 20 % en abonos, un 50 % joven y 639 millones para comunidades y municipios"
+  }
+ ]
 }
