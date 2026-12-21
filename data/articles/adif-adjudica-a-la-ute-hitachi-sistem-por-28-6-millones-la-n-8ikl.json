@@ -1,0 +1,176 @@
+{
+ "actors": "Adif, que contrata, y su presidente, Joaquim Hortalà i Vallvé; la UTE Hitachi-Sistem, adjudicataria; el Ministerio de Transportes, que presentó el plan de la C-5; y Renfe, que opera la línea y compra los nuevos trenes.",
+ "amount": "28.604.154,22 €",
+ "author": "G. Jordan",
+ "author_note": null,
+ "author_role": "Redactor responsable",
+ "authority": "Adif",
+ "body_md": "Adif ha adjudicado a la UTE Hitachi-Sistem, por 28.604.154,22 euros, las obras de renovación de la señalización de la línea C-5 de Cercanías Madrid entre Atocha y Móstoles-El Soto. El anuncio de formalización se publica en el [BOE de hoy, 21 de diciembre](https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41805) (BOE-B-2026-41805): la adjudicación es del 27 de octubre y firma el anuncio el presidente de Adif, Joaquim Hortalà i Vallvé.\n\n## Los hechos\n\nAl concurso se presentaron cuatro ofertas, ninguna de una pyme. Se adjudicó por procedimiento abierto, con un 51 % de la puntuación por fórmulas y un 49 % por juicio de valor, y el contrato podrá cofinanciarse con el Fondo Europeo de Desarrollo Regional 2021-2027. La [licitación](https://boe.es/boe/dias/2026/05/08/pdfs/BOE-B-2026-14533.pdf), publicada en el BOE el 8 de mayo (BOE-B-2026-14533), tenía un valor estimado de 32.063.842,87 euros y un plazo de ejecución de 16 meses.\n\nEs el segundo intento. Adif ya había sacado a concurso estas obras con otro expediente (3.23/06110.0277) y, en mayo de 2026, publicó en el Diario Oficial de la UE su [decisión de no adjudicarlo](https://ted.europa.eu/en/notice/317269-2026/pdf) «por las razones de interés público» recogidas en el informe propuesta, sin detallarlas.\n\n## El contexto\n\nLa señalización de la C-5 es una de las 28 actuaciones de Adif del plan de modernización de la línea que el Ministerio de Transportes presentó el 4 de marzo, con [1.350 millones de euros](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes-movilidad-sostenible/Paginas/2026/040326-puente-inversion-c5-cercanias-madrid.aspx): unos 650 de Adif y 700 de Renfe, de ellos unos 600 para 35 trenes Stadler de gran capacidad. El plan sustituye instalaciones al final de su vida útil y pasa la línea del sistema LZB al ERTMS de nivel 2, con circulación indistinta por cualquiera de las vías.\n\nLa C-5 tiene sus cabeceras en Móstoles-El Soto y Fuenlabrada/Humanes y mueve unos 72 millones de viajeros al año, el 29 % de los cerca de 250 millones de Cercanías Madrid, según el Ministerio.\n\n## El calendario\n\n- 4 de marzo de 2026: presentación del plan de la C-5.\n- 8 de mayo de 2026: licitación de la señalización Atocha–Móstoles El Soto.\n- 27 de octubre de 2026: adjudicación a la UTE Hitachi-Sistem.\n- Desde junio de 2027: primer corte de unos cuatro meses entre Atocha y Cuatro Vientos, según el calendario provisional del Ministerio.\n- Segundo semestre de 2028: segunda ventana de cuatro meses hacia Móstoles y Cuatro Vientos.\n- Abril de 2029: inicio de las pruebas del ERTMS.\n- Abril de 2030: entrada en servicio de los nuevos trenes.\n- Octubre de 2031: circulación indistinta hasta Humanes.\n\n## Lo que hay que vigilar\n\nQue los 16 meses de obra encajen en las ventanas de corte previstas para los veranos de 2027 y 2028, y cómo organiza Renfe el servicio alternativo por carretera, para el que el plan reserva 40 millones, en una línea por la que pasa casi un tercio de los viajeros de Cercanías.",
+ "campaign": null,
+ "date": "2026-12-21",
+ "deadline": null,
+ "doc_ref": "BOE-B-2026-41805",
+ "event_date": "2026-10-27",
+ "featured": 0,
+ "fiabilidad": "primaria",
+ "geo": {
+  "lat": 40.36,
+  "lon": -3.78,
+  "place": "Línea C-5 de Cercanías Madrid"
+ },
+ "id": "adif-adjudica-a-la-ute-hitachi-sistem-por-28-6-millones-la-n-8ikl",
+ "image": {
+  "alt": "Tren Civia de Cercanías Madrid en la estación de Majadahonda (imagen de archivo; no es la línea C-5)",
+  "credit": "Zarateman",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Majadahonda_-_Estaci%C3%B3n_de_Renfe_Cercan%C3%ADas_1.jpg",
+  "src": "img/cercanias-majadahonda-civia.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Importe de adjudicación",
+   "source": "BOE-B-2026-41805, 21-12-2026",
+   "value": "28.604.154,22 €"
+  },
+  {
+   "label": "Valor estimado de la licitación",
+   "source": "BOE-B-2026-14533, 8-5-2026",
+   "value": "32.063.842,87 €"
+  },
+  {
+   "label": "Plazo de ejecución",
+   "source": "BOE-B-2026-14533, 8-5-2026",
+   "value": "16 meses"
+  },
+  {
+   "label": "Ofertas recibidas",
+   "source": "BOE-B-2026-41805, 21-12-2026",
+   "value": "4 (ninguna de pymes)"
+  },
+  {
+   "label": "Plan de modernización de la C-5",
+   "source": "Ministerio de Transportes, 4-3-2026",
+   "value": "1.350 M€ (650 Adif; 700 Renfe)"
+  },
+  {
+   "label": "Viajeros de la C-5",
+   "source": "Ministerio de Transportes, 4-3-2026",
+   "value": "unos 72 millones al año (29 % de Cercanías Madrid)"
+  }
+ ],
+ "key_fact": "28.604.154,22 € frente a un valor estimado de 32.063.842,87 €",
+ "kicker": "Contratos · Cercanías",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
+ "motivo_importante": "",
+ "next": "El contrato tiene 16 meses de ejecución. El Ministerio prevé el primer corte entre Atocha y Cuatro Vientos desde junio de 2027 y las pruebas del ERTMS en abril de 2029.",
+ "published_at": "2026-12-21T07:34:21+01:00",
+ "published_time": "07:34",
+ "reg_kind": "formalización",
+ "relevance": "ALTA",
+ "relevance_for": "Fabricantes e instaladores de señalización ferroviaria, constructoras, Renfe y el Consorcio Regional de Transportes de Madrid, ayuntamientos del sur de Madrid y operadores de autobús que prestan servicios alternativos.",
+ "review_note": "Rutinaria: anuncio de formalización del BOE de 21-12, anuncio de licitación del BOE de 8-5, anuncio de no adjudicación del DOUE de 8-5 y nota del Ministerio de 4-3 en La Moncloa. El calendario de cortes es el provisional del Ministerio.",
+ "risk": "rutinaria",
+ "section": "licitaciones",
+ "seo_description": "Adif adjudica por 28,6 millones a la UTE Hitachi-Sistem la nueva señalización de la C-5 entre Atocha y Móstoles-El Soto, pieza del paso al ERTMS.",
+ "seo_title": "C-5 de Cercanías: Adif adjudica la nueva señalización",
+ "sources": [
+  {
+   "accessed": "2026-12-21",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-12-21",
+   "title": "Anuncio de formalización de contratos de ADIF: renovación de la señalización en la línea C-5 de Madrid Cercanías, tramo Atocha–Móstoles El Soto (BOE-B-2026-41805)",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41805"
+  },
+  {
+   "accessed": "2026-12-21",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-05-08",
+   "title": "Anuncio de licitación de ADIF: renovación de la señalización en la línea C-5 de Madrid Cercanías, tramo Atocha–Móstoles El Soto (BOE-B-2026-14533)",
+   "url": "https://boe.es/boe/dias/2026/05/08/pdfs/BOE-B-2026-14533.pdf"
+  },
+  {
+   "accessed": "2026-12-21",
+   "kind": "oficial",
+   "outlet": "TED (DOUE)",
+   "published": "2026-05-08",
+   "title": "Anuncio 317269-2026: decisión de no adjudicar el contrato del expediente 3.23/06110.0277 (en inglés)",
+   "url": "https://ted.europa.eu/en/notice/317269-2026/pdf"
+  },
+  {
+   "accessed": "2026-12-21",
+   "kind": "oficial",
+   "outlet": "La Moncloa (Ministerio de Transportes)",
+   "published": "2026-03-04",
+   "title": "Óscar Puente presenta una inversión de 1.350 millones de euros para modernizar la C-5 de Cercanías Madrid",
+   "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes-movilidad-sostenible/Paginas/2026/040326-puente-inversion-c5-cercanias-madrid.aspx"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
+ "subsector": "ferrocarril",
+ "subtitle": "Es el segundo intento, tras un primer concurso que no se adjudicó, y una pieza del paso del LZB al ERTMS en la línea que mueve el 29 % de los viajeros de Cercanías Madrid",
+ "summary": "Adif ha adjudicado por 28,6 millones de euros a la UTE Hitachi-Sistem la renovación de la señalización de la C-5 de Cercanías Madrid entre Atocha y Móstoles-El Soto, según el anuncio de formalización publicado en el BOE del 21 de diciembre. La licitación de mayo tenía un valor estimado de 32,1 millones y 16 meses de obra; un primer concurso no se adjudicó. La obra forma parte del plan de 1.350 millones que pasará la línea, con 72 millones de viajeros al año, del LZB al ERTMS.",
+ "tags": [
+  "Adif",
+  "Cercanías Madrid",
+  "línea C-5",
+  "Hitachi",
+  "ERTMS",
+  "señalización ferroviaria",
+  "Renfe"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones",
+  "infraestructuras"
+ ],
+ "territorios": [
+  "madrid"
+ ],
+ "timeline": [
+  {
+   "date": "2026-03-04",
+   "text": "El Ministerio presenta el plan de 1.350 M€ para la C-5"
+  },
+  {
+   "date": "2026-05-08",
+   "text": "El DOUE publica la decisión de no adjudicar el primer concurso; el BOE publica la nueva licitación"
+  },
+  {
+   "date": "2026-06-09",
+   "text": "Fin del plazo de ofertas"
+  },
+  {
+   "date": "2026-10-27",
+   "text": "Adjudicación a la UTE Hitachi-Sistem"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "El BOE publica la formalización"
+  },
+  {
+   "date": "2027-06",
+   "text": "Primer corte previsto entre Atocha y Cuatro Vientos (unos cuatro meses)"
+  },
+  {
+   "date": "2029-04",
+   "text": "Inicio previsto de las pruebas del ERTMS"
+  },
+  {
+   "date": "2031-10",
+   "text": "Circulación indistinta prevista hasta Humanes"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Adif adjudica a la UTE Hitachi-Sistem por 28,6 millones la nueva señalización de la C-5 hasta Móstoles",
+ "why": "La C-5 es la línea más cargada de Cercanías Madrid y su señalización está al final de su vida útil. Este contrato desbloquea, tras un primer concurso fallido, una de las obras que condicionan los cortes de 2027 y 2028 y el salto al ERTMS."
+}

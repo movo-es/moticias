@@ -1,0 +1,186 @@
+{
+ "actors": "La Dirección General de Carreteras del Ministerio de Transportes, que licita; las constructoras e ingenierías que pujarán; y los usuarios profesionales de la A-6, la A-66 y las autovías de Barcelona.",
+ "amount": "72.993.411,81 €",
+ "author": "G. Jordan",
+ "author_note": null,
+ "author_role": "Redactor responsable",
+ "authority": "Dirección General de Carreteras",
+ "body_md": "La Dirección General de Carreteras del Ministerio de Transportes publica hoy en el BOE once licitaciones con un valor estimado conjunto de 72,99 millones de euros, sin IVA. La mayor es la [rehabilitación estructural del firme de la A-6 en Lugo](https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41794), por 30,11 millones, y las ofertas se presentan entre el 3 de febrero y el 4 de marzo de 2027.\n\n## Los contratos\n\n- **A-6, Lugo.** Rehabilitación estructural del firme de la calzada derecha entre los puntos kilométricos 480 y 540,44: 30.107.765,97 euros y 33 meses. Ofertas hasta el 11 de febrero (BOE-B-2026-41794).\n- **A-66, Badajoz.** [Reconstrucción estructural del firme](https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41797) entre Torremejía y Villafranca de los Barros, del kilómetro 641,5 al 659: 16.860.950,08 euros y 28 meses. Ofertas hasta el 18 de febrero (BOE-B-2026-41797).\n- **Barcelona.** [Plan de acción contra el ruido, fase II](https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41802), en tramos de la A-2, la B-10 y la B-30: 12.508.539,50 euros y 33 meses. Ofertas hasta el 25 de febrero (BOE-B-2026-41802).\n- **Áreas de servicio.** [Asistencia técnica](https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41800) para redactar anteproyectos de construcción y explotación y estudios de viabilidad para implantar o remodelar áreas de servicio en la Red de Carreteras del Estado, en tres lotes: 7.000.000 euros y 36 meses. Ofertas hasta el 2 de marzo (BOE-B-2026-41800).\n- **Auscultación.** [Medición de la regularidad y la fisuración](https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41791) de los pavimentos en diversos tramos de la red: 3.503.360 euros y 36 meses. Ofertas hasta el 3 de febrero (BOE-B-2026-41791).\n\nCompletan la lista el repintado de marcas viales en carreteras nacionales de Burgos (1,1 millones), la [restauración de la N-4 histórica en Despeñaperros](https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41792) (861.242,29 euros) y cuatro obras menores de 0,18 a 0,33 millones: un talud en la A-8 en Querúas (Asturias), el puente de la N-II sobre el Llobregat en La Jonquera (Girona), una estructura sobre el río Sequillo en Medina de Rioseco (Valladolid) y una glorieta en la N-620 en Salamanca.\n\n## Para quién es relevante\n\nPara las constructoras y las ingenierías, que tienen entre seis y diez semanas para ofertar. Para los transportistas y las empresas de autobús que usan la A-6, la A-66 y las autovías de Barcelona, con contratos de 28 a 33 meses. Y para los operadores de áreas de servicio: el contrato de 7 millones prepara los anteproyectos y estudios de viabilidad sobre los que el Ministerio podrá implantar o remodelar áreas en la red estatal.\n\n## Lo que hay que vigilar\n\nLos plazos: el 11 de febrero cierra la A-6; el 18, la A-66; el 25, el plan contra el ruido de Barcelona, y el 2 de marzo, el contrato de áreas de servicio, cuyos anteproyectos dirán dónde quiere el Ministerio implantar o remodelar áreas en la red estatal.",
+ "campaign": null,
+ "date": "2026-12-21",
+ "deadline": "2027-03-04",
+ "doc_ref": "BOE-B-2026-41794",
+ "event_date": "2026-12-21",
+ "featured": 0,
+ "fiabilidad": "primaria",
+ "geo": {
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "place": "Red de Carreteras del Estado"
+ },
+ "id": "carreteras-licita-73-millones-en-once-contratos-30-1-para-el-407d",
+ "image": {
+  "alt": "Autovía de dos calzadas atravesando un paisaje de campo (imagen de archivo)",
+  "credit": "MAMM Miguel Angel",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/160707757@N08/48717955963",
+  "src": "img/peaje-autopista.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Valor estimado de las once licitaciones",
+   "source": "BOE de 21-12-2026; suma de la redacción",
+   "value": "72.993.411,81 € sin IVA"
+  },
+  {
+   "label": "Firme de la A-6 (Lugo)",
+   "source": "BOE-B-2026-41794",
+   "value": "30.107.765,97 €; 33 meses"
+  },
+  {
+   "label": "Firme de la A-66 (Badajoz)",
+   "source": "BOE-B-2026-41797",
+   "value": "16.860.950,08 €; 28 meses"
+  },
+  {
+   "label": "Ruido en la A-2, la B-10 y la B-30 (Barcelona)",
+   "source": "BOE-B-2026-41802",
+   "value": "12.508.539,50 €; 33 meses"
+  },
+  {
+   "label": "Anteproyectos de áreas de servicio",
+   "source": "BOE-B-2026-41800",
+   "value": "7.000.000 €; 36 meses; tres lotes"
+  }
+ ],
+ "key_fact": "72,99 M€ en once licitaciones de la Dirección General de Carreteras",
+ "kicker": "Licitaciones · Carreteras",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "carretera"
+ ],
+ "motivo_importante": "",
+ "next": "Los plazos de ofertas vencen entre el 3 de febrero y el 4 de marzo de 2027; las obras de firme durarán entre 28 y 33 meses.",
+ "published_at": "2026-12-21T07:35:08+01:00",
+ "published_time": "07:35",
+ "reg_kind": "anuncio de licitación",
+ "relevance": "MEDIA",
+ "relevance_for": "Constructoras, ingenierías, empresas de transporte de mercancías y de viajeros por carretera, y operadores y concesionarios de áreas de servicio.",
+ "review_note": "Rutinaria: once anuncios de licitación del BOE de 21-12 leídos en su texto por la API de datos abiertos. La suma de los valores estimados es cálculo de la redacción.",
+ "risk": "rutinaria",
+ "section": "licitaciones",
+ "seo_description": "Once licitaciones de Carreteras por 72,99 millones: firmes de la A-6 en Lugo y la A-66 en Badajoz, ruido en Barcelona y áreas de servicio.",
+ "seo_title": "Carreteras licita 73 millones: A-6, A-66 y áreas de servicio",
+ "sources": [
+  {
+   "accessed": "2026-12-21",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-12-21",
+   "title": "Anuncio de licitación: rehabilitación estructural del firme en la autovía A-6, provincia de Lugo (BOE-B-2026-41794)",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41794"
+  },
+  {
+   "accessed": "2026-12-21",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-12-21",
+   "title": "Anuncio de licitación: reconstrucción estructural del firme en la A-66, Torremejía–Villafranca de los Barros (BOE-B-2026-41797)",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41797"
+  },
+  {
+   "accessed": "2026-12-21",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-12-21",
+   "title": "Anuncio de licitación: plan de acción contra el ruido, fase II, en la A-2, la B-10 y la B-30 (BOE-B-2026-41802)",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41802"
+  },
+  {
+   "accessed": "2026-12-21",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-12-21",
+   "title": "Anuncio de licitación: asistencia técnica para anteproyectos y estudios de viabilidad de áreas de servicio en la Red de Carreteras del Estado (BOE-B-2026-41800)",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41800"
+  },
+  {
+   "accessed": "2026-12-21",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-12-21",
+   "title": "Anuncio de licitación: auscultación de las características superficiales de los pavimentos (BOE-B-2026-41791)",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41791"
+  },
+  {
+   "accessed": "2026-12-21",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-12-21",
+   "title": "Anuncio de licitación: restauración de la carretera histórica N-4 en Despeñaperros (BOE-B-2026-41792)",
+   "url": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-41792"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "carretera",
+ "subsector": "carretera",
+ "subtitle": "El BOE de hoy abre los plazos de ofertas entre el 3 de febrero y el 4 de marzo de 2027; también hay 16,9 millones para la A-66 en Badajoz y 12,5 para el ruido de las autovías de Barcelona",
+ "summary": "La Dirección General de Carreteras publica en el BOE del 21 de diciembre once licitaciones por 72,99 millones de euros sin IVA. La mayor, 30,11 millones, es la rehabilitación del firme de la A-6 en Lugo; le siguen la A-66 entre Torremejía y Villafranca de los Barros (16,86), el plan contra el ruido en la A-2, la B-10 y la B-30 en Barcelona (12,51) y una asistencia técnica de 7 millones para anteproyectos y estudios de viabilidad de áreas de servicio de la red estatal. Las ofertas se presentan hasta marzo.",
+ "tags": [
+  "Dirección General de Carreteras",
+  "Ministerio de Transportes",
+  "A-6",
+  "A-66",
+  "áreas de servicio",
+  "Red de Carreteras del Estado",
+  "licitaciones de obra"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones",
+  "infraestructuras"
+ ],
+ "territorios": [
+  "estado",
+  "galicia",
+  "extremadura",
+  "cataluna"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-21",
+   "text": "El BOE publica las once licitaciones"
+  },
+  {
+   "date": "2027-02-03",
+   "text": "Fin del plazo de ofertas de la auscultación de pavimentos"
+  },
+  {
+   "date": "2027-02-11",
+   "text": "Fin del plazo de ofertas de la A-6 en Lugo"
+  },
+  {
+   "date": "2027-02-18",
+   "text": "Fin del plazo de ofertas de la A-66 en Badajoz"
+  },
+  {
+   "date": "2027-02-25",
+   "text": "Fin del plazo de ofertas del plan contra el ruido en Barcelona"
+  },
+  {
+   "date": "2027-03-02",
+   "text": "Fin del plazo de ofertas de la asistencia para áreas de servicio"
+  },
+  {
+   "date": "2027-03-04",
+   "text": "Fin del plazo de ofertas del repintado de marcas viales en Burgos"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Carreteras licita 73 millones en once contratos, con 30,1 para la A-6 en Lugo y 7 para áreas de servicio",
+ "why": "Concentran dinero en los firmes de dos corredores de largo recorrido y en el ruido de las autovías de Barcelona. El contrato de áreas de servicio prepara los anteproyectos y estudios de viabilidad para implantar o remodelar áreas en la red estatal."
+}

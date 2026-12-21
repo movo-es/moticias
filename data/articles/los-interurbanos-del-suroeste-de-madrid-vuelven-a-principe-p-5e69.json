@@ -1,0 +1,119 @@
+{
+ "actors": "La Comunidad de Madrid y su consejero de Vivienda, Transportes e Infraestructuras, José María García; el Consorcio Regional de Transportes de Madrid, que coordinó los desvíos; las concesionarias de las líneas del corredor de la A-5; y los ayuntamientos del suroeste.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_note": null,
+ "author_role": "Redactor responsable",
+ "authority": "Comunidad de Madrid",
+ "body_md": "La Comunidad de Madrid devolverá el miércoles 23 de diciembre las líneas de autobús interurbano del suroeste de la región al intercambiador de Príncipe Pío, una vez terminada la fase de las obras de soterramiento de la A-5 que les impedía llegar. Lo anunció el 16 de diciembre en una [nota oficial](https://www.comunidad.madrid/node/123435): las obras afectaron a 28 líneas que llevan a diario a unas 116.000 personas, que durante varios meses han circulado por desvíos provisionales con cabecera en Cuatro Vientos.\n\n## Los hechos\n\nEl consejero de Vivienda, Transportes e Infraestructuras, José María García, visitó las instalaciones y confirmó que los accesos ya permiten reanudar el servicio. Las líneas recuperan sus itinerarios habituales. Los autobuses diurnos harán su última parada antes del túnel en Cuatro Vientos, donde hoy tienen la cabecera, y desde allí seguirán por la A-5 hasta Príncipe Pío por un recorrido más directo, con carril bus, según la Comunidad. Las obras de urbanización del entorno continuarán sin afectar al transporte público. El Consorcio Regional de Transportes de Madrid coordinó los cambios durante los trabajos.\n\n## Para quién cambia\n\nLos viajeros de Móstoles, Alcorcón, Arroyomolinos, Navalcarnero, Villaviciosa de Odón, Brunete y San Martín de Valdeiglesias recuperan el transbordo directo en Príncipe Pío con Metro, Cercanías y los autobuses urbanos de la EMT. Para las concesionarias de esas líneas, el regreso pone fin a varios meses de recorridos y cabeceras provisionales.\n\n## Las cifras\n\n- 28 líneas interurbanas afectadas por las obras.\n- Unas 116.000 personas al día en esas líneas.\n- 9,7 millones de viajeros en el intercambiador de Príncipe Pío entre enero y junio de 2024, el segundo de Madrid tras Moncloa, según los [últimos datos semestrales publicados por la Comunidad](https://www.comunidad.madrid/press-releases/download/80852).\n\n## Lo que hay que vigilar\n\nQue el regreso se cumpla el miércoles 23, en plena semana de Navidad, y que las obras de urbanización que siguen en el entorno no vuelvan a tocar los recorridos, como asegura la Comunidad.",
+ "campaign": null,
+ "date": "2026-12-21",
+ "deadline": "2026-12-23",
+ "doc_ref": null,
+ "event_date": "2026-12-16",
+ "featured": 0,
+ "fiabilidad": "primaria",
+ "geo": {
+  "lat": 40.4209,
+  "lon": -3.7203,
+  "place": "Intercambiador de Príncipe Pío, Madrid"
+ },
+ "id": "los-interurbanos-del-suroeste-de-madrid-vuelven-a-principe-p-5e69",
+ "image": {
+  "alt": "Autocares aparcados en las dársenas de la Estación Sur de Madrid (imagen de archivo; no es el intercambiador de Príncipe Pío)",
+  "credit": "Asqueladd",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/w/index.php?curid=37644949",
+  "src": "img/estacion-sur-autobuses-madrid.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Líneas afectadas por las obras",
+   "source": "Comunidad de Madrid, 16-12-2026",
+   "value": "28"
+  },
+  {
+   "label": "Viajeros diarios de esas líneas",
+   "source": "Comunidad de Madrid, 16-12-2026",
+   "value": "unos 116.000"
+  },
+  {
+   "label": "Viajeros del intercambiador, enero-junio de 2024",
+   "source": "Comunidad de Madrid, 24-8-2024",
+   "value": "9,7 millones"
+  }
+ ],
+ "key_fact": "28 líneas y unos 116.000 viajeros diarios vuelven a Príncipe Pío el 23-12",
+ "kicker": "Intercambiadores · Autobús interurbano",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "motivo_importante": "",
+ "next": "El servicio se restablece el miércoles 23 de diciembre. Las obras de urbanización del entorno seguirán, según la Comunidad, sin afectar al transporte público.",
+ "published_at": "2026-12-21T07:18:47+01:00",
+ "published_time": "07:18",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Operadores de autobús interurbano de Madrid, el Consorcio de Transportes, gestores de intercambiadores y ayuntamientos del corredor de la A-5.",
+ "review_note": "Rutinaria: nota oficial de la Comunidad de Madrid de 16-12 y nota de 24-8-2024 para el dato de viajeros del intercambiador. Hecho de hace cinco días que MOTICIAS no había dado y que sigue vigente (el servicio se restablece el 23-12).",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "La Comunidad de Madrid devuelve a Príncipe Pío 28 líneas interurbanas con unos 116.000 viajeros diarios tras la fase de obras del soterramiento de la A-5.",
+ "seo_title": "Príncipe Pío recupera los interurbanos del suroeste el 23-12",
+ "sources": [
+  {
+   "accessed": "2026-12-21",
+   "kind": "oficial",
+   "outlet": "Comunidad de Madrid",
+   "published": "2026-12-16",
+   "title": "La Comunidad de Madrid recupera las conexiones de los autobuses interurbanos con Príncipe Pío tras las obras de la A-5",
+   "url": "https://www.comunidad.madrid/node/123435"
+  },
+  {
+   "accessed": "2026-12-21",
+   "kind": "oficial",
+   "outlet": "Comunidad de Madrid",
+   "published": "2024-08-24",
+   "title": "Nota de prensa sobre los viajeros de los intercambiadores de transporte (enero-junio de 2024)",
+   "url": "https://www.comunidad.madrid/press-releases/download/80852"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "autobus",
+ "subsector": "autobús",
+ "subtitle": "Son 28 líneas con unos 116.000 viajeros diarios que llevaban meses con cabecera provisional en Cuatro Vientos",
+ "summary": "La Comunidad de Madrid anunció el 16 de diciembre que el miércoles 23 devolverá al intercambiador de Príncipe Pío las líneas de autobús interurbano del suroeste, desviadas durante meses por la fase de soterramiento de la A-5 que les impedía llegar. Son 28 líneas con unas 116.000 personas al día, de Móstoles, Alcorcón, Arroyomolinos, Navalcarnero, Villaviciosa de Odón, Brunete y San Martín de Valdeiglesias. Recuperan el transbordo con Metro, Cercanías y la EMT; los autobuses diurnos pararán antes del túnel en Cuatro Vientos.",
+ "tags": [
+  "Comunidad de Madrid",
+  "Consorcio Regional de Transportes de Madrid",
+  "autobús interurbano",
+  "intercambiador de Príncipe Pío",
+  "A-5",
+  "intercambiadores"
+ ],
+ "temas": [
+  "infraestructuras"
+ ],
+ "territorios": [
+  "madrid"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-16",
+   "text": "La Comunidad anuncia el regreso de las líneas a Príncipe Pío"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Las líneas interurbanas del suroeste vuelven al intercambiador"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Los interurbanos del suroeste de Madrid vuelven a Príncipe Pío el 23 de diciembre tras las obras de la A-5",
+ "why": "Príncipe Pío es el segundo intercambiador de Madrid por viajeros. Devolverle las líneas del suroeste restablece el transbordo directo con Metro, Cercanías y la EMT para unas 116.000 personas al día, en vísperas de Navidad.",
+ "fecha_limite": "2026-12-23"
+}

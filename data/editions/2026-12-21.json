@@ -1,0 +1,146 @@
+{
+ "analysis_id": "el-clima-futuro-llega-antes-que-los-planes-3r3u",
+ "boe_range": [
+  "2026-12-21",
+  "2026-12-21"
+ ],
+ "boe_series": {
+  "2026-12-05": {
+   "disp": 0,
+   "lic": 0,
+   "total": 1
+  },
+  "2026-12-07": {
+   "disp": 2,
+   "lic": 0,
+   "total": 2
+  },
+  "2026-12-08": {
+   "disp": 2,
+   "lic": 0,
+   "total": 2
+  },
+  "2026-12-09": {
+   "disp": 7,
+   "lic": 7,
+   "total": 23
+  },
+  "2026-12-10": {
+   "disp": 3,
+   "lic": 4,
+   "total": 13
+  },
+  "2026-12-11": {
+   "disp": 2,
+   "lic": 5,
+   "total": 10
+  },
+  "2026-12-12": {
+   "disp": 3,
+   "lic": 0,
+   "total": 4
+  },
+  "2026-12-14": {
+   "disp": 1,
+   "lic": 18,
+   "total": 27
+  },
+  "2026-12-15": {
+   "disp": 4,
+   "lic": 11,
+   "total": 29
+  },
+  "2026-12-16": {
+   "disp": 0,
+   "lic": 5,
+   "total": 12
+  },
+  "2026-12-17": {
+   "disp": 2,
+   "lic": 21,
+   "total": 25
+  },
+  "2026-12-18": {
+   "disp": 2,
+   "lic": 7,
+   "total": 15
+  },
+  "2026-12-19": {
+   "disp": 4,
+   "lic": 0,
+   "total": 4
+  },
+  "2026-12-21": {
+   "disp": 8,
+   "lic": 21,
+   "total": 32
+  }
+ },
+ "closed_at": "07:36",
+ "date": "2026-12-21",
+ "document": {
+  "date": "2026-12-18",
+  "kicker": "Documento del día · Tribunal Supremo",
+  "ref": "Nota del CGPJ, 18-12-2026",
+  "source": "Consejo General del Poder Judicial",
+  "summary": "Da criterios comunes para las más de 5.000 reclamaciones pendientes por el tramo autonómico del Impuesto sobre Hidrocarburos de 2013 a 2018.\nAdmite que reclame quien soportó el recargo en el precio, pero tiene que probar que se le trasladó: no se presume.\nLa reclamación va primero contra el vendedor del combustible; al Estado, solo si esa vía es imposible o muy difícil.\nLa empresa que usó el gasóleo en su actividad debe demostrar con contratos y márgenes que no recuperó el coste en sus precios.\nEl caso juzgado, de unos 248.000 euros, se desestimó: el estudio aportado analizaba el transporte de viajeros, no la actividad de la empresa.",
+  "title": "El Tribunal Supremo fija cuándo puede reclamarse al Estado el 'tramo autonómico' del impuesto sobre el combustible",
+  "url": "https://www.poderjudicial.es/cgpj/es/Poder-Judicial/Noticias-Judiciales/El-Tribunal-Supremo-fija-cuando-puede-reclamarse-al-Estado-el--tramo-autonomico--del-impuesto-sobre-el-combustible"
+ },
+ "lead_id": "el-mar-arranca-60-metros-del-espaldon-de-el-musel-y-un-incen-8e99",
+ "note_metodologica": "Edición nº 45 de MOTICIAS, cerrada a las 07:36 (CET) del lunes 21 de diciembre de 2026. Seis piezas: cinco noticias y un análisis. Se ha barrido el BOE del 21 de diciembre (núm. 315): 32 referencias del sector, 12 de ellas en los boletines. Fuentes primarias abiertas en esta sesión: la nota del Consejo General del Poder Judicial sobre la sentencia del Supremo y el acuerdo de reparto de esas reclamaciones publicado en el BOE; la nota de la Comunidad de Madrid sobre Príncipe Pío; los anuncios de licitación y de formalización de la señalización de la C-5, el anuncio europeo de no adjudicación del primer concurso y la nota del Ministerio sobre el plan de la línea; once anuncios de licitación de la Dirección General de Carreteras; las páginas de la Autoridad Portuaria de Gijón sobre la ampliación de El Musel y el convenio de bomberos publicado en el BOE; y, para el análisis, documentos de Puertos del Estado y de las autoridades portuarias de Santander y Valencia, el Reglamento (UE) 2024/1679 y la propuesta de Ley europea de resiliencia climática. Se apoyan en medios citados en el texto, a falta de la nota original de la Autoridad Portuaria, el balance de daños del temporal en El Musel, y, en la pieza del Supremo, la reacción de los transportistas y el dato de una devolución anterior a un operador petrolífero. La sentencia se difundió el 18 de diciembre y la nota sobre Príncipe Pío es del 16: se recogen hoy porque siguen vigentes. La suma de los importes de Carreteras es cálculo de la redacción. El análisis corresponde al ámbito Infraestructuras, financiación y Europa, según la rotación. La búsqueda de noticias y los borradores se apoyan en inteligencia artificial bajo supervisión editorial.",
+ "number": 45,
+ "ticker": [
+  {
+   "ref": "BOE-B-2026-41805",
+   "text": "Adif adjudica por 28,6 millones la nueva señalización de la C-5 de Cercanías Madrid",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41805"
+  },
+  {
+   "ref": "BOE-B-2026-41794",
+   "text": "Carreteras licita por 30,1 millones el firme de la A-6 en Lugo",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41794"
+  },
+  {
+   "ref": "BOE-B-2026-41797",
+   "text": "16,9 millones para reconstruir el firme de la A-66 en Badajoz",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41797"
+  },
+  {
+   "ref": "BOE-B-2026-41802",
+   "text": "12,5 millones contra el ruido en la A-2, la B-10 y la B-30",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41802"
+  },
+  {
+   "ref": "BOE-B-2026-41800",
+   "text": "7 millones para proyectar áreas de servicio en la red estatal",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41800"
+  },
+  {
+   "ref": "BOE-A-2026-26754",
+   "text": "Tráfico anula por prescripción las multas firmes antes de 2022 que no cobró",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26754"
+  },
+  {
+   "ref": "BOE-B-2026-41791",
+   "text": "3,5 millones para medir la regularidad y la fisuración de los pavimentos",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41791"
+  },
+  {
+   "ref": "BOE-B-2026-41804",
+   "text": "Adif licita cerramientos en la línea Castejón–Bilbao en La Rioja",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41804"
+  },
+  {
+   "ref": "BOE-B-2026-41792",
+   "text": "Restauración del trazado histórico de la N-4 en Despeñaperros",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41792"
+  },
+  {
+   "ref": "BOE-B-2026-41829",
+   "text": "Pasaia convoca una licencia de visitas guiadas en barco por la bahía",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41829"
+  }
+ ],
+ "ticker_label": "Boletines"
+}
