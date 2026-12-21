@@ -6,7 +6,7 @@ HTML = (RAIZ / "app/public/gestor/index.html").read_text(encoding="utf-8")
 GUION = json.loads((RAIZ / "app/public/gestor/guia/moticias.json").read_text(encoding="utf-8"))
 
 # Solo tras entrar: la llamada va justo después de pintar la cuenta, dentro de arrancar().
-assert "pintarCuenta(est);\n  cargarGuia(est.rol);" in HTML
+assert re.search(r"pintarCuenta\(est\);[^\n]*\n\s*cargarGuia\(est\.rol\);", HTML)
 assert "<script src=\"/gestor/guia/guia.js\"" not in HTML, "la guía no se carga sin sesión"
 assert (RAIZ / "app/public/gestor/guia/guia.js").read_text(encoding="utf-8").startswith("/*! Guía interactiva")
 
@@ -18,6 +18,9 @@ for rol in re.findall(r"(\w+):", roles):
 # Cada enlace del guion abre una vista que existe en el menú del gestor.
 vistas = set(re.findall(r'data-v="(\w+)"', HTML))
 for ir in re.findall(r'"ir":\s*"([^"]+)"', json.dumps(GUION)):
+    if ir == "/prensa/":  # la sala de prensa de los clientes: página propia, sin cuenta del gestor
+        assert (RAIZ / "app/public/prensa/index.html").exists()
+        continue
     m = re.search(r"vista=(\w+)", ir)
     assert m and m.group(1) in vistas, f"{ir} no abre ninguna vista del gestor"
 print("guía del gestor: bien")

@@ -1,0 +1,9 @@
+- [x] 1.1 Seguir los encargos abiertos hasta su pieza y ver dónde se paró cada uno
+- [x] 1.2 `src/fotos.py` y paso de fotos en `/noticias-gestor`; prueba `tests/test_cadena_noticias.py`
+- [x] 1.3 Foto libre, con crédito y texto alternativo, para 33 noticias y para las piezas publicadas que admitían una buena
+- [x] 1.4 `web_reintentos`: piezas y cajas que constan y no están en la web
+- [x] 1.5 Sensores agrupados por hecho y horas de Madrid
+- [x] 1.6 Eventos propuestos con fecha pasada (`tests/test_agenda.py`)
+- [x] 1.7 Gestor recorrido a 390 px con los cuatro roles sobre una base inventada
+- [x] 1.8 Documentos, guía del gestor y specs al día
+- [x] 1.9 `/conocimiento-ingesta` marcada como sustituida: la ingesta vive en Conocimiento desde el 05-12-2026

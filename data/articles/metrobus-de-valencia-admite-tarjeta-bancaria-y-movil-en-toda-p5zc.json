@@ -17,7 +17,13 @@
   "place": "València"
  },
  "id": "metrobus-de-valencia-admite-tarjeta-bancaria-y-movil-en-toda-p5zc",
- "image": null,
+ "image": {
+  "src": "img/metrobus-valencia-alfabus.jpg",
+  "alt": "Autobús de la red MetroBus en València",
+  "credit": "HexAvo",
+  "license": "CC0 1.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Alfabus_de_Metrobus_en_L.182.jpg"
+ },
  "importancia": 2,
  "importancia_agente": 2,
  "key_data": [
@@ -68,7 +74,7 @@
  ],
  "next": "El pago se activa el 1 de enero de 2027. Queda por conocer qué precio se cobra con la tarjeta bancaria y si da derecho a transbordo.",
  "origen": "gestor",
- "published_at": "2026-12-19T15:07:00+01:00",
+ "published_at": "2026-12-22T13:12:00+01:00",
  "published_time": "15:07",
  "relevance": "MEDIA",
  "relevance_for": "Autoridades de transporte metropolitano, operadores de autobús, proveedores de sistemas de pago y viajeros ocasionales del área de València.",
@@ -111,7 +117,7 @@
    "url": "https://valenciaplaza.com/valenciaplaza/adjudicado-el-contrato-para-pagar-en-metrobus-con-tarjetas-telefonos-y-relojes-inteligentes"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "autobus",
  "subsector": "autobus",
  "subtitle": "Hay más de 500 validadoras instaladas. La Generalitat no ha detallado qué tarifa se aplica a ese pago",

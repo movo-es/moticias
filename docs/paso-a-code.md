@@ -117,7 +117,7 @@ Entregable: sección en moticias.com, formulario, buzón `prensa@moticias.com`, 
 ### Entrevista 11 · `conocimiento-v1` (semanas 5–7 de 2027)
 Spec base: `openspec/changes/plataforma-2027/specs/conocimiento/spec.md` y `docs/estrategia-2027.md § 4.5`. Antes de la entrevista, Code lee en `movo-es/movo`: `supabase/migrations/097_el_fondo_documental.sql`, `109_el_motor_de_conocimiento.sql`, `lib/conocimiento/`, `lib/consulta/buscar.js` y `docs/CONOCIMIENTO-MOVILIDAD.md`.
 Decidido el 8-11: se extiende el motor de MOVO (proceso `moticias`), no se construye otro. Decidir: dónde corre la búsqueda semántica (recomendado: `pgvector` en el Supabase de MOVO, función `security definer` cerrada); si el proceso `moticias` comparte canales con `pmst` (recomendado: canales propios en la misma tabla); corpus inicial (recomendado: Ley 9/2025 y desarrollo, piezas de MOTICIAS, BOE consolidado de transporte); quién aprueba la incorporación de fuentes propuestas; proveedor de embeddings (recomendado: Voyage); límites de consulta por nivel (recomendado: 50 al mes en corporativa, ampliable); formato de cita (recomendado: fuente, artículo o página, fecha de validez); si la consulta se expone por API a MOVO desde el primer día.
-Entregable: esquema `conocimiento`, `/conocimiento-ingesta`, consulta IA con citas en `app.moticias.com/conocimiento`.
+(Sustituido el 05-12-2026: la ingesta vive en `movo-es/conocimiento`.) Entregable: esquema `conocimiento`, `/conocimiento-ingesta`, consulta IA con citas en `app.moticias.com/conocimiento`.
 
 ### Entrevista 12 · `ediciones-a-medida-v2` (semanas 8–10)
 Spec base: `openspec/changes/plataforma-2027/specs/ediciones-a-medida/spec.md`, `docs/estrategia-2027.md § 4.6`, `src/selector.py`, `src/empaquetador.py`, `app/public/widget.js`.

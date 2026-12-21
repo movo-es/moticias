@@ -17,7 +17,13 @@
   "place": "Burdeos (Francia)"
  },
  "id": "easyjet-amplia-su-base-de-burdeos-y-mantiene-todo-el-ano-malaga-y-gran-canaria-k4tw",
- "image": null,
+ "image": {
+  "src": "img/easyjet-a321neo-gatwick.jpg",
+  "alt": "Airbus A321neo de easyJet en el aeropuerto de Londres-Gatwick",
+  "credit": "BOSSHEP",
+  "license": "CC0 1.0",
+  "source": "https://commons.wikimedia.org/wiki/File:EasyJet_A321-200neo_at_LGW.jpg"
+ },
  "importancia": 2,
  "importancia_agente": 2,
  "key_data": [
@@ -43,7 +49,7 @@
  ],
  "next": "La ruta a Venecia empezará el 30 de junio de 2027 con dos vuelos semanales. El aeropuerto no ha dado frecuencias para Málaga y Gran Canaria.",
  "origen": "gestor",
- "published_at": "2026-12-21T08:20:00+01:00",
+ "published_at": "2026-12-22T11:20:00+01:00",
  "published_time": "08:20",
  "relevance": "MEDIA",
  "relevance_for": "Aeropuertos de Málaga y Gran Canaria, destinos turísticos andaluces y canarios, y competidores en el mercado entre el suroeste de Francia y España.",
@@ -70,7 +76,7 @@
    "url": "https://www.air-journal.fr/en/2026-12-17-easyjet-is-expanding-its-operations-at-its-bordeaux-hub-a-fifth-aircraft-venice-and-four-routes-operating-all-year-round-from-2027-5282271.html"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "aeropuertos",
  "subsector": "aéreo",
  "subtitle": "El avión llegará en la primavera de 2027 con una ruta nueva a Venecia; Málaga, Gran Canaria, Agadir y Nápoles quedan como líneas anuales",

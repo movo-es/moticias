@@ -17,7 +17,13 @@
   "place": "Benidorm"
  },
  "id": "el-tram-d-alacant-completa-su-integracion-en-benidorm-as0q",
- "image": null,
+ "image": {
+  "src": "img/tram-alacant-costa-blanca.jpg",
+  "alt": "Tranvía del TRAM d'Alacant en la Costa Blanca",
+  "credit": "Falk2",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:J29_394_Costa_Blanca%E2%80%93Campo_de_Golf,_ET_4230.jpg"
+ },
  "importancia": 2,
  "importancia_agente": 2,
  "key_data": [
@@ -52,7 +58,7 @@
  ],
  "next": "Quedan remates de jardinería. No consta si cambian las frecuencias o los tiempos de viaje de la línea 9.",
  "origen": "gestor",
- "published_at": "2026-12-19T15:07:00+01:00",
+ "published_at": "2026-12-22T11:52:00+01:00",
  "published_time": "15:07",
  "relevance": "MEDIA",
  "relevance_for": "Operadores de tranvía, responsables de movilidad urbana, servicios de emergencia y empresas de señalización viaria.",
@@ -95,7 +101,7 @@
    "url": "https://www.vialibre-ffe.com/noticias.asp?not=50873&cs=oper"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "urbano",
  "subsector": "urbano",
  "subtitle": "FGV ha adaptado a tranvía el kilómetro entre la estación de Benidorm y la Intermodal, con 5,6 millones de la Generalitat",

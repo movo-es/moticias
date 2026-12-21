@@ -17,7 +17,13 @@
   "place": "San Javier"
  },
  "id": "san-javier-estrenara-su-primer-autobus-urbano-el-1-de-marzo-h6ty",
- "image": null,
+ "image": {
+  "src": "img/san-javier-santiago-ribera.jpg",
+  "alt": "Paseo de Santiago de la Ribera, en San Javier (Murcia)",
+  "credit": "Luis Rogelio HM",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Santiago_de_la_Ribera_(San_Javier)_-_001_(30621349972).jpg"
+ },
  "importancia": 2,
  "importancia_agente": 2,
  "key_data": [
@@ -52,7 +58,7 @@
  ],
  "next": "El servicio debe empezar el 1 de marzo de 2027. La adjudicataria tiene que aportar los autobuses y construir una nave para guardarlos y mantenerlos.",
  "origen": "gestor",
- "published_at": "2026-12-19T15:07:00+01:00",
+ "published_at": "2026-12-22T14:00:00+01:00",
  "published_time": "15:07",
  "relevance": "MEDIA",
  "relevance_for": "Ayuntamientos medianos que estudian un servicio urbano propio, operadores de autobús y responsables de contratación pública.",
@@ -95,7 +101,7 @@
    "url": "https://murciaplaza.com/murciaplaza/mar-menor3/la-batalla-por-gestionar-el-nuevo-servicio-de-autobus-urbano-de-san-javier-entra-en-su-fase-decisiva"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "autobus",
  "subsector": "autobus",
  "subtitle": "El Ayuntamiento compensará a la concesionaria con 5,9 millones hasta 2034. La Oficina Nacional de Evaluación cuestionó el reparto del riesgo",

@@ -17,7 +17,13 @@
   "place": "Santa Cruz de Tenerife"
  },
  "id": "titsa-acabara-2026-con-casi-92-millones-de-viajeros-91-mas-g3tw",
- "image": null,
+ "image": {
+  "src": "img/titsa-costa-adeje.jpg",
+  "alt": "Guagua de TITSA en Costa Adeje, Tenerife",
+  "credit": "Cs-wolves",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:TITSA_bus_-_Costa_Adeje,_November_2018.jpg"
+ },
  "importancia": 2,
  "importancia_agente": 2,
  "key_data": [
@@ -57,7 +63,7 @@
  ],
  "next": "La gratuidad sigue en 2027. Falta el dato definitivo de viajeros de 2026, porque el presentado en diciembre es todavía una previsión.",
  "origen": "gestor",
- "published_at": "2026-12-20T08:25:55+01:00",
+ "published_at": "2026-12-22T14:32:00+01:00",
  "published_time": "08:25",
  "relevance": "MEDIA",
  "relevance_for": "Consorcios, cabildos y ayuntamientos que deciden sobre tarifas gratuitas o bonificadas, operadores de autobús y fabricantes de vehículos.",
@@ -92,7 +98,7 @@
    "url": "https://www.eldiario.es/canariasahora/tenerifeahora/politica/tenerife-mantendra-2027-gratuidad-transporte-publico-financiada-60-cabildo_1_13690087.html"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "urbano",
  "subsector": "urbano",
  "subtitle": "El 97 % de los usuarios son residentes; el viaje gratis sigue en 2027 y el Cabildo dice pagar casi el 60 %",

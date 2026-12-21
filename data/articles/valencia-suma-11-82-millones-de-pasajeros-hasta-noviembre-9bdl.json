@@ -17,7 +17,13 @@
   "place": "Aeropuerto de Valencia (Manises)"
  },
  "id": "valencia-suma-11-82-millones-de-pasajeros-hasta-noviembre-9bdl",
- "image": null,
+ "image": {
+  "src": "img/aeropuerto-valencia-2026.jpg",
+  "alt": "Terminal y plataforma del aeropuerto de Valencia",
+  "credit": "Juan Emilio Prades Bel",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Aeropuerto_Internacional_de_Valencia,_(Espa%C3%B1a),_2026.jpg"
+ },
  "importancia": 2,
  "importancia_agente": 2,
  "key_data": [
@@ -52,7 +58,7 @@
  ],
  "next": "Aena tiene que publicar el dato de diciembre, que dirá en cuánto queda el año completo. El de 2025 salió el 13 de enero.",
  "origen": "gestor",
- "published_at": "2026-12-19T15:07:00+01:00",
+ "published_at": "2026-12-22T15:36:00+01:00",
  "published_time": "15:07",
  "relevance": "MEDIA",
  "relevance_for": "Aerolíneas, responsables de turismo de la Comunitat Valenciana, proveedores aeroportuarios y planificadores de infraestructuras.",
@@ -103,7 +109,7 @@
    "url": "https://www.hosteltur.com/180605_el-aeropuerto-de-valencia-suma-22-nuevas-rutas-de-aerolineas-y-alcanza-los-1182-millones-de-pasajeros.html"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "aeropuertos",
  "subsector": "aéreo",
  "subtitle": "A falta de diciembre, está a unos 28.000 viajeros del total de 2025. La red española de Aena crece la mitad",

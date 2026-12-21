@@ -7,7 +7,7 @@ Respuesta corta: cada lunes, la agenda se pone al día sola. Lo nuevo queda en l
 ## Pasos
 
 1. **Arranque.** `git pull` si se puede; `python3 -I src/eventos.py validar` (debe dar 0 errores) y `python3 -I src/eventos.py listar`. En la base: `select count(*) from agenda_envios where estado = 'recibido'` (si la tabla no existe, avisa: «falta aplicar la migración 015»).
-2. **Lo que ya pasó.** `python3 -I src/eventos.py pasar-a-pasado`: lo terminado pasa a `pasado` y queda en el archivo (no se borra).
+2. **Lo que ya pasó.** `python3 -I src/eventos.py pasar-a-pasado`: lo terminado pasa a `pasado` y queda en el archivo (no se borra); lo propuesto que nadie publicó antes de su fecha pasa a `retirado`, con su motivo, y se puede recuperar.
 3. **Volver a comprobar lo publicado** (`estado` publicado, aplazado o cancelado, y los `fecha_por_confirmar`). Para cada uno abre su `url_oficial` o `url_inscripcion` (WebFetch) y compara fecha, sede, ciudad, precio y estado:
    - si todo coincide, pon `comprobado_at` = hoy y añade la fuente con la fecha de hoy (sin duplicar la URL: actualiza su `fecha`);
    - si algo cambió, **no publiques el cambio tú**: corrige el fichero solo si el organizador lo dice claramente (fecha nueva, «aplazado», «cancelado»), añade `revisiones` y `revised_at`, y deja además un aviso en la base: `insert into agenda_avisos (evento_id, tipo, detalle, fuente_url, origen) values (…, 'cambio_fecha' | 'cambio_sede' | 'cambio_enlace' | 'cancelado' | 'aplazado', '<qué cambió, de qué a qué>', '<url>', 'barrido');`

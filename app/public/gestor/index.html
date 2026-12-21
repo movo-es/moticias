@@ -9,7 +9,7 @@
 <style>
 :root{--bg:#f6f6f4;--card:#fff;--ink:#141414;--mute:#6b6f6c;--line:#e3e4e1;--acc:#1c6b4a;--warn:#a15c00;--bad:#a12b2b;--soft:#f4f6f5}
 *{box-sizing:border-box}html,body{margin:0}
-body{font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:env(safe-area-inset-bottom)}
+body{overflow-wrap:break-word;font:16px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:env(safe-area-inset-bottom)}
 header{position:sticky;top:0;z-index:5;background:#111;color:#fff;padding:12px 16px calc(10px);display:flex;align-items:center;gap:10px}
 header b{font-size:17px;letter-spacing:.02em;white-space:nowrap}header small{opacity:.65;margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 /* La cuenta, siempre a mano (cambio cuenta-siempre-visible, 6-12-2026; norma común del centro, docs/normas/cuenta.md) */
@@ -148,7 +148,7 @@ details summary{cursor:pointer;color:var(--mute);font-size:14px;padding:6px 0}
 .q-pronto{color:var(--bad);font-weight:600}
 .q-grupo{font-size:13px;color:var(--acc);background:none;border:0;padding:6px 0 0;text-align:left}
 .q-av{margin:6px 0 0;padding:8px 10px;background:var(--soft);border-radius:8px;font-size:13px;display:grid;gap:4px}.q-av a{color:var(--acc);word-break:break-all}
-.q-acc{display:flex;gap:6px;overflow-x:auto;padding:0 14px 12px}.q-acc button{flex:none;white-space:nowrap;min-height:40px;padding:8px 12px;font-size:14px}
+.q-acc{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 12px}.q-acc button{flex:none;white-space:nowrap;min-height:40px;padding:8px 12px;font-size:14px}
 .q-motivo{font-size:12px;color:var(--bad);padding:0 14px 10px;margin-top:-4px}
 .q-bloque{position:fixed;left:0;right:0;bottom:0;z-index:8;background:#fff;border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom));display:flex;gap:6px;align-items:center;overflow-x:auto}
 .q-bloque b{white-space:nowrap;font-size:14px}.q-bloque button{flex:none;white-space:nowrap;min-height:40px;padding:8px 12px;font-size:14px}
@@ -168,7 +168,7 @@ body.q-con-bloque{padding-bottom:80px}
     <button data-v="inicio">Inicio</button>
     <details class="grupo" data-grupo="redaccion"><summary>Redacción</summary><div class="hoja">
       <button data-v="cola" hidden><b>Cola</b><small>Temas por decidir y avisos; lo que se confirma va a la redacción</small></button>
-      <button class="on" data-v="piezas"><b>Piezas</b><small>Lo publicado y lo que espera aprobación</small></button>
+      <button class="on" data-v="piezas"><b>Piezas</b><small>Lo publicado y lo que falta por salir</small></button>
       <button data-v="noticia" hidden><b>Nueva noticia</b><small>Pega un texto o un enlace y la redacción escribe la pieza</small></button>
       <button data-v="agenda" hidden><b>Agenda</b><small>Ferias, congresos y jornadas de la agenda de eventos</small></button>
       <button data-v="seo" hidden><b>SEO</b><small>Buscadores y asistentes de IA: qué mejorar</small></button>
@@ -380,7 +380,7 @@ function verComo() {
   const est = window._est || {};
   document.querySelectorAll("#nav button").forEach(b => b.classList.remove("on"));
   const lista = Object.entries(est.perfiles_como || {}).map(([k, n]) => `<li><button type="button" class="b" data-como="${E(k)}">Ver como ${E(n)}</button><p class="mute">${E(COMO_PARA[k] || "")}</p></li>`).join("");
-  app.innerHTML = `<div class="card"><h1>Ver como…</h1><p>Usa el gestor como lo usaría cada perfil, para entenderlo, dar soporte, formar o supervisar. Verás y podrás exactamente lo mismo que ese perfil. Lo que hagas queda a tu nombre, con la marca «viendo como». Se acaba sola a las dos horas.</p>
+  app.innerHTML = `<div class="card"><h1>Ver como…</h1><p>Usa el gestor como lo usaría cada rol, para entenderlo, dar soporte, formar o supervisar. Verás y podrás exactamente lo mismo que ese rol. Lo que hagas queda a tu nombre, con la marca «viendo como». Se acaba sola a las dos horas.</p>
   ${est.como ? `<p>Ahora estás viendo como <b>${E(est.como.nombre)}</b>. <button type="button" class="b" data-como="">Salir de «Ver como»</button></p>` : ""}
   <ul class="como-lista">${lista}</ul><p class="mute">Mientras dure, moticias.com no te enseña las herramientas del editor jefe.</p></div>`;
   app.querySelectorAll("[data-como]").forEach(b => b.onclick = () => cambiarComo(b.dataset.como));
@@ -409,7 +409,12 @@ document.querySelectorAll("#nav .grupo").forEach(g => g.addEventListener("toggle
 $("#nav .abre-menu").addEventListener("toggle", ev => { if (ev.target.open) document.querySelectorAll("#nav .grupo").forEach(g => g.open = true); });
 document.addEventListener("pointerdown", ev => { const n = $("#nav"); if (!n.contains(ev.target)) cierraMenu(); else if (!enMovil() && !ev.target.closest(".grupo")) document.querySelectorAll("#nav .grupo[open]").forEach(o => o.open = false); });
 document.addEventListener("keydown", ev => { if (ev.key === "Escape") cierraMenu(); });
-function ir(v) { vista = v; app.className = ""; const qb = $("#q-bloque"); if (qb) qb.remove(); document.body.classList.remove("q-con-bloque"); document.querySelectorAll("#nav button").forEach(b => b.classList.toggle("on", b.dataset.v === v)); ({inicio:verInicio, agenda:verAgenda, cola:verCola, seo:verSeo, piezas:verPiezas, noticia:verNoticia, productos:verProductos, anuncios:verAnuncios, seguimiento:verSeguimiento, crm:verCrm, prensa:verPrensa, suscriptores:verSuscriptores, equipo:verEquipo, restaurar:verRestaurar})[v](); scrollTo(0,0); }
+// Un enlace directo a una pantalla que el menú no le enseña a este rol: se dice claro y se ofrece volver.
+function sinAcceso() {
+  app.innerHTML = `<div class="card"><h1>Esta pantalla no es de tu rol</h1><p>Entras como <b>${E(PERF[yo] || yo)}</b>. Si necesitas verla, pídeselo al editor jefe.</p><button class="b1" id="sa-ini">Ir a Inicio</button></div>`;
+  $("#sa-ini").onclick = () => ir("inicio");
+}
+function ir(v) { vista = v; app.className = ""; const qb = $("#q-bloque"); if (qb) qb.remove(); document.body.classList.remove("q-con-bloque"); document.querySelectorAll("#nav button").forEach(b => b.classList.toggle("on", b.dataset.v === v)); const nb = $(`#nav [data-v="${v}"]`); if (nb && nb.hidden) return sinAcceso(); ({inicio:verInicio, agenda:verAgenda, cola:verCola, seo:verSeo, piezas:verPiezas, noticia:verNoticia, productos:verProductos, anuncios:verAnuncios, seguimiento:verSeguimiento, crm:verCrm, prensa:verPrensa, suscriptores:verSuscriptores, equipo:verEquipo, restaurar:verRestaurar})[v](); scrollTo(0,0); }
 
 function avisoConfig() {
   const e = window._est || {}; const f = [];
@@ -422,8 +427,8 @@ function avisoConfig() {
 // ---------- Cola del editor (cambio cola-del-editor, decisiones de Rainer del 15 y 16-11-2026) ----------
 // Temas nuevos: filtrar y ordenar por todas las etiquetas comunes; selección individual o en bloque; solo el editor jefe confirma.
 const Q = {pestana:"cola", orden:"imp", sel:new Set(), selModo:false, filtros:{}, abiertos:new Set(), datos:null};
-const Q_EST = {nuevo:"Nuevo", propuesto:"Propuesto por un editor", sin_fuente:"Sin fuente primaria", confirmado:"Confirmado", en_redaccion:"En redacción",
-  para_aprobar:"Para aprobar", publicado:"Publicado", archivado:"Archivado", papelera:"En la papelera"};
+const Q_EST = {nuevo:"Nuevo", propuesto:"Propuesto por un editor", sin_fuente:"Sin fuente fiable", confirmado:"Confirmado", en_redaccion:"En redacción",
+  para_aprobar:"Escrita, sin publicar", publicado:"Publicado", archivado:"Archivado", papelera:"En la papelera"};
 const Q_FIA = {primaria:"Primaria", secundaria:"Secundaria reputada", sin_confirmar:"Sin confirmar"};
 const Q_CAD = {hoy:"Caduca hoy o mañana", semana:"Esta semana", mas:"Más adelante", no:"No caduca"};
 function qCad(t){ if (t.dias == null) return {t:"No caduca", k:"no"}; const d = t.dias;
@@ -478,22 +483,22 @@ function qVoz(){
   const V = Q.voz; if (!V) return "";
   const P = V.propuestas || [], EN = V.encargos || [], PU = V.publicadas || [], SW = V.sin_web || {};
   return `<div class="card" style="border-color:#f26b1d"><h2>La voz del editor</h2>
-    <p class="mute">Tu columna de opinión. Nada se publica sin que apruebes el texto y la imagen; al aprobar eliges si sale ahora o el ${E(qFechaLarga(V.lunes))}.</p>
+    <p class="mute">Tu columna de opinión. La redacción te avisa y las deja programadas: salen solas el lunes a las 08:00 si no las cambias o las retiras antes. Ninguna sale sin imagen. También puedes aprobar una para que salga ahora.</p>
     <p><button class="b" id="voz-nueva" style="width:100%">+ Nueva columna</button></p>
     ${P.map(p => `<div class="paso" style="display:block;padding:12px 0">
       ${p.ghost ? `<img src="${E(p.ghost)}" alt="${E((p.image || {}).alt || "")}" style="width:100%;max-height:200px;object-fit:cover;border-radius:8px;margin:0 0 6px" onerror="this.outerHTML='<div style=&quot;font-size:12px;color:#b3261e;font-weight:600&quot;>La imagen candidata no carga. Pide otra con «Pedir otra versión» o cámbiala en «Leer y editar» antes de aprobar.</div>'">` : ""}
       ${p.foto_rota ? `<div style="font-size:12px;color:#b3261e;font-weight:600">La imagen candidata (${E(p.foto_rota.credit || "sin crédito")}) no se encuentra. Pide otra con «Pedir imagen»: sin ella no se puede aprobar.</div>` : p.image ? `<div class="mute" style="font-size:12px">Imagen candidata: ${E(p.image.credit || "sin crédito")} · ${E(p.image.license || "sin licencia")}${p.image.source_url ? ` · <a href="${E(p.image.source_url)}" target="_blank" rel="noopener">origen</a>` : ""}</div>` : `<div style="font-size:12px;color:#b3261e">Sin imagen de portada: no se puede aprobar hasta que la tenga.</div>`}
       ${qVozPedida(p)}
       <div class="q-t">${E(p.title)}</div>${p.enfoque ? `<div class="mute">Enfoque: ${E(p.enfoque)}</div>` : ""}
-      <div class="mute" style="font-size:12px">${p.palabras} palabras · ${p.fuentes} ${p.fuentes === 1 ? "fuente" : "fuentes"} · ${p.status === "publicado" ? "Aprobada: sale el " + E(qFechaLarga(p.published_at)) : "Pendiente de tu aprobación"}</div>
+      <div class="mute" style="font-size:12px">${p.palabras} palabras · ${p.fuentes} ${p.fuentes === 1 ? "fuente" : "fuentes"} · ${p.status === "publicado" ? "Programada: sale el " + E(qFechaLarga(p.published_at)) : p.image ? "Sin programar: apruébala para que salga" : "Le falta la imagen: sin ella no sale"}</div>
       <div class="q-acc" style="padding:8px 0 0">${p.status === "publicado" ? `<a class="b2" href="?pieza=${encodeURIComponent(p.id)}">Ver</a>` :
         `${p.image ? `<button class="b" data-voz-ok="${E(p.id)}">Aprobar</button>` : `<button class="b" data-voz-img="${E(p.id)}"${p.foto_rota ? ` data-rota="1"` : ""}>Pedir imagen</button>`}<button class="b2" data-voz-cambiar="${E(p.id)}">Cambiar imagen${(p.alternativas || []).length ? ` (${p.alternativas.length + (p.image ? 1 : 0)})` : ""}</button><a class="b2" href="?pieza=${encodeURIComponent(p.id)}&accion=editar">Leer y editar</a><button class="b2" data-voz-otra="${E(p.id)}">Pedir otra versión</button>`}</div>
     </div>`).join("")}
     ${(V.programadas || []).map(x => `<div class="paso" style="display:block;padding:10px 0"><div class="q-t">${E(x.title)}</div>
-      <div class="mute" style="font-size:12px">Aprobada y programada: sale el ${E(qFechaLarga(x.published_at))}.</div>${qVozPedida(x)}
+      <div class="mute" style="font-size:12px">Programada: sale el ${E(qFechaLarga(x.published_at))}.</div>${qVozPedida(x)}
       <div class="q-acc" style="padding:8px 0 0"><a class="b2" href="?pieza=${encodeURIComponent(x.id)}">Ver o retirar</a><button class="b2" data-voz-cambiar="${E(x.id)}">Cambiar imagen</button></div></div>`).join("")}
     ${EN.map(e => `<div class="paso" style="display:block;padding:10px 0"><div class="q-t">${E(e.tema)}</div>
-      <div class="mute" style="font-size:12px">${e.estado === "sin_fuentes" ? "La redacción no encontró fuente primaria: " + E(e.resultado || "") : e.estado === "en_curso" ? "La redacción la está escribiendo" : "Encargada a la redacción: llega en su próxima pasada (laborables, cada hora de 8 a 21)"}</div></div>`).join("")}
+      <div class="mute" style="font-size:12px">${e.estado === "sin_fuentes" ? "La redacción no encontró una fuente fiable: " + E(e.resultado || "") : e.estado === "en_curso" ? "La redacción la está escribiendo" : "Encargada a la redacción: llega en su próxima pasada (todos los días, cada hora de 8 a 21)"}</div></div>`).join("")}
     ${!P.length && !EN.length ? `<p class="mute">No hay ninguna columna pendiente. Los sábados a las 8:00 la redacción te propone dos o tres.</p>` : ""}
     ${PU.filter(x => SW[x.id]).map(x => `<div class="paso" style="display:block;padding:10px 0"><div class="q-t">${E(x.title)}</div>
       <div class="mute" style="font-size:12px;color:#b3261e">Aprobada, pero no ha llegado a la web${SW[x.id].error ? ": " + E(SW[x.id].error) : ""}. El gestor lo reintenta solo cada 20 minutos.</div>
@@ -540,7 +545,7 @@ function qVozNueva(modo){
   const V = Q.voz || {}, pal = V.palabras || [700, 1100];
   const c = qHoja(`<h2>Nueva columna · La voz del editor</h2>
     <div class="tabs" id="vn-tabs"><button data-m="encargar" class="${modo === "encargar" ? "on" : ""}">Encargar el borrador</button><button data-m="crear" class="${modo === "crear" ? "on" : ""}">Escribirla yo</button></div>
-    ${modo === "encargar" ? `<p class="mute">Di el tema y qué defiendes. La redacción lo documenta con fuentes primarias, escribe el borrador en tu estilo (${pal[0]}–${pal[1]} palabras), busca una imagen y te lo deja aquí para aprobar. No publica nada.</p>
+    ${modo === "encargar" ? `<p class="mute">Di el tema y qué defiendes. La redacción lo documenta con fuentes primarias, escribe el borrador en tu estilo (${pal[0]}–${pal[1]} palabras), busca una imagen y te avisa. Queda programada para el lunes a las 08:00: puedes leerla, cambiarla o retirarla antes.</p>
       <label for="vn-tema">Tema</label><input id="vn-tema" placeholder="Ej.: los planes de movilidad al trabajo y las pymes">
       <label for="vn-enf">Tu enfoque</label><textarea id="vn-enf" style="min-height:110px" placeholder="Qué defiendes y por qué. Ej.: la ley mide por centro de trabajo y deja fuera a las pymes; la solución es el plan de polígono"></textarea>
       <label for="vn-enl">Enlaces o notas (opcional)</label><textarea id="vn-enl" style="min-height:64px" placeholder="Un enlace, un dato que quieras que salga, a quién contestas"></textarea>`
@@ -604,7 +609,7 @@ function qVozEnganchar(){
     catch (e) { b.disabled = false; aviso(e.message, true); }
   });
   document.querySelectorAll("[data-voz-otra]").forEach(b => b.onclick = () => {
-    const c = qHoja(`<h2>Pedir otra versión</h2><p class="mute">Di qué cambiar: el enfoque, el tono, un dato, o pedir otra imagen. La redacción lo rehace en su próxima pasada y te avisa; sigue sin publicarse hasta que la apruebes.</p>
+    const c = qHoja(`<h2>Pedir otra versión</h2><p class="mute">Di qué cambiar: el enfoque, el tono, un dato, o pedir otra imagen. La redacción lo rehace en su próxima pasada y te avisa; mientras tanto, la columna no sale.</p>
       <label for="v-ins">Qué quieres</label><textarea id="v-ins" placeholder="Ej.: más directo con el Ministerio; otra imagen, sin vías vacías"></textarea>
       <div class="q-pie"><button class="b2" id="q-no">Cancelar</button><button class="b" id="q-si">Pedir</button></div>`);
     c.querySelector("#q-no").onclick = qCerrar;
@@ -823,7 +828,7 @@ function pintarPiezas() {
     + (lista.length ? lista.map(p => {
       const act = p.menciones.filter(m => m.estado !== "retirada");
       const c = p.candidatos[0];
-      const st = p.status === "retirada" ? ` <span class="chip ret">Retirada</span>` : p.status === "pendiente" ? ` <span class="chip pro">Espera tu aprobación</span>` : "";
+      const st = p.status === "retirada" ? ` <span class="chip ret">Retirada</span>` : p.status === "pendiente" ? ` <span class="chip pro">${p.sin_imagen ? "Le falta la foto" : "Sin publicar"}</span>` : "";
       return `<button class="item" data-id="${E(p.id)}"><span class="mute">${E(p.date)} · ${E(p.section || "")}${p.kind === "analisis" ? " · análisis" : ""} · ${E(p.author || "")}</span>
         <div class="t">${E(p.title)}${st}</div>
         <div class="row">${act.length ? act.map(m => `${chip(m.estado)} ${enWeb(m)} <span class="mute">${E(m.nombre || m.producto)} · ${POS[m.posicion || "estandar"][0]}</span>`).join(" ") : (c ? `<span class="mute">Posible: ${E(c.nombre)} · ${c.puntuacion}/${c.umbral}</span>` : `<span class="mute">Sin coincidencias</span>`)}</div></button>`;
@@ -850,13 +855,13 @@ function cajaJefe(p) {
   const ret = p.status === "retirada", pend = p.status === "pendiente";
   return `<div class="card jefe"><h2>✎ Editor jefe</h2>
   ${ret ? `<div class="warn">Retirada: no se ve en moticias.com. Se conserva entera y se puede restaurar.</div>` : ""}
-  ${pend ? `<div class="warn">Espera tu aprobación: está en borrador en Ghost.</div>` : ""}
+  ${pend ? `<div class="warn">Sin publicar: ${p.image ? "está en borrador" : "le falta la foto y sin ella no sale; la redacción la busca en sus próximas pasadas"}. Puedes publicarla tú desde aquí.</div>` : ""}
   <div class="row"><button class="b" data-ed="editar">Editar</button><button class="b2" data-ed="ia">Otro enfoque con IA</button>
   ${pend ? `<button class="b2" data-ed="publicar">Aprobar y publicar</button>` : ""}
   ${ret ? `<button class="b2" data-ed="restaurar">Restaurar</button>` : `<button class="b2 bad" data-ed="retirar">Retirar</button>`}</div>
   <p class="mute" style="margin-bottom:0">Editar y la IA te enseñan el resultado antes de publicar. Retirar la quita de la web sin borrarla.</p></div>`;
 }
-// La pieza entera, como la leerá el lector: abierta si espera aprobación, plegada si ya está publicada.
+// La pieza entera, como la leerá el lector: abierta si está sin publicar, plegada si ya está publicada.
 function cajaTexto(p) {
   const pend = p.status === "pendiente";
   const fecha = f => E(String(f || "").split("-").reverse().join("-"));
@@ -864,7 +869,7 @@ function cajaTexto(p) {
   const crono = (p.timeline || []).map(t => `<li><b>${fecha(t.date)}</b> ${E(t.text)}</li>`).join("");
   const fuentes = (p.sources || []).map(f => `<li>${f.url ? `<a href="${E(f.url)}" target="_blank" rel="noopener">${E(f.title || f.url)}</a>` : E(f.title || "")}
     <span class="mute">${E(f.outlet || "")}${f.published ? " · " + fecha(f.published) : ""}${f.kind ? " · " + E(f.kind) : ""}</span></li>`).join("");
-  const porque = pend && p.review_note ? `<div class="warn"><b>Por qué espera tu aprobación.</b> ${E(p.review_note)}</div>` : "";
+  const porque = pend && p.review_note ? `<div class="warn"><b>Nota de la redacción.</b> ${E(p.review_note)}</div>` : "";
   const acciones = pend && jefe() ? `<div class="row" style="margin-top:14px"><button class="b" data-ed="publicar">Aprobar y publicar</button><button class="b2" data-ed="editar">Editar</button><button class="b2" data-ed="ia">Otro enfoque con IA</button><button class="b2 bad" data-ed="retirar">Retirar</button></div>` : "";
   return `<details class="card pieza" ${pend ? "open" : ""}><summary><b>${pend ? "La pieza entera, para decidir" : "Ver la pieza entera"}</b> <span class="mute">${(p.sources || []).length} fuentes</span></summary>
   ${porque}
@@ -1661,7 +1666,7 @@ function nuevoMedio() {
     catch (e) { aviso(e.message, true); ev.target.disabled = false; } };
 }
 const TEXTOS_ENVIO = {
-  invitacion_suscripcion: ["MOTICIAS: información profesional de transporte y movilidad, gratis para periodistas", "Le escribo porque cubre transporte y movilidad. MOTICIAS publica cada mañana laborable reportajes con fuente primaria sobre regulación, concesiones, licitaciones y operadores de tierra, mar y aire, con los plazos del BOE y de los boletines autonómicos.\n\nPara su trabajo puede suscribirse gratis y recibir la edición diaria. Si alguna pieza le resulta útil, puede citarla con enlace."],
+  invitacion_suscripcion: ["MOTICIAS: información profesional de transporte y movilidad, gratis para periodistas", "Le escribo porque cubre transporte y movilidad. MOTICIAS publica cada mañana reportajes con fuente primaria sobre regulación, concesiones, licitaciones y operadores de tierra, mar y aire, con los plazos del BOE y de los boletines autonómicos.\n\nPara su trabajo puede suscribirse gratis y recibir la edición diaria. Si alguna pieza le resulta útil, puede citarla con enlace."],
   mensaje_editor: ["", "\n\nRainer Uphoff\nEditor jefe de MOTICIAS"], mensaje_redaccion: ["", "\n\nRedacción de MOTICIAS"]};
 function nuevoEnvio() {
   const C = PRE.cfg;
@@ -1852,16 +1857,16 @@ async function verEquipo() {
   + copiasCard(cp)
   + `<div class="card"><h1>Equipo</h1><p class="mute">Cada persona entra con su correo y su contraseña. La das de alta aquí y le mandas el enlace: con él crea su contraseña. Nunca se borra a nadie: se suspende. Solo el editor jefe publica; los demás proponen.</p>
     <form id="nueva"><label>Nombre</label><input id="nn" required maxlength="80"><label>Correo</label><input id="ne" type="email" required inputmode="email">
-    <label>Perfil</label><select id="np">${Object.keys(PERF).map(k => `<option value="${k}" ${k==="editor"?"selected":""}>${PERF[k]} — ${PERF_TXT[k]}</option>`).join("")}</select>
+    <label>Rol</label><select id="np">${Object.keys(PERF).map(k => `<option value="${k}" ${k==="editor"?"selected":""}>${PERF[k]} — ${PERF_TXT[k]}</option>`).join("")}</select>
     <p><button class="b" style="width:100%">Dar de alta y crear enlace</button></p></form><div id="enlace"></div></div>`
   + (d.personas.length ? d.personas.map(p => `<div class="card" data-id="${E(p.id)}"><div class="row" style="justify-content:space-between"><h2>${E(p.nombre)}</h2><span class="chip ${(ESTP[p.estado]||[""])[0]}">${E((ESTP[p.estado]||["",p.estado])[1])}</span></div>
       <p class="mute">${E(p.email)}${p.ultimo_acceso ? " · último acceso " + E(p.ultimo_acceso.slice(0,10)) : ""}${p.estado==="invitada" && p.invitacion_expira ? " · el enlace caduca el " + E(p.invitacion_expira.slice(0,10)) : ""}</p>
-      <label>Perfil</label>${sel(p.id, p.perfil)}
+      <label>Rol</label>${sel(p.id, p.perfil)}
       ${p.categoria ? `<p class="mute" style="margin:4px 0 0">Categoría común: ${E(p.perfil_nombre)} · ${E(p.categoria.nombre)}</p>` : ""}
       <div class="row" style="margin-top:10px">${p.estado==="suspendida" ? `<button class="b2" data-acc="reactivar">Reactivar</button>` : `<button class="b2 bad" data-acc="suspender">Suspender</button>`}
       <button class="b2" data-acc="nuevo_enlace">${p.estado==="invitada" ? "Nuevo enlace de invitación" : "Enlace para cambiar la contraseña"}</button></div><div class="enl"></div></div>`).join("")
     : `<div class="vacio">Todavía no hay nadie. Empieza por darte de alta tú mismo como editor jefe.</div>`)
-  + `<div class="card mute"><b>Perfiles</b><br>${Object.keys(PERF).map(k => `<b>${PERF[k]}</b>: ${PERF_TXT[k]}${CAT(k) ? ` <span class="mute">· categoría común: ${E(CAT(k))}</span>` : ""}`).join("<br>")}<br><span class="mute">La categoría dice hasta dónde llega cada rol; no cambia lo que puede hacer cada persona.</span></div>`;
+  + `<div class="card mute"><b>Roles</b><br>${Object.keys(PERF).map(k => `<b>${PERF[k]}</b>: ${PERF_TXT[k]}${CAT(k) ? ` <span class="mute">· categoría común: ${E(CAT(k))}</span>` : ""}`).join("<br>")}<br><span class="mute">La categoría dice hasta dónde llega cada rol; no cambia lo que puede hacer cada persona.</span></div>`;
   const mostrar = (box, enlace, p) => {
     const txt = `Hola ${p.nombre.split(" ")[0]}: te doy acceso al gestor de MOTICIAS. Crea tu contraseña aquí (el enlace vale 7 días y solo una vez): ${enlace}`;
     box.innerHTML = `<div class="caja"><p class="et">Enlace para ${E(p.nombre)}</p><input readonly value="${E(enlace)}" onclick="this.select()">
@@ -1876,7 +1881,7 @@ async function verEquipo() {
       await verEquipo(); mostrar($("#enlace"), r.enlace, r.persona); $("#enlace").scrollIntoView({behavior:"smooth"}); }
     catch (e) { aviso(e.message, true); b.disabled = false; } };
   app.querySelectorAll("[data-perfil]").forEach(s => s.onchange = async () => {
-    try { await api("equipo", {accion:"perfil", id:s.dataset.perfil, perfil:s.value}); aviso("Perfil cambiado"); } catch (e) { aviso(e.message, true); verEquipo(); } });
+    try { await api("equipo", {accion:"perfil", id:s.dataset.perfil, perfil:s.value}); aviso("Rol cambiado"); } catch (e) { aviso(e.message, true); verEquipo(); } });
   app.querySelectorAll("[data-id] [data-acc]").forEach(b => b.onclick = async () => {
     const c = b.closest("[data-id]"); b.disabled = true;
     try { const r = await api("equipo", {accion:b.dataset.acc, id:c.dataset.id});
@@ -1930,7 +1935,7 @@ async function verSeguimiento(dias) {
 async function verNoticia() {
   app.innerHTML = `<div class="vacio">Cargando…</div>`;
   let d = {encargos: [], dominios: [], clases: {}}; try { d = await api("encargos"); } catch (e) { if (e.message === "sin sesión") return; }
-  const EST_E = {pendiente: ["pro", "En cola"], en_curso: ["pro", "La redacción está en ello"], publicada: ["pub", "Publicada"], pendiente_aprobacion: ["pro", "Espera al editor jefe"], sin_fuentes: ["ret", "Sin fuente primaria: no se publicó"], descartado: ["", "Descartada"]};
+  const EST_E = {pendiente: ["pro", "En cola"], en_curso: ["pro", "La redacción está en ello"], publicada: ["pub", "Publicada"], pendiente_aprobacion: ["pro", "Escrita, sin publicar"], sin_fuentes: ["ret", "Sin fuente fiable: no se publicó"], descartado: ["", "Descartada"]};
   app.innerHTML = `<div class="card jefe"><h1>Nueva noticia</h1>
     <p class="mute">Pega un texto (una nota de prensa, un aviso, una idea) o un enlace, o las dos cosas. La redacción lo investiga con el método de siempre —fuente primaria, verificación, reportaje completo— y escribe la pieza. Sin fuente primaria no se publica.</p>
     <label>Texto o enlace</label><textarea id="nt" style="min-height:220px" placeholder="Pega aquí el texto o el enlace (https://…)"></textarea>
@@ -1940,7 +1945,7 @@ async function verNoticia() {
     <div id="clases" hidden style="margin-left:26px">${Object.entries(d.clases || {}).map(([k, t]) => `<label class="chk"><input type="radio" name="cl" value="${k}"> <span>${E(t)}</span></label>`).join("")}
       <p class="mute">«No de confianza»: lo que venga de ese dominio se revisa siempre y pasa a la cola del editor jefe antes de publicarse.${jefe() ? "" : " Lo que registres tú queda sin confirmar (y se trata como no de confianza) hasta que lo vea el editor jefe."}</p></div>
     <p><button class="b" id="enviar" style="width:100%">Encargar a la redacción</button></p>
-    <p class="mute">La rutina de la redacción pasa cada hora en laborables, de 8 a 21. Lo que pegues se guarda en la base privada, no en el repositorio.</p></div>
+    <p class="mute">La redacción pasa cada hora, todos los días, de 8 a 21. Lo que pegues se guarda en la base privada, no en el repositorio.</p></div>
     <div class="card"><h2>Encargos recientes</h2>${(d.encargos || []).map(e => { const x = EST_E[e.estado] || ["", e.estado];
       return `<div class="paso"><div><span class="mute">${fh(e.creado_at)} · ${E(e.pedido_por)}${e.dominio ? " · " + E(e.dominio) : ""}</span><br>${E(e.texto)}${e.pieza ? `<br><a href="https://www.moticias.com/${E(e.pieza)}/" target="_blank" rel="noopener">Ver la pieza ↗</a>` : ""}${e.resultado ? `<br><span class="mute">${E(e.resultado)}</span>` : ""}</div><span class="chip ${x[0]}">${E(x[1])}</span></div>`; }).join("") || `<p class="mute">Ninguno todavía.</p>`}</div>
     <details class="card"><summary>Fuentes registradas por dominio (${(d.dominios || []).length})</summary>${(d.dominios || []).map(x => `<div class="paso"><div><b>${E(x.dominio)}</b><br><span class="mute">${E((d.clases || {})[x.clase] || x.clase)}${x.confirmado ? "" : " · sin confirmar"} · ${E(x.por || "")}</span></div>
@@ -2179,6 +2184,13 @@ async function verInicio() {
   const cifra = (n, t, ir, extra) => `<button class="item" data-ir="${ir}" ${extra ? `data-x="${E(extra)}"` : ""} style="display:flex;justify-content:space-between;align-items:center"><span>${E(t)}</span><b style="font-size:22px">${n == null ? "—" : n}</b></button>`;
   const b = g.ultimo_barrido;
   app.innerHTML = `<div class="card"><h1>Inicio</h1><p class="mute">Lo que pide atención hoy, de todas las áreas. Cada cifra abre su lista.</p></div>
+    <div class="card"><h2>Redacción y negocio</h2>
+      ${a.cola_nuevos != null ? cifra(a.cola_nuevos, "Temas nuevos en la cola del editor", "cola") : ""}
+      ${a.piezas_pendientes != null ? cifra(a.piezas_pendientes, "Piezas escritas sin publicar", "piezas") : ""}
+      ${a.cajas_propuestas != null ? cifra(a.cajas_propuestas, "Cajas de contenido patrocinado propuestas", "piezas") : ""}
+      ${a.retoques_abiertos != null ? cifra(a.retoques_abiertos, "Retoques abiertos", "piezas") : ""}
+      ${a.pasos_hoy != null ? cifra(a.pasos_hoy, "Pasos del CRM para hoy o vencidos", "crm") : ""}
+      ${a.publicidad_caidos != null ? cifra(a.publicidad_caidos, "Enlaces de publicidad que fallaron (24 h)", "anuncios") : ""}</div>
     <div class="card"><h2>Agenda</h2>
       ${cifra(g.proximos_14.length, "Citas en los próximos 14 días", "agenda:publicados")}
       ${g.proximos_14.length ? `<p class="mute" style="margin:-4px 0 10px">${g.proximos_14.map(e => E(e.inicio.slice(8) + "/" + e.inicio.slice(5, 7) + " " + e.titulo + " (" + e.ciudad + ")")).join(" · ")}</p>` : ""}
@@ -2188,14 +2200,7 @@ async function verInicio() {
       ${cifra(g.caidos.length, "Enlaces de inscripción caídos", "agenda:publicados")}
       ${cifra(g.cambios.length, "Cambios de fecha o sede detectados", "agenda:cola")}
       ${g.cambios.length ? g.cambios.slice(0, 5).map(x => `<div class="warn">${E(x.evento_id || "")}: ${E(x.detalle)} <button class="b2" data-resolver="${x.id}">Resuelto</button></div>`).join("") : ""}
-      <p class="mute">Último barrido: ${b ? E(b.at.slice(0, 16).replace("T", " ")) + " · " + (b.ok ? "correcto" : "con errores") + (b.resumen ? " · " + E(b.resumen) : "") : "todavía no ha corrido"}. Última comprobación de la agenda: ${E(g.comprobado || "—")}.</p></div>
-    <div class="card"><h2>Las demás áreas</h2>
-      ${a.cola_nuevos != null ? cifra(a.cola_nuevos, "Temas nuevos en la cola del editor", "cola") : ""}
-      ${a.piezas_pendientes != null ? cifra(a.piezas_pendientes, "Piezas pendientes de aprobación", "piezas") : ""}
-      ${a.cajas_propuestas != null ? cifra(a.cajas_propuestas, "Cajas de contenido patrocinado propuestas", "piezas") : ""}
-      ${a.retoques_abiertos != null ? cifra(a.retoques_abiertos, "Retoques abiertos", "piezas") : ""}
-      ${a.pasos_hoy != null ? cifra(a.pasos_hoy, "Pasos del CRM para hoy o vencidos", "crm") : ""}
-      ${a.publicidad_caidos != null ? cifra(a.publicidad_caidos, "Enlaces de publicidad que fallaron (24 h)", "anuncios") : ""}</div>`;
+      <p class="mute">Último barrido: ${b ? E(b.at.slice(0, 16).replace("T", " ")) + " · " + (b.ok ? "correcto" : "con errores") + (b.resumen ? " · " + E(b.resumen) : "") : "todavía no ha corrido"}. Última comprobación de la agenda: ${E(g.comprobado || "—")}.</p></div>`;
   app.querySelectorAll("[data-ir]").forEach(x => x.onclick = () => { const [v, p] = x.dataset.ir.split(":"); if (v === "agenda") { vista = "agenda"; document.querySelectorAll("#nav button").forEach(n => n.classList.toggle("on", n.dataset.v === "agenda")); verAgenda(p); } else ir(v); });
   app.querySelectorAll("[data-resolver]").forEach(x => x.onclick = async ev => { ev.stopPropagation(); x.disabled = true; try { await api("agenda", {accion: "resolver_aviso", aviso: +x.dataset.resolver}); verInicio(); } catch (e) { aviso(e.message, true); x.disabled = false; } });
 }

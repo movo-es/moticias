@@ -17,7 +17,13 @@
   "place": "Cuenca"
  },
  "id": "cuenca-sacara-a-concurso-su-autobus-urbano-antes-del-verano-h8nc",
- "image": null,
+ "image": {
+  "src": "img/cuenca-vista-casco.jpg",
+  "alt": "Vista de Cuenca, con el casco antiguo en primer término",
+  "credit": "Tamorlan",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Vista_de_Cuenca_076.jpg"
+ },
  "importancia": 2,
  "importancia_agente": 2,
  "key_data": [
@@ -52,7 +58,7 @@
  ],
  "next": "El diseño debe quedar completo entre marzo y abril de 2027 y la licitación, publicada en mayo o junio. El contrato actual termina en octubre de ese año.",
  "origen": "gestor",
- "published_at": "2026-12-20T08:25:55+01:00",
+ "published_at": "2026-12-22T11:04:00+01:00",
  "published_time": "08:25",
  "relevance": "MEDIA",
  "relevance_for": "Operadores de autobús urbano que estudien presentarse, fabricantes de vehículos pequeños eléctricos y ayuntamientos de tamaño medio que renuevan concesión.",
@@ -103,7 +109,7 @@
    "url": "https://www.lasnoticiasdecuenca.es/cuenca/cuatro-empresas-optan-disenar-nuevo-contrato-del-transporte-urbano-cuenca-85022"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "urbano",
  "subsector": "urbano",
  "subtitle": "El contrato actual termina en octubre de 2027; frecuencias, horarios y tarifas siguen sin decidir",

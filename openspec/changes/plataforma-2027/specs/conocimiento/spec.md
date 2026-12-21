@@ -1,5 +1,7 @@
 # Capacidad: conocimiento (delta)
 
+> Desde el 05-12-2026 (decisión de Rainer) las fuentes primarias viven en `movo-es/conocimiento` y MOTICIAS solo las lee; sus piezas siguen siendo suyas. Donde este borrador diga que MOTICIAS las guarda, manda esta línea.
+
 Decisión del 8-11-2026: el conocimiento del grupo es el **motor de conocimiento de MOVO** (`movo-es/movo`: `procesos`, `fuentes`, `fuente_rango`, `fuente_proceso`, `fuente_uso`, `fuente_usable()`, `conocimiento_canales`/`_hallazgos`/`_barridos`, `lib/conocimiento/anclaje.js`, `docs/CONOCIMIENTO-MOVILIDAD.md`). MOTICIAS no construye otro: lo extiende con un proceso propio y una capa de búsqueda semántica. Las migraciones de este cambio se escriben en el repositorio de MOVO, con sus reglas (RLS y permisos explícitos, funciones cerradas, la IA no calcula).
 
 ## ADDED Requisito: proceso `moticias` en el motor común

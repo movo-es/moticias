@@ -17,7 +17,13 @@
   "place": "Vitoria-Gasteiz"
  },
  "id": "tuvisa-reserva-4-millones-para-autobuses-electricos-y-sube-e-q5vz",
- "image": null,
+ "image": {
+  "src": "img/tuvisa-vectia-lakua.jpg",
+  "alt": "Autobús de Tuvisa en el barrio de Lakua, en Vitoria-Gasteiz",
+  "credit": "Delbin Goris",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Vectia_Veris.12_ya_en_marcha_en_el_barrio_de_Lakua.jpg"
+ },
  "importancia": 2,
  "importancia_agente": 2,
  "key_data": [
@@ -57,7 +63,7 @@
  ],
  "next": "Falta la aprobación definitiva del presupuesto municipal, sin fecha en las notas consultadas. Después tendrá que llegar el concurso de los autobuses, cuyo número no se ha detallado.",
  "origen": "gestor",
- "published_at": "2026-12-20T08:25:55+01:00",
+ "published_at": "2026-12-22T14:48:00+01:00",
  "published_time": "08:25",
  "relevance": "MEDIA",
  "relevance_for": "Fabricantes de autobuses eléctricos, operadores municipales, ayuntamientos con servicios a demanda en zona rural y proveedores de energía.",
@@ -92,7 +98,7 @@
    "url": "https://www.autobusesyautocares.com/texto-diario/mostrar/6138759/tuvisa-invierte-cuatro-millones-compra-autobuses-electricos"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "urbano",
  "subsector": "urbano",
  "subtitle": "Con la compra prevista en 2027, la empresa municipal de Vitoria llegará a 38 vehículos de cero emisiones, más del 40 % de la flota",

@@ -17,7 +17,13 @@
   "place": "España"
  },
  "id": "el-corredor-atlantico-reune-en-un-portal-los-datos-de-trenes-q7hd",
- "image": null,
+ "image": {
+  "src": "img/renfe-mercancias-253-el-casar.jpg",
+  "alt": "Tren de mercancías con automóviles en la estación de El Casar",
+  "credit": "Andrés Gómez - Club Ferroviario 241",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:253065_Renfe_mercancias_-_El_Casar_-_2012-10-04_-_Andres_Gomez-Club_Ferroviario_241.jpg"
+ },
  "importancia": 2,
  "importancia_agente": 2,
  "key_data": [
@@ -52,7 +58,7 @@
  ],
  "next": "Las series se actualizarán según el calendario de cada organismo. La red básica del corredor tiene 2030 como horizonte de ejecución.",
  "origen": "gestor",
- "published_at": "2026-12-20T09:40:00+01:00",
+ "published_at": "2026-12-22T11:36:00+01:00",
  "published_time": "09:40",
  "relevance": "MEDIA",
  "relevance_for": "Autoridades portuarias, operadores ferroviarios, cargadores y comunidades autónomas del corredor que necesitan series comparables.",
@@ -95,7 +101,7 @@
    "url": "https://www.rutadeltransporte.com/multimodal/nace-el-observatorio-del-corredor-atlantico-una-herramienta-para-conocer-la-actividad-y-traficos-de-esta-red.html"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "logistica-tierra",
  "subsector": "ferroviario",
  "subtitle": "Cubre cinco ejes ferroviarios, nueve puertos y cinco aeropuertos, y compara España con otros cuatro países",

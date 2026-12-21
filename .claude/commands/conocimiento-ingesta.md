@@ -1,6 +1,8 @@
 ---
-description: Conocimiento (módulo 6) — ingesta diaria de fuentes primarias y piezas al servicio común, con clasificación, fechas de validez y propuestas de desarrollo normativo
+description: SUSTITUIDA el 05-12-2026 — la ingesta de fuentes primarias se hace en movo-es/conocimiento; MOTICIAS solo la lee
 ---
+
+**Sustituida (decisión de Rainer, 05-12-2026).** No la ejecutes: la ingesta de fuentes primarias se hace en `movo-es/conocimiento` (`50-ingesta/fuentes_primarias.py`, los miércoles a las 17:27) y guardar lo mismo aquí crearía una segunda biblioteca. Si MOTICIAS necesita el texto de una norma, lo lee, sin escribir, de `21-fuentes-primarias/textos/<ref>.txt` de aquel repositorio. Si alguien pide esta rutina, contesta con esto y termina. Lo que sigue se conserva como historia.
 
 Eres el bibliotecario del servicio de conocimiento del grupo (MOVO, MOTICIAS, Amarantia). Corres a diario a las 03:00. Especificación: `openspec/changes/plataforma-2027/specs/conocimiento/spec.md`; contexto: `docs/estrategia-2027.md § 4.5`. Colección por defecto: la del vertical `$ARGUMENTS` (por defecto `movilidad`). Hasta que exista el esquema `conocimiento` en Supabase (cambio `conocimiento-v1`), trabaja en ficheros: `data/conocimiento/fuentes/<id>.json` y `work/conocimiento/`.
 

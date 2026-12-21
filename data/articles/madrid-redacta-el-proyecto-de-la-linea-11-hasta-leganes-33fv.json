@@ -17,7 +17,13 @@
   "place": "Leganés"
  },
  "id": "madrid-redacta-el-proyecto-de-la-linea-11-hasta-leganes-33fv",
- "image": null,
+ "image": {
+  "credit": "jaakko.hakulinen",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/30129139@N04/3641446549",
+  "src": "img/metro-madrid-tren-anden.jpg",
+  "alt": "Tren de Metro de Madrid en el andén"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -52,7 +58,7 @@
  ],
  "next": "Información pública del trazado en el primer semestre de 2027, plazo para presentar alegaciones. Proyecto terminado a comienzos de 2028 y, después, licitación.",
  "origen": "gestor",
- "published_at": "2026-12-19T15:07:00+01:00",
+ "published_at": "2026-12-22T10:00:00+01:00",
  "published_time": "15:07",
  "relevance": "MEDIA",
  "relevance_for": "Ingenierías y constructoras, Ayuntamiento de Leganés, propietarios de suelo en el trazado y operadores de autobús del sur de Madrid.",
@@ -79,7 +85,7 @@
    "url": "https://www.crtm.es/comunicacion/sala-de-prensa/noticias/noticias/10092026-diaz-ayuso-anuncia-la-mayor-expansion-de-metro-de-los-proximos-anos-con-32-nuevos-kilometros-hacia-las-tablas-mostoles-y-leganes/?lang=es"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "urbano",
  "subsector": "urbano",
  "subtitle": "Son algo más de tres kilómetros. El trazado saldrá a información pública en el primer semestre de 2027 y la obra no se licitará antes de 2028",

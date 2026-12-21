@@ -15,7 +15,7 @@ Reglas (no se negocian):
   Nada deducido; sin ninguno, «Falta contacto». «No contactar» es para siempre. Un contacto público no es permiso
   comercial: los permisos del formulario se guardan tal como se marcaron, con fecha y texto.
 """
-import datetime, hashlib, html, json, os, random, re, sys, time, urllib.parse
+import datetime, hashlib, html, json, os, random, re, sys, time, urllib.parse, zoneinfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "src"))
@@ -327,7 +327,7 @@ def comprobar_enlaces(origen="agente", azar=True, solo=None, tope_s=120, visitar
             ya = {f["evento_id"] for f in BD.leer("agenda_comprobaciones", select="evento_id", at="gte." + hoy() + "T00:00:00+01:00", limit="2000")}
         except BD.ErrorBD:
             pass
-    hora = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=1))).hour
+    hora = datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Madrid")).hour
     random.shuffle(objs)
     out, t0 = [], time.time()
     for e in objs:
@@ -438,7 +438,7 @@ def accion(ses, d, io, v=None):
     if acc in SOLO_JEFE and not jefe:
         return 403, {"error": "solo el editor jefe publica, retira o restaura eventos; tú puedes proponerlos"}
     if not jefe and "proponer" not in per:
-        return 403, {"error": "tu perfil no toca la agenda"}
+        return 403, {"error": "tu rol no toca la agenda"}
     if acc == "alta":
         return _alta(d, io, v, quien, jefe)
     if acc in ("convertir", "pedir_datos", "descartar_envio"):

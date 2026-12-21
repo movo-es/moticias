@@ -1,11 +1,11 @@
 # Capacidad: edición diaria
 
 ## Requisito: calendario
-La rutina produce una edición cada día laborable español a las 07:05 (Europe/Madrid) y cierra antes de las 08:30.
+La rutina produce una edición todos los días, también sábados, domingos y festivos (decisión de Rainer, 20-11-2026), a las 07:05 (Europe/Madrid) y cierra antes de las 08:30.
 
 #### Escenario: fin de semana o festivo
 - CUANDO la rutina arranca en sábado, domingo o festivo nacional
-- ENTONCES termina con «MOTICIAS: hoy no hay edición» sin escribir nada, salvo noticia flash de gran importancia (entonces publica solo esa pieza y lo explica en la nota metodológica).
+- ENTONCES hace la edición como cualquier otro día; si ese día no hay BOE, se salta ese paso y lo dice.
 
 #### Escenario: edición ya cerrada
 - CUANDO existe `editions/{hoy}`

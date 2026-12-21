@@ -17,7 +17,13 @@
   "place": "León"
  },
  "id": "la-radio-5g-del-tren-se-probara-en-leon-y-albacete-alicante-t2mc",
- "image": null,
+ "image": {
+  "src": "img/estacion-leon-tren-anden.jpg",
+  "alt": "Tren junto al andén en la estación de León",
+  "credit": "Smiley.toerist",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Le%C3%B3n_RENFE_3.jpg"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -52,7 +58,7 @@
  ],
  "next": "Las pruebas empiezan en enero y acaban en el verano de 2027. ERA prolongará su evaluación hasta junio. La versión definitiva entrará en la norma técnica europea de control, mando y señalización, aplicable en 2028.",
  "origen": "gestor",
- "published_at": "2026-12-19T15:07:00+01:00",
+ "published_at": "2026-12-22T09:28:00+01:00",
  "published_time": "15:07",
  "relevance": "MEDIA",
  "relevance_for": "Administradores de infraestructura, operadores que tendrán que equipar sus trenes, fabricantes de señalización y telecomunicaciones, e ingenierías ferroviarias.",
@@ -95,7 +101,7 @@
    "url": "https://uic.org/articles/frmcs-mega-meeting-aligning-next-steps"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "ferrocarril",
  "subsector": "ferrocarril",
  "subtitle": "La UIC ya ha entregado a la agencia ferroviaria europea la versión provisional de las especificaciones. La definitiva se espera en septiembre",

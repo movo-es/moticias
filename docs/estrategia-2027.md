@@ -144,7 +144,7 @@ Lo que ya está en `plataforma-v1` (sala de redacción, suscripciones, CRM, camp
 
 **Decisión (8-11-2026): extender, no duplicar.** `conocimiento-v1` añade al motor de MOVO los procesos `moticias` (y después `amarantia`) como filas de `procesos`, da de alta los canales de MOTICIAS (BOE por API, boletines autonómicos, las propias piezas como fuente `secundaria_reputada` con sus fuentes primarias dentro), y construye encima la capa que falta: fragmentos con embeddings (Voyage) y una función de búsqueda semántica que devuelve solo fragmentos de fuentes que `fuente_usable()` aprueba para el proceso, con cita (identificador, artículo o página, fecha de vigencia) y «no consta» cuando no hay base. La consulta para el nivel corporativa de MOTICIAS vive en `app.moticias.com/conocimiento` y llama a esa función; MOVO la usa en su consola; Amarantia, por API interna. El esquema sigue en el Supabase de MOVO (Frankfurt), bajo sus reglas: tablas nuevas con RLS y permisos explícitos, funciones cerradas, la IA no calcula.
 
-**Ingesta.** `/conocimiento-ingesta` (diario, 03:00) escribe hallazgos en `conocimiento_hallazgos` por los canales de MOTICIAS y propone desarrollos normativos como hallazgos sin ascender; `ascender_hallazgo()` de MOVO decide qué entra en `fuentes` según el rango del canal. Las piezas de MOTICIAS entran como fuentes secundarias reputadas con `fuente_relacion` hacia sus fuentes primarias.
+**Ingesta (sustituida el 05-12-2026: se hace en `movo-es/conocimiento`; lo que sigue es historia).** `/conocimiento-ingesta` (diario, 03:00) escribe hallazgos en `conocimiento_hallazgos` por los canales de MOTICIAS y propone desarrollos normativos como hallazgos sin ascender; `ascender_hallazgo()` de MOVO decide qué entra en `fuentes` según el rango del canal. Las piezas de MOTICIAS entran como fuentes secundarias reputadas con `fuente_relacion` hacia sus fuentes primarias.
 
 **Lo que decide la entrevista 11:** dónde corre la búsqueda semántica (función en Supabase con `pgvector` o servicio en Vercel), cuota por nivel, formato de cita en pantalla, y si el proceso `moticias` comparte canales con `pmst` o los duplica como filas propias.
 
@@ -278,7 +278,7 @@ Cada entrevista: 8–12 preguntas, una por mensaje, con la recomendación marcad
 
 | Tarea | Cuándo | Comando | Desde |
 |---|---|---|---|
-| Edición diaria | laborables 07:05 | `/edicion-diaria` | ya corre |
+| Edición diaria | todos los días 07:05 | `/edicion-diaria` | ya corre |
 | Asesor de visibilidad y credibilidad | lunes 09:17 | `/consejo-visibilidad` | ya corre |
 | Buzón de prensa | laborables 09:30 y 15:30 | `/prensa-buzon` | semana 47 |
 | Piezas bajo demanda | laborables cada 2 h, 8–20 | `/pieza-bajo-demanda` | semana 48 |
@@ -287,7 +287,7 @@ Cada entrevista: 8–12 preguntas, una por mensaje, con la recomendación marcad
 | Licitaciones de la semana | viernes 07:30 | `/licitaciones-semana` | semana 51 |
 | Promoción social | laborables 08:15 | `/promo-social` | semana 51 |
 | Puntuación de leads | diario 02:00 | `/leads-puntuar` | semana 2 |
-| Ingesta de conocimiento | diario 03:00 | `/conocimiento-ingesta` | semana 7 |
+| Ingesta de conocimiento | miércoles 17:27 | en `movo-es/conocimiento` (05-12-2026) | hecha allí |
 | Ediciones a medida | según perfil (p. ej. quincenal 07:00) | `/edicion-a-medida <perfil>` | semana 10 |
 | Auscultador (anillo 2) | cada 2 horas, 7–23 | `/auscultar` | semana 2 (ene 2027) |
 | Quién decide | día 1 de cada mes 04:00 | `/quien-decide-actualizar` | semana 17 |

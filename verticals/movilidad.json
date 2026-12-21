@@ -2604,10 +2604,8 @@
   }
  },
  "fin_de_semana": {
-  "batidas": [
-   "11:00",
-   "17:30"
-  ],
+  "batidas": [],
+  "nota": "Sin batidas programadas desde el 22-11-2026: el fin de semana lo cubren la edición diaria y la redacción horaria. La batida se hace cuando la piden el botón del gestor o los sensores.",
   "dias": [
    "sábado",
    "domingo",

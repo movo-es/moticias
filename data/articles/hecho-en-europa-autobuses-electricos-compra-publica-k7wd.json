@@ -17,7 +17,13 @@
   "place": "España"
  },
  "id": "hecho-en-europa-autobuses-electricos-compra-publica-k7wd",
- "image": null,
+ "image": {
+  "src": "img/tmb-irizar-ie-tram-h16.jpg",
+  "alt": "Autobús eléctrico Irizar ie tram en la línea H16 de Barcelona",
+  "credit": "Oleksandr Dede",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Barcelona,_Irizar_ie_tram_18m_%C4%8D._8539.jpg"
+ },
  "importancia": 4,
  "importancia_agente": 4,
  "key_data": [
@@ -62,7 +68,7 @@
  ],
  "next": "El Consejo debe cerrar su mandato; la reunión del 18 de diciembre se aplazó sin nueva fecha. Después empezará la negociación con el Parlamento y la Comisión.",
  "origen": "gestor",
- "published_at": "2026-12-19T15:07:00+01:00",
+ "published_at": "2026-12-22T07:20:00+01:00",
  "published_time": "15:07",
  "relevance": "ALTA",
  "relevance_for": "Responsables de compras de flotas urbanas, autoridades de transporte que preparan concesiones, operadores de autobús, fabricantes, carroceros y proveedores de baterías.",
@@ -177,7 +183,7 @@
    "url": "https://www.wto.org/english/Tratop_e/gproc_e/memobs_e.htm"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "autobus",
  "subsector": "autobus",
  "subtitle": "La Ley de Aceleración Industrial pide montaje y componentes europeos en la contratación pública. El Parlamento ya tiene posición; el Consejo, no. Los autobuses tendrían más plazo, pero solo para la batería",

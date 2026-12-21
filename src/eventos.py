@@ -225,6 +225,11 @@ def pasar_a_pasado(evs, dia=None):
             n = dict(e, estado="pasado", revised_at=dia)
             n["revisiones"] = list(e.get("revisiones") or []) + [{"fecha": dia, "que": "pasa a pasado (terminó el %s)" % fin_de(e)}]
             out.append(n)
+        elif e.get("estado") in ("propuesto", "fecha_por_confirmar") and e.get("inicio") and fin_de(e) < dia:
+            # nadie lo publicó a tiempo: sale de «Por revisar» sin llegar a la web; se puede recuperar (22-12-2026)
+            n = dict(e, estado="retirado", revised_at=dia)
+            n["revisiones"] = list(e.get("revisiones") or []) + [{"fecha": dia, "de": e["estado"], "que": "retirado: pasó la fecha (%s) sin publicarse" % fin_de(e)}]
+            out.append(n)
     return out
 
 

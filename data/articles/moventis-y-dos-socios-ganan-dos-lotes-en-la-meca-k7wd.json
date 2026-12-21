@@ -17,7 +17,13 @@
   "place": "La Meca"
  },
  "id": "moventis-y-dos-socios-ganan-dos-lotes-en-la-meca-k7wd",
- "image": null,
+ "image": {
+  "src": "img/autobus-la-meca-parada.jpg",
+  "alt": "Poste de información de una parada de autobús en La Meca",
+  "credit": "HolyArtThou",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Makkah_Bus_route_%E2%80%93_Bus_Stop_Jabal_Omar_8.jpg"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -87,7 +93,7 @@
  ],
  "next": "Según la información publicada en España, las obras del consorcio acabarán a finales de 2027. Falta que las partes publiquen el valor de cada lote y el peso de Moventis en la sociedad.",
  "origen": "gestor",
- "published_at": "2026-12-19T15:07:00+01:00",
+ "published_at": "2026-12-22T10:16:00+01:00",
  "published_time": "15:07",
  "relevance": "MEDIA",
  "relevance_for": "Operadores españoles de autobús con negocio exterior, ingenierías y fabricantes de vehículos, entidades que financian concesiones y empresas de gestión de aparcamientos.",
@@ -138,7 +144,7 @@
    "url": "https://moventis.com/es/news/moventia-inicia-la-operacion-del-servicio-de-transporte-urbano-de-la-meca/"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "autobus",
  "subsector": "autobús",
  "subtitle": "El proyecto completo suma 5.664 millones de riales, unos 1.510 millones de dólares, con financiación privada. El reparto por lotes no es público",

@@ -17,7 +17,13 @@
   "place": "Haifa"
  },
  "id": "hapag-lloyd-y-fimi-mejoran-su-plan-para-comprar-zim-c5hz",
- "image": null,
+ "image": {
+  "src": "img/hapag-lloyd-umm-qarn.jpg",
+  "alt": "Portacontenedores Umm Qarn, de Hapag-Lloyd, en una terminal",
+  "credit": "LN9267",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ummqarn_21-11-2021.jpg"
+ },
  "importancia": 2,
  "importancia_agente": 2,
  "key_data": [
@@ -52,7 +58,7 @@
  ],
  "next": "Decide el Gobierno israelí. ZIM espera cerrar en el primer trimestre de 2027; el plazo del contrato vence el 17 de febrero y puede ampliarse al 30 de junio.",
  "origen": "gestor",
- "published_at": "2026-12-19T15:07:00+01:00",
+ "published_at": "2026-12-22T12:24:00+01:00",
  "published_time": "15:07",
  "relevance": "MEDIA",
  "relevance_for": "Navieras, cargadores y transitarios con tráfico en el Mediterráneo oriental, terminales de contenedores e inversores del sector.",
@@ -95,7 +101,7 @@
    "url": "https://www.jpost.com/business-and-innovation/article-910082"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": null,
  "subsector": "marítimo",
  "subtitle": "El precio no cambia. La oferta amplía la naviera que quedaría en Israel, cuyo Gobierno todavía tiene que autorizar la operación",

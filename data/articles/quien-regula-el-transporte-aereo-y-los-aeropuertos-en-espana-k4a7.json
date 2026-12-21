@@ -21,7 +21,13 @@
   "place": "Madrid (Ministerio de Transportes y Movilidad Sostenible)"
  },
  "id": "quien-regula-el-transporte-aereo-y-los-aeropuertos-en-espana-k4a7",
- "image": null,
+ "image": {
+  "credit": "dalbera",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/72746018@N00/4684560779",
+  "src": "img/aeropuerto-terminal.jpg",
+  "alt": "Interior de una terminal de aeropuerto"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [

@@ -17,7 +17,13 @@
   "place": "Unión Europea"
  },
  "id": "los-accidentes-ferroviarios-mataron-a-746-personas-en-la-ue-r2fd",
- "image": null,
+ "image": {
+  "src": "img/paso-a-nivel-boveda.jpg",
+  "alt": "Paso a nivel ferroviario en Bóveda (Lugo)",
+  "credit": "Estevoaei",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Paso_a_nivel_en_B%C3%B3veda,_Lugo.jpg"
+ },
  "importancia": 2,
  "importancia_agente": 2,
  "key_data": [
@@ -57,7 +63,7 @@
  ],
  "next": "Eurostat prevé actualizar el artículo en diciembre de 2027. El desglose por país, incluido el de España, está en sus tablas, no en el texto.",
  "origen": "gestor",
- "published_at": "2026-12-21T08:20:00+01:00",
+ "published_at": "2026-12-22T12:56:00+01:00",
  "published_time": "08:20",
  "relevance": "MEDIA",
  "relevance_for": "Administradores de infraestructura, operadores ferroviarios, autoridades de seguridad y responsables de programas de supresión de pasos a nivel.",
@@ -84,7 +90,7 @@
    "url": "https://www.brusselstimes.com/2453158/eu-railway-deaths-steady-at-746-in-2025-despite-track-safety-concerns"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "ferrocarril",
  "subsector": "ferrocarril",
  "subtitle": "Nueve de cada diez víctimas fueron personas en las vías sin autorización o usuarios de pasos a nivel; los heridos graves suben un 8,4 %",

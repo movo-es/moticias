@@ -51,7 +51,7 @@ Este cambio es el mapa; no se aplica entero. Cada fila es un cambio hijo (`opens
 - [ ] `notas-de-prensa-v2` (sin entrevista): valoración IA y difusión opcional, pago en MOVO (Stripe), segmento «recibir comunicados».
 
 ## Semanas 5–7
-- [ ] `conocimiento-v1` (entrevista nº 11): proceso `moticias` en el motor de conocimiento de `movo-es/movo` (migración en ESE repositorio, con sus reglas), canales de MOTICIAS, piezas como fuentes secundarias reputadas, búsqueda semántica (`pgvector` + Voyage) filtrada por `fuente_usable()`, `/conocimiento-ingesta`, consulta con citas en `app.moticias.com/conocimiento` (corporativa) y API para Amarantia.
+- [x] (sustituida el 05-12-2026: la ingesta vive en `movo-es/conocimiento`) `conocimiento-v1` (entrevista nº 11): proceso `moticias` en el motor de conocimiento de `movo-es/movo` (migración en ESE repositorio, con sus reglas), canales de MOTICIAS, piezas como fuentes secundarias reputadas, búsqueda semántica (`pgvector` + Voyage) filtrada por `fuente_usable()`, `/conocimiento-ingesta`, consulta con citas en `app.moticias.com/conocimiento` (corporativa) y API para Amarantia.
 
 ## Semanas 8–10
 - [ ] `ediciones-a-medida-v2` (entrevista nº 12): perfiles, selector, página privada, correo, PDF con documento de revisión, `widget.js`; tres asociaciones piloto.

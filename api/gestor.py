@@ -235,7 +235,7 @@ def republicar(a, v):
 
 def resumen_pieza(a, prods):
     return {"id": a["id"], "title": a.get("title"), "date": a.get("date"), "section": a.get("section"), "kind": a.get("kind"),
-            "status": a.get("status"), "author": a.get("author"), "menciones": a.get("menciones") or [],
+            "status": a.get("status"), "sin_imagen": not a.get("image"), "author": a.get("author"), "menciones": a.get("menciones") or [],
             "candidatos": [c for c in M.candidatos(a, prods) if c["puntuacion"] is not None][:4]}
 
 
@@ -437,6 +437,30 @@ def republicar_y_marcar(pid):
     return {"ok": ok, "detalle": det}
 
 
+def cajas_en_web(max_n=4):
+    """Cajas de «Contenido patrocinado» que ya se ven en moticias.com y el gestor daba por no subidas (22-12-2026): la edición
+    publica desde una copia y la marca `en_web` se perdía. Se mira la página pública y, si la caja está, se anota. No publica nada."""
+    v, prods, hechas = vertical(), {p["id"]: p for p in productos()}, []
+    base = (v.get("url") or "https://www.moticias.com").rstrip("/")
+    todas = [json.load(open(p, encoding="utf-8")) for p in glob.glob(os.path.join(ROOT, "data", "articles", "*.json"))]
+    pend = [a for a in todas if a.get("status") == "publicado" and pendiente_web(a)]
+    for a in pend[:max_n]:
+        faltan = [m for m in a["menciones"] if m.get("estado") == "publicada" and not m.get("en_web")]
+        try:
+            req = urllib.request.Request("%s/%s/" % (base, a.get("slug") or a["id"]), headers={"User-Agent": "Moticias/1.0 (comprobador)"})
+            pagina = urllib.request.urlopen(req, timeout=10).read().decode("utf-8", "replace")
+        except Exception:  # noqa: BLE001
+            continue
+        if not all("utm_campaign=%s" % ((prods.get(m.get("producto")) or {}).get("utm_campaign") or "moticias-grupo-?") in pagina for m in faltan):
+            continue
+        ruta = "data/articles/%s.json" % a["id"]
+        actual, sha = leer(ruta)
+        if actual and sha and pendiente_web(actual) and G.marcar_en_web(actual):
+            escribir(ruta, actual, sha, "Patrocinio: %s, comprobada en la web" % a["id"])
+            hechas.append(a["id"])
+    return hechas
+
+
 def accion_producto(d):
     pid = d.get("id")
     ruta = "data/productos/%s.json" % pid
@@ -590,7 +614,7 @@ def subir_imagen_anuncio(ses, d):
     """Sube a Ghost la imagen de un banner. Llega ya compuesta en el navegador a la proporción exacta del formato, sin deformar:
     entera sobre bandas de color o recortada, según eligió quien la sube tras ver la vista previa. Devuelve su URL."""
     if not ("publicidad" in ses["permisos"] or "contratos" in ses["permisos"] or "proponer" in ses["permisos"]):
-        return 403, {"error": "tu perfil no sube imágenes de publicidad"}
+        return 403, {"error": "tu rol no sube imágenes de publicidad"}
     m = re.match(r"^data:image/(jpeg|png|webp);base64,(.+)$", str(d.get("datos") or ""), re.S)
     if not m:
         return 400, {"error": "la imagen tiene que ser JPG, PNG o WebP"}
@@ -916,7 +940,7 @@ def proximo_lunes_8():
     def desfase(dia):  # último domingo de marzo → último domingo de octubre: verano
         ult = lambda m: max(datetime.date(dia.year, m, d) for d in range(25, 32) if datetime.date(dia.year, m, d).weekday() == 6)  # noqa: E731
         return 2 if ult(3) <= dia < ult(10) else 1
-    hoy = (utc + datetime.timedelta(hours=1)).date()
+    hoy = (utc + datetime.timedelta(hours=desfase(utc.date()))).date()
     for n in range(0, 8):
         dia = hoy + datetime.timedelta(days=n)
         if dia.weekday() != 0:
@@ -1176,7 +1200,7 @@ def accion_voz(ses, d):
             return 502, {"error": str(e)}
         BD.registrar(quien, "voz_encargar", str(fila["id"]), {"tema": tema[:120]})
         return 200, {"ok": True, "id": fila["id"],
-                     "aviso": "Encargada. La redacción prepara el borrador en su próxima pasada (laborables, cada hora de 8 a 21) y lo deja aquí, pendiente de tu aprobación."}
+                     "aviso": "Encargada. La redacción la escribe en su próxima pasada (todos los días, cada hora de 8 a 21), te avisa y la deja programada: sale sola el lunes a las 08:00 si no la cambias o la retiras antes."}
     return 400, {"error": "acción desconocida"}
 
 
@@ -1547,7 +1571,7 @@ def accion_crm(ses, d):
             BD.actualizar("crm_pasos", {"id": "eq.%d" % int(d.get("paso_id"))}, {"hecho_at": datetime.datetime.now().astimezone().isoformat(), "hecho_por": quien})
         elif acc == "contrato":
             if "contratos" not in ses["permisos"]:
-                return 403, {"error": "tu perfil no ve los contratos"}
+                return 403, {"error": "tu rol no ve los contratos"}
             co = _limpio(d, CAMPOS_CONTRATO)
             if co.get("importe_cent") is not None:
                 co["importe_cent"] = int(round(float(str(co["importe_cent"]).replace(",", ".")) * 100)) if d.get("en_euros") else int(co["importe_cent"])
@@ -1673,7 +1697,7 @@ DOMINIOS = "data/fuentes/dominios.json"
 
 def accion_encargo(ses, d):
     """Texto o enlace pegado en el gestor → encargo para la redacción (rutina horaria). Opción 1: investiga y publica hoy.
-    Opción 2: además registra el dominio de la fuente con su clase. Solo el editor jefe publica directo; lo del editor y lo
+    Opción 2: además registra el dominio de la fuente con su clase. Lo del editor jefe se publica solo; lo del editor y lo
     que venga de un dominio no de confianza queda pendiente de su aprobación."""
     texto, enlace = str(d.get("texto") or "").strip(), str(d.get("enlace") or "").strip()
     if not enlace:
@@ -1705,7 +1729,7 @@ def accion_encargo(ses, d):
             nota = "el encargo está guardado, pero no pude registrar la fuente: %s" % nota
     BD.registrar(ses["nombre"], "encargo_noticia", str(fila["id"]), {"dominio": dom, "clase": clase, "publicacion": pub})
     return 200, {"ok": True, "id": fila["id"], "publicacion": pub, "fuente": nota,
-                 "aviso": ("La redacción la investiga y la publica en la próxima hora (laborables de 8 a 21)." if pub == "inmediata"
+                 "aviso": ("La redacción la investiga y la publica en la próxima hora (todos los días, de 8 a 21)." if pub == "inmediata"
                            else "La redacción la investiga y la deja escrita para que el editor jefe la apruebe.")}
 
 
@@ -1850,15 +1874,15 @@ def lanzar_barrido(ses, pista):
     if not token or not rid:
         # 16-11-2026: claude.ai solo ofrece el activador «Programación», así que no hay disparo por API. El barrido
         # queda encargado en la base privada (barridos_pedidos, migración 016) y lo recoge la siguiente tarea que corre:
-        # la pasada horaria de retoques y noticias del gestor (laborables, 8 a 21) o la batida de fin de semana (11:00 y 17:30).
+        # la pasada horaria de retoques y noticias del gestor (todos los días, de 8 a 21; 22-11-2026).
         try:
             fila = BD.insertar("barridos_pedidos", {"pedido_por": (ses.get("nombre") or ses.get("perfil") or "gestor")[:120],
                                                     "perfil": (ses.get("perfil") or "")[:40] or None, "pista": pista or None})[0]
         except Exception as e:
             return 502, {"error": "no pude encargar el barrido: %s" % e}
         return 200, {"ok": True, "cola": True, "hora": hora, "id": fila.get("id"),
-                     "mensaje": "Barrido encargado a las %s. Empieza en la próxima pasada de la redacción (laborables, cada hora de 8 a 21; "
-                                "sábados y domingos, 11:00 y 17:30). El resultado llega como aviso al móvil." % hora}
+                     "mensaje": "Barrido encargado a las %s. Empieza en la próxima pasada de la redacción (todos los días, cada hora de 8 a 21). "
+                                "El resultado llega como aviso al móvil." % hora}
     texto = ("Barrido a demanda pedido desde el gestor de app.moticias.com por %s (perfil %s) a las %s, hora de Madrid. "
              "Pista del editor: %s." % (ses.get("nombre") or "sin nombre", ses.get("perfil"), hora, pista or "ninguna"))
     req = urllib.request.Request(RUTINA_API % urllib.parse.quote(rid), method="POST", data=json.dumps({"text": texto}).encode("utf-8"),
@@ -1969,9 +1993,8 @@ def restaurables(q):
             if q and q not in (t + " " + ruta).lower():
                 continue
             out.append({"ruta": ruta, "titulo": t, "clase": nombre, "fecha": d.get("date") or d.get("updated_at") or "", "autor": d.get("author")})
-            if len(out) >= 60:
-                return out
-    return out
+    hoy = _hoy_madrid()  # lo último, arriba (22-12-2026); los plazos con fecha futura, detrás: ahí la fecha es la del plazo, no la del cambio
+    return sorted(out, key=lambda x: (str(x["fecha"])[:10] <= hoy, str(x["fecha"])), reverse=True)[:60]
 
 
 def versiones(ses, ruta):
@@ -2052,7 +2075,7 @@ def copia_recuperar(ses, d):
     v = vertical()
     tabla = str(d.get("tabla") or "")
     if tabla not in RS.tablas_permitidas(ses["perfil"], v):
-        return 403, {"error": "tu perfil no recupera datos de esa tabla"}
+        return 403, {"error": "tu rol no recupera datos de esa tabla"}
     st, r = copia_rpc("copia_recuperar", {"p_tabla": tabla, "p_fecha": d.get("fecha"), "p_clave": d.get("clave") or {},
                                           "p_campos": d.get("campos") or None})
     if st != 200:
@@ -2093,6 +2116,27 @@ def indice_al_dia():
     return {"ok": ok, "cambiado": ok, "piezas": len(out["piezas"]), "detalle": det}
 
 
+def _encolar_no_subidas(ids, max_n=8):
+    """Piezas publicadas en `data/` que nunca llegaron a la web (dos guías estuvieron una semana con el enlace roto, 22-12-2026):
+    se apuntan como subida pendiente y `web_reintentos` las sube. Solo si Ghost no las tiene de ninguna forma: un borrador es una
+    retirada y una programada tiene su hora. Una pieza ya apuntada en los últimos 7 días no se vuelve a apuntar."""
+    url, key = os.environ.get("GHOST_URL"), os.environ.get("GHOST_ADMIN_KEY")
+    if not ids or not url or not key or not BD.configurada():
+        return []
+    base, hechas, vistas = G.admin_base(url.rstrip("/")), [], subidas_fallidas()
+    for pid in ids[:max_n]:
+        if pid in vistas:
+            continue
+        try:
+            st, _ = G.api("GET", base + "/ghost/api/admin/posts/slug/%s/?fields=id,status" % urllib.parse.quote(pid), G.ghost_token(key))
+            if st == 404:
+                BD.registrar("cron", "redaccion_publicar", pid, {"ghost": False, "error": "publicada en el repositorio y no está en la web"})
+                hechas.append(pid)
+        except Exception:  # noqa: BLE001
+            continue
+    return hechas
+
+
 def secciones_vigilar():
     import export_search_index as X
     import secciones as SEC
@@ -2107,6 +2151,9 @@ def secciones_vigilar():
         en_ghost = None
     res = SEC.comprobar(X.construir(os.path.join(ROOT, "data")), servido, en_ghost, v)
     res["aviso"] = None
+    res["encoladas"] = _encolar_no_subidas(res.get("rotas") or [])
+    if res["encoladas"] and len(res["encoladas"]) == len(res["rotas"]) and len(res["problemas"]) == 1:
+        return res  # el único problema se está arreglando solo; si mañana sigue, llega el correo
     if res["problemas"] and BD.configurada():
         hoy = datetime.date.today().isoformat()
         try:
@@ -2254,11 +2301,21 @@ def sensores_al_dia(forzar=False):
         limite = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=36)).isoformat()
         grandes = [t for t in nuevos if t.get("grande") and (not t.get("publicado_at") or t["publicado_at"] >= limite)][:3]
         nombres = {m["id"]: m.get("nombre") or m["id"] for m in conf.get("medios") or []}
+        abiertas = []
+        if grandes:  # el mismo hecho contado por otro medio suma su aviso al que ya está, no abre otro tema (22-12-2026)
+            try:
+                hace = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=7)).isoformat()
+                abiertas = [x["clave_hecho"] for x in BD.leer("cola_temas", select="clave_hecho", rutina="eq.sensores", creado_at="gte." + hace,
+                                                              estado="in.(%s)" % ",".join(CO.ESTADOS_COLA + CO.ESTADOS_CONFIRMADOS)) if x.get("clave_hecho")]
+            except Exception:  # noqa: BLE001
+                pass
         for t in grandes:
             try:
                 fila = CO.normalizar({"titulo": t["titulo"][:300], "resumen": "Aviso automático del servidor: titular de %s con pinta de gran noticia. Sin verificar." % nombres.get(t["medio"], t["medio"]),
                                         "avisos": [{"texto": t["titulo"][:300], "fuente": nombres.get(t["medio"], t["medio"]), "url": t["url"], "fecha": (t.get("publicado_at") or marca)[:10]}],
                                         "importancia_agente": 4, "fiabilidad": "secundaria"}, rutina="sensores")
+                fila["clave_hecho"] = CO.clave_parecida(fila["clave_hecho"], abiertas)
+                abiertas.append(fila["clave_hecho"])
                 CO.proponer([fila])
                 BD.actualizar("sensores_titulares", {"id": "eq.%s" % t["id"]}, {"avisado": True})
                 avisos.append(t["titulo"][:120])
@@ -2347,14 +2404,14 @@ def _cola_sincronizar(temas):
         if nuevo != t["estado"] or (e.get("pieza") and e["pieza"] != t.get("pieza")):
             cambios = {"estado": nuevo, "pieza": e.get("pieza") or t.get("pieza"), "actualizado_at": _ahora_iso()}
             if nuevo in ("sin_fuente", "archivado"):
-                cambios["motivo"] = (e.get("resultado") or "")[:1000] or ("sin fuente primaria" if nuevo == "sin_fuente" else "descartado por la redacción")
+                cambios["motivo"] = (e.get("resultado") or "")[:1000] or ("sin fuente fiable" if nuevo == "sin_fuente" else "descartado por la redacción")
             BD.actualizar("cola_temas", {"id": "eq.%s" % t["id"]}, cambios)
             t.update(cambios)
 
 
 def cola_listar(ses, pestana):
     if not CO.puede(ses["perfil"], "ver"):
-        return 403, {"error": "tu perfil no ve la cola"}
+        return 403, {"error": "tu rol no ve la cola"}
     if not BD.configurada():
         return 503, {"error": "la base privada no está conectada"}
     if pestana == "cola":
@@ -2435,7 +2492,7 @@ def cola_accion(ses, d):
     op, perfil, quien = d.get("op"), ses["perfil"], ses["nombre"]
     if op == "proponer":
         if not CO.puede(perfil, "proponer"):
-            return 403, {"error": "tu perfil no propone temas"}
+            return 403, {"error": "tu rol no propone temas"}
         try:
             fila = CO.normalizar(d.get("tema") or {}, perfil=perfil, nombre=quien)
         except ValueError as e:
@@ -2458,13 +2515,12 @@ def cola_accion(ses, d):
         return 400, {"error": "acción desconocida"}
     negados = [t["id"] for t in temas if not CO.puede(perfil, permiso, t, quien)]
     if negados:
-        return 403, {"error": "tu perfil no puede hacer eso con %s" % ("ese tema" if len(negados) == 1 else "%d de esos temas" % len(negados))}
+        return 403, {"error": "tu rol no puede hacer eso con %s" % ("ese tema" if len(negados) == 1 else "%d de esos temas" % len(negados))}
     hechos, avisos = [], []
     if op == "confirmar":
         malos = [t for t in temas if t["fiabilidad"] == "sin_confirmar"]
         if malos:
             return 409, {"error": "hay %d tema(s) sin confirmar: busca antes una fuente mejor" % len(malos)}
-        hoy = CO.hoy_madrid()
         for t in temas:
             if t["estado"] not in CO.ESTADOS_COLA:
                 continue
@@ -2472,12 +2528,8 @@ def cola_accion(ses, d):
             BD.actualizar("cola_temas", {"id": "eq.%s" % t["id"]}, {"estado": "confirmado", "actualizado_at": _ahora_iso(),
                                                                   "historial": _hist(t, quien, "confirmado: encargo %s a la redacción" % e["id"])})
             hechos.append(t["id"])
-            if not CO.laborable(hoy) and (t.get("importancia") or 0) >= 5:
-                st, r = lanzar_barrido(ses, "Tema confirmado en la cola (importancia 5): %s" % t["titulo"][:200])
-                avisos.append(("batida de grandes noticias encargada: empieza en la próxima pasada (11:00 o 17:30)" if r.get("cola") else "batida de grandes noticias lanzada")
-                               if st == 200 else "no pude lanzar la batida: %s" % r.get("error"))
-        if not CO.laborable(hoy) and not avisos:
-            avisos.append("hoy no es laborable: la redacción lo escribe el próximo laborable")
+        if hechos:  # la redacción pasa todos los días (22-11-2026): ni batida aparte ni espera al laborable
+            avisos.append("la redacción lo escribe en su próxima pasada (todos los días, cada hora de 8 a 21)")
     elif op == "importancia":
         delta = int(d.get("delta") or 0)
         motivo = str(d.get("motivo") or "").strip()[:500] or None
@@ -2801,7 +2853,8 @@ def inicio(ses):
     except Exception:  # noqa: BLE001
         pass
     if BD.configurada():
-        for k, f in (("cola_nuevos", lambda: len(BD.leer("cola_temas", select="id", estado="in.(nuevo,propuesto)", limit="500"))),
+        ve_cola = ses["perfil"] in ("superadmin", "editor", "comercial")  # la oficina no entra en la cola: sin cifra que no pueda abrir
+        for k, f in (("cola_nuevos", lambda: len(BD.leer("cola_temas", select="id", estado="in.(nuevo,propuesto)", limit="500")) if ve_cola else None),
                      ("pasos_hoy", lambda: len(BD.leer("crm_pasos", select="id", hecho_at="is.null", fecha="lte." + datetime.date.today().isoformat(), limit="500")) if "crm" in per else None),
                      ("publicidad_caidos", lambda: len({x["anuncio"] for x in BD.leer("pub_comprobaciones", select="anuncio,ok", at="gte." + (datetime.date.today() - datetime.timedelta(days=1)).isoformat(), ok="eq.false", limit="500")}))):
             try:
@@ -3027,6 +3080,14 @@ class handler(BaseHTTPRequestHandler):
             if not sec or not hmac.compare_digest(self.headers.get("Authorization") or "", "Bearer " + sec):
                 return self._enviar(401, {"error": "solo el cron"})
             r = reintentar_subidas()
+            try:  # la cola refleja lo que ya hizo la redacción aunque nadie la abra (22-12-2026)
+                _cola_sincronizar(BD.leer("cola_temas", select="id,estado,pieza", estado="in.(confirmado,en_redaccion,para_aprobar)", limit="300"))
+            except Exception:  # noqa: BLE001
+                pass
+            try:
+                cajas_en_web()
+            except Exception:  # noqa: BLE001
+                pass
             try:
                 r = {"reintentos": r, "cola": cola_confirmar_solos()}
             except Exception as e:  # noqa: BLE001
@@ -3111,7 +3172,7 @@ class handler(BaseHTTPRequestHandler):
                 return self._enviar(200, r)
             if a == "miembros":
                 if "suscriptores" not in per:
-                    return self._enviar(403, {"error": "tu perfil no ve los suscriptores"})
+                    return self._enviar(403, {"error": "tu rol no ve los suscriptores"})
                 return self._enviar(200, miembros(q, "equipo" in per))
             if a == "piezas":
                 return self._enviar(200, {"piezas": piezas(int(q.get("dias") or 14))})
@@ -3127,7 +3188,7 @@ class handler(BaseHTTPRequestHandler):
                 return self._enviar(200, informe_firma())
             if a in ("restaurables", "versiones", "version", "copia_fechas", "copia_diferencias"):
                 if "restaurar" not in per:
-                    return self._enviar(403, {"error": "tu perfil no restaura"})
+                    return self._enviar(403, {"error": "tu rol no restaura"})
                 if a == "restaurables":
                     return self._enviar(200, {"documentos": restaurables(q.get("q")), "tablas": RS.tablas_permitidas(ses["perfil"], vertical())})
                 if a == "versiones":
@@ -3139,7 +3200,7 @@ class handler(BaseHTTPRequestHandler):
                 if a == "copia_fechas":
                     return self._enviar(*copia_rpc("copia_fechas", {}))
                 if q.get("tabla") not in RS.tablas_permitidas(ses["perfil"], vertical()):
-                    return self._enviar(403, {"error": "tu perfil no recupera datos de esa tabla"})
+                    return self._enviar(403, {"error": "tu rol no recupera datos de esa tabla"})
                 return self._enviar(*copia_rpc("copia_diferencias", {"p_tabla": q.get("tabla"), "p_fecha": q.get("fecha"), "p_limite": 200}))
             if a == "copias":
                 if "equipo" not in per:
@@ -3170,7 +3231,7 @@ class handler(BaseHTTPRequestHandler):
                 return
             if a == "comprobaciones_csv":  # historial auditable de un enlace (cambio comprobador-diario)
                 if "publicidad" not in per and "contratos" not in per:
-                    return self._enviar(403, {"error": "tu perfil no ve el seguimiento de la publicidad"})
+                    return self._enviar(403, {"error": "tu rol no ve el seguimiento de la publicidad"})
                 if not S.ID_OK.match(q.get("anuncio", "")) or not BD.configurada():
                     return self._enviar(400, {"error": "¿qué caja?"})
                 csv = S.comprobaciones_csv(q["anuncio"], int(q.get("dias") or 30))
@@ -3185,11 +3246,11 @@ class handler(BaseHTTPRequestHandler):
                 return
             if a == "seguimiento":
                 if "publicidad" not in per and "contratos" not in per:
-                    return self._enviar(403, {"error": "tu perfil no ve el seguimiento de la publicidad"})
+                    return self._enviar(403, {"error": "tu rol no ve el seguimiento de la publicidad"})
                 return self._enviar(200, S.panel(int(q.get("dias") or 30)))
             if a == "encargos":
                 if "proponer" not in per and "redaccion" not in per:
-                    return self._enviar(403, {"error": "tu perfil no encarga noticias"})
+                    return self._enviar(403, {"error": "tu rol no encarga noticias"})
                 filas = BD.leer("encargos_gestor", select="id,texto,enlace,dominio,clase_fuente,pedido_por,perfil,publicacion,estado,pieza,resultado,creado_at,cerrado_at",
                                 order="creado_at.desc", limit="30") if BD.configurada() else []
                 for f in filas:
@@ -3210,14 +3271,14 @@ class handler(BaseHTTPRequestHandler):
                                           "pagina": "https://%s%s" % (vertical().get("domain", "www.moticias.com"), _voz_cfg().get("pagina") or "/la-voz-del-editor/")})
             if a == "agenda":  # pestaña «Agenda»: cola, publicados, por confirmar y retirados (todos los perfiles la ven; publica el editor jefe)
                 if "proponer" not in per and "piezas" not in per:
-                    return self._enviar(403, {"error": "tu perfil no ve la agenda"})
+                    return self._enviar(403, {"error": "tu rol no ve la agenda"})
                 v = vertical()
                 return self._enviar(200, dict(AG.estado_de_cola(), cfg={k: v["agenda"][k] for k in ("temas", "formatos", "modalidades", "publicos", "estados")},
                                               territorios=[{"id": t["id"], "nombre": t["nombre"]} for t in v["taxonomia"]["territorios"] if t.get("tipo") == "ccaa"],
                                               jefe="piezas" in per, bd=BD.configurada()))
             if a == "agenda_organizadores":
                 if "crm" not in per:
-                    return self._enviar(403, {"error": "tu perfil no entra en el CRM"})
+                    return self._enviar(403, {"error": "tu rol no entra en el CRM"})
                 if not BD.configurada():
                     return self._enviar(503, {"error": "la base privada no está conectada"})
                 return self._enviar(200, AG.organizadores())
@@ -3236,7 +3297,7 @@ class handler(BaseHTTPRequestHandler):
                 return self._enviar(200, {"anuncios": anuncios(), "publicidad": vertical().get("publicidad") or {}})
             if a in ("crm_resumen", "crm_cuentas", "crm_cuenta"):
                 if "crm" not in per:
-                    return self._enviar(403, {"error": "tu perfil no entra en el CRM"})
+                    return self._enviar(403, {"error": "tu rol no entra en el CRM"})
                 if not BD.configurada():
                     return self._enviar(503, {"error": "la base privada del CRM aún no está conectada"})
                 if a == "crm_resumen":
@@ -3247,7 +3308,7 @@ class handler(BaseHTTPRequestHandler):
                 return self._enviar(200 if r else 404, r or {"error": "cuenta no encontrada"})
             if a in ("prensa_resumen", "prensa_medios", "prensa_medio", "prensa_envio", "prensa_destinatarios"):
                 if "crm" not in per:
-                    return self._enviar(403, {"error": "tu perfil no entra en prensa"})
+                    return self._enviar(403, {"error": "tu rol no entra en prensa"})
                 if not BD.configurada():
                     return self._enviar(503, {"error": "la base privada aún no está conectada"})
                 if a == "prensa_resumen":
@@ -3391,7 +3452,7 @@ class handler(BaseHTTPRequestHandler):
             return self._enviar(*accion_retoque(ses, d))
         if a == "mencion":
             if "piezas" not in per and "proponer" not in per:
-                return self._enviar(403, {"error": "tu perfil no toca las cajas de las piezas"})
+                return self._enviar(403, {"error": "tu rol no toca las cajas de las piezas"})
             return self._enviar(*accion_mencion(ses["nombre"], d, publica="piezas" in per))
         if a in ("republicar", "republicar_pendientes") and "piezas" not in per:
             return self._enviar(403, {"error": "solo el editor jefe sube cambios a la web"})
@@ -3417,7 +3478,7 @@ class handler(BaseHTTPRequestHandler):
             return self._enviar(*accion_producto(d))
         if a == "anuncio":
             if "publicidad" not in per and "proponer" not in per:
-                return self._enviar(403, {"error": "tu perfil no toca la publicidad"})
+                return self._enviar(403, {"error": "tu rol no toca la publicidad"})
             return self._enviar(*accion_anuncio(ses, d))
         if a == "equipo":
             if "equipo" not in per:
@@ -3425,7 +3486,7 @@ class handler(BaseHTTPRequestHandler):
             return self._enviar(*accion_equipo(ses, d, self._base()))
         if a == "crm":
             if "crm" not in per:
-                return self._enviar(403, {"error": "tu perfil no entra en el CRM"})
+                return self._enviar(403, {"error": "tu rol no entra en el CRM"})
             if not BD.configurada():
                 return self._enviar(503, {"error": "la base privada del CRM aún no está conectada"})
             return self._enviar(*accion_crm(ses, d))
@@ -3438,7 +3499,7 @@ class handler(BaseHTTPRequestHandler):
             return self._enviar(200, {"resultados": r})
         if a == "encargo":
             if "proponer" not in per and "redaccion" not in per:
-                return self._enviar(403, {"error": "tu perfil no encarga noticias"})
+                return self._enviar(403, {"error": "tu rol no encarga noticias"})
             if ses["perfil"] not in ("superadmin", "editor"):
                 return self._enviar(403, {"error": "encargan noticias el editor y el editor jefe"})
             if not BD.configurada():
@@ -3466,7 +3527,7 @@ class handler(BaseHTTPRequestHandler):
             return self._enviar(200, {"ok": ok, "detalle": det[:300], "para": para, "remitentes": [r[0] for r in M.remitentes_avisos(v)]})
         if a in ("restaurar_version", "copia_recuperar"):
             if "restaurar" not in per:
-                return self._enviar(403, {"error": "tu perfil no restaura"})
+                return self._enviar(403, {"error": "tu rol no restaura"})
             if a == "restaurar_version":
                 return self._enviar(*restaurar_version(ses, d))
             if not BD.configurada():
@@ -3474,16 +3535,16 @@ class handler(BaseHTTPRequestHandler):
             return self._enviar(*copia_recuperar(ses, d))
         if a == "prensa":
             if "crm" not in per:
-                return self._enviar(403, {"error": "tu perfil no entra en prensa"})
+                return self._enviar(403, {"error": "tu rol no entra en prensa"})
             if not BD.configurada():
                 return self._enviar(503, {"error": "la base privada aún no está conectada"})
             return self._enviar(*accion_prensa(ses, d, self._base()))
         if a == "miembro":
             if "crm" not in per:
-                return self._enviar(403, {"error": "tu perfil no cambia los suscriptores"})
+                return self._enviar(403, {"error": "tu rol no cambia los suscriptores"})
             return self._enviar(*accion_miembro(ses, d))
         if a == "barrido":
             if "barrido" not in per:
-                return self._enviar(403, {"error": "tu perfil no lanza barridos de noticias"})
+                return self._enviar(403, {"error": "tu rol no lanza barridos de noticias"})
             return self._enviar(*lanzar_barrido(ses, d.get("pista")))
         return self._enviar(404, {"error": "acción desconocida"})

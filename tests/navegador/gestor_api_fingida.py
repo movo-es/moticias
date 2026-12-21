@@ -1,5 +1,5 @@
 """Servidor de pruebas: sirve el gestor real y finge la API. Sin red, sin datos reales fuera del texto de la pieza."""
-import json, sys, http.server, urllib.parse, threading
+import json, os, sys, http.server, urllib.parse, threading
 RAIZ = sys.argv[1]; PUERTO = int(sys.argv[2])
 ART = json.load(open(RAIZ + "/data/articles/el-carbono-llega-al-surtidor-sin-su-contrapartida-r4tc.json", encoding="utf-8"))
 CAMPOS = ("title", "subtitle", "kicker", "summary", "body_md", "key_fact", "actors", "relevance_for", "why", "next")
@@ -20,6 +20,11 @@ class H(http.server.BaseHTTPRequestHandler):
         b = json.dumps(o).encode(); self.send_response(st); self.send_header("Content-Type", "application/json"); self.send_header("Content-Length", str(len(b))); self.end_headers(); self.wfile.write(b)
     def do_GET(self):
         u = urllib.parse.urlparse(self.path); q = dict(urllib.parse.parse_qsl(u.query))
+        if u.path.startswith("/gestor/guia/"):  # la guía común: el fichero de verdad (sin esto, el navegador leía HTML como si fuera el guion)
+            f = RAIZ + "/app/public" + urllib.parse.unquote(u.path)
+            if ".." in f or not os.path.isfile(f): return self._j(404, {"error": "no"})
+            b = open(f, "rb").read(); tipo = "application/json" if f.endswith(".json") else "text/javascript" if f.endswith(".js") else "text/html; charset=utf-8"
+            self.send_response(200); self.send_header("Content-Type", tipo); self.send_header("Content-Length", str(len(b))); self.end_headers(); return self.wfile.write(b)
         if u.path.startswith("/gestor"):
             b = open(RAIZ + "/app/public/gestor/index.html", "rb").read()
             self.send_response(200); self.send_header("Content-Type", "text/html; charset=utf-8"); self.send_header("Content-Length", str(len(b))); self.end_headers(); return self.wfile.write(b)

@@ -17,7 +17,13 @@
   "place": "Seattle (Estados Unidos)"
  },
  "id": "ups-encarga-20-cargueros-boeing-777-los-primeros-de-su-flota-k4ws",
- "image": null,
+ "image": {
+  "src": "img/ups-carguero-singapur.jpg",
+  "alt": "Avión carguero de UPS en el aeropuerto de Singapur",
+  "credit": "SBS6577P",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:N372UP_%40_Singapore_Changi.jpg"
+ },
  "importancia": 2,
  "importancia_agente": 2,
  "key_data": [
@@ -57,7 +63,7 @@
  ],
  "next": "Falta la certificación del 777-8F, de la que dependen doce de los veinte aviones. Tampoco se sabe si UPS ejercerá las ocho opciones ni qué aviones retirará.",
  "origen": "gestor",
- "published_at": "2026-12-20T09:40:00+01:00",
+ "published_at": "2026-12-22T15:20:00+01:00",
  "published_time": "09:40",
  "relevance": "MEDIA",
  "relevance_for": "Operadores de carga aérea y de paquetería urgente, transitarios y gestores de aeropuertos con tráfico de carga de largo radio.",
@@ -92,7 +98,7 @@
    "url": "https://www.freightwaves.com/news/ups-orders-boeing-777-freighter-aircraft-for-first-time"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "logistica-aire",
  "subsector": "carga aérea",
  "subtitle": "Son ocho 777F, que llegarán entre 2028 y 2029, y doce 777-8F, todavía sin fecha; hay opciones para ocho más",

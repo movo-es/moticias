@@ -16,11 +16,11 @@
  "geo": null,
  "id": "dos-meses-para-saber-que-se-llevaron-p7t2",
  "image": {
-  "alt": "Un tren AVE de Renfe",
-  "credit": "elandroid",
-  "license": "CC BY 2.0",
-  "source": "https://www.flickr.com/photos/26802171@N05/51757190735",
-  "src": "img/renfe-velaro-103.jpg"
+  "credit": "CARLOS TEIXIDOR CADENAS",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:AVE_en_Sevilla,_en_la_estaci%C3%B3n_de_Santa_Justa,_tren_Serie_100_de_Renfe.JPG",
+  "src": "img/ave-santa-justa-sevilla.jpg",
+  "alt": "Tren AVE en la estación de Sevilla-Santa Justa"
  },
  "importancia": 3,
  "importancia_agente": 3,

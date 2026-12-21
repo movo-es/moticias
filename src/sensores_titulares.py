@@ -16,6 +16,7 @@ import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36 MoticiasSensores/1.0"
+UA_PROPIO = "Moticias/1.0 (https://www.moticias.com; redaccion@moticias.com)"
 
 
 def vertical(nombre="movilidad"):
@@ -26,8 +27,15 @@ def plano(s):
     return unicodedata.normalize("NFKD", str(s or "")).encode("ascii", "ignore").decode().lower()
 
 
-def bajar(url, tope=3_000_000):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/html;q=0.9, */*;q=0.5",
+def bajar(url, tope=3_000_000, ua=None):
+    """Baja la página. Si el servidor corta o rechaza, se intenta una vez más presentándose solo como MOTICIAS: El Mercantil
+    cerraba la conexión a quien dice ser un navegador y admite a quien se identifica (22-12-2026; estuvo ciego desde el 29-11)."""
+    if ua is None:
+        try:
+            return bajar(url, tope, UA)
+        except (urllib.error.URLError, TimeoutError, OSError):
+            return bajar(url, tope, UA_PROPIO)
+    req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "application/rss+xml, application/xml, text/html;q=0.9, */*;q=0.5",
                                                "Accept-Language": "es-ES,es;q=0.9"})
     with urllib.request.urlopen(req, timeout=15) as r:
         raw = r.read(tope)

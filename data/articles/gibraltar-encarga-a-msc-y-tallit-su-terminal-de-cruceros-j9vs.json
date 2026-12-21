@@ -17,7 +17,13 @@
   "place": "Puerto de Gibraltar"
  },
  "id": "gibraltar-encarga-a-msc-y-tallit-su-terminal-de-cruceros-j9vs",
- "image": null,
+ "image": {
+  "src": "img/gibraltar-terminal-cruceros.jpg",
+  "alt": "Crucero atracado en la terminal de Gibraltar",
+  "credit": "Adam Cli",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:GibCruiseTerminal01.jpg"
+ },
  "importancia": 2,
  "importancia_agente": 2,
  "key_data": [
@@ -42,7 +48,7 @@
  ],
  "next": "Las obras empiezan en 2027, sin mes anunciado. Queda por conocer la inversión y la duración del contrato.",
  "origen": "gestor",
- "published_at": "2026-12-19T15:07:00+01:00",
+ "published_at": "2026-12-22T12:08:00+01:00",
  "published_time": "15:07",
  "relevance": "MEDIA",
  "relevance_for": "Navieras de cruceros, autoridades portuarias andaluzas, consignatarios, operadores de excursiones y turismo del Campo de Gibraltar.",
@@ -85,7 +91,7 @@
    "url": "https://www.elestrechodigital.com/en/2026/12/11/gibraltar-signs-agreement-with-ctl-maritime-and-tallit-alliance-to-build-and-operate-a-new-cruise-terminal"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "puertos",
  "subsector": "marítimo",
  "subtitle": "Sustituirá a la actual y ampliará el muelle para los buques más recientes. Las obras empezarán en 2027; no se conocen la inversión ni el plazo",

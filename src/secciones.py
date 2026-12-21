@@ -81,7 +81,7 @@ def comprobar(esperado_ix, servido_ix, en_ghost, v, hoy=None):
     rs = reglas(v)
     hoy = hoy or datetime.date.today().isoformat()
     esp, ser = reparto(esperado_ix, rs), reparto(servido_ix or {"piezas": []}, rs)
-    problemas, notas, resumen = [], [], {}
+    problemas, notas, resumen, rotas = [], [], {}, []
     dias = int((v.get("secciones_web") or {}).get("aviso_dias_sin_novedad") or 14)
     for s in rs:
         ids_esp, ids_ser = {p["id"] for p in esp[s]}, {p["id"] for p in ser[s]}
@@ -99,7 +99,7 @@ def comprobar(esperado_ix, servido_ix, en_ghost, v, hoy=None):
         if rotas:
             problemas.append("%d pieza(s) del índice no están publicadas en moticias.com (enlace roto en su sección): %s." % (
                 len(rotas), ", ".join(rotas[:5]) + ("…" if len(rotas) > 5 else "")))
-    return {"problemas": problemas, "notas": notas, "secciones": resumen}
+    return {"problemas": problemas, "notas": notas, "secciones": resumen, "rotas": rotas}
 
 
 def navegador(rs, base="https://www.moticias.com"):

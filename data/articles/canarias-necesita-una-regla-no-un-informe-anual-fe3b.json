@@ -11,7 +11,13 @@
  "fiabilidad": "primaria",
  "firma_editor_jefe": true,
  "id": "canarias-necesita-una-regla-no-un-informe-anual-fe3b",
- "image": null,
+ "image": {
+  "credit": "CARLOS TEIXIDOR CADENAS",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:El_ferry_Volc%C3%A1n_de_Timanfaya,_saliendo_del_puerto_de_Santa_Cruz_de_Tenerife.JPG",
+  "src": "img/ferry-armas-volcan-timanfaya.jpg",
+  "alt": "Ferri Volcán de Timanfaya, de Naviera Armas"
+ },
  "importancia": 4,
  "importancia_agente": 4,
  "key_data": [

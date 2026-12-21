@@ -17,7 +17,13 @@
   "place": "Algeciras"
  },
  "id": "el-parlamento-europeo-aplaza-gibraltar-y-aduanas-pide-votar-r8mt",
- "image": null,
+ "image": {
+  "credit": "Diliff",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg",
+  "src": "img/parlamento-europeo-hemiciclo-estrasburgo.jpg",
+  "alt": "Hemiciclo del Parlamento Europeo en Estrasburgo"
+ },
  "importancia": 2,
  "importancia_agente": 2,
  "key_data": [

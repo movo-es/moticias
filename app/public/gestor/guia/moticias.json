@@ -164,7 +164,7 @@
      "texto": "Pega el texto o el enlace. La redacción horaria la investiga en fuente primaria."
     },
     {
-     "texto": "Te avisa cuando está publicada o si espera tu aprobación."
+     "texto": "Se publica sola y te avisa. Si es delicada, el aviso trae el enlace para retirarla."
     }
    ],
    "papeles": [
