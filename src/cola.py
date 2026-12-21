@@ -10,7 +10,7 @@ Reglas (decididas en la entrevista):
 - Solo el editor jefe confirma y publica. «Confirmar» es un encargo a la redacción horaria (`encargos_gestor`, que atiende
   /noticias-gestor): investiga en fuente primaria, escribe con el estándar de siempre y publica con las reglas de siempre
   (todo directo; lo crítico, con aviso para poder retirarlo). Sin fuente suficiente vuelve a la cola «Sin fuente».
-  La redacción trabaja todos los días de 8 a 21; importancia 5 lanza además la batida de grandes noticias.
+  La redacción trabaja todos los días de 8 a 21, también los temas de más importancia.
 - Desde el 18-12-2026 los temas «nuevo» con fiabilidad primaria o secundaria se confirman solos (cron `web_reintentos`,
   `cola_confirmar_solos` en api/gestor.py); «Confirmar» queda para lo que proponen otros perfiles.
 - Permisos: editor jefe todo; editor ve, propone, corrige etiquetas y sección, y archiva o recupera solo lo suyo;
