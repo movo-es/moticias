@@ -13,6 +13,10 @@
    "includeFiles": "{src,verticals,data/notas-de-prensa,data/articles}/**",
    "maxDuration": 120
   },
+  "api/amarantia.py": {
+   "includeFiles": "{src,verticals}/**",
+   "maxDuration": 60
+  },
   "api/agenda.py": {
    "includeFiles": "{src/**,verticals/**,data/eventos/**,portal/spain.js}",
    "maxDuration": 60
@@ -138,6 +142,10 @@
   {
    "source": "/feed/agenda.ics",
    "destination": "/api/agenda?a=ics"
+  },
+  {
+   "source": "/api/amarantia/v1/:ruta*",
+   "destination": "/api/amarantia?ruta=:ruta*"
   }
  ]
 }

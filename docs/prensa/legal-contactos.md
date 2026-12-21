@@ -36,3 +36,4 @@ Solo se usa la exportación oficial de los contactos de Rainer (`Connections.csv
 - Texto de información del art. 14 en el primer envío a periodistas.
 - Plazo de conservación de bajas y de registros de envío (propuesto: 24 meses para envíos; bajas, indefinido como lista de exclusión).
 - Encaje del resumen semanal B2C con la política de privacidad de `docs/legal/privacidad.md`.
+- Notas por cuenta de clientes de Amarantia (22-12-2026): hoy solo entran en ensayo, sin publicar ni enviar nada, en una tabla aparte (`prensa_pedidos_ensayo`) y sin guardar el contacto de prensa. Antes de difundirlas de verdad: quién responde ante el periodista, qué se le dice del origen y cuánto se conserva la nota.

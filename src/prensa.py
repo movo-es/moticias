@@ -108,7 +108,17 @@ def resumen():
             "colaboradores": sum(1 for f in filas if f.get("colaboracion") == "colaborador"),
             "coberturas": sum(f.get("coberturas") or 0 for f in filas), "tipos": tipos,
             "envios": BD.leer("prensa_envios", select="id,tipo,asunto,estado,creado_at,enviado_at,creado_por", order="id.desc", limit="15"),
+            "ensayos": ensayos(),
             "cfg": {"tipos": TIPOS_MEDIO, "ambitos": AMBITOS, "roles": ROLES, "envios": TIPOS_ENVIO, "colaboracion": COLABORACION}}
+
+
+def ensayos():
+    """Notas que Amarantia ha mandado en ensayo (api/amarantia.py): se valoran y se cuentan; ni se publican ni se envían."""
+    try:
+        return BD.leer("prensa_pedidos_ensayo", select="id,origen,organizacion,titulo,ficticio,asesor,recomendacion,estado,recibido_at",
+                       order="recibido_at.desc", limit="15")
+    except BD.ErrorBD:
+        return []
 
 
 def ficha(cid):

@@ -19,7 +19,9 @@ Lista de pendientes del proyecto (norma del centro, 07-12-2026): al fusionar un 
 - Alta gratuita con consentimientos separados y tema de Ghost versionado en `ghost/theme/` (de `publicar-en-ghost-v1`).
 - Partir el índice del buscador por años al pasar de 2 MB, previsto para 2028 (de `navegacion-y-buscador`).
 - Al abrir buq.es al público: activar su marca en `grupo.marcas` y publicar `src/ghost_grupo.py` (de `seguimiento-y-seo`).
-- Puerta para los sistemas de Amarantia y de moXo en `api/`, una sola con credencial por conexión (`docs/espejos/` de esos repositorios).
+- Puerta de Amarantia (`api/amarantia.py`, solo en ensayo), construida el 22-12-2026. La enciende Rainer con una misma llave en los dos lados: `AMARANTIA_LLAVE` en Vercel de MOTICIAS y `MOTICIAS_LLAVE` en Vercel de Amarantia, con `MOTICIAS_API_URL` = `https://app.moticias.com/api/amarantia/v1`. Sin ella contesta «sin configurar».
+- Difusión real de notas de clientes de Amarantia: decisión escrita de Rainer y abogado (`docs/prensa/legal-contactos.md` § 6). No está construida.
+- Puerta de moXo (titulares, huella, repercusión, notas en ensayo y patrocinios; espejo en su repositorio): faltan dos decisiones de Rainer, qué cuenta como «tragedia» y qué emisores entran.
 - Mandar la invitación del equipo por correo desde el gestor, como ya se manda el de recuperar la contraseña (de `equipo-gestor`).
 - Estilo `.contenido-patrocinado` dentro del tema de Ghost (`ghost/theme/`); hoy va en línea y funciona (de `patrocinios-en-linea`).
 - Inventario verificado de fuentes de Portugal e Iberoamérica en `docs/fuentes.md` (de `decisiones-20-11`).

@@ -1,0 +1,4 @@
+- [x] Migración 020, aplicada dos veces en una base local; sin llave no se lee nada y nadie borra
+- [x] `api/amarantia.py` y `tests/test_amarantia.py`
+- [x] Lista en la pestaña «Prensa» del gestor
+- [x] Contrato copiado, arquitectura, legal y pendientes al día
