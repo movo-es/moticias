@@ -137,3 +137,4 @@ Una línea por edición: fecha · número · apertura · análisis (ámbito) · 
 - 2026-12-21 · fuera de edición · desde el gestor · un-cuarto-de-los-autobuses-nuevos-de-la-ue-ya-son-de-cero-emisiones-z8qk (encargo 93; a la espera de foto)
 - 2026-12-21 · fuera de edición · desde el gestor · los-accidentes-ferroviarios-mataron-a-746-personas-en-la-ue-r2fd (encargo 94; a la espera de foto)
 - 2026-12-21 · fuera de edición · desde el gestor · easyjet-amplia-su-base-de-burdeos-y-mantiene-todo-el-ano-malaga-y-gran-canaria-k4tw (encargo 95; a la espera de foto)
+- 2026-12-21 · fuera de edición · desde el gestor · huelgas-en-el-transporte-quien-fija-los-servicios-minimos-q7hm (encargo 100; guía de referencia del SEO semanal)
