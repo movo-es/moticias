@@ -1,0 +1,3 @@
+- [x] `app/public/sitio/m.js`: etiqueta, párrafos, migas y apertura
+- [x] `app/public/prensa/index.html`: enlaces y aviso de datos
+- [x] Comprobado a 390 px sobre la web real con el script nuevo
