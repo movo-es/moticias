@@ -41,7 +41,7 @@
     ".mtx-hueco{margin:14px auto}.mtx-hueco.mtx-cab{max-width:1180px;padding:0 16px}.mtx-hueco .ad{margin:0}" +
     ".ad .ad-img{display:block;width:100%;height:auto;border-radius:6px;margin:0 0 8px}" +
     ".ad-logo{display:block;margin:0 0 10px;font:800 15px/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase}.ad-logo img{display:block;height:30px;width:auto;max-width:70%}" +
-    ".ad.mtx-neg{border-radius:10px;padding:16px 18px;border:0;font-family:system-ui,sans-serif}.ad.mtx-neg a{text-decoration:none}.ad.mtx-neg b{display:block;font:600 19px/1.2 Newsreader,Georgia,serif;margin:0 0 6px}.ad.mtx-neg .ad-p{display:block;font-size:14px;line-height:1.45;opacity:.9}.ad.mtx-neg .ad-label{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin:0 0 8px}.ad.mtx-neg a,.ad.mtx-neg b,.ad.mtx-neg .ad-p{color:inherit!important}.ad.mtx-neg .ad-label{color:inherit;opacity:.7}" +
+    ".ad.mtx-neg{border-radius:10px;padding:16px 18px;border:0;font-family:system-ui,sans-serif}.ad.mtx-neg a{text-decoration:none}.ad.mtx-neg b{display:block;font:600 19px/1.2 Newsreader,Georgia,serif;margin:0 0 6px}.ad.mtx-neg .ad-p{display:block;font-size:14px;line-height:1.45;opacity:.9}.ad.mtx-neg .ad-label{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;margin:0 0 8px}.ad.mtx-neg a,.ad.mtx-neg b,.ad.mtx-neg .ad-p{color:inherit!important}.ad.mtx-neg .ad-label{position:static;background:none;border:0;padding:0;color:inherit;opacity:.85}" +
     ".ad.mtx-neg .ad-cta{display:inline-block;margin-top:10px;background:#fff;color:#0d1b2a!important;border-radius:999px;padding:7px 14px;font:700 13px system-ui,sans-serif}" +
     ".mtx-ed{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;margin-left:6px;border-radius:50%;" +
     "font:13px/1 system-ui,sans-serif;color:#111;background:#f1efe8;border:1px solid #d9d6cc;text-decoration:none;vertical-align:middle;opacity:.45;transition:opacity .15s}" +
@@ -537,7 +537,7 @@
   // Marca por tipo en los listados (portada, secciones, etiquetas, búsqueda). En la propia pieza ya va en el cuerpo.
   var SLUG_TC = /^\/([a-z0-9]+(?:-[a-z0-9]+)*)\/?$/;
   css.textContent += ".mtx-tc{display:inline-block;margin:0 0 4px;font:600 10.5px/1.4 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#6b7280}" +
-    ".mtx-tc.t-editorial{color:#7a1f2b}.mtx-tc.t-nota_de_prensa{color:#6b7280;border:1px solid #e5e7eb;border-radius:4px;padding:0 5px}";
+    ".mtx-tc.t-editorial{color:#7a1f2b}.cover .lead .mtx-tc{color:#fff}.mtx-tc.t-nota_de_prensa{color:#6b7280;border:1px solid #e5e7eb;border-radius:4px;padding:0 5px}";
   function marcas(tc) {
     [].forEach.call(d.querySelectorAll("main h1 a[href], main h2 a[href], main h3 a[href], .lead h2 a, .second h3 a, .m-map-list a[href]"), function (a) {
       try { var u = new URL(a.href, location.href); } catch (e) { return; }
@@ -820,5 +820,24 @@
       s.innerHTML = j.legales.map(function (x) { return '<a href="/' + E(x.slug) + '/">' + E(x.nombre) + "</a>"; }).join(" · ");
       fin.insertBefore(s, fin.lastElementChild);
     }).catch(function () {});
+  })();
+  // ---------- 12. Lectura de la pieza: párrafos separados, migas y sección (auditoría del 22-12-2026) ----------
+  // El tema deja los párrafos pegados y, desde las etiquetas comunes, no reconoce la sección: salía «Portada ›» y «· Tema».
+  (function () {
+    var st = d.createElement("style");
+    st.textContent = ".article-main.gh-content>p{margin:0 0 1.05em}.article-main.gh-content>h2,.article-main.gh-content>h3{margin-top:1.4em}" +
+      "@media (max-width:860px){.lead .shade{background:linear-gradient(rgba(11,27,63,.3) 0%,rgba(11,27,63,.62) 35%,rgba(11,27,63,.95) 100%)}}";
+    d.head.appendChild(st);
+    var SEC = {tierra: "Tierra", mar: "Mar", aire: "Aire", logistica: "Logística", regulacion: "Regulación", licitaciones: "Licitaciones", analisis: "Análisis"};
+    var m = /(?:^|\s)tag-hash-(tierra|mar|aire|logistica|regulacion|licitaciones|analisis)(?=\s|$)/.exec(d.body.className);
+    var mi = d.querySelector(".article nav.crumbs, nav.crumbs"), k = d.querySelector(".article-head .kicker");
+    if (mi && /›\s*$/.test(mi.textContent)) {
+      if (m) { var a = d.createElement("a"); a.href = "/" + m[1] + "/"; a.textContent = SEC[m[1]]; mi.appendChild(a); }
+      else { var f = mi.querySelector("span"); if (f) f.remove(); }
+    }
+    if (k && /^\s*·/.test(k.textContent)) k.textContent = (m ? SEC[m[1]] + " · " : "") + k.textContent.replace(/^\s*·\s*/, "");
+    [].forEach.call(d.querySelectorAll(".kicker"), function (x) {
+      if (!x.children.length && /^\s*·|·\s*$/.test(x.textContent)) x.textContent = x.textContent.replace(/^\s*·\s*|\s*·\s*$/g, "");
+    });
   })();
 })();
