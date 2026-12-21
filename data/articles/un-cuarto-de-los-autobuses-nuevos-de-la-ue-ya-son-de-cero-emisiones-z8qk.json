@@ -1,0 +1,119 @@
+{
+ "actors": "Eurostat, la oficina estadística de la Unión Europea, que publica las matriculaciones por tipo de motorización. Los países con más y menos cuota de cero emisiones en el autobús.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Uno de cada cuatro autobuses y autocares que se matricularon en la Unión Europea en 2025 no tenía emisiones de escape. Eurostat situó esa cuota en el 24,8 %, siete puntos más que el 17,8 % de 2024, en los datos que difundió el 15 de diciembre y que recogieron ese día [The Brussels Times](https://www.brusselstimes.com/2451398/eu-sees-sharp-rise-in-zero-emission-buses-but-cyprus-stays-at-0) y al día siguiente [Sustainable Bus](https://www.sustainable-bus.com/news/eurostat-share-electric-buses-25-percent-europe-2025/). En 2015 era el 0,8 %.\n\n## Más que en ninguna otra categoría\n\nEl autobús es el segmento con mayor proporción de cero emisiones. En 2025 la cuota fue del 17,3 % en los turismos, del 9,5 % en los camiones ligeros, del 7,6 % en los pesados y del 1,5 % en las cabezas tractoras.\n\n## Diferencias entre países\n\n- **A la cabeza**: Países Bajos (71,9 %), Dinamarca (71,5 %) y Rumanía (56,7 %).\n- **A la cola**: Chipre (0 %), Estonia (0,9 %) y Malta (1,1 %).\n\nEl dato de España no aparece en lo difundido. Las dos fuentes coinciden en todas las cifras. La cifra de Eurostat no es la de la patronal europea de fabricantes, que mide las ventas con otro criterio.\n\n## Nota metodológica\n\nLa comunicación original de Eurostat no estaba accesible al redactar esta pieza. Las cifras se apoyan en dos medios profesionales que la citan y coinciden entre sí. «Cero emisiones» se refiere a vehículos sin emisiones de escape.",
+ "campaign": null,
+ "date": "2026-12-21",
+ "encargo_gestor": 93,
+ "event_date": "2026-12-15",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 50.8503,
+  "lon": 4.3517,
+  "place": "Unión Europea"
+ },
+ "id": "un-cuarto-de-los-autobuses-nuevos-de-la-ue-ya-son-de-cero-emisiones-z8qk",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Cuota de cero emisiones en autobuses y autocares nuevos, UE, 2025",
+   "source": "Eurostat, según The Brussels Times y Sustainable Bus, 15 y 16-12-2026",
+   "value": "24,8 %"
+  },
+  {
+   "label": "La misma cuota en 2024",
+   "source": "Eurostat, según The Brussels Times y Sustainable Bus",
+   "value": "17,8 %"
+  },
+  {
+   "label": "Países Bajos y Dinamarca, 2025",
+   "source": "Eurostat, según The Brussels Times y Sustainable Bus",
+   "value": "71,9 % y 71,5 %"
+  },
+  {
+   "label": "Turismos nuevos de cero emisiones, UE, 2025",
+   "source": "Eurostat, según The Brussels Times y Sustainable Bus",
+   "value": "17,3 %"
+  }
+ ],
+ "key_fact": "24,8 % de cero emisiones en las matriculaciones de autobuses y autocares de la UE en 2025",
+ "kicker": "Autobús · Unión Europea",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "El dato de España no figura en lo difundido; habrá que consultarlo en la tabla de Eurostat. Las cifras de 2026 llegarán en el último trimestre de 2027.",
+ "origen": "gestor",
+ "published_at": "2026-12-21T08:20:00+01:00",
+ "published_time": "08:20",
+ "relevance": "MEDIA",
+ "relevance_for": "Operadores de autobús urbano e interurbano, fabricantes y carroceros, autoridades de transporte que licitan flotas y gestores de fondos para la renovación del parque.",
+ "review_note": "La comunicación de Eurostat del 15 de diciembre no estaba accesible; la pieza se apoya en dos medios profesionales que la citan con cifras idénticas. Sin dato de España en lo publicado.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Eurostat: uno de cada cuatro autobuses y autocares matriculados en la UE en 2025 fue de cero emisiones. Países a la cabeza y a la cola.",
+ "seo_title": "Autobuses de cero emisiones: 24,8 % en la UE en 2025",
+ "sources": [
+  {
+   "accessed": "2026-12-21",
+   "kind": "medio",
+   "outlet": "The Brussels Times",
+   "published": "2026-12-15",
+   "title": "EU sees sharp rise in zero-emission buses, but Cyprus stays at 0%",
+   "url": "https://www.brusselstimes.com/2451398/eu-sees-sharp-rise-in-zero-emission-buses-but-cyprus-stays-at-0"
+  },
+  {
+   "accessed": "2026-12-21",
+   "kind": "medio",
+   "outlet": "Sustainable Bus",
+   "published": "2026-12-16",
+   "title": "Eurostat: zero-emission buses and coaches reach 24.8% of EU registrations in 2025, up from 17.8%",
+   "url": "https://www.sustainable-bus.com/news/eurostat-share-electric-buses-25-percent-europe-2025/"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "autobus",
+ "subsector": "autobús",
+ "subtitle": "La cuota sube del 17,8 % al 24,8 % en un año, según Eurostat; Países Bajos y Dinamarca superan el 70 % y Chipre se queda en cero",
+ "summary": "Los autobuses y autocares sin emisiones de escape fueron el 24,8 % de las matriculaciones nuevas de la UE en 2025, frente al 17,8 % de 2024, según los datos que Eurostat difundió el 15 de diciembre. Es la categoría de vehículo con mayor cuota de cero emisiones, por delante del turismo. Países Bajos y Dinamarca pasan del 70 %; Chipre no matriculó ninguno.",
+ "tags": [
+  "Eurostat",
+  "autobús eléctrico",
+  "cero emisiones",
+  "matriculaciones",
+  "descarbonización",
+  "Países Bajos"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2015",
+   "text": "El 0,8 % de los autobuses y autocares nuevos de la UE son de cero emisiones"
+  },
+  {
+   "date": "2024",
+   "text": "La cuota llega al 17,8 %"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Eurostat difunde el dato de 2025: 24,8 %"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Uno de cada cuatro autobuses y autocares matriculados en la UE en 2025 fue de cero emisiones",
+ "why": "Mide el ritmo real de la transición del autobús en Europa: la categoría avanza más deprisa que el coche, el camión ligero o el pesado, y las diferencias entre países son enormes."
+}

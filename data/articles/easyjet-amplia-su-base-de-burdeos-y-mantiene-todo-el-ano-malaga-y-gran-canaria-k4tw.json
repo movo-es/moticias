@@ -1,0 +1,108 @@
+{
+ "actors": "easyJet, que tiene en Burdeos-Mérignac una de sus bases en Francia, y el aeropuerto de Burdeos-Mérignac.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "easyJet sumará un quinto avión a su base de Burdeos-Mérignac en la primavera de 2027, según el [anuncio del aeropuerto](https://www.bordeaux.aeroport.fr/node/8982) del 17 de diciembre. La ampliación lleva consigo una ruta nueva a Venecia y que las líneas a Gran Canaria, Málaga, Agadir y Nápoles se operen todo el año.\n\n## Lo que cambia\n\n- **Venecia**: desde el 30 de junio de 2027, dos vuelos semanales (miércoles y domingos en verano; jueves y domingos en invierno).\n- **Líneas anuales**: Gran Canaria, Málaga, Agadir y Nápoles. El aeropuerto habla de una anualización «ya bien encaminada» y no da fecha de inicio ni frecuencias.\n- **Más frecuencias**: el anuncio cita refuerzos en otras rutas de la base, como Atenas, Rabat y Roma.\n\nSegún recogió [Air Journal](https://www.air-journal.fr/en/2026-12-17-easyjet-is-expanding-its-operations-at-its-bordeaux-hub-a-fifth-aircraft-venice-and-four-routes-operating-all-year-round-from-2027-5282271.html), Gran Canaria y Málaga se venden como rutas de todo el año desde que se abrieron; la novedad es el compromiso de mantenerlas con el avión adicional. El aeropuerto no da cifras de plazas ni de viajeros.",
+ "campaign": null,
+ "date": "2026-12-21",
+ "encargo_gestor": 95,
+ "event_date": "2026-12-17",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 44.8283,
+  "lon": -0.7156,
+  "place": "Burdeos (Francia)"
+ },
+ "id": "easyjet-amplia-su-base-de-burdeos-y-mantiene-todo-el-ano-malaga-y-gran-canaria-k4tw",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Aviones de easyJet basados en Burdeos desde la primavera de 2027",
+   "source": "Aeropuerto de Burdeos-Mérignac, 17-12-2026",
+   "value": "5"
+  },
+  {
+   "label": "Inicio de la ruta Burdeos-Venecia",
+   "source": "Aeropuerto de Burdeos-Mérignac, 17-12-2026",
+   "value": "30-06-2027, 2 vuelos semanales"
+  }
+ ],
+ "key_fact": "Quinto avión basado en Burdeos-Mérignac desde la primavera de 2027",
+ "kicker": "Aerolíneas · Francia y España",
+ "kind": "noticia",
+ "medio": "aire",
+ "modo": "aire",
+ "modos": [
+  "aerolineas",
+  "aeropuertos"
+ ],
+ "next": "La ruta a Venecia empezará el 30 de junio de 2027 con dos vuelos semanales. El aeropuerto no ha dado frecuencias para Málaga y Gran Canaria.",
+ "origen": "gestor",
+ "published_at": "2026-12-21T08:20:00+01:00",
+ "published_time": "08:20",
+ "relevance": "MEDIA",
+ "relevance_for": "Aeropuertos de Málaga y Gran Canaria, destinos turísticos andaluces y canarios, y competidores en el mercado entre el suroeste de Francia y España.",
+ "review_note": "Hecho del 17 de diciembre de 2026, contado desde el anuncio del aeropuerto. Sin frecuencias ni fecha de inicio de la operación anual en las rutas españolas.",
+ "risk": "rutinaria",
+ "section": "aire",
+ "seo_description": "easyJet basará un quinto avión en Burdeos en 2027, abrirá Venecia y mantendrá todo el año las rutas a Málaga y Gran Canaria.",
+ "seo_title": "easyJet: quinto avión en Burdeos y vuelos todo el año a Málaga",
+ "sources": [
+  {
+   "accessed": "2026-12-21",
+   "kind": "oficial",
+   "outlet": "Aeropuerto de Burdeos-Mérignac",
+   "published": "2026-12-17",
+   "title": "Un 5ème avion easyJet basé à Bordeaux et une nouvelle ligne vers Venise",
+   "url": "https://www.bordeaux.aeroport.fr/node/8982"
+  },
+  {
+   "accessed": "2026-12-21",
+   "kind": "medio",
+   "outlet": "Air Journal",
+   "published": "2026-12-17",
+   "title": "easyJet is expanding its operations at its Bordeaux hub: a fifth aircraft, Venice and four routes operating all year round from 2027",
+   "url": "https://www.air-journal.fr/en/2026-12-17-easyjet-is-expanding-its-operations-at-its-bordeaux-hub-a-fifth-aircraft-venice-and-four-routes-operating-all-year-round-from-2027-5282271.html"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "aeropuertos",
+ "subsector": "aéreo",
+ "subtitle": "El avión llegará en la primavera de 2027 con una ruta nueva a Venecia; Málaga, Gran Canaria, Agadir y Nápoles quedan como líneas anuales",
+ "summary": "easyJet tendrá un quinto avión en su base de Burdeos-Mérignac a partir de la primavera de 2027, según anunció el aeropuerto el 17 de diciembre. Con él abrirá una ruta a Venecia el 30 de junio de 2027 y mantendrá durante todo el año las líneas a Gran Canaria, Málaga, Agadir y Nápoles.",
+ "tags": [
+  "easyJet",
+  "aeropuerto de Burdeos-Mérignac",
+  "aeropuerto de Málaga",
+  "aeropuerto de Gran Canaria",
+  "rutas aéreas",
+  "Venecia"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "andalucia",
+  "canarias",
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-17",
+   "text": "El aeropuerto de Burdeos anuncia el quinto avión de easyJet y las líneas anuales"
+  },
+  {
+   "date": "2027-06-30",
+   "text": "Primer vuelo Burdeos-Venecia"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "easyJet pone un quinto avión en Burdeos y mantiene todo el año sus vuelos a Málaga y Gran Canaria",
+ "why": "Asegura conexión directa todo el año entre el suroeste de Francia y dos de los grandes aeropuertos turísticos españoles, también fuera del verano."
+}

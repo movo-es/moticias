@@ -1,0 +1,124 @@
+{
+ "actors": "Eurostat, que publica cada diciembre las estadísticas de seguridad ferroviaria de los Estados miembros, a partir de los datos que comunican sus autoridades.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Los accidentes ferroviarios significativos causaron 746 muertos en la Unión Europea en 2025, cuatro menos que en 2024 (−0,5 %), según las [estadísticas de seguridad ferroviaria de Eurostat](https://ec.europa.eu/eurostat/statistics-explained/index.php/Rail_accident_fatalities_in_the_EU), actualizadas en diciembre de 2026. Desde 2010, cuando hubo 1.245, la cifra ha bajado un 40,1 %.\n\n## Accidentes y heridos\n\nSe registraron 1.468 accidentes significativos, 38 menos que en 2024 y un 34,1 % menos que en 2010. Los heridos graves fueron 594, 46 más que el año anterior (+8,4 %).\n\n## Quiénes mueren\n\n- **Personas en las vías sin autorización**: 434 muertos, el 58,2 %.\n- **Usuarios de pasos a nivel**: 243, el 32,6 %.\n- **Viajeros**: 13, el 1,7 %, tres menos que en 2024.\n\nPor tipo de accidente, los arrollamientos por material rodante en marcha (803 accidentes) y los de pasos a nivel (374) causaron el 97,6 % de los muertos. La tasa media fue de 0,20 muertos por millón de trenes-kilómetro; la más alta, la de Rumanía (0,93).\n\nAlemania (369 accidentes) y Polonia (227) concentran el 40,6 % de los accidentes. El texto de Eurostat no da la cifra de España.\n\nEstas estadísticas no incluyen los suicidios, que Eurostat cuenta aparte: 2.370 en 2025.",
+ "campaign": null,
+ "date": "2026-12-21",
+ "encargo_gestor": 94,
+ "event_date": "2026-12-16",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 50.8503,
+  "lon": 4.3517,
+  "place": "Unión Europea"
+ },
+ "id": "los-accidentes-ferroviarios-mataron-a-746-personas-en-la-ue-r2fd",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Muertos en accidentes ferroviarios, UE, 2025",
+   "source": "Eurostat, diciembre de 2026",
+   "value": "746 (−0,5 %)"
+  },
+  {
+   "label": "Accidentes significativos",
+   "source": "Eurostat, diciembre de 2026",
+   "value": "1.468"
+  },
+  {
+   "label": "Heridos graves",
+   "source": "Eurostat, diciembre de 2026",
+   "value": "594 (+8,4 %)"
+  },
+  {
+   "label": "Muertos que estaban en las vías sin autorización",
+   "source": "Eurostat, diciembre de 2026",
+   "value": "434 (58,2 %)"
+  },
+  {
+   "label": "Muertos en pasos a nivel",
+   "source": "Eurostat, diciembre de 2026",
+   "value": "243 (32,6 %)"
+  }
+ ],
+ "key_fact": "746 muertos en accidentes ferroviarios en la UE en 2025 (750 en 2024)",
+ "kicker": "Seguridad ferroviaria · Unión Europea",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
+ "next": "Eurostat prevé actualizar el artículo en diciembre de 2027. El desglose por país, incluido el de España, está en sus tablas, no en el texto.",
+ "origen": "gestor",
+ "published_at": "2026-12-21T08:20:00+01:00",
+ "published_time": "08:20",
+ "relevance": "MEDIA",
+ "relevance_for": "Administradores de infraestructura, operadores ferroviarios, autoridades de seguridad y responsables de programas de supresión de pasos a nivel.",
+ "review_note": "Cifras tomadas del artículo de Eurostat con datos de diciembre de 2026. La fecha de publicación (16 de diciembre) es la que dan los medios que la recogieron.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Eurostat: 746 muertos en accidentes ferroviarios en la UE en 2025. La mayoría, personas en las vías sin autorización y usuarios de pasos a nivel.",
+ "seo_title": "Accidentes ferroviarios en la UE: 746 muertos en 2025",
+ "sources": [
+  {
+   "accessed": "2026-12-21",
+   "kind": "oficial",
+   "outlet": "Eurostat",
+   "published": "2026-12-16",
+   "title": "Railway safety statistics in the EU (datos de diciembre de 2026)",
+   "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php/Rail_accident_fatalities_in_the_EU"
+  },
+  {
+   "accessed": "2026-12-21",
+   "kind": "medio",
+   "outlet": "The Brussels Times",
+   "published": "2026-12-16",
+   "title": "EU railway deaths steady at 746 in 2025 despite track safety concerns",
+   "url": "https://www.brusselstimes.com/2453158/eu-railway-deaths-steady-at-746-in-2025-despite-track-safety-concerns"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "ferrocarril",
+ "subsector": "ferrocarril",
+ "subtitle": "Nueve de cada diez víctimas fueron personas en las vías sin autorización o usuarios de pasos a nivel; los heridos graves suben un 8,4 %",
+ "summary": "Eurostat contó 746 muertos en accidentes ferroviarios significativos en la UE en 2025, cuatro menos que en 2024 y un 40,1 % menos que en 2010. Hubo 1.468 accidentes y 594 heridos graves, 46 más que el año anterior. El 58,2 % de los muertos eran personas que estaban en las vías sin autorización y el 32,6 %, usuarios de pasos a nivel.",
+ "tags": [
+  "Eurostat",
+  "seguridad ferroviaria",
+  "pasos a nivel",
+  "accidentes ferroviarios",
+  "Alemania",
+  "Polonia"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "seguridad"
+ ],
+ "territorios": [
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2010",
+   "text": "1.245 muertos en accidentes ferroviarios en la UE"
+  },
+  {
+   "date": "2024",
+   "text": "750 muertos"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "Eurostat publica los datos de 2025: 746 muertos"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Los accidentes ferroviarios mataron a 746 personas en la UE en 2025, cuatro menos que un año antes",
+ "why": "Casi toda la mortalidad del ferrocarril europeo está fuera del tren: arrollamientos y pasos a nivel. Es donde se concentra el margen de mejora y la inversión."
+}
