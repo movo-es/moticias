@@ -15,7 +15,7 @@ import agenda_gestor as AG  # noqa: E402
 
 HOY = "2026-11-15"
 V = EV.vertical()
-EVS = [EV.limpio(e) for e in EV.cargar()]
+EVS = [EV.limpio(e) for e in EV.cargar(os.path.join(ROOT, "tests", "datos", "eventos-2026-11-15"))]  # foto de ese día: los barridos cambian data/eventos
 
 
 class BDFalsa:
@@ -158,6 +158,9 @@ class Pagina(unittest.TestCase):
     def test_pasado_no_se_borra(self):
         cambian = EV.pasar_a_pasado(EVS, "2026-11-20")
         self.assertEqual({e["estado"] for e in cambian}, {"pasado"})
+        viejo = dict(EVS[0], estado="propuesto", inicio="2026-11-01", fin="2026-11-01")
+        r = EV.pasar_a_pasado([viejo], "2026-11-20")[0]  # propuesto y nunca publicado: retirado, no «pasado» (no se ve en la web)
+        self.assertEqual((r["estado"], r["revisiones"][-1]["de"]), ("retirado", "propuesto"))
         self.assertIn("Congreso Canario de Carreteras", [e["titulo_corto"] for e in cambian])
         self.assertEqual(len(EV.visibles(EVS, "2026-11-20", V)) + 0, len([e for e in EV.visibles(EVS, "2026-11-20", V)]))
 

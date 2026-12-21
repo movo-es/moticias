@@ -30,3 +30,8 @@ El gestor tiene una pestaña «Cola» con los temas nuevos (de las rutinas y de 
 
 ### Requisito: caducidad y aprendizaje
 Un tema caduca al pasar su fecha límite o a los 3 días laborables de su fecha del hecho y pasa al archivo (nunca a la papelera); lo editorial y lo de referencia no caducan. Cada corrección de importancia del editor jefe se guarda con su motivo y el agente la lee antes de proponer.
+
+#### Escenario: un hecho, un aviso (22-12-2026)
+- DADO el mismo hecho contado por varios medios
+- CUANDO los sensores lo detectan
+- ENTONCES entra un solo aviso en la cola, con los demás agrupados debajo

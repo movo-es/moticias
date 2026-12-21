@@ -111,7 +111,7 @@ Respuesta corta: `moticias.com/agenda/` reúne las ferias, congresos y jornadas 
 ## La voz del editor (16-11-2026, cambio `voz-desde-el-panel`)
 - Dónde: pestaña «Cola» del gestor, arriba, solo para el editor jefe. Enlace directo que abre ya el formulario: `https://app.moticias.com/gestor/?vista=cola&voz=nueva`.
 - «+ Nueva columna» tiene dos caminos:
-  - **Encargar el borrador**: tema, enfoque y, si se quiere, enlaces o notas. La redacción horaria (laborables de 8 a 21) lo documenta, lo escribe con el estilo del editor jefe, busca una imagen y lo deja en la misma tarjeta.
+  - **Encargar el borrador**: tema, enfoque y, si se quiere, enlaces o notas. La redacción horaria (todos los días de 8 a 21) lo documenta, lo escribe con el estilo del editor jefe, busca una imagen y lo deja en la misma tarjeta.
   - **Escribirla yo**: título, subtítulo y texto. Queda pendiente y se abre en el editor de siempre, con vista previa.
 - Ninguno de los dos publica. «Aprobar» pide marcar el texto y la imagen y elegir «Publicar ahora» o «Programar para el lunes a las 08:00».
 - La tarjeta enseña también lo encargado que aún no ha llegado, las columnas ya publicadas y el enlace a `/la-voz-del-editor/`.

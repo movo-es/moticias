@@ -16,8 +16,4 @@ Lista de pendientes del proyecto (norma del centro, 07-12-2026): al fusionar un 
 - Inventario verificado de fuentes de Portugal e Iberoamérica en `docs/fuentes.md` (de `decisiones-20-11`).
 - Envíos del boletín segmentados por las preferencias de temas y regiones, cuando arranque el boletín (de `decisiones-20-11`).
 - Preferencias en la ventana de suscripción de Ghost (Portal), que hoy no admite etiquetas (de `decisiones-20-11`).
-- Barridos que encarga un aviso de sensores en fin de semana: hoy esperan a las batidas de las 11:00 y las 17:30 (de `decisiones-20-11`).
 - Una sola caja de publicidad al final de las páginas de «La voz del editor»: idea de la propuesta n.º 17, sin decidir (cambia lo que ve el público).
-- Comprobar la primera pasada del aviso a Bing (de `aviso-a-buscadores`): una fila `bing_aviso` con `ok` en `gestor_registro` y las URL en Bing Webmaster → URL Submission. La clave está en Vercel desde el 16-12-2026.
-- Tareas programadas «MOTICIAS · tendencias de la semana» (viernes 16:37 y miércoles 18:37) creadas el 16-12-2026: comprobar en la primera pasada (miércoles 16-12, 18:37) que llega al conector de Supabase y deja temas en la cola (de `fuentes-de-inspiracion`).
-- Comprobar tras la primera pasada del cron `sensores` que los medios `int-` y los tres españoles nuevos tienen `ultimo_ok` en `sensores_medios` (de `fuentes-de-inspiracion`).

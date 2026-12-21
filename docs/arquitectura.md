@@ -42,7 +42,7 @@ Respuesta corta: este repositorio es la única fuente de verdad de MOTICIAS. Tod
 | Agenda de eventos (`agenda-de-eventos`): ferias, congresos y jornadas de moticias.com/agenda/ | Público: `data/eventos/<inicio>-<slug>.json`, temas y textos en `verticals/movilidad.json → agenda`; página y fichas `src/ghost_agenda.py`, filtros `app/public/sitio/agenda.js`, formulario y calendario `api/agenda.py`, rutas `ghost/routes.yaml`. Privado (Supabase «moticias», migración 015): `agenda_envios`, `agenda_organizadores`, `crm_contactos`, `agenda_comprobaciones`, `agenda_avisos`, `agenda_barridos` | el gestor (pestaña «Agenda»; publica el editor jefe), `/agenda-barrido` (lunes 09:41), `src/agenda_gestor.py`, crons `comprobar` y `ghost_al_dia` |
 | Sala de prensa (módulo 8; `sala-de-prensa-v1`) | Público: `data/notas-de-prensa/<id>.json`, `docs/prensa/`, página `app/public/prensa/` + `api/prensa.py`. Privado (Supabase «moticias»): `prensa_notas` (pedidos), y de la base de prensa `medios`, `periodistas`, `prensa_envios`, `prensa_destinatarios`, `prensa_coberturas` | `/prensa-buzon`, `/prensa-difusion`, `/prensa-impacto`; `src/prensa_*.py` |
 | Tema de Ghost | `ghost/theme/` y `ghost/theme.json` | `src/ghost_theme.py` (descargar · reemplazar · subir) |
-| Conocimiento (módulo 6, hasta Supabase) | `data/conocimiento/` (fuentes, propuestas, estado) | `/conocimiento-ingesta` |
+| Conocimiento (fuentes primarias) | repositorio `movo-es/conocimiento`, solo lectura desde aquí (05-12-2026) | su ingesta de los miércoles |
 | Textos legales | `docs/legal/` (con los datos de Avionline) → páginas de Ghost | Rainer (revisión profesional después) |
 | Tema de moticias.com y textos de referencia de `llms.txt` | `ghost/theme/`, `ghost/` | `src/ghost_theme.py`; nunca el panel de Ghost |
 | Estrategia 2027 y su cambio | `docs/estrategia-2027.md`, `openspec/changes/plataforma-2027/` | Rainer y Code, método OpenSpec |
@@ -51,7 +51,7 @@ Respuesta corta: este repositorio es la única fuente de verdad de MOTICIAS. Tod
 
 ## 2. Las tres vías de actualización
 
-1. **La rutina diaria** (07:05, laborables). Escribe la edición en el portal, la hemeroteca y `data/`; añade una línea a `docs/ediciones.md`; anota en `docs/fuentes.md` toda fuente caída o cambiada; hace `git push`. Si algo falla, lo dice en el aviso y deja lo que tenga guardado.
+1. **La rutina diaria** (07:05, todos los días). Escribe la edición en el portal, la hemeroteca y `data/`; añade una línea a `docs/ediciones.md`; anota en `docs/fuentes.md` toda fuente caída o cambiada; hace `git push`. Si algo falla, lo dice en el aviso y deja lo que tenga guardado.
 2. **Rainer, por chat o desde el móvil.** Una instrucción («a partir de ahora el análisis sale solo lunes y jueves») se convierte en un cambio OpenSpec: `openspec/changes/<nombre>/` con la propuesta, las specs afectadas y las tareas; se aplica (specs, docs, código, comando) y se archiva. Un cambio, todos los sitios a la vez.
 3. **Decisiones tomadas en conversación.** Si son reglas del sistema, van al repositorio como cambio OpenSpec. La memoria de Claude queda para lo personal (cómo escribe Rainer, qué prefiere), nunca para reglas operativas.
 

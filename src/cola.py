@@ -9,8 +9,8 @@ edición, los avisos de las batidas y de los sensores, y lo que proponen los edi
 Reglas (decididas en la entrevista):
 - Solo el editor jefe confirma y publica. «Confirmar» es un encargo a la redacción horaria (`encargos_gestor`, que atiende
   /noticias-gestor): investiga en fuente primaria, escribe con el estándar de siempre y publica con las reglas de siempre
-  (rutinaria directa; crítica o con su firma, vuelve «Para aprobar»). Sin fuente primaria vuelve a la cola «Sin fuente».
-  En fin de semana espera al lunes, salvo importancia 5, que lanza la batida de grandes noticias.
+  (todo directo; lo crítico, con aviso para poder retirarlo). Sin fuente suficiente vuelve a la cola «Sin fuente».
+  La redacción trabaja todos los días de 8 a 21; importancia 5 lanza además la batida de grandes noticias.
 - Desde el 18-12-2026 los temas «nuevo» con fiabilidad primaria o secundaria se confirman solos (cron `web_reintentos`,
   `cola_confirmar_solos` en api/gestor.py); «Confirmar» queda para lo que proponen otros perfiles.
 - Permisos: editor jefe todo; editor ve, propone, corrige etiquetas y sección, y archiva o recupera solo lo suyo;
@@ -27,7 +27,7 @@ Uso (rutinas; necesitan SUPABASE_URL, SUPABASE_ANON_KEY y MOTICIAS_BD_CLAVE, o l
   python3 -I src/cola.py aciertos [DIAS]       # en qué acierta y en qué falla el agente (informe mensual)
   python3 -I src/cola.py caducar               # pasa al archivo lo caducado (también lo hace el gestor al listar)
 """
-import datetime, json, os, re, sys, unicodedata
+import datetime, json, os, re, sys, unicodedata, zoneinfo
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bd as BD  # noqa: E402
@@ -125,7 +125,7 @@ def caduca(tema, dias=3):
 
 
 def hoy_madrid():
-    return (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=1)).date()
+    return datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Madrid")).date()
 
 
 # ---------- agrupación ----------
@@ -142,6 +142,20 @@ def clave_hecho(titulo, fecha=None):
     se agrupan; el agente puede dar una clave propia (p. ej. el identificador del BOE) y entonces manda la suya."""
     pal = sorted({w for w in plano(titulo).split() if len(w) > 3 and w not in VACIAS}, key=lambda w: (-len(w), w))[:6]
     return ("%s|%s" % (" ".join(sorted(pal)), str(fecha or "")[:7]))[:200]
+
+
+def clave_parecida(clave, abiertos, comunes=4):
+    """La clave de un aviso abierto que habla del mismo hecho con otras palabras (al menos cuatro de las seis de más peso), o la
+    suya. Con tres no basta: dos huelgas distintas comparten «sindicatos, convocan, huelga» (diciembre de 2026)."""
+    mias = set(clave.split("|")[0].split())
+    mejor, n = clave, comunes - 1
+    for c in abiertos:
+        k = len(mias & set(str(c or "").split("|")[0].split()))
+        if c == clave:
+            return clave
+        if k > n:
+            mejor, n = c, k
+    return mejor
 
 
 # ---------- proponer ----------
@@ -171,7 +185,10 @@ def normalizar(t, perfil=None, nombre=None, rutina=None):
         falsa.update(c)
         medio, modos = tx.medio_y_modos(falsa)
         out["medio"] = out["medio"] or medio
-        out["modos"] = out["modos"] or modos
+        # Si quien propone ya dio el modo —aunque sea la lista vacía—, manda; y un modo adivinado que no es del medio elegido
+        # no entra (22-12-2026: a una licitación de carga aérea le ponía «mercancías por carretera»).
+        if "modos" not in t:
+            out["modos"] = [m for m in modos if tx.modos_t.get(m, {}).get("medio") == out["medio"] or out["medio"] == "varios"]
         out["temas"] = out["temas"] or c["temas"]
         out["territorios"] = out["territorios"] or c["territorios"]
     imp = t.get("importancia_agente") or t.get("importancia")
@@ -209,10 +226,18 @@ def _sql_lit(v):
 
 
 def sql_insertar(filas):
-    cols = sorted({k for f in filas for k in f})
-    vals = ["(%s)" % ", ".join(_sql_lit(json.dumps(f.get(c) or [], ensure_ascii=False)) + "::jsonb" if c == "avisos" else _sql_lit(f.get(c))
-                                for c in cols) for f in filas]
-    return "insert into cola_temas (%s) values\n%s\nreturning id, titulo;" % (", ".join(cols), ",\n".join(vals))
+    """El mismo alta que `proponer`, en SQL: si ya hay un tema abierto del mismo hecho se le suman los avisos y no se duplica."""
+    abiertos = ", ".join(_sql_lit(e) for e in ESTADOS_COLA + ESTADOS_CONFIRMADOS)
+    out = []
+    for f in filas:
+        cols = sorted(f)
+        avisos = _sql_lit(json.dumps(f.get("avisos") or [], ensure_ascii=False)) + "::jsonb"
+        vals = ", ".join(avisos if c == "avisos" else _sql_lit(f.get(c)) for c in cols)
+        out.append("with ya as (update cola_temas set avisos = coalesce(avisos, '[]'::jsonb) || %s, actualizado_at = now() where id = "
+                   "(select id from cola_temas where clave_hecho = %s and estado in (%s) order by id limit 1) returning id)\n"
+                   "insert into cola_temas (%s) select %s where not exists (select 1 from ya)\nreturning id, titulo;"
+                   % (avisos, _sql_lit(f.get("clave_hecho")), abiertos, ", ".join(cols), vals))
+    return "\n".join(out)
 
 
 def proponer(filas):

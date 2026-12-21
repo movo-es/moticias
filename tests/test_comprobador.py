@@ -43,7 +43,7 @@ class Comprobador(unittest.TestCase):
         self.assertEqual(len(self.correos), 1)
 
     def test_csv_auditable(self):
-        self.bd.insertar("pub_comprobaciones", {"anuncio": "caja:prueba", "at": "2026-11-16T12:00:00+01:00", "ok": True, "estado": 200, "ms": 100, "url_final": "https://ejemplo.org/", "origen": "agente"})
+        self.bd.insertar("pub_comprobaciones", {"anuncio": "caja:prueba", "at": S.datetime.date.today().isoformat() + "T12:00:00+01:00", "ok": True, "estado": 200, "ms": 100, "url_final": "https://ejemplo.org/", "origen": "agente"})
         csv = S.comprobaciones_csv("caja:prueba", 30)
         self.assertTrue(csv.startswith("fecha_hora,resultado,estado_http"))
         self.assertIn('"funciona"', csv)
