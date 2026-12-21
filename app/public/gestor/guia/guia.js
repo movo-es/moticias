@@ -1,4 +1,4 @@
-/*! Guía interactiva · versión 1.1.5
+/*! Guía interactiva · versión 1.1.6
  *
  * Una sola pieza, sin dependencias ni red (solo lee el guion del propio sitio), para cualquier proyecto:
  * Next.js, PHP, Ghost o una página suelta. Tres cosas con el mismo guion:
@@ -19,7 +19,7 @@
  */
 (function () {
   "use strict";
-  var VERSION = "1.1.5";
+  var VERSION = "1.1.6";
   if (window.Guia && window.Guia.version) return;
 
   // ---------- utilidades ----------
@@ -273,7 +273,12 @@
     var ul = el("ul", { class: "guia-lista" });
     Object.keys(g.papeles).forEach(function (k) {
       var pp = g.papeles[k];
-      ul.appendChild(el("li", null, [el("button", { class: "guia-item", onclick: function () { self.o.papel = k; self.guardaEstado({ papel: k }); self.ver("empezar"); } }, [
+      ul.appendChild(el("li", null, [el("button", { class: "guia-item", onclick: function () {
+        self.o.papel = k; self.guardaEstado({ papel: k });
+        var t = self.estado().tarea;
+        if (t && !self.puedeHacer(t)) self.guardaEstado({ tarea: null, paso: 0 }); // una tarea a medias de otro rol no se arrastra
+        self.ver("empezar");
+      } }, [
         el("span", { class: "guia-ico", texto: pp.nombre.charAt(0) }),
         el("span", null, [el("b", { texto: pp.nombre }), el("small", { texto: pp.explicacion || "" })]),
       ])]));
@@ -341,6 +346,8 @@
   };
 
   Guia.prototype.tarea = function (id) { return (this.g.tareas || []).filter(function (t) { return t.id === id; })[0]; };
+  // Una función puede verla más gente que la que puede hacer su tarea: el acompañamiento solo se ofrece a quien le toca (1.1.6).
+  Guia.prototype.puedeHacer = function (id) { var t = id && this.tarea(id); return !!t && this.toca(t); };
   Guia.prototype.empiezaTarea = function (id) {
     this.guardaEstado({ tarea: id, paso: 0 });
     this.ver("tareas");
@@ -405,7 +412,7 @@
           var acc = el("div", { class: "guia-acciones" });
           if (f.ir) acc.appendChild(el("a", { class: "guia-bt", href: self.url(f.ir), texto: "Abrir", onclick: function (ev) { ev.preventDefault(); self.llevaA({ ir: f.ir }); } }));
           if (f.senala) acc.appendChild(el("button", { class: "guia-bt", texto: "Ens\u00e9\u00f1amelo", onclick: function () { self.llevaA(f); } }));
-          if (f.tarea) acc.appendChild(el("button", { class: "guia-bt p", texto: "Hazlo conmigo", onclick: function () { self.empiezaTarea(f.tarea); } }));
+          if (self.puedeHacer(f.tarea)) acc.appendChild(el("button", { class: "guia-bt p", texto: "Hazlo conmigo", onclick: function () { self.empiezaTarea(f.tarea); } }));
           ul.appendChild(el("li", { class: "guia-item", style: "cursor:default;display:block" }, [el("b", { texto: f.titulo }), el("small", null, [rico(f.texto)]), acc]));
         });
         zona.appendChild(ul);
