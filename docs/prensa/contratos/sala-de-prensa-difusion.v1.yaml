@@ -1,0 +1,187 @@
+openapi: 3.1.0
+info:
+  title: MOTICIAS · Sala de prensa · Pedidos de Amarantia
+  version: "1.0.0-borrador"
+  description: >
+    Lo sirve MOTICIAS y lo usa Amarantia. Amarantia deposita la nota de un cliente como pedido;
+    MOTICIAS aplica su asesor de comunicación, su filtro de valor y la aprobación de su editor jefe,
+    y devuelve el estado y el informe de repercusión. Los contactos de periodistas no salen nunca de
+    la base de MOTICIAS: Amarantia recibe recuentos, medios y resultados.
+
+    Modo «ensayo» (el único admitido en la v1, decisión de Rainer, 24-11-2026): MOTICIAS analiza,
+    recomienda y cuenta destinatarios, pero no publica en /notas-de-prensa/ ni crea ningún envío.
+    El modo «real» exige una decisión escrita de Rainer, la revisión jurídica de
+    docs/prensa/legal-contactos.md de MOTICIAS para envíos por cuenta de clientes de Amarantia, y
+    el interruptor de MOTICIAS encendido; hasta entonces MOTICIAS responde 403.
+
+    Sin precios en ninguna respuesta: los planes se piden por su alcance, y las tarifas de MOTICIAS
+    no se enseñan a los clientes de Amarantia. Borrador del 24-11-2026; espejo en
+    amarantia:docs/espejos/moticias-pedidos-de-amarantia.md. Se cierra en el cambio
+    sala-de-prensa-difusion.
+servers:
+  - url: https://app.moticias.com/api/amarantia/v1
+    description: Dirección propuesta; la fija el espejo en MOTICIAS
+security:
+  - llave_amarantia: []
+paths:
+  /pedidos:
+    post:
+      summary: Depositar una nota como pedido
+      operationId: pedidoCrear
+      parameters: [ { $ref: "#/components/parameters/ClaveRepeticion" } ]
+      requestBody:
+        required: true
+        content: { application/json: { schema: { $ref: "#/components/schemas/PedidoNuevo" } } }
+      responses:
+        "202":
+          description: Recibido; el asesor responde en GET /pedidos/{id}
+          content: { application/json: { schema: { $ref: "#/components/schemas/Pedido" } } }
+        "400": { $ref: "#/components/responses/Error" }
+        "401": { $ref: "#/components/responses/Error" }
+        "403": { $ref: "#/components/responses/Error" }
+        "409": { $ref: "#/components/responses/Error" }
+  /pedidos/{id}:
+    get:
+      summary: Estado del pedido, valoración del asesor y estado de la difusión
+      operationId: pedidoLeer
+      parameters: [ { name: id, in: path, required: true, schema: { type: string } } ]
+      responses:
+        "200": { description: Pedido, content: { application/json: { schema: { $ref: "#/components/schemas/Pedido" } } } }
+        "404": { $ref: "#/components/responses/Error" }
+  /pedidos/{id}/informe:
+    get:
+      summary: Informe de repercusión (solo impactos verificados; nunca personas)
+      operationId: pedidoInforme
+      parameters: [ { name: id, in: path, required: true, schema: { type: string } } ]
+      responses:
+        "200": { description: Informe, content: { application/json: { schema: { $ref: "#/components/schemas/Informe" } } } }
+        "404": { $ref: "#/components/responses/Error" }
+  /pedidos/{id}/retirar:
+    post:
+      summary: Retirar el pedido o la nota publicada (nunca se borra)
+      operationId: pedidoRetirar
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string } }
+        - { $ref: "#/components/parameters/ClaveRepeticion" }
+      requestBody:
+        required: true
+        content: { application/json: { schema: { type: object, required: [motivo], properties: { motivo: { type: string, minLength: 3, maxLength: 500 } } } } }
+      responses:
+        "200": { description: Retirado, content: { application/json: { schema: { $ref: "#/components/schemas/Pedido" } } } }
+        "404": { $ref: "#/components/responses/Error" }
+components:
+  securitySchemes:
+    llave_amarantia:
+      type: http
+      scheme: bearer
+      description: Una sola llave para Amarantia, como variable de entorno en los dos lados. Nunca en un repositorio.
+  parameters:
+    ClaveRepeticion: { name: Clave-Repeticion, in: header, required: true, schema: { type: string, minLength: 8, maxLength: 128 } }
+  responses:
+    Error:
+      description: Error con código y mensaje en español
+      content:
+        application/json:
+          schema: { type: object, required: [codigo, mensaje], properties: { codigo: { type: string }, mensaje: { type: string } } }
+  schemas:
+    PedidoNuevo:
+      type: object
+      required: [referencia_amarantia, modo, emisor, nota, alcance_solicitado]
+      properties:
+        referencia_amarantia: { type: string, maxLength: 80, description: "Id opaco de la transacción en Amarantia; no identifica al cliente por sí solo" }
+        modo: { type: string, enum: [ensayo, real], description: "v1: solo «ensayo»" }
+        emisor:
+          type: object
+          required: [organizacion, web]
+          description: La organización que firma la nota, con sus datos públicos
+          properties:
+            organizacion: { type: string, maxLength: 200 }
+            web: { type: string, format: uri }
+            ficticio: { type: boolean, description: "true mientras Amarantia sea demostrador" }
+        nota:
+          type: object
+          required: [titulo, cuerpo]
+          properties:
+            titulo: { type: string, minLength: 3, maxLength: 300 }
+            subtitulo: { type: string, maxLength: 400 }
+            cuerpo: { type: string, minLength: 200, maxLength: 20000 }
+            contacto_prensa: { type: string, maxLength: 400, description: "El que el emisor publica en su propia nota, tal cual" }
+        objetivo: { type: string, enum: [noticia, lanzamiento, marca, venta] }
+        alcance_solicitado: { type: string, enum: [publicacion, difusion, difusion_amplia], description: "Equivale a los planes de MOTICIAS sin nombrar tarifas" }
+        ejes_sugeridos:
+          type: object
+          properties:
+            modo: { type: string }
+            tema: { type: string }
+            territorio: { type: string }
+        embargo_hasta: { type: [string, "null"], format: date-time }
+    Aviso:
+      type: object
+      required: [frase, problema]
+      properties:
+        frase: { type: string, description: La frase concreta de la nota }
+        problema: { type: string }
+        arreglo: { type: [string, "null"] }
+    Pedido:
+      type: object
+      required: [id, referencia_amarantia, modo, estado, recibido_at]
+      properties:
+        id: { type: string, description: "Id de prensa_notas en MOTICIAS" }
+        referencia_amarantia: { type: string }
+        modo: { type: string, enum: [ensayo, real] }
+        estado: { type: string, enum: [recibida, registrada, publicada, retirada, rechazada] }
+        motivo: { type: [string, "null"] }
+        asesor:
+          type: [object, "null"]
+          properties:
+            puntuacion: { type: integer, minimum: 0, maximum: 100 }
+            veredicto: { type: string }
+            tipo: { type: string, examples: [nota, publicidad] }
+            avisos: { type: array, items: { $ref: "#/components/schemas/Aviso" } }
+            ejes: { type: object, properties: { modo: { type: string }, tema: { type: string }, territorio: { type: string } } }
+        recomendacion:
+          type: [object, "null"]
+          properties:
+            alcance: { type: string, enum: [publicacion, difusion, difusion_amplia, no_procede] }
+            por_que: { type: string, description: Una frase }
+            destinatarios_posibles: { type: object, description: "Recuento por tipo (periodistas, buzones de redacción); nunca nombres", additionalProperties: { type: integer, minimum: 0 } }
+        difusion:
+          type: [object, "null"]
+          properties:
+            estado: { type: string, enum: [no_procede, borrador, aprobada, enviada, rechazada] }
+            destinatarios: { type: integer, minimum: 0 }
+            aprobada_at: { type: [string, "null"], format: date-time }
+            enviada_at: { type: [string, "null"], format: date-time }
+        url_publicada: { type: [string, "null"], format: uri }
+        recibido_at: { type: string, format: date-time }
+    Impacto:
+      type: object
+      required: [medio, fecha, url, tipo]
+      properties:
+        medio: { type: string }
+        dominio: { type: string }
+        fecha: { type: string, format: date }
+        url: { type: string, format: uri }
+        tipo: { type: string, enum: [reproduccion, adaptacion, mencion] }
+        evidencia: { type: array, items: { type: string } }
+        tono: { type: [string, "null"], enum: [positivo, neutro, negativo, null] }
+    Informe:
+      type: object
+      required: [pedido_id, hasta, impactos, metodo]
+      properties:
+        pedido_id: { type: string }
+        hasta: { type: string, format: date }
+        impactos: { type: array, items: { $ref: "#/components/schemas/Impacto" }, description: "Solo verificados o revisados por una persona" }
+        alcance_potencial: { type: [integer, "null"], description: "Suma de audiencias declaradas con fuente; un medio, una vez" }
+        medios_sin_audiencia: { type: integer, minimum: 0 }
+        impactos_estimados: { type: [object, "null"], properties: { minimo: { type: integer }, maximo: { type: integer }, metodo: { type: string } } }
+        metricas_medidas:
+          type: object
+          description: Recuentos de la difusión; nunca quién
+          properties:
+            aperturas: { type: integer, minimum: 0 }
+            clics: { type: integer, minimum: 0 }
+            respuestas: { type: integer, minimum: 0 }
+            rebotes: { type: integer, minimum: 0 }
+            bajas: { type: integer, minimum: 0 }
+        metodo: { type: string, description: "«Detectado por estos métodos»; sin valor publicitario equivalente" }

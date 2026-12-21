@@ -29,3 +29,14 @@ Todo medio es una cuenta `medio` del CRM con ficha en `medios`; todo periodista,
 
 ## Requisito: actualización semanal
 Los miércoles a las 15:30 (Europe/Madrid) la tarea `/medios-actualizar` verifica, completa y amplía la base y busca coberturas; a las 14:45 UTC el cron de Vercel detecta suscriptores, sincroniza Brevo y recalcula.
+
+## Requisito: notas de Amarantia, solo en ensayo (22-12-2026)
+Otro sistema del grupo deposita notas por `api/amarantia.py` con su llave y su clave de repetición. El asesor las valora y se cuentan los destinatarios posibles.
+- CUANDO llega una nota en modo «ensayo»
+- ENTONCES se guarda aparte de los pedidos de la sala de prensa, no se publica, no se crea ningún envío ni ninguna ficha en el CRM, y se contesta sin nombres de medios, periodistas ni tarifas.
+- CUANDO llega en modo «real»
+- ENTONCES contesta 403 y no guarda nada.
+- CUANDO llega dos veces con la misma clave
+- ENTONCES existe una sola nota y la respuesta es la misma; con otro texto, 409.
+- CUANDO falta la llave en Vercel
+- ENTONCES la puerta está cerrada para todos.
