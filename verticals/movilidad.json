@@ -3919,10 +3919,30 @@
   "activo": true,
   "version": "2026-12-22",
   "paginas": [
-   {"slug": "aviso-legal", "nombre": "Aviso legal", "fichero": "docs/legal/aviso-legal.md", "descripcion": "Quién edita moticias.com, intereses declarados, publicidad, propiedad intelectual y cómo pedir una corrección."},
-   {"slug": "privacidad", "nombre": "Privacidad", "fichero": "docs/legal/privacidad.md", "descripcion": "Qué datos guarda MOTICIAS, para qué, cuánto tiempo y cómo pedir que se corrijan o se borren."},
-   {"slug": "cookies", "nombre": "Cookies", "fichero": "docs/legal/cookies.md", "descripcion": "Qué guarda moticias.com en tu navegador y cómo borrarlo."},
-   {"slug": "como-trabajamos", "nombre": "Cómo trabajamos", "fichero": "docs/legal/como-trabajamos.md", "descripcion": "Fuentes, firmas, inteligencia artificial, publicidad y correcciones en MOTICIAS."}
+   {
+    "slug": "aviso-legal",
+    "nombre": "Aviso legal",
+    "fichero": "docs/legal/aviso-legal.md",
+    "descripcion": "Quién edita moticias.com, intereses declarados, publicidad, propiedad intelectual y cómo pedir una corrección."
+   },
+   {
+    "slug": "privacidad",
+    "nombre": "Privacidad",
+    "fichero": "docs/legal/privacidad.md",
+    "descripcion": "Qué datos guarda MOTICIAS, para qué, cuánto tiempo y cómo pedir que se corrijan o se borren."
+   },
+   {
+    "slug": "cookies",
+    "nombre": "Cookies",
+    "fichero": "docs/legal/cookies.md",
+    "descripcion": "Qué guarda moticias.com en tu navegador y cómo borrarlo."
+   },
+   {
+    "slug": "como-trabajamos",
+    "nombre": "Cómo trabajamos",
+    "fichero": "docs/legal/como-trabajamos.md",
+    "descripcion": "Fuentes, firmas, inteligencia artificial, publicidad y correcciones en MOTICIAS."
+   }
   ]
  },
  "boletin_diario": {
@@ -3947,6 +3967,258 @@
    },
    "abrir": "https://www.linkedin.com/feed/?shareActive=true&text={texto}",
    "nota": "La imagen la pone LinkedIn con la tarjeta del enlace (la foto de la pieza). El gestor copia siempre el texto antes de abrir LinkedIn: el redactor de LinkedIn solo llega ya escrito en el ordenador; en el móvil se comparte con el menú del teléfono o se pega. Nada se publica solo: publica la persona en su LinkedIn."
+  }
+ },
+ "transport_iq": {
+  "nota": "Transport IQ by movo, sección «Suscriptores» (src/iq.py, api/iq.py, app/public/suscriptores/; cambio transport-iq-suscriptores, 22-12-2026). Apagado hasta el sí de Rainer a las capturas y al texto de privacidad. `portada` enciende el recuadro de la home y `menu` la entrada del menú; los dos piden además `activo`.",
+  "activo": false,
+  "portada": false,
+  "menu": false,
+  "version": "2026-12-22",
+  "aplicacion": "https://app.moticias.com",
+  "pagina": "suscriptores",
+  "aviso_prueba": "Modo de prueba: la suscripción es gratuita y sin tarjeta solo mientras dure la prueba. Te avisaremos antes de cualquier cambio y nunca te cobraremos sin tu sí.",
+  "entrega": {
+   "audiencia": "transport-iq",
+   "repositorio": "movo-es/conocimiento",
+   "minimo_indicadores": 20
+  },
+  "recuadro": {
+   "nuevo": "Nuevo",
+   "titulo": "Transport IQ",
+   "marca": "by movo",
+   "temas": [
+    "Licitaciones",
+    "Nuevas regulaciones",
+    "Informes",
+    "Datos"
+   ],
+   "ritmo": "Actualización diaria",
+   "boton": "¡Suscríbete!",
+   "nota": "Prueba gratuita sin necesidad de tarjeta"
+  },
+  "formulario": {
+   "maximo_por_origen_dia": 8,
+   "mensaje_alta": "Te hemos mandado un correo. Ábrelo, pulsa «Confirmar y entrar» y elige tu contraseña. Si no llega en un par de minutos, mira en correo no deseado.",
+   "funciones": [
+    {
+     "id": "direccion",
+     "nombre": "Dirección o propiedad"
+    },
+    {
+     "id": "operaciones",
+     "nombre": "Operaciones y tráfico"
+    },
+    {
+     "id": "comercial",
+     "nombre": "Comercial y ofertas"
+    },
+    {
+     "id": "contratacion",
+     "nombre": "Contratación pública"
+    },
+    {
+     "id": "finanzas",
+     "nombre": "Finanzas y administración"
+    },
+    {
+     "id": "tecnica",
+     "nombre": "Técnica, flota y taller"
+    },
+    {
+     "id": "planificacion",
+     "nombre": "Planificación de movilidad"
+    },
+    {
+     "id": "otra",
+     "nombre": "Otra"
+    }
+   ],
+   "tipos_empresa": [
+    {
+     "id": "operador",
+     "nombre": "Operador de autobús"
+    },
+    {
+     "id": "administracion",
+     "nombre": "Administración o empresa pública"
+    },
+    {
+     "id": "proveedor",
+     "nombre": "Prestador de servicios o tecnología"
+    },
+    {
+     "id": "fabricante",
+     "nombre": "Fabricante o concesionario de vehículos"
+    },
+    {
+     "id": "comprador",
+     "nombre": "Empresa, colegio o agencia que contrata autobuses"
+    },
+    {
+     "id": "consultoria",
+     "nombre": "Consultoría, inversión o formación"
+    },
+    {
+     "id": "otro",
+     "nombre": "Otro"
+    }
+   ],
+   "plantilla": [
+    {
+     "id": "1-9",
+     "nombre": "De 1 a 9 personas"
+    },
+    {
+     "id": "10-49",
+     "nombre": "De 10 a 49"
+    },
+    {
+     "id": "50-199",
+     "nombre": "De 50 a 199"
+    },
+    {
+     "id": "200-499",
+     "nombre": "De 200 a 499"
+    },
+    {
+     "id": "500+",
+     "nombre": "500 o más"
+    }
+   ],
+   "flota": [
+    {
+     "id": "1-5",
+     "nombre": "De 1 a 5 vehículos"
+    },
+    {
+     "id": "6-20",
+     "nombre": "De 6 a 20"
+    },
+    {
+     "id": "21-50",
+     "nombre": "De 21 a 50"
+    },
+    {
+     "id": "51-150",
+     "nombre": "De 51 a 150"
+    },
+    {
+     "id": "150+",
+     "nombre": "Más de 150"
+    }
+   ],
+   "provincias": [
+    "A Coruña",
+    "Álava / Araba",
+    "Albacete",
+    "Alicante / Alacant",
+    "Almería",
+    "Asturias",
+    "Ávila",
+    "Badajoz",
+    "Barcelona",
+    "Bizkaia",
+    "Burgos",
+    "Cáceres",
+    "Cádiz",
+    "Cantabria",
+    "Castellón / Castelló",
+    "Ceuta",
+    "Ciudad Real",
+    "Córdoba",
+    "Cuenca",
+    "Gipuzkoa",
+    "Girona",
+    "Granada",
+    "Guadalajara",
+    "Huelva",
+    "Huesca",
+    "Illes Balears",
+    "Jaén",
+    "La Rioja",
+    "Las Palmas",
+    "León",
+    "Lleida",
+    "Lugo",
+    "Madrid",
+    "Málaga",
+    "Melilla",
+    "Murcia",
+    "Navarra",
+    "Ourense",
+    "Palencia",
+    "Pontevedra",
+    "Salamanca",
+    "Santa Cruz de Tenerife",
+    "Segovia",
+    "Sevilla",
+    "Soria",
+    "Tarragona",
+    "Teruel",
+    "Toledo",
+    "València",
+    "Valladolid",
+    "Zamora",
+    "Zaragoza",
+    "Fuera de España"
+   ],
+   "segmentos": [
+    {
+     "id": "discrecional",
+     "nombre": "Discrecional"
+    },
+    {
+     "id": "laboral",
+     "nombre": "Regular especial: laboral"
+    },
+    {
+     "id": "escolar",
+     "nombre": "Regular especial: escolar"
+    },
+    {
+     "id": "transfer",
+     "nombre": "Traslados y aeropuertos"
+    },
+    {
+     "id": "publico",
+     "nombre": "Transporte público"
+    }
+   ],
+   "intereses": [
+    {
+     "id": "licitaciones",
+     "nombre": "Licitaciones y adjudicaciones"
+    },
+    {
+     "id": "normas",
+     "nombre": "Nuevas regulaciones y ayudas"
+    },
+    {
+     "id": "costes",
+     "nombre": "Costes y energía"
+    },
+    {
+     "id": "demanda",
+     "nombre": "Demanda y viajeros"
+    },
+    {
+     "id": "flota",
+     "nombre": "Vehículos y suministros"
+    },
+    {
+     "id": "mundo",
+     "nombre": "Lo que pasa fuera y nos toca"
+    },
+    {
+     "id": "informes",
+     "nombre": "Informes del sector"
+    }
+   ],
+   "permisos": {
+    "condiciones": "He leído y acepto las condiciones de la prueba y la información de privacidad. Avionline S.L. guardará mis datos y los de mi empresa para darme acceso a Transport IQ, saber qué se usa y mejorarlo.",
+    "novedades": "Quiero recibir por correo novedades de Transport IQ, de MOTICIAS y de MOVO que tengan que ver con mi trabajo. Puedo dejarlo cuando quiera."
+   }
   }
  }
 }
