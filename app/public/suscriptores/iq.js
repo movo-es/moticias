@@ -107,8 +107,9 @@
     caja.onkeydown = (e) => { const paso = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (paso) { e.preventDefault(); pinta(k + paso); } };
   }
   /* Barras horizontales; lo negativo sale a la izquierda del cero y en rosa, siempre con su cifra. `marca` es la raya de comparación. */
-  function barras(filas) {
-    const todo = filas.flatMap((f) => [f.v, f.marca ?? 0]).concat(0), min = Math.min(...todo), max = Math.max(...todo);
+  /* «tope» fija el final de la escala cuando lo hay (una correlación llega como mucho a 1); sin él, la barra más larga llena el hueco. */
+  function barras(filas, tope = 0) {
+    const todo = filas.flatMap((f) => [f.v, f.marca ?? 0]).concat(0, tope), min = Math.min(...todo), max = Math.max(...todo);
     const p = (v) => (v - min) / (max - min || 1) * 100;
     return H`<div class="barras">${filas.map((f) => H`<div><span>${f.nombre}</span><u><i class="${f.v < 0 ? 'resta' : ''}" style="left:${p(Math.min(0, f.v)).toFixed(1)}%;width:${Math.abs(p(f.v) - p(0)).toFixed(1)}%"></i>${f.marca != null && H`<em style="left:${p(f.marca).toFixed(1)}%"></em>`}</u><b>${f.texto}</b></div>`)}</div>`;
   }
@@ -253,9 +254,9 @@
     if (m.id === 'termometro') return H`<p class="leyenda">Coste anual de un autocar de más de 55 plazas</p>${barras([{ nombre: 'Último cálculo oficial', v: d.base, texto: eur(d.base) }, { nombre: 'Con el gasóleo de hoy', v: d.total, texto: eur(d.total) }])}`;
     if (m.id === 'presion') return H`<p class="leyenda">Cuánto se aparta cada uno de su normalidad (se activa al llegar a 1,5)</p>${barras(d.map((x) => ({ nombre: x.nombre, v: x.z, texto: signo(x.z, 2) })))}`;
     if (m.id === 'pulso') return H`<p class="leyenda">Cambio frente a hace un año</p>${barras(d.map((x) => ({ nombre: x.nombre, v: x.variacion, texto: `${signo(x.variacion)} %` })))}`;
-    if (m.id === 'mercado') return H`<p class="leyenda">Últimos tres meses. La raya marca la media desde 2024</p>${barras([{ nombre: 'Lotes con una sola oferta', v: d.una_oferta, marca: d.media_una, texto: `${N(d.una_oferta, 1)} %` }, { nombre: 'Lotes sin adjudicatario', v: d.sin_adjudicatario, marca: d.media_sin, texto: `${N(d.sin_adjudicatario, 1)} %` }])}`;
+    if (m.id === 'mercado') return H`<p class="leyenda">Últimos doce meses. La raya marca la media desde 2024</p>${barras([{ nombre: 'Lotes con una sola oferta', v: d.una_oferta, marca: d.media_una, texto: `${N(d.una_oferta, 1)} %` }, { nombre: 'Lotes desiertos', v: d.sin_adjudicatario, marca: d.media_sin, texto: `${N(d.sin_adjudicatario, 1)} %` }])}`;
     if (m.id === 'dependencia') return H`<p class="leyenda">Parte del valor importado, por país. La raya marca el año anterior</p>${barras(d.map((x) => ({ nombre: x.pais, v: x.cuota, marca: x.anterior, texto: `${N(x.cuota, 1)} %` })))}`;
-    return H`<p class="leyenda">Fuerza de la relación según los meses de retraso (1 es el máximo)</p>${barras(d.map((x) => ({ nombre: x.retraso === 0 ? 'El mismo mes' : x.retraso === 1 ? '1 mes después' : `${x.retraso} meses después`, v: x.r, texto: N(x.r, 2) })))}`;
+    return H`<p class="leyenda">Fuerza de la relación según los meses de retraso (1 es el máximo)</p>${barras(d.map((x) => ({ nombre: x.retraso === 0 ? 'El mismo mes' : x.retraso === 1 ? '1 mes después' : `${x.retraso} meses después`, v: x.r, texto: N(x.r, 2) })), 1)}`;
   };
   P.modelos = () => {
     const uno = (m) => H`<article class="modelo"><div><h2>${m.nombre}</h2><p class="resultado">${m.resultado}</p><p>${m.frase}</p><p class="peq">Confianza: ${{ alto: 'alta', medio: 'media', bajo: 'baja' }[m.nivel]}</p></div>
