@@ -1,0 +1,142 @@
+{
+ "actors": "El Ayuntamiento de Dos Hermanas, cuyo Pleno aprueba la bonificación, y el Consorcio de Transporte Metropolitano del Área de Sevilla, que emite la tarjeta con la que se viaja.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "El autobús urbano de Dos Hermanas (Sevilla) seguirá siendo gratuito en 2027. El Pleno del Ayuntamiento aprobó la prórroga de la bonificación del 100 % de las tarifas en la sesión ordinaria del 27 de noviembre, según [Periódico El Nazareno](https://www.periodicoelnazareno.es/autobus-urbano/). Será el quinto año consecutivo: la medida se aplica desde el 1 de enero de 2023.\n\n## La demanda\n\nLas seis líneas sumaron 1.954.657 viajes entre enero y octubre de 2026, un 15,26 % más que en los mismos meses de 2025. En 2022, el último año de pago, fueron 593.540. Octubre dejó 256.199 viajes, el mes más alto desde que empieza la serie, en enero de 2021, según [Nexotrans](https://nexotrans.com/autobus-urbano-gratuito-dos-hermanas-2027/).\n\nEl crecimiento se concentra en dos líneas, que reúnen cerca del 74 % de los viajes y tienen las mayores frecuencias:\n\n- **Línea 6, Metrobús**: 1.003.683 viajes, un 17,67 % más. Enlaza el centro y Entrenúcleos con la línea 1 del metro de Sevilla en Olivar de Quintos.\n- **Línea 5**: 439.564 viajes, un 15,68 % más. Llega a Montequinto y a la Universidad Pablo de Olavide.\n\n## Las condiciones\n\nLa gratuidad exige validar la tarjeta del Consorcio de Transporte Metropolitano del Área de Sevilla. Tiene una fianza de 1,50 euros y una primera recarga mínima de 5 euros, y la bonificación no cubre el metro ni los autobuses interurbanos, según [Sevilla Actualidad](https://www.sevillaactualidad.com/provincia/dos-hermanas/602028-dos-hermanas-mantendra-sus-autobuses-gratis-durante-todo-2027/). El 97,28 % de los viajes de este año fueron gratuitos.\n\nSin la bonificación, la [ordenanza municipal](https://www.doshermanas.es/export/sites/ayto-dos-hermanas/concejalias/hacienda/hacienda/.galleries/DOCUMENTOS-Ordenanzas/2026/PPCPNT-SERVICIO-TRANSPORTE-URBANO-COLECTIVO-DE-VIAJEROS.pdf) fija el billete en 0,75 euros y el abono mensual en 15. La información publicada no dice cuánto costará la medida en 2027 ni cómo se financiará.",
+ "campaign": null,
+ "date": "2026-12-22",
+ "encargo_gestor": 117,
+ "event_date": "2026-11-27",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 37.2866,
+  "lon": -5.9243,
+  "place": "Dos Hermanas"
+ },
+ "id": "dos-hermanas-mantendra-gratis-el-autobus-urbano-en-2027-d2hb",
+ "image": {
+  "alt": "Andén de la estación de metro de Olivar de Quintos, donde enlaza el Metrobús de Dos Hermanas (imagen de archivo de 2012)",
+  "credit": "Smiley.toerist",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sevilla_metro_Olivar_de_Quintos_1.jpg",
+  "src": "img/metro-olivar-de-quintos-1.jpg"
+ },
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Viajes de enero a octubre de 2026",
+   "source": "Nexotrans, 21-12-2026",
+   "value": "1.954.657 (+15,26 %)"
+  },
+  {
+   "label": "Viajes de enero a octubre de 2022",
+   "source": "Nexotrans, 21-12-2026",
+   "value": "593.540"
+  },
+  {
+   "label": "Viajes gratuitos",
+   "source": "Nexotrans, 21-12-2026",
+   "value": "1.901.585 (97,28 %)"
+  },
+  {
+   "label": "Metrobús, línea 6",
+   "source": "Nexotrans, 21-12-2026",
+   "value": "1.003.683 viajes (+17,67 %)"
+  },
+  {
+   "label": "Billete sin bonificación",
+   "source": "Ordenanza del Ayuntamiento de Dos Hermanas",
+   "value": "0,75 €"
+  }
+ ],
+ "key_fact": "1.954.657 viajes entre enero y octubre de 2026, un 15,26 % más",
+ "kicker": "Tarifas · Autobús urbano",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "La bonificación se aplicará durante todo 2027. Falta conocer su coste y el dato de viajes del año completo.",
+ "origen": "gestor",
+ "published_at": "2026-12-22T14:30:48+01:00",
+ "published_time": "14:30",
+ "relevance": "MEDIA",
+ "relevance_for": "Ayuntamientos que estudian bonificar el autobús urbano, concesionarias de redes municipales y consorcios metropolitanos.",
+ "review_note": "La prórroga y las cifras de viajes proceden de tres medios que coinciden; el acta del Pleno de noviembre de 2026 no se ha localizado en la web municipal. Las tarifas son las de la ordenanza que publica el Ayuntamiento, con última modificación en el BOP de 22 de diciembre de 2022. No constan el coste de la medida ni su financiación.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "El Pleno prorroga la bonificación del 100 %. Cuántos viajes suma la red, qué líneas crecen más y qué tarjeta hace falta para viajar gratis.",
+ "seo_title": "Dos Hermanas: autobús urbano gratis también en 2027",
+ "sources": [
+  {
+   "accessed": "2026-12-22",
+   "kind": "oficial",
+   "outlet": "Ayuntamiento de Dos Hermanas",
+   "published": "2022-12-22",
+   "title": "Ordenanza de la prestación patrimonial por el servicio de transporte urbano colectivo de viajeros",
+   "url": "https://www.doshermanas.es/export/sites/ayto-dos-hermanas/concejalias/hacienda/hacienda/.galleries/DOCUMENTOS-Ordenanzas/2026/PPCPNT-SERVICIO-TRANSPORTE-URBANO-COLECTIVO-DE-VIAJEROS.pdf"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "Periódico El Nazareno",
+   "published": "2026-11-27",
+   "title": "Dos Hermanas mantendrá gratis el autobús urbano en 2027",
+   "url": "https://www.periodicoelnazareno.es/autobus-urbano/"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "Sevilla Actualidad",
+   "published": "2026-11-28",
+   "title": "Dos Hermanas mantendrá sus autobuses gratis durante todo 2027",
+   "url": "https://www.sevillaactualidad.com/provincia/dos-hermanas/602028-dos-hermanas-mantendra-sus-autobuses-gratis-durante-todo-2027/"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "Nexotrans",
+   "published": "2026-12-21",
+   "title": "Dos Hermanas mantendrá la gratuidad del autobús urbano durante 2027",
+   "url": "https://nexotrans.com/autobus-urbano-gratuito-dos-hermanas-2027/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "urbano",
+ "subsector": "urbano",
+ "subtitle": "La red suma 1,95 millones de viajes hasta octubre, más del triple que antes de la gratuidad",
+ "summary": "El Pleno de Dos Hermanas (Sevilla) aprobó el 27 de noviembre prorrogar durante 2027 la bonificación del 100 % de las tarifas del autobús urbano. Será el quinto año seguido. Las seis líneas registraron 1.954.657 viajes entre enero y octubre de 2026, un 15,26 % más que un año antes y más del triple que en 2022, el último año de pago. Para viajar gratis hay que validar la tarjeta del Consorcio de Transporte de Sevilla.",
+ "tags": [
+  "Dos Hermanas",
+  "autobús urbano",
+  "gratuidad del transporte público",
+  "Metrobús",
+  "Consorcio de Transporte de Sevilla",
+  "demanda de viajeros"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion"
+ ],
+ "territorios": [
+  "andalucia"
+ ],
+ "timeline": [
+  {
+   "date": "2023-01-01",
+   "text": "Empieza la gratuidad del autobús urbano"
+  },
+  {
+   "date": "2026-11-27",
+   "text": "El Pleno prorroga la bonificación para 2027"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Dos Hermanas mantendrá gratis el autobús urbano en 2027, por quinto año",
+ "why": "Es un caso de gratuidad municipal con cuatro años de datos comparables. La demanda sigue creciendo a doble dígito, y eso obliga a mirar también el coste, que no consta en la información publicada."
+}

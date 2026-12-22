@@ -1,0 +1,130 @@
+{
+ "actors": "Renfe Viajeros, que contrata, y Telefónica, que ya prestaba el servicio y fue la única empresa que se presentó.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Renfe Viajeros ha adjudicado a Telefónica el contrato de conectividad y wifi de sus trenes de Alta Velocidad y Larga Distancia por 67,15 millones de euros, sin IVA. La adjudicación es del 24 de noviembre y el contrato dura cinco años, según [Cinco Días](https://es.headtopics.com/news/renfe-adjudica-a-telef-nica-por-cinco-anos-m-s-el-wifi-de-90599119), que cita la Plataforma de Contratación. Telefónica, que ya prestaba el servicio, fue la única empresa que se presentó.\n\nEl encargo incluye la evolución de los equipos y los programas, el mantenimiento integral y la explotación, tanto de la conexión del tren con el exterior como de la red wifi a bordo.\n\n## Lo que se instalará\n\nRenfe presentó el proyecto en julio. Su [nota](https://grupo.renfe.com/es/es/sala-de-prensa/noticias/2026/07/renfe-incorporara-servicio-integral-conectividad-ave-larga-distancia) habla de actuaciones en 183 trenes, repartidas a lo largo de cinco años. Cada tren combinará redes móviles LTE y 5G con satélites de órbita baja y quedará preparado para el 5G por satélite. La red interior llegará a 10 Gbps y dará prioridad al tráfico operativo sobre el entretenimiento.\n\nLa mejora no será inmediata. El despliegue tiene un plazo máximo de tres años y debe hacerse sin interrumpir el servicio, según [Roams](https://roams.es/actualidad/telefonia/telefonica-wifi-ave-renfe-5g-satelite-renovacion-progresiva/), que recoge información de los pliegos. La lista incluye las series 100, 102, 103, 106, 107, 112, 130 y 730.\n\n## Las cifras\n\nCirculan tres importes y conviene no mezclarlos:\n\n- **67,15 millones**: la adjudicación, sin IVA.\n- **Más de 81 millones**: la oferta de Telefónica según Roams, que no aclara si incluye el IVA. Es lo que resulta de sumar el 21 % a los 67,15 millones.\n- **85,4 millones**: la estimación que Renfe dio en julio, con 49,7 millones de inversión y 35,7 de gastos operativos. La nota no dice si lleva IVA.\n\nLas fuentes tampoco coinciden en la rebaja. Cinco Días afirma que se adjudicó por el presupuesto de licitación; Roams sitúa la oferta por debajo de los 85,4 millones.",
+ "campaign": null,
+ "date": "2026-12-22",
+ "encargo_gestor": 115,
+ "event_date": "2026-11-24",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "id": "renfe-adjudica-a-telefonica-el-wifi-del-ave-por-67-15-millon-t5wf",
+ "image": {
+  "alt": "Interior vacío de un coche de clase turista de un AVE de la serie 103 de Renfe (imagen de archivo de 2021)",
+  "credit": "MNXANL",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:202112_Turista_Class_at_Renfe_S-103.jpg",
+  "src": "img/ave-s103-interior-turista.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Importe de adjudicación",
+   "source": "Cinco Días, 9-12-2026",
+   "value": "67,15 M€, sin IVA"
+  },
+  {
+   "label": "Duración",
+   "source": "Cinco Días, 9-12-2026",
+   "value": "5 años"
+  },
+  {
+   "label": "Ofertas presentadas",
+   "source": "Cinco Días, 9-12-2026; Roams, 3-12-2026",
+   "value": "1 (Telefónica)"
+  },
+  {
+   "label": "Trenes del proyecto",
+   "source": "Renfe, julio de 2026",
+   "value": "183"
+  },
+  {
+   "label": "Estimación inicial",
+   "source": "Renfe, julio de 2026",
+   "value": "49,7 M€ de inversión y 35,7 M€ de gastos operativos"
+  }
+ ],
+ "key_fact": "67,15 millones de euros, sin IVA, por cinco años",
+ "kicker": "Contratación · Ferrocarril",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
+ "next": "Falta el calendario de instalación por series. La renovación será progresiva: según Roams, el despliegue tiene un plazo máximo de tres años.",
+ "origen": "gestor",
+ "published_at": "2026-12-22T14:30:48+01:00",
+ "published_time": "14:30",
+ "relevance": "ALTA",
+ "relevance_for": "Operadores ferroviarios y de autobús que contratan conectividad a bordo, empresas de telecomunicaciones e integradores, fabricantes de material rodante y responsables de compras públicas.",
+ "review_note": "El proyecto y el número de trenes proceden de la nota de Renfe, que no muestra el día de publicación; el 14 de julio lo da Roams. La adjudicación se apoya en dos medios que coinciden en el adjudicatario, la duración de la explotación y la oferta única; el importe sin IVA y la fecha de adjudicación solo constan en Cinco Días, leído en la reproducción de Head Topics. El anuncio de adjudicación no se ha localizado en la Plataforma de Contratación.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Telefónica, única oferta, llevará cinco años el wifi del AVE y la larga distancia. Qué se instalará en 183 trenes y por qué circulan tres importes.",
+ "seo_title": "Wifi del AVE: Renfe adjudica a Telefónica 67,15 M€",
+ "sources": [
+  {
+   "accessed": "2026-12-22",
+   "kind": "oficial",
+   "outlet": "Renfe",
+   "published": "2026-07-14",
+   "title": "Renfe incorporará un nuevo servicio integral de conectividad en sus trenes AVE y Larga Distancia para mejorar la experiencia digital y el entretenimiento a bordo",
+   "url": "https://grupo.renfe.com/es/es/sala-de-prensa/noticias/2026/07/renfe-incorporara-servicio-integral-conectividad-ave-larga-distancia"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "Cinco Días (reproducido por Head Topics)",
+   "published": "2026-12-09",
+   "title": "Renfe adjudica a Telefónica por cinco años más el wifi de los trenes pese a las quejas por los continuos cortes",
+   "url": "https://es.headtopics.com/news/renfe-adjudica-a-telef-nica-por-cinco-anos-m-s-el-wifi-de-90599119"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "Roams",
+   "published": "2026-12-03",
+   "title": "Telefónica seguirá con el wifi del AVE de Renfe: tendrá 5G y satélite, pero la renovación será progresiva",
+   "url": "https://roams.es/actualidad/telefonia/telefonica-wifi-ave-renfe-5g-satelite-renovacion-progresiva/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
+ "subsector": "ferrocarril",
+ "subtitle": "Fue la única oferta; el contrato dura cinco años y el plan de Renfe lleva 5G y satélite a 183 trenes",
+ "summary": "Renfe Viajeros adjudicó el 24 de noviembre a Telefónica la evolución, el mantenimiento y la explotación de la conectividad y el wifi de sus trenes de Alta Velocidad y Larga Distancia. Son 67,15 millones de euros, sin IVA, para cinco años, y no hubo otra oferta. El proyecto que Renfe presentó en julio prevé equipar 183 trenes con redes móviles 4G y 5G y satélites de órbita baja, de forma progresiva.",
+ "tags": [
+  "Renfe Viajeros",
+  "Telefónica",
+  "wifi a bordo",
+  "alta velocidad",
+  "larga distancia",
+  "contratación pública"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones",
+  "tecnologia"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-07-14",
+   "text": "Renfe anuncia el nuevo servicio de conectividad"
+  },
+  {
+   "date": "2026-11-24",
+   "text": "Adjudicación a Telefónica"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Renfe adjudica a Telefónica el wifi del AVE y la larga distancia por 67,15 millones",
+ "why": "El wifi es una de las prestaciones con las que compiten los operadores de alta velocidad. Con una sola oferta, Renfe no ha podido comparar precios ni soluciones técnicas."
+}

@@ -150,3 +150,5 @@ Una línea por edición: fecha · número · apertura · análisis (ámbito) · 
 - 2026-12-22 · fuera de edición · desde el gestor · confebus-pide-a-renfe-que-reconsidere-su-empresa-de-autobuse-b5aj (encargo 112)
 - 2026-12-22 · fuera de edición · desde el gestor · algeciras-tanger-med-roza-el-medio-millon-de-camiones-en-2026-ctcg (encargo 113)
 - 2026-12-22 · fuera de edición · desde el gestor · el-gobierno-autoriza-licitar-por-287-2-millones-el-edificio-s4gr (encargo 114)
+- 2026-12-22 · fuera de edición · desde el gestor · renfe-adjudica-a-telefonica-el-wifi-del-ave-por-67-15-millon-t5wf (encargo 115)
+- 2026-12-22 · fuera de edición · desde el gestor · dos-hermanas-mantendra-gratis-el-autobus-urbano-en-2027-d2hb (encargo 117)
