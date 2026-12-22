@@ -3024,6 +3024,7 @@
    "slug": "agenda",
    "slug_subir": "agenda-subir-mi-evento",
    "etiqueta_interna": "#agenda",
+   "fecha_fichas": "2026-11-01T08:00:00.000+01:00",
    "ruta_fichas": "/agenda/{slug}/",
    "ruta_subir": "/agenda/subir-mi-evento/",
    "rutas_fichero": "ghost/routes.yaml"
