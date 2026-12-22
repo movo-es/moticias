@@ -4,7 +4,7 @@ Titular y responsable del tratamiento: **Avionline S.L.** (datos de la sociedad 
 
 | Texto | Página | Estado |
 |---|---|---|
-| `aviso-legal.md`, `privacidad.md`, `cookies.md`, `como-trabajamos.md` | `/aviso-legal/`, `/privacidad/`, `/cookies/`, `/como-trabajamos/` | Puestos al día el 22-12-2026 con lo que el sitio hace hoy. **Esperan el sí de Rainer**: se publican solas al poner `verticals → paginas_legales.activo` en `true` (`src/ghost_legales.py`, cron `ghost_al_dia`) |
+| `aviso-legal.md`, `privacidad.md`, `cookies.md`, `como-trabajamos.md` | `/aviso-legal/`, `/privacidad/`, `/cookies/`, `/como-trabajamos/` | Puestos al día el 22-12-2026 con lo que el sitio hace hoy. **Publicadas con el sí de Rainer del 22-12-2026** (`verticals → paginas_legales.activo`) (`src/ghost_legales.py`, cron `ghost_al_dia`) |
 | `cesion-ediciones.md`, `formulario-publicidad.md`, `consentimientos.md`, `socios-perfiles-y-movenbus.md` | formularios | Esperan el sí de Rainer; sus funciones están apagadas |
 
 Son textos redactados sin abogado: conviene una revisión profesional. Lo que hay que mirar en ella:
