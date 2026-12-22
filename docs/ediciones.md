@@ -143,4 +143,6 @@ Una línea por edición: fecha · número · apertura · análisis (ámbito) · 
 - 2026-12-22 · fuera de edición · desde el gestor · pamplona-vuelve-a-tener-autobus-al-aeropuerto-con-horarios-de-vuelo-m6rt (encargo 102)
 - 2026-12-22 · fuera de edición · desde el gestor · el-nuevo-mapa-concesional-estatal-de-autobuses-contrato-a-con-r9m2 (encargo 105; revisión de la guía por la aprobación del 21-12)
 - 2026-12-22 · fuera de edición · desde el gestor · los-trenes-de-alstom-para-rodalies-empezaran-a-rodar-en-pruebas-v4kd (encargo 106)
-- 2026-12-22 · fuera de edición · desde el gestor · el-metro-de-malaga-une-los-tuneles-de-los-dos-primeros-tramos-h7wq (encargo 107; a la espera de foto)
+- 2026-12-22 · fuera de edición · desde el gestor · el-metro-de-malaga-une-los-tuneles-de-los-dos-primeros-tramos-h7wq (encargo 107; publicada al encontrar su foto)
+- 2026-12-22 · fuera de edición · desde el gestor · tussam-suma-53-autobuses-y-sevilla-reserva-15-millones-para-t5sv (encargo 108)
+- 2026-12-22 · fuera de edición · desde el gestor · alpha-trains-levanta-760-millones-para-refinanciarse-y-compr-a7lt (encargo 110)

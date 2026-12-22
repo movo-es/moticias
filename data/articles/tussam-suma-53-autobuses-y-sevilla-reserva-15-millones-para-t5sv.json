@@ -1,0 +1,145 @@
+{
+ "actors": "El Ayuntamiento de Sevilla y su alcalde, José Luis Sanz; Tussam, la empresa municipal de autobuses; y los fabricantes Iveco y Mercedes.",
+ "author": "G. Jordan",
+ "author_note": "El editor jefe de MOTICIAS es cofundador de Movenbus, operador de transporte de viajeros. MOTICIAS no cubre operaciones propias de Movenbus y declara esta relación en toda pieza que toque su mercado.",
+ "author_role": "Redactor responsable",
+ "body_md": "El Ayuntamiento de Sevilla presentó el 15 de diciembre 53 autobuses nuevos para Tussam, su empresa municipal: 48 híbridos de Iveco y cinco eléctricos de Mercedes. Ese día la empresa [había recibido 38](https://www.lavozdelsur.es/ediciones/sevilla/sevilla-incorpora-53-nuevos-autobuses-a-tussam-y-preve-sumar-otros-37-en-2027.html). El resto llegará en las semanas siguientes, [sin calendario concreto](https://www.elmira.es/articulo/sevilla/sevilla-estrena-53-autobuses-tussam-48-hibridos-cinco-electricos-que-bajan-edad-media-flota-85-anos/20261215130153635408.html).\n\n## El plan\n\nLa entrega forma parte de la renovación de 2024 a 2027, que el Ayuntamiento cifra en casi 60 millones de euros y 137 vehículos:\n\n- **2024**: 12 autobuses, [articulados y eléctricos](https://www.elpespunte.es/sevilla/sevilla-incorpora-53-nuevos-autobuses-tussam-inversion-casi-60-millones-euros/20261215120953168638.html), por 8,35 millones y con fondos Next Generation EU.\n- **2025**: 25 autobuses, por 10,19 millones.\n- **2026**: 63 autobuses.\n- **2027**: 37 autobuses, 32 híbridos y cinco eléctricos, por 15 millones.\n\nEl alcalde, José Luis Sanz, dio por operativos los 100 primeros, aunque ese mismo día faltaban por recibir 15 de los 53 presentados.\n\n## Edad de la flota\n\nSegún el alcalde, la edad media ha bajado de más de diez años a poco más de 8,5. La [información de Europa Press](https://www.teleprensa.com/andalucia/sevilla/ayuntamiento-incorpora-53-nuevos-autobuses-ultima-generacion-flota-tussam/202612151127292581631.html) sobre el mismo acto da también 8,7 años.\n\n## El presupuesto de 2027\n\nLos 15 millones para los últimos 37 autobuses figuran en el proyecto de presupuesto municipal de 2027. Las cuentas suben además la transferencia a Tussam hasta 120,15 millones, un 22,8 % más. Son 40,85 millones por encima de la de 2023.",
+ "campaign": null,
+ "cola_tema": 317,
+ "date": "2026-12-22",
+ "encargo_gestor": 108,
+ "event_date": "2026-12-15",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 37.3891,
+  "lon": -5.9845,
+  "place": "Sevilla"
+ },
+ "id": "tussam-suma-53-autobuses-y-sevilla-reserva-15-millones-para-t5sv",
+ "image": {
+  "alt": "Autobús urbano 501 de Tussam en una calle de Sevilla (imagen de archivo de 2015)",
+  "credit": "Antonio Vera",
+  "license": "CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/104150129@N03/23985079733/",
+  "src": "img/tussam-solaris-501-sevilla.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Autobuses presentados",
+   "source": "La Voz del Sur y Europa Press, 15-12-2026",
+   "value": "53: 48 híbridos y 5 eléctricos"
+  },
+  {
+   "label": "Recibidos el 15 de diciembre",
+   "source": "La Voz del Sur y El Mira, 15-12-2026",
+   "value": "38 de 53"
+  },
+  {
+   "label": "Plan 2024-2027",
+   "source": "La Voz del Sur y El Pespunte, 15-12-2026",
+   "value": "137 autobuses, casi 60 M€"
+  },
+  {
+   "label": "Previsión de 2027",
+   "source": "El Pespunte y Europa Press, 15-12-2026",
+   "value": "37 autobuses, 15 M€"
+  },
+  {
+   "label": "Transferencia municipal en 2027",
+   "source": "La Voz del Sur y El Pespunte, 15-12-2026",
+   "value": "120,15 M€ (+22,8 %)"
+  }
+ ],
+ "key_fact": "53 autobuses ahora y 37 en 2027, dentro de un plan de 137",
+ "kicker": "Autobús urbano · Sevilla",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "motivo_importante": "",
+ "next": "Faltan por llegar 15 de los 53 autobuses, sin calendario publicado. Los otros 37 dependen de que se apruebe el presupuesto municipal de 2027.",
+ "origen": "gestor",
+ "published_at": "2026-12-22T10:34:02+01:00",
+ "published_time": "10:34",
+ "relevance": "MEDIA",
+ "relevance_for": "Empresas municipales de autobús, ayuntamientos que planifican la renovación de su flota, fabricantes y responsables de presupuestos de transporte urbano.",
+ "review_note": "La nota municipal existe, pero no se pudo abrir en esta sesión; la pieza se apoya en cuatro medios que coinciden. No se da el importe de 2026 porque los medios discrepan (23 o 26 millones).",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Sevilla presenta 53 autobuses para Tussam, 48 híbridos y cinco eléctricos, y reserva 15 millones para otros 37 en 2027. Plan, plazos y presupuesto.",
+ "seo_title": "Tussam: 53 autobuses nuevos y 37 más en 2027",
+ "sources": [
+  {
+   "accessed": "2026-12-22",
+   "kind": "medio",
+   "outlet": "La Voz del Sur",
+   "published": "2026-12-15",
+   "title": "Sevilla incorpora 53 nuevos autobuses a Tussam y prevé sumar otros 37 en 2027",
+   "url": "https://www.lavozdelsur.es/ediciones/sevilla/sevilla-incorpora-53-nuevos-autobuses-a-tussam-y-preve-sumar-otros-37-en-2027.html"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medio",
+   "outlet": "Europa Press, en Teleprensa",
+   "published": "2026-12-15",
+   "title": "El Ayuntamiento incorpora 53 nuevos autobuses de última generación a la flota de Tussam",
+   "url": "https://www.teleprensa.com/andalucia/sevilla/ayuntamiento-incorpora-53-nuevos-autobuses-ultima-generacion-flota-tussam/202612151127292581631.html"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medio",
+   "outlet": "El Pespunte",
+   "published": "2026-12-15",
+   "title": "Sevilla incorpora 53 nuevos autobuses a Tussam tras una inversión de casi 60 millones de euros",
+   "url": "https://www.elpespunte.es/sevilla/sevilla-incorpora-53-nuevos-autobuses-tussam-inversion-casi-60-millones-euros/20261215120953168638.html"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medio",
+   "outlet": "El Mira",
+   "published": "2026-12-15",
+   "title": "Sevilla estrena 53 autobuses de Tussam, 48 híbridos y cinco eléctricos, que bajan la edad media de la flota a unos 8,5 años",
+   "url": "https://www.elmira.es/articulo/sevilla/sevilla-estrena-53-autobuses-tussam-48-hibridos-cinco-electricos-que-bajan-edad-media-flota-85-anos/20261215130153635408.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "autobus",
+ "subsector": "autobus",
+ "subtitle": "El plan 2024-2027 prevé 137 vehículos por casi 60 millones; de la última entrega habían llegado 38 el día de la presentación",
+ "summary": "El Ayuntamiento de Sevilla presentó el 15 de diciembre 53 autobuses para Tussam: 48 híbridos de Iveco y cinco eléctricos de Mercedes. Ese día habían llegado 38. El plan de renovación suma 137 vehículos entre 2024 y 2027 por casi 60 millones. El proyecto de presupuesto de 2027 reserva 15 millones para los últimos 37 y sube la transferencia municipal a la empresa hasta 120,15 millones, un 22,8 % más.",
+ "tags": [
+  "Tussam",
+  "Sevilla",
+  "autobuses híbridos",
+  "autobuses eléctricos",
+  "Iveco",
+  "renovación de flota"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "andalucia"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-15",
+   "text": "El Ayuntamiento presenta los 53 autobuses"
+  },
+  {
+   "date": "2027",
+   "text": "Llegada prevista de otros 37"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Tussam suma 53 autobuses, 48 híbridos y cinco eléctricos, y Sevilla reserva 15 millones para otros 37",
+ "why": "Sevilla renueva sobre todo con híbridos: 80 de los 90 autobuses de esta entrega y de la de 2027 lo son. La compra va unida a una subida del 22,8 % en la aportación municipal a la empresa."
+}

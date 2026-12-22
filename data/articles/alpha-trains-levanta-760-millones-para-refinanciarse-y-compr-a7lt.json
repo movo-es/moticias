@@ -1,0 +1,135 @@
+{
+ "actors": "Alpha Trains, arrendador de material rodante con oficina en Madrid; los inversores y bancos que ponen el dinero, sin identificar; y el despacho Watson Farley & Williams, asesor legal de la compañía.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Alpha Trains, uno de los arrendadores europeos de material rodante, ha cerrado 760 millones de euros de financiación en dos operaciones. Lo comunicó el 21 de diciembre su asesor legal, el despacho [Watson Farley & Williams](https://www.wfw.com/press/wfw-advises-alpha-trains-on-secured-bank-debt-raise/).\n\n## Dos operaciones\n\n**La holding** ha captado 300 millones mediante una colocación privada y deuda bancaria, para refinanciar deuda y financiar el crecimiento. El medio especializado [Railin](https://www.railin.net/en/news/flash/alpha-trains-closes-e760-million-financing/) la describe como deuda júnior, la fecha el 3 de diciembre y da el reparto: 130 millones para refinanciar y 170 para crecer.\n\n**La deuda sénior** de la filial operativa sube en 460 millones. El dinero irá a material rodante, con el mercado de viajeros entre las oportunidades que cita el despacho. Railin sitúa la firma el 17 de diciembre.\n\nNinguna de las dos fuentes da los plazos, los tipos de interés ni el número de vehículos que se comprarán.\n\n## La compañía\n\nAlpha Trains gestiona más de 1.000 locomotoras y trenes de viajeros en 22 países europeos y [tiene oficina en Madrid](https://www.alphatrains.eu/en/alphatrains/). Sus clientes alquilan el material en lugar de comprarlo.",
+ "campaign": null,
+ "cola_tema": 324,
+ "date": "2026-12-22",
+ "encargo_gestor": 110,
+ "event_date": "2026-12-17",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 49.6117,
+  "lon": 6.1319,
+  "place": "Luxemburgo"
+ },
+ "id": "alpha-trains-levanta-760-millones-para-refinanciarse-y-compr-a7lt",
+ "image": {
+  "alt": "Locomotora 335.022 de Continental Rail, propiedad de Alpha Trains, con un tren de contenedores (imagen de archivo de 2021)",
+  "credit": "Nelso Silva",
+  "license": "CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/nelsosilva/51121480821/",
+  "src": "img/continental-rail-335-022-alpha-trains.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Financiación total",
+   "source": "Railin, 21-12-2026; suma de los dos importes de Watson Farley & Williams",
+   "value": "760 M€"
+  },
+  {
+   "label": "Sociedad holding",
+   "source": "Watson Farley & Williams, 21-12-2026",
+   "value": "300 M€"
+  },
+  {
+   "label": "Ampliación de la deuda sénior",
+   "source": "Watson Farley & Williams, 21-12-2026",
+   "value": "460 M€"
+  },
+  {
+   "label": "Flota",
+   "source": "Watson Farley & Williams, 21-12-2026",
+   "value": "Más de 1.000 locomotoras y trenes en 22 países"
+  }
+ ],
+ "key_fact": "300 millones en la holding y 460 de ampliación sénior",
+ "kicker": "Ferrocarril · Financiación",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros",
+  "tren-mercancias"
+ ],
+ "motivo_importante": "",
+ "next": "Queda por saber qué material comprará y para qué mercados. La compañía no ha publicado un reparto por tipo de vehículo ni por país.",
+ "origen": "gestor",
+ "published_at": "2026-12-22T10:34:02+01:00",
+ "published_time": "10:34",
+ "relevance": "MEDIA",
+ "relevance_for": "Operadores ferroviarios que alquilan locomotoras y trenes, fabricantes, autoridades de transporte que licitan servicios y financiadores de material rodante.",
+ "review_note": "No se encontró nota propia de Alpha Trains; la fuente original es el comunicado del despacho que asesoró a la compañía. Lo que solo da Railin (fechas, reparto 130/170, carácter júnior) va atribuido.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Alpha Trains capta 300 millones en su holding y amplía en 460 su deuda sénior para refinanciarse y comprar material rodante, también de viajeros.",
+ "seo_title": "Alpha Trains cierra 760 millones de financiación",
+ "sources": [
+  {
+   "accessed": "2026-12-22",
+   "kind": "oficial",
+   "outlet": "Watson Farley & Williams",
+   "published": "2026-12-21",
+   "title": "WFW advises Alpha Trains on secured bank debt raise",
+   "url": "https://www.wfw.com/press/wfw-advises-alpha-trains-on-secured-bank-debt-raise/"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medio",
+   "outlet": "Railin",
+   "published": "2026-12-21",
+   "title": "Alpha Trains closes €760 million financing",
+   "url": "https://www.railin.net/en/news/flash/alpha-trains-closes-e760-million-financing/"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "oficial",
+   "outlet": "Alpha Trains",
+   "published": null,
+   "title": "Company",
+   "url": "https://www.alphatrains.eu/en/alphatrains/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
+ "subsector": "ferrocarril",
+ "subtitle": "El arrendador de locomotoras y trenes emite 300 millones desde su sociedad holding y amplía en 460 su deuda sénior",
+ "summary": "Alpha Trains, que alquila más de 1.000 locomotoras y trenes de viajeros en Europa, ha cerrado 760 millones de euros de financiación. Son 300 millones captados por su sociedad holding, para refinanciar deuda y crecer, y una ampliación de 460 millones de su deuda sénior para comprar material rodante, con el mercado de viajeros entre los destinos. Los plazos y los tipos de interés no se han publicado.",
+ "tags": [
+  "Alpha Trains",
+  "material rodante",
+  "alquiler de trenes",
+  "locomotoras",
+  "financiación ferroviaria"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-03",
+   "text": "Firma de los 300 millones de la holding, según Railin"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "Ampliación de la deuda sénior en 460 millones, según Railin"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "El asesor legal de la compañía comunica las operaciones"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Alpha Trains levanta 760 millones para refinanciarse y comprar más material rodante",
+ "why": "El alquiler permite entrar en el mercado o ganar un contrato sin comprar los trenes. Que un gran arrendador disponga de más fondos, también para viajeros, amplía esa vía."
+}

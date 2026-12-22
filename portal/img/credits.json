@@ -940,5 +940,47 @@
   "width": 4752,
   "height": 3168,
   "openverse_id": ""
+ },
+ "tussam-solaris-501-sevilla": {
+  "query": "",
+  "title": "501_Tussam",
+  "creator": "Antonio Vera",
+  "creator_url": "",
+  "license": "CC BY-SA 2.0",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://www.flickr.com/photos/104150129@N03/23985079733/",
+  "provider": "flickr",
+  "width": 1024,
+  "height": 768,
+  "openverse_id": ""
+ },
+ "continental-rail-335-022-alpha-trains": {
+  "query": "",
+  "title": "Continental Rail 335.022",
+  "creator": "Nelso Silva",
+  "creator_url": "",
+  "license": "CC BY-SA 2.0",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://www.flickr.com/photos/nelsosilva/51121480821/",
+  "provider": "flickr",
+  "width": 1024,
+  "height": 683,
+  "openverse_id": ""
+ },
+ "metro-malaga-tunel-guadalmedina-2021": {
+  "query": "",
+  "title": "2021_03_10 Cale de unión de los túneles del metro de Málaga",
+  "creator": "Junta de Andalucía",
+  "creator_url": "",
+  "license": "CC BY-SA 2.0",
+  "license_version": "2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "source": "https://www.flickr.com/photos/juntainforma/51023538517/",
+  "provider": "flickr",
+  "width": 1024,
+  "height": 683,
+  "openverse_id": ""
  }
 }

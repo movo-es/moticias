@@ -18,7 +18,13 @@
   "place": "Málaga"
  },
  "id": "el-metro-de-malaga-une-los-tuneles-de-los-dos-primeros-tramos-h7wq",
- "image": null,
+ "image": {
+  "src": "img/metro-malaga-tunel-guadalmedina-2021.jpg",
+  "alt": "Interior del túnel del Metro de Málaga bajo el río Guadalmedina durante las obras, con tres personas con casco (imagen de archivo de marzo de 2021)",
+  "credit": "Junta de Andalucía",
+  "license": "CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/juntainforma/51023538517/"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -53,8 +59,8 @@
  ],
  "next": "Sigue la excavación del túnel. La intervención arqueológica debe acabar en el segundo trimestre de 2027. No hay fecha publicada de puesta en servicio.",
  "origen": "gestor",
- "published_at": "2026-12-22T09:22:00+01:00",
- "published_time": "09:22",
+ "published_at": "2026-12-22T10:34:02+01:00",
+ "published_time": "10:34",
  "relevance": "MEDIA",
  "relevance_for": "Administraciones que planifican metros y tranvías, constructoras e ingenierías de obra subterránea, el Ayuntamiento de Málaga y los vecinos y comercios de la zona.",
  "review_note": "Nota oficial de la Junta de Andalucía. El 48 % figura en la nota dentro del párrafo del segundo tramo, y así se recoge. Hecho del 17 de diciembre de 2026.",
@@ -88,7 +94,7 @@
    "url": "https://www.vialibre-ffe.com/noticias.asp?not=50899&cs=oper"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "urbano",
  "subsector": "urbano",
  "subtitle": "La Junta da por ejecutado el 80 % del primer tramo, el 48 % del segundo y el 7 % del tercero, y no pone fecha a la puesta en servicio",
