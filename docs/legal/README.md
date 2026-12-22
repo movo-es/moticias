@@ -12,6 +12,6 @@ Son textos redactados sin abogado: conviene una revisión profesional. Lo que ha
 - el recuento de visitas de Ghost, que guarda un identificador en el navegador: si exige consentimiento previo;
 - la base de prensa (interés legítimo).
 
-Buzones: `privacidad@avionline.es` y `redaccion@moticias.com` tienen que recibir correo antes de publicar; desde la redacción no se puede comprobar.
+Buzones: `privacidad@avionline.es` recibe correo (comprobado el 22-12-2026); falta comprobar `redaccion@moticias.com`.
 
 Quien cambie lo que el sitio hace con datos de personas, cookies, publicidad o aprobación cambia aquí el texto en el mismo cambio.
