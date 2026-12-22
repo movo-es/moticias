@@ -3,7 +3,7 @@
 Código: `src/ghost_boletin.py`, `verticals/movilidad.json → boletin_diario`.
 
 ## Requisito: apagado hasta el sí del editor jefe
-Escribe a personas: con `activo: false` no se envía nada y la web no promete «cada mañana».
+Encendido desde el 22-12-2026 (decisión de Rainer). Escribe a personas: con `activo: false` no se envía nada y la web no promete «cada mañana».
 
 ## Requisito: uno al día, con la edición del día
 #### Escenario: mañana normal
