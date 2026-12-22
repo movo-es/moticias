@@ -3922,8 +3922,8 @@
   ]
  },
  "boletin_diario": {
-  "nota": "La edición de la mañana por correo (src/ghost_boletin.py, cron ghost_al_dia). Escribe a los suscriptores: activo: true solo con el sí de Rainer. Horas de Madrid.",
-  "activo": false,
+  "nota": "La edición de la mañana por correo (src/ghost_boletin.py, cron ghost_al_dia). Escribe a los suscriptores: encendido con el sí de Rainer del 22-12-2026; primer envío, el 23. Horas de Madrid.",
+  "activo": true,
   "newsletter": "default-newsletter",
   "desde": "08:00",
   "hasta": "11:00",
