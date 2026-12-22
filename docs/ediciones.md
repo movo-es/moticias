@@ -152,3 +152,4 @@ Una línea por edición: fecha · número · apertura · análisis (ámbito) · 
 - 2026-12-22 · fuera de edición · desde el gestor · el-gobierno-autoriza-licitar-por-287-2-millones-el-edificio-s4gr (encargo 114)
 - 2026-12-22 · fuera de edición · desde el gestor · renfe-adjudica-a-telefonica-el-wifi-del-ave-por-67-15-millon-t5wf (encargo 115)
 - 2026-12-22 · fuera de edición · desde el gestor · dos-hermanas-mantendra-gratis-el-autobus-urbano-en-2027-d2hb (encargo 117)
+- 2026-12-22 · fuera de edición · desde el gestor · portugal-abre-el-debate-para-vender-ya-toda-la-tap-a-lufthans-e118 (encargo 118)

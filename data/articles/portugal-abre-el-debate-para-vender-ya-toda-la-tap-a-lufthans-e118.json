@@ -1,0 +1,195 @@
+{
+ "actors": "El Gobierno de Portugal, con el primer ministro, Luís Montenegro, y el ministro de Infraestructuras, Miguel Pinto Luz; Lufthansa Group; el Partido Socialista y su secretario general, José Luís Carneiro; y TAP Air Portugal.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_note": null,
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "El Gobierno de Portugal quiere empezar a debatir la venta a Lufthansa del 50,1 % de TAP que sigue en manos del Estado, aunque todavía no se ha cerrado la del primer 49,9 %. El Partido Socialista (PS), con el que se ha reunido Lufthansa, aún no se ha definido: su secretario general, José Luís Carneiro, dijo el 17 de diciembre en el Parlamento que oirá a los órganos del partido y a expertos del sector y que se pronunciará «en el momento oportuno», según [Jornal Económico](https://jornaleconomico.sapo.pt/noticias/tap-carneiro-vai-ouvir-orgaos-do-ps-e-setor-para-formar-posicao-sobre-privatizacao-a-100/).\n\n## Lo que hay sobre la mesa\n\nEl contrato firmado el 3 de noviembre cubre hasta el 49,9 % del capital por 1.201 millones de euros. Para el resto existe una oferta no vinculante de Lufthansa, que el [Gobierno portugués](https://portugal.gov.pt/gc25/comunicacao/noticias/governo-seleciona-a-lufthansa-para-aquisicao-de-ate-499-do-capital-social-da-tap) detalló el 14 de octubre:\n\n- **Efectivo:** 863 millones de euros.\n- **Acciones:** un canje valorado en 488 millones, equivalente a un 5 % del grupo.\n- **Total de las dos fases:** 2.552 millones de euros por toda la compañía.\n\nLa nota oficial sitúa esa segunda fase «hasta julio de 2028». Lo que ha cambiado en diciembre es la prisa por hablar de ella.\n\n## Dos semanas de mensajes\n\nEl 6 de diciembre, en el congreso de las agencias de viajes portuguesas en Marrakech, el secretario de Estado de Infraestructuras, Hugo Espírito Santo, planteó hacer ya la operación completa porque «el contexto ha cambiado». Al día siguiente, el ministro Miguel Pinto Luz [negó](https://eco.sapo.pt/2026/12/07/pinto-luz-nega-aceleracao-de-calendario-na-tap-mas-privatizacao-de-100-tem-de-comecar-a-ser-discutida/) que se aceleren los calendarios, pero admitió que la venta del 100 % «tiene que empezar a discutirse». El día 9, el primer ministro, Luís Montenegro, la llamó [«oportunidad única»](https://eco.sapo.pt/2026/12/09/oportunidade-unica-para-venda-de-100-da-tap-garante-investimentos-de-4-000-milhoes-e-sede-em-portugal/) y la ligó a una inversión de unos 4.000 millones en aviones y a mantener la sede en Lisboa.\n\nLufthansa se ha movido en paralelo. El 15 de diciembre una delegación del grupo se reunió en el Parlamento con la dirección del grupo socialista, a petición de la aerolínea, según una fuente del PS citada por [Dinheiro Vivo](https://dinheirovivo.dn.pt/empresas/lufthansa-reniu-se-com-o-ps-no-parlamento-sobre-futura-parceria-com-a-tap). La empresa mantiene su compromiso con la compra inicial y sostiene que, aun como socio minoritario, puede lograr sinergias de 450 millones de euros, según su respuesta a [ECO](https://eco.sapo.pt/2026/12/18/carneiro-ouve-especialistas-para-tomar-posicao-sobre-a-tap-no-tempo-oportuno/).\n\n## Lo que falta\n\n**El acuerdo político.** Pinto Luz habla de consensos necesarios y Carneiro no ha dicho ni sí ni no. No hay calendario público para ese debate.\n\n**Bruselas.** La compra del 49,9 % necesita la autorización de la Comisión Europea. Pinto Luz calcula que los trámites regulatorios pueden llevar dos años, según [Observador](https://observador.pt/2026/12/07/privatizacao-da-tap-governo-quis-atirar-a-bola-para-oposicao-mas-acabou-a-defesa-e-a-negar-aceleracao-de-venda-a-100/), y el cierre se espera a principios de 2028. Hasta entonces el Estado conserva la mayoría.\n\n**Los competidores.** Para Iberia y Air Europa, nada cambia de momento en las rutas a Brasil y África. Si el Estado vende también su mayoría, Lufthansa pasaría de socio a dueño de la aerolínea que compite con ellas desde Lisboa.\n",
+ "campaign": null,
+ "date": "2026-12-22",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 118,
+ "event_date": "2026-12-17",
+ "featured": 0,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 38.7813,
+  "lon": -9.1359,
+  "place": "Lisboa"
+ },
+ "id": "portugal-abre-el-debate-para-vender-ya-toda-la-tap-a-lufthans-e118",
+ "image": {
+  "alt": "Airbus A330 de TAP Air Portugal en vuelo con el tren de aterrizaje desplegado (imagen de archivo)",
+  "credit": "Paul's Aircraft and Transport Images",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/83385717@N08/38663889645",
+  "src": "img/tap-portugal.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Oferta por el 50,1 % restante",
+   "source": "Governo de Portugal, 14-10-2026",
+   "value": "1.351 M€: 863 en efectivo y 488 en acciones"
+  },
+  {
+   "label": "Precio de la primera fase",
+   "source": "Governo de Portugal, 14-10-2026",
+   "value": "1.201 M€ por hasta el 49,9 %"
+  },
+  {
+   "label": "Valor total de las dos fases",
+   "source": "Governo de Portugal, 14-10-2026",
+   "value": "2.552 M€"
+  },
+  {
+   "label": "Sinergias que calcula Lufthansa como socio minoritario",
+   "source": "Lufthansa, en ECO, 18-12-2026",
+   "value": "450 M€"
+  }
+ ],
+ "key_fact": "1.351 millones de euros por el 50,1 % restante: 863 en efectivo y 488 en acciones de Lufthansa",
+ "kicker": "Privatización · TAP Air Portugal",
+ "kind": "noticia",
+ "medio": "aire",
+ "modo": "aire",
+ "modos": [
+  "aerolineas"
+ ],
+ "motivo_importante": "",
+ "next": "Falta la posición del Partido Socialista, sin fecha. La compra del 49,9 % necesita el visto bueno de la Comisión Europea y su cierre se espera a principios de 2028.",
+ "origen": "gestor",
+ "published_at": "2026-12-22T15:19:58+01:00",
+ "published_time": "15:19",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Iberia, Air Europa y las aerolíneas que compiten con TAP hacia Brasil y África; aeropuertos y agencias que trabajan con los centros de conexión de Lisboa y Oporto; y quienes siguen la concentración aérea en Europa.",
+ "review_note": "Rutinaria. Cifras de la oferta, de la nota oficial del Gobierno portugués; las declaraciones de diciembre, de medios portugueses y de la agencia Lusa, con redacción propia. La fórmula de vender el 50,1 % en dos fases no se publica: procede de fuentes anónimas de un solo medio y nadie la ha confirmado.",
+ "risk": "rutinaria",
+ "section": "aire",
+ "seo_description": "El Gobierno portugués quiere debatir ya la venta a Lufthansa del 50,1 % de TAP por 1.351 millones. El Partido Socialista aplaza su posición.",
+ "seo_title": "TAP: Portugal debate vender el 100 % a Lufthansa",
+ "sources": [
+  {
+   "accessed": "2026-12-22",
+   "kind": "oficial",
+   "outlet": "Governo de Portugal",
+   "published": "2026-10-14",
+   "title": "Governo seleciona a Lufthansa para aquisição de até 49,9% do capital social da TAP",
+   "url": "https://portugal.gov.pt/gc25/comunicacao/noticias/governo-seleciona-a-lufthansa-para-aquisicao-de-ate-499-do-capital-social-da-tap"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "oficial",
+   "outlet": "Governo de Portugal",
+   "published": "2026-10-15",
+   "title": "Conselho de Ministros escolhe Lufthansa para privatização parcial da TAP",
+   "url": "https://portugal.gov.pt/pt/gc25/comunicacao/noticias/conselho-de-ministros-escolhe-lufthansa-para-privatizacao-parcial-da-tap"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "ECO / Lusa",
+   "published": "2026-12-07",
+   "title": "Pinto Luz nega “aceleração” de calendário na TAP, mas privatização de 100% “tem de começar a ser discutida”",
+   "url": "https://eco.sapo.pt/2026/12/07/pinto-luz-nega-aceleracao-de-calendario-na-tap-mas-privatizacao-de-100-tem-de-comecar-a-ser-discutida/"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "Observador",
+   "published": "2026-12-07",
+   "title": "Privatização da TAP. Governo quis atirar a bola para oposição, mas acabou à defesa e a negar aceleração de venda a 100%",
+   "url": "https://observador.pt/2026/12/07/privatizacao-da-tap-governo-quis-atirar-a-bola-para-oposicao-mas-acabou-a-defesa-e-a-negar-aceleracao-de-venda-a-100/"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "ECO",
+   "published": "2026-12-09",
+   "title": "Oportunidade “única” para venda de 100% da TAP garante investimentos de 4.000 milhões e sede em Portugal",
+   "url": "https://eco.sapo.pt/2026/12/09/oportunidade-unica-para-venda-de-100-da-tap-garante-investimentos-de-4-000-milhoes-e-sede-em-portugal/"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "Dinheiro Vivo / Lusa",
+   "published": "2026-12-15",
+   "title": "Lufthansa reúniu-se com o PS no Parlamento sobre \"futura parceria\" com a TAP",
+   "url": "https://dinheirovivo.dn.pt/empresas/lufthansa-reniu-se-com-o-ps-no-parlamento-sobre-futura-parceria-com-a-tap"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "Jornal Económico / Lusa",
+   "published": "2026-12-17",
+   "title": "TAP: Carneiro vai ouvir órgãos do PS e setor para formar posição sobre privatização a 100%",
+   "url": "https://jornaleconomico.sapo.pt/noticias/tap-carneiro-vai-ouvir-orgaos-do-ps-e-setor-para-formar-posicao-sobre-privatizacao-a-100/"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "ECO / Lusa",
+   "published": "2026-12-18",
+   "title": "Carneiro ouve especialistas para tomar posição sobre a TAP “no tempo oportuno”",
+   "url": "https://eco.sapo.pt/2026/12/18/carneiro-ouve-especialistas-para-tomar-posicao-sobre-a-tap-no-tempo-oportuno/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "aerolineas",
+ "subsector": "aerolíneas",
+ "subtitle": "El Gobierno quiere debatir ya la venta del 50,1 % que conserva el Estado, por 1.351 millones más; la venta del primer 49,9 % sigue pendiente de Bruselas",
+ "summary": "El Gobierno portugués quiere discutir ya la venta a Lufthansa del 50,1 % de TAP que conserva el Estado, sin esperar a que se cierre la del primer 49,9 %. La oferta alemana para esa segunda fase suma 1.351 millones de euros: 863 en efectivo y 488 en acciones. El líder del Partido Socialista, José Luís Carneiro, dijo el 17 de diciembre que fijará su posición «en el momento oportuno», tras oír a los órganos del partido y a expertos del sector.",
+ "tags": [
+  "TAP Air Portugal",
+  "Lufthansa",
+  "privatización de TAP",
+  "Gobierno de Portugal",
+  "Partido Socialista de Portugal",
+  "Iberia"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "pt-iberoamerica"
+ ],
+ "timeline": [
+  {
+   "date": "2026-10-14",
+   "text": "El Gobierno elige a Lufthansa y publica su oferta para las dos fases"
+  },
+  {
+   "date": "2026-11-03",
+   "text": "Firma del contrato por hasta el 49,9 %"
+  },
+  {
+   "date": "2026-12-06",
+   "text": "El secretario de Estado de Infraestructuras plantea vender ya el 100 %"
+  },
+  {
+   "date": "2026-12-09",
+   "text": "Montenegro habla de «oportunidad única»"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Lufthansa se reúne con el grupo parlamentario socialista"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "Carneiro aplaza la posición del Partido Socialista"
+  },
+  {
+   "date": "2028",
+   "text": "Cierre previsto de la primera fase, a principios de año"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Portugal abre el debate para vender toda la TAP a Lufthansa y el Partido Socialista aplaza su respuesta",
+ "why": "Con el 49,9 %, Lufthansa es socio de TAP; con el 100 %, sería su dueño. Adelantar esa decisión cambiaría el plazo en el que Madrid tendrá enfrente, en las rutas a Brasil y África, a una TAP integrada del todo en el grupo alemán."
+}
