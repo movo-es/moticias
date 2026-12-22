@@ -640,6 +640,19 @@ def autor_ghost(a, vertical, base_url, token):
     return _AUTORES[slug]
 
 
+def ficha_buscadores(a):
+    """Título y descripción que Ghost da a los buscadores, tal como los manda `build_post`."""
+    return {"meta_title": a.get("seo_title") or a.get("title"),
+            "meta_description": (a.get("seo_description") or a.get("subtitle") or a.get("summary") or "")[:500]}
+
+
+def ficha_distinta(a, post):
+    """¿La pieza publicada lleva en Ghost otro título o descripción para buscadores que en `data/`? Los espacios no cuentan."""
+    if a.get("status") != "publicado":
+        return False
+    return any(" ".join((v or "").split()) != " ".join((post.get(k) or "").split()) for k, v in ficha_buscadores(a).items())
+
+
 def build_post(a, vertical, base_url, token=None):
     T.comprobar(a, "articles", vertical)  # sin tipo de contenido, o con uno que no cuadra, no se publica (ValueError)
     slug = a["id"]
@@ -656,8 +669,8 @@ def build_post(a, vertical, base_url, token=None):
         if not t.get("slug") and not t["name"].startswith("#") and t["name"].lower() not in reales and slug_etiqueta(t["name"]):
             t["slug"] = slug_etiqueta(t["name"])
     post = {"title": a.get("title"), "slug": slug, "html": build_html(a, vertical, pie), "custom_excerpt": extracto(a.get("summary")),
-            "tags": tags, "published_at": a.get("published_at"), "meta_title": a.get("seo_title") or a.get("title"), "featured": a.get("featured") == 1,
-            "meta_description": (a.get("seo_description") or a.get("subtitle") or a.get("summary") or "")[:500], "codeinjection_head": jsonld(a, vertical, url)}
+            "tags": tags, "published_at": a.get("published_at"), **ficha_buscadores(a), "featured": a.get("featured") == 1,
+            "codeinjection_head": jsonld(a, vertical, url)}
     autor = autor_ghost(a, vertical, base_url, token)
     if autor:
         post["authors"] = [{"id": autor}]

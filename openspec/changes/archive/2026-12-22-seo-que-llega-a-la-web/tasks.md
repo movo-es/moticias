@@ -1,0 +1,2 @@
+- [x] `ficha_buscadores` y `ficha_distinta` en `src/ghost_publish.py`; comparación en `formato_al_dia` (`api/gestor.py`).
+- [x] Prueba `tests/test_ficha_buscadores.py`; comparación real con la web: 61 piezas distintas.

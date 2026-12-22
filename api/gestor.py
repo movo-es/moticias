@@ -2333,14 +2333,17 @@ def sensores_al_dia(forzar=False):
 def formato_al_dia(maximo=20):
     """Cron ghost_al_dia (cambio etiquetas-al-pie, 20-11-2026): republica en Ghost, poco a poco, las piezas cuyo HTML es de un
     formato anterior a `G.FORMATO` (las que no llevan todavía las etiquetas clicables al pie). No toca el texto, el estado
-    (publicada o borrador) ni el destacado de la portada, y no crea posts: solo rehace el HTML desde `data/articles/`."""
+    (publicada o borrador) ni el destacado de la portada, y no crea posts: solo rehace el HTML desde `data/articles/`.
+    También las publicadas cuyo título o descripción para buscadores en Ghost no es el de `data/` (cambio seo-que-llega-a-la-web,
+    22-12-2026): lo que otra tarea sube a `main` llegaba al repositorio y nunca a la web."""
     import random
     url, key = os.environ.get("GHOST_URL"), os.environ.get("GHOST_ADMIN_KEY")
     if not url or not key:
         return {"ok": False, "error": "faltan GHOST_URL o GHOST_ADMIN_KEY"}
     base, marca, viejas, pagina = G.admin_base(url.rstrip("/")), 'data-fmt="%s"' % G.FORMATO, [], 1
+    ficha = set()
     while pagina and pagina <= 20:
-        st, r = G.api("GET", "%s/ghost/api/admin/posts/?limit=50&page=%d&formats=html&fields=slug,html,feature_image" % (base, pagina), G.ghost_token(key))
+        st, r = G.api("GET", "%s/ghost/api/admin/posts/?limit=50&page=%d&formats=html&fields=slug,html,feature_image,meta_title,meta_description" % (base, pagina), G.ghost_token(key))
         if st != 200:
             return {"ok": False, "error": "no se pudieron leer los posts de Ghost (%s)" % st}
         # También las que llevan una foto de Wikimedia en un ancho no estándar, que Wikimedia ya no sirve (6-12-2026: la
@@ -2348,6 +2351,14 @@ def formato_al_dia(maximo=20):
         viejas += [p["slug"] for p in r.get("posts") or [] if (marca not in (p.get("html") or "")
                    or (p.get("feature_image") and G.miniatura_estandar(p["feature_image"]) != p["feature_image"]))
                    and os.path.exists(os.path.join(ROOT, "data", "articles", p["slug"] + ".json"))]
+        for p in r.get("posts") or []:
+            local = os.path.join(ROOT, "data", "articles", p["slug"] + ".json")
+            if p["slug"] not in viejas and os.path.exists(local) and G.ficha_distinta(json.load(open(local, encoding="utf-8")), p):
+                # se confirma con la versión de `main`: el despliegue puede ir unos minutos por detrás de una edición del gestor
+                fresca, _ = leer("data/articles/%s.json" % p["slug"]) if len(ficha) < maximo else (None, None)
+                if fresca and G.ficha_distinta(fresca, p):
+                    ficha.add(p["slug"])
+                    viejas.append(p["slug"])
         pagina = (((r.get("meta") or {}).get("pagination") or {}).get("next"))
     random.shuffle(viejas)  # una pieza que falle no bloquea a las demás en la pasada siguiente
     v, hechas, fallos = vertical(), [], []
@@ -2361,7 +2372,9 @@ def formato_al_dia(maximo=20):
         pass
     for slug in viejas[:maximo]:
         try:
-            a = json.load(open(os.path.join(ROOT, "data", "articles", slug + ".json"), encoding="utf-8"))
+            a, _ = leer("data/articles/%s.json" % slug)  # la de `main`: nunca se pisa en la web una edición recién hecha
+            if not a:
+                raise ValueError("no se pudo leer la pieza")
             res, err = G.republicar(a, v, url.rstrip("/"), key, conservar_destacado=True)
         except Exception as e:  # noqa: BLE001
             res, err = None, str(e)
