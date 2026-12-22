@@ -1,0 +1,127 @@
+{
+ "actors": "La Consejería de Fomento y Movilidad de la Junta de Andalucía, que promueve la obra, y el Metro de Málaga.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Los túneles de los tramos 1 y 2 de la prolongación del Metro de Málaga al Hospital Civil ya están conectados en su primer nivel, bajo el cruce de las calles Santa Elena y Eugenio Gross. Lo anunció el 17 de diciembre la [Junta de Andalucía](https://www.juntadeandalucia.es/presidencia/portavoz/infraestructuras/221457/conexion/tuneles/tramos/ampliacion/metrodemalaga/hospitalcivil/ConsejeriadeFomentoyMovilidad). La ampliación mide 1,8 kilómetros, va toda bajo tierra y tiene un presupuesto estimado de 244 millones de euros, cofinanciado con fondos Feder.\n\n## Cómo va cada tramo\n\nLa obra civil se divide en tres tramos, con una estación en cada uno:\n\n- **Guadalmedina–Hilera**: ejecutado al 80 %, con todas las pantallas terminadas y la losa de cubierta hormigonada en 410 metros, el 64 % del tramo. Empezó en enero de 2024.\n- **Hilera–Eugenio Gross**: ejecutado al 48 %, con el 70 % de las pantallas. Las obras en Eugenio Gross empezaron en junio de 2025 y la excavación del túnel, a principios de este mes.\n- **Eugenio Gross–Blas de Lezo**: ejecutado al 7 %. Fue el último en arrancar, en junio, y las primeras pantallas se hicieron en noviembre.\n\n## La arqueología marca el ritmo\n\nEn el primer tramo queda por excavar la necrópolis romana, cuyos restos se limitan ya a 200 metros lineales. La Junta prevé terminar esa intervención en el segundo trimestre de 2027. Para ese año anuncia también la reurbanización de las calles afectadas.\n\nLa nota no dice cuándo acabará la obra ni cuándo circularán los trenes.",
+ "campaign": null,
+ "cola_tema": 321,
+ "date": "2026-12-22",
+ "encargo_gestor": 107,
+ "event_date": "2026-12-17",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 36.7266,
+  "lon": -4.4316,
+  "place": "Málaga"
+ },
+ "id": "el-metro-de-malaga-une-los-tuneles-de-los-dos-primeros-tramos-h7wq",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Longitud",
+   "source": "Junta de Andalucía, 17-12-2026",
+   "value": "1,8 km, soterrada"
+  },
+  {
+   "label": "Presupuesto estimado",
+   "source": "Junta de Andalucía, 17-12-2026",
+   "value": "244 M€, con fondos Feder"
+  },
+  {
+   "label": "Ejecución por tramos",
+   "source": "Junta de Andalucía, 17-12-2026, y El Español, 17-12-2026",
+   "value": "80 %, 48 % y 7 %"
+  },
+  {
+   "label": "Fin previsto de la arqueología",
+   "source": "Junta de Andalucía, 17-12-2026",
+   "value": "Segundo trimestre de 2027"
+  }
+ ],
+ "key_fact": "1,8 km y 244 millones; tramos al 80 %, 48 % y 7 %",
+ "kicker": "Metro · Málaga",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "metro-tranvia"
+ ],
+ "next": "Sigue la excavación del túnel. La intervención arqueológica debe acabar en el segundo trimestre de 2027. No hay fecha publicada de puesta en servicio.",
+ "origen": "gestor",
+ "published_at": "2026-12-22T09:22:00+01:00",
+ "published_time": "09:22",
+ "relevance": "MEDIA",
+ "relevance_for": "Administraciones que planifican metros y tranvías, constructoras e ingenierías de obra subterránea, el Ayuntamiento de Málaga y los vecinos y comercios de la zona.",
+ "review_note": "Nota oficial de la Junta de Andalucía. El 48 % figura en la nota dentro del párrafo del segundo tramo, y así se recoge. Hecho del 17 de diciembre de 2026.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Conectados los túneles de los tramos 1 y 2 de la ampliación del Metro de Málaga al Hospital Civil: 1,8 km, 244 millones y obras al 80, 48 y 7 %.",
+ "seo_title": "Metro de Málaga al Hospital Civil: estado de las obras",
+ "sources": [
+  {
+   "accessed": "2026-12-22",
+   "kind": "oficial",
+   "outlet": "Junta de Andalucía",
+   "published": "2026-12-17",
+   "title": "La Junta conecta los túneles de los tramos 1 y 2 de la ampliación del Metro de Málaga al Hospital Civil",
+   "url": "https://www.juntadeandalucia.es/presidencia/portavoz/infraestructuras/221457/conexion/tuneles/tramos/ampliacion/metrodemalaga/hospitalcivil/ConsejeriadeFomentoyMovilidad"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medio",
+   "outlet": "El Español",
+   "published": "2026-12-17",
+   "title": "Nuevo hito en la obra del Metro de Málaga al Civil: los dos primeros tramos ya están conectados bajo tierra",
+   "url": "https://www.elespanol.com/malaga/malaga-ciudad/20261217/nuevo-hito-obra-metro-malaga-civil-primeros-tramos-conectados-tierra/1003744499148_0.html"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medio",
+   "outlet": "Vía Libre",
+   "published": "2026-12-21",
+   "title": "Conexión de los túneles de los tramos 1 y 2 de la ampliación del Metro de Málaga al Hospital Civil",
+   "url": "https://www.vialibre-ffe.com/noticias.asp?not=50899&cs=oper"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "urbano",
+ "subsector": "urbano",
+ "subtitle": "La Junta da por ejecutado el 80 % del primer tramo, el 48 % del segundo y el 7 % del tercero, y no pone fecha a la puesta en servicio",
+ "summary": "La Junta de Andalucía anunció el 17 de diciembre la conexión de los túneles de los tramos 1 y 2 de la prolongación del Metro de Málaga al Hospital Civil, de 1,8 kilómetros y 244 millones de euros. Los tres tramos están en obras. La nota no da fecha de puesta en servicio.",
+ "tags": [
+  "Metro de Málaga",
+  "Junta de Andalucía",
+  "Hospital Civil",
+  "obra subterránea",
+  "fondos Feder"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras"
+ ],
+ "territorios": [
+  "andalucia"
+ ],
+ "timeline": [
+  {
+   "date": "2024-01",
+   "text": "Empiezan las obras del tramo Guadalmedina–Hilera"
+  },
+  {
+   "date": "2025-06",
+   "text": "Empiezan las obras en la calle Eugenio Gross"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "La Junta anuncia la conexión de los túneles de los tramos 1 y 2"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El Metro de Málaga une los túneles de los dos primeros tramos de la ampliación al Hospital Civil",
+ "why": "Une bajo tierra los dos tramos más avanzados de la ampliación y deja a la vista qué condiciona el final: la arqueología del primero y un tercer tramo que acaba de empezar."
+}

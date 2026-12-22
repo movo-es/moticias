@@ -1,0 +1,137 @@
+{
+ "actors": "Renfe, que recibirá los trenes; Alstom, que los fabrica; el Departamento de Territorio de la Generalitat de Catalunya, y la AESF, que los autoriza.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Los nuevos trenes de gran capacidad de Rodalies de Catalunya empezarán «en las próximas semanas» las pruebas de circulación en la red. Lo anunciaron el 20 de diciembre Renfe, Alstom y el Departamento de Territorio de la Generalitat en un comunicado conjunto, del que informaron la agencia ACN, en [Diari de Tarragona](https://www.diaridetarragona.com/catalunya/278668/nuevos-trenes-rodalies-iniciaran-pruebas-circulacion-proximas-semanas.html), y [Vía Libre](https://www.vialibre-ffe.com/noticias.asp?not=50901&cs=oper). El texto no concreta el día ni las líneas, y tampoco cuándo llevarán viajeros.\n\n## Qué falta para que entren en servicio\n\nLa Agencia Estatal de Seguridad Ferroviaria (AESF) ya autorizó el tipo de vehículo, y las primeras unidades tienen también su autorización. El rodaje en vía es el paso siguiente. En noviembre, el Gobierno situaba los primeros trenes en servicio en el primer trimestre o la primavera de 2027, como [contó MOTICIAS](https://www.moticias.com/la-aesf-autoriza-la-serie-452-de-renfe-con-limites-sin-ertms-iyui/). El comunicado de ahora no confirma ese calendario ni lo corrige.\n\nHay otro punto abierto. El comunicado dice que los trenes incorporan el sistema de señalización ERTMS, pero la autorización de noviembre dejaba fuera la circulación con ERTMS de nivel 1.\n\n## Cómo es el tren\n\n- **Tamaño**: 100 metros y seis coches, cuatro de un piso y dos, los centrales, de dos.\n- **Capacidad**: unos 900 viajeros, 250 de ellos sentados. Es entre un 15 % y un 20 % más que los Civia y la serie 447 que circulan hoy.\n- **Puertas**: doce por lado, de 1,5 metros de ancho, frente a los 1,3 de los modelos actuales.\n- **Velocidad máxima**: 140 km/h, frente a 120.\n\n## Cuántos llegarán\n\nAlstom fabrica 201 unidades de la serie 452 en Santa Perpètua de Mogoda (Barcelona) para las cercanías de Renfe. Setenta y dos son para Rodalies, dentro de una renovación de 110 trenes; el resto los construye CAF.",
+ "campaign": null,
+ "cola_tema": 320,
+ "date": "2026-12-22",
+ "encargo_gestor": 106,
+ "event_date": "2026-12-20",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 41.3874,
+  "lon": 2.1686,
+  "place": "Red de Rodalies (Barcelona)"
+ },
+ "id": "los-trenes-de-alstom-para-rodalies-empezaran-a-rodar-en-pruebas-v4kd",
+ "image": {
+  "alt": "Tren de cercanías serie 447 de Rodalies de Catalunya, uno de los modelos hoy en servicio (imagen de archivo)",
+  "credit": "elandroid",
+  "license": "CC BY 2.0",
+  "orig_src": "img/rodalies.jpg",
+  "source": "https://www.flickr.com/photos/26802171@N05/11685628986",
+  "src": "img/rodalies.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Trenes de Alstom para Rodalies",
+   "source": "Diari de Tarragona (ACN), 20-12-2026",
+   "value": "72, dentro de 110 trenes nuevos"
+  },
+  {
+   "label": "Serie 452 para todo Renfe",
+   "source": "Vía Libre, 21-12-2026",
+   "value": "201 unidades"
+  },
+  {
+   "label": "Capacidad por tren",
+   "source": "Diari de Tarragona (ACN), 20-12-2026, y Vía Libre, 21-12-2026",
+   "value": "Unos 900 viajeros, 250 sentados"
+  },
+  {
+   "label": "Puertas",
+   "source": "Vía Libre, 21-12-2026",
+   "value": "12 por lado, de 1,5 metros"
+  }
+ ],
+ "key_fact": "Pruebas de circulación «en las próximas semanas»; 72 trenes de la serie 452 para Rodalies",
+ "kicker": "Ferrocarril · Rodalies",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
+ "next": "Inicio de las pruebas en la red de Rodalies, sin día fijado. Quedan por conocer la fecha de entrada en servicio, las primeras líneas y el calendario de entregas.",
+ "origen": "gestor",
+ "published_at": "2026-12-22T09:22:00+01:00",
+ "published_time": "09:22",
+ "relacionadas": [
+  {
+   "id": "la-aesf-autoriza-la-serie-452-de-renfe-con-limites-sin-ertms-iyui",
+   "titulo": "La AESF autoriza la serie 452 de Renfe con límites: sin ERTMS y con los primeros trenes previstos para 2027"
+  }
+ ],
+ "relevance": "MEDIA",
+ "relevance_for": "Autoridades de transporte y operadores ferroviarios, fabricantes y mantenedores de material rodante, y ayuntamientos y usuarios de la red de Rodalies.",
+ "review_note": "No se ha podido abrir el comunicado original en la web de la Generalitat; los datos proceden de dos medios que lo recogen, citados con enlace y fecha. La fecha de la autorización y el calendario de noviembre, de la pieza de MOTICIAS del 26-11-2026.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Los trenes de la serie 452 empezarán en las próximas semanas las pruebas en Rodalies: 72 unidades, unos 900 viajeros por tren y sin fecha de servicio.",
+ "seo_title": "Nuevos trenes de Rodalies: pruebas de la serie 452 de Alstom",
+ "sources": [
+  {
+   "accessed": "2026-12-22",
+   "kind": "medio",
+   "outlet": "Diari de Tarragona (ACN)",
+   "published": "2026-12-20",
+   "title": "Los nuevos trenes de Rodalies iniciarán las pruebas de circulación en las próximas semanas",
+   "url": "https://www.diaridetarragona.com/catalunya/278668/nuevos-trenes-rodalies-iniciaran-pruebas-circulacion-proximas-semanas.html"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medio",
+   "outlet": "Vía Libre",
+   "published": "2026-12-21",
+   "title": "Los nuevos trenes para Rodalies comenzarán las próximas semanas las pruebas de rodaje",
+   "url": "https://www.vialibre-ffe.com/noticias.asp?not=50901&cs=oper"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medio",
+   "outlet": "Diari Més (ACN)",
+   "published": "2026-12-20",
+   "title": "Rápidos, con dos pisos y un 20 % más de capacidad: así serán los nuevos trenes de Rodalies",
+   "url": "https://www.diarimes.com/es/actualidad/cataluna/261220/rapidos-dos-pisos-20-capacidad-asi-seran-nuevos-trenes-rodalies_247751.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
+ "subsector": "ferrocarril",
+ "subtitle": "Renfe, Alstom y la Generalitat lo anuncian en un comunicado conjunto que no da fecha de inicio de las pruebas ni de entrada en servicio",
+ "summary": "Renfe, Alstom y el Departamento de Territorio de la Generalitat anunciaron el 20 de diciembre que los trenes de la serie 452 empezarán en las próximas semanas las pruebas de circulación en la red de Rodalies. De los 201 que fabrica Alstom, 72 son para Cataluña. No hay fecha de entrada en servicio.",
+ "tags": [
+  "Renfe",
+  "Alstom",
+  "Rodalies",
+  "serie 452",
+  "material rodante",
+  "ERTMS"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras"
+ ],
+ "territorios": [
+  "cataluna"
+ ],
+ "timeline": [
+  {
+   "date": "2026-11-17",
+   "text": "La AESF autoriza el tipo de vehículo de la serie 452"
+  },
+  {
+   "date": "2026-12-20",
+   "text": "Renfe, Alstom y la Generalitat anuncian las pruebas de circulación"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Los trenes de Alstom para Rodalies empezarán a rodar en pruebas en las próximas semanas",
+ "why": "Son los trenes con los que Rodalies espera ganar capacidad sin añadir circulaciones. Cada semana de pruebas acerca o aleja la entrada en servicio que el Gobierno situó a comienzos de 2027."
+}
