@@ -3911,8 +3911,8 @@
   }
  },
  "paginas_legales": {
-  "nota": "Páginas legales de moticias.com desde docs/legal/ (src/ghost_legales.py, cron ghost_al_dia). activo: true solo con el sí de Rainer al texto; entonces se publican y el pie de la web las enlaza.",
-  "activo": false,
+  "nota": "Páginas legales de moticias.com desde docs/legal/ (src/ghost_legales.py, cron ghost_al_dia). Encendidas con el sí de Rainer del 22-12-2026; el pie de la web las enlaza.",
+  "activo": true,
   "version": "2026-12-22",
   "paginas": [
    {"slug": "aviso-legal", "nombre": "Aviso legal", "fichero": "docs/legal/aviso-legal.md", "descripcion": "Quién edita moticias.com, intereses declarados, publicidad, propiedad intelectual y cómo pedir una corrección."},

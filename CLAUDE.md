@@ -118,7 +118,7 @@ Este repositorio es la única fuente de verdad: reglas, fuentes, contenido y dec
 
 - **Publicado**: www.moticias.com (Ghost) sale todos los días, también fines de semana, con edición de la mañana, redacción horaria de 8 a 21 y todo publicado solo, con aviso de lo delicado. La historia de los primeros días está en `docs/ediciones.md` y en `openspec/changes/archive/`.
 - **Una pieza sin foto no se queda parada** (cambio `fotos-que-no-bloquean`, 22-12-2026): cada pasada de `/noticias-gestor` empieza por `python3 -I src/fotos.py esperando` y busca foto libre para lo que esté escrito sin imagen (`src/fotos.py`: Wikimedia Commons y la fototeca propia, `portal/img/`). El gestor lo marca «Le falta la foto». Sin foto no se publica.
-- **Páginas legales y boletín diario** (cambio `legales-boletin-y-agenda-al-dia`, 22-12-2026): construidos (`src/ghost_legales.py`, `src/ghost_boletin.py`) y apagados hasta el sí de Rainer.
+- **Páginas legales y boletín diario** (cambio `legales-boletin-y-agenda-al-dia`, 22-12-2026): construidos (`src/ghost_legales.py`, `src/ghost_boletin.py`); las legales, encendidas con el sí de Rainer (22-12-2026); el boletín, apagado hasta el suyo.
 - **El cron avisa de sus fallos**: si un paso de `ghost_al_dia` falla tres veces en un día, correo al equipo (`pasos_vigilar` en `api/gestor.py`).
 - **Ediciones co-branded**: `/apetam/` y `/feriabus2027/`; la casilla de cesión de datos sigue apagada hasta que el editor jefe apruebe el texto.
 - **Lo que espera a una persona**: `docs/PENDIENTE.md`.
