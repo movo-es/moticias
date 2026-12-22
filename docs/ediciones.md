@@ -149,3 +149,4 @@ Una línea por edición: fecha · número · apertura · análisis (ámbito) · 
 - 2026-12-22 · fuera de edición · desde el gestor · los-gobiernos-de-la-ue-no-pactan-las-emisiones-de-los-coches-0b6t (encargo 111)
 - 2026-12-22 · fuera de edición · desde el gestor · confebus-pide-a-renfe-que-reconsidere-su-empresa-de-autobuse-b5aj (encargo 112)
 - 2026-12-22 · fuera de edición · desde el gestor · algeciras-tanger-med-roza-el-medio-millon-de-camiones-en-2026-ctcg (encargo 113)
+- 2026-12-22 · fuera de edición · desde el gestor · el-gobierno-autoriza-licitar-por-287-2-millones-el-edificio-s4gr (encargo 114)

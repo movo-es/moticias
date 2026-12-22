@@ -996,5 +996,19 @@
   "width": 4000,
   "height": 3000,
   "openverse_id": ""
+ },
+ "obras-estacion-la-sagrera-2025": {
+  "query": "",
+  "title": "Obres Barcelona Sagrera Alta Velocitat 2025-11-14 NordEast",
+  "creator": "IM027",
+  "creator_url": "",
+  "license": "CC BY-SA 4.0",
+  "license_version": "",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Obres_Barcelona_Sagrera_Alta_Velocitat_2025-11-14_NordEast.jpg",
+  "provider": "wikimedia",
+  "width": 4624,
+  "height": 3472,
+  "openverse_id": ""
  }
 }
