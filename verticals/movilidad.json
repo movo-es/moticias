@@ -2749,7 +2749,11 @@
   "remitentes": [
    "redaccion@moticias.com",
    "ruphoff@avionline.es"
-  ]
+  ],
+  "sistema": [
+   "sistema@avionline.es"
+  ],
+  "sistema_nota": "Avisos técnicos (copias, secciones, pasos del cron, enlaces caídos): van al buzón de sistema, no al personal de Rainer (petición suya, 22-12-2026, cambio avisos-a-sistema). Lo editorial y lo de clientes sigue en productos.email y prensa.aviso_editor_jefe."
  },
  "voz_del_editor": {
   "decidido": "2026-11-16",

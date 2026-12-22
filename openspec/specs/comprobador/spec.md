@@ -11,4 +11,4 @@ El panel enseña la comprobación del día con su hora y su resultado; el histor
 
 #### Escenario: enlace caído
 - CUANDO un enlace falla dos comprobaciones seguidas
-- ENTONCES el editor jefe recibe un correo, una sola vez por racha.
+- ENTONCES el buzón de sistema recibe un correo, una sola vez por racha.

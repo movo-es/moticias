@@ -157,7 +157,7 @@ def hora_madrid():
 
 
 def _avisar_si_falla_dos_veces(anuncio, nombre):
-    """Cambio comprobador-diario (16-11-2026): si un enlace falla dos comprobaciones seguidas, correo al editor jefe
+    """Cambio comprobador-diario (16-11-2026): si un enlace falla dos comprobaciones seguidas, correo al buzón de sistema
     (una sola vez por racha: solo cuando la anterior a esas dos funcionaba o no existía)."""
     try:
         ult = BD.leer("pub_comprobaciones", select="ok,error,at,url_final", anuncio="eq." + anuncio, order="at.desc", limit="3")
@@ -168,7 +168,7 @@ def _avisar_si_falla_dos_veces(anuncio, nombre):
     try:
         import menciones as M
         v = json.load(open(os.path.join(ROOT, "verticals", "movilidad.json"), encoding="utf-8"))
-        para = (v.get("productos") or {}).get("email") or []
+        para = M.para_sistema(v)
         if not para:
             return False
         ok, _ = M.enviar_correo("MOTICIAS · El enlace de «%s» falla dos veces seguidas" % nombre[:80],

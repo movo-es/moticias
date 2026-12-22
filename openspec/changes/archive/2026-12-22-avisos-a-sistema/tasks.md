@@ -1,0 +1,3 @@
+- [x] Dirección en el vertical y función `para_sistema`, con el destino de siempre como reserva.
+- [x] Copias, secciones, pasos del cron, comprobador de enlaces y correo de prueba la usan.
+- [x] Pruebas, spec y CLAUDE.md.
