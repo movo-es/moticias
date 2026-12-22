@@ -11,7 +11,7 @@ Los eventos (ferias, congresos, jornadas…) viven en `data/eventos/<inicio>-<sl
 Fecha, sede y enlace se comprueban en la web del organizador o en un comunicado suyo; si dos fuentes discrepan, manda el organizador. Lo no comprobado se dice («sede por anunciar», «hora sin publicar»).
 
 ## Requisito: la página
-`moticias.com/agenda/` enseña de hoy a tres meses, con respuesta directa calculada, mapa, filtros combinables (mes, ciudad, tema), lista ordenable, columna lateral y pie con la última comprobación. Lleva `ItemList` y `FAQPage`; cada ficha, `Event`. Todo el contenido está en el HTML servido; el script solo filtra.
+`moticias.com/agenda/` enseña de hoy a tres meses, con respuesta directa calculada, mapa, filtros combinables (mes, ciudad, tema), lista ordenable, columna lateral y pie con la última comprobación. Lleva `ItemList` y `FAQPage`; cada ficha, `Event`. Todo el contenido está en el HTML servido; el script solo filtra. Las fichas llevan en Ghost una fecha de publicación fija y antigua: nunca salen entre los titulares del día de la portada ni arriba del RSS.
 
 #### Escenario: cita que cruza dos meses
 - CUANDO un evento empieza el 30 de noviembre y acaba el 3 de diciembre

@@ -143,6 +143,7 @@ class Pagina(unittest.TestCase):
                 self.assertIn(k, ev)
         ibtm = next(e for e in EVS if e["titulo_corto"] == "IBTM World")
         fi = GA.ficha(ibtm, V)
+        self.assertTrue(fi["published_at"] < "2026-11-10")  # nunca se cuela entre las noticias del día
         j = json.loads(re.search(r'<script type="application/ld\+json">(.*)</script>', fi["codeinjection_head"]).group(1))
         self.assertEqual(j["@type"], "Event")
         self.assertEqual(j["offers"]["price"], "100")

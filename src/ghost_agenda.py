@@ -308,6 +308,8 @@ def ficha(e, v, rutas_ok=True):
     j = dict(evento_ld(e, v, rutas_ok), **{"@context": "https://schema.org"})
     return {"title": e["titulo"], "slug": e["id"], "html": "\n".join(h), "custom_excerpt": e["resumen"][:300],
             "meta_title": "%s · %s, %s" % (e["titulo_corto"], fechas(e), e["ciudad"]), "meta_description": e["resumen"][:300],
+            # Fecha fija y antigua: si no, cada ficha nueva entra en «En cinco titulares» y en el RSS como si fuera una noticia del día.
+            "published_at": EV.cfg(v)["ghost"]["fecha_fichas"],
             "tags": [{"name": EV.cfg(v)["ghost"]["etiqueta_interna"]}], "codeinjection_head": ld(j)}
 
 
