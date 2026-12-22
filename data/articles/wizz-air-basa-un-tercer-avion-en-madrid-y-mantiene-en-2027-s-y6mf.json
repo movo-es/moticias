@@ -1,0 +1,137 @@
+{
+    "id": "wizz-air-basa-un-tercer-avion-en-madrid-y-mantiene-en-2027-s-y6mf",
+    "geo": {
+        "lat": 40.4719,
+        "lon": -3.5626,
+        "place": "Aeropuerto Adolfo Suárez Madrid-Barajas"
+    },
+    "why": "El refuerzo aéreo que nació por una emergencia se queda como oferta estable en el corredor Madrid–Andalucía, justo cuando el tren vuelve con menos frecuencias.",
+    "date": "2026-12-22",
+    "kind": "noticia",
+    "modo": "aire",
+    "next": "La programación reforzada empieza el 28 de marzo de 2027 y la ruta Málaga–Chisináu, el 17 de mayo.",
+    "risk": "rutinaria",
+    "tags": [
+        "Wizz Air",
+        "aeropuerto de Madrid-Barajas",
+        "aeropuerto de Sevilla",
+        "aeropuerto de Málaga",
+        "corredor Madrid–Andalucía",
+        "aerolíneas de bajo coste"
+    ],
+    "image": {
+        "alt": "Airbus A321 de Wizz Air en rodadura (imagen de archivo)",
+        "src": "img/b-09d1f57979554f873025d4154fad9476.jpg",
+        "credit": "ahisgett",
+        "source": "https://www.flickr.com/photos/37804979@N00/48794545827",
+        "license": "CC BY 2.0"
+    },
+    "medio": "aire",
+    "modos": [
+        "aerolineas"
+    ],
+    "temas": [
+        "empresas"
+    ],
+    "title": "Wizz Air basa un tercer avión en Madrid y mantiene en 2027 sus vuelos a Sevilla y Málaga, con el AVE de vuelta",
+    "actors": "Wizz Air; Aena, que gestiona los aeropuertos; y sus competidores entre Madrid y Andalucía: Iberia, Vueling, Air Europa y los operadores de alta velocidad.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Aerolíneas · Rutas nacionales",
+    "status": "publicado",
+    "body_md": "Wizz Air tendrá tres aviones con base permanente en Madrid-Barajas y mantendrá en 2027 sus dos primeras rutas con Andalucía: dos vuelos diarios a Sevilla y uno a Málaga desde el 28 de marzo. Lo anunció el 21 de diciembre en un comunicado que recogen [Europa Press](https://www.infobae.com/america/agencias/2026/12/21/wizz-air-anuncia-su-tercer-avion-basado-en-madrid-y-prolonga-rutas-hacia-sevilla-y-malaga-en-2027/) y [Hosteltur](https://www.hosteltur.com/180709_wizz-air-establecera-un-tercer-avion-en-madrid-y-anuncia-nueva-ruta-entre-malaga-y-moldavia.html).\n\n## La oferta\n\n- Madrid–Sevilla: 14 vuelos por semana. Madrid–Málaga: siete. Las tarifas empiezan en 35,99 euros.\n- Madrid–Jerez y Madrid–Almería: en servicio desde el 14 de diciembre.\n- Málaga–Chisináu, en Moldavia: todo el año desde el 17 de mayo de 2027, los lunes y los viernes.\n\nLa compañía no dice qué modelo será el tercer avión ni cuándo llega.\n\n## El contexto\n\nLa aerolínea empezó a volar de Madrid a Sevilla y a Málaga el 6 de noviembre, con la alta velocidad a Andalucía cortada por el accidente de Urda. MOTICIAS contó entonces que ponía un tope voluntario de 99,99 euros. El tren volvió el 17 de diciembre con menos oferta y diez limitaciones de velocidad.\n\nLa decisión convierte en programación estable lo que nació como refuerzo. Desde la primavera, el corredor tendrá un competidor que no estaba antes del accidente, y Renfe, Ouigo e Iryo tendrán que contar con él cuando recuperen frecuencias.\n",
+    "doc_ref": null,
+    "section": "aire",
+    "sources": [
+        {
+            "url": "https://www.infobae.com/america/agencias/2026/12/21/wizz-air-anuncia-su-tercer-avion-basado-en-madrid-y-prolonga-rutas-hacia-sevilla-y-malaga-en-2027/",
+            "kind": "medios",
+            "title": "Wizz Air anuncia su tercer avión basado en Madrid y prolonga rutas hacia Sevilla y Málaga en 2027",
+            "outlet": "Europa Press (en Infobae)",
+            "accessed": "2026-12-22",
+            "published": "2026-12-21"
+        },
+        {
+            "url": "https://www.hosteltur.com/180709_wizz-air-establecera-un-tercer-avion-en-madrid-y-anuncia-nueva-ruta-entre-malaga-y-moldavia.html",
+            "kind": "medios",
+            "title": "Wizz Air establecerá un tercer avión en Madrid y anuncia nueva ruta entre Málaga y Moldavia",
+            "outlet": "Hosteltur",
+            "accessed": "2026-12-22",
+            "published": "2026-12-21"
+        }
+    ],
+    "submodo": "aerolineas",
+    "summary": "Wizz Air tendrá un tercer avión con base permanente en Madrid-Barajas y mantendrá en 2027 las rutas a Sevilla y Málaga que abrió en noviembre, durante el corte de la alta velocidad. Desde el 28 de marzo ofrecerá dos vuelos diarios a Sevilla y uno a Málaga, además de los de Jerez y Almería, en servicio desde el 14 de diciembre. El 17 de mayo abre Málaga–Chisináu, con dos vuelos semanales. La compañía no detalla el modelo del avión ni la fecha de llegada.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Aviones con base en Madrid",
+            "value": "3",
+            "source": "Hosteltur, 21-12-2026"
+        },
+        {
+            "label": "Madrid–Sevilla",
+            "value": "14 vuelos semanales desde el 28-3-2027",
+            "source": "Europa Press, 21-12-2026"
+        },
+        {
+            "label": "Madrid–Málaga",
+            "value": "7 vuelos semanales desde el 28-3-2027",
+            "source": "Europa Press, 21-12-2026"
+        },
+        {
+            "label": "Tarifa de salida",
+            "value": "35,99 €",
+            "source": "Europa Press, 21-12-2026"
+        }
+    ],
+    "key_fact": "21 vuelos semanales de Madrid a Sevilla y Málaga desde el 28 de marzo",
+    "reg_kind": null,
+    "subtitle": "Dos vuelos diarios a Sevilla y uno a Málaga desde el 28 de marzo; en mayo abre Málaga–Chisináu",
+    "timeline": [
+        {
+            "date": "2026-11-06",
+            "text": "Primeros vuelos de Madrid a Sevilla y Málaga"
+        },
+        {
+            "date": "2026-12-14",
+            "text": "Empiezan Madrid–Jerez y Madrid–Almería"
+        },
+        {
+            "date": "2026-12-21",
+            "text": "Anuncio del tercer avión"
+        },
+        {
+            "date": "2027-03-28",
+            "text": "Nueva programación a Sevilla y Málaga"
+        },
+        {
+            "date": "2027-05-17",
+            "text": "Primer vuelo Málaga–Chisináu"
+        }
+    ],
+    "authority": null,
+    "relevance": "MEDIA",
+    "seo_title": "Wizz Air: tercer avión en Madrid y vuelos a Sevilla y Málaga",
+    "subsector": "aéreo",
+    "event_date": "2026-12-21",
+    "fiabilidad": "secundaria",
+    "author_note": null,
+    "author_role": "Redactor responsable",
+    "importancia": 3,
+    "review_note": "Rutinaria: comunicado de la aerolínea recogido por dos medios que coinciden (Europa Press y Hosteltur); no se localizó en su web. Se apoya en fuentes secundarias.",
+    "territorios": [
+        "madrid",
+        "andalucia"
+    ],
+    "published_at": "2026-12-22T07:35:29+01:00",
+    "relevance_for": "Aerolíneas, operadores ferroviarios, gestores de viajes de empresa, aeropuertos andaluces y administraciones turísticas.",
+    "published_time": "07:35",
+    "tipo_contenido": "noticia",
+    "seo_description": "Wizz Air mantiene en 2027 sus vuelos de Madrid a Sevilla y Málaga con un tercer avión en Barajas. Horarios, frecuencias y precios de salida.",
+    "taxonomia_manual": true,
+    "motivo_importante": "",
+    "importancia_agente": 3
+}

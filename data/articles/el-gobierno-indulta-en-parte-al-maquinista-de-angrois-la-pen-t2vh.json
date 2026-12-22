@@ -1,0 +1,187 @@
+{
+    "id": "el-gobierno-indulta-en-parte-al-maquinista-de-angrois-la-pen-t2vh",
+    "geo": {
+        "lat": 42.8596,
+        "lon": -8.5273,
+        "place": "Angrois, Santiago de Compostela"
+    },
+    "why": "Fija cómo se cumple la única condena penal por el accidente de Angrois y vuelve a poner delante del sector la pregunta de cuánta responsabilidad recae en quien conduce y cuánta en el sistema.",
+    "date": "2026-12-22",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "La condición del indulto, no cometer un delito doloso, corre desde hoy hasta el 22 de diciembre de 2029.",
+    "risk": "critica",
+    "tags": [
+        "Angrois",
+        "indulto",
+        "Semaf",
+        "Consejo de Ministros",
+        "Adif",
+        "seguridad ferroviaria",
+        "cultura justa"
+    ],
+    "image": {
+        "alt": "Tren Alvia de la serie 730 de Renfe en la estación de Os Peares, en Galicia (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Alvia_730_en_os_Peares.jpg/1280px-Alvia_730_en_os_Peares.jpg",
+        "credit": "Pedro Seoane Prado",
+        "source": "https://commons.wikimedia.org/wiki/File:Alvia_730_en_os_Peares.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "tren-viajeros"
+    ],
+    "temas": [
+        "seguridad",
+        "regulacion"
+    ],
+    "title": "El Gobierno indulta en parte al maquinista de Angrois: la pena baja a dos años y sigue la inhabilitación",
+    "actors": "Francisco José Garzón Amo, maquinista jubilado; el Consejo de Ministros, que concede el indulto; el sindicato Semaf, que lo pidió; la fiscalía y el juzgado de Santiago, que informaron a favor; y las víctimas del accidente.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Seguridad · Ferrocarril",
+    "status": "publicado",
+    "body_md": "El BOE publica hoy el indulto parcial a Francisco José Garzón Amo, maquinista del tren Alvia que descarriló el 24 de julio de 2013 en la curva de Angrois, a la entrada de Santiago de Compostela. Murieron 80 personas. El [Real Decreto 1145/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26886), aprobado por el Consejo de Ministros el 21 de diciembre, cambia la pena de prisión de dos años, seis meses y un día por otra de dos años.\n\n## Qué cambia y qué no\n\nLa medida es una conmutación: sustituye la pena por otra menor y deja en pie la condena, por 79 delitos de homicidio y 143 de lesiones, todos por imprudencia grave. La dictó el 26 de julio de 2024 el Juzgado de lo Penal número 2 de Santiago. El real decreto aprecia «razones de justicia y equidad» y pone una condición: que Garzón no vuelva a cometer un delito doloso en los tres años siguientes a la publicación.\n\nSolo se conmuta la prisión. La inhabilitación para trabajar como maquinista, de cuatro años, seis meses y un día, se mantiene, como precisa el [resumen oficial del Consejo](https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/211226-rueda-prensa-ministros.aspx). Las indemnizaciones tampoco se tocan: la [ley de indulto de 1870](https://www.boe.es/buscar/act.php?id=BOE-A-1870-4759) deja siempre fuera la indemnización civil.\n\nCon dos años de pena, el maquinista evita la cárcel. El juzgado había suspendido su ingreso en octubre, a la espera de lo que decidiera el Gobierno. Tiene 65 años y está jubilado, [según Railin](https://www.railin.net/es/noticias/flash/conceden-el-indulto-parcial-a-francisco-jose-garzon/).\n\n## Cómo llegó al Consejo\n\nLa petición partió de Semaf, el sindicato de maquinistas. La fiscalía del área de Santiago apoyó en septiembre el indulto parcial. La jueza que dictó la condena informó a favor del total o, en su defecto, de rebajar la pena a dos años. La principal plataforma de víctimas también respaldó la medida, [según Infobae](https://infobae.com/espana/2026/12/21/el-gobierno-indulta-al-maquinista-del-alvia-que-descarrilo-en-angrois-y-causo-80-muertes-en-2013-evitara-entrar-en-la-carcel-pero-seguira-inhabilitado).\n\n## Lo que deja la causa\n\nLa Audiencia Provincial de A Coruña confirmó en enero de 2026 la condena de Garzón y absolvió a Andrés Cortabitarte, exdirector de Seguridad en la Circulación de Adif. El maquinista es el único condenado por el accidente. El indulto no revisa los hechos ni ese reparto de responsabilidades.\n\nLa decisión llega seis semanas después de que el [Real Decreto-ley 34/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23603) llevara al ferrocarril la cultura justa, que protege de represalias a quien comunica un riesgo para la seguridad. MOTICIAS lo explicó el 11 de noviembre. Es otro plano: esa norma ordena cómo se avisa de los fallos antes de un accidente, no cómo se juzga después.\n\n## La condición\n\nEl plazo de tres años corre desde hoy y termina el 22 de diciembre de 2029.\n",
+    "doc_ref": "BOE-A-2026-26886",
+    "section": "regulacion",
+    "sources": [
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26886",
+            "kind": "oficial",
+            "title": "Real Decreto 1145/2026, de 21 de diciembre, por el que se indulta a don Francisco José Garzón Amo (BOE-A-2026-26886)",
+            "outlet": "BOE",
+            "accessed": "2026-12-22",
+            "published": "2026-12-22"
+        },
+        {
+            "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/211226-rueda-prensa-ministros.aspx",
+            "kind": "oficial",
+            "title": "El Gobierno prorroga hasta el 31 de enero el escudo social frente al contexto internacional inflacionista (resumen del Consejo de Ministros; apartado de indultos)",
+            "outlet": "La Moncloa",
+            "accessed": "2026-12-22",
+            "published": "2026-12-21"
+        },
+        {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1870-4759",
+            "kind": "oficial",
+            "title": "Ley de 18 de junio de 1870 de reglas para el ejercicio de la gracia de indulto (artículos 4 y 6)",
+            "outlet": "BOE",
+            "accessed": "2026-12-22",
+            "published": "1870-06-24"
+        },
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23603",
+            "kind": "oficial",
+            "title": "Real Decreto-ley 34/2026, de 10 de noviembre",
+            "outlet": "BOE",
+            "accessed": "2026-12-22",
+            "published": "2026-11-11"
+        },
+        {
+            "url": "https://www.railin.net/es/noticias/flash/conceden-el-indulto-parcial-a-francisco-jose-garzon/",
+            "kind": "medios",
+            "title": "Conceden el indulto parcial a Francisco José Garzón",
+            "outlet": "Railin",
+            "accessed": "2026-12-22",
+            "published": "2026-12-21"
+        },
+        {
+            "url": "https://infobae.com/espana/2026/12/21/el-gobierno-indulta-al-maquinista-del-alvia-que-descarrilo-en-angrois-y-causo-80-muertes-en-2013-evitara-entrar-en-la-carcel-pero-seguira-inhabilitado",
+            "kind": "medios",
+            "title": "El Gobierno indulta al maquinista del Alvia que descarriló en Angrois y causó 80 muertes en 2013",
+            "outlet": "Infobae",
+            "accessed": "2026-12-22",
+            "published": "2026-12-21"
+        },
+        {
+            "url": "https://www.galiciapress.es/articulo/politica-galicia/2026-01-23/5745034-justicia-absuelve-exdirectivo-adif-accidente-alvia-ante-indignacion-victimas",
+            "kind": "medios",
+            "title": "La Justicia absuelve al exdirectivo de Adif por el accidente del Alvia ante la indignación de las víctimas",
+            "outlet": "Galicia Press",
+            "accessed": "2026-12-22",
+            "published": "2026-01-23"
+        }
+    ],
+    "submodo": "ferrocarril",
+    "summary": "El Consejo de Ministros ha concedido el indulto parcial al maquinista del Alvia que descarriló en Angrois en 2013, un accidente con 80 muertos. La prisión baja de dos años, seis meses y un día a dos años, con lo que evita ingresar en la cárcel. La condena por imprudencia grave y la inhabilitación profesional siguen en pie. La medida la pidió el sindicato Semaf y la apoyaron la fiscalía y la jueza del caso. Es el único condenado: la Audiencia de A Coruña absolvió en enero al exdirector de Seguridad en la Circulación de Adif.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Pena de prisión",
+            "value": "2 años; antes, 2 años, 6 meses y 1 día",
+            "source": "Real Decreto 1145/2026"
+        },
+        {
+            "label": "Inhabilitación para conducir trenes",
+            "value": "4 años, 6 meses y 1 día, sin cambios",
+            "source": "Real Decreto 1145/2026; La Moncloa, 21-12-2026"
+        },
+        {
+            "label": "Condena",
+            "value": "79 delitos de homicidio y 143 de lesiones, por imprudencia grave",
+            "source": "Real Decreto 1145/2026"
+        },
+        {
+            "label": "Condición",
+            "value": "No cometer un delito doloso en 3 años desde el 22-12-2026",
+            "source": "Real Decreto 1145/2026"
+        }
+    ],
+    "key_fact": "De dos años, seis meses y un día de prisión a dos años",
+    "reg_kind": "real decreto",
+    "subtitle": "Francisco José Garzón Amo evita la prisión con la condición de no cometer un delito doloso en tres años",
+    "timeline": [
+        {
+            "date": "2013-07-24",
+            "text": "Descarrila el Alvia en la curva de Angrois"
+        },
+        {
+            "date": "2024-07-26",
+            "text": "El Juzgado de lo Penal número 2 de Santiago condena al maquinista"
+        },
+        {
+            "date": "2026-01-23",
+            "text": "Se conoce la sentencia de la Audiencia de A Coruña: confirma la condena del maquinista y absuelve a Andrés Cortabitarte"
+        },
+        {
+            "date": "2026-09",
+            "text": "La fiscalía y la jueza informan a favor del indulto"
+        },
+        {
+            "date": "2026-10",
+            "text": "El juzgado suspende el ingreso en prisión"
+        },
+        {
+            "date": "2026-12-21",
+            "text": "El Consejo de Ministros concede el indulto parcial"
+        },
+        {
+            "date": "2026-12-22",
+            "text": "El BOE publica el Real Decreto 1145/2026"
+        }
+    ],
+    "authority": "Consejo de Ministros",
+    "relevance": "ALTA",
+    "seo_title": "Indulto parcial al maquinista del Alvia de Angrois",
+    "subsector": "ferrocarril",
+    "event_date": "2026-12-21",
+    "fiabilidad": "primaria",
+    "author_note": null,
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Crítica: trata de la condena penal de una persona con nombre. El indulto, la condena y la condición salen del Real Decreto 1145/2026; los informes y la situación procesal, de medios que coinciden (Railin, Infobae y Galicia Press).",
+    "territorios": [
+        "galicia",
+        "estado"
+    ],
+    "published_at": "2026-12-22T07:35:29+01:00",
+    "relevance_for": "Maquinistas y personal de circulación, sus sindicatos, operadores ferroviarios, Adif, responsables de seguridad y asesores jurídicos y aseguradoras del sector.",
+    "published_time": "07:35",
+    "tipo_contenido": "noticia",
+    "seo_description": "El Gobierno rebaja a dos años la prisión de Francisco José Garzón, que evita la cárcel. Se mantienen la condena y la inhabilitación.",
+    "taxonomia_manual": true,
+    "motivo_importante": "",
+    "importancia_agente": 4
+}

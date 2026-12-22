@@ -1,0 +1,146 @@
+{
+    "date": "2026-12-22",
+    "number": 46,
+    "ticker": [
+        {
+            "ref": "BOE-A-2026-26787",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26787",
+            "text": "Prórroga de un mes de las ayudas al combustible: 5 céntimos al gasóleo profesional en enero"
+        },
+        {
+            "ref": "BOE-A-2026-26886",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26886",
+            "text": "Indulto parcial al maquinista del Alvia de Angrois: la prisión baja a dos años"
+        },
+        {
+            "ref": "BOE-A-2026-26889",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26889",
+            "text": "Índices de precios del transporte de viajeros por carretera para revisar contratos públicos, segundo trimestre de 2026"
+        },
+        {
+            "ref": "BOE-A-2026-26883",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26883",
+            "text": "Interior y Puertos del Estado reajustan los fondos europeos del control de fronteras en los puertos"
+        },
+        {
+            "ref": "BOE-B-2026-41962",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41962",
+            "text": "Carreteras licita por 12,2 millones el firme de la A-23 al norte de Zaragoza"
+        },
+        {
+            "ref": "BOE-B-2026-41955",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41955",
+            "text": "Adif formaliza por 8,9 millones la emergencia del muro de la estación de Montcada Bifurcació"
+        },
+        {
+            "ref": "BOE-B-2026-41960",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41960",
+            "text": "Rehabilitación de la N-523 en Cáceres por 5,2 millones"
+        },
+        {
+            "ref": "BOE-B-2026-41958",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41958",
+            "text": "Nuevos accesos en el enlace de la N-432 con la A-92 en Granada"
+        },
+        {
+            "ref": "BOE-B-2026-41954",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41954",
+            "text": "Adif formaliza por 1,1 millones obras de señalización en la Zona Franca de Barcelona"
+        },
+        {
+            "ref": "BOE-B-2026-41961",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41961",
+            "text": "Carril para peatones y bicicletas en la N-340a en Tarragona"
+        }
+    ],
+    "lead_id": "el-gobierno-aprueba-los-31-corredores-que-faltaban-del-mapa-q7ze",
+    "document": {
+        "ref": "Real Decreto-ley 49/2026 (BOE-A-2026-26787)",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26787",
+        "date": "2026-12-22",
+        "title": "Real Decreto-ley 49/2026: las ayudas al combustible del transporte, solo hasta el 31 de enero",
+        "kicker": "Documento del día · Real Decreto-ley",
+        "source": "Boletín Oficial del Estado",
+        "summary": "Mantiene durante enero la rebaja del Impuesto sobre Hidrocarburos: 179 euros por cada mil litros de gasóleo.\nDa cinco céntimos por litro a autobuses, autocares, taxis y camiones con gasóleo profesional, y deja en cero la devolución ordinaria.\nFija ayudas de 17 a 600 euros por vehículo para quien no tiene ese derecho, con solicitud del 1 de febrero al 31 de marzo.\nReserva 5.000 euros por locomotora diésel de mercancías y 12,4 millones para las líneas marítimas regulares.\nObliga a devolver las ayudas directas a la empresa que, debiendo tener plan de movilidad al trabajo, no lo tenga."
+    },
+    "boe_range": [
+        "2026-12-22",
+        "2026-12-22"
+    ],
+    "closed_at": "07:35",
+    "boe_series": {
+        "2026-12-07": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-12-08": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-12-09": {
+            "lic": 7,
+            "disp": 7,
+            "total": 23
+        },
+        "2026-12-10": {
+            "lic": 4,
+            "disp": 3,
+            "total": 13
+        },
+        "2026-12-11": {
+            "lic": 5,
+            "disp": 2,
+            "total": 10
+        },
+        "2026-12-12": {
+            "lic": 0,
+            "disp": 3,
+            "total": 4
+        },
+        "2026-12-14": {
+            "lic": 18,
+            "disp": 1,
+            "total": 27
+        },
+        "2026-12-15": {
+            "lic": 11,
+            "disp": 4,
+            "total": 29
+        },
+        "2026-12-16": {
+            "lic": 5,
+            "disp": 0,
+            "total": 12
+        },
+        "2026-12-17": {
+            "lic": 21,
+            "disp": 2,
+            "total": 25
+        },
+        "2026-12-18": {
+            "lic": 7,
+            "disp": 2,
+            "total": 15
+        },
+        "2026-12-19": {
+            "lic": 0,
+            "disp": 4,
+            "total": 4
+        },
+        "2026-12-21": {
+            "lic": 21,
+            "disp": 8,
+            "total": 32
+        },
+        "2026-12-22": {
+            "lic": 17,
+            "disp": 4,
+            "total": 30
+        }
+    },
+    "analysis_id": "un-mapa-con-tres-relojes-p4xs",
+    "ticker_label": "Boletines",
+    "note_metodologica": "Edición nº 46 de MOTICIAS, cerrada a las 07:35 (CET) del martes 22 de diciembre de 2026. Ocho piezas: siete noticias y un análisis. Se ha barrido el BOE del 22 de diciembre (núm. 316): 30 referencias del sector, 13 de ellas en los boletines. Fuentes primarias abiertas en esta sesión: el Real Decreto-ley 49/2026 y el Real Decreto 1145/2026, publicados hoy; el resumen oficial del Consejo de Ministros del 21 de diciembre; las notas del Ministerio de Transportes sobre el mapa concesional y sobre los vagones de Adif, leídas en reproducciones íntegras porque la página oficial no se deja abrir a la lectura automática; las leyes 9/2025, 50/1997, 9/2017, 16/1987 y 38/1992, la ley de indulto de 1870 y el Reglamento (UE) 2023/1804; tres anuncios de licitación de corredores de autobús; el informe de la autoridad de competencia sobre las líneas del Estrecho; y el comunicado de la compradora de Ceuta Link. Se apoyan en medios citados en el texto, a falta de la nota original, la licitación eléctrica del puerto de Algeciras y los planes de una aerolínea en Madrid. Las fechas límite del mapa concesional, la media anual de su compensación y el precio por vagón son cálculos de la redacción, y así se dice en cada pieza. El análisis corresponde al ámbito Regulación y gobernanza, según la rotación, y lleva la declaración de intereses de quien lo firma. La búsqueda de noticias y los borradores se apoyan en inteligencia artificial bajo supervisión editorial."
+}

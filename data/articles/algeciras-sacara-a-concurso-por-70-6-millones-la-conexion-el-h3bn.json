@@ -1,0 +1,143 @@
+{
+    "id": "algeciras-sacara-a-concurso-por-70-6-millones-la-conexion-el-h3bn",
+    "geo": {
+        "lat": 36.1390,
+        "lon": -5.4370,
+        "place": "Puerto de Algeciras"
+    },
+    "why": "Algeciras es el primer puerto español por mercancías. Si la obra no llega a tiempo, incumplirá una obligación europea que alcanza a la vez a sus contenedores y a sus ferris.",
+    "date": "2026-12-22",
+    "kind": "noticia",
+    "modo": "mar",
+    "next": "La Autoridad Portuaria debe publicar el anuncio de licitación. El reglamento europeo fija el 31 de diciembre de 2029 como fecha límite.",
+    "risk": "rutinaria",
+    "tags": [
+        "puerto de Algeciras",
+        "suministro eléctrico a buques",
+        "Autoridad Portuaria de la Bahía de Algeciras",
+        "Puertos del Estado",
+        "APM Terminals",
+        "TTI Algeciras",
+        "Mecanismo Conectar Europa"
+    ],
+    "image": {
+        "alt": "Un ferri rápido pasa ante las grúas de la terminal de contenedores del puerto de Algeciras (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Puerto_de_Algeciras._Vista_Terminal.jpg/1280px-Puerto_de_Algeciras._Vista_Terminal.jpg",
+        "credit": "Paolichy",
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_de_Algeciras._Vista_Terminal.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "mar",
+    "modos": [
+        "puertos",
+        "pasaje-ferris",
+        "carga-maritima"
+    ],
+    "temas": [
+        "infraestructuras",
+        "concesiones"
+    ],
+    "title": "Algeciras sacará a concurso por 70,6 millones la conexión eléctrica de sus muelles de contenedores y ferris",
+    "actors": "La Autoridad Portuaria de la Bahía de Algeciras, que licitará; Puertos del Estado y el Ministerio de Transportes; APM Terminals y TTI Algeciras, que explotan las terminales; y las navieras de contenedores y ferris.",
+    "amount": "70,6 M€ sin IVA",
+    "author": "G. Jordan",
+    "kicker": "Puertos · Electrificación de muelles",
+    "status": "publicado",
+    "body_md": "El Consejo de Ministros autorizó el 21 de diciembre la licitación de las obras que permitirán a los buques conectarse a la red eléctrica mientras están atracados en el puerto de Algeciras. El presupuesto es de 70,6 millones de euros, sin IVA. Es el permiso para sacar la obra a concurso: no hay todavía anuncio de licitación ni plazo de ejecución publicado.\n\n## Qué muelles\n\n- Los muelles norte y este de la terminal de contenedores Juan Carlos I, que explota APM Terminals.\n- Los muelles norte y este de la terminal de Isla Verde Exterior, de TTI Algeciras.\n- Parte del dique norte, el dique exento y la zona de carga rodada y ferris de Isla Verde Exterior.\n\nLo difundido por el Ministerio, que [recogió la prensa del Campo de Gibraltar](https://www.andaluciainformacion.es/campo-gibraltar/campo-gibraltar-bahia/gobierno-da-luz-verde-706-millones-electrificar-puerto-algeciras/202612211344063571923.html), no dice cuántos buques podrán conectarse a la vez ni con qué potencia.\n\n## El dinero\n\nLas obras figuran en el Plan de Inversiones 2025-2029 de la Autoridad Portuaria de la Bahía de Algeciras, pactado con Puertos del Estado. Podrán recibir fondos del Mecanismo Conectar Europa, sin importe confirmado. El consejo de la Autoridad Portuaria había elevado la propuesta en diciembre de 2025; el conjunto de conexiones previsto en el puerto ronda los 92 millones, [según El Conciso](https://www.elconciso.es/empresas/gobierno-electrificacion-terminales-puerto-algeciras_0_2008791481.html).\n\n## La obligación europea\n\nEl [Reglamento (UE) 2023/1804](https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-81310), sobre infraestructura para los combustibles alternativos, da de plazo hasta el 31 de diciembre de 2029. Desde entonces, los puertos de la red transeuropea con más de cien escalas al año de portacontenedores de más de 5.000 toneladas brutas deberán poder dar electricidad al menos al 90 % de ellas. Para los ferris y las naves rápidas de ese tamaño, el umbral baja a cuarenta escalas.\n\nQuedan tres años para licitar, construir y conectar. Santander aprobó el 17 de diciembre una obra del mismo tipo, de 11 millones, con un plazo de 24 meses.\n",
+    "doc_ref": null,
+    "section": "licitaciones",
+    "sources": [
+        {
+            "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-81310",
+            "kind": "oficial",
+            "title": "Reglamento (UE) 2023/1804, de 13 de septiembre de 2023, relativo a la implantación de una infraestructura para los combustibles alternativos (artículo 9)",
+            "outlet": "Diario Oficial de la Unión Europea (en boe.es)",
+            "accessed": "2026-12-22",
+            "published": "2023-09-22"
+        },
+        {
+            "url": "https://www.andaluciainformacion.es/campo-gibraltar/campo-gibraltar-bahia/gobierno-da-luz-verde-706-millones-electrificar-puerto-algeciras/202612211344063571923.html",
+            "kind": "medios",
+            "title": "El Puerto de Algeciras encara la electrificación de sus terminales con una inversión de 70,6 millones",
+            "outlet": "Andalucía Información",
+            "accessed": "2026-12-22",
+            "published": "2026-12-21"
+        },
+        {
+            "url": "https://elmercantil.com/2026/12/21/gobierno-electrificar-muelles-algeciras/",
+            "kind": "medios",
+            "title": "El Gobierno da luz verde a las obras para electrificar los muelles de Algeciras por 70,6 millones",
+            "outlet": "El Mercantil",
+            "accessed": "2026-12-22",
+            "published": "2026-12-21"
+        },
+        {
+            "url": "https://www.elconciso.es/empresas/gobierno-electrificacion-terminales-puerto-algeciras_0_2008791481.html",
+            "kind": "medios",
+            "title": "El Gobierno autoriza la electrificación de las terminales de contenedores del Puerto de Algeciras por 70 millones",
+            "outlet": "El Conciso",
+            "accessed": "2026-12-22",
+            "published": "2026-12-21"
+        }
+    ],
+    "submodo": "puertos",
+    "summary": "El Consejo de Ministros ha autorizado la licitación, por 70,6 millones de euros sin IVA, de las obras para dar suministro eléctrico a los buques atracados en Algeciras. Alcanzan las terminales de contenedores Juan Carlos I e Isla Verde Exterior, parte del dique norte, el dique exento y la zona de ferris. El reglamento europeo de combustibles alternativos obliga a los grandes puertos a poder conectar al menos el 90 % de las escalas de portacontenedores y ferris desde el 31 de diciembre de 2029. Aún no hay anuncio ni plazo de obra.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Presupuesto",
+            "value": "70,6 M€, sin IVA",
+            "source": "El Mercantil y Andalucía Información, 21-12-2026"
+        },
+        {
+            "label": "Conjunto de conexiones previsto en el puerto",
+            "value": "unos 92 M€",
+            "source": "El Conciso, 21-12-2026"
+        },
+        {
+            "label": "Obligación europea",
+            "value": "electricidad para el 90 % de las escalas de portacontenedores y ferris de más de 5.000 toneladas brutas",
+            "source": "Reglamento (UE) 2023/1804, artículo 9"
+        }
+    ],
+    "key_fact": "70,6 millones de euros, sin IVA",
+    "reg_kind": "autorización del Consejo de Ministros",
+    "subtitle": "El Consejo de Ministros autoriza la licitación; la norma europea obliga a tener el servicio listo antes de 2030",
+    "timeline": [
+        {
+            "date": "2025-12",
+            "text": "La Autoridad Portuaria eleva la propuesta a Puertos del Estado"
+        },
+        {
+            "date": "2026-12-21",
+            "text": "El Consejo de Ministros autoriza la licitación"
+        },
+        {
+            "date": "2029-12-31",
+            "text": "Fecha límite del Reglamento (UE) 2023/1804"
+        }
+    ],
+    "authority": "Autoridad Portuaria de la Bahía de Algeciras",
+    "relevance": "ALTA",
+    "seo_title": "Algeciras licitará 70,6 M€ para conectar buques a la red",
+    "subsector": "marítimo",
+    "event_date": "2026-12-21",
+    "fiabilidad": "secundaria",
+    "author_note": null,
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Rutinaria: autorización del Consejo de Ministros recogida por tres medios que coinciden en importe y muelles; la nota del Ministerio no se pudo abrir. La obligación europea se leyó en el propio reglamento.",
+    "territorios": [
+        "andalucia"
+    ],
+    "published_at": "2026-12-22T07:35:29+01:00",
+    "relevance_for": "Constructoras y empresas eléctricas, navieras, terminales, autoridades portuarias con la misma obligación, comercializadoras de energía y ayuntamientos de la bahía.",
+    "published_time": "07:35",
+    "tipo_contenido": "noticia",
+    "seo_description": "El Gobierno autoriza licitar por 70,6 millones el suministro eléctrico a buques en Algeciras. La norma europea obliga a tenerlo a finales de 2029.",
+    "taxonomia_manual": true,
+    "motivo_importante": "",
+    "importancia_agente": 4
+}

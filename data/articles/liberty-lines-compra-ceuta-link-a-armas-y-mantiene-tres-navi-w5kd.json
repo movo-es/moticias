@@ -1,0 +1,172 @@
+{
+    "id": "liberty-lines-compra-ceuta-link-a-armas-y-mantiene-tres-navi-w5kd",
+    "geo": {
+        "lat": 35.8936,
+        "lon": -5.3106,
+        "place": "Puerto de Ceuta"
+    },
+    "why": "Es la conexión habitual de Ceuta con la Península. Sin un tercer operador, la ruta quedaría en manos de Baleària y DFDS, el riesgo de coordinación que la CNMC quiso evitar.",
+    "date": "2026-12-22",
+    "kind": "noticia",
+    "modo": "mar",
+    "next": "La nueva propiedad debe aclarar si trae más barcos. No consta un pronunciamiento de la CNMC sobre esta compra.",
+    "risk": "rutinaria",
+    "tags": [
+        "Ceuta Link",
+        "Liberty Lines",
+        "Armas Trasmediterránea",
+        "CNMC",
+        "DFDS",
+        "Baleària",
+        "estrecho de Gibraltar",
+        "líneas marítimas"
+    ],
+    "image": {
+        "alt": "Estela del ferri Villa de Agaete en la travesía entre Algeciras y Ceuta, con el peñón de Gibraltar al fondo",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Villa_de_Agaete_estrecho.jpg/1280px-Villa_de_Agaete_estrecho.jpg",
+        "credit": "Xemenendura",
+        "source": "https://commons.wikimedia.org/wiki/File:Villa_de_Agaete_estrecho.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "mar",
+    "modos": [
+        "pasaje-ferris"
+    ],
+    "temas": [
+        "empresas",
+        "regulacion"
+    ],
+    "title": "Liberty Lines compra Ceuta Link a Armas y mantiene tres navieras entre Algeciras y Ceuta",
+    "actors": "Liberty Lines y su filial Morship España, compradoras; Armas Trasmediterránea, vendedora; Ceuta Link y su nuevo consejero delegado, Luca Morace; Baleària y DFDS, competidoras; y la CNMC, que condicionó la operación anterior.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Empresas · Líneas de ferri",
+    "status": "publicado",
+    "body_md": "El grupo italiano Liberty Lines entra en el Estrecho. Su filial Morship España ha formalizado la compra de la naviera Ceuta Link a Armas Trasmediterránea, según el [comunicado](https://www.puentedemando.com/morship-espana-adquiere-ceuta-link-naviera-de-la-linea-maritima-entre-ceuta-y-algeciras/) difundido el 21 de diciembre. Mantendrá el catamarán *Villa de Agaete*, los horarios, las frecuencias y los 107 puestos de trabajo de a bordo y de tierra. El comunicado no da el precio.\n\n## Un negocio nacido de un expediente\n\nLa línea se vendía aparte desde el verano. La CNMC autorizó en julio, en segunda fase, que la danesa DFDS comprara los activos de Armas en el Estrecho, con una condición: pasar a un tercero lo necesario para mantener el servicio Algeciras–Ceuta. DFDS [renunció](https://www.elconciso.es/empresas/dfds-ceuta-armas-compra-estrecho-cnmc_0_2007866059.html) a esa parte y siguió adelante con Algeciras–Tánger Med.\n\nArmas conservó la ruta de Ceuta en su filial Caflaja, que la reabrió el 30 de octubre con la marca Ceuta Link y anunció un acuerdo de venta sin decir con quién. MOTICIAS lo contó el 4 de noviembre, cuando sonaba otro comprador, la balear Sercomisa.\n\n## Por qué importa el tercero\n\nEl [informe de la Dirección de Competencia](https://www.cnmc.es/sites/default/files/6857686.pdf) describe una ruta muy concentrada. En 2025, Baleària llevó entre el 60 % y el 70 % de los pasajeros y entre el 80 % y el 90 % de la carga rodada. Armas, su principal rival, tuvo entre el 20 % y el 30 % de los pasajeros; DFDS, entre el 10 % y el 20 %. Con Liberty Lines, las navieras siguen siendo tres.\n\nEl mismo informe preveía que, si DFDS no compraba el negocio de Ceuta, las condiciones sobre esa línea quedarían sin efecto. El comunicado de Morship no menciona a la CNMC ni dice si la compra necesita alguna autorización.\n\n## El comprador\n\nLiberty Lines lleva pasajeros en alta velocidad a islas, sobre todo a Sicilia y sus islas menores. En los últimos tres años ha construido diez buques híbridos en astilleros españoles. La ruta no le es ajena: en octubre de 2024 [compró a Armas](https://www.ceutaactualidad.com/articulo/puerto/ciudad-ceuta-dejara-linea-ceuta-algeciras-venta-liberty-lines/20241029084709214596.html) el *Ciudad de Ceuta*, que hacía esa misma línea.\n\nEl nuevo consejero delegado de Ceuta Link es Luca Morace. Dirigió durante más de seis años Garajonay Express, entre Tenerife y La Gomera, y Yaren Turística, entre Lanzarote y Fuerteventura. La naviera trasladará su domicilio social a Ceuta.\n\n## Lo que falta por saber\n\nLa empresa no anuncia barcos nuevos ni inversiones, y el comunicado solo cita un buque. Mientras sea así, el tercer operador de la línea depende de que el *Villa de Agaete* esté disponible: en octubre, su parada técnica obligó a [cancelar las salidas](https://www.ceutaldia.com/al-dia/puerto/nueva-marca-estrecho-villa-agaete-pasara-operar-ceutalink/20261023101417323150.html) previstas.\n",
+    "doc_ref": null,
+    "section": "mar",
+    "sources": [
+        {
+            "url": "https://www.puentedemando.com/morship-espana-adquiere-ceuta-link-naviera-de-la-linea-maritima-entre-ceuta-y-algeciras/",
+            "kind": "oficial",
+            "title": "Morship España adquiere Ceuta Link, naviera de la línea marítima entre Ceuta y Algeciras",
+            "outlet": "Morship España (comunicado, en Puente de Mando)",
+            "accessed": "2026-12-22",
+            "published": "2026-12-21"
+        },
+        {
+            "url": "https://www.cnmc.es/sites/default/files/6857686.pdf",
+            "kind": "oficial",
+            "title": "Informe y propuesta de resolución del expediente C/1639/25, DFDS / Activos Armas Estrecho",
+            "outlet": "CNMC",
+            "accessed": "2026-12-22",
+            "published": "2026-07-29"
+        },
+        {
+            "url": "https://elmercantil.com/2026/12/21/morship-espana-ceuta-link/",
+            "kind": "medios",
+            "title": "Morship España adquiere la naviera Ceuta Link a Armas Trasmediterránea",
+            "outlet": "El Mercantil",
+            "accessed": "2026-12-22",
+            "published": "2026-12-21"
+        },
+        {
+            "url": "https://www.elconciso.es/empresas/dfds-ceuta-armas-compra-estrecho-cnmc_0_2007866059.html",
+            "kind": "medios",
+            "title": "DFDS renuncia al negocio en Ceuta de Armas en la compra de sus activos del Estrecho por las condiciones de la CNMC",
+            "outlet": "El Conciso",
+            "accessed": "2026-12-22",
+            "published": "2026-09-08"
+        },
+        {
+            "url": "https://www.ceutaldia.com/al-dia/puerto/nueva-marca-estrecho-villa-agaete-pasara-operar-ceutalink/20261023101417323150.html",
+            "kind": "medios",
+            "title": "Una nueva marca en el Estrecho: el Villa de Agaete pasará a operar con CeutaLink",
+            "outlet": "Ceuta al Día",
+            "accessed": "2026-12-22",
+            "published": "2026-10-23"
+        },
+        {
+            "url": "https://www.ceutaactualidad.com/articulo/puerto/ciudad-ceuta-dejara-linea-ceuta-algeciras-venta-liberty-lines/20241029084709214596.html",
+            "kind": "medios",
+            "title": "El 'Ciudad de Ceuta' dejará la línea Ceuta-Algeciras tras su venta a Liberty Lines",
+            "outlet": "Ceuta Actualidad",
+            "accessed": "2026-12-22",
+            "published": "2024-10-29"
+        }
+    ],
+    "submodo": "maritimo",
+    "summary": "Morship España, del grupo italiano Liberty Lines, ha comprado a Armas Trasmediterránea la naviera Ceuta Link, que une Algeciras y Ceuta con el catamarán Villa de Agaete. Mantendrá horarios, frecuencias y 107 empleos, y llevará la sede a Ceuta. La línea quedó a la venta porque la CNMC exigió en julio que un tercero la mantuviera para autorizar la entrada de DFDS en los activos de Armas en el Estrecho. Con la compra siguen compitiendo tres navieras en una ruta donde Baleària lleva más del 60 % de los pasajeros.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Empleos que se mantienen",
+            "value": "107, de a bordo y de tierra",
+            "source": "Comunicado de Morship España, 21-12-2026"
+        },
+        {
+            "label": "Pasajeros Algeciras–Ceuta en 2025",
+            "value": "Baleària, 60-70 %; Armas, 20-30 %; DFDS, 10-20 %",
+            "source": "CNMC, expediente C/1639/25"
+        },
+        {
+            "label": "Carga rodada en 2025",
+            "value": "Baleària, 80-90 %; Armas, 10-20 %; DFDS, 0-5 %",
+            "source": "CNMC, expediente C/1639/25"
+        },
+        {
+            "label": "Buques híbridos de Liberty Lines",
+            "value": "10, construidos en España en tres años",
+            "source": "Comunicado de Morship España, 21-12-2026"
+        }
+    ],
+    "key_fact": "107 empleos y un solo buque, el Villa de Agaete",
+    "reg_kind": null,
+    "subtitle": "Su filial Morship España se queda con la línea que DFDS descartó tras las condiciones de la CNMC, con un buque y 107 empleos",
+    "timeline": [
+        {
+            "date": "2024-10-29",
+            "text": "Se conoce la venta del Ciudad de Ceuta, de Armas, a Liberty Lines"
+        },
+        {
+            "date": "2026-07",
+            "text": "La CNMC autoriza a DFDS comprar los activos de Armas en el Estrecho, con condiciones"
+        },
+        {
+            "date": "2026-09-08",
+            "text": "Se publica que DFDS renuncia a la línea de Ceuta"
+        },
+        {
+            "date": "2026-10-30",
+            "text": "Armas reabre la línea con la marca Ceuta Link"
+        },
+        {
+            "date": "2026-12-21",
+            "text": "Morship España comunica la compra"
+        }
+    ],
+    "authority": null,
+    "relevance": "ALTA",
+    "seo_title": "Liberty Lines compra Ceuta Link a Armas Trasmediterránea",
+    "subsector": "marítimo",
+    "event_date": "2026-12-21",
+    "fiabilidad": "primaria",
+    "author_note": null,
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Rutinaria: comunicado de la compradora e informe público de la CNMC. La parada técnica de octubre y la candidatura de Sercomisa constan en la pieza de MOTICIAS de 4-11 y en el expediente de la CNMC. Una sociedad compradora y una vendedora sin atribución de conducta indebida.",
+    "territorios": [
+        "ceuta",
+        "andalucia"
+    ],
+    "published_at": "2026-12-22T07:35:29+01:00",
+    "relevance_for": "Navieras del Estrecho, autoridades portuarias de Algeciras y Ceuta, Ciudad Autónoma de Ceuta, Marina Mercante, agencias de viajes, transportistas que embarcan en la línea y sindicatos.",
+    "published_time": "07:35",
+    "tipo_contenido": "noticia",
+    "seo_description": "Morship España, filial de Liberty Lines, compra la naviera de la línea Algeciras–Ceuta. Mantiene el Villa de Agaete, los horarios y 107 empleos.",
+    "taxonomia_manual": true,
+    "motivo_importante": "",
+    "importancia_agente": 4
+}

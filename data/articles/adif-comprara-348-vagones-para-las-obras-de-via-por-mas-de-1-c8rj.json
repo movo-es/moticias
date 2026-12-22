@@ -1,0 +1,126 @@
+{
+    "id": "adif-comprara-348-vagones-para-las-obras-de-via-por-mas-de-1-c8rj",
+    "geo": {
+        "lat": 40.4168,
+        "lon": -3.7038,
+        "place": "Madrid"
+    },
+    "why": "Es una compra grande de material auxiliar en plena exigencia de más mantenimiento: sin vagones disponibles, los trabajos de vía se retrasan o se encarecen.",
+    "date": "2026-12-22",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "Adif debe aprobar el expediente y publicar el anuncio, sin fecha conocida.",
+    "risk": "rutinaria",
+    "tags": [
+        "Adif",
+        "material rodante",
+        "mantenimiento ferroviario",
+        "Ministerio de Transportes",
+        "Consejo de Ministros",
+        "licitaciones ferroviarias"
+    ],
+    "image": {
+        "alt": "Locomotora de maniobras de Adif en una vía (imagen de archivo)",
+        "src": "img/adif-locomotora-310-039.jpg",
+        "credit": "Philmarin",
+        "source": "https://commons.wikimedia.org/wiki/File:Adif_310-039.3-1..JPG",
+        "license": "CC BY-SA 3.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "tren-viajeros",
+        "tren-mercancias"
+    ],
+    "temas": [
+        "infraestructuras",
+        "concesiones"
+    ],
+    "title": "Adif comprará 348 vagones para las obras de vía por más de 130 millones, con seis años de mantenimiento",
+    "actors": "Adif, que licitará y usará los vagones; el Ministerio de Transportes, que lo propone; y los fabricantes y talleres de material rodante de mercancías.",
+    "amount": "más de 130 M€ sin IVA",
+    "author": "G. Jordan",
+    "kicker": "Material rodante · Mantenimiento de la red",
+    "status": "publicado",
+    "body_md": "Adif podrá licitar la compra de 348 vagones plataforma para los trabajos de mantenimiento de la red. El Consejo de Ministros autorizó el contrato el 21 de diciembre, con un valor estimado de más de 130 millones de euros sin IVA y seis años de mantenimiento integral incluidos, según la [nota del Ministerio de Transportes](https://www.murcia.com/empresas/noticias/2026/12/21-nota-de-prensa-hoy--en-el-consejo-de-ministros.asp).\n\n## El pedido\n\n- 318 vagones con bogies: 200 de ancho ibérico, 100 de ancho estándar y 18 de ancho métrico.\n- 30 vagones con ejes, todos de ancho ibérico.\n- Módulos para cargar traviesas, desvíos y carriles, con sus pruebas y su homologación.\n- Un almacén mínimo de repuestos, con ejes de reserva para cada tipo de rodadura.\n\nLa cuenta sale a unos 373.500 euros por vagón, como mínimo y con el mantenimiento dentro, según el cálculo de MOTICIAS.\n\n## Para qué\n\nSon los vagones que llevan el material hasta la obra. Tenerlos en propiedad permite, según el Ministerio, planificar los trabajos con el material asegurado. Adif cuenta con más de 600 vehículos para explotar y mantener la red y tiene otros en camino: tres locomotoras y una dresina auscultadora para ancho métrico y un tren auscultador para ancho estándar.\n\nEl encargo llega tres días después de que el comité técnico creado por el Ministerio entregara su plan de 26 medidas, que MOTICIAS resumió el 20 de diciembre: pide auditar la red y un contrato de al menos cinco años con Adif.\n\n## Lo que falta\n\nLa nota no da fecha para el anuncio de licitación ni plazo de entrega, y tampoco dice si el contrato irá dividido en lotes. Ese dato decidirá quién puede presentarse, porque reúne vehículos de tres anchos de vía y dos tipos de rodadura.\n",
+    "doc_ref": null,
+    "section": "licitaciones",
+    "sources": [
+        {
+            "url": "https://www.murcia.com/empresas/noticias/2026/12/21-nota-de-prensa-hoy--en-el-consejo-de-ministros.asp",
+            "kind": "oficial",
+            "title": "El Gobierno autoriza el suministro de 348 vagones plataforma para trabajos de mantenimiento de la infraestructura por más de 130 millones de euros",
+            "outlet": "Ministerio de Transportes y Movilidad Sostenible (texto reproducido por Murcia.com)",
+            "accessed": "2026-12-22",
+            "published": "2026-12-21"
+        },
+        {
+            "url": "https://elmercantil.com/2026/12/21/adif-suministro-vagones-plataforma/",
+            "kind": "medios",
+            "title": "Adif licitará el suministro de nuevos vagones plataforma para el mantenimiento ferroviario",
+            "outlet": "El Mercantil",
+            "accessed": "2026-12-22",
+            "published": "2026-12-21"
+        }
+    ],
+    "submodo": "ferrocarril",
+    "summary": "El Consejo de Ministros ha autorizado a Adif a licitar el suministro de 348 vagones plataforma para transportar traviesas, desvíos y carriles a las obras de mantenimiento. El valor estimado supera los 130 millones de euros sin IVA e incluye seis años de mantenimiento, módulos de carga y repuestos. Hay 230 vagones de ancho ibérico, 100 de ancho estándar y 18 de ancho métrico. La nota oficial no da fecha para el anuncio, ni plazo de entrega, ni dice si habrá lotes.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Valor estimado",
+            "value": "más de 130 M€, sin IVA",
+            "source": "Ministerio de Transportes, 21-12-2026"
+        },
+        {
+            "label": "Vagones",
+            "value": "348: 318 con bogies y 30 con ejes",
+            "source": "Ministerio de Transportes, 21-12-2026"
+        },
+        {
+            "label": "Por ancho de vía",
+            "value": "230 ibérico, 100 estándar y 18 métrico",
+            "source": "Ministerio de Transportes, 21-12-2026"
+        },
+        {
+            "label": "Mantenimiento incluido",
+            "value": "6 años",
+            "source": "Ministerio de Transportes, 21-12-2026"
+        }
+    ],
+    "key_fact": "348 vagones por más de 130 millones de euros, sin IVA",
+    "reg_kind": "autorización del Consejo de Ministros",
+    "subtitle": "Son 230 de ancho ibérico, 100 de ancho estándar y 18 de ancho métrico; el Consejo de Ministros autoriza el concurso",
+    "timeline": [
+        {
+            "date": "2026-12-18",
+            "text": "El comité técnico entrega su plan de 26 medidas para la red"
+        },
+        {
+            "date": "2026-12-21",
+            "text": "El Consejo de Ministros autoriza la licitación"
+        }
+    ],
+    "authority": "Adif",
+    "relevance": "ALTA",
+    "seo_title": "Adif licitará 348 vagones de obra por más de 130 millones",
+    "subsector": "ferrocarril",
+    "event_date": "2026-12-21",
+    "fiabilidad": "primaria",
+    "author_note": null,
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Rutinaria: nota oficial del Ministerio de 21-12, leída en la reproducción de Murcia.com, y El Mercantil. El precio por vagón es cálculo propio (130 M€ entre 348) y va como mínimo.",
+    "territorios": [
+        "estado"
+    ],
+    "published_at": "2026-12-22T07:35:29+01:00",
+    "relevance_for": "Fabricantes de vagones, talleres de mantenimiento, constructoras y empresas de vía, consultoras ferroviarias y operadores afectados por los cortes de obra.",
+    "published_time": "07:35",
+    "tipo_contenido": "noticia",
+    "seo_description": "El Consejo de Ministros autoriza a Adif a comprar 348 vagones plataforma para el mantenimiento de la red, con seis años de mantenimiento incluidos.",
+    "taxonomia_manual": true,
+    "motivo_importante": "",
+    "importancia_agente": 4
+}
