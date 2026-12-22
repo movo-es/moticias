@@ -826,6 +826,7 @@
   (function () {
     var st = d.createElement("style");
     st.textContent = ".article-main.gh-content>p{margin:0 0 1.05em}.article-main.gh-content>h2,.article-main.gh-content>h3{margin-top:1.4em}" +
+      ".mt-legal p{margin:0 0 1.05em}.mt-legal h2,.mt-legal h3{margin:1.4em 0 .5em}.mt-legal h2+h3{margin-top:.6em}" +
       "@media (max-width:860px){.lead .shade{background:linear-gradient(rgba(11,27,63,.3) 0%,rgba(11,27,63,.62) 35%,rgba(11,27,63,.95) 100%)}}";
     d.head.appendChild(st);
     var SEC = {tierra: "Tierra", mar: "Mar", aire: "Aire", logistica: "Logística", regulacion: "Regulación", licitaciones: "Licitaciones", analisis: "Análisis"};

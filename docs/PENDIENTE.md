@@ -11,7 +11,7 @@ Lista de pendientes del proyecto (norma del centro, 07-12-2026): al fusionar un 
 - Banners de texto: Rainer reenvía el ejemplo del formato (de `imagenes-de-banner`).
 
 - Páginas legales: publicadas con el sí de Rainer (22-12-2026); falta que las revise un abogado (`docs/legal/README.md`).
-- Comprobar que reciben correo redaccion@moticias.com, prensa@moticias.com y privacidad@avionline.es (de `publicar-en-ghost-v1`).
+- Comprobar que reciben correo redaccion@moticias.com y prensa@moticias.com (de `publicar-en-ghost-v1`); privacidad@avionline.es ya recibe (comprobado el 22-12-2026).
 - Primer envío de prueba de la base de prensa a una dirección propia (de `prensa-y-medios`).
 - Copia de seguridad en el Mac: no consta ninguna (tabla `copias_registro` vacía el 22-12-2026).
 
