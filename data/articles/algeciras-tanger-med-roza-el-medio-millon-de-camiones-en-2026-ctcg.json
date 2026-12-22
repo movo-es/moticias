@@ -1,0 +1,134 @@
+{
+ "actors": "La Autoridad Portuaria de la Bahía de Algeciras y su presidente, Gerardo Landaluce; el puerto marroquí de Tánger Med; las tres navieras que cubren la línea; y los transportistas de los dos lados del Estrecho.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_note": null,
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "La línea marítima entre Algeciras y Tánger Med terminará 2026 con más de medio millón de camiones, algo que no había ocurrido en ningún año anterior. Lo prevé la Autoridad Portuaria de la Bahía de Algeciras con las estadísticas de noviembre en la mano, [difundidas](https://algecirasalminuto.com/articulo/actualidad-algeciras/el-puerto-de-algeciras-superara-por-primera-vez-el-medio-millon-de-camiones-anuales-en-la-linea-con-tanger-med/) el 21 de diciembre: 460.219 camiones en once meses, un 1,8 % más que en el mismo periodo de 2025.\n\nLa previsión tiene poco margen. La media del año ronda los 41.800 camiones al mes y a la línea le faltaban 39.781 para llegar al medio millón. Un diciembre normal basta; uno con varios días de temporal en el Estrecho lo pondría en duda.\n\n## El puerto\n\nSi se suma la línea de Ceuta, el tráfico pesado llega a 492.585 camiones, un 2,1 % más. El conjunto del puerto acumula 94 millones de toneladas, un 1,2 % más, y unos 4,4 millones de contenedores de veinte pies (TEU), un 0,3 % menos. El camión crece, por tanto, mientras el contenedor se queda plano.\n\n## Los accesos\n\nEl presidente del puerto, Gerardo Landaluce, une el récord a tres necesidades, según [El Canal](https://www.diarioelcanal.com/la-conexion-algeciras-tanger-med-cerrara-el-2026-con-mas-de-medio-millon-de-camiones/):\n\n- **Espacio.** El puerto invertirá cinco millones de euros en una terminal para el tráfico pesado de ocho hectáreas, en el recinto fiscal de la Zona Franca.\n- **Carretera.** Considera urgente mejorar las vías de acceso. Las informaciones consultadas no detallan qué tramos.\n- **Tren.** Reclama la autopista ferroviaria entre Algeciras y Zaragoza, que subiría los semirremolques al ferrocarril. No da calendario.\n\nLas dos últimas no dependen del puerto. La terminal ordena la espera de los camiones, pero no quita ninguno de la carretera.\n\n## El viajero\n\nLos camiones usan los mismos ferris que los coches y los pasajeros. La estadística difundida no desglosa los viajeros de la línea, así que no permite saber si la carga les está restando plazas. Es el dato que falta para medir la capacidad real del Estrecho antes del próximo verano.\n",
+ "campaign": null,
+ "date": "2026-12-22",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 113,
+ "event_date": "2026-12-21",
+ "featured": 0,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 36.13,
+  "lon": -5.439,
+  "place": "Puerto de Algeciras"
+ },
+ "id": "algeciras-tanger-med-roza-el-medio-millon-de-camiones-en-2026-ctcg",
+ "image": {
+  "alt": "Un camión en la rampa de un ferri en el puerto de Algeciras, con vehículos a la espera de embarcar (imagen de archivo)",
+  "credit": "Xemenendura (matrícula difuminada)",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Embarque_puerto_de_Algeciras.jpg",
+  "src": "img/embarque-ferri-puerto-algeciras.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Camiones Algeciras–Tánger Med, enero–noviembre",
+   "source": "Autoridad Portuaria, en Algeciras al Minuto, 21-12-2026",
+   "value": "460.219 (+1,8 %)"
+  },
+  {
+   "label": "Con la línea de Ceuta",
+   "source": "Autoridad Portuaria, en Algeciras al Minuto, 21-12-2026",
+   "value": "492.585 (+2,1 %)"
+  },
+  {
+   "label": "Tráfico total del puerto",
+   "source": "Autoridad Portuaria, en Andalucía Información, 21-12-2026",
+   "value": "94 millones de toneladas (+1,2 %)"
+  },
+  {
+   "label": "Terminal de tráfico pesado",
+   "source": "Autoridad Portuaria, en El Canal, 21-12-2026",
+   "value": "5 M€ y 8 hectáreas"
+  }
+ ],
+ "key_fact": "460.219 camiones entre enero y noviembre, un 1,8 % más",
+ "kicker": "Tráficos · Estrecho de Gibraltar",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "pasaje-ferris",
+  "puertos"
+ ],
+ "motivo_importante": "",
+ "next": "El dato de cierre de 2026 se conocerá con la estadística anual del puerto. No hay fecha publicada para la terminal de pesados ni para la autopista ferroviaria Algeciras–Zaragoza.",
+ "origen": "gestor",
+ "published_at": "2026-12-22T11:22:14+01:00",
+ "published_time": "11:22",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Navieras de ferri, transportistas internacionales, exportadores hortofrutícolas y de automoción, Puertos del Estado, Ministerio de Transportes, Adif y ayuntamientos del Campo de Gibraltar.",
+ "review_note": "Rutinaria. No se ha localizado la nota original de la Autoridad Portuaria; tres medios reproducen las mismas cifras. Discrepan en cuántos barcos tiene cada naviera (uno o tres), así que no se da. La media mensual y los camiones que faltaban son restas y divisiones sobre la cifra publicada.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "La línea Algeciras–Tánger Med suma 460.219 camiones hasta noviembre y superará por primera vez el medio millón. El puerto pide mejores accesos.",
+ "seo_title": "Algeciras–Tánger Med superará los 500.000 camiones en 2026",
+ "sources": [
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "Algeciras al Minuto",
+   "published": "2026-12-21",
+   "title": "El Puerto de Algeciras superará por primera vez el medio millón de camiones anuales en la línea con Tánger Med",
+   "url": "https://algecirasalminuto.com/articulo/actualidad-algeciras/el-puerto-de-algeciras-superara-por-primera-vez-el-medio-millon-de-camiones-anuales-en-la-linea-con-tanger-med/"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "El Canal Marítimo y Logístico",
+   "published": "2026-12-21",
+   "title": "La conexión Algeciras-Tanger Med cerrará el 2026 con más de medio millón de camiones",
+   "url": "https://www.diarioelcanal.com/la-conexion-algeciras-tanger-med-cerrara-el-2026-con-mas-de-medio-millon-de-camiones/"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "Andalucía Información",
+   "published": "2026-12-21",
+   "title": "La línea Algeciras-Tánger Med se acerca al medio millón de camiones y el puerto acumula 94 millones de toneladas a un mes del cierre de 2026",
+   "url": "https://www.andaluciainformacion.es/campo-gibraltar/campo-gibraltar-bahia/linea-algeciras-tanger-med-acerca-medio-millon-camiones-puerto-acumula-94-millones-toneladas-mes-cierre-2026/202612210926373571471.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "maritimo",
+ "subsector": "marítimo",
+ "subtitle": "Suma 460.219 hasta noviembre, un 1,8 % más; la Autoridad Portuaria pondrá 5 millones en una terminal para el tráfico pesado",
+ "summary": "La Autoridad Portuaria de la Bahía de Algeciras prevé que la línea con Tánger Med cierre 2026 con más de 500.000 camiones, una cifra que nunca había alcanzado. Entre enero y noviembre pasaron 460.219, un 1,8 % más que un año antes; con la línea de Ceuta, el puerto suma 492.585, un 2,1 % más. Para absorber ese tráfico, el puerto invertirá cinco millones de euros en una terminal de vehículos pesados de ocho hectáreas y reclama mejores carreteras de acceso y la autopista ferroviaria con Zaragoza.",
+ "tags": [
+  "puerto de Algeciras",
+  "Autoridad Portuaria de la Bahía de Algeciras",
+  "Tánger Med",
+  "estrecho de Gibraltar",
+  "camiones",
+  "líneas marítimas",
+  "autopista ferroviaria"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "andalucia",
+  "internacional"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-21",
+   "text": "Se difunden las estadísticas de noviembre y la previsión de cierre"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "La línea Algeciras–Tánger Med superará por primera vez el medio millón de camiones en un año",
+ "why": "Los camiones comparten barcos, muelles y accesos con los viajeros del Estrecho. Cada subida del tráfico pesado aprieta la capacidad de los ferris y de unas carreteras que el propio puerto considera insuficientes."
+}

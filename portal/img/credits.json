@@ -982,5 +982,19 @@
   "width": 1024,
   "height": 683,
   "openverse_id": ""
+ },
+ "embarque-ferri-puerto-algeciras": {
+  "query": "",
+  "title": "Embarque puerto de Algeciras",
+  "creator": "Xemenendura",
+  "creator_url": "",
+  "license": "CC BY-SA 4.0",
+  "license_version": "",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Embarque_puerto_de_Algeciras.jpg",
+  "provider": "wikimedia",
+  "width": 4000,
+  "height": 3000,
+  "openverse_id": ""
  }
 }

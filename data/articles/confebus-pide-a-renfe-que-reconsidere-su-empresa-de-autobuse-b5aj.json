@@ -1,0 +1,150 @@
+{
+ "actors": "Confebus, con su presidente, Rafael Barbadillo; Anetra y Fenadismer, en un comunicado conjunto; Direbús, también recurrente; Renfe Viajeros, que licita; y el Tribunal Administrativo Central de Recursos Contractuales (TACRC), que debe resolver.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_note": "El editor jefe de MOTICIAS es cofundador de Movenbus, operador de transporte de viajeros. MOTICIAS no cubre operaciones propias de Movenbus y declara esta relación en toda pieza que toque su mercado.",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "Confebus ha pedido a Renfe que reconsidere la creación de una empresa pública de autobuses, después de que el Tribunal Administrativo Central de Recursos Contractuales (TACRC) suspendiera por segunda vez el concurso. La patronal cree, además, que debería paralizarse la presentación de ofertas, que sigue abierta hasta el 18 de enero, según las [reacciones](https://revistaviajeros.com/noticia/19873-las-reacciones-del-sector-a-la-paralizacion-cautelar-de-la-licitacion-de-la-empresa-de-autobus-de-renfe/) publicadas el 21 de diciembre.\n\nEl concurso es el acuerdo marco con el que Renfe Viajeros quiere cubrir por carretera los trayectos que sus trenes no puedan prestar. Está valorado en 660,3 millones de euros sin IVA.\n\n## Qué pide cada una\n\n**Confebus** valora la suspensión, pero su presidente, Rafael Barbadillo, pide prudencia porque la medida es provisional. Mantiene lo que ya [argumentó](https://forbes.es/ultima-hora/1085344/confebus-recurrira-la-licitacion-de-renfe-para-la-empresa-de-autobuses-por-no-estar-justificada/) el 10 de diciembre, al anunciar su recurso: la empresa pública no está justificada, porque el sector privado tiene tamaño y competencia suficientes. Propone que Renfe contrate esos servicios con fórmulas abiertas y competitivas.\n\n**Anetra y Fenadismer** van al pliego. En un [comunicado conjunto](https://www.diariodetransporte.com/carretera/pasajeros/fenadismer-y-anetra-celebran-que-el-tacrc-paralice-otra-vez-la-intencion-de-renfe-de-crear-una-empresa-de-autobuses/) sostienen que las condiciones vuelven a dejar fuera a pymes y autónomos y exigen a Renfe que rectifique y convoque una licitación abierta.\n\n**Direbús**, que también recurrió, insiste en el reparto del dinero: calcula que el 94,45 % del valor está en dos lotes.\n\nSon las posiciones de las partes que han impugnado el concurso. En las fuentes consultadas no consta una respuesta de Renfe a la nueva suspensión.\n\n## El plazo\n\nLa petición de Confebus apunta al problema más inmediato. La suspensión detiene el procedimiento, no el reloj de las ofertas. Una empresa interesada tiene hasta el 18 de enero para preparar una propuesta sobre unos pliegos que el tribunal puede anular, como hizo en julio con varias cláusulas del primer concurso. MOTICIAS explicó el 19 de diciembre, en «El TACRC vuelve a suspender el concurso de autobuses de Renfe, pero el plazo de ofertas sigue corriendo», por qué la ley lo permite y qué puede hacer Renfe para evitarlo.\n",
+ "campaign": null,
+ "date": "2026-12-22",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 112,
+ "event_date": "2026-12-21",
+ "featured": 0,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "id": "confebus-pide-a-renfe-que-reconsidere-su-empresa-de-autobuse-b5aj",
+ "image": {
+  "alt": "Autocares de varias empresas aparcados en una dársena de San Sebastián (imagen de archivo)",
+  "credit": "DONOSTIA KULTURA",
+  "license": "CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/43860468@N02/23463071659",
+  "src": "img/autocares-estacion-pio-xii-donostia.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Valor del acuerdo marco",
+   "source": "Europa Press (Forbes), 10-12-2026",
+   "value": "660,3 M€ sin IVA"
+  },
+  {
+   "label": "Fin del plazo de ofertas",
+   "source": "Viajeros, 21-12-2026",
+   "value": "18 de enero de 2027"
+  },
+  {
+   "label": "Concentración del valor",
+   "source": "Viajeros, 21-12-2026",
+   "value": "94,45 % en dos lotes, según Direbús"
+  }
+ ],
+ "key_fact": "660,3 millones de euros en un concurso suspendido con las ofertas abiertas",
+ "kicker": "Contratación · Autobús discrecional",
+ "kind": "noticia",
+ "medio": "tierra",
+ "menciones": [
+  {
+   "cta": "Cómo trabaja Movenbus con operadores y contratantes",
+   "estado": "propuesta",
+   "exclusividad": "compartida",
+   "motivo": "subsector autobús; sección tierra; «transporte alternativo» (cabecera); autobús (cabecera); autobuses (cabecera); autocar; discrecional (cabecera); planes alternativos; lotes; pymes (cabecera); tope semanal alcanzado: queda como propuesta",
+   "nombre": "Movenbus",
+   "origen": "automatica",
+   "posicion": "estandar",
+   "producto": "movenbus",
+   "propuesta_en": "2026-12-22T11:22+01:00",
+   "puntuacion": 19,
+   "texto": "Coordinar decenas de autocares de pymes distintas para un mismo contratante —un plan alternativo de transporte, una sustitución por obras, un gran evento— es el problema que resuelve Movenbus: una sola interlocución que agrupa operadores pequeños y medianos de toda España.",
+   "url": "https://movenbus.com?utm_source=moticias&utm_medium=contenido-patrocinado&utm_campaign=moticias-grupo-movenbus&utm_content=confebus-pide-a-renfe-que-reconsidere-su-empresa-de-autobuse-b5aj"
+  }
+ ],
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "motivo_importante": "",
+ "next": "El plazo de ofertas vence el 18 de enero de 2027 si nadie lo cambia. El tribunal tiene que resolver el fondo de los recursos; no hay fecha publicada.",
+ "origen": "gestor",
+ "published_at": "2026-12-22T11:22:14+01:00",
+ "published_time": "11:22",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Empresas de autocar que estudian presentar oferta, asociaciones de transportistas, Renfe Viajeros, consultores de contratación pública y administraciones que dependen de los planes alternativos al tren.",
+ "review_note": "Crítica: litigio abierto y mercado de Movenbus (autobús discrecional). Recoge solo posturas de las partes recurrentes, atribuidas; no consta respuesta de Renfe. No se han podido abrir las notas originales de las asociaciones: se apoya en Viajeros, Diario de Transporte y Europa Press.",
+ "risk": "critica",
+ "section": "tierra",
+ "seo_description": "Tras la segunda suspensión del TACRC, Confebus pide a Renfe que reconsidere su empresa de autobuses y que se pare el plazo de ofertas del 18 de enero.",
+ "seo_title": "Confebus pide a Renfe que reconsidere su empresa de autobuses",
+ "sources": [
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "Viajeros",
+   "published": "2026-12-21",
+   "title": "Las reacciones del sector a la paralización cautelar de la licitación de la empresa de autobús de Renfe",
+   "url": "https://revistaviajeros.com/noticia/19873-las-reacciones-del-sector-a-la-paralizacion-cautelar-de-la-licitacion-de-la-empresa-de-autobus-de-renfe/"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "Diario de Transporte",
+   "published": "2026-12-18",
+   "title": "Fenadismer y Anetra celebran que el TACRC paralice otra vez la intención de Renfe de crear una empresa de autobuses",
+   "url": "https://www.diariodetransporte.com/carretera/pasajeros/fenadismer-y-anetra-celebran-que-el-tacrc-paralice-otra-vez-la-intencion-de-renfe-de-crear-una-empresa-de-autobuses/"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "Forbes (Europa Press)",
+   "published": "2026-12-10",
+   "title": "Confebús recurrirá la licitación de Renfe para la empresa de autobuses por «no estar justificada»",
+   "url": "https://forbes.es/ultima-hora/1085344/confebus-recurrira-la-licitacion-de-renfe-para-la-empresa-de-autobuses-por-no-estar-justificada/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "autobus",
+ "subsector": "autobús",
+ "subtitle": "Anetra y Fenadismer exigen rectificar los pliegos; el concurso está suspendido, pero las ofertas se admiten hasta el 18 de enero",
+ "summary": "Las patronales del autobús han reaccionado a la segunda suspensión cautelar del concurso de Renfe para el transporte alternativo por carretera, valorado en 660,3 millones de euros sin IVA. Confebus la valora, pide prudencia porque es provisional y reclama a Renfe que reconsidere la creación de una empresa pública de autobuses. También cree que debería paralizarse la presentación de ofertas, abierta hasta el 18 de enero. Anetra y Fenadismer exigen a Renfe que rectifique unos pliegos que, según ellas, dejan fuera a pymes y autónomos. En las fuentes consultadas no consta una respuesta de Renfe.",
+ "tags": [
+  "Renfe",
+  "Confebus",
+  "Anetra",
+  "Fenadismer",
+  "TACRC",
+  "transporte alternativo por carretera",
+  "acuerdo marco"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-10",
+   "text": "Confebus anuncia que recurrirá el concurso"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "El TACRC suspende cautelarmente el procedimiento por segunda vez"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Se publica la petición de Confebus a Renfe"
+  },
+  {
+   "date": "2027-01-18",
+   "text": "Vence el plazo de presentación de ofertas"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Confebus pide a Renfe que reconsidere su empresa de autobuses y que se pare el plazo de ofertas",
+ "why": "Las patronales ya no discuten solo el pliego: Confebus cuestiona que la empresa deba existir. Y las compañías tienen menos de un mes para decidir si preparan una oferta para un concurso parado."
+}

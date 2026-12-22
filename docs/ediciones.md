@@ -146,3 +146,6 @@ Una línea por edición: fecha · número · apertura · análisis (ámbito) · 
 - 2026-12-22 · fuera de edición · desde el gestor · el-metro-de-malaga-une-los-tuneles-de-los-dos-primeros-tramos-h7wq (encargo 107; publicada al encontrar su foto)
 - 2026-12-22 · fuera de edición · desde el gestor · tussam-suma-53-autobuses-y-sevilla-reserva-15-millones-para-t5sv (encargo 108)
 - 2026-12-22 · fuera de edición · desde el gestor · alpha-trains-levanta-760-millones-para-refinanciarse-y-compr-a7lt (encargo 110)
+- 2026-12-22 · fuera de edición · desde el gestor · los-gobiernos-de-la-ue-no-pactan-las-emisiones-de-los-coches-0b6t (encargo 111)
+- 2026-12-22 · fuera de edición · desde el gestor · confebus-pide-a-renfe-que-reconsidere-su-empresa-de-autobuse-b5aj (encargo 112)
+- 2026-12-22 · fuera de edición · desde el gestor · algeciras-tanger-med-roza-el-medio-millon-de-camiones-en-2026-ctcg (encargo 113)

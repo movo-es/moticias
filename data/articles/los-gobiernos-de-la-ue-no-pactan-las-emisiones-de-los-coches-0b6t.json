@@ -1,0 +1,160 @@
+{
+ "actors": "La Presidencia irlandesa del Consejo, que no logró el compromiso; Francia, Alemania e Italia, que pidieron más margen; la Comisión Europea, autora de la propuesta; el Parlamento Europeo, que espera interlocutor; y Lituania, que hereda el expediente.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_note": null,
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "Los gobiernos de la Unión Europea no lograron el 21 de diciembre una posición común sobre las emisiones de CO₂ de los turismos y las furgonetas nuevos. La Presidencia irlandesa reconoció que no había encontrado un compromiso, aunque sostuvo que estuvo muy cerca, según [Reuters](https://www.cp24.com/news/world/2026/12/21/eu-talks-on-made-in-europe-rules-and-car-co2-targets-collapse/). Sin esa posición no puede empezar la negociación con el Parlamento Europeo, que aprobó la suya el día 15.\n\n## El desacuerdo\n\nLa discusión ya no gira solo en torno al porcentaje de 2035. Se atascó en los vehículos que funcionan exclusivamente con combustibles renovables o bajos en carbono, y en cuánto pueden ayudar a un fabricante a cumplir su objetivo. Irlanda propuso un tope del 4 % de la flota nueva. Francia, Alemania e Italia pidieron el 25 %.\n\nLa enmienda de los tres llegó durante el fin de semana, según [Transport & Environment](https://www.transportenvironment.org/te-espana/articles/los-ministros-de-la-ue-no-logran-ponerse-de-acuerdo-sobre-las-leyes-relativas-a-las-emisiones-de-los-vehiculos-y-a-los-productos-fabricados-en-europa), una organización ecologista. El expediente se negociaba junto con la ley de aceleración industrial, la de las preferencias «Made in Europe», que cayó el mismo día. Ahí el choque es otro: Francia no acepta que los componentes japoneses y surcoreanos cuenten como europeos.\n\n## Tres cifras para 2035\n\n- **Norma vigente:** reducción del 100 %.\n- **Propuesta de la Comisión, de diciembre de 2025:** 90 %, con el resto compensado con combustibles sostenibles o acero bajo en carbono.\n- **Mandato del Parlamento:** 95 %, con hasta 7,5 puntos cubiertos con créditos de acero. En furgonetas, 35 % en 2030 y 80 % en 2035.\n\nEl [resumen de las posturas](https://elfolio.es/emisiones-de-coches-union-europea/) deja clara la consecuencia: hasta que haya otra ley, obliga la de siempre. Un fabricante que hoy decide un modelo para 2035 debe contar con el 100 %, por mucho que la Comisión y el Parlamento hayan propuesto menos.\n\n## Lo que viene\n\nLituania asume la Presidencia del Consejo el 1 de enero y hereda los dos textos. La Comisión pide [grandes avances](https://euperspectives.eu/2026/12/eu-made-in-europe-car-emissions-negotiations/) el año próximo. Transport & Environment ve posible que las emisiones de los coches acaben en un paquete con el comercio de derechos de emisión y el presupuesto europeo posterior a 2027, lo que retrasaría la ley hasta bien entrado el verano.\n\nLa posición española no aparece en las informaciones consultadas sobre la sesión. MOTICIAS explicó el 19 de diciembre, en «El 2035 se ablanda en Estrasburgo; el 2040 sigue en la ley española», qué ha defendido España en Bruselas y por qué su propia ley fija otra fecha.\n",
+ "campaign": null,
+ "date": "2026-12-22",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 111,
+ "event_date": "2026-12-21",
+ "featured": 0,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 50.8427,
+  "lon": 4.3807,
+  "place": "Bruselas"
+ },
+ "id": "los-gobiernos-de-la-ue-no-pactan-las-emisiones-de-los-coches-0b6t",
+ "image": {
+  "alt": "Edificio Justus Lipsius, sede del Consejo de la UE en Bruselas (imagen de archivo)",
+  "credit": "JLogan",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Justus_Lipsius_tout_le_nord-est_689.jpg",
+  "src": "img/consejo-ue-justus-lipsius.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Tope para vehículos de combustible renovable",
+   "source": "Reuters, 21-12-2026",
+   "value": "4 % (Irlanda) frente a 25 % (Francia, Alemania e Italia)"
+  },
+  {
+   "label": "Reducción de CO₂ en 2035, norma vigente",
+   "source": "El Folio, 21-12-2026",
+   "value": "100 %"
+  },
+  {
+   "label": "Propuesta de la Comisión",
+   "source": "Reuters, 21-12-2026",
+   "value": "90 %"
+  },
+  {
+   "label": "Mandato del Parlamento",
+   "source": "El Folio, 21-12-2026",
+   "value": "95 %; furgonetas, 80 %"
+  }
+ ],
+ "key_fact": "4 % frente a 25 % de la flota nueva: la distancia que impidió el acuerdo",
+ "kicker": "Emisiones · Automóvil",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "carretera"
+ ],
+ "motivo_importante": "",
+ "next": "Lituania asume la Presidencia el 1 de enero de 2027 y tendrá que buscar el mandato. No hay fecha publicada para la próxima discusión. Transport & Environment calcula que la ley no estará lista hasta bien entrado el verano.",
+ "origen": "gestor",
+ "published_at": "2026-12-22T11:22:14+01:00",
+ "published_time": "11:22",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Fabricantes de automóviles y de componentes, empresas de renting y alquiler, gestores de flotas, operadores de VTC y taxi, productores de biocombustibles y administraciones con planes de renovación de vehículos.",
+ "review_note": "Rutinaria. Sin documento del Consejo localizado sobre la sesión del 21-12: se apoya en Reuters y EU Perspectives, que citan a la Presidencia irlandesa y a la Comisión, y en otras tres fuentes que coinciden. Las fuentes no precisan si se reunieron ministros o embajadores, así que el texto dice «gobiernos». Los porcentajes de furgonetas y el 95 % coinciden con la nota del Parlamento citada en la pieza del 19-12.",
+ "risk": "rutinaria",
+ "section": "regulacion",
+ "seo_description": "Los gobiernos de la UE no logran una posición sobre el CO₂ de los coches. Lituania hereda el expediente y sigue vigente el 100 % en 2035.",
+ "seo_title": "La UE no pacta las emisiones de CO₂ de los coches nuevos",
+ "sources": [
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "Reuters (en CP24)",
+   "published": "2026-12-21",
+   "title": "EU talks on ‘Made in Europe’ rules and car CO2 targets collapse",
+   "url": "https://www.cp24.com/news/world/2026/12/21/eu-talks-on-made-in-europe-rules-and-car-co2-targets-collapse/"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "EU Perspectives",
+   "published": "2026-12-21",
+   "title": "EU governments fail to agree on ‘Made in Europe’ rules and car emissions",
+   "url": "https://euperspectives.eu/2026/12/eu-made-in-europe-car-emissions-negotiations/"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "Transport & Environment",
+   "published": "2026-12-21",
+   "title": "Los ministros de la UE no logran ponerse de acuerdo sobre las leyes relativas a las emisiones de los vehículos y a los productos fabricados en Europa",
+   "url": "https://www.transportenvironment.org/te-espana/articles/los-ministros-de-la-ue-no-logran-ponerse-de-acuerdo-sobre-las-leyes-relativas-a-las-emisiones-de-los-vehiculos-y-a-los-productos-fabricados-en-europa"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "El Periódico de la Energía",
+   "published": "2026-12-21",
+   "title": "Los Veintisiete no logran acuerdo sobre las emisiones de CO2 de los coches ni sobre el «Made in Europe»",
+   "url": "https://elperiodicodelaenergia.com/los-veintisiete-no-logran-acuerdo-sobre-las-emisiones-de-co2-de-los-coches-ni-sobre-el-made-in-europe"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "El Folio",
+   "published": "2026-12-21",
+   "title": "Emisiones de coches Unión Europea: fracasa la negociación",
+   "url": "https://elfolio.es/emisiones-de-coches-union-europea/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "carretera",
+ "subsector": "carretera",
+ "subtitle": "Irlanda ofreció que los coches de combustible renovable contaran hasta un 4 % de la flota nueva; Francia, Alemania e Italia pedían un 25 %",
+ "summary": "Los Veintisiete cerraron el 21 de diciembre sin una posición común sobre la revisión de las normas de CO₂ de turismos y furgonetas. Sin ella no puede empezar la negociación con el Parlamento Europeo, que votó la suya el día 15. El desacuerdo está en cuánto pueden contar los coches que solo usan combustibles renovables: la Presidencia irlandesa ofreció hasta un 4 % de la flota nueva y Francia, Alemania e Italia pidieron un 25 %. El expediente pasa a Lituania, que preside el Consejo desde el 1 de enero. Mientras tanto sigue vigente el 100 % de reducción en 2035.",
+ "tags": [
+  "Consejo de la UE",
+  "Parlamento Europeo",
+  "Comisión Europea",
+  "emisiones de CO2",
+  "coches nuevos",
+  "biocombustibles",
+  "Lituania"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion"
+ ],
+ "territorios": [
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2025-12",
+   "text": "La Comisión propone rebajar del 100 % al 90 % el objetivo de 2035"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "El Parlamento Europeo aprueba su mandato, con un 95 %"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Los gobiernos no logran una posición común"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Lituania asume la Presidencia del Consejo"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Los gobiernos de la UE no pactan las emisiones de los coches y el expediente pasa a la Presidencia lituana",
+ "why": "La norma decide qué coches y furgonetas se podrán matricular desde 2035. Sin mandato del Consejo, fabricantes y flotas siguen planificando con una regla en vigor que las tres instituciones ya discuten rebajar."
+}
