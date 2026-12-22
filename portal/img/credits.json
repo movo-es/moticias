@@ -926,5 +926,19 @@
   "width": 6000,
   "height": 4000,
   "openverse_id": ""
+ },
+ "villavesa-pamplona-volvo-7900": {
+  "query": "",
+  "title": "Volvo 7900 Hybrid de Pamplona",
+  "creator": "Iker Pulido",
+  "creator_url": "",
+  "license": "CC BY-SA 4.0",
+  "license_version": "",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Volvo_7900_Hybrid_de_Pamplona.jpg",
+  "provider": "wikimedia",
+  "width": 4752,
+  "height": 3168,
+  "openverse_id": ""
  }
 }

@@ -1,0 +1,136 @@
+{
+ "actors": "La Mancomunidad de la Comarca de Pamplona, que ha puesto en marcha la línea; las direcciones generales de Transporte y de Turismo del Gobierno de Navarra, y la dirección del aeropuerto.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "La línea A del Transporte Urbano Comarcal (TUC) une desde el 11 de diciembre la estación de autobuses de Pamplona con el aeropuerto de Noáin. Ofrece 53 servicios semanales, 25 de ida y 28 de vuelta, según publicaron [Naiz](https://www.naiz.eus/info/noticia/20261211/entra-en-funcionamiento-la-linea-de-villavesas-al-aeropuerto-con-horario-adaptado-a-los-vuelos), con información de la Mancomunidad de la Comarca de Pamplona, y [Nexotrans](https://nexotrans.com/pamplona-recupera-la-conexion-en-autobus-con-su-aeropuerto/).\n\n## Un horario que sigue al avión\n\n- **Ida**: el autobús sale unos 90 minutos antes de cada vuelo y tarda unos 25 minutos.\n- **Vuelta**: sale del aeropuerto unos 45 minutos después de la hora de llegada programada.\n- **Paradas**: estación de autobuses (calle Yanguas y Miranda), avenida de Zaragoza —con enlace a las líneas 5, 16 y 19— y aeropuerto.\n- **Vuelos que cubre**: los de Madrid, Barcelona, Tenerife, Las Palmas y Sevilla.\n\nEl domingo es el día con más servicio. El primer vuelo de la mañana a Madrid, a las 6:45, se queda sin autobús: para ese avión sigue el taxi a demanda, que cuesta 0,90 euros por persona y trayecto y que no cambia de momento.\n\n## Dos intentos anteriores\n\nLa Mancomunidad ya abrió una línea al aeropuerto en 2007, la 21, y la suprimió en 2010 por baja demanda. En 2017 probó otra, que enlazaba también la estación de tren y que duró hasta 2019; después quedó el taxi a demanda, [recuerda Autobuses & Autocares](https://www.autobusesyautocares.com/texto-diario/mostrar/6129181/tuc-pamplona-pone-servicio-linea-aeropuerto).\n\nLa diferencia ahora es que las salidas dependen de la programación aérea. Concentra el servicio en las horas en que hay viajeros, a cambio de que los horarios puedan variar con los vuelos.",
+ "campaign": null,
+ "date": "2026-12-22",
+ "encargo_gestor": 102,
+ "event_date": "2026-12-11",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 42.77,
+  "lon": -1.6463,
+  "place": "Aeropuerto de Pamplona-Noáin"
+ },
+ "id": "pamplona-vuelve-a-tener-autobus-al-aeropuerto-con-horarios-de-vuelo-m6rt",
+ "image": {
+  "alt": "Autobús híbrido del Transporte Urbano Comarcal de Pamplona en una calle de la ciudad (imagen de archivo)",
+  "credit": "Iker Pulido",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Volvo_7900_Hybrid_de_Pamplona.jpg",
+  "src": "img/villavesa-pamplona-volvo-7900.jpg"
+ },
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Servicios semanales",
+   "source": "Naiz, 11-12-2026, y Nexotrans, 21-12-2026",
+   "value": "53: 25 hacia el aeropuerto y 28 de vuelta"
+  },
+  {
+   "label": "Duración del trayecto",
+   "source": "Naiz, 11-12-2026, y Nexotrans, 21-12-2026",
+   "value": "Unos 25 minutos"
+  },
+  {
+   "label": "Taxi a demanda",
+   "source": "Naiz, 11-12-2026, y Nexotrans, 21-12-2026",
+   "value": "0,90 euros por persona y trayecto"
+  }
+ ],
+ "key_fact": "53 servicios semanales entre la estación de autobuses y el aeropuerto desde el 11-12-2026",
+ "kicker": "Autobús urbano · Pamplona",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "Los horarios pueden cambiar con la programación aérea. No hemos encontrado un objetivo de viajeros ni una fecha de evaluación del servicio.",
+ "origen": "gestor",
+ "published_at": "2026-12-22T08:50:00+01:00",
+ "published_time": "08:50",
+ "relevance": "MEDIA",
+ "relevance_for": "Autoridades de transporte con aeropuertos regionales, operadores de autobús urbano, gestores aeroportuarios, aerolíneas y responsables de turismo de Navarra.",
+ "review_note": "Hecho del 11 de diciembre de 2026. No se ha podido abrir la nota original de la Mancomunidad ni el documento de horarios; los datos proceden de medios citados con enlace y fecha, y los del servicio coinciden en dos de ellos. La hora del primer vuelo a Madrid consta en uno.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "La línea A del TUC une la estación de autobuses de Pamplona y el aeropuerto de Noáin con 53 servicios semanales ajustados a los vuelos.",
+ "seo_title": "Autobús al aeropuerto de Pamplona: línea A, horarios y paradas",
+ "sources": [
+  {
+   "accessed": "2026-12-22",
+   "kind": "medio",
+   "outlet": "Naiz",
+   "published": "2026-12-11",
+   "title": "Entra en funcionamiento la línea de villavesas al aeropuerto con horario adaptado a los vuelos",
+   "url": "https://www.naiz.eus/info/noticia/20261211/entra-en-funcionamiento-la-linea-de-villavesas-al-aeropuerto-con-horario-adaptado-a-los-vuelos"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medio",
+   "outlet": "Nexotrans",
+   "published": "2026-12-21",
+   "title": "Pamplona recupera la conexión en autobús con su aeropuerto",
+   "url": "https://nexotrans.com/pamplona-recupera-la-conexion-en-autobus-con-su-aeropuerto/"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medio",
+   "outlet": "Autobuses & Autocares",
+   "published": "2026-12-11",
+   "title": "El TUC de Pamplona pone en servicio una línea al aeropuerto",
+   "url": "https://www.autobusesyautocares.com/texto-diario/mostrar/6129181/tuc-pamplona-pone-servicio-linea-aeropuerto"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "urbano",
+ "subsector": "urbano",
+ "subtitle": "La línea A del transporte comarcal funciona desde el 11 de diciembre con 53 servicios semanales; las dos conexiones anteriores se suprimieron en 2010 y 2019",
+ "summary": "El Transporte Urbano Comarcal de Pamplona une desde el 11 de diciembre la estación de autobuses y el aeropuerto de Noáin con la línea A: 53 servicios semanales, unos 25 minutos de viaje y horarios ligados a cada vuelo. El taxi a demanda sigue y cubre el primer avión a Madrid.",
+ "tags": [
+  "Transporte Urbano Comarcal",
+  "Mancomunidad de la Comarca de Pamplona",
+  "aeropuerto de Pamplona",
+  "acceso a aeropuertos",
+  "taxi a demanda",
+  "villavesas"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "navarra"
+ ],
+ "timeline": [
+  {
+   "date": "2007",
+   "text": "La Mancomunidad implanta la línea 21 al aeropuerto"
+  },
+  {
+   "date": "2010",
+   "text": "Se suprime la línea 21 por baja demanda"
+  },
+  {
+   "date": "2017",
+   "text": "Arranca una línea entre las estaciones de tren y autobús y el aeropuerto"
+  },
+  {
+   "date": "2019",
+   "text": "Deja de funcionar esa segunda conexión"
+  },
+  {
+   "date": "2026-12-11",
+   "text": "Entra en servicio la línea A"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Pamplona vuelve a tener autobús al aeropuerto, con salidas ajustadas a los vuelos",
+ "why": "Es el tercer intento de sostener un autobús a un aeropuerto pequeño, y cambia el método: en lugar de una frecuencia fija, el horario sigue a los vuelos. Si funciona, sirve de referencia para otros aeropuertos regionales."
+}
