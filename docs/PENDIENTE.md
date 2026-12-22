@@ -28,3 +28,4 @@ Lista de pendientes del proyecto (norma del centro, 07-12-2026): al fusionar un 
 - Envíos del boletín segmentados por las preferencias de temas y regiones, cuando arranque el boletín (de `decisiones-20-11`).
 - Preferencias en la ventana de suscripción de Ghost (Portal), que hoy no admite etiquetas (de `decisiones-20-11`).
 - Una sola caja de publicidad al final de las páginas de «La voz del editor»: idea de la propuesta n.º 17, sin decidir (cambia lo que ve el público).
+- Hemeroteca (artefacto privado) parada en la edición del 7-12-2026: cada día hay que volver a publicar el fichero del mes entero y la tarea no publica un fichero que no ha leído completo. Arreglo propuesto: un fichero por día en vez de por mes (`src/hemeroteca_build.py` y `hemeroteca/app.js`), con lo que cada sesión publica solo lo que ha escrito. No falta contenido: todas las ediciones están en `data/` y en moticias.com.
