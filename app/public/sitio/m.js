@@ -392,8 +392,10 @@
   }, true);
 
   function cuandoEste(sel, fn, n) { if (d.querySelector(sel) || (n || 0) > 20) return fn(); setTimeout(function () { cuandoEste(sel, fn, (n || 0) + 1); }, 150); }
-  fetch(API + "/api/gestor?a=publicidad").then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+  var previaIQ = /[?&]previa=iq(?:&|$)/.test(location.search);
+  fetch(API + "/api/gestor?a=publicidad" + (previaIQ ? "&previa=iq" : "")).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
     if (!j) return;
+    transportIQ(j.transport_iq);
     if (d.body.classList.contains("post-template")) cuandoEste("aside.m-aside", function () { publicidad(j); cajasDelTema(); vigilarCajas(); }); else { publicidad(j); cajasDelTema(); vigilarCajas(); }
   }).catch(function () { vigilarCajas(); });
 
@@ -841,4 +843,35 @@
       if (!x.children.length && /^\s*·|·\s*$/.test(x.textContent)) x.textContent = x.textContent.replace(/^\s*·\s*|\s*·\s*$/g, "");
     });
   })();
+  // ---------- 13. Transport IQ by movo (cambio transport-iq-suscriptores, 22-12-2026) ----------
+  // La puerta de la sección «Suscriptores»: entrada en el menú y recuadro anclado arriba a la derecha de la portada. Los
+  // enciende verticals/movilidad.json → transport_iq (llegan con la publicidad); apagados no se ve nada, salvo con ?previa=iq.
+  // Es una sección de la casa, no un hueco de pago: no lleva data-mtx ni cuenta en el tope de publicidad.
+  function transportIQ(t) {
+    if (!t) return;
+    var r = t.recuadro, nav = d.querySelector("header.masthead nav.nav"), rail = d.querySelector("section.cover .rail");
+    var alta = API + t.pagina + "?de=portada#puerta";
+    if (t.menu && nav && !nav.querySelector(".mtx-iq")) {
+      css.textContent += "@media(min-width:1000px){nav.nav.con-iq{gap:2px}nav.nav.con-iq>a:not(.mtx-voz):not(.mtx-edm){padding-left:8px;padding-right:8px}}" +
+        "@media(min-width:1000px) and (max-width:1340px){nav.nav.con-iq>a:not(.mtx-voz):not(.mtx-edm){padding-left:7px;padding-right:7px}nav.nav.con-iq>a.mtx-voz,nav.nav.con-iq>a.mtx-edm{padding-left:9px;padding-right:9px}}";
+      nav.classList.add("con-iq");
+      var a = d.createElement("a"); a.href = t.pagina; a.className = "mtx-iq"; a.textContent = "Suscriptores";
+      if (location.pathname.indexOf(t.pagina.slice(0, -1)) === 0) a.setAttribute("aria-current", "page");
+      nav.insertBefore(a, nav.querySelector(".nav-tierra") || nav.querySelector(".nav-analisis"));
+    }
+    if (!t.portada || !rail || rail.querySelector(".mtx-iqr")) return;
+    css.textContent +=
+      ".mtx-iqr{position:relative;background:#12329b;color:#fff;border-radius:14px;padding:18px 20px 16px;font-family:inherit}" +
+      ".mtx-iqr h2{margin:0 0 10px;font-family:inherit;font-size:29px;line-height:1.02;font-weight:800;letter-spacing:-.03em;color:#fff;padding-right:76px}" +
+      ".mtx-iqr h2 a{color:#fff;text-decoration:none}.mtx-iqr h2 a::after{content:'';position:absolute;inset:0}.mtx-iqr h2 i{font-size:17px;font-weight:500;letter-spacing:-.01em;white-space:nowrap}" +
+      ".mtx-iqr .n{position:absolute;top:18px;right:18px;background:#f8b0c9;color:#3a0a1e;font-size:12.5px;line-height:1;font-weight:800;padding:7px 11px;border-radius:999px}" +
+      ".mtx-iqr ul{list-style:none;margin:0 0 12px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;font-size:15px;line-height:1.35}.mtx-iqr li{margin:0;padding:0}" +
+      ".mtx-iqr li.t{grid-column:1/-1;font-weight:700}" +
+      ".mtx-iqr .b{position:relative;z-index:1;display:block;text-align:center;background:#f8b0c9;color:#3a0a1e;font-weight:800;font-size:16px;line-height:1.2;text-decoration:none;padding:13px 16px;border-radius:9px}.mtx-iqr .b:hover{background:#fff}" +
+      ".mtx-iqr small{display:block;margin-top:8px;font-size:13px;line-height:1.3;color:#dfe6fb;text-align:center}";
+    var c = d.createElement("section"); c.className = "mtx-iqr"; c.setAttribute("aria-label", r.titulo + " " + r.marca);
+    c.innerHTML = '<span class="n">' + E(r.nuevo) + '</span><h2><a href="' + E(t.pagina) + '">' + E(r.titulo) + " <i>" + E(r.marca) + "</i></a></h2><ul>" +
+      r.temas.map(function (x) { return "<li>" + E(x) + "</li>"; }).join("") + '<li class="t">' + E(r.ritmo) + '</li></ul><a class="b" href="' + E(alta) + '">' + E(r.boton) + "</a><small>" + E(r.nota) + "</small>";
+    rail.insertBefore(c, rail.firstChild);
+  }
 })();

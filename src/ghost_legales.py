@@ -41,16 +41,29 @@ def fecha_larga(iso):
     return "%d de %s de %d" % (d.day, MESES[d.month - 1], d.year)
 
 
-def construir(p, c):
+def _bloques(md, version, v):
+    """Un trozo entre «<!-- si nombre -->» y «<!-- fin -->» solo se publica con ese apartado del vertical activo; entonces cuenta su versión."""
+    def pon(m):
+        nonlocal version
+        apartado = v.get(m.group(1)) or {}
+        if apartado.get("activo") is not True:
+            return ""
+        version = max(version, apartado["version"])
+        return m.group(2)
+    md = re.sub(r"<!-- si (\w+) -->\n(.*?)<!-- fin -->\n", pon, md, flags=re.S)
+    return md, version
+
+
+def construir(p, c, v=None):
     from ghost_publish import md_to_html
     with open(os.path.join(ROOT, p["fichero"]), encoding="utf-8") as f:
-        md = f.read()
+        md, version = _bloques(f.read(), c["version"], v or vertical())
     m = re.match(r"# (.+)\n", md)
     if not m:
         raise ValueError("%s no empieza por «# Título»" % p["fichero"])
     if re.search(r"\[(?!.*?\]\(http)[^\]]*\](?!\()", md):
         raise ValueError("%s tiene huecos sin rellenar entre corchetes" % p["fichero"])
-    cuerpo = md_to_html(md[m.end():]) + "\n<p><small>Versión del %s.</small></p>" % fecha_larga(c["version"])
+    cuerpo = md_to_html(md[m.end():]) + "\n<p><small>Versión del %s.</small></p>" % fecha_larga(version)
     huella = hashlib.sha1((m.group(1) + cuerpo + p["descripcion"]).encode("utf-8")).hexdigest()[:12]
     html = '<!--kg-card-begin: html--><div class="mt-legal" data-huella="%s">\n%s\n</div><!--kg-card-end: html-->' % (huella, cuerpo)
     return {"title": m.group(1).strip(), "slug": p["slug"], "html": html, "custom_excerpt": p["descripcion"],
@@ -64,7 +77,7 @@ def al_dia(base_url, admin_key, v=None):
         return {"ok": True, "apagadas": True}
     c, out = cfg(v), {}
     for p in c["paginas"]:
-        pag = construir(p, c)
+        pag = construir(p, c, v)
         if 'data-huella="%s"' % pag["_huella"] in _html_en_ghost(p["slug"], base_url, admin_key):
             out[p["slug"]] = {"ok": True, "al_dia": True}
             continue

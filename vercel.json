@@ -21,6 +21,10 @@
    "includeFiles": "{src/**,verticals/**,data/eventos/**,portal/spain.js}",
    "maxDuration": 60
   },
+  "api/iq.py": {
+   "includeFiles": "{src,verticals}/**",
+   "maxDuration": 60
+  },
   "api/socios.py": {
    "includeFiles": "{src/**,verticals/**,data/operadores/**,data/perfiles/**}",
    "maxDuration": 30
@@ -41,6 +45,27 @@
     {
      "key": "X-Frame-Options",
      "value": "DENY"
+    }
+   ]
+  },
+  {
+   "source": "/suscriptores/:ruta*",
+   "headers": [
+    {
+     "key": "X-Robots-Tag",
+     "value": "noindex, nofollow"
+    },
+    {
+     "key": "Cache-Control",
+     "value": "no-store"
+    },
+    {
+     "key": "X-Frame-Options",
+     "value": "DENY"
+    },
+    {
+     "key": "Content-Security-Policy",
+     "value": "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'"
     }
    ]
   },
@@ -136,6 +161,10 @@
   {
    "path": "/api/gestor?a=sensores",
    "schedule": "0 4-22 * * *"
+  },
+  {
+   "path": "/api/iq?a=semanal",
+   "schedule": "7 16 * * 3"
   }
  ],
  "rewrites": [

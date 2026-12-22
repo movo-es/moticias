@@ -1,0 +1,44 @@
+# Capacidad: suscriptores (Transport IQ by movo) (delta ADDED)
+
+## Requisito: nace apagada
+Con `verticals/movilidad.json → transport_iq.activo` en `false` no hay recuadro, menú, página pública, apartado de privacidad ni altas. Solo se recibe la lectura diaria.
+
+#### Escenario: vista previa del editor jefe
+- CUANDO el editor jefe abre `moticias.com/?previa=iq` con su sesión del gestor
+- ENTONCES ve el recuadro y el menú; nadie más los ve.
+
+## Requisito: recuadro en la portada
+Con `portada` activa, el primer elemento de la columna derecha de la portada es el recuadro «Nuevo: Transport IQ by movo», con «Licitaciones», «Nuevas regulaciones», «Informes», «Datos», «Actualización diaria», «¡Suscríbete!» y «Prueba gratuita sin necesidad de tarjeta». En el móvil va justo debajo de la apertura. No es un hueco de publicidad ni desplaza ninguno.
+
+## Requisito: alta con datos de la persona y de la empresa
+El alta exige nombre, correo, teléfono, cargo, área, empresa, NIF, tipo de empresa, tamaño, provincia, al menos un segmento y un interés, y la flota si es operador. «Me gustaría encontrar aquí…» y la web son voluntarios. La casilla de novedades va aparte y desmarcada.
+
+#### Escenario: correo de otro
+- CUANDO alguien se da de alta con un correo que no es suyo
+- ENTONCES la cuenta no se abre hasta que el dueño del correo usa el enlace de un solo uso y elige la contraseña.
+
+#### Escenario: la cuenta ya existe
+- CUANDO se pide el alta o la contraseña con un correo que ya tiene cuenta
+- ENTONCES la pantalla responde lo mismo que si no la tuviera.
+
+## Requisito: se dice que es una prueba
+La página pública, el alta y el panel dicen que la suscripción es gratuita y sin tarjeta solo mientras dure la prueba, y que se avisará antes de que deje de serlo.
+
+## Requisito: cada cifra con su fuente y su fecha
+Todo indicador, concurso, norma y modelo enseña de dónde sale y de qué día es. Lo calculado se dice calculado. Un modelo en laboratorio no llega al suscriptor.
+
+## Requisito: la lectura solo entra de Conocimiento
+`api/iq?a=recibir` acepta el paquete solo con la identidad firmada del flujo de `movo-es/conocimiento` en `main`.
+
+#### Escenario: paquete incompleto
+- CUANDO llega un paquete con menos indicadores de los acordados o de otra versión
+- ENTONCES se rechaza y se sigue sirviendo el último bueno.
+
+## Requisito: informe semanal
+Los miércoles por la tarde sale al editor jefe un correo con altas, confirmadas, bajas, cuentas activas, lo más abierto y los deseos nuevos. Apagada la sección, no sale.
+
+## Requisito: los datos se borran
+A los 30 días de la baja, o de un alta sin confirmar, se vacían nombre, correo, teléfono, cargo, empresa, NIF, web y contraseña. Los recuentos se quedan.
+
+## Requisito: noticias propias
+Con la sección encendida, la lectura semanal de tendencias mira la última lectura de Transport IQ y propone como mucho un tema por semana a la cola del editor, con la fuente oficial del dato y un enlace a la sección al final.

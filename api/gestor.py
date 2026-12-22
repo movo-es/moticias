@@ -48,6 +48,7 @@ import tipos as T  # noqa: E402
 import agenda_gestor as AG  # noqa: E402  (agenda de eventos: openspec agenda-de-eventos)
 import compartir as CP  # noqa: E402  (botón «Compartir en LinkedIn» de cada pieza; openspec compartir-en-linkedin)
 import buscadores as BU  # noqa: E402  (aviso a Bing de lo recién publicado; openspec aviso-a-buscadores)
+import iq as IQ  # noqa: E402  (Transport IQ, la sección «Suscriptores»; openspec transport-iq-suscriptores)
 import restaurar as RS  # noqa: E402  (restauración desde el gestor; openspec restaurar-copia)  (tipos de contenido: marca y rel en un solo sitio; openspec tipos-de-contenido)
 
 REPO = os.environ.get("GITHUB_REPO", "movo-es/moticias")
@@ -511,7 +512,7 @@ def _hoy():
     return datetime.date.today().isoformat()
 
 
-def publicidad_publica():
+def publicidad_publica(previa=""):
     """Cajas activas hoy, por hueco, para el script del sitio. Solo creatividad pública: ni importes ni contactos."""
     v = vertical()
     pub = v.get("publicidad") or {}
@@ -541,6 +542,7 @@ def publicidad_publica():
         out[h].sort(key=lambda c: (c["tipo"] == "grupo", orden.get(c["nivel"], 3), -c["peso"]))
     return {"huecos": out, "tope_pago": int(pub.get("tope_pago_por_pagina") or 3), "rejilla": pub.get("rejilla") or {},
             "formulario": bool((pub.get("formulario") or {}).get("activo")),
+            "transport_iq": IQ.para_la_web(v["transport_iq"], ver=previa == "iq"),
             "formulario_textos": {k: (pub.get("formulario") or {}).get(k) for k in ("version", "aviso", "consentimiento")} if (pub.get("formulario") or {}).get("activo") else None,
             "generado": datetime.datetime.now().astimezone().isoformat(timespec="minutes")}
 
@@ -2796,8 +2798,19 @@ def legales_al_dia():
     return LG.al_dia(url, key, vertical())
 
 
+def iq_al_dia():
+    """Cron ghost_al_dia: página pública de Transport IQ, /suscriptores/ (apagada hasta el sí de Rainer; verticals → transport_iq)."""
+    import ghost_iq as GQ
+    if not IQ.activo():
+        return {"ok": True, "apagada": True}
+    url, key = os.environ.get("GHOST_URL"), os.environ.get("GHOST_ADMIN_KEY")
+    if not url or not key:
+        return {"ok": False, "error": "faltan GHOST_URL o GHOST_ADMIN_KEY"}
+    return GQ.al_dia(url, key)
+
+
 PASOS_VIGILADOS = {"agenda": "la agenda de eventos", "ediciones": "las ediciones especiales", "socios": "el directorio de socios",
-                   "legales": "las páginas legales", "boletin": "el boletín diario", "buscadores": "el aviso a los buscadores"}
+                   "legales": "las páginas legales", "iq": "la página de Transport IQ", "boletin": "el boletín diario", "buscadores": "el aviso a los buscadores"}
 
 
 def _fallo_de(x):
@@ -3148,7 +3161,7 @@ class handler(BaseHTTPRequestHandler):
                 r["socios"] = socios_al_dia()
             except Exception as e:  # noqa: BLE001
                 r["socios"] = {"ok": False, "error": str(e)[:300]}
-            for clave, paso in (("legales", legales_al_dia), ("boletin", boletin_al_dia), ("ajustes", ajustes_al_dia)):
+            for clave, paso in (("legales", legales_al_dia), ("iq", iq_al_dia), ("boletin", boletin_al_dia), ("ajustes", ajustes_al_dia)):
                 try:
                     if clave != "boletin" or (r.get("ok") and not r.get("publicadas")):  # el boletín, con la portada de hoy ya puesta
                         r[clave] = paso()
@@ -3212,7 +3225,7 @@ class handler(BaseHTTPRequestHandler):
                 return self._enviar(401, {"error": "solo el cron"})
             return self._enviar(200, aplicar_buzon())
         if a == "publicidad":  # pública: la pide el script de moticias.com
-            return self._enviar(200, publicidad_publica(), cors="*", cache="public, max-age=120, s-maxage=300, stale-while-revalidate=3600")
+            return self._enviar(200, publicidad_publica(q.get("previa", "")), cors="*", cache="public, max-age=120, s-maxage=300, stale-while-revalidate=3600")
         if a == "prensa_baja":  # pública: enlace de baja de cada envío de prensa (firmado)
             ok = False
             try:
@@ -3265,6 +3278,13 @@ class handler(BaseHTTPRequestHandler):
                                           "categorias": EQ.CATEGORIAS,  # categoría común del ecosistema (cambio categorias-de-roles)
                                           "almacen": "base privada" if sha == "bd" else EQUIPO_REPO,
                                           "accesible": sha is not None or gh("GET", "", repo=EQUIPO_REPO)[0] == 200})
+            if a == "iq_previa":  # Transport IQ entero, también apagado, para verlo antes de abrirlo
+                if ses["perfil"] != "superadmin":
+                    return self._enviar(403, {"error": "solo el superadministrador ve la vista previa"})
+                try:
+                    return self._enviar(200, IQ.previa())
+                except IQ.Error as e:
+                    return self._enviar(e.estado, {"error": e.texto})
             if a == "suscriptores":
                 r = suscriptores()
                 if "equipo" not in per:  # solo el superadministrador ve los correos completos
