@@ -1943,7 +1943,7 @@ def copias_vigilar():
     if not motivos:
         return {"aviso": None, "dias_sin_copia": r["dias_sin_copia"]}
     v = vertical()
-    para = (v.get("copias") or {}).get("aviso_a") or (v.get("productos") or {}).get("email") or []
+    para = (v.get("copias") or {}).get("aviso_a") or M.para_sistema(v)
     cuerpo = ("<p>Copias de seguridad de MOTICIAS en el Mac:</p><ul>%s</ul><p>Producción sigue funcionando: esto solo avisa de que el "
               "respaldo no está al día. Basta con encender el Mac y dejarlo despierto un rato; la copia se hace sola. "
               "Detalle en el gestor: https://app.moticias.com/gestor/ → Equipo → Copias.</p>" % "".join("<li>%s</li>" % html_esc(m) for m in motivos))
@@ -2161,7 +2161,7 @@ def secciones_vigilar():
         except BD.ErrorBD:
             ya = []
         if not ya:
-            para = (v.get("productos") or {}).get("email") or []
+            para = M.para_sistema(v)
             cuerpo = ("<p>Comprobación de las secciones de moticias.com tras la última actualización:</p><ul>%s</ul><p>Detalle por sección: %s</p>"
                       % ("".join("<li>%s</li>" % html_esc(p) for p in res["problemas"]),
                          html_esc(", ".join("%s %d/%d" % (s, x["servidas"], x["esperadas"]) for s, x in res["secciones"].items()))))
@@ -2816,7 +2816,7 @@ def pasos_vigilar(r):
             M.enviar_correo("MOTICIAS · no se está actualizando " + nombre,
                             "<p>El trabajo automático que mantiene moticias.com lleva hoy tres intentos fallidos con %s. La web sigue funcionando, pero "
                             "esa parte puede estar atrasada.</p><p>Detalle técnico: %s</p>" % (html_esc(nombre), html_esc(fallo)),
-                            (v.get("productos") or {}).get("email") or [], M.remitentes_avisos(v))
+                            M.para_sistema(v), M.remitentes_avisos(v))
             avisados.append(paso)
     return avisados
 
@@ -3607,11 +3607,11 @@ class handler(BaseHTTPRequestHandler):
             return self._enviar(*subir_imagen_anuncio(ses, d))
         if a == "dominio":
             return self._enviar(*accion_dominio(ses, d))
-        if a == "probar_aviso":  # diagnóstico: manda un correo de prueba al editor jefe y enseña lo que contesta Brevo
+        if a == "probar_aviso":  # diagnóstico: manda un correo de prueba al buzón de sistema y enseña lo que contesta Brevo
             if "equipo" not in per:
                 return self._enviar(403, {"error": "solo el editor jefe"})
             v = vertical()
-            para = (v.get("productos") or {}).get("email") or []
+            para = M.para_sistema(v)
             ok, det = M.enviar_correo("MOTICIAS · correo de prueba de los avisos", "<p>Si lees esto, los avisos del gestor llegan.</p>", para, M.remitentes_avisos(v))
             return self._enviar(200, {"ok": ok, "detalle": det[:300], "para": para, "remitentes": [r[0] for r in M.remitentes_avisos(v)]})
         if a in ("restaurar_version", "copia_recuperar"):

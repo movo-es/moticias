@@ -113,7 +113,13 @@ class PasosDelCron(unittest.TestCase):
         finally:
             GE.BD, GE.M.enviar_correo = antes
         self.assertEqual((len(filas), len(correos)), (3, 1))
+        self.assertEqual(correos[0][2], ["sistema@avionline.es"])  # lo técnico, nunca al buzón personal
         self.assertEqual(GE._fallo_de({"ok": True, "paginas": {"a": {"ok": False, "error": "e"}}}), "e")
+
+    def test_sin_buzon_de_sistema_no_se_pierde_el_aviso(self):
+        import menciones as M
+        self.assertEqual(M.para_sistema({"productos": {"email": ["a@b.es"]}}), ["a@b.es"])
+        self.assertEqual(M.para_sistema(V), ["sistema@avionline.es"])
 
     def test_vercel_lleva_lo_que_el_cron_lee(self):
         """El mapa de la agenda no viajaba a Vercel y la agenda estuvo congelada del 30-11 al 22-12-2026."""

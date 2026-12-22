@@ -351,6 +351,11 @@ def remitentes_avisos(vertical=None):
     return [(r, av.get("nombre") or vertical.get("name", "MOTICIAS")) for r in av.get("remitentes") or ["redaccion@moticias.com"]]
 
 
+def para_sistema(vertical):
+    """A quién van los avisos técnicos (22-12-2026): el buzón de sistema; sin él, el de siempre, para que ninguno se pierda."""
+    return (vertical.get("avisos") or {}).get("sistema") or (vertical.get("productos") or {}).get("email") or []
+
+
 def enviar_correo(asunto, cuerpo_html, para, de, dry_run=False):
     """Brevo transaccional (api.brevo.com/v3/smtp/email). Devuelve (ok, detalle). `de` es (correo, nombre) o una lista de
     ellos: si Brevo rechaza un remitente (400, sin verificar), se prueba el siguiente."""
