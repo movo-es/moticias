@@ -1,0 +1,266 @@
+{
+ "actors": "Organización Marítima Internacional (OMI), Agencia Europea de Seguridad Marítima (EMSA), Dirección General de la Marina Mercante, Puertos del Estado y autoridades portuarias; navieras como Trasmed, Armas Trasmediterránea y Baleària; Interferry.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Un coche eléctrico puede viajar hoy en un ferri o en un buque de vehículos sin una norma internacional contra incendios escrita para él. Se le aplican las reglas generales de los garajes de los barcos, el código de mercancías peligrosas y una guía europea redactada como recomendación. La Organización Marítima Internacional (OMI) empezó en marzo de 2026 a preparar directrices provisionales. Los cambios obligatorios del convenio SOLAS no llegarían antes del 1 de enero de 2032, según el [resumen de la sociedad de clasificación DNV](https://www.dnv.com/news/2026/imo-sub-committee-on-ship-systems-and-equipment-sse-12/). La OMI no da esa fecha en los documentos que MOTICIAS ha podido abrir.\n\n## El riesgo\n\nNinguna fuente oficial consultada sostiene que el coche eléctrico arda más que el de combustión. La autoridad marítima británica dice lo contrario en su [nota MGN 653](https://www.gov.uk/government/publications/mgn-653-m-amendment-1-electric-vehicles-onboard-passenger-roll-onroll-off-ro-ro-ferries/mgn-653-m-amendment-1-electric-vehicles-onboard-passenger-roll-onroll-off-ro-ro-ferries--2), de 2023: estos vehículos no liberan mucha más energía ni tienen mayor riesgo de incendio, aunque el fuego puede durar más y reavivarse.\n\nAhí está el problema operativo. El secretario general de la OMI, Arsenio Domínguez, habló de riesgos de embalamiento térmico y de reignición al [abrir la reunión de marzo](https://www.imo.org/en/mediacentre/secretarygeneral/pages/sse-12-opening-remarks.aspx). El embalamiento térmico es el calentamiento en cadena de las celdas de una batería. Apagar la llama no basta: hay que enfriar y vigilar.\n\n## Lo obligatorio\n\n**El garaje del barco.** El capítulo II-2 del SOLAS regula la detección y la extinción en los espacios de carga rodada, sea cual sea la propulsión del vehículo. Desde el 1 de enero de 2026 es más exigente con los ferris nuevos: detectores combinados de humo y calor, videovigilancia continua con siete días de grabación y cañones de agua fijos en las cubiertas de intemperie. Los barcos de pasaje existentes deben adaptarse en parte —detección, vídeo y cañones de agua— no más tarde de su primer reconocimiento a partir del 1 de enero de 2028, según el [resumen del American Bureau of Shipping](https://ww2.eagle.org/content/dam/eagle/regulatory-news/2025/Regulatory%20News%20-%20Fire%20Safety%20Requirements%20for%20Ro-Ro%20Passenger%20and%20Cargo%20Ships.pdf). En los buques de carga rodada, la reforma alcanza a los nuevos; los existentes siguen con las reglas anteriores.\n\n**La mercancía peligrosa.** El Código IMDG clasifica desde este año los vehículos con batería de ion de litio con un número propio, el UN 3556. La enmienda 42-24, [adoptada el 23 de mayo de 2024](https://www.cepa.be/wp-content/uploads/IMDG_Code-amdt_42_24.pdf), es obligatoria desde el 1 de enero de 2026. En la práctica hay dos situaciones, según el [análisis de un consultor especializado](https://shashikallada.com/2025/10/27/understanding-imdg-code-special-provisions-961-962/):\n\n- **En el garaje de un ferri o de un buque de vehículos**, el coche queda exento del código si no presenta fugas visibles.\n- **En un contenedor**, viaja como mercancía de la clase 9, con sus condiciones de protección de la batería.\n\nLa batería dañada o defectuosa es otro caso. Hay que desmontarla y enviarla aparte, vaya donde vaya el vehículo.\n\n## La guía europea\n\nLa Agencia Europea de Seguridad Marítima (EMSA) publicó en 2022 su guía sobre vehículos de combustibles alternativos en espacios de carga rodada. La [versión vigente, la 1.2](https://www.emsa.europa.eu/publications/reports/download/8189/4729/23.html), es de abril de 2025. La prepararon expertos de la Comisión, los Estados miembros y el sector, y sirve para barcos nuevos y existentes. Está escrita en términos de recomendación.\n\nDistingue entre el ferri y el buque de carga, y conviene no mezclarlos:\n\n- **Carga de la batería.** En los buques de carga rodada y de vehículos, el nivel mostrado debería estar entre el 20 % y el 50 %. En la parte de los barcos de pasaje que MOTICIAS ha podido leer no figura ese límite.\n- **Recarga a bordo.** En los barcos de pasaje no debería permitirse sin una evaluación completa de riesgos del operador.\n- **Vehículos dañados.** Solo sin la batería. Si no está claro que esté sana, lo recomendado es no embarcar el coche.\n- **Rondas.** La tripulación debería poder llegar directamente a cada uno de estos vehículos.\n- **Ejercicios.** Al menos uno cada dos meses con este tipo de vehículos.\n\nAnte un fuego plenamente desarrollado, la guía prefiere activar el sistema fijo de extinción. La detección fija de monóxido de carbono e hidrógeno, añade, sigue en desarrollo.\n\n## Los ferris españoles\n\nLas navieras han ido por delante de la norma, cada una con su protocolo. Trasmed, que une la Península con Baleares, [explicó en diciembre de 2023](https://ferrybalear.com/trasmed-implanta-estrictos-protocolos-de-seguridad-en-el-embarque-y-transporte-de-vehiculos-electricos-en-todos-sus-buques) que admite eléctricos en todos sus buques y que no ofrece recarga durante la travesía. Citó equipos móviles de agua nebulizada, mantas ignífugas, detectores de gas, pistolas térmicas y prácticas con los bomberos de Valencia y Barcelona. Dijo aplicar las directrices de la EMSA.\n\nArmas Trasmediterránea levantó en enero de 2024 sus restricciones entre Cádiz y Canarias, [según informó elDiario.es](https://www.eldiario.es/canariasahora/sociedad/armas-trasmediterranea-permitira-coches-electricos-canarias_1_10847174.html), tras adaptar la flota. La admisión se extendió a las líneas de Huelva a Canarias, a las del Estrecho y Alborán y a las que unen las islas. La compañía también se remitió a la EMSA y recordó que la OMI no había regulado. Son compromisos de aquellas fechas: MOTICIAS no ha encontrado una actualización pública posterior.\n\nLa Administración ya ha ensayado el caso. El 27 de marzo de 2021, la Capitanía Marítima de Barcelona [programó un simulacro](https://www.salvamentomaritimo.es/sala-de-comunicacion/sala-de-prensa/la-capitania-de-barcelona-coordina-el-primer-simulacro-de-incendio-provocado-por-un-coche-electrico-en-un-ferry-impulsado-por-gas-natural) con un ferri de Baleària procedente de Alcudia y propulsado por gas natural licuado. El supuesto era un coche eléctrico ardiendo bajo los tanques de gas. Se probaron la petición de lugar de refugio, el desembarco del pasaje y la escora causada por el agua de extinción.\n\n## Los muelles\n\nEn tierra, la norma española es más antigua que el coche eléctrico moderno. El [Real Decreto 145/1989](https://www.boe.es/buscar/act.php?id=BOE-A-1989-3496) regula la admisión y el almacenamiento de mercancías peligrosas en los puertos, y su texto consolidado no recoge cambios desde 1989.\n\nSu artículo 2 deja fuera las mercancías que el Código IMDG exime «por su cantidad y embalaje». El coche del garaje de un ferri está exento por otro motivo, el lugar donde se estiba. **El decreto no aclara, por tanto, cómo tratar una explanada con miles de vehículos con batería.** Es la lectura de MOTICIAS, no un criterio oficial. Para la clase 9, el artículo 120 se remite al informe del cargador y solo pide cuidado especial con los asbestos y las harinas de pescado.\n\nEl artículo 123 sí exige autoprotección y un plan de emergencia interior cuando se manipulan mercancías peligrosas. No hemos localizado una instrucción pública de Puertos del Estado o de la Marina Mercante específica para vehículos eléctricos, ni en las terminales ni a bordo.\n\nEl incendio del 20 de diciembre en El Musel, que [quemó 255 vehículos almacenados](https://www.moticias.com/el-mar-arranca-60-metros-del-espaldon-de-el-musel-y-un-incen-8e99/) durante un temporal, ha puesto el asunto sobre la mesa. Su causa no consta, y nada permite atribuirla a la falta de una norma.\n\n## Qué prepara la OMI\n\nEl subcomité de sistemas y equipo del buque (SSE 12) se reunió del 9 al 13 de marzo de 2026. Fijó un orden: primero los buques de vehículos, después los demás de carga rodada y al final los ferris de pasaje, según el [resumen del registro de Liberia](https://www.liscr.com/marketing/liscr/media/liscr/online%20library/maritime/imo-sse-12-meeting-summary.pdf). Lo primero serán unas directrices provisionales para los buques de vehículos. Las enmiendas al SOLAS vendrán más tarde.\n\nNo hubo acuerdo sobre qué sistema de extinción exigir. Un grupo por correspondencia trabaja hasta la reunión de marzo de 2027.\n\nLa patronal mundial del ferri, Interferry, [pide que no se mida a todos igual](https://www.marinelink.com/news/interferry-says-vessel-differences-need-537059). Sostiene que el CO₂ de los buques de vehículos puede quedarse corto ante una batería, pero que los rociadores de agua de los ferris funcionan. Es la posición de parte de un sector que quiere evitar reglas pensadas para otro tipo de barco.\n\nAntes llegará otro cambio. La enmienda 43-26 del Código IMDG podrá aplicarse voluntariamente desde el 1 de enero de 2027 y será obligatoria un año después, según el [proveedor de información DGAssistant](https://www.dgassistant.com/en-us/blog/what-is-new-in-imdg-amendment-43-26). El expedidor tendrá que evaluar cada vehículo antes de entregarlo. No podrá embarcar el que haya sufrido un incendio, una inundación o una inmersión sin haberlo corregido y comprobado. Los coches que embarcan los propios pasajeros de un ferri quedan fuera.\n\n## Lo que hay que vigilar\n\n- **Marzo de 2027.** La reunión SSE 13 dirá si las directrices para buques de vehículos están listas y si se concreta la extinción.\n- **Enero de 2028.** Coinciden la enmienda 43-26 obligatoria y el inicio del plazo de adaptación de los ferris existentes.\n- **Las terminales españolas.** Falta saber si Puertos del Estado o las autoridades portuarias fijarán separación entre vehículos, vigilancia térmica o reserva de agua. No hay fecha anunciada.",
+ "campaign": null,
+ "date": "2026-12-23",
+ "encargo_gestor": 136,
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "sin motivo de importancia (`motivo_importante`)",
+ "geo": {
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "place": "España"
+ },
+ "id": "coches-electricos-en-barcos-y-muelles-normas-contra-incendio-m4rt",
+ "image": {
+  "alt": "Un camión en la rampa de un ferri en el puerto de Algeciras, con vehículos a la espera de embarcar (imagen de archivo)",
+  "credit": "Xemenendura (matrícula difuminada)",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Embarque_puerto_de_Algeciras.jpg",
+  "src": "img/embarque-ferri-puerto-algeciras.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Enmiendas al SOLAS sobre estos vehículos",
+   "source": "DNV, 13-3-2026; la OMI no lo confirma en los documentos consultados",
+   "value": "No antes del 1-1-2032"
+  },
+  {
+   "label": "Batería recomendada en buques de carga rodada y de vehículos",
+   "source": "EMSA, guía 1.2, apartado 3.2.3, 1-4-2025",
+   "value": "Entre el 20 % y el 50 %"
+  },
+  {
+   "label": "Código IMDG, enmienda 42-24 (UN 3556)",
+   "source": "Resolución MSC.556(108) de la OMI, 23-5-2024",
+   "value": "Obligatoria desde el 1-1-2026"
+  },
+  {
+   "label": "Adaptación de los barcos de pasaje existentes",
+   "source": "American Bureau of Shipping, diciembre de 2025",
+   "value": "Primer reconocimiento desde el 1-1-2028"
+  },
+  {
+   "label": "Ejercicios contra incendios con estos vehículos",
+   "source": "EMSA, guía 1.2, 1-4-2025",
+   "value": "Al menos cada dos meses (recomendación)"
+  },
+  {
+   "label": "Norma española de mercancías peligrosas en puertos",
+   "source": "BOE, texto consolidado",
+   "value": "Real Decreto 145/1989, sin cambios desde 1989"
+  }
+ ],
+ "key_fact": "1 de enero de 2032: fecha más temprana para las enmiendas al SOLAS, según DNV",
+ "kicker": "Seguridad · Transporte marítimo",
+ "kind": "reportaje",
+ "medio": "mar",
+ "modos": [
+  "pasaje-ferris",
+  "carga-maritima",
+  "puertos"
+ ],
+ "motivo_importante": null,
+ "next": "La enmienda 43-26 del Código IMDG podrá aplicarse desde el 1 de enero de 2027 y será obligatoria en 2028. La OMI retoma las directrices en marzo de 2027. Los ferris existentes empiezan a adaptarse en 2028.",
+ "origen": "gestor",
+ "published_at": "2026-12-23T21:21:00+01:00",
+ "published_time": "21:21",
+ "relevance": "ALTA",
+ "relevance_for": "Navieras de ferri y de carga rodada, terminales de vehículos, autoridades portuarias, capitanías marítimas, fabricantes y operadores logísticos de automóviles, aseguradoras y servicios de bomberos.",
+ "review_note": "Reportaje de referencia con fuentes oficiales; no atribuye responsabilidades. La fecha de 2032 procede de DNV y no se ha podido confirmar en la OMI: el titular no la lleva y el texto la atribuye. Las condiciones de exención del Código IMDG se han leído en un análisis especializado, no en el texto del código. La parte final de la guía de la EMSA (desde el apartado 3.2.6) no se ha leído literalmente y no se cita. La lectura del Real Decreto 145/1989 es de MOTICIAS.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "Qué reglas contra incendios se aplican hoy a los coches eléctricos en ferris, buques de vehículos y puertos españoles, y qué prepara la OMI.",
+ "seo_title": "Coches eléctricos en ferris: normas contra incendios",
+ "sources": [
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "Organización Marítima Internacional",
+   "published": "2026-03-09",
+   "title": "Discurso de apertura del subcomité SSE 12 (en inglés)",
+   "url": "https://www.imo.org/en/mediacentre/secretarygeneral/pages/sse-12-opening-remarks.aspx"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "EMSA",
+   "published": "2025-04-28",
+   "title": "Guía sobre el transporte de vehículos de combustibles alternativos en espacios de carga rodada, versión 1.2 (en inglés)",
+   "url": "https://www.emsa.europa.eu/publications/reports/download/8189/4729/23.html"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "1989-02-13",
+   "title": "Real Decreto 145/1989, reglamento de mercancías peligrosas en los puertos, artículos 2, 120 y 123",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1989-3496"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "Salvamento Marítimo",
+   "published": "2021-03-26",
+   "title": "La Capitanía de Barcelona coordina el primer simulacro de incendio provocado por un coche eléctrico en un ferry",
+   "url": "https://www.salvamentomaritimo.es/sala-de-comunicacion/sala-de-prensa/la-capitania-de-barcelona-coordina-el-primer-simulacro-de-incendio-provocado-por-un-coche-electrico-en-un-ferry-impulsado-por-gas-natural"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "Agencia Marítima y de Guardacostas del Reino Unido",
+   "published": "2023-08-07",
+   "title": "Nota MGN 653 (M), enmienda 1 (en inglés)",
+   "url": "https://www.gov.uk/government/publications/mgn-653-m-amendment-1-electric-vehicles-onboard-passenger-roll-onroll-off-ro-ro-ferries/mgn-653-m-amendment-1-electric-vehicles-onboard-passenger-roll-onroll-off-ro-ro-ferries--2"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "OMI (copia alojada en cepa.be)",
+   "published": "2024-05-23",
+   "title": "Resolución MSC.556(108), enmienda 42-24 del Código IMDG (en inglés)",
+   "url": "https://www.cepa.be/wp-content/uploads/IMDG_Code-amdt_42_24.pdf"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "otro",
+   "outlet": "DNV",
+   "published": "2026-03-13",
+   "title": "Resumen del subcomité SSE 12 de la OMI (en inglés)",
+   "url": "https://www.dnv.com/news/2026/imo-sub-committee-on-ship-systems-and-equipment-sse-12/"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "otro",
+   "outlet": "Registro de Liberia (LISCR)",
+   "published": "2026-03-26",
+   "title": "Resumen de la reunión SSE 12 (en inglés)",
+   "url": "https://www.liscr.com/marketing/liscr/media/liscr/online%20library/maritime/imo-sse-12-meeting-summary.pdf"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "otro",
+   "outlet": "American Bureau of Shipping",
+   "published": "2025-12",
+   "title": "Requisitos contra incendios para buques de carga rodada y pasaje (en inglés)",
+   "url": "https://ww2.eagle.org/content/dam/eagle/regulatory-news/2025/Regulatory%20News%20-%20Fire%20Safety%20Requirements%20for%20Ro-Ro%20Passenger%20and%20Cargo%20Ships.pdf"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "otro",
+   "outlet": "Shashi Kallada",
+   "published": "2025-10-27",
+   "title": "Las disposiciones especiales 961 y 962 del Código IMDG (en inglés)",
+   "url": "https://shashikallada.com/2025/10/27/understanding-imdg-code-special-provisions-961-962/"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "otro",
+   "outlet": "DGAssistant",
+   "published": "2026-11-11",
+   "title": "Novedades de la enmienda 43-26 del Código IMDG (en inglés)",
+   "url": "https://www.dgassistant.com/en-us/blog/what-is-new-in-imdg-amendment-43-26"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medios",
+   "outlet": "MarineLink",
+   "published": "2026-03-17",
+   "title": "Posición de Interferry sobre la regulación contra incendios (en inglés)",
+   "url": "https://www.marinelink.com/news/interferry-says-vessel-differences-need-537059"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medios",
+   "outlet": "Ferry Balear",
+   "published": "2023-12-12",
+   "title": "Trasmed: protocolos para el embarque de vehículos eléctricos",
+   "url": "https://ferrybalear.com/trasmed-implanta-estrictos-protocolos-de-seguridad-en-el-embarque-y-transporte-de-vehiculos-electricos-en-todos-sus-buques"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medios",
+   "outlet": "elDiario.es",
+   "published": "2024-01-18",
+   "title": "Armas Trasmediterránea admite coches eléctricos tras adaptar su flota",
+   "url": "https://www.eldiario.es/canariasahora/sociedad/armas-trasmediterranea-permitira-coches-electricos-canarias_1_10847174.html"
+  }
+ ],
+ "status": "publicado",
+ "subsector": "marítimo",
+ "subtitle": "Rigen reglas generales y una guía europea. Las directrices de la OMI están en preparación y el SOLAS no cambiaría antes de 2032",
+ "summary": "No hay una norma internacional contra incendios específica para los coches eléctricos en ferris y buques de vehículos. Se aplican las reglas generales del convenio SOLAS, reforzadas en 2026 para los ferris nuevos, el código de mercancías peligrosas y una guía de la agencia europea EMSA. La OMI prepara directrices provisionales; las enmiendas obligatorias no llegarían antes de 2032, según DNV. En los muelles españoles rige un decreto de 1989 que no menciona estos vehículos.",
+ "tags": [
+  "coche eléctrico",
+  "seguridad contra incendios",
+  "OMI",
+  "EMSA",
+  "Código IMDG",
+  "SOLAS",
+  "ferris",
+  "terminales de vehículos"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "seguridad",
+  "regulacion"
+ ],
+ "territorios": [
+  "estado",
+  "internacional"
+ ],
+ "timeline": [
+  {
+   "date": "1989-02-13",
+   "text": "El BOE publica el reglamento de mercancías peligrosas en los puertos"
+  },
+  {
+   "date": "2021-03-27",
+   "text": "Fecha del simulacro de Barcelona con un coche eléctrico en un ferri de gas natural licuado"
+  },
+  {
+   "date": "2022-05-23",
+   "text": "Primera versión de la guía de la EMSA"
+  },
+  {
+   "date": "2024-05-23",
+   "text": "La OMI adopta la enmienda 42-24 del Código IMDG"
+  },
+  {
+   "date": "2025-04-01",
+   "text": "Versión 1.2 de la guía de la EMSA"
+  },
+  {
+   "date": "2026-01-01",
+   "text": "Obligatorias la enmienda 42-24 y las nuevas reglas del SOLAS para ferris nuevos"
+  },
+  {
+   "date": "2026-03-13",
+   "text": "El subcomité SSE 12 de la OMI acuerda preparar directrices provisionales para buques de vehículos"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Aplicación voluntaria de la enmienda 43-26 del Código IMDG"
+  },
+  {
+   "date": "2027-03",
+   "text": "Reunión SSE 13 de la OMI"
+  },
+  {
+   "date": "2028-01-01",
+   "text": "Obligatoria la enmienda 43-26; empieza el plazo de adaptación de los ferris existentes"
+  }
+ ],
+ "tipo_contenido": "editorial",
+ "title": "Coches eléctricos en barcos y muelles: qué normas contra incendios hay hoy y cuáles siguen pendientes",
+ "why": "Mientras no haya regla específica, el nivel de protección depende del protocolo de cada naviera y de cada terminal. Quien opera ahora tiene que decidir sin esperar a 2032, y ya hay obligaciones con fecha en 2026 y 2028.",
+ "modo": "mar",
+ "submodo": "maritimo"
+}
