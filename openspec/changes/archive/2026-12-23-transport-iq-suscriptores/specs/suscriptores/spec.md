@@ -45,3 +45,6 @@ A los 30 días de la baja, o de un alta sin confirmar, se vacían nombre, correo
 
 ## Requisito: noticias propias
 Con la sección encendida, la lectura semanal de tendencias mira la última lectura de Transport IQ y propone como mucho un tema por semana a la cola del editor, con la fuente oficial del dato y un enlace a la sección al final.
+
+## Requisito: las pruebas del equipo no cuentan
+Un alta hecha desde `app.moticias.com/suscriptores/?de=prueba` funciona como cualquier otra, pero ni ella, ni su uso, ni lo que pida entran en el informe semanal.
