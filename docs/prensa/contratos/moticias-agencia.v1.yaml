@@ -1,0 +1,158 @@
+openapi: 3.1.0
+info:
+  title: MOTICIAS · Puerta de la agencia
+  version: "1.0.0"
+  description: >
+    Lo que moXo (la agencia digital) lee de MOTICIAS y lo que le manda. Borrador del 07-12-2026 (moXo, cambio
+    puente-moticias). Lo sirve MOTICIAS: hasta que su hilo lo construya (espejo en
+    docs/espejos/moticias-puerta-de-la-agencia.md), moXo dice «sin conectar» en pantalla y no inventa nada.
+
+    Una sola credencial para la agencia. Los titulares de los sensores son comunes; lo demás va por emisor (el
+    cliente de la sala de prensa), y la referencia del emisor va en la ruta.
+
+    Ningún dato de personas y ningún nombre de medio: titulares con su tipo, recuentos y fechas. Las notas van
+    siempre en modo «ensayo»: se valoran y se cuentan destinatarios; no se publica ni se envía nada.
+
+    Toda petición que escribe lleva Clave-Repeticion: repetirla con la misma clave no crea nada dos veces.
+servers:
+  - url: https://app.moticias.com/api/v1
+security:
+  - credencial: []
+paths:
+  /agencia/sensores/titulares:
+    get:
+      summary: Titulares nuevos de los sensores con pinta de gran noticia, desde un momento
+      description: >
+        Sin el nombre del medio. «tragedia» lo decide MOTICIAS con sus reglas (varios muertos, atentado o
+        catástrofe; decisión de Rainer, 23-12-2026); en moXo, una tragedia de las últimas 24 horas para lo programado de todos los clientes.
+      operationId: agenciaTitulares
+      parameters:
+        - { name: desde, in: query, required: true, schema: { type: string, format: date-time } }
+        - { name: limite, in: query, schema: { type: integer, minimum: 1, maximum: 500, default: 100 } }
+      responses:
+        "200":
+          description: Titulares, ordenados por «visto_at»
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [titulares]
+                properties:
+                  titulares: { type: array, items: { $ref: "#/components/schemas/Titular" } }
+        "401": { $ref: "#/components/responses/Error" }
+  /agencia/emisores/{emisor}/huella:
+    get:
+      summary: Última medición de la huella del emisor en los asistentes de IA
+      operationId: agenciaHuella
+      parameters: [{ $ref: "#/components/parameters/Emisor" }]
+      responses:
+        "200": { description: Huella, content: { application/json: { schema: { $ref: "#/components/schemas/Huella" } } } }
+        "403": { $ref: "#/components/responses/Error" }
+        "404": { $ref: "#/components/responses/Error" }
+  /agencia/emisores/{emisor}/repercusion:
+    get:
+      summary: Repercusión comprobada de las notas difundidas del emisor
+      description: Solo publicaciones comprobadas, con el método de MOTICIAS (cero falsos positivos, sin valor publicitario equivalente).
+      operationId: agenciaRepercusion
+      parameters: [{ $ref: "#/components/parameters/Emisor" }]
+      responses:
+        "200":
+          description: Notas con sus recuentos
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [notas]
+                properties:
+                  notas: { type: array, items: { $ref: "#/components/schemas/NotaConRepercusion" } }
+        "403": { $ref: "#/components/responses/Error" }
+        "404": { $ref: "#/components/responses/Error" }
+  /agencia/emisores/{emisor}/notas:
+    post:
+      summary: La agencia manda una nota de prensa aprobada a la sala de prensa del emisor, en ensayo
+      description: Entra como pedido en modo «ensayo». MOTICIAS la valora con su asesor y cuenta destinatarios; no publica ni envía.
+      operationId: agenciaEnviarNota
+      parameters: [{ $ref: "#/components/parameters/Emisor" }, { $ref: "#/components/parameters/ClaveRepeticion" }]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [modo, titulo, texto, idioma]
+              properties:
+                modo: { type: string, enum: [ensayo] }
+                titulo: { type: string, minLength: 1, maxLength: 200 }
+                texto: { type: string, minLength: 1, maxLength: 8000 }
+                idioma: { type: string, maxLength: 5 }
+                enlace: { type: string }
+                hecho_con: { type: string, enum: [persona, ia] }
+                pieza: { type: string, format: uuid, description: Referencia de la pieza en moXo }
+                version: { type: integer, minimum: 1 }
+      responses:
+        "201": { description: Recibida, content: { application/json: { schema: { $ref: "#/components/schemas/Recibido" } } } }
+        "200": { description: Ya estaba recibida (misma clave), content: { application/json: { schema: { $ref: "#/components/schemas/Recibido" } } } }
+        "403": { $ref: "#/components/responses/Error" }
+        "404": { $ref: "#/components/responses/Error" }
+  /agencia/emisores/{emisor}/patrocinados:
+    post:
+      summary: La agencia pide un contenido patrocinado para el emisor
+      description: Es una petición para el equipo comercial de MOTICIAS, que decide sitio, precio y etiqueta con sus reglas. No publica nada.
+      operationId: agenciaPedirPatrocinado
+      parameters: [{ $ref: "#/components/parameters/Emisor" }, { $ref: "#/components/parameters/ClaveRepeticion" }]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [asunto, detalle]
+              properties:
+                asunto: { type: string, minLength: 5, maxLength: 160 }
+                detalle: { type: string, minLength: 20, maxLength: 2000 }
+      responses:
+        "201": { description: Recibida, content: { application/json: { schema: { $ref: "#/components/schemas/Recibido" } } } }
+        "200": { description: Ya estaba recibida, content: { application/json: { schema: { $ref: "#/components/schemas/Recibido" } } } }
+        "403": { $ref: "#/components/responses/Error" }
+components:
+  securitySchemes:
+    credencial: { type: http, scheme: bearer }
+  parameters:
+    Emisor: { name: emisor, in: path, required: true, schema: { type: string, minLength: 2, maxLength: 120 }, description: Referencia del emisor en la sala de prensa }
+    ClaveRepeticion: { name: Clave-Repeticion, in: header, required: true, schema: { type: string, format: uuid } }
+  responses:
+    Error:
+      description: Error
+      content: { application/json: { schema: { type: object, required: [codigo], properties: { codigo: { type: string }, mensaje: { type: string } } } } }
+  schemas:
+    Titular:
+      type: object
+      required: [id, titular, tragedia, visto_at]
+      properties:
+        id: { type: string, maxLength: 120 }
+        titular: { type: string, maxLength: 400 }
+        url: { type: [string, "null"] }
+        tipo: { type: [string, "null"], maxLength: 40, description: "accidente, huelga, cierre, nombramiento, norma, quiebra, ayuda u otro" }
+        tragedia: { type: boolean }
+        visto_at: { type: string, format: date-time }
+    Huella:
+      type: object
+      required: [semana, preguntas, citas]
+      properties:
+        semana: { type: [string, "null"], format: date, description: "Lunes de la semana medida; null si todavía no hay medición" }
+        preguntas: { type: integer, minimum: 0, description: Preguntas hechas a los asistentes esa semana }
+        citas: { type: integer, minimum: 0, description: En cuántas se nombra o se cita al emisor }
+    NotaConRepercusion:
+      type: object
+      required: [id, titulo, impactos, medios, actualizada_at]
+      properties:
+        id: { type: string, maxLength: 120 }
+        titulo: { type: string, maxLength: 300 }
+        impactos: { type: integer, minimum: 0, description: Publicaciones comprobadas }
+        medios: { type: integer, minimum: 0, description: En cuántos medios distintos }
+        actualizada_at: { type: string, format: date-time }
+    Recibido:
+      type: object
+      required: [id]
+      properties:
+        id: { type: string }

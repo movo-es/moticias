@@ -40,3 +40,20 @@ Otro sistema del grupo deposita notas por `api/amarantia.py` con su llave y su c
 - ENTONCES existe una sola nota y la respuesta es la misma; con otro texto, 409.
 - CUANDO falta la llave en Vercel
 - ENTONCES la puerta está cerrada para todos.
+
+## Requisito: puerta de la agencia digital (23-12-2026)
+La agencia digital del grupo lee y manda por `api/agencia.py` con su llave, según `docs/prensa/contratos/moticias-agencia.v1.yaml`. Solo para los emisores de `verticals → agencia.emisores` (de momento, los productos del grupo). Nunca salen medios, periodistas, correos ni tarifas.
+- CUANDO pide titulares desde un momento
+- ENTONCES recibe los que tienen pinta de gran noticia y toda tragedia, por orden de llegada, sin medio ni enlace y sin los medios de fuera (`int-`).
+- CUANDO un titular dice que hay dos o más muertos en un hecho, un atentado o una catástrofe
+- ENTONCES va marcado «tragedia»; con un solo muerto, un obituario, un aniversario, un juicio o un balance de tráfico, no.
+- CUANDO manda una nota
+- ENTONCES se guarda en ensayo, se valora y no se publica ni se envía; cualquier otro modo se rechaza.
+- CUANDO pide un contenido patrocinado
+- ENTONCES queda en el CRM, en la cuenta del emisor, con un siguiente paso para ese día.
+- CUANDO repite una petición con la misma clave
+- ENTONCES no se crea nada dos veces; con otro contenido, 409.
+- CUANDO el emisor no está en la lista
+- ENTONCES contesta 403.
+- CUANDO falta la llave en Vercel
+- ENTONCES la puerta está cerrada para todos.

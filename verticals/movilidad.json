@@ -3969,6 +3969,19 @@
    "nota": "La imagen la pone LinkedIn con la tarjeta del enlace (la foto de la pieza). El gestor copia siempre el texto antes de abrir LinkedIn: el redactor de LinkedIn solo llega ya escrito en el ordenador; en el móvil se comparte con el menú del teléfono o se pega. Nada se publica solo: publica la persona en su LinkedIn."
   }
  },
+ "agencia": {
+  "nota": "Puerta de la agencia digital (api/agencia.py, src/tragedia.py; cambio puerta-de-la-agencia, 23-12-2026). Emisores: de momento solo los productos del grupo (decisión de Rainer, 23-12-2026); un cliente externo entra con otra decisión suya. «id» es la referencia que la agencia pone en su ficha; «huella», la marca de la batería semanal de asistentes de IA (vacía si no se mide). «tipos», qué clase de noticia es cada regla de sensores.grandes, en su mismo orden.",
+  "emisores": [
+   {"id": "movenbus", "nombre": "Movenbus", "web": "https://movenbus.com", "huella": "movenbus"},
+   {"id": "buq", "nombre": "buq", "web": "https://buq.es", "huella": null},
+   {"id": "mufmi", "nombre": "MUFMI", "web": "https://mufmi.com", "huella": "mufmi"},
+   {"id": "movo", "nombre": "MOVO", "web": "https://movo.es", "huella": "movo"},
+   {"id": "moticias", "nombre": "MOTICIAS", "web": "https://www.moticias.com", "huella": "moticias"},
+   {"id": "amarantia", "nombre": "Amarantia", "web": "https://amarantia.net", "huella": null},
+   {"id": "avionline", "nombre": "Avionline", "web": "https://avionline.es", "huella": null}
+  ],
+  "tipos": ["huelga", "accidente", "accidente", "cierre", "nombramiento", "norma", "quiebra"]
+ },
  "transport_iq": {
   "nota": "Transport IQ by movo, sección «Suscriptores» (src/iq.py, api/iq.py, app/public/suscriptores/; cambio transport-iq-suscriptores, 22-12-2026). Encendido el 23-12-2026 con el sí de Rainer (tarjeta: «Encender todo mañana»). `portada` enciende el recuadro de la home y `menu` la entrada del menú; los dos piden además `activo`.",
   "activo": true,

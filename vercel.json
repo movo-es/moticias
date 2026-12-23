@@ -17,6 +17,10 @@
    "includeFiles": "{src,verticals}/**",
    "maxDuration": 60
   },
+  "api/agencia.py": {
+   "includeFiles": "{src,verticals}/**",
+   "maxDuration": 60
+  },
   "api/agenda.py": {
    "includeFiles": "{src/**,verticals/**,data/eventos/**,portal/spain.js}",
    "maxDuration": 60
@@ -175,6 +179,10 @@
   {
    "source": "/api/amarantia/v1/:ruta*",
    "destination": "/api/amarantia?ruta=:ruta*"
+  },
+  {
+   "source": "/api/v1/agencia/:ruta*",
+   "destination": "/api/agencia?ruta=:ruta*"
   }
  ]
 }
