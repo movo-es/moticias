@@ -855,7 +855,7 @@ function cajaJefe(p) {
   const ret = p.status === "retirada", pend = p.status === "pendiente";
   return `<div class="card jefe"><h2>✎ Editor jefe</h2>
   ${ret ? `<div class="warn">Retirada: no se ve en moticias.com. Se conserva entera y se puede restaurar.</div>` : ""}
-  ${pend ? `<div class="warn">Sin publicar: ${p.image ? "está en borrador" : "le falta la foto y sin ella no sale; la redacción la busca en sus próximas pasadas"}. Puedes publicarla tú desde aquí.</div>` : ""}
+  ${pend ? `<div class="warn">Sin publicar: ${p.image ? "está en borrador" : "le falta la foto; si es una noticia menor puede salir sin ella, y si es de las principales la redacción la busca en sus próximas pasadas"}. Puedes publicarla tú desde aquí.</div>` : ""}
   <div class="row"><button class="b" data-ed="editar">Editar</button><button class="b2" data-ed="ia">Otro enfoque con IA</button>
   ${pend ? `<button class="b2" data-ed="publicar">Aprobar y publicar</button>` : ""}
   ${ret ? `<button class="b2" data-ed="restaurar">Restaurar</button>` : `<button class="b2 bad" data-ed="retirar">Retirar</button>`}</div>

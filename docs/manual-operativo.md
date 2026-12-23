@@ -103,6 +103,7 @@ Una campaña temática es un periodo acotado (semanas) en el que MOTICIAS trabaj
 - Prioridad: regulación, concesiones y contratos, plazos, movimientos empresariales de alcance estatal, infraestructuras. Fuera: sucesos locales sin efecto sectorial, promociones, incidencias del día.
 - Cifras con unidad, fecha y origen. Las hipótesis se presentan como hipótesis; las investigaciones en curso, como en curso.
 - Para remitir a una pieza anterior se cita su título y su fecha; el cuerpo no lleva enlaces internos.
+- Qué piezas llevan foto (decisión de Rainer, 23-12-2026): siempre las principales, las de fondo y aquellas en las que la imagen da información; las noticias menores pueden salir sin ella. Si no hay para todas, se reparten antes de publicar (`docs/tarea-edicion-diaria.md`, paso 5).
 - Fotos solo con licencia (CC BY, CC BY-SA, CC0, dominio público) y crédito visible; nada de rostros reconocibles ni fotos de prensa ajenas. La foto muestra el sujeto concreto de la pieza (el buque de esa naviera, la estación citada), y el portal nunca repite una foto en la misma página.
 - Cierre: «FIN DE EDICIÓN» con fecha y hora CET, en el pie de la página.
 - Declaración de intereses: en el análisis y en «Cómo trabajamos» consta la relación de Rainer con Movenbus; MOTICIAS no cubre operaciones propias de Movenbus.

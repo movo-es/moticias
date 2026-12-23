@@ -1,0 +1,3 @@
+- [x] 1.1 Regla en `CLAUDE.md`, manual operativo, tarea de la edición diaria y `/noticias-gestor`
+- [x] 1.2 Capacidad `fotos` al día
+- [x] 1.3 Aviso del gestor en las piezas sin foto
