@@ -1,7 +1,7 @@
 {
  "$schema": "https://openapi.vercel.sh/vercel.json",
  "regions": ["fra1"],
- "ignoreCommand": "git diff --quiet ${VERCEL_GIT_PREVIOUS_SHA:-HEAD^} HEAD -- . \":(exclude)openspec\" || exit 1",
+ "ignoreCommand": "[ \"$VERCEL_GIT_PREVIOUS_SHA\" != \"$(git rev-parse HEAD)\" ] && git diff --quiet ${VERCEL_GIT_PREVIOUS_SHA:-HEAD^} HEAD -- . \":(exclude)openspec\" || exit 1",
  "framework": null,
  "outputDirectory": "app/public",
  "functions": {

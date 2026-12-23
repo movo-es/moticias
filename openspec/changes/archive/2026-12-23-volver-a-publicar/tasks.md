@@ -1,0 +1,1 @@
+- [x] `ignoreCommand` corregido y probado con cinco casos (misma versión, commit anterior, sin anterior, commit que falta y solo `openspec/`)
