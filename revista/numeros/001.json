@@ -1,0 +1,493 @@
+{
+ "numero": 1,
+ "prueba": true,
+ "fecha": "2026-12-23",
+ "desde": "2026-12-17",
+ "hasta": "2026-12-23",
+ "nota": "Todas las piezas se han publicado antes en moticias.com, con la fuente de cada dato enlazada y su fecha. La selección, los titulares cortos y los gráficos de este número son una prueba hecha con IA, sin revisión previa de una persona.",
+ "portada": {
+  "ilustracion": "001.svg",
+  "antetitulo": "En portada · El nuevo mapa del autobús",
+  "titular": [
+   "Tres relojes,",
+   "un mapa"
+  ],
+  "texto": "31 concesiones aprobadas en el último Consejo de un Gobierno en funciones. El siguiente tendrá que licitarlas a tiempo.",
+  "llamadas": [
+   {
+    "k": "La voz del editor",
+    "texto": "Quien contrata el autobús debe contratar también el tren"
+   },
+   {
+    "k": "Mar",
+    "texto": "El clima futuro llega antes que los planes"
+   },
+   {
+    "k": "Aire",
+    "texto": "Queroseno sostenible: la escalera hasta 2050"
+   }
+  ],
+  "credito": "Portada: ilustración vectorial propia. Las 34 marcas de la rotonda son los corredores del mapa; las tres amarillas, los que ya estaban convocados."
+ },
+ "paginas": [
+  {
+   "tipo": "sumario"
+  },
+  {
+   "tipo": "voz",
+   "pieza": "quien-contrata-el-autobus-debe-contratar-tambien-el-tren-w6dz",
+   "resumen": "Antes de prorrogar en bloque el contrato de Cercanías, que Andalucía y Galicia asuman la gestión y planifiquen tren y autobús como una sola red."
+  },
+  {
+   "tipo": "cifras",
+   "seccion": "La semana",
+   "titulo": "La semana en seis cifras",
+   "entradilla": "Un mapa del autobús, un convenio para la vía, una T4 más grande y un dique roto. Del 17 al 23 de diciembre.",
+   "cifras": [
+    {
+     "pieza": "el-gobierno-aprueba-los-31-corredores-que-faltaban-del-mapa-q7ze",
+     "numero": "180",
+     "unidad": "M€",
+     "texto": "pondrá el Estado hasta 2041 en 15 de los 34 corredores de autobús",
+     "fuente": "Consejo de Ministros, 21-12-2026"
+    },
+    {
+     "pieza": "el-estado-compromete-18-739-millones-con-adif-y-adif-av-hast-j2fb",
+     "numero": "18.739",
+     "unidad": "M€",
+     "texto": "comprometidos con Adif y Adif Alta Velocidad entre 2026 y 2030",
+     "fuente": "BOE, 18-12-2026"
+    },
+    {
+     "pieza": "aena-licita-cinco-obras-por-1008-millones-en-barajas-t4k7",
+     "numero": "1.008",
+     "unidad": "M€",
+     "texto": "en cinco concursos para ampliar Madrid-Barajas",
+     "fuente": "Consejo de Aena, 22-12-2026"
+    },
+    {
+     "pieza": "el-mar-arranca-60-metros-del-espaldon-de-el-musel-y-un-incen-8e99",
+     "numero": "255",
+     "unidad": "coches",
+     "texto": "eléctricos ardieron en El Musel la noche en que el mar abrió el dique",
+     "fuente": "Autoridad Portuaria de Gijón"
+    },
+    {
+     "pieza": "plus-ultra-empieza-a-despedir-a-648-trabajadores-u5he",
+     "numero": "648",
+     "unidad": "despidos",
+     "texto": "comunica Plus Ultra: el 95 % de la plantilla",
+     "fuente": "Cierre de consultas, 16-12-2026"
+    },
+    {
+     "pieza": "el-tranvia-de-jaen-vuelve-a-llevar-viajeros-quince-anos-desp-k4td",
+     "numero": "4,8",
+     "unidad": "km",
+     "texto": "de tranvía vuelven a llevar viajeros en Jaén, quince años después",
+     "fuente": "Junta de Andalucía"
+    }
+   ],
+   "mapa": [
+    "el-mar-arranca-60-metros-del-espaldon-de-el-musel-y-un-incen-8e99",
+    "el-gobierno-indulta-en-parte-al-maquinista-de-angrois-la-pen-t2vh",
+    "el-tranvia-de-jaen-vuelve-a-llevar-viajeros-quince-anos-desp-k4td",
+    "el-csic-ensayara-los-carriles-rotos-de-adamuz-seis-meses-a7gs",
+    "aena-licita-cinco-obras-por-1008-millones-en-barajas-t4k7",
+    "el-gobierno-autoriza-licitar-por-287-2-millones-el-edificio-s4gr",
+    "liberty-lines-compra-ceuta-link-a-armas-y-mantiene-tres-navi-w5kd"
+   ],
+   "rotulos": [
+    "El mar rompe el dique de El Musel, Gijón",
+    "Indulto parcial al maquinista de Angrois",
+    "El tranvía de Jaén arranca",
+    "El CSIC ensayará los carriles de Adamuz",
+    "Aena licita la ampliación de Barajas",
+    "Luz verde al edificio de La Sagrera",
+    "Ceuta Link cambia de dueño"
+   ]
+  },
+  {
+   "tipo": "articulo",
+   "pieza": "un-mapa-con-tres-relojes-p4xs",
+   "fondo": "panel",
+   "seccion": "En portada",
+   "resumen": "31 concesiones de autobús aprobadas por un Gobierno que se va. Otro tendrá que licitarlas, y a tiempo.",
+   "grafico": {
+    "tipo": "relojes",
+    "titulo": "Los relojes ya corren",
+    "bajada": "Tres plazos escritos en la ley, contados desde el 21 de diciembre de 2026. El cuarto no lo está: para no dejar líneas sin contrato, los 31 concursos tienen que estar en la calle en agosto de 2027.",
+    "datos": [
+     {
+      "meses": 6,
+      "fecha": "21 jun 2027",
+      "texto": "Empezar a licitar. Una sola prórroga de otros seis meses"
+     },
+     {
+      "meses": 18,
+      "fecha": "21 jun 2028",
+      "texto": "Se extinguen las concesiones vencidas que sigan sin contrato nuevo"
+     },
+     {
+      "meses": 24,
+      "fecha": "21 dic 2028",
+      "texto": "Tenerlo todo licitado"
+     }
+    ],
+    "fuente": "Fuente: Ley 9/2025, de Movilidad Sostenible. Lectura de los plazos: MOTICIAS."
+   }
+  },
+  {
+   "tipo": "articulo",
+   "pieza": "el-estado-compromete-18-739-millones-con-adif-y-adif-av-hast-j2fb",
+   "fondo": "claro",
+   "seccion": "Ferrocarril",
+   "titular": "18.739 millones para la vía",
+   "resumen": "El Estado pone un 47 % más que en el convenio anterior. La inversión total, en cambio, baja.",
+   "omitir": [
+    "Las cifras",
+    "El calendario"
+   ],
+   "grafico": {
+    "tipo": "columnas",
+    "titulo": "El dinero sube de golpe y luego cae",
+    "bajada": "Aportación máxima del Estado a Adif y Adif Alta Velocidad cada año, en millones de euros.",
+    "datos": [
+     {
+      "etiqueta": "2026",
+      "valor": 3123,
+      "marca": false
+     },
+     {
+      "etiqueta": "2027",
+      "valor": 4281,
+      "marca": true
+     },
+     {
+      "etiqueta": "2028",
+      "valor": 4131,
+      "marca": false
+     },
+     {
+      "etiqueta": "2029",
+      "valor": 3668,
+      "marca": false
+     },
+     {
+      "etiqueta": "2030",
+      "valor": 3536,
+      "marca": false
+     }
+    ],
+    "fuente": "Fuente: BOE-A-2026-26554 y BOE-A-2026-26555."
+   }
+  },
+  {
+   "tipo": "articulo",
+   "pieza": "el-csic-ensayara-los-carriles-rotos-de-adamuz-seis-meses-a7gs",
+   "alto": 158,
+   "seccion": "Seguridad",
+   "titular": "Seis meses para leer un carril",
+   "resumen": "El CSIC ensayará los carriles rotos de Adamuz. El informe no llegará en el plazo de la ley."
+  },
+  {
+   "tipo": "articulo",
+   "pieza": "cuando-trafico-se-apaga-x4jf",
+   "seccion": "Análisis",
+   "resumen": "La ley prevé qué hacer si un ciberataque para el registro de vehículos. Falta que alguien firme.",
+   "grafico": {
+    "tipo": "nodo",
+    "titulo": "Un solo registro lo sostiene todo",
+    "bajada": "Si se para, se para la cadena entera.",
+    "centro": "Registro de vehículos de la DGT",
+    "centro_nota": "incidente comunicado el 21-12-2026",
+    "datos": [
+     {
+      "titulo": "Matrícula",
+      "texto": "El vehículo nuevo no puede salir"
+     },
+     {
+      "titulo": "Venta",
+      "texto": "30 días para pedir el nuevo permiso"
+     },
+     {
+      "titulo": "Préstamo",
+      "texto": "La financiación espera al papel"
+     },
+     {
+      "titulo": "Licencia",
+      "texto": "Tráfico es la única fuente para darlo de alta"
+     }
+    ],
+    "fuente": "Elaboración de MOTICIAS a partir de la pieza y de sus fuentes."
+   }
+  },
+  {
+   "tipo": "articulo",
+   "pieza": "el-clima-futuro-llega-antes-que-los-planes-3r3u",
+   "alto": 82,
+   "seccion": "Mar",
+   "resumen": "El espaldón roto de El Musel enseña el desfase de los puertos: adaptados en 2030, sin saber aún cuánto cuesta."
+  },
+  {
+   "tipo": "articulo",
+   "pieza": "queroseno-sostenible-bruselas-reabre-las-reglas-no-los-r7sf",
+   "seccion": "Aire",
+   "titular": "El queroseno que viene",
+   "resumen": "Bruselas reabre las reglas del combustible sostenible de aviación, no los objetivos. Se puede opinar hasta el 25 de enero.",
+   "grafico": {
+    "tipo": "columnas",
+    "titulo": "Una escalera hasta 2050",
+    "bajada": "Porcentaje mínimo de combustible sostenible en los aeropuertos de la Unión. En 2025 se suministró el 2,8 %.",
+    "sufijo": " %",
+    "datos": [
+     {
+      "etiqueta": "2025",
+      "valor": 2,
+      "marca": false
+     },
+     {
+      "etiqueta": "2030",
+      "valor": 6,
+      "marca": true
+     },
+     {
+      "etiqueta": "2035",
+      "valor": 20,
+      "marca": false
+     },
+     {
+      "etiqueta": "2040",
+      "valor": 34,
+      "marca": false
+     },
+     {
+      "etiqueta": "2045",
+      "valor": 42,
+      "marca": false
+     },
+     {
+      "etiqueta": "2050",
+      "valor": 70,
+      "marca": false
+     }
+    ],
+    "fuente": "Fuente: anexo I del Reglamento (UE) 2023/2405.",
+    "alto": 100
+   }
+  },
+  {
+   "tipo": "articulo",
+   "pieza": "aena-licita-cinco-obras-por-1008-millones-en-barajas-t4k7",
+   "alto": 132,
+   "seccion": "Aire",
+   "titular": "Barajas crece por la T4",
+   "resumen": "Aena saca a concurso cinco obras por 1.008 millones. Más de la mitad, en un solo edificio.",
+   "grafico_final": {
+    "tipo": "barras",
+    "titulo": "Las cinco obras",
+    "bajada": "Importe de cada concurso, en millones de euros.",
+    "margen": 170,
+    "datos": [
+     {
+      "etiqueta": "Edificio de facturación T4",
+      "valor": 523.2,
+      "marca": true
+     },
+     {
+      "etiqueta": "Plataforma norte de la T4S",
+      "valor": 315.7,
+      "marca": false
+     },
+     {
+      "etiqueta": "Viales de la T123",
+      "valor": 90.6,
+      "marca": false
+     },
+     {
+      "etiqueta": "Aparcamiento P2N",
+      "valor": 63.2,
+      "marca": false
+     },
+     {
+      "etiqueta": "Acometidas eléctricas",
+      "valor": 15.3,
+      "marca": false
+     }
+    ],
+    "fuente": "Importes aprobados por el consejo de Aena el 22-12-2026."
+   }
+  },
+  {
+   "tipo": "articulo",
+   "pieza": "hecho-en-europa-autobuses-electricos-compra-publica-k7wd",
+   "seccion": "Autobús",
+   "titular": "«Hecho en Europa» también para el autobús",
+   "resumen": "Qué tendrían que exigir los ayuntamientos al comprar un autobús eléctrico, y cuánto más caro puede salir.",
+   "grafico": {
+    "tipo": "barras",
+    "titulo": "¿Cuánto más caro es demasiado caro?",
+    "bajada": "Sobrecoste a partir del cual un ayuntamiento podría dejar de exigir autobuses europeos, según quién lo pide.",
+    "sufijo": " %",
+    "maximo": 45,
+    "margen": 180,
+    "datos": [
+     {
+      "etiqueta": "Transportistas y autoridades",
+      "valor": 10
+     },
+     {
+      "etiqueta": "Comisión Europea",
+      "valor": 25,
+      "marca": true
+     },
+     {
+      "etiqueta": "Parlamento Europeo",
+      "valor": 20,
+      "hasta": 40
+     },
+     {
+      "etiqueta": "Hess, Solaris, VDL y K-Bus",
+      "valor": 40
+     }
+    ],
+    "fuente": "La patronal ACEA pide suprimir la excepción. Fuentes, enlazadas en la pieza."
+   }
+  },
+  {
+   "tipo": "breves",
+   "seccion": "La semana",
+   "titulo": "Y además",
+   "entradilla": "Lo demás que ha movido la semana, en dos frases. Cada titular lleva a su pieza.",
+   "piezas": [
+    {
+     "pieza": "el-ciberataque-a-la-dgt-frena-la-matriculacion-de-vehiculos-d3wn",
+     "orden": 0
+    },
+    {
+     "pieza": "el-gobierno-indulta-en-parte-al-maquinista-de-angrois-la-pen-t2vh",
+     "orden": 1
+    },
+    {
+     "pieza": "el-gobierno-autoriza-licitar-por-287-2-millones-el-edificio-s4gr",
+     "orden": 2
+    },
+    {
+     "pieza": "el-tranvia-de-jaen-vuelve-a-llevar-viajeros-quince-anos-desp-k4td",
+     "orden": 3
+    },
+    {
+     "pieza": "alsa-entra-en-la-larga-distancia-francesa-en-enero-cuando-bl-r7dk",
+     "orden": 4
+    },
+    {
+     "pieza": "si-quiebra-el-intermediario-quien-paga-el-porte-accion-dire-k8vd",
+     "orden": 5
+    },
+    {
+     "pieza": "aparcamientos-seguros-de-camiones-y-robos-de-carga-en-espana-q3hv",
+     "orden": 6
+    },
+    {
+     "pieza": "el-mar-arranca-60-metros-del-espaldon-de-el-musel-y-un-incen-8e99",
+     "orden": 7
+    },
+    {
+     "pieza": "liberty-lines-compra-ceuta-link-a-armas-y-mantiene-tres-navi-w5kd",
+     "orden": 8
+    },
+    {
+     "pieza": "alianzas-navieras-2027-escalas-algeciras-valencia-barcelona-k7dw",
+     "orden": 9
+    },
+    {
+     "pieza": "boluda-compra-el-mayor-operador-de-remolque-portuario-de-ucr-m8vx",
+     "orden": 10
+    },
+    {
+     "pieza": "plus-ultra-empieza-a-despedir-a-648-trabajadores-u5he",
+     "orden": 11
+    },
+    {
+     "pieza": "el-gasoleo-profesional-sigue-con-5-centimos-en-enero-y-sin-d-n6gx",
+     "orden": 12
+    },
+    {
+     "pieza": "el-congreso-convalida-los-descuentos-del-transporte-de-2027-c8vd",
+     "orden": 13
+    },
+    {
+     "pieza": "huelgas-en-el-transporte-quien-fija-los-servicios-minimos-q7hm",
+     "orden": 14
+    }
+   ]
+  },
+  {
+   "tipo": "agenda",
+   "seccion": "Lo que viene",
+   "titulo": "Lo que viene",
+   "entradilla": "Diez fechas para apuntar antes de febrero.",
+   "citas": [
+    {
+     "id": "2026-12-31-fin-de-los-descuentos-del-transporte-publico-de-2026",
+     "titulo": "Acaban los descuentos de 2026",
+     "texto": "Los de 2027 entran en vigor al día siguiente."
+    },
+    {
+     "id": "2027-01-04-blablacar-bus-ultimo-dia",
+     "titulo": "Último día de BlaBlaCar Bus en Francia",
+     "texto": "Alsa y Rede Expressos entran en enero."
+    },
+    {
+     "id": "2027-01-07-plan-de-ensayos-de-los-carriles-de-adamuz",
+     "titulo": "El plan de ensayos de Adamuz",
+     "texto": "El CSIC lo presenta a la autoridad que investiga el accidente."
+    },
+    {
+     "id": "2027-01-12-enter27",
+     "titulo": "ENTER27, turismo y tecnología",
+     "texto": "Congreso en Madrid, del 12 al 16 de enero."
+    },
+    {
+     "id": "2027-01-15-huelga-indefinida-autobus-y-mercancias-por-carretera",
+     "titulo": "Huelga indefinida en la carretera",
+     "texto": "Autobús y mercancías. Siete sindicatos; pendiente de ratificación."
+    },
+    {
+     "id": "2027-01-18-plazo-legal-del-informe-de-adamuz",
+     "titulo": "Un año de Adamuz",
+     "texto": "Se cumplen los doce meses que la ley da para el informe."
+    },
+    {
+     "id": "2027-01-20-fitur-2027",
+     "titulo": "FITUR 2027",
+     "texto": "Madrid, del 20 al 24 de enero."
+    },
+    {
+     "id": "2027-01-21-transportes-ofertas-concesion-autobus-madrid-valencia",
+     "titulo": "Madrid–Valencia en autobús",
+     "texto": "Fin del plazo de ofertas: 73,12 M€ y ocho años."
+    },
+    {
+     "id": "2027-01-22-fin-moratoria-vmp-sin-certificado",
+     "titulo": "Patinetes sin certificado, fuera",
+     "texto": "Dejan de poder circular."
+    },
+    {
+     "id": "2027-01-31-fin-de-la-prorroga-de-las-ayudas-al-gasoleo",
+     "titulo": "Termina la ayuda al gasóleo",
+     "texto": "Cinco céntimos por litro, si no se prorroga otra vez."
+    }
+   ]
+  },
+  {
+   "tipo": "contra",
+   "titular": [
+    "Tierra,",
+    "mar y aire.",
+    "Cada semana."
+   ],
+   "texto": "Las mejores piezas de MOTICIAS, con tiempo para leerlas.",
+   "pie": "Todas las noticias, cada día, en www.moticias.com"
+  }
+ ]
+}

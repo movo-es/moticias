@@ -1,0 +1,32 @@
+# Capacidad: revista
+
+Código: `src/revista.py`, `revista/`. Uso: `.claude/commands/revista.md`.
+
+## Requisito: solo lo ya publicado
+El diario y la semanal se componen con piezas visibles en moticias.com. Nunca llevan comunicados, contenido patrocinado ni piezas retiradas, y no cambian ninguna pieza.
+
+## Requisito: ningún número sin su pieza
+#### Escenario: un gráfico con una cifra que la pieza no dice
+- CUANDO el plan de un número trae un valor que no está escrito en la pieza
+- ENTONCES la revista no se genera y se dice qué número falla.
+
+## Requisito: diario de dos páginas, en laborables
+De lunes a viernes, salvo las fiestas de toda España. Las autonómicas no cuentan.
+#### Escenario: festivo
+- CUANDO se pide el diario de un festivo o de un fin de semana
+- ENTONCES contesta «festivo», termina con código 3 y no escribe nada.
+#### Escenario: edición sin cerrar
+- CUANDO la edición del día no está en `data/editions/`
+- ENTONCES no hay diario y lo dice.
+
+## Requisito: la semanal abre con La voz del editor
+Tras portada y sumario va la columna del editor jefe. La portada es una ilustración propia. Cada artículo lleva un QR a su pieza.
+
+## Requisito: nada cortado
+Si un texto no cabe en su página, el generador lo avisa y termina con error. Un apartado omitido se dice en la página.
+
+## Requisito: no envía ni publica
+El generador solo escribe PDF en `work/revista/`. Mientras sea prueba lo recibe solo el editor jefe, por una tarea programada; su dirección no está en el repositorio.
+
+## Requisito: fotos y transparencia
+Cada foto lleva autor y licencia y no se repite en un número. El número dice que la selección y los gráficos se han hecho con IA.
