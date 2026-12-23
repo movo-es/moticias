@@ -1,11 +1,14 @@
 # Capacidad: suscriptores (Transport IQ by movo) (delta ADDED)
 
-## Requisito: nace apagada
+## Requisito: se enciende y se apaga en un sitio
 Con `verticals/movilidad.json → transport_iq.activo` en `false` no hay recuadro, menú, página pública, apartado de privacidad ni altas. Solo se recibe la lectura diaria.
 
 #### Escenario: vista previa del editor jefe
 - CUANDO el editor jefe abre `moticias.com/?previa=iq` con su sesión del gestor
 - ENTONCES ve el recuadro y el menú; nadie más los ve.
+
+## Requisito: si la lectura del día no llega, se avisa
+Con la sección encendida, si a las 17:00, hora peninsular, la última lectura no es de hoy, sale un correo al buzón de sistema; uno por día.
 
 ## Requisito: recuadro en la portada
 Con `portada` activa, el primer elemento de la columna derecha de la portada es el recuadro «Nuevo: Transport IQ by movo», con «Licitaciones», «Nuevas regulaciones», «Informes», «Datos», «Actualización diaria», «¡Suscríbete!» y «Prueba gratuita sin necesidad de tarjeta». En el móvil va justo debajo de la apertura. No es un hueco de publicidad ni desplaza ninguno.

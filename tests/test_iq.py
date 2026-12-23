@@ -96,9 +96,9 @@ class Puerta(unittest.TestCase):
         self.assertEqual(e.exception.estado, estado, e.exception.texto)
         return e.exception.texto
 
-    def test_nace_apagado(self):
-        c = IQ.config()
-        self.assertFalse(c["activo"] or c["portada"] or c["menu"])
+    def test_apagado_no_hay_altas(self):
+        c = dict(IQ.config(), activo=False)
+        self.assertIsNone(IQ.para_la_web(c))
         self.error(503, IQ.alta, formulario(), "10.0.0.1", c, self.bd, self.buzon)
 
     def test_alta_confirma_y_entra(self):
@@ -267,6 +267,17 @@ class Entrega(unittest.TestCase):
 
     def test_el_laboratorio_no_sale(self):
         self.assertEqual([m["id"] for m in IQ.para_suscriptor(PAQUETE)["modelos"]], ["a"])
+
+
+class LecturaDelDia(unittest.TestCase):
+    """Si la lectura diaria no llega, se sabe esa misma tarde."""
+    def test_avisa_a_partir_de_las_cinco(self):
+        bd = Base()
+        bd.insertar("iq_paquete", [{"id": 1, "dia": "2027-01-14", "paquete": {"dia": "2027-01-14"}}])
+        tarde = lambda dia, hora: IQ.atrasada(datetime.datetime(2027, 1, dia, hora, 5), bd)
+        self.assertIsNone(tarde(14, 18))
+        self.assertIsNone(tarde(15, 16))
+        self.assertIn("2027-01-14", tarde(15, 17))
 
 
 class Textos(unittest.TestCase):

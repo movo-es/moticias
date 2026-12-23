@@ -7,6 +7,6 @@
 - [x] 5. Página pública con `src/ghost_iq.py` y su paso en el cron `ghost_al_dia`.
 - [x] 6. Apartado de privacidad que sale solo con la sección encendida.
 - [x] 7. Noticias propias: paso en `/tendencias-semana`.
-- [ ] 8. Sí de Rainer al texto de datos de personas y a las pantallas.
+- [x] 8. Sí de Rainer al texto de datos de personas y a las pantallas (23-12-2026, tarjeta: «Encender todo mañana»).
 - [ ] 9. Encender, comprobar en el sitio real un alta de principio a fin y la entrega de la mañana siguiente.
 - [ ] 10. Tarea de los miércoles que valora los «me gustaría encontrar aquí…» y los presenta como proyectos de mejora.

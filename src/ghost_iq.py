@@ -2,8 +2,8 @@
 """Página pública de moticias.com/suscriptores/ (Transport IQ by movo; cambio transport-iq-suscriptores, 22-12-2026).
 
 Cuenta qué hay dentro, enseña los recuentos del día y tres cifras con su fuente, y lleva al alta de
-app.moticias.com/suscriptores/. No recoge ningún dato. Nace apagada: solo se publica con
-`verticals/movilidad.json → transport_iq.activo: true`, que pone Rainer con su sí. El cron `ghost_al_dia` la rehace cuando
+app.moticias.com/suscriptores/. No recoge ningún dato. Solo se publica con
+`verticals/movilidad.json → transport_iq.activo: true` (encendida el 23-12-2026 con el sí de Rainer). El cron `ghost_al_dia` la rehace cuando
 cambia su huella (una vez al día, con la lectura nueva); nunca la borra.
 
   python3 -I src/ghost_iq.py paquete.json      # vista previa en work/iq/suscriptores.html, con la lectura de ese fichero
