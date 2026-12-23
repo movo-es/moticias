@@ -205,6 +205,17 @@ class Puerta(unittest.TestCase):
         for x in ("Autocares Inventados", "Indicador: gasoleo (1)", "concurso escolar en mi provincia"):
             self.assertIn(x, cuerpo)
 
+    def test_las_pruebas_del_equipo_no_cuentan(self):
+        self.alta()
+        s = self.confirma()
+        IQ.evento(s, "indicador", "gasoleo", self.bd)
+        for x in self.bd.t["iq_suscriptores"]:
+            x["origen"] = "prueba"
+        asunto, cuerpo = IQ.informe_semanal(IQ.semana(self.bd), self.c)
+        self.assertNotIn("1 alta", asunto)
+        for x in ("Autocares Inventados", "gasoleo", "concurso escolar en mi provincia"):
+            self.assertNotIn(x, cuerpo)
+
 
 # ---------- la entrega firmada ----------
 def _primo(semilla):
