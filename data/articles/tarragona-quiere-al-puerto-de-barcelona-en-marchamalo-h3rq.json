@@ -1,0 +1,167 @@
+{
+ "actors": "La Autoridad Portuaria de Tarragona, que preside Santiago J. Castellà; la de Barcelona, que preside José Alberto Carbonell; y Adif, que ejecuta la conexión con la red general.",
+ "amount": "30,5 M€",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Autoridad Portuaria de Tarragona",
+ "body_md": "La Autoridad Portuaria de Tarragona quiere que el puerto de Barcelona entre en el desarrollo de su terminal intermodal de Guadalajara-Marchamalo. Lo dijo su presidente, Santiago J. Castellà, [el lunes 21 de diciembre en Zaragoza](https://elmercantil.com/2026/12/21/puertos-barcelona-tarragona-colaboran-guadalajara-marchamalo/), al presentar el plan estratégico Thalassa Tarragona 2040. Los equipos de los dos puertos ya se están reuniendo.\n\nNo hay fórmula. Castellà no quiso precisar si Barcelona tomaría una participación accionarial y dejó abiertas todas las opciones. Citó como posible referencia [el modelo de Plaza](https://www.diariodelpuerto.com/port-tarragona-atraera-400-millones-de-euros-hasta-2033-en-inversion-publico-privada-FA27141114), en Zaragoza. El presidente del puerto de Barcelona, José Alberto Carbonell, asistió al acto y defendió la colaboración entre puertos, sin dar condiciones para Marchamalo.\n\n## El concurso\n\nLa terminal sigue sin operador. En abril, Tarragona preveía tener el pliego en junio, adjudicar entre septiembre y octubre y [empezar a operar a finales de 2026](https://www.clm24.es/articulo/guadalajara/puerto-seco-tarragona-guadalajara-operara-finales-ano/20260414210618474607.html). Ahora la licitación se lanzará cuando Adif acabe los trabajos pendientes en la red general, sin fecha publicada.\n\nLa idea de sumar a Barcelona no es nueva. En abril el puerto ya hablaba de un pliego con [colaboración de otros puertos](https://www.diarioelcanal.com/porttarragona-terminal-guadalajara-marchamalo-aspira-a-convertirse-en-motor-logistico-y-conectar-el-corredor-del-henares-con-el-mediterraneo/), entre ellos el catalán.\n\n## La terminal\n\nLa inversión asciende a [30,5 millones de euros](https://www.ultimahora.es/noticias/comunidades/2026/12/21/2774543/tarragona-busca-convertir-zaragoza-eje-nueva-red-logistica-industrial-noreste-peninsular.html), de los que unos 15 proceden de fondos europeos. El puerto [recibió la obra](https://elmercantil.com/2025/11/06/el-puerto-de-tarragona-culmina-las-obras-de-la-terminal-de-guadalajara-marchamalo/) en noviembre de 2025. Tiene [tres vías de carga y descarga de 750 metros](https://www.porttarragona.cat/en/services-business/business/intermodality) y unos 150.000 metros cuadrados.\n\nLas fuentes discrepan en la capacidad. En 2025 se habló de 100.000 unidades de transporte intermodal al año; la información del acto de Zaragoza la sitúa en 120.000 contenedores.\n",
+ "campaign": null,
+ "date": "2026-12-23",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 123,
+ "event_date": "2026-12-21",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 40.668,
+  "lon": -3.201,
+  "place": "Marchamalo, Guadalajara"
+ },
+ "id": "tarragona-quiere-al-puerto-de-barcelona-en-marchamalo-h3rq",
+ "image": {
+  "alt": "Terminal ferroviaria de mercancías con contenedores en Bilbao, vista desde el aire (imagen de archivo)",
+  "credit": "Mikel Arrazola",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bilbao_parke_mercancias.jpg",
+  "src": "img/bilbao-mercancias-terminal.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Inversión en la terminal",
+   "source": "Europa Press en Última Hora, 21-12-2026",
+   "value": "30,5 M€, unos 15 M€ de fondos europeos"
+  },
+  {
+   "label": "Vías de carga y descarga",
+   "source": "Port de Tarragona, página de intermodalidad, leída el 23-12-2026",
+   "value": "3, de 750 m"
+  },
+  {
+   "label": "Superficie",
+   "source": "Port de Tarragona, página de intermodalidad, leída el 23-12-2026",
+   "value": "unos 150.000 m²"
+  }
+ ],
+ "key_fact": "30,5 millones de euros de inversión, unos 15 de ellos de fondos europeos",
+ "kicker": "Terminales intermodales · Puertos",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos",
+  "tren-mercancias"
+ ],
+ "next": "Tarragona tiene que cerrar el modelo de gobernanza y de licitación. El concurso no tiene fecha: depende de que Adif termine en la red general.",
+ "origen": "gestor",
+ "published_at": "2026-12-23T09:19:00+01:00",
+ "published_time": "09:19",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Operadores ferroviarios y logísticos que preparen oferta por la terminal, cargadores del Corredor del Henares, navieras y otras autoridades portuarias con terminales interiores.",
+ "review_note": "No se ha encontrado una nota oficial de ninguno de los dos puertos sobre la participación de Barcelona. Las declaraciones proceden de dos medios profesionales que informaron del acto de Zaragoza y coinciden; los datos técnicos de la terminal, de la web del puerto de Tarragona.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "Tarragona negocia que el puerto de Barcelona participe en la terminal de Guadalajara-Marchamalo. El concurso para explotarla espera a Adif.",
+ "seo_title": "Marchamalo: Tarragona quiere sumar al puerto de Barcelona",
+ "sources": [
+  {
+   "accessed": "2026-12-23",
+   "kind": "medio",
+   "outlet": "El Mercantil",
+   "published": "2026-12-21",
+   "title": "Los puertos de Tarragona y Barcelona colaboran en la terminal de Guadalajara-Marchamalo",
+   "url": "https://elmercantil.com/2026/12/21/puertos-barcelona-tarragona-colaboran-guadalajara-marchamalo/"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medio",
+   "outlet": "Diario del Puerto",
+   "published": "2026-12-22",
+   "title": "Port Tarragona atraerá 400 millones de euros hasta 2033 en inversión público-privada",
+   "url": "https://www.diariodelpuerto.com/port-tarragona-atraera-400-millones-de-euros-hasta-2033-en-inversion-publico-privada-FA27141114"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medio",
+   "outlet": "Última Hora (Europa Press)",
+   "published": "2026-12-21",
+   "title": "Tarragona busca convertir Zaragoza en el eje de una nueva red logística e industrial en el noreste peninsular",
+   "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/21/2774543/tarragona-busca-convertir-zaragoza-eje-nueva-red-logistica-industrial-noreste-peninsular.html"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "Port de Tarragona",
+   "published": null,
+   "title": "Intermodalidad (página sin fecha de publicación)",
+   "url": "https://www.porttarragona.cat/en/services-business/business/intermodality"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medio",
+   "outlet": "CLM24",
+   "published": "2026-04-14",
+   "title": "Puerto Seco de Tarragona en Guadalajara operará a finales de año",
+   "url": "https://www.clm24.es/articulo/guadalajara/puerto-seco-tarragona-guadalajara-operara-finales-ano/20260414210618474607.html"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medio",
+   "outlet": "El Canal Marítimo y Logístico",
+   "published": "2026-04-14",
+   "title": "PortTarragona Terminal Guadalajara–Marchamalo aspira a convertirse en motor logístico y conectar el Corredor del Henares con el Mediterráneo",
+   "url": "https://www.diarioelcanal.com/porttarragona-terminal-guadalajara-marchamalo-aspira-a-convertirse-en-motor-logistico-y-conectar-el-corredor-del-henares-con-el-mediterraneo/"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medio",
+   "outlet": "El Mercantil",
+   "published": "2025-11-06",
+   "title": "El puerto de Tarragona culmina las obras de la terminal de Guadalajara-Marchamalo",
+   "url": "https://elmercantil.com/2025/11/06/el-puerto-de-tarragona-culmina-las-obras-de-la-terminal-de-guadalajara-marchamalo/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "La fórmula está sin decidir y el concurso para explotarla espera a que Adif termine sus trabajos",
+ "summary": "La Autoridad Portuaria de Tarragona quiere incorporar al puerto de Barcelona al desarrollo de su terminal intermodal de Guadalajara-Marchamalo. Lo dijo su presidente, Santiago J. Castellà, el 21 de diciembre en Zaragoza. Los equipos de los dos puertos ya se reúnen, pero no hay fórmula ni calendario. La terminal ha costado 30,5 millones de euros. El concurso para explotarla saldrá cuando Adif acabe sus trabajos en la red general.",
+ "tags": [
+  "puerto de Tarragona",
+  "puerto de Barcelona",
+  "Guadalajara-Marchamalo",
+  "terminal intermodal",
+  "Adif",
+  "Corredor del Henares"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras"
+ ],
+ "territorios": [
+  "cataluna",
+  "castilla-la-mancha"
+ ],
+ "timeline": [
+  {
+   "date": "2025-11-05",
+   "text": "El puerto de Tarragona recibe la obra de la terminal"
+  },
+  {
+   "date": "2026-04-14",
+   "text": "Tarragona prevé el pliego en junio y la puesta en marcha a finales de año"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Castellà anuncia en Zaragoza que quiere incorporar al puerto de Barcelona"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Tarragona quiere que el puerto de Barcelona participe en su terminal ferroviaria de Marchamalo",
+ "why": "Dos puertos vecinos que compiten por la carga del centro peninsular estudian compartir una terminal interior. El reparto de papeles condicionará el pliego que esperan los operadores."
+}

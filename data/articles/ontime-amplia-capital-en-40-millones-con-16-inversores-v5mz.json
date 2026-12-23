@@ -1,0 +1,146 @@
+{
+ "actors": "Ontime; Ameca Investments, la sociedad que reúne a los 16 inversores; y Banca March, asesor financiero y colocador exclusivo.",
+ "amount": "40 M€",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "Ontime ha completado una ampliación de capital de 40 millones de euros, cinco más de los previstos al principio. El operador logístico [lo comunicó el 21 de diciembre](https://www.democrata.es/economia/ontime-capta-40-millones-en-una-ampliacion-de-capital-y-suma-16-inversores-privados/), sin precisar la fecha de cierre.\n\nLos inversores no entran uno a uno. Lo hacen a través de [Ameca Investments](https://transporte3.com/noticia/25029-ontime-refuerza-su-crecimiento-con-una-ampliacion-de-capital-de-40-millones-de-euros/), una sociedad participada por 16 inversores privados, sobre todo patrimonios familiares y grupos empresariales españoles. Ameca pasa a tener más del 5 % de Ontime. Banca March ha sido asesor financiero y colocador exclusivo. Los nombres de los inversores no se han hecho públicos.\n\nSi los 40 millones corresponden íntegros a esa participación, la operación valora Ontime en menos de 800 millones de euros. El cálculo es de MOTICIAS; la compañía no ha dado una valoración.\n\n## Para qué\n\nEl dinero reforzará la estructura financiera y apoyará el plan estratégico 2026-2031, con la expansión internacional como uno de sus ejes. No se ha detallado el reparto.\n\nLa ampliación llega tras la compra a Telefónica del [100 % de Zeleris](https://telefonica.com/es/sala-comunicacion/prensa/ontime-telefonica-cierran-compraventa-zeleris-impulsar-negocio-logistico-reforzar-servicio-clientes), cuyo cierre se anunció el 15 de diciembre.\n\n## El tamaño\n\nOntime prevé superar en 2026 los 1.400 millones de euros de facturación y los 150 de resultado bruto de explotación (EBITDA). En 2025 declaró [1.056,3 millones de ventas proforma y 103,6 de EBITDA](https://ontime.es/supera-los-mil-millones-2025-refuerza-su-liderazgo-en-logistica-integral/), con 7.007 empleados y una flota de 6.388 unidades. Su objetivo para 2030 son 2.000 millones.\n",
+ "campaign": null,
+ "date": "2026-12-23",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 124,
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": null,
+ "id": "ontime-amplia-capital-en-40-millones-con-16-inversores-v5mz",
+ "image": {
+  "alt": "Camión articulado en la autovía A-68 (imagen de archivo)",
+  "credit": "Txemari",
+  "license": "CC0 1.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Autov%C3%ADa_A-68_-_50887599328.jpg",
+  "src": "img/camion-autovia-a68.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Ampliación de capital",
+   "source": "Comunicado de Ontime recogido por Demócrata, 21-12-2026",
+   "value": "40 M€ (35 M€ previstos)"
+  },
+  {
+   "label": "Participación de Ameca Investments",
+   "source": "Transporte 3, 21-12-2026",
+   "value": "más del 5 %, con 16 inversores"
+  },
+  {
+   "label": "Previsión para 2026",
+   "source": "Transporte 3, 21-12-2026",
+   "value": "más de 1.400 M€ de facturación y 150 M€ de EBITDA"
+  },
+  {
+   "label": "Ejercicio 2025",
+   "source": "Nota de Ontime, 7-4-2026",
+   "value": "1.056,3 M€ de ventas proforma y 103,6 M€ de EBITDA"
+  }
+ ],
+ "key_fact": "40 millones de euros por más del 5 % del capital",
+ "kicker": "Empresas · Logística y carretera",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "mercancias-carretera"
+ ],
+ "next": "Queda por ver la inscripción de la ampliación en el Registro Mercantil y a qué compras se destina el dinero. El plan de la compañía llega hasta 2031.",
+ "origen": "gestor",
+ "published_at": "2026-12-23T09:19:00+01:00",
+ "published_time": "09:19",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Empresas de transporte y logística que compiten con Ontime o pueden ser objeto de compra, cargadores, entidades financieras e inversores en el sector.",
+ "review_note": "El comunicado original de la ampliación no se ha encontrado en la web de Ontime ni en la de Banca March; los datos proceden de tres medios que coinciden. Son cifras de la propia compañía y no se ha comprobado su inscripción registral. Las de 2025 y la compra de Zeleris salen de notas oficiales. La valoración máxima es un cálculo de MOTICIAS.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Ontime completa una ampliación de 40 millones de euros. Ameca Investments, con 16 inversores privados, toma más del 5 % del operador logístico.",
+ "seo_title": "Ontime amplía capital en 40 millones con 16 inversores",
+ "sources": [
+  {
+   "accessed": "2026-12-23",
+   "kind": "medio",
+   "outlet": "Demócrata (agencias)",
+   "published": "2026-12-21",
+   "title": "Ontime amplía capital en 40 millones con Ameca",
+   "url": "https://www.democrata.es/economia/ontime-capta-40-millones-en-una-ampliacion-de-capital-y-suma-16-inversores-privados/"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medio",
+   "outlet": "Transporte 3",
+   "published": "2026-12-21",
+   "title": "Ontime completa una ampliación de capital de 40 millones",
+   "url": "https://transporte3.com/noticia/25029-ontime-refuerza-su-crecimiento-con-una-ampliacion-de-capital-de-40-millones-de-euros/"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medio",
+   "outlet": "Diario del Puerto",
+   "published": "2026-12-22",
+   "title": "Ontime completa una ampliación de capital de 40 millones de euros",
+   "url": "https://www.diariodelpuerto.com/logistica/ontime-completa-una-ampliacion-de-capital-de-40-millones-de-euros-AA27144444"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "Telefónica",
+   "published": "2026-12-15",
+   "title": "Ontime y Telefónica cierran la compraventa de Zeleris para impulsar el negocio logístico y reforzar el servicio a clientes",
+   "url": "https://telefonica.com/es/sala-comunicacion/prensa/ontime-telefonica-cierran-compraventa-zeleris-impulsar-negocio-logistico-reforzar-servicio-clientes"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "Ontime",
+   "published": "2026-04-07",
+   "title": "Ontime supera los mil millones de euros en 2025 y refuerza su liderazgo en logística integral",
+   "url": "https://ontime.es/supera-los-mil-millones-2025-refuerza-su-liderazgo-en-logistica-integral/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "carretera",
+ "subsector": "carretera",
+ "subtitle": "La operación llega días después de cerrar la compra de Zeleris a Telefónica",
+ "summary": "El operador logístico Ontime ha completado una ampliación de capital de 40 millones de euros, cinco más de los previstos. La suscribe Ameca Investments, una sociedad de 16 inversores privados que se queda con más del 5 % del capital. El dinero reforzará la estructura financiera y apoyará el plan estratégico 2026-2031. La compañía prevé superar este año los 1.400 millones de facturación.",
+ "tags": [
+  "Ontime",
+  "Ameca Investments",
+  "Banca March",
+  "Zeleris",
+  "ampliación de capital",
+  "operadores logísticos"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-15",
+   "text": "Ontime y Telefónica anuncian el cierre de la compraventa de Zeleris"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Ontime comunica la ampliación de capital"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Ontime amplía capital en 40 millones y da entrada a 16 inversores con algo más del 5 %",
+ "why": "Ontime crece a base de compras, y las compras consumen capital. La ampliación le da fondos propios justo después de incorporar Zeleris y antes de la expansión europea que ha anunciado."
+}

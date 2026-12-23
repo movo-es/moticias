@@ -1,0 +1,135 @@
+{
+ "actors": "La Plaza número 15 de la Sección de Instrucción del Tribunal de Instancia de Valencia, la Fiscalía y el Centro Portuario de Empleo de Valencia, la entidad que cede estibadores a las terminales.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "El juez que investiga el acceso a la estiba en el puerto de Valencia acordó el martes 22 de diciembre la [libertad provisional sin fianza](https://valencianoticias.com/en-libertad-dos-directivos-de-la-trama-de-la-estiba-de-valencia/) de dos directivos del Centro Portuario de Empleo: su expresidente y su gerente. Estaban en [prisión provisional desde el día 11](https://www.elperiodicodeaqui.com/valencia/ciudad-de-valencia/libertad-provisional-dos-detenidos-por-caso-spider-en-valencia_100126120_102.html). Es una investigación en curso y rige la presunción de inocencia.\n\nLa decisión es del magistrado de la Plaza número 15 de la Sección de Instrucción del Tribunal de Instancia de Valencia. Llegó el mismo día en que los dos declararon ante él, y a petición de la Fiscalía.\n\n## Por qué ahora\n\nLas informaciones publicadas no coinciden en el motivo. Una de ellas, que cita al Tribunal Superior de Justicia de la Comunitat Valenciana, lo atribuye a que [ya no hay riesgo de reiteración](https://eldebate.com/espana/comunidad-valenciana/20261223/juez-decreta-libertad-dos-cuatro-detenidos-prision-caso-spider-puerto-valencia_494649.html), porque ambos han sido apartados de sus cargos. Ese riesgo fue el argumento para enviarlos a prisión. Otra lo vincula a su [colaboración durante la declaración](https://www.moncloa.com/2026/12/22/operacion-spider-valencia-directivos-libertad-fianza-3492168) y recoge que el expresidente negó haber cobrado. MOTICIAS no ha tenido acceso al auto.\n\n## Cómo queda la causa\n\nLos dos siguen investigados por falsedad documental y corrupción en los negocios. La medida no alcanza a los otros dos investigados que ingresaron en prisión el mismo día 11. Otros nueve quedaron entonces en libertad provisional, con comparecencias mensuales.\n\nLa operación policial del 9 de diciembre se saldó con 37 detenidos. La investigación examina si se cobró por entrar en el censo de estibadores y si se alteraron los resultados de un proceso de selección. MOTICIAS lo contó el 19 de diciembre en «La investigación sobre el acceso a la estiba en Valencia sigue abierta, con 37 detenidos y cuatro en prisión».\n",
+ "campaign": null,
+ "date": "2026-12-23",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 122,
+ "event_date": "2026-12-22",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 39.444,
+  "lon": -0.316,
+  "place": "Puerto de Valencia"
+ },
+ "id": "libertad-para-dos-directivos-del-empleo-portuario-valencia-k7wd",
+ "image": {
+  "alt": "Buque portacontenedores atracado bajo grúas pórtico en el puerto de Valencia (imagen de archivo)",
+  "credit": "Niels Johannes",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Encounter_(IMO_9255775)_Valencia_2021.jpg",
+  "src": "img/puerto-valencia-portacontenedores.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Investigados que salen de prisión",
+   "source": "El Debate, 23-12-2026",
+   "value": "2 de los 4 que ingresaron el 11 de diciembre"
+  },
+  {
+   "label": "Detenidos en la operación",
+   "source": "El Debate, 23-12-2026; Valencia Noticias, 22-12-2026",
+   "value": "37"
+  }
+ ],
+ "key_fact": "Once días en prisión provisional, del 11 al 22 de diciembre",
+ "kicker": "Estiba · Puertos",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "La instrucción continúa y no tiene fecha de cierre conocida. Queda por saber si los otros dos investigados en prisión piden también la libertad.",
+ "origen": "gestor",
+ "published_at": "2026-12-23T09:19:00+01:00",
+ "published_time": "09:19",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Terminales y empresas estibadoras, otros centros portuarios de empleo, autoridades portuarias, sindicatos y navieras con escala en Valencia.",
+ "review_note": "No se ha encontrado publicada la resolución ni una nota judicial; la pieza se apoya en cuatro medios que coinciden en la fecha, el órgano y la medida. Discrepan en el motivo, y así se dice. Son hechos investigados, no probados. No se nombra a los investigados.",
+ "risk": "critica",
+ "section": "mar",
+ "seo_description": "El juez deja en libertad provisional al expresidente y al gerente del Centro Portuario de Empleo de Valencia, que siguen investigados.",
+ "seo_title": "Estiba de Valencia: libertad sin fianza para dos directivos",
+ "sources": [
+  {
+   "accessed": "2026-12-23",
+   "kind": "medio",
+   "outlet": "El Periódico de Aquí (EFE)",
+   "published": "2026-12-22",
+   "title": "Libertad provisional para dos de los detenidos por el caso Spider en Valencia",
+   "url": "https://www.elperiodicodeaqui.com/valencia/ciudad-de-valencia/libertad-provisional-dos-detenidos-por-caso-spider-en-valencia_100126120_102.html"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medio",
+   "outlet": "El Debate",
+   "published": "2026-12-23",
+   "title": "El juez decreta libertad para dos de los cuatro detenidos en prisión por el caso Spider en el Puerto de Valencia",
+   "url": "https://eldebate.com/espana/comunidad-valenciana/20261223/juez-decreta-libertad-dos-cuatro-detenidos-prision-caso-spider-puerto-valencia_494649.html"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medio",
+   "outlet": "Valencia Noticias",
+   "published": "2026-12-22",
+   "title": "En libertad dos directivos de la trama de la estiba de Valencia",
+   "url": "https://valencianoticias.com/en-libertad-dos-directivos-de-la-trama-de-la-estiba-de-valencia/"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medio",
+   "outlet": "Moncloa.com",
+   "published": "2026-12-22",
+   "title": "El juez libera sin fianza a dos directivos del Centro Portuario de Empleo de Valencia detenidos en la Operación Spider",
+   "url": "https://www.moncloa.com/2026/12/22/operacion-spider-valencia-directivos-libertad-fianza-3492168"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "La Fiscalía pidió la medida tras su declaración; los dos siguen investigados en la causa sobre el acceso a la estiba",
+ "summary": "El juez que investiga el acceso a la estiba en el puerto de Valencia acordó el 22 de diciembre la libertad provisional, sin fianza, del expresidente y del gerente del Centro Portuario de Empleo. Llevaban en prisión desde el día 11. Lo pidió la Fiscalía, después de que ambos declararan. Los dos siguen investigados. La causa está en instrucción y rige la presunción de inocencia.",
+ "tags": [
+  "estiba",
+  "puerto de Valencia",
+  "Centro Portuario de Empleo de Valencia",
+  "Fiscalía",
+  "Tribunal de Instancia de Valencia"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "seguridad"
+ ],
+ "territorios": [
+  "comunidad-valenciana"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-09",
+   "text": "La Policía Nacional ejecuta la operación"
+  },
+  {
+   "date": "2026-12-11",
+   "text": "El juez envía a prisión provisional a cuatro investigados y deja en libertad provisional a nueve"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "El juez acuerda la libertad sin fianza de dos de los cuatro"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El juez deja en libertad sin fianza a dos directivos del Centro Portuario de Empleo de Valencia",
+ "why": "La causa afecta a la entidad que suministra la mano de obra a las terminales de Valencia. La decisión cambia la situación personal de dos investigados, pero no cierra el caso ni prejuzga su resultado."
+}
