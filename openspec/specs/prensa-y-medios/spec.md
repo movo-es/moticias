@@ -42,7 +42,7 @@ Otro sistema del grupo deposita notas por `api/amarantia.py` con su llave y su c
 - ENTONCES la puerta está cerrada para todos.
 
 ## Requisito: puerta de la agencia digital (23-12-2026)
-La agencia digital del grupo lee y manda por `api/agencia.py` con su llave, según `docs/prensa/contratos/moticias-agencia.v1.yaml`. Solo para los emisores de `verticals → agencia.emisores` (de momento, los productos del grupo). Nunca salen medios, periodistas, correos ni tarifas.
+La agencia digital del grupo lee y manda por `api/agencia.py` con su llave, según `docs/prensa/contratos/moticias-agencia.v1.yaml`. Solo para los emisores de `verticals → agencia.emisores` (de momento, los productos del grupo). Nunca salen medios, periodistas, correos ni tarifas. La llave pegada en Vercel vale aunque lleve espacios, saltos de línea o comillas de más.
 - CUANDO pide titulares desde un momento
 - ENTONCES recibe los que tienen pinta de gran noticia y toda tragedia, por orden de llegada, sin medio ni enlace y sin los medios de fuera (`int-`).
 - CUANDO un titular dice que hay dos o más muertos en un hecho, un atentado o una catástrofe

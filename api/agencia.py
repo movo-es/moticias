@@ -32,13 +32,18 @@ def error(st, codigo, mensaje):
     return st, {"codigo": codigo, "mensaje": mensaje}
 
 
+def limpia(llave):
+    """La llave se pega a mano en Vercel: fuera espacios y saltos de línea (también en medio) y comillas de los extremos."""
+    return re.sub(r"\s+", "", llave or "").strip("\"'“”«»`")
+
+
 def autorizada(cab):
     """None si la llave vale; si no, la respuesta de error. Sin llave configurada la puerta está cerrada."""
-    llave = os.environ.get("MOXO_LLAVE", "").strip()
+    llave = limpia(os.environ.get("MOXO_LLAVE"))
     if len(llave) < 32:
         return error(503, "sin_configurar", "La puerta no está abierta todavía en MOTICIAS.")
     dada = str(cab.get("Authorization") or "")
-    if not dada.startswith("Bearer ") or not hmac.compare_digest(dada[7:].strip().encode("utf-8"), llave.encode("utf-8")):
+    if not dada.startswith("Bearer ") or not hmac.compare_digest(limpia(dada[7:]).encode("utf-8"), llave.encode("utf-8")):
         return error(401, "sin_credencial", "Credencial no válida.")
     return None
 
