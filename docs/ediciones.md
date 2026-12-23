@@ -162,3 +162,4 @@ Una línea por edición: fecha · número · apertura · análisis (ámbito) · 
 - 2026-12-23 · fuera de edición · desde el gestor · conservar-877-km-de-carreteras-en-aragon-y-murcia-costara-1-r4cv (encargo 125; referencia del Consejo de Ministros del 15-12-2026; el hecho es del 15-12, no del 23)
 - 2026-12-23 · fuera de edición · desde el gestor · navarra-veta-de-dia-a-los-camiones-en-transito-por-la-n-121-w8bz (encargo 126; BOE-A-2026-26791, publicado el 22-12-2026)
 - 2026-12-23 · fuera de edición · desde el gestor · los-puertos-del-estado-crecen-un-1-hasta-noviembre-con-menos-t6dn (encargo 127; cuatro medios que coinciden con los datos de Puertos del Estado; fiabilidad secundaria)
+- 2026-12-23 · fuera de edición · desde el gestor · puertos-4-0-propone-109-millones-para-28-proyectos-n5hy (encargo 128; propuesta de resolución provisional de Puertos 4.0, 22-12-2026: las ayudas no son firmes)

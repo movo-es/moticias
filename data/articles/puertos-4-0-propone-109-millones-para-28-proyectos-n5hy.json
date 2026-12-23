@@ -1,0 +1,144 @@
+{
+ "actors": "Puertos del Estado, el Comité de Distribución del Fondo de Compensación Interportuario y las 28 candidaturas propuestas, entre ellas las de Nokia, Awake.AI, Macrocarbon, Bettergy y Heidelberg Materials con Ferrovial.",
+ "amount": "10,91 M€",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Puertos del Estado",
+ "body_md": "Puertos 4.0, el fondo de innovación de Puertos del Estado, propone conceder 10.909.384,97 euros a 28 proyectos precomerciales. La [resolución provisional](https://ports40.es/wp-content/uploads/2026/12/PROYECTOS-PRE-COMERCIALES.-CONVOCATORIA-2024.-RESOLUCION-PROVISIONAL-CONCESION-DE-AYUDAS_signed.pdf) se publicó el 22 de diciembre, el mismo día en que se reunió el comité que reparte el fondo. Las ayudas todavía no son firmes: hay diez días hábiles para presentar alegaciones.\n\n## El corte\n\nA la convocatoria de 2024 se presentaron 134 solicitudes y [se admitieron 116](https://ports40.es/wp-content/uploads/2025/12/RESOLUCION-DE-ADMISION.-CONVOCATORIA-2024.-PROYECTOS-PRE-COMERCIALES.pdf). De ellas, 59 superaron la evaluación, 49 no lo hicieron y ocho desistieron o no se presentaron a la exposición.\n\nEl dinero llega a las 28 con mejor puntuación. Las otras 31 aprobadas quedan sin ayuda, salvo que alguna de las elegidas renuncie o no acredite los requisitos; entonces pasa a la siguiente de la lista. La [dotación](https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-46840) era de 11,25 millones, a cargo del Fondo de Compensación Interportuario, que alimentan los propios puertos.\n\n## Los elegidos\n\nLa ayuda media es de unos 390.000 euros, según el cálculo de MOTICIAS. Las cinco mayores suman 3,72 millones, un tercio del total:\n\n- **Melcop5G**, de Nokia y Opossum Studios: 795.600 euros.\n- **PortCDM**, de Awake.AI y MC Valnera, para coordinar operaciones marítimas y terrestres: 772.184 euros.\n- **Marpol-Resalga**, de Macrocarbon: 724.132 euros.\n- **Coenerp**, de Bettergy y Cemosa: 715.294 euros.\n- **Neodock**, de Heidelberg Materials y Ferrovial Construcción: 711.219 euros.\n\nPortCDM comparte además la mejor nota, 95 puntos, con Minerva, de Teknei Digital, un sistema para detectar intrusiones que recibiría 439.773 euros.\n\nNinguno de los 28 trata expresamente de pasajeros, ferris o cruceros. Entre los admitidos sí había propuestas de transporte de personas, que no han llegado al corte.\n\n## El fondo\n\nPuertos 4.0 funciona desde 2020. Con esta propuesta suma [221 iniciativas apoyadas](https://www.diariodelpuerto.com/maritimo/puertos-40-financia-28-nuevos-proyectos-precomerciales-DA27147343) y 46,1 millones de euros.\n",
+ "campaign": null,
+ "date": "2026-12-23",
+ "deadline": null,
+ "doc_ref": "BDNS 804566",
+ "encargo_gestor": 128,
+ "event_date": "2026-12-22",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": null,
+ "id": "puertos-4-0-propone-109-millones-para-28-proyectos-n5hy",
+ "image": {
+  "alt": "Grúas de una terminal de contenedores en el puerto de Algeciras (imagen de archivo)",
+  "credit": "jssz",
+  "license": "CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/54533793@N05/7050719921",
+  "src": "img/puerto-algeciras.jpg"
+ },
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Ayuda propuesta",
+   "source": "Propuesta de resolución provisional, 22-12-2026",
+   "value": "10.909.384,97 €"
+  },
+  {
+   "label": "Solicitudes",
+   "source": "Propuesta de resolución provisional, 22-12-2026",
+   "value": "134 presentadas, 116 admitidas, 59 aprobadas y 28 propuestas"
+  },
+  {
+   "label": "Dotación de la convocatoria",
+   "source": "BOE, 21-12-2024",
+   "value": "11,25 M€"
+  },
+  {
+   "label": "Mayor ayuda",
+   "source": "Propuesta de resolución provisional, 22-12-2026",
+   "value": "795.600,08 € (Melcop5G)"
+  }
+ ],
+ "key_fact": "10.909.384,97 euros para 28 proyectos",
+ "kicker": "Innovación · Puertos",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "Las candidaturas tienen diez días hábiles desde la publicación, el 22 de diciembre, para alegar; el plazo termina en enero. Después llegará la resolución definitiva, sin fecha anunciada.",
+ "origen": "gestor",
+ "published_at": "2026-12-23T10:59:00+01:00",
+ "published_time": "10:59",
+ "reg_kind": "subvención",
+ "relevance": "MEDIA",
+ "relevance_for": "Empresas tecnológicas y de ingeniería, autoridades portuarias, terminales y navieras que pueden acoger los proyectos, y candidatos que han quedado fuera.",
+ "review_note": "Importes, puntuaciones y número de solicitudes salen de la propuesta de resolución provisional de Puertos 4.0; la dotación, del BOE. El balance del fondo procede de un medio que cita a Puertos del Estado. La ayuda media y el peso de las cinco mayores son cálculos de MOTICIAS.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "Puertos 4.0 propone 10,9 millones para 28 proyectos precomerciales entre 134 solicitudes. Quiénes son, cuánto recibirían y qué plazo hay para alegar.",
+ "seo_title": "Puertos 4.0: ayudas provisionales para 28 proyectos",
+ "sources": [
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "Puertos 4.0 (Puertos del Estado)",
+   "published": "2026-12-22",
+   "title": "Propuesta de resolución provisional. Proyectos pre-comerciales, convocatoria 2024",
+   "url": "https://ports40.es/wp-content/uploads/2026/12/PROYECTOS-PRE-COMERCIALES.-CONVOCATORIA-2024.-RESOLUCION-PROVISIONAL-CONCESION-DE-AYUDAS_signed.pdf"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "Puertos 4.0 (Puertos del Estado)",
+   "published": "2025-12-19",
+   "title": "Resolución de admisión. Convocatoria 2024, proyectos pre-comerciales",
+   "url": "https://ports40.es/wp-content/uploads/2025/12/RESOLUCION-DE-ADMISION.-CONVOCATORIA-2024.-PROYECTOS-PRE-COMERCIALES.pdf"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2024-12-21",
+   "title": "Extracto de la Resolución de 18 de diciembre de 2024 por la que se aprueba la convocatoria (BOE-B-2024-46840)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2024-46840"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medios",
+   "outlet": "Diario del Puerto",
+   "published": "2026-12-22",
+   "title": "Puertos 4.0 financia 28 nuevos proyectos precomerciales",
+   "url": "https://www.diariodelpuerto.com/maritimo/puertos-40-financia-28-nuevos-proyectos-precomerciales-DA27147343"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "La resolución es provisional: hay diez días hábiles para alegar y otros 31 proyectos aprobados se quedan sin dinero",
+ "summary": "El fondo Puertos 4.0, de Puertos del Estado, propone repartir 10,91 millones de euros entre 28 proyectos precomerciales de la convocatoria de 2024. La resolución, publicada el 22 de diciembre, es provisional y abre diez días hábiles de alegaciones. Se presentaron 134 solicitudes y se admitieron 116. Aprobaron la evaluación 59, pero solo hay presupuesto para las 28 con mejor nota.",
+ "tags": [
+  "Puertos del Estado",
+  "Puertos 4.0",
+  "innovación portuaria",
+  "subvenciones",
+  "Fondo de Compensación Interportuario",
+  "Nokia",
+  "Awake.AI"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "tecnologia",
+  "empresas"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2024-12-21",
+   "text": "El BOE publica el extracto de la convocatoria"
+  },
+  {
+   "date": "2025-12-19",
+   "text": "Se resuelve la admisión: 116 solicitudes"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Se publica la propuesta de resolución provisional"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Puertos 4.0 propone 10,9 millones en ayudas para 28 proyectos de tecnología portuaria",
+ "why": "Es dinero de los propios puertos para tecnología que aún no se vende. Lo que se elige indica dónde ven el problema: escalas, seguridad, energía y contenedores. Ninguno de los 28 se centra en el pasajero."
+}
