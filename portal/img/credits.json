@@ -1052,5 +1052,20 @@
   "width": 4810,
   "height": 2782,
   "openverse_id": ""
+ },
+ "tranvia-jaen-las-batallas": {
+  "query": "",
+  "title": "Jaén - Tranvía en Las Batallas",
+  "creator": "Rlinx",
+  "creator_url": "",
+  "license": "CC BY",
+  "license_version": "3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Ja%C3%A9n_-_Tranv%C3%ADa_en_Las_Batallas.JPG",
+  "provider": "wikimedia",
+  "width": 1280,
+  "height": 720,
+  "openverse_id": "",
+  "modificada": "personas del fondo difuminadas"
  }
 }

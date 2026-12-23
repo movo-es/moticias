@@ -19,7 +19,13 @@
   "place": "Jaén"
  },
  "id": "el-tranvia-de-jaen-vuelve-a-llevar-viajeros-quince-anos-desp-k4td",
- "image": null,
+ "image": {
+  "src": "img/tranvia-jaen-las-batallas.jpg",
+  "alt": "Tranvía de Jaén en la parada de Las Batallas durante su primera prueba, en febrero de 2011 (imagen de archivo)",
+  "credit": "Rlinx (Wikimedia Commons), modificada: personas del fondo difuminadas",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ja%C3%A9n_-_Tranv%C3%ADa_en_Las_Batallas.JPG"
+ },
  "importancia": 3,
  "importancia_agente": 3,
  "key_data": [
@@ -59,8 +65,8 @@
  ],
  "next": "El horario puede ajustarse según la demanda. Los primeros datos de viajeros dirán cuál de las dos previsiones se acerca más; no hay fecha publicada para ellos.",
  "origen": "gestor",
- "published_at": "2026-12-23T16:33:00+01:00",
- "published_time": "16:33",
+ "published_at": "2026-12-23T17:15:45+01:00",
+ "published_time": "17:15",
  "relevance": "MEDIA",
  "relevance_for": "Administraciones que financian metros y tranvías, operadores de transporte urbano, consorcios metropolitanos y ayuntamientos que comparten déficit con su comunidad autónoma.",
  "review_note": "Datos de la línea, tarifas, inversión y reparto del déficit, de la nota oficial de la Junta del 21 de diciembre. La apertura efectiva y el horario, de dos medios que coinciden. El importe del contrato de operación, de un medio profesional. El coste neto es el de la tabla 4 del anexo 8: de 7,98 a 8,44 millones al año entre 2026 y 2029, sin IVA y anterior a la adjudicación.",
@@ -118,7 +124,7 @@
    "url": "https://www.interempresas.net/Ferrocarril/633635-Grupo-Ruiz-y-Grupo-Barraqueiro-reactivaran-el-tranvia-de-Jaen-tras-15-anos-sin-servicio.html"
   }
  ],
- "status": "pendiente",
+ "status": "publicado",
  "submodo": "urbano",
  "subsector": "urbano",
  "subtitle": "La línea, de 4,8 kilómetros, arranca con cinco vehículos y dos previsiones muy distintas: 1,5 millones de viajeros al año según la Junta y 476.000 en su propio plan de transporte",
