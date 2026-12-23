@@ -1,0 +1,162 @@
+{
+ "actors": "La Junta de Andalucía, que ha recuperado la línea y asume el 75 % del déficit; el Ayuntamiento de Jaén, que paga el 25 % del déficit; y la unión temporal de Grupo Ruiz y Grupo Barraqueiro, que lo opera.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "El tranvía de Jaén lleva viajeros desde las 13:00 de este miércoles, 23 de diciembre, quince años después de que el servicio se suspendiera a las pocas semanas de empezar. La línea mide 4,8 kilómetros, tiene diez paradas entre la plaza de la Constitución y los talleres de Vaciacostales y sale con cinco vehículos, según la [Junta de Andalucía](https://www.juntadeandalucia.es/presidencia/portavoz/infraestructuras/221569/tranviadejaen/inauguracion/servicio/dotacion/JuntadeAndalucia). La hora de apertura la dan [El Mira](https://www.elmira.es/articulo/jaen/jaen-puede-mirar-ciudades-como-madrid-burdeos-sevilla-juanma-moreno-inaugura-tranvia-15-anos-espera/20261223134154637029.html) y [Crónica de Andalucía](https://cronicadeandalucia.com/andalucia/puesta-en-marcha-tranvia-jaen-2026/).\n\n## Horario y billete\n\nLos tranvías circulan de 6:30 a 23:00 de lunes a jueves, domingos y festivos, y hasta las 2:00 los viernes, los sábados y las vísperas de festivo. El Mira añade una frecuencia de diez minutos y avisa de que el horario podrá ajustarse a la demanda.\n\nEl billete sencillo en papel cuesta 1,35 euros. Con la tarjeta del Consorcio de Transporte Metropolitano el viaje sale por 49 céntimos, gracias a una bonificación adicional del 40 %; sin ella serían 82.\n\n## Quién lo opera y quién lo paga\n\nLa operación corre a cargo de una unión temporal de Grupo Ruiz y el portugués Grupo Barraqueiro. El contrato, firmado a mediados de mayo, vale unos 13,2 millones de euros y dura cuatro años, con uno más de prórroga posible, según [Urban Transport Magazine](https://www.urban-transport-magazine.com/en/jaen-tramway-operating-contract-awarded-will-passenger-services-finally-start-in-autumn-2026/). La Junta cita una cifra mayor, 33 millones, porque suma los contratos de operación y los de mantenimiento.\n\nEl convenio reparte el déficit de explotación: el 75 % para la Consejería de Fomento y el 25 % para el Ayuntamiento. La Junta calcula en más de 40 millones lo invertido para recuperar la línea y en más de 160 millones el total, con la construcción incluida.\n\n## Dos previsiones de demanda\n\nLa Junta espera más de 1,5 millones de viajeros al año. El [análisis económico](https://www.juntadeandalucia.es/sites/default/files/inline-files/2025/07/9%20PTMAJ_Anexo8_An%C3%A1lisis%20Econ%C3%B3mico%20del%20Tranv%C3%ADa%20de%20Ja%C3%A9n.pdf) de su propio Plan de Transporte Metropolitano del Área de Jaén trabaja con otra cifra: unos 476.000, elegida «como criterio de prudencia», y advierte de que los datos de demanda tienen gran incertidumbre. Con ese número de viajeros, el plan estima unos ingresos de 390.000 euros al año y un coste neto de unos 8 millones anuales entre 2026 y 2029.\n\nLa diferencia importa porque el déficit lo pagan dos administraciones. MOTICIAS examinó esas cuentas en noviembre, en [«La cuenta que paró el tranvía»](https://www.moticias.com/la-cuenta-que-paro-el-tranvia-pv2n/).",
+ "campaign": null,
+ "cola_tema": 342,
+ "date": "2026-12-23",
+ "encargo_gestor": 132,
+ "event_date": "2026-12-23",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "foto_candidata": "https://www.flickr.com/photos/vreimunde/5433754632/ (vías del tranvía en Jaén, 2011; vreimunde, CC BY 2.0; sin mirar: Flickr limitaba las descargas el 23-12-2026)",
+ "geo": {
+  "lat": 37.7796,
+  "lon": -3.7849,
+  "place": "Jaén"
+ },
+ "id": "el-tranvia-de-jaen-vuelve-a-llevar-viajeros-quince-anos-desp-k4td",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Línea",
+   "source": "Junta de Andalucía, 21-12-2026",
+   "value": "4,8 km, 10 paradas y 5 tranvías"
+  },
+  {
+   "label": "Billete",
+   "source": "Junta de Andalucía, 21-12-2026",
+   "value": "1,35 € en papel; 0,49 € con tarjeta del Consorcio"
+  },
+  {
+   "label": "Operación y mantenimiento",
+   "source": "Junta de Andalucía, 21-12-2026",
+   "value": "33 M€ adjudicados en varios contratos"
+  },
+  {
+   "label": "Contrato de operación",
+   "source": "Urban Transport Magazine, 2-6-2026",
+   "value": "Unos 13,2 M€ por 4 años, más 1 de prórroga"
+  },
+  {
+   "label": "Demanda anual prevista",
+   "source": "Junta de Andalucía, 21-12-2026, y Plan de Transporte Metropolitano del Área de Jaén, anexo 8",
+   "value": "Más de 1,5 millones (Junta) o unos 476.000 (plan metropolitano)"
+  }
+ ],
+ "key_fact": "4,8 km, diez paradas y cinco tranvías; billete de 1,35 euros, o 49 céntimos con tarjeta",
+ "kicker": "Tranvía · Jaén",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "metro-tranvia"
+ ],
+ "next": "El horario puede ajustarse según la demanda. Los primeros datos de viajeros dirán cuál de las dos previsiones se acerca más; no hay fecha publicada para ellos.",
+ "origen": "gestor",
+ "published_at": "2026-12-23T16:33:00+01:00",
+ "published_time": "16:33",
+ "relevance": "MEDIA",
+ "relevance_for": "Administraciones que financian metros y tranvías, operadores de transporte urbano, consorcios metropolitanos y ayuntamientos que comparten déficit con su comunidad autónoma.",
+ "review_note": "Datos de la línea, tarifas, inversión y reparto del déficit, de la nota oficial de la Junta del 21 de diciembre. La apertura efectiva y el horario, de dos medios que coinciden. El importe del contrato de operación, de un medio profesional. El coste neto es el de la tabla 4 del anexo 8: de 7,98 a 8,44 millones al año entre 2026 y 2029, sin IVA y anterior a la adjudicación.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "El tranvía de Jaén abre el 23 de diciembre de 2026: 4,8 km, diez paradas, billete de 1,35 euros y dos previsiones de demanda, 1,5 millones o 476.000 viajeros.",
+ "seo_title": "Tranvía de Jaén: horario, precio y quién lo opera",
+ "sources": [
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "Junta de Andalucía",
+   "published": "2026-12-21",
+   "title": "La Junta pondrá en servicio el Tranvía de Jaén el próximo miércoles 23 de diciembre",
+   "url": "https://www.juntadeandalucia.es/presidencia/portavoz/infraestructuras/221569/tranviadejaen/inauguracion/servicio/dotacion/JuntadeAndalucia"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "Junta de Andalucía",
+   "published": "",
+   "title": "Plan de Transporte Metropolitano del Área de Jaén. Anexo 8: Análisis económico del tranvía de Jaén (documento sin fecha)",
+   "url": "https://www.juntadeandalucia.es/sites/default/files/inline-files/2025/07/9%20PTMAJ_Anexo8_An%C3%A1lisis%20Econ%C3%B3mico%20del%20Tranv%C3%ADa%20de%20Ja%C3%A9n.pdf"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medio",
+   "outlet": "El Mira",
+   "published": "2026-12-23",
+   "title": "«Jaén ya puede mirar de tú a tú a ciudades como Madrid, Burdeos o Sevilla»: Juanma Moreno inaugura el tranvía tras 15 años de espera",
+   "url": "https://www.elmira.es/articulo/jaen/jaen-puede-mirar-ciudades-como-madrid-burdeos-sevilla-juanma-moreno-inaugura-tranvia-15-anos-espera/20261223134154637029.html"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medio",
+   "outlet": "Crónica de Andalucía",
+   "published": "2026-12-23",
+   "title": "Jaén estrena su tranvía tras más de quince años de espera",
+   "url": "https://cronicadeandalucia.com/andalucia/puesta-en-marcha-tranvia-jaen-2026/"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medio",
+   "outlet": "Urban Transport Magazine",
+   "published": "2026-06-02",
+   "title": "Jaén Tramway: Operating contract awarded – will passenger services finally start in autumn 2026?",
+   "url": "https://www.urban-transport-magazine.com/en/jaen-tramway-operating-contract-awarded-will-passenger-services-finally-start-in-autumn-2026/"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medio",
+   "outlet": "Interempresas",
+   "published": "2026-06-03",
+   "title": "Grupo Ruiz y Grupo Barraqueiro reactivarán el tranvía de Jaén tras 15 años sin servicio",
+   "url": "https://www.interempresas.net/Ferrocarril/633635-Grupo-Ruiz-y-Grupo-Barraqueiro-reactivaran-el-tranvia-de-Jaen-tras-15-anos-sin-servicio.html"
+  }
+ ],
+ "status": "pendiente",
+ "submodo": "urbano",
+ "subsector": "urbano",
+ "subtitle": "La línea, de 4,8 kilómetros, arranca con cinco vehículos y dos previsiones muy distintas: 1,5 millones de viajeros al año según la Junta y 476.000 en su propio plan de transporte",
+ "summary": "El tranvía de Jaén presta servicio desde el 23 de diciembre a las 13:00: 4,8 kilómetros, diez paradas y cinco vehículos. Lo operan Grupo Ruiz y Grupo Barraqueiro. La Junta paga el 75 % del déficit y el Ayuntamiento, el 25 %. La Junta espera más de 1,5 millones de viajeros al año; su plan metropolitano, por prudencia, calculó 476.000.",
+ "tags": [
+  "Tranvía de Jaén",
+  "Junta de Andalucía",
+  "Grupo Ruiz",
+  "Grupo Barraqueiro",
+  "Ayuntamiento de Jaén",
+  "tranvía"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras"
+ ],
+ "territorios": [
+  "andalucia"
+ ],
+ "timeline": [
+  {
+   "date": "2011-05-03",
+   "text": "El tranvía empieza a circular en pruebas con pasajeros; poco después se suspende"
+  },
+  {
+   "date": "2026-05",
+   "text": "Se firma el contrato de operación con Grupo Ruiz y Grupo Barraqueiro"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Empiezan las pruebas en blanco, sin viajeros"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Primer servicio comercial, a las 13:00"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El tranvía de Jaén vuelve a llevar viajeros quince años después de pararse",
+ "why": "Pone a prueba con viajeros reales una línea parada desde 2011. Si la demanda se acerca más al plan metropolitano que a la previsión anunciada, el déficit que se reparten Junta y Ayuntamiento será mayor."
+}
