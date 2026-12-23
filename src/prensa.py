@@ -113,7 +113,7 @@ def resumen():
 
 
 def ensayos():
-    """Notas que Amarantia ha mandado en ensayo (api/amarantia.py): se valoran y se cuentan; ni se publican ni se envían."""
+    """Notas que Amarantia (api/amarantia.py) y la agencia (api/agencia.py) han mandado en ensayo: se valoran y se cuentan; ni se publican ni se envían."""
     try:
         return BD.leer("prensa_pedidos_ensayo", select="id,origen,organizacion,titulo,ficticio,asesor,recomendacion,estado,recibido_at",
                        order="recibido_at.desc", limit="15")

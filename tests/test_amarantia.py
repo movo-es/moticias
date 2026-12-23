@@ -19,7 +19,8 @@ def actualizar(tabla, f, c):
     TOCADAS.add(tabla)
     x = [y for y in FILAS if y["id"] == f["id"][3:]][0]; x.update(c); return [dict(x)]
 M.BD.leer, M.BD.insertar, M.BD.actualizar, M.BD.registrar = leer, insertar, actualizar, lambda *a, **k: None
-M.PV.recuento = lambda *a, **k: {"individual": 40, "periodistas": 30, "redacciones": 10, "medios": 12, "nombres_medios": ["Medio Secreto"]}
+import prensa_valor as PV
+PV.recuento = lambda *a, **k: {"individual": 40, "periodistas": 30, "redacciones": 10, "medios": 12, "nombres_medios": ["Medio Secreto"]}
 LLAVE = "x" * 40
 os.environ["AMARANTIA_LLAVE"] = LLAVE
 CAB = {"Authorization": "Bearer " + LLAVE, "Clave-Repeticion": "nota-00000001"}

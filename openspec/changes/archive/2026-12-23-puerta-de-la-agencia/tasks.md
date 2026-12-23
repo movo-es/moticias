@@ -1,0 +1,4 @@
+- [x] Regla de tragedia, probada con los titulares reales del 22-11 al 23-12-2026 (solo marca el del accidente de Urda con 69 fallecidos)
+- [x] `api/agencia.py` y `tests/test_agencia.py`, con la prueba del contrato y la de que no sale ningún medio
+- [x] Migración 023, aplicada dos veces en una base local; sin llave no se lee nada y nadie borra
+- [x] Lista del gestor, contrato, spec, arquitectura y pendientes al día
