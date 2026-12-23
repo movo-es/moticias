@@ -245,7 +245,7 @@
       <section class="panel"><h3>Tus datos</h3><div class="campos">${[campo('precio', 'Gasóleo en surtidor, €/litro', '0.001', 'Con IVA'), campo('consumo', 'Consumo, litros a los 100 km', '0.1'), campo('km', 'Kilómetros al año', '1'), campo('horas', 'Horas de servicio al año', '1'), campo('personal', 'Conductor, € al año', '1', 'Salario y seguridad social'), campo('indirectos', 'Costes indirectos, %', '0.1')]}</div>
         <h3 style="margin-top:22px">El servicio</h3><div class="campos">${[campo('skm', 'Kilómetros, con los vacíos', '1'), campo('shoras', 'Horas, con las esperas', '0.5')]}</div>
         <p class="pasa"><button type="button" data-hace="costes-inicio">Volver a los datos oficiales</button></p></section></div>
-      <h2>Cómo se calcula</h2><p>Lo que depende de los kilómetros (combustible, urea, neumáticos y taller) se reparte por kilómetro; lo demás, por hora. El gasóleo se calcula sin IVA, con el descuento medio y la devolución del gasóleo profesional que usa el ${fuera(c.url, c.fuente)}.</p>
+      <h2>Cómo se calcula</h2><p>Lo que depende de los kilómetros (combustible, urea, neumáticos y taller) se reparte por kilómetro; lo demás, por hora. El gasóleo se calcula sin IVA, con el descuento medio que usa el ${fuera(c.url, c.fuente)}. Además restamos los ${N(c.gasoleo.devolucion_profesional * 100, 1)} céntimos por litro que hoy recupera el transporte profesional, que esa cuenta no descuenta.</p>
       <p>Es un coste, no un precio: no lleva beneficio ni impuestos, y no decimos a nadie cuánto cobrar.</p>`;
   };
 
