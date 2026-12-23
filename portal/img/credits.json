@@ -1067,5 +1067,20 @@
   "height": 720,
   "openverse_id": "",
   "modificada": "personas del fondo difuminadas"
+ },
+ "camiones-area-a6-valladolid": {
+  "query": "",
+  "title": "Camiones en Castilla y León",
+  "creator": "Xemenendura",
+  "creator_url": "",
+  "license": "CC BY-SA",
+  "license_version": "4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Camiones_en_Castilla_y_Le%C3%B3n.jpg",
+  "provider": "wikimedia",
+  "width": 1280,
+  "height": 651,
+  "openverse_id": "",
+  "modificada": "matrículas y rótulos de empresa difuminados"
  }
 }

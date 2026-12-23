@@ -1,0 +1,243 @@
+{
+ "actors": "Transportistas efectivos, cargadores, transitarios, agencias y operadores logísticos; Tribunal Supremo, Sala de lo Civil; Administraciones contratantes, excluidas de la acción directa.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "El transportista que ha hecho el viaje y no cobra del intermediario puede reclamar el porte al cargador, aunque este ya lo haya pagado. Lo permite desde 2013 la [disposición adicional sexta de la Ley 9/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-7320), y el Tribunal Supremo lo ha confirmado también cuando el intermediario está en concurso de acreedores.\n\nLa regla vuelve a interesar por lo ocurrido en Alemania. Forto, un transitario digital de Berlín valorado en 2.100 millones de dólares en 2022, [pidió la insolvencia](https://www.freightwaves.com/news/forto-berlin-digital-freight-forwarder-once-valued-at-2-1-billion-files-for-insolvency) a mediados de diciembre. No consta que haya transportistas españoles afectados. El caso sirve para revisar qué pasaría aquí con los portes ya hechos.\n\n## La regla\n\nLa ley se refiere a los transportes terrestres contratados con intermediación. Si quien contrató al transportista no le paga, este tiene «acción directa por la parte impagada» contra el cargador principal y contra todos los que le precedan en la cadena de subcontratación.\n\nSon tres condiciones: que el reclamante haya hecho el transporte, que haya un intermediario y que quede precio sin pagar. El texto no exige demandar antes al intermediario ni pone como límite lo que el cargador le deba todavía.\n\n**Quién es el cargador.** La [Ley 15/2009](https://www.boe.es/buscar/act.php?id=BOE-A-2009-18004) llama así a quien contrata el transporte en nombre propio. Los transitarios, las agencias y los operadores logísticos solo pueden contratar en nombre propio. Por eso el intermediario es porteador para su cliente y cargador para el transportista al que subcontrata.\n\n## Pagar dos veces\n\nEl Supremo fijó su criterio en la [sentencia 644/2017](https://www.civil-mercantil.com/sites/civil-mercantil.com/files/NCJ062873.pdf), de 24 de noviembre. Un transportista reclamaba 25.575,80 euros a una empresa de logística que ya había pagado al intermediario. El tribunal confirmó la condena.\n\nLa ley, según esa sentencia, convierte al cargador principal y a los subcontratistas intermedios en «garantes solidarios del pago». Haber pagado al intermediario no libera. Quien paga por segunda vez puede reclamar después al intermediario.\n\nLa [sentencia 248/2019](https://civil-mercantil.com/sites/civil-mercantil.com/files/NCJ064032.pdf), de 6 de mayo, repitió la doctrina con una fábrica de celulosa. Había abonado todo lo que debía a su proveedor de madera y tuvo que responder de 12.827,88 euros en portes. El Supremo habla de «un régimen que posibilita el doble pago».\n\n## Con concurso\n\nEl 29 de diciembre de 2020 el tribunal resolvió dos asuntos con un mismo intermediario, Cotransa, en concurso desde enero de 2015. En los dos, el cargador había pagado antes todos los portes.\n\nEn la [sentencia 699/2020](https://www.civil-mercantil.com/sites/civil-mercantil.com/files/NCJ065241.pdf) se discutían 13.276,60 euros. En la [695/2020](https://www.civil-mercantil.com/sites/civil-mercantil.com/files/NCJ065341.pdf), 8.397,98 euros que reclamaban seis transportistas. El Supremo dio la razón a los transportistas en ambas. Como el cargador ya no debía nada al intermediario, razonó, «no hay ningún crédito en la masa activa del concurso que pueda verse afectado».\n\nCuando el cargador no ha pagado todavía, la acción [también procede](https://www.civil-mercantil.com/accion-directa-transportista-efectivo-concurso-acreedores-porteador-intermedio.html): responde como garante. Una sentencia de [3 de marzo de 2021](https://www.garrigues.com/es_ES/noticia/tribunal-supremo-avala-ejercicio-accion-directa-parte-transportista-cargador-principal) volvió a avalar la reclamación con el intermediario en concurso.\n\nLa consecuencia es práctica. El transportista puede dirigirse a una empresa solvente en lugar de esperar al reparto del concurso. El cargador que paga dos veces conserva su derecho contra el intermediario, pero, en nuestra lectura, lo tendrá que hacer valer como un acreedor más.\n\n## Fuera de España\n\nLa acción directa alcanza también a transportes internacionales, con matices. En la sentencia 882/2025, de 3 de junio, el Supremo la aplicó a un envío de vino desde Albacete y Ciudad Real hasta Londres. La reclamación era de 25.000 euros más intereses, y el subcontratista que debía pagar había entrado en concurso.\n\nEl convenio internacional del transporte por carretera, el CMR, no regula esta acción. El tribunal entendió que tampoco la impide y aplicó la ley española, según el [comentario publicado en la revista InDret](https://indret.com/wp-content/uploads/2025/07/1956-numerat.pdf) por el catedrático Tomás Rubio Garrido.\n\nHay un límite que conviene leer con atención. Las empresas demandante y demandadas eran españolas, y la acción se dirigió contra las que estaban en España, no contra el cliente británico. El propio comentario deja abierto qué ocurriría si las partes hubieran pactado otra ley. No se puede dar por hecho que un transportista español cobre por esta vía de un cargador alemán.\n\n## La excepción\n\nLa norma excluye un supuesto de la contratación pública y remite a la ley de contratos de 2011, ya sustituida. La vigente [Ley 9/2017](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902) mantiene la regla en su artículo 215.8: los subcontratistas no tienen acción directa frente a la Administración contratante por lo que les deba el contratista.\n\nQueda una salida. El órgano de contratación puede prever en los pliegos pagos directos a los subcontratistas. Si no lo ha hecho, el transportista subcontratado para un servicio público no puede reclamar a la Administración por esta vía.\n\n## Qué revisar\n\n**El cargador, antes de contratar.** El Supremo señala en varias sentencias cuál es su defensa: «prohibir en el contrato de transporte su subcontratación». Si la admite, la cautela razonable es saber quién hará el viaje y pedir prueba de que ha cobrado antes de liquidar al intermediario. La ley no obliga a hacerlo, pero el riesgo de no hacerlo es suyo.\n\n**La autorización del intermediario.** La [Ley de Ordenación de los Transportes Terrestres](https://www.boe.es/buscar/act.php?id=BOE-A-1987-17803) exige, con algunas excepciones, autorización de operador de transporte a quien intermedia en el transporte de mercancías por carretera. Tenerla no garantiza que vaya a pagar.\n\n**El transportista, antes de cargar.** Le conviene saber quién es el cargador principal y conservar la documentación que prueba que hizo el viaje y qué precio pactó. Sin esos dos datos la acción existe, pero es difícil de ejercer.\n\n**El plazo.** El obligado al pago incurre en mora a los treinta días. Las acciones del contrato de transporte prescriben, con carácter general, en un año. Para reclamar el precio, el cómputo arranca a los tres meses de celebrar el contrato, o cuando la acción pueda ejercitarse si es más tarde. Una reclamación por escrito lo suspende.\n\nNinguna de las cuatro sentencias que hemos leído completas dice qué plazo rige la acción directa contra el cargador. El comentario de InDret lo plantea como duda. Lo prudente es contar con el más corto.\n\n## Lo que hay que vigilar\n\n**El concurso de Forto.** El juzgado de Charlottenburg debía nombrar un administrador provisional. No se ha publicado una lista de acreedores que permita saber si hay transportistas entre ellos.\n\n**La ley aplicable.** Falta una sentencia del Supremo sobre un cargador extranjero o un contrato sometido a otra ley. Es la incógnita que más pesa para quien trabaja con plataformas europeas.\n\n*Esta guía es información general y no sustituye al asesoramiento jurídico. Cada reclamación depende del contrato, de las fechas y de la prueba disponible.*\n",
+ "campaign": null,
+ "date": "2026-12-23",
+ "encargo_gestor": 135,
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "sin motivo de importancia (`motivo_importante`)",
+ "geo": {
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "place": "España"
+ },
+ "id": "si-quiebra-el-intermediario-quien-paga-el-porte-accion-dire-k8vd",
+ "image": {
+  "alt": "Tres camiones estacionados junto a la autovía A-6, en la provincia de Valladolid (imagen de archivo; matrículas y rótulos difuminados)",
+  "credit": "Xemenendura",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Camiones_en_Castilla_y_Le%C3%B3n.jpg",
+  "src": "img/camiones-area-a6-valladolid.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Norma que da la acción directa",
+   "source": "BOE, 5-7-2013; sin cambios desde entonces",
+   "value": "Ley 9/2013, disposición adicional sexta"
+  },
+  {
+   "label": "Reclamación en la sentencia 644/2017",
+   "source": "Tribunal Supremo, 24-11-2017",
+   "value": "25.575,80 €, con el intermediario ya pagado"
+  },
+  {
+   "label": "Reclamación en la sentencia 248/2019",
+   "source": "Tribunal Supremo, 6-5-2019",
+   "value": "12.827,88 €, con el intermediario ya pagado"
+  },
+  {
+   "label": "Reclamaciones con el intermediario en concurso",
+   "source": "Tribunal Supremo, sentencias 699/2020 y 695/2020, 29-12-2020",
+   "value": "13.276,60 € y 8.397,98 €"
+  },
+  {
+   "label": "Reclamación en un transporte internacional",
+   "source": "Tribunal Supremo, sentencia 882/2025, 3-6-2025, según InDret 3/2025",
+   "value": "25.000 € más intereses"
+  },
+  {
+   "label": "Prescripción general de las acciones del transporte",
+   "source": "Ley 15/2009, art. 79",
+   "value": "1 año"
+  },
+  {
+   "label": "Mora en el pago del transporte",
+   "source": "Ley 15/2009, art. 41",
+   "value": "A los 30 días"
+  }
+ ],
+ "key_fact": "El cargador responde del porte impagado aunque ya lo haya pagado al intermediario (Supremo, sentencias 644/2017, 248/2019, 695/2020 y 699/2020)",
+ "kicker": "Referencia · Transporte de mercancías",
+ "kind": "reportaje",
+ "medio": "tierra",
+ "modo": "logistica",
+ "modos": [
+  "mercancias-carretera"
+ ],
+ "next": "Falta que el Supremo aclare qué ocurre con un cargador extranjero o con un contrato sometido a otra ley. En Berlín, el juzgado debe decidir sobre la insolvencia de Forto.",
+ "origen": "gestor",
+ "published_at": "2026-12-23T20:17:00+01:00",
+ "published_time": "20:17",
+ "relevance": "ALTA",
+ "relevance_for": "Empresas de transporte de mercancías por carretera, autónomos, cargadores industriales y comerciales, transitarios, operadores logísticos y sus asesores jurídicos.",
+ "review_note": "Los artículos se han leído en los textos consolidados del BOE. Las sentencias de 2017, 2019 y 2020 se han leído completas en la reproducción de una editorial jurídica; la de marzo de 2021 y la 882/2025, a través de comentarios jurídicos, no en su texto original. La lectura sobre el derecho del cargador en el concurso es de MOTICIAS. No consta que la insolvencia de Forto afecte a transportistas españoles.",
+ "risk": "rutinaria",
+ "section": "logistica",
+ "seo_description": "Qué dice la Ley 9/2013 sobre la acción directa del transportista contra el cargador, qué ha resuelto el Supremo y qué comprobar antes de contratar.",
+ "seo_title": "Quién paga el porte si quiebra el intermediario",
+ "sources": [
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2013-07-05",
+   "title": "Ley 9/2013, de 4 de julio, disposición adicional sexta",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-7320"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2009-11-12",
+   "title": "Ley 15/2009, de 11 de noviembre, del contrato de transporte terrestre de mercancías, artículos 4, 5, 6, 41 y 79",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-18004"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "1987-07-31",
+   "title": "Ley 16/1987, de Ordenación de los Transportes Terrestres, artículo 119",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-17803"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2017-11-09",
+   "title": "Ley 9/2017, de Contratos del Sector Público, artículo 215 y disposición adicional quincuagésima primera",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "otro",
+   "outlet": "Tribunal Supremo (texto íntegro en CEF Civil Mercantil)",
+   "published": "2017-11-24",
+   "title": "Sentencia 644/2017, de 24 de noviembre, recurso 3640/2016",
+   "url": "https://www.civil-mercantil.com/sites/civil-mercantil.com/files/NCJ062873.pdf"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "otro",
+   "outlet": "Tribunal Supremo (texto íntegro en CEF Civil Mercantil)",
+   "published": "2019-05-06",
+   "title": "Sentencia 248/2019, de 6 de mayo, recurso 641/2017",
+   "url": "https://civil-mercantil.com/sites/civil-mercantil.com/files/NCJ064032.pdf"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "otro",
+   "outlet": "Tribunal Supremo (texto íntegro en CEF Civil Mercantil)",
+   "published": "2020-12-29",
+   "title": "Sentencia 699/2020, de 29 de diciembre, recurso 1930/2018",
+   "url": "https://www.civil-mercantil.com/sites/civil-mercantil.com/files/NCJ065241.pdf"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "otro",
+   "outlet": "Tribunal Supremo (texto íntegro en CEF Civil Mercantil)",
+   "published": "2020-12-29",
+   "title": "Sentencia 695/2020, de 29 de diciembre, recurso 4529/2017",
+   "url": "https://www.civil-mercantil.com/sites/civil-mercantil.com/files/NCJ065341.pdf"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medio",
+   "outlet": "CEF Civil Mercantil",
+   "published": "2021-02-26",
+   "title": "Acción directa del transportista efectivo y concurso del porteador intermedio",
+   "url": "https://www.civil-mercantil.com/accion-directa-transportista-efectivo-concurso-acreedores-porteador-intermedio.html"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "otro",
+   "outlet": "Garrigues",
+   "published": "2021-05-26",
+   "title": "El Tribunal Supremo avala el ejercicio de la acción directa por parte del transportista contra el cargador principal",
+   "url": "https://www.garrigues.com/es_ES/noticia/tribunal-supremo-avala-ejercicio-accion-directa-parte-transportista-cargador-principal"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "otro",
+   "outlet": "InDret, revista para el análisis del Derecho",
+   "published": "2025-07",
+   "title": "Comentario de Tomás Rubio Garrido a la sentencia 882/2025, de 3 de junio, sobre la acción directa en un transporte internacional",
+   "url": "https://indret.com/wp-content/uploads/2025/07/1956-numerat.pdf"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medio",
+   "outlet": "FreightWaves",
+   "published": "2026-12-17",
+   "title": "Solicitud de insolvencia de Forto en Berlín (en inglés)",
+   "url": "https://www.freightwaves.com/news/forto-berlin-digital-freight-forwarder-once-valued-at-2-1-billion-files-for-insolvency"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "logistica-tierra",
+ "subsector": "carretera",
+ "subtitle": "La ley española deja al transportista reclamar a quien encargó el envío, aunque ya hubiera pagado. El Supremo lo ha confirmado con el intermediario en concurso y en un viaje a Londres",
+ "summary": "El transportista que ha hecho un viaje y no cobra del intermediario puede reclamar el porte al cargador principal y a los demás eslabones de la cadena. Lo prevé la Ley 9/2013. El Tribunal Supremo admite la reclamación aunque el cargador ya hubiera pagado, también con el intermediario en concurso, y en 2025 la aplicó a un transporte internacional entre empresas españolas. No cabe frente a la Administración contratante. El cargador se protege prohibiendo la subcontratación o comprobando que el transportista ha cobrado.",
+ "tags": [
+  "acción directa",
+  "cargador",
+  "transportista efectivo",
+  "operador de transporte",
+  "subcontratación",
+  "Ley 9/2013",
+  "Tribunal Supremo",
+  "Forto"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion",
+  "empresas"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2013-07-05",
+   "text": "El BOE publica la Ley 9/2013, con la acción directa del transportista"
+  },
+  {
+   "date": "2013-07-25",
+   "text": "Entra en vigor la ley"
+  },
+  {
+   "date": "2017-11-24",
+   "text": "El Supremo confirma que el cargador responde aunque ya hubiera pagado al intermediario"
+  },
+  {
+   "date": "2019-05-06",
+   "text": "El Supremo reitera la doctrina en la sentencia 248/2019"
+  },
+  {
+   "date": "2020-12-29",
+   "text": "Dos sentencias admiten la acción con el intermediario en concurso"
+  },
+  {
+   "date": "2021-03-03",
+   "text": "Nueva sentencia favorable al transportista con el intermediario en concurso"
+  },
+  {
+   "date": "2025-06-03",
+   "text": "El Supremo aplica la acción directa a un transporte internacional por carretera"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "Se publica la solicitud de insolvencia del transitario digital Forto en Berlín"
+  }
+ ],
+ "tipo_contenido": "editorial",
+ "title": "Si quiebra el intermediario, el cargador puede acabar pagando el porte dos veces",
+ "why": "Un cargador puede cumplir con su proveedor y tener que pagar otra vez si este no paga a quien hizo el viaje. Para el transportista es la vía para cobrar de una empresa solvente sin esperar al concurso del intermediario."
+}
