@@ -1,0 +1,5 @@
+- [x] Diario de dos páginas, generado con lo del 23-12-2026 y mirado
+- [x] Semanal n.º 1, 24 páginas sin avisos, miradas todas
+- [x] Pruebas (`python3 -I tests/test_revista.py`)
+- [x] Comando, README, spec y mapa del repositorio
+- [x] Prueba enviada a Rainer
