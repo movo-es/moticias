@@ -1,0 +1,125 @@
+{
+    "id": "la-alta-velocidad-al-sur-iguala-sus-viajeros-de-2025-r6qz",
+    "geo": {
+        "lat": 37.3920,
+        "lon": -5.9756,
+        "place": "Sevilla-Santa Justa"
+    },
+    "why": "Muestra lo que cuesta recuperar demanda después de una avería larga: para volver a los viajeros de 2025 en el sur, los operadores rebajaron un 10 % el billete.",
+    "date": "2026-12-23",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "El informe del cuarto trimestre recogerá el corte de Urda y la oferta recortada con la que ha vuelto la línea de Andalucía. No tiene fecha anunciada.",
+    "risk": "rutinaria",
+    "tags": [
+        "CNMC",
+        "alta velocidad",
+        "corredor Madrid–Sevilla",
+        "corredor Madrid–Barcelona",
+        "Renfe",
+        "Captrain",
+        "precios del tren"
+    ],
+    "image": {
+        "alt": "Tren AVE serie 100 de Renfe junto al andén en la estación de Sevilla-Santa Justa (imagen de archivo)",
+        "src": "img/ave-santa-justa-sevilla.jpg",
+        "credit": "CARLOS TEIXIDOR CADENAS",
+        "source": "https://commons.wikimedia.org/wiki/File:AVE_en_Sevilla,_en_la_estaci%C3%B3n_de_Santa_Justa,_tren_Serie_100_de_Renfe.JPG",
+        "license": "CC BY-SA 4.0",
+        "orig_src": "img/ave-santa-justa-sevilla.jpg"
+    },
+    "medio": "tierra",
+    "modos": [
+        "tren-viajeros",
+        "tren-mercancias"
+    ],
+    "temas": [
+        "empresas"
+    ],
+    "title": "La alta velocidad al sur iguala sus viajeros de 2025 con billetes un 10 % más baratos; Barcelona cae un 6 %",
+    "actors": "La Comisión Nacional de los Mercados y la Competencia, que publica los datos; Renfe, Ouigo e Iryo en la alta velocidad; Renfe Mercancías y Captrain en la carga; Adif, que gestiona la red.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Mercado · Alta velocidad",
+    "status": "publicado",
+    "body_md": "La alta velocidad de larga distancia transportó a 10,5 millones de viajeros en el tercer trimestre de 2026, un 2 % menos que en el mismo periodo de 2025 y con un 6 % menos de plazas, según la [nota de la CNMC](https://www.cnmc.es/prensa/informe-trimestral-transporte-20261221) del 21 de diciembre. Los trenes al sur igualaron los tres millones de viajeros del año anterior; para lograrlo, el billete bajó un 10 %. El trimestre termina en septiembre, un mes antes del accidente de Urda.\n\n## Los corredores\n\n- **Madrid–Sevilla**: 1,46 millones de viajeros, un 8 % más, con precios un 17 % más bajos. Recibió viajeros de Madrid–Córdoba, que suben un 7 %.\n- **Madrid–Málaga y Granada**: un 7 % menos de viajeros y un 10 % menos de plazas. La doble vía no volvió hasta el 17 de julio, después de reabrir con una sola el 30 de abril.\n- **Madrid–Barcelona**: 3,34 millones, un 6 % menos, con precios un 7 % más bajos. Las limitaciones temporales de velocidad alargaron el viaje 25 minutos.\n- **Levante**: Alicante pierde un 5 % y Valencia un 2 %, con billetes un 9 % más caros.\n\nEl trayecto completo costó de media, sin IVA, 47 euros a Barcelona, 35 a Málaga y a Alicante, 30 a Sevilla y 29 a Valencia.\n\n## El servicio público\n\nLa Media Distancia de alta velocidad ganó un 5 % de viajeros. Cercanías perdió un 2 % y la Media Distancia convencional, un 9 %. Son los servicios que el Estado paga por contrato.\n\n## Las mercancías\n\nLa carga creció un 1 % en toneladas-kilómetro y un 6,8 % en toneladas. Renfe conserva la mayor cuota, un 26 %, con tendencia a la baja; Captrain le sigue con un 21 %.\n\n## Lo que hay que vigilar\n\nEl cuarto trimestre medirá otra cosa. El accidente del 28 de octubre cortó la línea de Andalucía, que ha vuelto en diciembre con menos trenes y limitaciones de velocidad, como contó MOTICIAS el 16 de diciembre. La rebaja que funcionó en verano tendrá que competir con viajes más largos.",
+    "doc_ref": null,
+    "section": "tierra",
+    "sources": [
+        {
+            "url": "https://www.cnmc.es/prensa/informe-trimestral-transporte-20261221",
+            "kind": "oficial",
+            "title": "El número de viajeros al Sur se recuperó en el tercer trimestre, con precios un 10 % más baratos (INF/DTSP/038/26)",
+            "outlet": "CNMC",
+            "accessed": "2026-12-23",
+            "published": "2026-12-21"
+        }
+    ],
+    "submodo": "ferrocarril",
+    "summary": "La alta velocidad de larga distancia movió 10,5 millones de viajeros entre julio y septiembre, un 2 % menos que un año antes, según la CNMC. Las líneas al sur igualaron sus tres millones de 2025 con billetes un 10 % más baratos. Madrid–Barcelona perdió un 6 % pese a bajar precios. Son datos anteriores al accidente de Urda, que cortó la línea en octubre.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Viajeros de alta velocidad, tercer trimestre",
+            "value": "10,5 millones (−2 %)",
+            "source": "CNMC, 21-12-2026"
+        },
+        {
+            "label": "Viajeros al sur",
+            "value": "3 millones, igual que en 2025, con precios un 10 % más bajos",
+            "source": "CNMC, 21-12-2026"
+        },
+        {
+            "label": "Madrid–Barcelona",
+            "value": "3,34 millones (−6 %) y 25 minutos más de viaje",
+            "source": "CNMC, 21-12-2026"
+        },
+        {
+            "label": "Cuotas en mercancías",
+            "value": "Renfe, 26 %; Captrain, 21 % (toneladas-kilómetro)",
+            "source": "CNMC, 21-12-2026"
+        }
+    ],
+    "key_fact": "3 millones de viajeros al sur, los mismos que en 2025, con precios un 10 % más bajos",
+    "reg_kind": null,
+    "subtitle": "La CNMC cuenta 10,5 millones de viajeros en el tercer trimestre, un 2 % menos, con un 6 % menos de plazas; el corredor catalán tarda 25 minutos más",
+    "timeline": [
+        {
+            "date": "2026-04-30",
+            "text": "La línea de Málaga reabre con una sola vía"
+        },
+        {
+            "date": "2026-07-17",
+            "text": "Vuelve la doble vía"
+        },
+        {
+            "date": "2026-10-28",
+            "text": "Un accidente en Urda corta la línea Madrid–Sevilla"
+        },
+        {
+            "date": "2026-12-21",
+            "text": "La CNMC publica los datos del tercer trimestre"
+        }
+    ],
+    "authority": null,
+    "relevance": "MEDIA",
+    "seo_title": "Alta velocidad: el sur iguala viajeros, Barcelona cae un 6 %",
+    "subsector": "ferrocarril",
+    "event_date": "2026-12-21",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 3,
+    "review_note": "Nota oficial de la CNMC de 21 de diciembre.",
+    "territorios": [
+        "estado"
+    ],
+    "published_at": "2026-12-23T07:35:39+01:00",
+    "relevance_for": "Operadores ferroviarios y de autobús que compiten en esos corredores, aerolíneas, administraciones con servicios ferroviarios contratados y cargadores.",
+    "published_time": "07:35",
+    "tipo_contenido": "noticia",
+    "seo_description": "Datos de la CNMC del tercer trimestre de 2026: viajeros, precios y plazas por corredor de alta velocidad, y reparto del mercado de mercancías.",
+    "taxonomia_manual": true,
+    "importancia_agente": 3
+}

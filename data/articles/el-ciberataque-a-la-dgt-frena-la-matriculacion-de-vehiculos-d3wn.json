@@ -1,0 +1,140 @@
+{
+    "id": "el-ciberataque-a-la-dgt-frena-la-matriculacion-de-vehiculos-d3wn",
+    "geo": {
+        "lat": 40.4168,
+        "lon": -3.7038,
+        "place": "Madrid"
+    },
+    "why": "Un vehículo sin permiso de circulación no puede salir a la carretera, y diciembre concentra entregas que las empresas quieren cerrar antes de fin de año.",
+    "date": "2026-12-23",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "Tráfico restablecerá los servicios de forma progresiva, sin fecha. Si el bloqueo sigue, Fenadismer pedirá a la Administración un sistema de autorizaciones provisionales.",
+    "risk": "rutinaria",
+    "tags": [
+        "DGT",
+        "ciberseguridad",
+        "matriculaciones",
+        "Fenadismer",
+        "Centro Criptológico Nacional",
+        "flota de autobuses"
+    ],
+    "image": {
+        "alt": "Un autocar en carretera (imagen de archivo)",
+        "src": "img/irizar-fabrica.jpg",
+        "credit": "sludgegulper",
+        "source": "https://www.flickr.com/photos/28179929@N08/3959363253",
+        "license": "CC BY-SA 2.0",
+        "orig_src": "img/irizar-fabrica.jpg"
+    },
+    "medio": "tierra",
+    "modos": [
+        "mercancias-carretera",
+        "autobus",
+        "carretera"
+    ],
+    "temas": [
+        "seguridad",
+        "tecnologia"
+    ],
+    "title": "El ciberataque a la DGT frena la matriculación y la transferencia de cientos de vehículos de transporte",
+    "actors": "La Dirección General de Tráfico; el Centro Criptológico Nacional y el Centro de Operaciones de Ciberseguridad de la Administración General del Estado; Fenadismer y las empresas de transporte.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Seguridad · Carretera",
+    "status": "publicado",
+    "body_md": "La Dirección General de Tráfico comunicó el lunes 21 de diciembre que ha sufrido un incidente de ciberseguridad y que varios de sus servicios tendrán limitaciones durante los próximos días. Para el transporte el problema viene de antes. La federación [Fenadismer](https://www.fenadismer.es/el-ciberataque-a-dgt-paraliza-la-matriculacion-y-trasferencia-de-cientos-de-vehiculos-de-transporte/) afirma que las matriculaciones y las transferencias de cientos de vehículos están bloqueadas desde mediados de la semana pasada.\n\n## Lo que se sabe\n\nTráfico trabaja con el Centro Criptológico Nacional y con el Centro de Operaciones de Ciberseguridad de la Administración General del Estado, y recuperará cada servicio cuando compruebe que es seguro, según [Cadena de Suministro](https://www.cadenadesuministro.es/transporte-carretera/el-ciberataque-a-trafico-deja-en-suspenso-cientos-de-tramites-de-matriculacion-y-transferencia-en-el-sector-del-transporte_1520478_102.html). El comunicado no enumera los trámites afectados, no da fecha de recuperación y no aclara si se ha accedido a datos personales, como señala [Información Logística](https://informacionlogistica.com/las-flotas-de-transporte-pendientes-de-la-dgt-tras-el-ciberataque/).\n\nLos más afectados son la aplicación miDGT y la sede electrónica, según fuentes de Tráfico que recoge [WWWhatsnew](https://wwwhatsnew.com/2026/12/22/dgt-ciberataque-midgt-sede-electronica-limitaciones/). De esos sistemas dependen también las bajas de vehículos, los informes previos a una compra de segunda mano y la renovación de los permisos de los conductores profesionales.\n\n## El tamaño\n\nEn noviembre se matricularon en España 3.527 vehículos industriales, autobuses y autocares, un 7,9 % más que un año antes; 410 eran autobuses, autocares o microbuses, según [Anfac](https://anfac.com/las-ventas-de-turismos-siguen-en-auge-y-vuelven-a-superar-las-100-000-unidades-en-noviembre/), Faconauto y Ganvam. A ese ritmo, unos 168 por día laborable, tres jornadas de parada bastan para acumular medio millar de expedientes. A esa cuenta hay que sumar los cambios de titular.\n\n## Qué pide el sector\n\nFenadismer solicitará autorizaciones provisionales si el bloqueo continúa, para que los vehículos ya comprados puedan trabajar. La DGT no se ha pronunciado sobre esa petición en las fuentes consultadas. Es el tercer caso que se conoce en pocos días en entidades ligadas al transporte: Renfe y Aena reconocieron el 18 de diciembre el robo de datos en sus sistemas, como publicó MOTICIAS un día después.",
+    "doc_ref": null,
+    "section": "tierra",
+    "sources": [
+        {
+            "url": "https://www.fenadismer.es/el-ciberataque-a-dgt-paraliza-la-matriculacion-y-trasferencia-de-cientos-de-vehiculos-de-transporte/",
+            "kind": "oficial",
+            "title": "El ciberataque a DGT paraliza la matriculación y trasferencia de cientos de vehículos de transporte",
+            "outlet": "Fenadismer",
+            "accessed": "2026-12-23",
+            "published": "2026-12-22"
+        },
+        {
+            "url": "https://www.cadenadesuministro.es/transporte-carretera/el-ciberataque-a-trafico-deja-en-suspenso-cientos-de-tramites-de-matriculacion-y-transferencia-en-el-sector-del-transporte_1520478_102.html",
+            "kind": "medios",
+            "title": "El ciberataque a Tráfico deja en suspenso cientos de trámites de matriculación y transferencia en el sector del transporte",
+            "outlet": "Cadena de Suministro",
+            "accessed": "2026-12-23",
+            "published": "2026-12-22"
+        },
+        {
+            "url": "https://informacionlogistica.com/las-flotas-de-transporte-pendientes-de-la-dgt-tras-el-ciberataque/",
+            "kind": "medios",
+            "title": "Las flotas de transporte, pendientes de la DGT tras el ciberataque",
+            "outlet": "Información Logística",
+            "accessed": "2026-12-23",
+            "published": "2026-12-22"
+        },
+        {
+            "url": "https://wwwhatsnew.com/2026/12/22/dgt-ciberataque-midgt-sede-electronica-limitaciones/",
+            "kind": "medios",
+            "title": "La DGT sufre un ciberataque y limita miDGT y su sede electrónica en plena operación de Navidad",
+            "outlet": "WWWhatsnew",
+            "accessed": "2026-12-23",
+            "published": "2026-12-22"
+        },
+        {
+            "url": "https://anfac.com/las-ventas-de-turismos-siguen-en-auge-y-vuelven-a-superar-las-100-000-unidades-en-noviembre/",
+            "kind": "oficial",
+            "title": "Las ventas de turismos siguen en auge y vuelven a superar las 100.000 unidades en noviembre",
+            "outlet": "Anfac",
+            "accessed": "2026-12-23",
+            "published": "2026-12-01"
+        }
+    ],
+    "submodo": "carretera",
+    "summary": "La Dirección General de Tráfico comunicó el 21 de diciembre un incidente de ciberseguridad que limita sus servicios. La federación de transportistas Fenadismer asegura que las matriculaciones y transferencias de cientos de vehículos de transporte llevan paradas desde mediados de la semana anterior. Tráfico trabaja con el Centro Criptológico Nacional y no ha dicho cuándo volverá la normalidad ni qué trámites están afectados.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Vehículos de transporte afectados",
+            "value": "Cientos, sin cifra exacta",
+            "source": "Fenadismer, 22-12-2026"
+        },
+        {
+            "label": "Matriculaciones de industriales y autobuses en noviembre",
+            "value": "3.527, de ellas 410 autobuses, autocares y microbuses",
+            "source": "Anfac, Faconauto y Ganvam, 1-12-2026"
+        }
+    ],
+    "key_fact": "Cientos de vehículos de transporte pendientes de papeles, según Fenadismer",
+    "reg_kind": null,
+    "subtitle": "Fenadismer sitúa el bloqueo a mediados de la semana pasada y pedirá autorizaciones provisionales si continúa; Tráfico no da fecha para recuperar el servicio",
+    "timeline": [
+        {
+            "date": "2026-12-21",
+            "text": "La DGT hace público el incidente de ciberseguridad"
+        },
+        {
+            "date": "2026-12-22",
+            "text": "Fenadismer denuncia el bloqueo de matriculaciones y transferencias"
+        }
+    ],
+    "authority": null,
+    "relevance": "ALTA",
+    "seo_title": "Ciberataque a la DGT: vehículos de transporte sin matricular",
+    "subsector": "carretera",
+    "event_date": "2026-12-21",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Incidente reconocido por la propia DGT y efecto descrito por la federación en su web. No se recogen las informaciones sin confirmar sobre extracción de datos.",
+    "territorios": [
+        "estado"
+    ],
+    "published_at": "2026-12-23T07:35:39+01:00",
+    "relevance_for": "Empresas de autobús y de mercancías con vehículos pendientes de matricular o de cambiar de titular, concesionarios, carroceros, gestorías y financieras.",
+    "published_time": "07:35",
+    "tipo_contenido": "noticia",
+    "seo_description": "El incidente en Tráfico frena la matriculación y el cambio de titular de cientos de vehículos de transporte, según Fenadismer. Qué se sabe y qué falta.",
+    "taxonomia_manual": true,
+    "importancia_agente": 4
+}

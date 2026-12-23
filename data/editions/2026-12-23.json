@@ -1,0 +1,146 @@
+{
+    "date": "2026-12-23",
+    "number": 47,
+    "ticker": [
+        {
+            "ref": "BOE-A-2026-26991",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26991",
+            "text": "El CSIC analizará los carriles fracturados del accidente de Adamuz"
+        },
+        {
+            "ref": "BOE-B-2026-42140",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42140",
+            "text": "Carreteras licita el firme de 16 kilómetros de la A-4 en Jaén"
+        },
+        {
+            "ref": "BOE-B-2026-42138",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42138",
+            "text": "Adif licita obras en terraplenes inestables de la línea Alcázar de San Juan–Cádiz"
+        },
+        {
+            "ref": "BOE-B-2026-42137",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42137",
+            "text": "Adjudicada la reforma ambiental de la avenida de Alfonso Molina, en A Coruña"
+        },
+        {
+            "ref": "BOE-B-2026-42166",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42166",
+            "text": "Expropiaciones para renovar la vía Bilbao–Santander entre Karrantza y Aranguren"
+        },
+        {
+            "ref": "BOE-B-2026-42165",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42165",
+            "text": "A información pública el enlace de la A-2 con la AP-7 al norte de Figueres"
+        },
+        {
+            "ref": "BOE-B-2026-42139",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42139",
+            "text": "Adif formaliza por 3,6 millones la atención especializada en estaciones"
+        },
+        {
+            "ref": "BOE-B-2026-42141",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42141",
+            "text": "Control de la obra del firme de la V-30 en Valencia"
+        },
+        {
+            "ref": "BOE-B-2026-42142",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42142",
+            "text": "Adif corrige el concurso de ensayos de su laboratorio central"
+        },
+        {
+            "ref": "BOE-B-2026-42167",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42167",
+            "text": "Piden una concesión para explotar los silos de aceite del muelle 7 de Málaga"
+        }
+    ],
+    "lead_id": "el-csic-ensayara-los-carriles-rotos-de-adamuz-seis-meses-a7gs",
+    "document": {
+        "ref": "Acuerdo AITAT–CSIC (BOE-A-2026-26991)",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26991",
+        "date": "2026-12-23",
+        "title": "El encargo al CSIC para averiguar cómo se rompieron los carriles de Adamuz",
+        "kicker": "Documento del día · Acuerdo",
+        "source": "Boletín Oficial del Estado",
+        "summary": "La autoridad de accidentes encomienda los ensayos al Centro Nacional de Investigaciones Metalúrgicas, por 53.454,99 euros.\nHay tres fases: inspección sin alterar las piezas, corte de probetas y pruebas sobre ellas.\nSe cortarán dos juegos equivalentes, uno de ellos reservado para contrastar resultados.\nEl traslado de los carriles necesita la autorización del juzgado de Montoro.\nLos trabajos duran seis meses desde la entrega; el encargo, hasta el 31 de diciembre de 2027."
+    },
+    "boe_range": [
+        "2026-12-23",
+        "2026-12-23"
+    ],
+    "closed_at": "07:35",
+    "boe_series": {
+        "2026-12-08": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-12-09": {
+            "lic": 7,
+            "disp": 7,
+            "total": 23
+        },
+        "2026-12-10": {
+            "lic": 4,
+            "disp": 3,
+            "total": 13
+        },
+        "2026-12-11": {
+            "lic": 5,
+            "disp": 2,
+            "total": 10
+        },
+        "2026-12-12": {
+            "lic": 0,
+            "disp": 3,
+            "total": 4
+        },
+        "2026-12-14": {
+            "lic": 18,
+            "disp": 1,
+            "total": 27
+        },
+        "2026-12-15": {
+            "lic": 11,
+            "disp": 4,
+            "total": 29
+        },
+        "2026-12-16": {
+            "lic": 5,
+            "disp": 0,
+            "total": 12
+        },
+        "2026-12-17": {
+            "lic": 21,
+            "disp": 2,
+            "total": 25
+        },
+        "2026-12-18": {
+            "lic": 7,
+            "disp": 2,
+            "total": 15
+        },
+        "2026-12-19": {
+            "lic": 0,
+            "disp": 4,
+            "total": 4
+        },
+        "2026-12-21": {
+            "lic": 21,
+            "disp": 8,
+            "total": 32
+        },
+        "2026-12-22": {
+            "lic": 17,
+            "disp": 4,
+            "total": 30
+        },
+        "2026-12-23": {
+            "lic": 9,
+            "disp": 8,
+            "total": 25
+        }
+    },
+    "analysis_id": "cuando-trafico-se-apaga-x4jf",
+    "ticker_label": "Boletines",
+    "note_metodologica": "Edición nº 47 de MOTICIAS, cerrada a las 07:35 (CET) del miércoles 23 de diciembre de 2026. Nueve piezas: ocho noticias y un análisis. Se ha barrido el BOE del 23 de diciembre (núm. 317): 25 referencias del sector, 11 de ellas en los boletines. Fuentes primarias abiertas en esta sesión: el acuerdo de la autoridad de accidentes con el CSIC, publicado hoy; el DORA 2027-2031; los Reales Decretos-ley 43/2026 y 45/2026; las leyes 2/2024, 39/2015, 29/1998, 36/2011 y la Ley Concursal; los reglamentos de vehículos y de transportes terrestres; el Esquema Nacional de Seguridad; la nota de la CNMC sobre el tercer trimestre, y las webs del gestor de aeropuertos, de la Comisión Europea y de dos organizaciones del sector. Se apoyan en medios citados en el texto, a falta de la nota o del anuncio original, la licitación de las obras de Barajas, el despido colectivo de una aerolínea, el estudio del eje transversal de Cercanías y el refuerzo de autobuses nocturnos en Madrid; el resultado de la votación del Congreso también procede de medios, y el contenido de los decretos, del BOE. Son cálculos de la redacción, y así se dice en cada pieza, la fecha límite para empezar los viales de Barajas, el calendario de los ensayos de Adamuz y las matriculaciones por día laborable. Las investigaciones de accidentes se citan como investigaciones en curso. El análisis corresponde al ámbito Autobús y carretera, según la rotación, y lleva la declaración de intereses. La búsqueda de noticias y los borradores se apoyan en inteligencia artificial bajo supervisión editorial."
+}

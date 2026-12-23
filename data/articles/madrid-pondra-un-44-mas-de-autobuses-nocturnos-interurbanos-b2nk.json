@@ -1,0 +1,120 @@
+{
+    "id": "madrid-pondra-un-44-mas-de-autobuses-nocturnos-interurbanos-b2nk",
+    "geo": {
+        "lat": 40.4168,
+        "lon": -3.7038,
+        "place": "Madrid"
+    },
+    "why": "Es un aumento de oferta de casi la mitad en líneas que ya concentran más de un tercio de la demanda nocturna, y se anuncia sin dinero adicional.",
+    "date": "2026-12-23",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "Las empresas tienen hasta el 15 de enero para ajustar turnos y vehículos. Falta por conocer el reparto de expediciones por línea y cómo se compensan los kilómetros añadidos.",
+    "risk": "rutinaria",
+    "tags": [
+        "Consorcio Regional de Transportes de Madrid",
+        "autobús interurbano",
+        "autobuses nocturnos",
+        "Comunidad de Madrid",
+        "Alcalá de Henares"
+    ],
+    "image": {
+        "alt": "Autobús interurbano verde de la red de Madrid, de la línea 337, en una parada (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/1691_La_Veloz_337.jpg/1280px-1691_La_Veloz_337.jpg",
+        "credit": "Spinor419",
+        "source": "https://commons.wikimedia.org/wiki/File:1691_La_Veloz_337.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "autobus"
+    ],
+    "temas": [
+        "empresas"
+    ],
+    "title": "Madrid pondrá un 44 % más de autobuses nocturnos en diez líneas interurbanas desde el 15 de enero",
+    "actors": "El Consorcio Regional de Transportes de Madrid, que fija la oferta; el consejero de Vivienda, Transportes e Infraestructuras, José María García Gómez; y las empresas que prestan las líneas.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Servicios · Autobús interurbano",
+    "status": "publicado",
+    "body_md": "La Comunidad de Madrid aumentará de 129 a 186 las expediciones de diez líneas nocturnas de autobús interurbano, un 44 % más, desde el 15 de enero de 2027. Lo anunció el domingo 20 de diciembre el consejero de Vivienda, Transportes e Infraestructuras, José María García Gómez, según [Madrid Actual](https://www.madridactual.es/noticias-regionales/transportes/comunidad-amplia-44-ciento-autobuses-nocturnos-20261220-8135042.html). El refuerzo llega a 24 municipios y se concentra en las noches de más demanda.\n\n## Las líneas\n\nSon la N202, N204, N401, N402, N403, N501, N503, N505, N807 y N808. Esta última ya funciona con el nuevo horario desde el 10 de diciembre. Algunos recorridos se ajustarán para enlazar mejor municipios vecinos.\n\n## La demanda\n\nLas 40 líneas nocturnas interurbanas llevaron 2,7 millones de viajeros en 2025 y 2,4 millones entre enero y octubre de 2026, según [Autobuses & Autocares](https://www.autobusesyautocares.com/texto-diario/mostrar/6141940/crtm-aumenta-44-servicios-nocturnos-autobuses-interurbanos). Las diez que se refuerzan sumaron cerca de 900.000, el 37 % del total. La más usada es la N202, entre Madrid y Alcalá de Henares, con 430.000 hasta octubre.\n\n## El dinero\n\nEl consejero sostiene que el sistema puede absorber el aumento sin ampliar el presupuesto, más allá de la subida ordinaria de cada año. No se ha publicado el coste ni cómo se pagarán a las empresas los kilómetros añadidos. Es el dato que falta para saber si el modelo sirve a otras redes.",
+    "doc_ref": null,
+    "section": "tierra",
+    "sources": [
+        {
+            "url": "https://www.madridactual.es/noticias-regionales/transportes/comunidad-amplia-44-ciento-autobuses-nocturnos-20261220-8135042.html",
+            "kind": "medios",
+            "title": "La Comunidad amplía un 44 por ciento los autobuses nocturnos",
+            "outlet": "Madrid Actual",
+            "accessed": "2026-12-23",
+            "published": "2026-12-20"
+        },
+        {
+            "url": "https://www.autobusesyautocares.com/texto-diario/mostrar/6141940/crtm-aumenta-44-servicios-nocturnos-autobuses-interurbanos",
+            "kind": "medios",
+            "title": "El CRTM aumenta un 44% los servicios nocturnos de autobuses interurbanos",
+            "outlet": "Autobuses & Autocares",
+            "accessed": "2026-12-23",
+            "published": "2026-12-22"
+        }
+    ],
+    "submodo": "autobus",
+    "summary": "El Consorcio Regional de Transportes de Madrid aumentará de 129 a 186 las expediciones de diez líneas nocturnas de autobús interurbano, que dan servicio a 24 municipios. Nueve cambian el 15 de enero de 2027; la N808 ya lo hizo el 10 de diciembre. La red nocturna llevó 2,4 millones de viajeros hasta octubre, y casi 900.000 usaron estas diez líneas.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Expediciones en las diez líneas",
+            "value": "De 129 a 186 (+44 %)",
+            "source": "Madrid Actual y Autobuses & Autocares, 20 y 22-12-2026"
+        },
+        {
+            "label": "Viajeros de la red nocturna interurbana",
+            "value": "2,7 millones en 2025; 2,4 millones de enero a octubre de 2026",
+            "source": "Autobuses & Autocares, 22-12-2026"
+        },
+        {
+            "label": "Viajeros de las diez líneas",
+            "value": "Cerca de 900.000 hasta octubre",
+            "source": "Madrid Actual, 20-12-2026"
+        }
+    ],
+    "key_fact": "De 129 a 186 expediciones en diez líneas",
+    "reg_kind": null,
+    "subtitle": "Pasan de 129 a 186 expediciones; el Gobierno regional dice que caben en el presupuesto ordinario del consorcio",
+    "timeline": [
+        {
+            "date": "2026-12-10",
+            "text": "La N808 estrena el refuerzo"
+        },
+        {
+            "date": "2026-12-20",
+            "text": "La Comunidad de Madrid anuncia el aumento"
+        },
+        {
+            "date": "2027-01-15",
+            "text": "Empieza en las otras nueve líneas"
+        }
+    ],
+    "authority": null,
+    "relevance": "MEDIA",
+    "seo_title": "Autobuses nocturnos de Madrid: un 44 % más desde enero",
+    "subsector": "autobús",
+    "event_date": "2026-12-20",
+    "fiabilidad": "secundaria",
+    "author_role": "Redactor responsable",
+    "importancia": 2,
+    "review_note": "Anuncio de la Comunidad de Madrid recogido por dos medios que coinciden en las cifras.",
+    "territorios": [
+        "madrid"
+    ],
+    "published_at": "2026-12-23T07:35:39+01:00",
+    "relevance_for": "Concesionarios de autobús interurbano, ayuntamientos de la corona metropolitana y otras autoridades de transporte que estudian el servicio nocturno.",
+    "published_time": "07:35",
+    "tipo_contenido": "noticia",
+    "seo_description": "Diez líneas nocturnas interurbanas pasan de 129 a 186 expediciones el 15 de enero de 2027. Qué líneas cambian y cuántos viajeros llevan.",
+    "taxonomia_manual": true,
+    "importancia_agente": 2
+}

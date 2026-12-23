@@ -1,0 +1,158 @@
+{
+    "id": "el-congreso-convalida-los-descuentos-del-transporte-de-2027-c8vd",
+    "geo": {
+        "lat": 40.4163,
+        "lon": -3.6966,
+        "place": "Congreso de los Diputados, Madrid"
+    },
+    "why": "Las tarifas del 1 de enero tienen ya base legal firme. Sin este voto, los decretos habrían decaído y con ellos el dinero con el que comunidades y municipios pagan los abonos rebajados.",
+    "date": "2026-12-23",
+    "kind": "noticia",
+    "modo": "transversal",
+    "next": "El acuerdo se publicará en el BOE. Los descuentos se aplican durante todo 2027. Desde julio, el Consejo de Ministros puede bajar hasta diez puntos la parte que paga el Estado del descuento general.",
+    "risk": "rutinaria",
+    "tags": [
+        "Diputación Permanente",
+        "Real Decreto-ley 45/2026",
+        "descuentos del transporte público",
+        "abono transporte",
+        "módulos",
+        "Renfe",
+        "autobús estatal"
+    ],
+    "image": {
+        "alt": "Columnas y puerta de bronce de la fachada del Congreso de los Diputados (imagen de archivo)",
+        "src": "img/congreso-diputados.jpg",
+        "credit": "roy.luck",
+        "source": "https://www.flickr.com/photos/21550937@N03/6394604433",
+        "license": "CC BY 2.0",
+        "orig_src": "img/congreso-diputados.jpg"
+    },
+    "medio": "varios",
+    "modos": [
+        "autobus",
+        "metro-tranvia",
+        "tren-viajeros"
+    ],
+    "temas": [
+        "regulacion"
+    ],
+    "title": "El Congreso convalida los descuentos del transporte para 2027 con 36 votos a favor y seis en contra",
+    "actors": "La Diputación Permanente del Congreso; el Gobierno en funciones, que presentó los decretos; comunidades autónomas y ayuntamientos, que aplican los descuentos; Renfe y los operadores de autobús.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Regulación · Transporte público",
+    "status": "publicado",
+    "body_md": "La Diputación Permanente del Congreso convalidó el martes 22 de diciembre el Real Decreto-ley 45/2026, que mantiene en 2027 los descuentos del transporte público. Obtuvo 36 votos a favor y seis en contra. El mismo resultado tuvo el 43/2026, que conserva los límites para tributar por módulos. Las dos normas quedan firmes un día antes de que se constituyan las Cortes elegidas el 29 de noviembre.\n\n## El voto\n\nEl PP no participó en la votación de los decretos aprobados antes de las elecciones y Vox votó en contra, según [RTVC](https://rtvc.es/congreso-convalida-cinco-decretos-subida-pensiones-2027-22-diciembre-2026/). El recuento coincide con el de [EFE](https://www.infobae.com/espana/agencias/2026/12/22/el-congreso-aprueba-ayudas-al-transporte-publico-en-2027-con-un-coste-de-1200-millones/). MOTICIAS había advertido el 19 de diciembre, en «El Congreso vota el martes los descuentos del transporte de 2027, un día antes de constituirse las Cortes», de que no quedaba margen para otra fecha.\n\n## Lo que queda en vigor\n\n- **Cercanías y Rodalies**: abono mensual de 20 euros, de 10 para jóvenes.\n- **Autobús estatal**: abono de diez viajes con un 40 % de descuento, mensual con un 50 % y joven con un 70 %.\n- **Redes autonómicas y locales**: el Estado paga la gratuidad infantil, la mitad del título joven y un 20 % del resto de abonos. Reserva 445,7 millones para comunidades y 193,3 para entidades locales, según el [decreto](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24703).\n- **Canarias y Baleares**: abonos terrestres gratis, con 120 y 63 millones.\n- **Navieras**: avales de hasta 1.000 millones para renovar buques en astilleros de la Unión Europea, hasta el 31 de diciembre de 2029.\n\nEl conjunto cuesta 1.213,7 millones en 2027, según dijo en la sesión la ministra de Inclusión, Seguridad Social y Migraciones en funciones, Elma Saiz.\n\n## Los módulos\n\nEl [Real Decreto-ley 43/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701) prorroga para los ejercicios 2026 y 2027 los límites cuantitativos que permiten calcular el IRPF por estimación objetiva. Es lo que usan muchos transportistas autónomos. El voto afectaba también al año que termina: el decreto que cubría 2026 fue [derogado](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2024) el 27 de enero.\n\n## La llave de julio\n\nConvalidar no cierra la cuenta de 2027. La disposición adicional sexta del decreto encarga una evaluación de las ayudas a la Autoridad Independiente de Responsabilidad Fiscal y permite bajar hasta diez puntos la parte estatal del descuento general durante el segundo semestre. El recorte solo tocaría lo que paga el Estado: cada administración tendría que decidir si lo cubre o sube el abono.\n\nEsa decisión corresponderá a otro Gobierno. El actual está en funciones y las nuevas Cortes se constituyen este miércoles, 23 de diciembre.",
+    "doc_ref": "BOE-A-2026-24703",
+    "section": "regulacion",
+    "sources": [
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24703",
+            "kind": "oficial",
+            "title": "Real Decreto-ley 45/2026, de 24 de noviembre, de bonificación de abonos y títulos multiviaje en 2027",
+            "outlet": "BOE",
+            "accessed": "2026-12-23",
+            "published": "2026-11-25"
+        },
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24701",
+            "kind": "oficial",
+            "title": "Real Decreto-ley 43/2026, de 24 de noviembre, de medidas tributarias",
+            "outlet": "BOE",
+            "accessed": "2026-12-23",
+            "published": "2026-11-25"
+        },
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-2024",
+            "kind": "oficial",
+            "title": "Resolución de 27 de enero de 2026, acuerdo de derogación del Real Decreto-ley 16/2025",
+            "outlet": "BOE",
+            "accessed": "2026-12-23",
+            "published": "2026-01-28"
+        },
+        {
+            "url": "https://www.infobae.com/espana/agencias/2026/12/22/el-congreso-aprueba-ayudas-al-transporte-publico-en-2027-con-un-coste-de-1200-millones/",
+            "kind": "medios",
+            "title": "El Congreso aprueba ayudas al transporte público en 2027 con un coste de 1.200 millones",
+            "outlet": "EFE (en Infobae)",
+            "accessed": "2026-12-23",
+            "published": "2026-12-22"
+        },
+        {
+            "url": "https://rtvc.es/congreso-convalida-cinco-decretos-subida-pensiones-2027-22-diciembre-2026/",
+            "kind": "medios",
+            "title": "El Congreso convalida cinco decretos ley, incluida la subida de las pensiones para 2027",
+            "outlet": "RTVC",
+            "accessed": "2026-12-23",
+            "published": "2026-12-22"
+        }
+    ],
+    "submodo": "transversal",
+    "summary": "La Diputación Permanente del Congreso convalidó el 22 de diciembre el Real Decreto-ley 45/2026, con los descuentos del transporte público de 2027, y el 43/2026, que conserva los límites del sistema de módulos. El primero cuesta 1.213,7 millones, según el Gobierno. Las normas quedan firmes un día antes de constituirse las nuevas Cortes, pero el Ejecutivo que salga de ellas podrá recortar la parte estatal desde julio.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Resultado de la votación",
+            "value": "36 a favor y 6 en contra",
+            "source": "EFE y RTVC, 22-12-2026"
+        },
+        {
+            "label": "Coste de las medidas en 2027",
+            "value": "1.213,7 M€",
+            "source": "Ministra de Inclusión en funciones, recogido por EFE, 22-12-2026"
+        },
+        {
+            "label": "Dinero para comunidades y entidades locales",
+            "value": "445,7 M€ y 193,3 M€",
+            "source": "Real Decreto-ley 45/2026, BOE-A-2026-24703"
+        },
+        {
+            "label": "Recorte posible desde julio",
+            "value": "Hasta 10 puntos de la financiación estatal",
+            "source": "Real Decreto-ley 45/2026, disposición adicional sexta"
+        }
+    ],
+    "key_fact": "36 votos a favor, 6 en contra; 1.213,7 millones de coste en 2027",
+    "reg_kind": "real decreto-ley",
+    "subtitle": "La Diputación Permanente mantiene también los límites de módulos de 2026 y 2027; el posible recorte de julio lo decidirá el próximo Gobierno",
+    "timeline": [
+        {
+            "date": "2026-11-25",
+            "text": "El BOE publica los Reales Decretos-ley 43/2026 y 45/2026"
+        },
+        {
+            "date": "2026-12-22",
+            "text": "La Diputación Permanente los convalida"
+        },
+        {
+            "date": "2026-12-23",
+            "text": "Se constituyen las Cortes elegidas el 29 de noviembre"
+        },
+        {
+            "date": "2027-07-01",
+            "text": "Desde esta fecha el Gobierno puede reducir la financiación estatal del descuento general"
+        }
+    ],
+    "authority": "Congreso de los Diputados",
+    "relevance": "ALTA",
+    "seo_title": "Descuentos del transporte 2027: convalidados en el Congreso",
+    "subsector": "transversal",
+    "event_date": "2026-12-22",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Resultado de una votación parlamentaria que recogen dos medios que coinciden, con el texto de los dos decretos en el BOE. La nota del Congreso no se pudo abrir.",
+    "territorios": [
+        "estado"
+    ],
+    "published_at": "2026-12-23T07:35:39+01:00",
+    "relevance_for": "Consorcios y autoridades de transporte, operadores de autobús y ferrocarril, transportistas autónomos en módulos y navieras que quieran renovar flota.",
+    "published_time": "07:35",
+    "tipo_contenido": "noticia",
+    "seo_description": "La Diputación Permanente convalida los descuentos del transporte público de 2027 y los límites de módulos. Qué queda en vigor y qué puede cambiar en julio.",
+    "taxonomia_manual": true,
+    "importancia_agente": 4
+}

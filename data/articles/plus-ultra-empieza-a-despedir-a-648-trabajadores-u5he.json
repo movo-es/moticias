@@ -1,0 +1,158 @@
+{
+    "id": "plus-ultra-empieza-a-despedir-a-648-trabajadores-u5he",
+    "geo": {
+        "lat": 40.4168,
+        "lon": -3.7038,
+        "place": "Madrid"
+    },
+    "why": "La plantilla se desmonta antes de que un juez mercantil tome el control de la empresa, y el Estado sigue siendo acreedor de los 53 millones prestados en 2021.",
+    "date": "2026-12-23",
+    "kind": "noticia",
+    "modo": "aire",
+    "next": "Los representantes de los trabajadores tienen veinte días para demandar desde que se les notificó la decisión. El plazo del preconcurso obliga a la empresa a pedir el concurso, si sigue insolvente, antes de mediados de marzo.",
+    "risk": "critica",
+    "tags": [
+        "Plus Ultra",
+        "despido colectivo",
+        "Sepla",
+        "SEPI",
+        "concurso de acreedores",
+        "aerolíneas"
+    ],
+    "image": {
+        "alt": "Un Airbus A340 de Plus Ultra despega del aeropuerto de Bruselas en 2023 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/A343.jpg/1280px-A343.jpg",
+        "credit": "Md340",
+        "source": "https://commons.wikimedia.org/wiki/File:A343.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "aire",
+    "modos": [
+        "aerolineas"
+    ],
+    "temas": [
+        "empresas"
+    ],
+    "title": "Plus Ultra empieza a despedir a 648 trabajadores, el 95 % de la plantilla, y sigue sin fecha para el concurso",
+    "actors": "Plus Ultra Líneas Aéreas; los sindicatos de la comisión negociadora, con Sepla al frente de los pilotos; la SEPI, acreedora del rescate de 2021; y el juzgado mercantil que lleve el concurso.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Empresas · Aerolíneas",
+    "status": "publicado",
+    "body_md": "Plus Ultra ha empezado a comunicar el despido de 648 trabajadores, el 95 % de su plantilla. El periodo de consultas terminó sin acuerdo el 16 de diciembre y las cartas llegan por correo electrónico desde el martes 22, según [Hosteltur](https://www.hosteltur.com/180724_plus-ultra-comunica-el-despido-a-su-plantilla-648-trabajadores-tras-15-bajas-voluntarias.html). La aerolínea no vuela desde el 23 de noviembre y sigue sin fecha para el concurso de acreedores.\n\n## Los hechos\n\nEl censo de partida era de 663 personas; quince se marcharon por su cuenta durante la negociación. La empresa podrá extinguir los contratos entre el 20 de diciembre y el 20 de junio de 2027. Conserva en Madrid los puestos que considera esenciales y algunas contrataciones para no perder las licencias de vuelo.\n\n**La indemnización.** Reconoce la legal, veinte días por año con un tope de doce mensualidades, pero alega falta de liquidez para no pagarla al entregar la carta. Según el sindicato USO, citado por [Canarias7](https://www.canarias7.es/economia/empresas/plus-ultra-despide-plantilla-correo-electronico-20261222135718-ntrc.html), la dirección admitió que casi con toda seguridad no podrá abonarla. En ese caso respondería el Fondo de Garantía Salarial, con sus topes.\n\n## El pleito\n\nSepla impugnará el despido. Sostiene que es una liquidación encubierta, que la dirección ha retrasado a propósito la petición de concurso y que la operación podría facilitar una venta sin plantilla, según [Infobae](https://www.infobae.com/espana/2026/12/22/plus-ultra-pone-en-la-calle-a-648-trabajadores-el-95-de-su-plantilla-y-abre-un-nuevo-frente-judicial-con-los-pilotos/). Son acusaciones del sindicato; en las fuentes consultadas no consta respuesta de la compañía.\n\nLa [ley de la jurisdicción social](https://www.boe.es/buscar/act.php?id=BOE-A-2011-15936) da veinte días para demandar desde que se notifica la decisión a los representantes de los trabajadores (artículo 124).\n\n## El concurso\n\nEl consejo acordó pedirlo el 23 de noviembre y lo ha ido aplazando. MOTICIAS contó el primer retraso el 7 de diciembre. El margen tiene límite. La empresa está en preconcurso desde el 13 de noviembre y la [ley concursal](https://www.boe.es/buscar/act.php?id=BOE-A-2020-4859) concede tres meses desde esa comunicación. Si no hay plan de reestructuración y persiste la insolvencia, hay que solicitar el concurso dentro del mes siguiente (artículo 611). Sin prórroga, la cuenta acaba a mediados de marzo.\n\n**El dinero público.** La SEPI prestó 53 millones en 2021: 19 en un crédito ordinario y 34 en uno participativo. La compañía ha pagado intereses, pero nada del principal, según Canarias7.",
+    "doc_ref": null,
+    "section": "aire",
+    "sources": [
+        {
+            "url": "https://www.hosteltur.com/180724_plus-ultra-comunica-el-despido-a-su-plantilla-648-trabajadores-tras-15-bajas-voluntarias.html",
+            "kind": "medios",
+            "title": "Plus Ultra comunica el despido a su plantilla: 648 trabajadores, tras 15 bajas voluntarias",
+            "outlet": "Hosteltur",
+            "accessed": "2026-12-23",
+            "published": "2026-12-22"
+        },
+        {
+            "url": "https://www.canarias7.es/economia/empresas/plus-ultra-despide-plantilla-correo-electronico-20261222135718-ntrc.html",
+            "kind": "medios",
+            "title": "Plus Ultra despide a su plantilla por correo electrónico",
+            "outlet": "Canarias7",
+            "accessed": "2026-12-23",
+            "published": "2026-12-22"
+        },
+        {
+            "url": "https://www.infobae.com/espana/2026/12/22/plus-ultra-pone-en-la-calle-a-648-trabajadores-el-95-de-su-plantilla-y-abre-un-nuevo-frente-judicial-con-los-pilotos/",
+            "kind": "medios",
+            "title": "Plus Ultra pone en la calle a 648 trabajadores, el 95% de su plantilla",
+            "outlet": "Infobae",
+            "accessed": "2026-12-23",
+            "published": "2026-12-22"
+        },
+        {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-15936",
+            "kind": "oficial",
+            "title": "Ley 36/2011, reguladora de la jurisdicción social (artículo 124)",
+            "outlet": "BOE",
+            "accessed": "2026-12-23",
+            "published": "2011-10-11"
+        },
+        {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-4859",
+            "kind": "oficial",
+            "title": "Texto refundido de la Ley Concursal (artículo 611)",
+            "outlet": "BOE",
+            "accessed": "2026-12-23",
+            "published": "2020-05-07"
+        }
+    ],
+    "submodo": "aerolineas",
+    "summary": "Plus Ultra ha empezado a comunicar el despido de 648 trabajadores, el 95 % de su plantilla, después de cerrar sin acuerdo el periodo de consultas el 16 de diciembre. La aerolínea no vuela desde el 23 de noviembre y no ha pedido todavía el concurso de acreedores que su consejo acordó. El sindicato de pilotos Sepla llevará el despido a los tribunales.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Trabajadores despedidos",
+            "value": "648, el 95 % de la plantilla",
+            "source": "Hosteltur e Infobae, 22-12-2026"
+        },
+        {
+            "label": "Plazo para extinguir los contratos",
+            "value": "Del 20-12-2026 al 20-6-2027",
+            "source": "Hosteltur, 22-12-2026"
+        },
+        {
+            "label": "Préstamos de la SEPI",
+            "value": "53 M€: 19 ordinario y 34 participativo",
+            "source": "Hosteltur y Canarias7, 22-12-2026"
+        },
+        {
+            "label": "Plazo para impugnar",
+            "value": "20 días desde la notificación a los representantes",
+            "source": "Ley 36/2011, artículo 124"
+        }
+    ],
+    "key_fact": "648 despidos sobre un censo inicial de 663",
+    "reg_kind": null,
+    "subtitle": "Las extinciones podrán hacerse hasta el 20 de junio; el sindicato de pilotos Sepla impugnará el despido colectivo",
+    "timeline": [
+        {
+            "date": "2026-11-13",
+            "text": "La aerolínea comunica el preconcurso de acreedores"
+        },
+        {
+            "date": "2026-11-23",
+            "text": "Deja de volar y su consejo acuerda pedir el concurso"
+        },
+        {
+            "date": "2026-12-16",
+            "text": "Acaban sin acuerdo las consultas del despido colectivo"
+        },
+        {
+            "date": "2026-12-22",
+            "text": "Empiezan a llegar las cartas de despido"
+        },
+        {
+            "date": "2027-06-20",
+            "text": "Último día previsto para extinguir los contratos"
+        }
+    ],
+    "authority": null,
+    "relevance": "ALTA",
+    "seo_title": "Plus Ultra despide a 648 trabajadores sin fecha de concurso",
+    "subsector": "aéreo",
+    "event_date": "2026-12-22",
+    "fiabilidad": "secundaria",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Despido colectivo en una empresa con nombre, en preconcurso y con acusaciones sindicales, que se atribuyen. Se apoya en tres medios que coinciden y en la ley; la compañía no ha publicado nota.",
+    "territorios": [
+        "estado"
+    ],
+    "published_at": "2026-12-23T07:35:39+01:00",
+    "relevance_for": "Personal de la compañía, arrendadores de aviones, acreedores, aerolíneas de largo radio con América y administraciones que gestionan rescates públicos.",
+    "published_time": "07:35",
+    "tipo_contenido": "noticia",
+    "seo_description": "La aerolínea comunica el despido del 95 % de su plantilla tras cerrar las consultas sin acuerdo. Qué plazos corren para los sindicatos y para el concurso.",
+    "taxonomia_manual": true,
+    "importancia_agente": 4
+}

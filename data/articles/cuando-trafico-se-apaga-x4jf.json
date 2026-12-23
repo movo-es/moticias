@@ -1,0 +1,194 @@
+{
+    "id": "cuando-trafico-se-apaga-x4jf",
+    "geo": {
+        "lat": 40.4168,
+        "lon": -3.7038,
+        "place": "Madrid"
+    },
+    "why": "Un registro único es eficaz mientras funciona. Cuando cae, detiene a la vez la matrícula, la venta, la financiación y la licencia para transportar.",
+    "date": "2026-12-23",
+    "kind": "analisis",
+    "modo": "tierra",
+    "next": "Las decisiones que harían falta son dos: una ampliación general de plazos y una instrucción a las jefaturas para emitir autorizaciones provisionales. El 31 de diciembre es la fecha que aprieta.",
+    "risk": "rutinaria",
+    "tags": [
+        "DGT",
+        "Registro de Vehículos",
+        "ciberseguridad",
+        "autorización de transporte",
+        "Reglamento General de Vehículos",
+        "matriculaciones",
+        "flota de autobuses"
+    ],
+    "image": {
+        "alt": "Autocar nuevo con la puerta abierta en el expositor de una feria (imagen de archivo)",
+        "src": "img/irizar-i6-feria.jpg",
+        "credit": "Jaime Collado Roldán",
+        "source": "https://commons.wikimedia.org/wiki/File:Irizar_i6.jpg",
+        "license": "CC BY-SA 3.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "autobus",
+        "mercancias-carretera"
+    ],
+    "scope": "Autobús y carretera",
+    "temas": [
+        "analisis",
+        "seguridad"
+    ],
+    "title": "Cuando Tráfico se apaga",
+    "actors": "La Dirección General de Tráfico y sus jefaturas; el Ministerio del Interior; las comunidades autónomas que gestionan las autorizaciones de transporte; empresas de autobús y camión, carroceros, financieras y gestorías.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Análisis · Autobús y carretera",
+    "status": "publicado",
+    "body_md": "El lunes 21 de diciembre, la Dirección General de Tráfico reconoció un incidente de ciberseguridad que limita sus servicios, sin decir cuáles ni hasta cuándo. Al día siguiente, la federación de transportistas Fenadismer puso nombre al daño: cientos de vehículos comprados que no se pueden matricular ni cambiar de titular. MOTICIAS cuenta los hechos en la noticia de hoy. Aquí interesa otra cosa: qué puede hacer una empresa, y qué debe hacer la Administración, cuando se apaga el registro del que dependen todos los demás.\n\n## La regla\n\n**La matrícula** no es un trámite, es la condición para trabajar. El [Reglamento General de Vehículos](https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826) prohíbe circular sin autorización y ordena inmovilizar el vehículo que lo haga (artículo 1). Quien compra uno usado tiene treinta días para pedir el nuevo permiso y, hasta que lo tenga, no puede sacarlo a la carretera (artículo 32). Si deja pasar el plazo, la norma ordena inmovilizar el vehículo y abrir expediente. El vendedor tampoco queda libre: tiene diez días para notificar la venta y, mientras el cambio no conste, sigue siendo el titular a efectos de tráfico.\n\n**La licencia** va detrás. Un autobús o un camión solo pueden usarse para transporte público si su matrícula figura en el Registro de Empresas y Actividades de Transporte. Para inscribirla, la comunidad autónoma tiene que comprobar de quién es el vehículo. Y el [Reglamento de Ordenación de los Transportes Terrestres](https://www.boe.es/buscar/act.php?id=BOE-A-1990-24442) no le deja elegir dónde mirar: debe atenerse «exclusivamente a los datos obrantes en los registros de la Jefatura Central de Tráfico» (artículo 38).\n\n>> Un solo registro sostiene la matrícula, la venta, el préstamo y la licencia. Si se para, se para todo.\n\nEl adverbio tiene sentido: evita que cada administración pida a la misma empresa los mismos papeles. Pero un sistema que solo admite una fuente necesita saber qué hace el día que esa fuente no contesta.\n\n## La salida\n\nLas normas lo han previsto mejor que la práctica. Hay dos puertas.\n\n**Los plazos.** Desde 2022, la [ley de procedimiento administrativo](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565) dice que, si un ciberincidente afecta gravemente a los sistemas con los que se tramita, la Administración podrá acordar una ampliación general de plazos (artículo 32.5). Hay una trampa en el apartado 3 del mismo artículo: un plazo vencido no se puede ampliar. La decisión sirve si llega antes de que caduquen los treinta días de quien compró a finales de noviembre o a principios de diciembre. Después, ya no.\n\n**El papel.** El permiso de circulación «podrá ser sustituido por una autorización provisional expedida por la Jefatura de Tráfico, que surtirá los mismos efectos» (artículo 26 del Reglamento General de Vehículos). Eso es lo que Fenadismer anuncia que pedirá, y no exige cambiar ninguna ley. Los permisos temporales de sesenta días, en cambio, no bastan: el artículo 43 los reserva para casos tasados, como el vehículo comprado en el extranjero o el que se adquiere sin carrozar. Este último sirve a quien encarga un autocar sobre chasis. No sirve a quien ha comprado un camión terminado en un concesionario español.\n\nLa comunidad autónoma necesita además una indicación clara de que esa autorización provisional vale para dar de alta el vehículo en la licencia. Sin ella, el autocar podrá circular, pero no transportar viajeros.\n\n## La cuenta\n\n**El volumen** no es menor. En noviembre se matricularon 3.527 vehículos industriales, autobuses y autocares, según [Anfac](https://anfac.com/las-ventas-de-turismos-siguen-en-auge-y-vuelven-a-superar-las-100-000-unidades-en-noviembre/), Faconauto y Ganvam. Son unos 168 por día laborable, según el cálculo de MOTICIAS. Una semana de parada equivale a más de ochocientos vehículos nuevos esperando, sin contar los de segunda mano.\n\n**El reloj** es el de fin de año. Una empresa quiere en diciembre el vehículo matriculado para amortizarlo, cobrar una ayuda o empezar un contrato en enero. Y la atención en ventanilla tampoco sobra: el [directorio de jefaturas](https://www.dgt.es/conoce-la-dgt/donde-estamos/jefaturas/jefaturas.datos) de la propia DGT señala oficinas cerradas los días 24, 25 y 31 de diciembre. Con el fin de semana por medio, quedan cuatro días de mostrador antes de que acabe el año, contando el de hoy.\n\n## El plan\n\nLa obligación de tener un plan alternativo existe. El [Esquema Nacional de Seguridad](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191) exige a las administraciones los mecanismos necesarios para seguir operando «en caso de pérdida de los medios habituales» (artículo 26). Lo que no existe es la ley que debía reforzarlo. España no ha incorporado la directiva europea de ciberseguridad conocida como NIS2, que cubre el transporte y el sector público, y la Comisión Europea la [llevó por ello](https://digital-strategy.ec.europa.eu/en/news/commission-refers-ireland-spain-france-and-netherlands-court-justice-failing-transpose-rules) ante el Tribunal de Justicia el 8 de julio.\n\nEl caso no llega solo. El 18 de diciembre, Renfe y Aena reconocieron el robo de datos en sus sistemas. Son tres avisos en cuatro días a entidades de las que depende el movimiento de personas en España. Ninguno prueba nada sobre los otros. Juntos dicen que la continuidad del servicio merece el mismo rango que la seguridad de la vía o del vuelo: un responsable con nombre, un procedimiento escrito y un ensayo al año.\n\n## Lo que toca\n\nA Interior, dos firmas esta semana: la ampliación general de plazos, publicada en el BOE porque la sede electrónica, donde la ley manda anunciar estas incidencias, es uno de los servicios que fallan, y la instrucción a las jefaturas para que emitan autorizaciones provisionales. A las comunidades autónomas, una circular que las acepte. A la DGT, una lista pública de qué trámites funcionan y cuáles no.\n\nA las empresas, guardar prueba de cada intento de tramitación y de su fecha: es lo que acreditará que el retraso no fue suyo. El 31 de diciembre dirá si la Administración ha usado las herramientas que la ley le dio hace más de cuatro años.",
+    "doc_ref": null,
+    "section": "analisis",
+    "sources": [
+        {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-1826",
+            "kind": "oficial",
+            "title": "Reglamento General de Vehículos, Real Decreto 2822/1998 (artículos 1, 26, 32, 42 y 43)",
+            "outlet": "BOE",
+            "accessed": "2026-12-23",
+            "published": "1999-01-26"
+        },
+        {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-24442",
+            "kind": "oficial",
+            "title": "Reglamento de la Ley de Ordenación de los Transportes Terrestres (artículo 38)",
+            "outlet": "BOE",
+            "accessed": "2026-12-23",
+            "published": "1990-10-08"
+        },
+        {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+            "kind": "oficial",
+            "title": "Ley 39/2015, del Procedimiento Administrativo Común (artículo 32)",
+            "outlet": "BOE",
+            "accessed": "2026-12-23",
+            "published": "2015-10-02"
+        },
+        {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191",
+            "kind": "oficial",
+            "title": "Esquema Nacional de Seguridad, Real Decreto 311/2022 (artículo 26)",
+            "outlet": "BOE",
+            "accessed": "2026-12-23",
+            "published": "2022-05-04"
+        },
+        {
+            "url": "https://digital-strategy.ec.europa.eu/en/news/commission-refers-ireland-spain-france-and-netherlands-court-justice-failing-transpose-rules",
+            "kind": "oficial",
+            "title": "Commission refers Ireland, Spain, France and the Netherlands to the Court of Justice for failing to transpose the rules on cybersecurity (en inglés)",
+            "outlet": "Comisión Europea",
+            "accessed": "2026-12-23",
+            "published": "2026-07-08"
+        },
+        {
+            "url": "https://www.dgt.es/conoce-la-dgt/donde-estamos/jefaturas/jefaturas.datos",
+            "kind": "oficial",
+            "title": "Directorio de jefaturas: días de cierre",
+            "outlet": "Dirección General de Tráfico",
+            "accessed": "2026-12-23",
+            "published": ""
+        },
+        {
+            "url": "https://www.fenadismer.es/el-ciberataque-a-dgt-paraliza-la-matriculacion-y-trasferencia-de-cientos-de-vehiculos-de-transporte/",
+            "kind": "oficial",
+            "title": "El ciberataque a DGT paraliza la matriculación y trasferencia de cientos de vehículos de transporte",
+            "outlet": "Fenadismer",
+            "accessed": "2026-12-23",
+            "published": "2026-12-22"
+        },
+        {
+            "url": "https://anfac.com/las-ventas-de-turismos-siguen-en-auge-y-vuelven-a-superar-las-100-000-unidades-en-noviembre/",
+            "kind": "oficial",
+            "title": "Las ventas de turismos siguen en auge y vuelven a superar las 100.000 unidades en noviembre",
+            "outlet": "Anfac",
+            "accessed": "2026-12-23",
+            "published": "2026-12-01"
+        }
+    ],
+    "submodo": "carretera",
+    "summary": "El incidente de la DGT ha dejado sin papeles a cientos de vehículos de transporte. Las normas permiten ampliar plazos y dar autorizaciones provisionales con los mismos efectos que el permiso. El problema es que toda la cadena, incluida la licencia de transporte, mira a un solo registro, y nadie ha publicado todavía cómo se trabaja sin él.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Vehículos industriales, autobuses y autocares matriculados en noviembre",
+            "value": "3.527; unos 168 por día laborable (cálculo de MOTICIAS sobre 21 días)",
+            "source": "Anfac, Faconauto y Ganvam, 1-12-2026"
+        },
+        {
+            "label": "Plazo del comprador para pedir el nuevo permiso",
+            "value": "30 días desde la adquisición",
+            "source": "Reglamento General de Vehículos, artículo 32"
+        },
+        {
+            "label": "Ampliación general por ciberincidente",
+            "value": "Prevista desde 2022",
+            "source": "Ley 39/2015, artículo 32.5"
+        },
+        {
+            "label": "Única fuente para dar de alta un vehículo en la licencia",
+            "value": "Registros de la Jefatura Central de Tráfico",
+            "source": "Reglamento de Transportes Terrestres, artículo 38"
+        },
+        {
+            "label": "España ante el Tribunal de Justicia por la directiva NIS2",
+            "value": "8 de julio de 2026",
+            "source": "Comisión Europea, 8-7-2026"
+        }
+    ],
+    "key_fact": "168 vehículos industriales, autobuses y autocares matriculados por día laborable en noviembre",
+    "reg_kind": null,
+    "subtitle": "La ley ya prevé qué hacer si un ciberataque para el registro de vehículos; falta que alguien firme las dos resoluciones que lo pongan en marcha",
+    "timeline": [
+        {
+            "date": "2022-03-31",
+            "text": "Entra en vigor la ampliación general de plazos por ciberincidente"
+        },
+        {
+            "date": "2026-07-08",
+            "text": "La Comisión Europea lleva a España ante el Tribunal de Justicia por no transponer la directiva NIS2"
+        },
+        {
+            "date": "2026-12-18",
+            "text": "Renfe y Aena reconocen el robo de datos en sus sistemas"
+        },
+        {
+            "date": "2026-12-21",
+            "text": "La DGT hace público su incidente de ciberseguridad"
+        },
+        {
+            "date": "2026-12-31",
+            "text": "Cierre del año fiscal, con las jefaturas sin atención al público"
+        }
+    ],
+    "authority": null,
+    "relevance": "ALTA",
+    "seo_title": "Ciberataque a la DGT: qué permite la ley mientras tanto",
+    "subsector": "carretera",
+    "event_date": "2026-12-21",
+    "fiabilidad": "primaria",
+    "author_note": "El editor jefe de MOTICIAS es cofundador de Movenbus, operador de transporte de viajeros. MOTICIAS no cubre operaciones propias de Movenbus y declara esta relación en toda pieza que toque su mercado.",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Análisis de la rotación (Autobús y carretera) sobre un hecho reconocido por la DGT, con normas del BOE. No atribuye responsabilidades ni recoge informaciones sin confirmar. Toca a la compra de autobuses: nota de intereses.",
+    "territorios": [
+        "estado"
+    ],
+    "firma_motivo": "sin motivo de importancia (`motivo_importante`)",
+    "published_at": "2026-12-23T07:35:39+01:00",
+    "relevance_for": "Direcciones de flota, asesorías jurídicas, consejerías de transportes, patronales y responsables de continuidad en las administraciones.",
+    "published_time": "07:35",
+    "tipo_contenido": "editorial",
+    "seo_description": "Análisis: ampliación de plazos y autorizaciones provisionales, las dos salidas legales para las flotas mientras el registro de Tráfico no funciona.",
+    "taxonomia_manual": true,
+    "motivo_importante": "",
+    "importancia_agente": 4
+}
