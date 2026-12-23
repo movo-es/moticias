@@ -10,7 +10,7 @@ Lista de pendientes del proyecto (norma del centro, 07-12-2026): al fusionar un 
 - Probar «Otro enfoque con IA» en una pieza (de `editor-jefe-y-crm`).
 - Banners de texto: Rainer reenvía el ejemplo del formato (de `imagenes-de-banner`).
 
-- **Transport IQ by movo, sección «Suscriptores»** (cambio `transport-iq-suscriptores`): construida y apagada. Se ve con la sesión del gestor abierta en https://www.moticias.com/?previa=iq. Falta el sí de Rainer al texto de datos de personas (`docs/legal/privacidad.md`, apartado «Si te suscribes a Transport IQ»); después, encenderla en `verticals → transport_iq` y hacer un alta de prueba en el sitio real.
+- **Transport IQ by movo, sección «Suscriptores»** (cambio `transport-iq-suscriptores`): encendida el 23-12-2026 con el sí de Rainer. Falta que el abogado revise el texto de datos de personas (`docs/legal/privacidad.md`, apartado «Si te suscribes a Transport IQ»), ya publicado y con altas abiertas, y mirar la entrega de la primera mañana (24-12-2026).
 - Páginas legales: publicadas con el sí de Rainer (22-12-2026); falta que las revise un abogado (`docs/legal/README.md`).
 - Comprobar que reciben correo redaccion@moticias.com y prensa@moticias.com (de `publicar-en-ghost-v1`); privacidad@avionline.es ya recibe (comprobado el 22-12-2026).
 - Primer envío de prueba de la base de prensa a una dirección propia (de `prensa-y-medios`).

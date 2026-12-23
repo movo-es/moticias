@@ -2799,14 +2799,17 @@ def legales_al_dia():
 
 
 def iq_al_dia():
-    """Cron ghost_al_dia: página pública de Transport IQ, /suscriptores/ (apagada hasta el sí de Rainer; verticals → transport_iq)."""
+    """Cron ghost_al_dia: página pública de Transport IQ, /suscriptores/ (verticals → transport_iq), y aviso si la lectura del día no llega."""
+    import zoneinfo
     import ghost_iq as GQ
     if not IQ.activo():
         return {"ok": True, "apagada": True}
     url, key = os.environ.get("GHOST_URL"), os.environ.get("GHOST_ADMIN_KEY")
     if not url or not key:
         return {"ok": False, "error": "faltan GHOST_URL o GHOST_ADMIN_KEY"}
-    return GQ.al_dia(url, key)
+    r = GQ.al_dia(url, key)
+    tarde = IQ.atrasada(datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Madrid")))
+    return {"ok": False, "error": tarde, "pagina": r} if tarde else r
 
 
 PASOS_VIGILADOS = {"agenda": "la agenda de eventos", "ediciones": "las ediciones especiales", "socios": "el directorio de socios",

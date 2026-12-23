@@ -3970,11 +3970,11 @@
   }
  },
  "transport_iq": {
-  "nota": "Transport IQ by movo, sección «Suscriptores» (src/iq.py, api/iq.py, app/public/suscriptores/; cambio transport-iq-suscriptores, 22-12-2026). Apagado hasta el sí de Rainer a las capturas y al texto de privacidad. `portada` enciende el recuadro de la home y `menu` la entrada del menú; los dos piden además `activo`.",
-  "activo": false,
+  "nota": "Transport IQ by movo, sección «Suscriptores» (src/iq.py, api/iq.py, app/public/suscriptores/; cambio transport-iq-suscriptores, 22-12-2026). Encendido el 23-12-2026 con el sí de Rainer (tarjeta: «Encender todo mañana»). `portada` enciende el recuadro de la home y `menu` la entrada del menú; los dos piden además `activo`.",
+  "activo": true,
   "portada": false,
   "menu": false,
-  "version": "2026-12-22",
+  "version": "2026-12-23",
   "aplicacion": "https://app.moticias.com",
   "pagina": "suscriptores",
   "aviso_prueba": "Modo de prueba: la suscripción es gratuita y sin tarjeta solo mientras dure la prueba. Te avisaremos antes de cualquier cambio y nunca te cobraremos sin tu sí.",

@@ -99,6 +99,14 @@ def paquete(bd=None):
     return filas[0]["paquete"]
 
 
+def atrasada(momento, bd=None, desde=17):
+    """Frase si a media tarde aún no ha llegado la lectura de hoy; None si está. GitHub arranca tarde a menudo: antes de las 17 no se avisa."""
+    if momento.hour < desde:
+        return None
+    dia = paquete(bd)["dia"]
+    return None if dia >= momento.date().isoformat() else "la lectura de hoy no ha llegado; la última es del %s (GitHub, movo-es/conocimiento, «Transport IQ · lectura diaria»)" % dia
+
+
 def para_suscriptor(p):
     """Lo que ve quien se suscribe: todo menos los modelos que aún están en el laboratorio de MOVO."""
     q = dict(p)
