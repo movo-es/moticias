@@ -10,7 +10,8 @@ Parte de MOTICIAS que se gestiona sola: hace, con lo ya publicado en moticias.co
 | De HTML a PDF | `revista/pdf.cjs` |
 | Plan de cada número semanal | `revista/numeros/NNN.json` |
 | Ilustración de cada portada | `revista/portadas/NNN.svg` |
-| Letras: Newsreader e IBM Plex (licencia OFL) | `revista/fuentes/` |
+| Logotipo oficial de moticias.com (positivo y negativo) | `revista/marca/` |
+| Letras de la web: Newsreader, Plus Jakarta Sans e IBM Plex Mono (licencia OFL) | `revista/fuentes/` |
 | Códigos QR: qrcode-generator (licencia MIT) | `revista/lib/` |
 
 ```
@@ -21,7 +22,8 @@ cd /home/user/moticias && python3 -I src/revista.py semanal --numero 1
 El paso a paso para preparar un número, en `.claude/commands/revista.md`. Las reglas, en `openspec/specs/revista/spec.md`.
 
 ## Lo que hace reconocible la revista
-- El **carril**: banda lateral con la línea discontinua de la carretera, en todas las páginas. Amarillo en tierra y en lo común, verde agua en mar, azul en aire.
-- La **cabecera** MOTICIAS a todo el ancho, con la O como rueda.
+- El **carril**: banda lateral con la línea discontinua de la carretera, en todas las páginas. Con los colores de sección de la web: tinta en tierra, azul en mar y en lo común, cielo en aire.
+- La **cabecera**: el logotipo oficial, con la M del ecosistema, sin redibujar ni recolorear; en negativo sobre fondo oscuro. La M sola, en el pie de cada página.
+- La **paleta** de moticias.com: azul `#0033A1`, cielo `#2E9BE6`, tinta `#0B1B3F` y niebla `#F4F6FB`; el naranja `#F26A1B`, solo para señalar un dato.
 - **Portada ilustrada**: un solo objeto de la movilidad convertido en la idea de la semana, dibujado en vectores. Nunca una foto de archivo.
-- **La voz del editor abre siempre**, sobre amarillo, en la página 3.
+- **La voz del editor abre siempre**, sobre azul, en la página 3.

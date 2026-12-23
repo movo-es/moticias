@@ -1,0 +1,4 @@
+- [x] Logotipo, paleta y letras de la web en `revista/`
+- [x] Gráficos, mapa y portada 001 recoloreados
+- [x] Prueba que rechaza los colores antiguos
+- [x] Las 26 páginas, miradas una a una

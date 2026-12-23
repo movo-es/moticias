@@ -33,7 +33,7 @@ WEB = "https://www.moticias.com"
 UA = "fotos/1.0 (python-urllib)"
 MESES = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
 DIAS = "lunes martes miércoles jueves viernes sábado domingo".split()
-MEDIOS = {"tierra": ("Tierra", "#e9b532"), "mar": ("Mar", "#2b7a8c"), "aire": ("Aire", "#6f9cc4"), "varios": ("Todos los medios", "#0f1f33")}
+MEDIOS = {"tierra": ("Tierra", "#0b1b3f"), "mar": ("Mar", "#0033a1"), "aire": ("Aire", "#2e9be6"), "varios": ("Todos los medios", "#f26a1b")}
 
 
 def E(s):
@@ -202,16 +202,26 @@ def cuerpo(a, omitir=()):
     return "".join(out)
 
 
-ARO = '<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="37" fill="none" stroke="currentColor" stroke-width="25"/><circle cx="50" cy="50" r="12" fill="#e9b532"/></svg>'
-MARCA = '<div class="marca" aria-label="MOTICIAS">M%sTICIAS</div>' % ARO
+def _marca(f):
+    with open(os.path.join(REV, "marca", f), encoding="utf-8") as h:
+        return '<div class="marca">%s</div>' % h.read()
+
+
+# El logotipo oficial, tal cual está en moticias.com: ni se redibuja ni se recolorea. El negativo, para fondos oscuros.
+MARCA, MARCA_NEG = _marca("moticias-logo-horizontal.svg"), _marca("moticias-logo-horizontal-negativo.svg")
+
+
+def simbolo(marca):
+    """La M sola, sacada del propio logotipo, para el pie de página."""
+    return '<svg viewBox="8 19 104 88" aria-hidden="true">%s</svg>' % "".join(re.findall(r'<(?:path|circle)[^>]*stroke-width[^>]*/>', marca))
 
 
 def carril(t):
     return '<div class="carril"><b>%s</b></div>' % E(t)
 
 
-def pie(t):
-    return '<div class="pie"><span>%s</span><strong></strong></div>' % E(t)
+def pie(t, marca=MARCA):
+    return '<div class="pie"><span>%s%s</span><strong></strong></div>' % (simbolo(marca), E(t))
 
 
 # ---------- gráficos (SVG con reglas fijas) ----------
@@ -248,7 +258,7 @@ def g_columnas(g, alto=150):
         h = (alto - 48) * x["valor"] / mx
         X, an, y = i * paso + paso * .09, paso * .82, alto - 26 - h
         o.append('<rect x="%.1f" y="%.1f" width="%.1f" height="%.1f" fill="%s"%s/>' % (
-            X, y, an, h, "#e9b532" if x.get("marca") else "currentColor", "" if x.get("marca") else ' opacity=".32"'))
+            X, y, an, h, "#f26a1b" if x.get("marca") else "currentColor", "" if x.get("marca") else ' opacity=".32"'))
         o.append(_txt(X, y - 6, _n(x["valor"], g.get("dec")) + g.get("sufijo", ""), 19, "s"))
         o.append(_txt(X, alto - 12, x["etiqueta"], 9.5, "", n=26))
     return '<svg viewBox="0 0 %d %d">%s</svg>' % (w, alto + 4, "".join(o))
@@ -264,7 +274,7 @@ def g_barras(g):
         an = w - x0 - 62
         o.append(_txt(0, y + 15, x["etiqueta"], 10, peso_="600"))
         o.append('<rect x="%.1f" y="%.1f" width="%.1f" height="15" fill="%s"%s/>' % (
-            x0 + a * an, y + 4, max(2, (b - a) * an), "#e9b532" if x.get("marca") else "currentColor", "" if x.get("marca") else ' opacity=".55"'))
+            x0 + a * an, y + 4, max(2, (b - a) * an), "#f26a1b" if x.get("marca") else "currentColor", "" if x.get("marca") else ' opacity=".55"'))
         t = _n(x["valor"], g.get("dec")) + ("–" + _n(x["hasta"], g.get("dec")) if "hasta" in x else "") + g.get("sufijo", "")
         o.append(_txt(x0 + b * an + 6, y + 17, t, 14, "s"))
     return '<svg viewBox="0 0 %d %d">%s</svg>' % (w, len(d) * f, "".join(o))
@@ -274,13 +284,13 @@ def g_linea(g):
     """Línea de tiempo a escala: cada hito, en su fecha; los rótulos alternan arriba y abajo."""
     d, w, y = g["datos"], 520, 74
     f0, f1 = fecha(d[0]["fecha"]).toordinal(), fecha(d[-1]["fecha"]).toordinal()
-    o = ['<line x1="0" y1="%d" x2="%d" y2="%d" stroke="#e9b532" stroke-width="7"/><line x1="4" y1="%d" x2="%d" y2="%d" stroke="#fff" stroke-width="1.2" stroke-dasharray="9 7"/>' % (y, w, y, y, w, y)]
+    o = ['<line x1="0" y1="%d" x2="%d" y2="%d" stroke="#2e9be6" stroke-width="7"/><line x1="4" y1="%d" x2="%d" y2="%d" stroke="#fff" stroke-width="1.2" stroke-dasharray="9 7"/>' % (y, w, y, y, w, y)]
     for i, x in enumerate(d):
         X = 6 + (w - 12) * (fecha(x["fecha"]).toordinal() - f0) / (f1 - f0)
         anc = x.get("ancla") or ("end" if X > w * .82 else "start")
         s = -1 if i % 2 == 0 else 1
         o.append('<line x1="%.1f" y1="%d" x2="%.1f" y2="%d" stroke="currentColor" stroke-width=".8"/><circle cx="%.1f" cy="%d" r="6" fill="%s" stroke="currentColor" stroke-width="2.4"/>' % (
-            X, y, X, y + s * 30, X, y, "#c8452d" if x.get("marca") else "#fff"))
+            X, y, X, y + s * 30, X, y, "#f26a1b" if x.get("marca") else "#fff"))
         tx = X + (5 if anc == "start" else -5)
         ls = _parte(x["texto"], x.get("ancho", 27))
         if s < 0:
@@ -293,7 +303,7 @@ def g_linea(g):
 
 
 def g_relojes(g):
-    """Cada plazo, un reloj: el arco amarillo es su duración sobre el plazo más largo."""
+    """Cada plazo, un reloj: el arco de color es su duración sobre el plazo más largo."""
     d, w = g["datos"], 540
     mx, paso = max(x["meses"] for x in d), w / len(d)
     o = []
@@ -302,18 +312,18 @@ def g_relojes(g):
         k = x["meses"] / mx
         o.append('<circle cx="%.1f" cy="%d" r="%d" fill="none" stroke="currentColor" stroke-width="17" opacity=".16"/>' % (cx, cy, r))
         if k >= 1:
-            o.append('<circle cx="%.1f" cy="%d" r="%d" fill="none" stroke="#e9b532" stroke-width="17"/>' % (cx, cy, r))
+            o.append('<circle cx="%.1f" cy="%d" r="%d" fill="none" stroke="#8fd0ff" stroke-width="17"/>' % (cx, cy, r))
         else:
             a = 2 * math.pi * k
-            o.append('<path d="M%.1f %.1fA%d %d 0 %d 1 %.2f %.2f" fill="none" stroke="#e9b532" stroke-width="17"/>' % (
+            o.append('<path d="M%.1f %.1fA%d %d 0 %d 1 %.2f %.2f" fill="none" stroke="#8fd0ff" stroke-width="17"/>' % (
                 cx, cy - r, r, r, 1 if k > .5 else 0, cx + r * math.sin(a), cy - r * math.cos(a)))
         for q in range(mx):
             a = 2 * math.pi * q / mx
-            o.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="#0f1f33" stroke-width="1"/>' % (
+            o.append('<line x1="%.1f" y1="%.1f" x2="%.1f" y2="%.1f" stroke="#0b1b3f" stroke-width="1"/>' % (
                 cx + 54 * math.sin(a), cy - 54 * math.cos(a), cx + 70.5 * math.sin(a), cy - 70.5 * math.cos(a)))
         o.append(_txt(cx, cy + 9, str(x["meses"]), 42, "s", "middle"))
         o.append(_txt(cx, cy + 25, "MESES", 8, "m", "middle"))
-        o.append(_txt(cx, 180, x["fecha"], 15, "s", "middle", "#e9b532"))
+        o.append(_txt(cx, 180, x["fecha"], 15, "s", "middle", "#ffb27a"))
         o.append(_txt(cx, 195, x["texto"], 9.4, "", "middle", n=30))
     return '<svg viewBox="0 0 %d 238">%s</svg>' % (w, "".join(o))
 
@@ -324,13 +334,13 @@ def g_nodo(g):
     o, paso = [], w / len(d)
     for i, x in enumerate(d):
         cx = paso * i + paso / 2
-        o.append('<path d="M260 58C260 100 %.1f 74 %.1f 118" fill="none" stroke="#e9b532" stroke-width="6"/><path d="M260 58C260 100 %.1f 74 %.1f 118" fill="none" stroke="#fff" stroke-width="1" stroke-dasharray="7 5"/>' % (cx, cx, cx, cx))
+        o.append('<path d="M260 58C260 100 %.1f 74 %.1f 118" fill="none" stroke="#8fd0ff" stroke-width="6"/><path d="M260 58C260 100 %.1f 74 %.1f 118" fill="none" stroke="#fff" stroke-width="1" stroke-dasharray="7 5"/>' % (cx, cx, cx, cx))
     for i, x in enumerate(d):
         cx = paso * i + paso / 2
-        o.append('<circle cx="%.1f" cy="122" r="9" fill="#0f1f33" stroke="currentColor" stroke-width="3"/><path d="M%.1f 118.5l7 7m0-7l-7 7" stroke="#e9b532" stroke-width="2"/>' % (cx, cx - 3.5))
+        o.append('<circle cx="%.1f" cy="122" r="9" fill="#0b1b3f" stroke="currentColor" stroke-width="3"/><path d="M%.1f 118.5l7 7m0-7l-7 7" stroke="#8fd0ff" stroke-width="2"/>' % (cx, cx - 3.5))
         o.append(_txt(cx, 150, x["titulo"], 15, "s", "middle"))
         o.append(_txt(cx, 164, x["texto"], 8.6, "", "middle", n=25))
-    o.append('<rect x="135" y="8" width="250" height="52" rx="26" fill="#c8452d"/>' + _txt(260, 32, g["centro"], 16, "s", "middle", "#fff") + _txt(260, 47, g["centro_nota"], 8.6, "", "middle", "#fff"))
+    o.append('<rect x="135" y="8" width="250" height="52" rx="26" fill="#f26a1b"/>' + _txt(260, 32, g["centro"], 16, "s", "middle", "#fff") + _txt(260, 47, g["centro_nota"], 8.6, "", "middle", "#fff"))
     return '<svg viewBox="0 0 %d 198">%s</svg>' % (w, "".join(o))
 
 
@@ -356,10 +366,10 @@ def comprobar_graficos(g, a):
 def mapa(arts):
     sp = GA._spain()
     x0, y0, x1, y1 = sp["bbox"]
-    o = ['<g fill="#2a3f57" stroke="#0f1f33" stroke-width=".8">%s</g>' % "".join('<path d="%s"/>' % p["d"] for p in sp["provinces"])]
+    o = ['<g fill="#1f3a78" stroke="#0b1b3f" stroke-width=".8">%s</g>' % "".join('<path d="%s"/>' % p["d"] for p in sp["provinces"])]
     for n, a in enumerate(arts, 1):
         x, y = GA.proyectar(sp, a["geo"]["lon"], a["geo"]["lat"])
-        o.append('<circle cx="%.1f" cy="%.1f" r="15" fill="#e9b532" stroke="#0f1f33" stroke-width="2"/><text x="%.1f" y="%.1f" text-anchor="middle" font-size="17" font-weight="700" font-family="Plex" fill="#0f1f33">%d</text>' % (x, y, x, y + 6, n))
+        o.append('<circle cx="%.1f" cy="%.1f" r="15" fill="#8fd0ff" stroke="#0b1b3f" stroke-width="2"/><text x="%.1f" y="%.1f" text-anchor="middle" font-size="17" font-weight="700" font-family="Jakarta" fill="#0b1b3f">%d</text>' % (x, y, x, y + 6, n))
     return '<svg viewBox="%.0f %.0f %.0f %.0f" preserveAspectRatio="xMidYMin meet">%s</svg>' % (x0 - 8, y0 - 8, x1 - x0 + 16, y1 - y0 + 16, "".join(o))
 
 
@@ -394,7 +404,7 @@ def cierre(a, g=None):
 def p_articulo(p, a, num):
     voz, m = p["tipo"] == "voz", medio(a)
     sec = "La voz del editor" if voz else p.get("seccion") or MEDIOS[m][0]
-    cls = "pag %s" % ("voz" if voz else m if m in ("mar", "aire") else "")
+    cls = "pag %s" % ("voz" if voz else m if m != "varios" else "")
     firma = '<p class="firma">%s <span>· %s · %s</span></p>' % (E(a["author"]), E(a.get("author_role") or ""), E(larga(fecha(a["date"]), False)))
     f = foto(a) if p.get("foto", True) else None
     if voz:
@@ -447,9 +457,9 @@ def semanal(n):
     pt = num["portada"]
     with open(os.path.join(REV, "portadas", pt["ilustracion"]), encoding="utf-8") as f:
         arte = f.read()
-    out = ['<section class="pag portada">%s<div class="arte">%s</div>%s<div class="sobre"><span>con M de Movilidad</span><span>%s</span></div>'
+    out = ['<section class="pag portada">%s<div class="arte">%s</div>%s<div class="sobre"><span>%s</span></div>'
            '<div class="llamada"><span class="k">%s</span><h1>%s</h1><p>%s</p></div><div class="otras">%s</div></section>' % (
-               carril("Revista semanal · n.º %d%s" % (n, " · prueba" if num.get("prueba") else "")), arte, MARCA, E(larga(fecha(num["fecha"]), False)),
+               carril("Revista semanal · n.º %d%s" % (n, " · prueba" if num.get("prueba") else "")), arte, MARCA_NEG, E(larga(fecha(num["fecha"]), False)),
                E(pt["antetitulo"]), "<br>".join(E(x) for x in pt["titular"]), E(pt["texto"]),
                "".join('<div><span class="k">%s</span>%s</div>' % (E(x["k"]), E(x["texto"])) for x in pt["llamadas"]))]
     for p in num["paginas"]:
@@ -478,8 +488,8 @@ def semanal(n):
                 c += '<a href="%s"><div class="cifra">%s<small> %s</small></div><p>%s</p><span class="fuente">%s</span></a>' % (E(url(a)), E(x["numero"]), E(x.get("unidad", "")), E(x["texto"]), E(x["fuente"]))
             ms = [arts[i] for i in p["mapa"]]
             lis = "".join('<li><b>%d</b><a href="%s">%s</a></li>' % (i, E(url(a)), E(p["rotulos"][i - 1])) for i, a in enumerate(ms, 1))
-            out.append('<section class="pag oscura" data-id="cifras">%s<h1 class="titpag">%s</h1><p class="entr">%s</p><div class="cifras">%s</div><div class="mapa"><p class="k" style="color:var(--amarillo)">Dónde ha pasado</p>%s<ol>%s</ol></div>%s</section>' % (
-                carril("La semana"), E(p["titulo"]), E(p["entradilla"]), c, mapa(ms), lis, pie(num["pie"])))
+            out.append('<section class="pag oscura" data-id="cifras">%s<h1 class="titpag">%s</h1><p class="entr">%s</p><div class="cifras">%s</div><div class="mapa"><p class="k" style="color:var(--claro)">Dónde ha pasado</p>%s<ol>%s</ol></div>%s</section>' % (
+                carril("La semana"), E(p["titulo"]), E(p["entradilla"]), c, mapa(ms), lis, pie(num["pie"], MARCA_NEG)))
         elif t == "breves":
             c = ""
             for m, (nom, col) in MEDIOS.items():
@@ -506,7 +516,7 @@ def semanal(n):
                 carril("Lo que viene"), E(p["titulo"]), E(p["entradilla"]), c, E(num["nota"]), E(pt["credito"]), cr, pie(num["pie"])))
         elif t == "contra":
             out.append('<section class="pag contra">%s%s<div><h1>%s</h1><p style="margin-top:7mm">%s</p></div><div class="qr"><span data-qr="%s/"></span><p style="font-size:12pt">%s</p></div></section>' % (
-                carril(""), MARCA, "<br>".join(E(x) for x in p["titular"]), E(p["texto"]), WEB, E(p["pie"])))
+                carril(""), MARCA_NEG, "<br>".join(E(x) for x in p["titular"]), E(p["texto"]), WEB, E(p["pie"])))
     return a_pdf("revista-moticias-%03d" % n, "MOTICIAS · revista semanal n.º %d" % n, "".join(out))
 
 
