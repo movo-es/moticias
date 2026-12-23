@@ -35,6 +35,12 @@ class Revista(unittest.TestCase):
             self.assertTrue(os.path.exists(os.path.join(ROOT, "revista", "portadas", n["portada"]["ilustracion"])))
             self.assertEqual([p["tipo"] for p in n["paginas"]][:2], ["sumario", "voz"], f)
 
+    def test_la_marca_es_la_de_la_web(self):
+        self.assertIn("#0033A1", R.MARCA)
+        self.assertIn("#8FD0FF", R.MARCA_NEG)
+        for f in glob.glob(os.path.join(ROOT, "revista", "*.css")) + glob.glob(os.path.join(ROOT, "revista", "portadas", "*.svg")) + [os.path.join(ROOT, "src", "revista.py")]:
+            self.assertIsNone(re.search(r"#(e9b532|0f1f33|2b7a8c|c8452d)", open(f, encoding="utf-8").read(), re.I), f)
+
     def test_ninguna_direccion_de_correo_en_la_revista(self):
         fs = glob.glob(os.path.join(ROOT, "revista", "*.*")) + glob.glob(os.path.join(ROOT, "revista", "numeros", "*"))
         for f in fs + [os.path.join(ROOT, "src", "revista.py"), os.path.join(ROOT, ".claude", "commands", "revista.md")]:

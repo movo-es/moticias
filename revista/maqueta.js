@@ -58,10 +58,6 @@
   window.maquetar = async function () {
     await document.fonts.ready;
     await Promise.all([...document.images].map((i) => i.decode().catch(() => avisos.push("Foto que no carga: " + i.src))));
-    document.querySelectorAll(".portada .marca,.contra .marca").forEach((m) => { // la cabecera llena el ancho exacto
-      const c = getComputedStyle(m.parentElement), ancho = m.parentElement.clientWidth - parseFloat(c.paddingLeft) - parseFloat(c.paddingRight);
-      m.style.width = "max-content"; m.style.fontSize = parseFloat(getComputedStyle(m).fontSize) * ancho / m.getBoundingClientRect().width + "px";
-    });
     document.querySelectorAll("article.art").forEach(articulo);
     document.querySelectorAll("[data-qr]").forEach((s) => { const q = qrcode(0, "M"); q.addData(s.dataset.qr); q.make(); s.outerHTML = q.createSvgTag({ cellSize: 2, margin: 0, scalable: true }); });
     document.querySelectorAll(".ajusta").forEach(ajusta);
