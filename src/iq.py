@@ -406,13 +406,16 @@ def baja(s, bd=None):
 
 # ---------- el informe de cada semana ----------
 def semana(bd=None, hasta=None):
-    """Altas, uso y deseos de los últimos siete días, para el editor jefe."""
+    """Altas, uso y deseos de los últimos siete días, para el editor jefe. Las altas de prueba del equipo (origen «prueba») no cuentan."""
     bd = _bd(bd)
     hasta = hasta or ahora()
     desde = marca(hasta - datetime.timedelta(days=7))
     todos = bd.leer("iq_suscriptores", select="id,estado,nombre,empresa,cargo,tipo_empresa,provincia,creado_at,verificado_at,baja_at,origen", limit="5000")
     ev = bd.leer("iq_eventos", creado_at="gte." + desde, select="suscriptor,tipo,objeto", limit="20000")
-    deseos = bd.leer("iq_deseos", creado_at="gte." + desde, select="tipo_empresa,texto,estado", order="creado_at", limit="200")
+    deseos = bd.leer("iq_deseos", creado_at="gte." + desde, select="suscriptor,tipo_empresa,texto,estado", order="creado_at", limit="200")
+    prueba = {s["id"] for s in todos if s.get("origen") == "prueba"}
+    todos = [s for s in todos if s["id"] not in prueba]
+    ev, deseos = ([x for x in lista if x.get("suscriptor") not in prueba] for lista in (ev, deseos))
     corte = _instante(desde)
     nuevos = [s for s in todos if _instante(s["creado_at"]) >= corte and s["estado"] != "baja"]
     cuenta = {}
