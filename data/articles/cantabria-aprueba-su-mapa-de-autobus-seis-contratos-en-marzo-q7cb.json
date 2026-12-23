@@ -1,0 +1,156 @@
+{
+ "actors": "El Consejo de Gobierno de Cantabria, que aprueba el mapa; el consejero de Fomento, Vivienda, Ordenación del Territorio y Medio Ambiente, Roberto Media, y el director general de Transportes, Pablo Herrán.",
+ "amount": "más de 18,5 M€ al año",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Gobierno de Cantabria",
+ "body_md": "El Consejo de Gobierno de Cantabria aprobó el viernes 11 de diciembre los proyectos definitivos de su nuevo mapa concesional de autobús: seis corredores, 67 rutas y servicios a demanda, con un coste estimado de más de 18,5 millones de euros al año. La licitación de los seis contratos está prevista para marzo de 2027, según la [nota del Ejecutivo regional](https://press.news/cs/article/275032-el-gobierno-aprueba-el-nuevo-mapa-concesional-de-transporte-por-carretera-y-licitara-en-marzo-sus-seis-contratos) del día 14. Sustituirán a unas concesiones caducadas desde 2016.\n\nLos corredores son Occidental, Central, Valles Pasiegos, Oriental, Cercanías de Santander y Cercanías de Torrelavega. Este último reúne en una sola concesión todo su ámbito.\n\n## Las cuentas\n\nLa recaudación prevista supera los 13 millones de euros al año. La diferencia con el coste ronda los 5,5 millones; el cálculo es de MOTICIAS, sobre dos cifras que el Gobierno da como mínimos. La nota no dice cómo se cubrirá ni cuánto durarán los contratos.\n\nEl mapa se ha encarecido durante la tramitación. El [anteproyecto de diciembre de 2025](https://www.cantabria.es/web/comunicados/w/el-gobierno-saca-a-informaci%C3%B3n-p%C3%BAblica-este-mi%C3%A9rcoles-el-anteproyecto-del-nuevo-mapa-concesional-de-transporte-por-carretera-en-cantabria) calculaba un coste de más de 16 millones y una recaudación superior a 10. Entonces sumaba 71 rutas regulares, cuatro más que ahora. La información pública dejó 379 alegaciones en 54 escritos, y 50 se estimaron total o parcialmente.\n\n## Los servicios\n\nEl proyecto fija mínimos; los horarios definitivos se concretarán en la licitación. Estos son algunos:\n\n- Castro Urdiales–Santander: 15 conexiones diarias por sentido, más [ocho trayectos entre Castro y Laredo](https://www.muchocastro.com/noticias/sociedad/nuevo-mapa-transporte-cantabria-preve-15-enlaces-diarios-entre-castro-urdiales-santander-parada-valdecilla/20261214161411078956.html).\n- Unquera–Santander: 11 expediciones diarias.\n- Potes–Unquera: al menos cinco servicios, frente a los tres autobuses actuales en día laborable.\n- Torrelavega–Solares: siete expediciones por sentido.\n- Alceda–Santander: de cinco a seis.\n\nEl transporte a demanda cubrirá los núcleos sin viajeros suficientes para una línea regular, como los de Campoo, y los enlazará con su cabecera comarcal.\n\n## El punto de partida\n\nLa red autonómica registró 5,8 millones de viajes entre enero y noviembre, un 10 % más que en el mismo periodo de 2025. Las bonificaciones seguirán en 2027: gratis para menores de 15 años, un 70 % de descuento de 15 a 30 y un 40 % para el resto.\n\nEl siguiente paso es redactar los pliegos. Mientras se adjudican los contratos, las líneas siguen con los títulos vencidos.\n",
+ "campaign": null,
+ "date": "2026-12-23",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 121,
+ "event_date": "2026-12-11",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 43.4623,
+  "lon": -3.81,
+  "place": "Santander, Cantabria"
+ },
+ "id": "cantabria-aprueba-su-mapa-de-autobus-seis-contratos-en-marzo-q7cb",
+ "image": {
+  "alt": "Exterior de la estación de autobuses de Santander (imagen de archivo)",
+  "credit": "Tiia Monto",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Santander_-_bus_station.jpg",
+  "src": "img/santander-estacion-autobuses-exterior.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Coste anual estimado",
+   "source": "Nota del Gobierno de Cantabria, 14-12-2026",
+   "value": "más de 18,5 M€"
+  },
+  {
+   "label": "Recaudación anual prevista",
+   "source": "Nota del Gobierno de Cantabria, 14-12-2026",
+   "value": "más de 13 M€"
+  },
+  {
+   "label": "Red",
+   "source": "Nota del Gobierno de Cantabria, 14-12-2026",
+   "value": "6 corredores y 67 rutas, más servicios a demanda"
+  },
+  {
+   "label": "Alegaciones",
+   "source": "Nota del Gobierno de Cantabria, 14-12-2026",
+   "value": "379 en 54 escritos; 50 estimadas total o parcialmente"
+  },
+  {
+   "label": "Viajes en la red autonómica, enero-noviembre de 2026",
+   "source": "Nota del Gobierno de Cantabria, 14-12-2026",
+   "value": "5,8 millones (+10 %)"
+  }
+ ],
+ "key_fact": "Seis contratos y más de 18,5 millones de euros al año, a licitación en marzo de 2027",
+ "kicker": "Autobús · Concesiones",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus",
+  "transporte-demanda"
+ ],
+ "next": "El Gobierno regional redacta los pliegos, que fijarán horarios, duración y compensación. La licitación está anunciada para marzo de 2027, sin día concreto.",
+ "origen": "gestor",
+ "published_at": "2026-12-23T08:26:00+01:00",
+ "published_time": "08:26",
+ "reg_kind": null,
+ "relevance": "ALTA",
+ "relevance_for": "Operadores de autobús que preparen oferta, concesionarias actuales, ayuntamientos cántabros, proveedores de transporte a demanda y otras comunidades con concesiones vencidas.",
+ "review_note": "Los datos proceden de la nota del Gobierno de Cantabria del 14-12-2026, leída en la copia de un servicio de difusión de comunicados porque la página original no se pudo abrir, y de la nota oficial de diciembre de 2025. La nota sitúa la aprobación en «el pasado viernes», que es el 11 de diciembre. La diferencia entre coste y recaudación y la suma de rutas del anteproyecto son cálculos de MOTICIAS.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "El nuevo mapa concesional de Cantabria tiene seis corredores, 67 rutas y un coste de más de 18,5 millones al año. La licitación, en marzo de 2027.",
+ "seo_title": "Cantabria licitará en marzo su mapa de autobús: 6 contratos",
+ "sources": [
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "Gobierno de Cantabria (nota reproducida en PressNews)",
+   "published": "2026-12-14",
+   "title": "El Gobierno aprueba el nuevo mapa concesional de transporte por carretera y licitará en marzo sus seis contratos",
+   "url": "https://press.news/cs/article/275032-el-gobierno-aprueba-el-nuevo-mapa-concesional-de-transporte-por-carretera-y-licitara-en-marzo-sus-seis-contratos"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "Gobierno de Cantabria",
+   "published": "2025-12-01",
+   "title": "El Gobierno saca a información pública este miércoles el anteproyecto del nuevo mapa concesional de transporte por carretera en Cantabria",
+   "url": "https://www.cantabria.es/web/comunicados/w/el-gobierno-saca-a-informaci%C3%B3n-p%C3%BAblica-este-mi%C3%A9rcoles-el-anteproyecto-del-nuevo-mapa-concesional-de-transporte-por-carretera-en-cantabria"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medio",
+   "outlet": "MuchoCastro",
+   "published": "2026-12-14",
+   "title": "El nuevo mapa de transporte de Cantabria prevé 15 buses diarios a Santander y 8 a Laredo",
+   "url": "https://www.muchocastro.com/noticias/sociedad/nuevo-mapa-transporte-cantabria-preve-15-enlaces-diarios-entre-castro-urdiales-santander-parada-valdecilla/20261214161411078956.html"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medio",
+   "outlet": "Autobuses & Autocares",
+   "published": "2026-12-22",
+   "title": "Cantabria aprueba el nuevo mapa concesional",
+   "url": "https://www.autobusesyautocares.com/texto-diario/mostrar/6141947/cantabria-aprueba-nuevo-mapa-concesional"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "autobus",
+ "subsector": "autobús",
+ "subtitle": "El plan definitivo tiene 67 rutas y servicios a demanda, y cuesta unos 2,5 millones anuales más que el anteproyecto de hace un año",
+ "summary": "Cantabria aprobó el 11 de diciembre su nuevo mapa concesional de autobús: seis corredores, 67 rutas y transporte a demanda. El coste estimado supera los 18,5 millones de euros al año y la recaudación, los 13. Los seis contratos se licitarán en marzo de 2027 y sustituirán a concesiones caducadas desde 2016.",
+ "tags": [
+  "mapa concesional",
+  "Gobierno de Cantabria",
+  "Roberto Media",
+  "concesiones de autobús",
+  "transporte a la demanda",
+  "Torrelavega"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones"
+ ],
+ "territorios": [
+  "cantabria"
+ ],
+ "timeline": [
+  {
+   "date": "2016",
+   "text": "Caducan las concesiones de la red autonómica"
+  },
+  {
+   "date": "2025-12-03",
+   "text": "Fecha anunciada para la publicación de los anteproyectos en el Boletín Oficial de Cantabria, con 30 días de información pública"
+  },
+  {
+   "date": "2026-12-11",
+   "text": "El Consejo de Gobierno aprueba los proyectos definitivos"
+  },
+  {
+   "date": "2027-03",
+   "text": "Licitación prevista de los seis contratos"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Cantabria aprueba su mapa de autobús: seis contratos a licitación en marzo y 18,5 millones de coste al año",
+ "why": "Saca a concurso toda la red autonómica después de una década con contratos caducados. Quien quiera optar tiene tres meses para preparar la oferta y todavía no conoce ni la duración ni la compensación."
+}

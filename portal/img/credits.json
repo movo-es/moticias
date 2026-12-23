@@ -1038,5 +1038,19 @@
   "width": 4000,
   "height": 3000,
   "openverse_id": ""
+ },
+ "santander-estacion-autobuses-exterior": {
+  "query": "",
+  "title": "Santander - bus station",
+  "creator": "Tiia Monto",
+  "creator_url": "",
+  "license": "CC BY-SA 3.0",
+  "license_version": "",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Santander_-_bus_station.jpg",
+  "provider": "wikimedia",
+  "width": 4810,
+  "height": 2782,
+  "openverse_id": ""
  }
 }
