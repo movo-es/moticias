@@ -238,14 +238,14 @@
       ${barras(Object.entries(r.partes).sort((a, b) => b[1] - a[1]).map(([nombre, x]) => ({ nombre, v: x, texto: eur(x) })))}`;
   };
   P.costes = () => {
-    const c = E.datos.coste_autocar, v = E.f.costes ||= partida();
+    const c = E.datos.coste_autocar, v = E.f.costes ||= partida(), cts = Math.round(c.gasoleo.devolucion_profesional * 1000) / 10;
     const campo = (k, t, paso, nota) => H`<label>${t}<input type="number" inputmode="decimal" min="0" step="${paso}" data-coste="${k}" value="${v[k]}">${nota && H`<small>${nota}</small>`}</label>`;
     return H`<h1>Cuánto cuesta mover un autocar</h1><p class="ent">Parte del desglose oficial de un autocar de más de 55 plazas y del gasóleo de esta semana. Cambia los datos por los tuyos: no se guardan ni salen de tu aparato.</p>
       <div class="dos"><section aria-live="polite" id="cuenta">${resultado(v)}</section>
       <section class="panel"><h3>Tus datos</h3><div class="campos">${[campo('precio', 'Gasóleo en surtidor, €/litro', '0.001', 'Con IVA'), campo('consumo', 'Consumo, litros a los 100 km', '0.1'), campo('km', 'Kilómetros al año', '1'), campo('horas', 'Horas de servicio al año', '1'), campo('personal', 'Conductor, € al año', '1', 'Salario y seguridad social'), campo('indirectos', 'Costes indirectos, %', '0.1')]}</div>
         <h3 style="margin-top:22px">El servicio</h3><div class="campos">${[campo('skm', 'Kilómetros, con los vacíos', '1'), campo('shoras', 'Horas, con las esperas', '0.5')]}</div>
         <p class="pasa"><button type="button" data-hace="costes-inicio">Volver a los datos oficiales</button></p></section></div>
-      <h2>Cómo se calcula</h2><p>Lo que depende de los kilómetros (combustible, urea, neumáticos y taller) se reparte por kilómetro; lo demás, por hora. El gasóleo se calcula sin IVA, con el descuento medio y la devolución del gasóleo profesional que usa el ${fuera(c.url, c.fuente)}.</p>
+      <h2>Cómo se calcula</h2><p>Lo que depende de los kilómetros (combustible, urea, neumáticos y taller) se reparte por kilómetro; lo demás, por hora. El gasóleo se calcula sin IVA, con el descuento medio que usa el ${fuera(c.url, c.fuente)}. Además restamos los ${N(cts, cts % 1 ? 1 : 0)} céntimos por litro que hoy recupera el transporte profesional, que esa cuenta no descuenta.</p>
       <p>Es un coste, no un precio: no lleva beneficio ni impuestos, y no decimos a nadie cuánto cobrar.</p>`;
   };
 
