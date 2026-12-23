@@ -1,0 +1,133 @@
+{
+ "actors": "El Consejo de Ministros, el Ministerio de Transportes y Movilidad Sostenible y las empresas de conservación de carreteras que se presenten a los cuatro lotes.",
+ "amount": "136,16 M€",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Ministerio de Transportes y Movilidad Sostenible",
+ "body_md": "El Consejo de Ministros [autorizó el 15 de diciembre](https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261215-referencia-rueda-de-prensa-ministros.aspx) al Ministerio de Transportes a licitar la conservación y explotación de 877,4 kilómetros de carreteras del Estado en Huesca, Teruel y Murcia. El valor estimado es de 136,16 millones de euros, IVA incluido. De esos kilómetros, 299,1 son de autovía.\n\nLa autorización es el paso previo al concurso: no hay adjudicatarios ni, en las fuentes consultadas, fecha para los pliegos. El contrato durará tres años y admite una prórroga de dos.\n\n## Los lotes\n\n- **Huesca, HU-01:** 56,60 millones. Tramos de las autovías A-21 y A-23 y de la N-240, N-260, N-260A, N-330, N-330A y N-330B.\n- **Huesca, HU-03:** 34,92 millones. Tramos de la A-22 y la A-23 y de la N-240, N-240A y N-330.\n- **Murcia, MU-02:** 28,77 millones para 189,9 kilómetros de la A-30, la A-33, la N-301 y la N-344.\n- **Teruel, TE-03:** 15,86 millones para 146,7 kilómetros de la N-420, la N-211 y la N-211A.\n\nAragón suma 107,39 millones y 687,5 kilómetros. Huesca concentra 91,53 millones, el 67 % del total, y los 205,4 kilómetros de autovía aragoneses del contrato.\n\nEl coste por kilómetro cambia mucho de una provincia a otra: unos 169.000 euros en Huesca y 108.000 en Teruel para los tres años, según el cálculo de MOTICIAS. En el lote turolense no hay autovía.\n\n## Qué incluye\n\nLos trabajos abarcan la vigilancia y atención de accidentes, la vialidad invernal, el servicio de comunicaciones y el mantenimiento de las instalaciones, [según la información difundida ese día](https://www.democrata.es/economia/el-gobierno-autoriza-136-16-millones-para-conservar-carreteras-en-aragon-y-murcia/). Los adjudicatarios tendrán que presentar un plan de descarbonización. También se prevén medidas de ahorro en el alumbrado y vehículos eléctricos.\n",
+ "campaign": null,
+ "date": "2026-12-23",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 125,
+ "event_date": "2026-12-15",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": null,
+ "id": "conservar-877-km-de-carreteras-en-aragon-y-murcia-costara-1-r4cv",
+ "image": {
+  "alt": "Autovía de dos calzadas atravesando un paisaje de campo (imagen de archivo; no corresponde a los tramos del contrato)",
+  "credit": "MAMM Miguel Angel",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/160707757@N08/48717955963",
+  "src": "img/peaje-autopista.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Valor estimado",
+   "source": "Referencia del Consejo de Ministros, 15-12-2026",
+   "value": "136,16 M€, IVA incluido"
+  },
+  {
+   "label": "Red incluida",
+   "source": "Referencia del Consejo de Ministros, 15-12-2026",
+   "value": "877,4 km, de ellos 299,1 km de autovía"
+  },
+  {
+   "label": "Aragón",
+   "source": "Referencia del Consejo de Ministros, 15-12-2026",
+   "value": "107,39 M€ y 687,47 km"
+  },
+  {
+   "label": "Murcia",
+   "source": "Referencia del Consejo de Ministros, 15-12-2026",
+   "value": "28,77 M€ y 189,914 km"
+  },
+  {
+   "label": "Duración",
+   "source": "Referencia del Consejo de Ministros, 15-12-2026",
+   "value": "3 años, prorrogables 2 más"
+  }
+ ],
+ "key_fact": "136,16 millones de euros para 877,4 kilómetros",
+ "kicker": "Contratación · Carreteras del Estado",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "carretera"
+ ],
+ "next": "Falta el anuncio de licitación con los pliegos, que fijará el plazo de ofertas. Las fuentes consultadas no dan fecha.",
+ "origen": "gestor",
+ "published_at": "2026-12-23T10:23:00+01:00",
+ "published_time": "10:23",
+ "reg_kind": "licitación",
+ "relevance": "MEDIA",
+ "relevance_for": "Empresas de conservación y obra pública, operadores de autobús y transportistas que usan estos corredores, y ayuntamientos y servicios de emergencia de Huesca, Teruel y Murcia.",
+ "review_note": "Importes, lotes, kilómetros y plazo salen de la referencia oficial del Consejo de Ministros; las tareas del contrato, de la información de agencias. El reparto porcentual y el coste por kilómetro son cálculos de MOTICIAS. El hecho es del 15 de diciembre.",
+ "risk": "rutinaria",
+ "section": "licitaciones",
+ "seo_description": "El Gobierno autoriza licitar la conservación de 877 km de carreteras del Estado en Huesca, Teruel y Murcia: cuatro lotes, tres años y dos de prórroga.",
+ "seo_title": "136,2 millones para conservar carreteras en Aragón y Murcia",
+ "sources": [
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "La Moncloa",
+   "published": "2026-12-15",
+   "title": "Referencia del Consejo de Ministros del 15 de diciembre de 2026",
+   "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261215-referencia-rueda-de-prensa-ministros.aspx"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medios",
+   "outlet": "Demócrata (agencias)",
+   "published": "2026-12-15",
+   "title": "El Gobierno autoriza 136,16 millones para conservar carreteras en Aragón y Murcia",
+   "url": "https://www.democrata.es/economia/el-gobierno-autoriza-136-16-millones-para-conservar-carreteras-en-aragon-y-murcia/"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medios",
+   "outlet": "Hoy Aragón",
+   "published": "2026-12-17",
+   "title": "El Gobierno prepara una inversión de 107 millones en Aragón y estas son las carreteras que se beneficiarán",
+   "url": "https://www.hoyaragon.es/motor/licitacion-conservacion-carreteras-aragon-2026/20261217082556155850.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "carretera",
+ "subsector": "carretera",
+ "subtitle": "Son cuatro lotes a tres años, con dos de prórroga; Huesca se lleva dos tercios del dinero",
+ "summary": "El Consejo de Ministros autorizó el 15 de diciembre al Ministerio de Transportes a licitar la conservación y explotación de 877,4 kilómetros de carreteras del Estado en Huesca, Teruel y Murcia. El valor estimado es de 136,16 millones de euros, IVA incluido, en cuatro lotes. El contrato durará tres años y podrá prorrogarse dos más. Es una autorización para licitar: todavía no hay adjudicatarios.",
+ "tags": [
+  "Ministerio de Transportes",
+  "Consejo de Ministros",
+  "conservación de carreteras",
+  "Red de Carreteras del Estado",
+  "Aragón",
+  "Región de Murcia",
+  "A-23"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones"
+ ],
+ "territorios": [
+  "aragon",
+  "murcia"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-15",
+   "text": "El Consejo de Ministros autoriza la licitación"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El Gobierno autoriza licitar por 136,2 millones la conservación de 877 km de carreteras de Aragón y Murcia",
+ "why": "De este contrato dependen la vialidad invernal, la atención de accidentes y el estado del firme en los accesos al Pirineo por la A-23 y la N-330, y en la A-30 en Murcia."
+}

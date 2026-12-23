@@ -1,0 +1,140 @@
+{
+ "actors": "Puertos del Estado, que publica la estadística, y las autoridades portuarias, con la Bahía de Algeciras a la cabeza por volumen.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Puertos del Estado",
+ "body_md": "Los puertos de interés general movieron 516.512.275 toneladas entre enero y noviembre, un 1 % más que en el mismo periodo de 2025. Son datos provisionales que [Puertos del Estado](https://www.puertos.es/en/communication) difundió el 22 de diciembre. El año empezó en negativo y el acumulado es positivo [desde mayo](https://dataportuaria.com/es/espa%C3%B1a/puertos/los-puertos-del-estado-movieron-mas-de-516-millones-de-toneladas-de-mercancias-hasta-noviembre-2fc823).\n\n## Los pasajeros\n\nPor los puertos pasaron 39,39 millones de pasajeros, un 0,9 % menos. La caída está en la línea regular: 26,11 millones, un 1,9 % menos, según el [desglose de El Estrecho Digital](https://www.elestrechodigital.com/en/2026/12/22/spanish-ports-surpass-516-million-tonnes-through-november-with-algeciras-in-the-lead) con datos de Puertos del Estado. Los cruceros suman 13,28 millones, un 1,2 % más.\n\nTambién hay menos barcos. Las escalas de buques mercantes bajan un 1,6 %, hasta 148.415, aunque su arqueo bruto crece un 0,1 %: llegan menos buques, pero algo mayores.\n\n## La carga\n\n- **Graneles líquidos:** 169,92 millones de toneladas, un 2,9 % más. En noviembre [crecieron un 6,5 %](https://www.diariodelpuerto.com/maritimo/los-liquidos-se-mantienen-como-motor-de-los-traficos-portuarios-hasta-noviembre-EA27147311), por la gasolina, los biocombustibles y los productos químicos.\n- **Graneles sólidos:** 74,18 millones, un 1,3 % menos. Caen el mineral de hierro y el carbón; suben los cereales.\n- **Mercancía general:** 256,89 millones, un 0,1 % más.\n- **Carga rodada:** 69,39 millones, un 0,5 % más.\n\nDe los 5,33 millones de toneladas que gana el sistema, 4,76 son graneles líquidos: casi nueve de cada diez.\n\n## El contenedor\n\nSe mueven 17,45 millones de contenedores de veinte pies (TEU), un 1,4 % más, pero pesan menos: en toneladas, la mercancía en contenedor baja un 0,2 %. El tráfico nacional crece un 3,3 %, el de importación y exportación un 2 % y el tránsito un 0,5 %.\n\nAlgeciras sigue primera, con 93,96 millones de toneladas, un 1,2 % más.\n",
+ "campaign": null,
+ "date": "2026-12-23",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 127,
+ "event_date": "2026-12-22",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": null,
+ "id": "los-puertos-del-estado-crecen-un-1-hasta-noviembre-con-menos-t6dn",
+ "image": {
+  "alt": "Buques y grúas en el puerto de Gijón (imagen de archivo)",
+  "credit": "Bafpg",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Buques_Puerto_de_Gij%C3%B3n.jpg",
+  "src": "img/puerto-gijon-buques.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Tráfico total, enero-noviembre",
+   "source": "Puertos del Estado, vía DataPortuaria, 22-12-2026",
+   "value": "516,5 Mt (+1 %)"
+  },
+  {
+   "label": "Pasajeros",
+   "source": "Puertos del Estado, vía DataPortuaria, 22-12-2026",
+   "value": "39,39 millones (−0,9 %)"
+  },
+  {
+   "label": "Línea regular y cruceros",
+   "source": "El Estrecho Digital con datos de Puertos del Estado, 22-12-2026",
+   "value": "26,11 millones (−1,9 %) y 13,28 millones (+1,2 %)"
+  },
+  {
+   "label": "Contenedores",
+   "source": "Diario del Puerto, 23-12-2026",
+   "value": "17,45 millones de TEU (+1,4 %)"
+  },
+  {
+   "label": "Buques mercantes",
+   "source": "Puertos del Estado, vía DataPortuaria, 22-12-2026",
+   "value": "148.415 (−1,6 %)"
+  }
+ ],
+ "key_fact": "516,5 millones de toneladas hasta noviembre, un 1 % más",
+ "kicker": "Tráfico portuario · Puertos",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "Falta diciembre para cerrar el año. Un mes como noviembre, con 47,36 millones de toneladas, dejaría 2026 en unos 564 millones.",
+ "origen": "gestor",
+ "published_at": "2026-12-23T10:23:00+01:00",
+ "published_time": "10:23",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Autoridades portuarias, navieras de línea regular y de cruceros, terminales, operadores logísticos y administraciones que planifican accesos terrestres a los puertos.",
+ "review_note": "Las cifras son de Puertos del Estado, provisionales, y se han tomado de los medios que reproducen su nota, que coinciden entre sí. El desglose de pasajeros procede de uno solo de ellos. La estimación para el conjunto del año es un cálculo de MOTICIAS.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "Los puertos del Estado mueven 516,5 millones de toneladas hasta noviembre, un 1 % más. Bajan los pasajeros de línea regular y suben los cruceros.",
+ "seo_title": "Tráfico de los puertos del Estado hasta noviembre de 2026",
+ "sources": [
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "Puertos del Estado",
+   "published": "2026-12-22",
+   "title": "Spanish ports handled more than 516 million tonnes of cargo through November (sala de prensa)",
+   "url": "https://www.puertos.es/en/communication"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medios",
+   "outlet": "DataPortuaria",
+   "published": "2026-12-22",
+   "title": "Los puertos del Estado movieron más de 516 millones de toneladas de mercancías hasta noviembre",
+   "url": "https://dataportuaria.com/es/espa%C3%B1a/puertos/los-puertos-del-estado-movieron-mas-de-516-millones-de-toneladas-de-mercancias-hasta-noviembre-2fc823"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medios",
+   "outlet": "Diario del Puerto",
+   "published": "2026-12-23",
+   "title": "Los líquidos se mantienen como motor de los tráficos portuarios hasta noviembre",
+   "url": "https://www.diariodelpuerto.com/maritimo/los-liquidos-se-mantienen-como-motor-de-los-traficos-portuarios-hasta-noviembre-EA27147311"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medios",
+   "outlet": "El Estrecho Digital",
+   "published": "2026-12-22",
+   "title": "Spanish ports surpass 516 million tonnes through November, with Algeciras in the lead",
+   "url": "https://www.elestrechodigital.com/en/2026/12/22/spanish-ports-surpass-516-million-tonnes-through-november-with-algeciras-in-the-lead"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "Los graneles líquidos explican casi todo el aumento; los pasajeros bajan un 0,9 %, hasta 39,39 millones",
+ "summary": "Los puertos de interés general movieron 516,5 millones de toneladas entre enero y noviembre, un 1 % más que un año antes, según los datos provisionales de Puertos del Estado difundidos el 22 de diciembre. Los graneles líquidos suben un 2,9 % y tiran del total. Bajan los graneles sólidos, las escalas de buques mercantes y los pasajeros, que se quedan en 39,39 millones.",
+ "tags": [
+  "Puertos del Estado",
+  "tráfico portuario",
+  "tráfico de pasajeros",
+  "cruceros",
+  "transporte de contenedores",
+  "graneles",
+  "puerto de Algeciras"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-22",
+   "text": "Puertos del Estado difunde los datos provisionales hasta noviembre"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Los puertos del Estado mueven un 1 % más de carga hasta noviembre, con menos buques y menos pasajeros",
+ "why": "El crecimiento depende de un solo tipo de carga, la energética y química. El contenedor apenas avanza y la línea regular de pasajeros retrocede, dos señales que importan más a las terminales y a las navieras que el total."
+}

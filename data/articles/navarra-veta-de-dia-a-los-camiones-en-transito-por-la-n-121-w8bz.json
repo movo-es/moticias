@@ -1,0 +1,156 @@
+{
+ "actors": "El Servicio de Tráfico del Gobierno de Navarra, que dicta la resolución; la Dirección General de Obras Públicas foral, que cerró el tramo; y los transportistas que usan el corredor entre Pamplona y Behobia.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Servicio de Tráfico del Gobierno de Navarra",
+ "body_md": "Los camiones de cuatro o más ejes que cruzan Navarra sin cargar ni descargar en la zona no pueden circular por la N-121-A entre las 6 y las 22 horas, ningún día de la semana. La prohibición rige desde el 18 de diciembre y el [BOE publicó la resolución](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26791) el día 22. No tiene fecha de fin: durará hasta que se restablezca por completo el paso por los túneles de Belate y Almandoz.\n\n## El motivo\n\nEl tramo entre los dos túneles, del kilómetro 31,2 al 33, está cerrado las 24 horas desde las 15:00 del 11 de diciembre. El Gobierno foral lo cortó al detectar [fisuras en el firme](https://navarra.okdiario.com/navarra/cierran-sorpresa-n-121-navarra-detectar-fisuras-asfalto-trafico-desvia-puerto-velate/20261211191124670609.html) junto a la boca sur del túnel de Almandoz, donde se trabaja en la duplicación de los túneles.\n\nTodo el tráfico pasó entonces al puerto de Belate, por la NA-1210: 14 kilómetros de montaña con 18 curvas de radio reducido, sin arcenes practicables y a más de 840 metros de altitud. Tráfico teme que un solo camión cruzado por la nieve bloquee la vía e incomunique Baztan y Bertizarana.\n\n## A quién afecta\n\nLa prohibición alcanza a los vehículos de mercancías de cuatro o más ejes y más de 7.500 kilos de masa máxima, en régimen de tránsito. Se aplica en tres carreteras:\n\n- **N-121-A:** del enlace con la PA-30, junto a Pamplona, al límite con Gipuzkoa.\n- **NA-1210:** todo el puerto de Belate.\n- **N-121-B:** de Oronoz-Mugairi a Dantxarinea.\n\nDe 22 a 6 horas se permite el paso regulado, si el tiempo y el estado de la vía lo consienten. Las mercancías peligrosas tienen vetado el puerto las 24 horas, salvo el combustible y los gases medicinales para la zona.\n\n## Los exentos\n\nEl transporte público de viajeros, regular o discrecional, puede pasar a cualquier hora. También los camiones con origen o destino en las comarcas afectadas, que deben acreditarlo con el documento electrónico de control administrativo (DeCA), la carta de porte internacional (CMR) o un albarán. Y los vehículos cuyo conductor o empresa resida en la zona.\n\n## El desvío\n\nTráfico recomienda la AP-15, la A-15 y la A-1. Para compensar el coste hay un [descuento adicional en el peaje de Zuasti](https://www.guitrans.eus/2026/12/17/cortada-al-trafico-la-n-121-a-en-ambos-sentidos-entre-los-puntos-kilometricos-34-y-26/) para los pesados que paguen con tarjeta o Vía-T; quien pague en efectivo abona la tarifa general. Los [peajes de Gipuzkoa](https://informacionlogistica.com/navarra-cierra-la-n-121-a-a-los-camiones-en-transito-y-los-desvia-por-la-a-15/) se siguen pagando.\n\nEl cambio es grande para el corredor. Por estos túneles pasan entre 8.900 y 9.200 vehículos al día, y del 28 al 32 % de los que circulan por la N-121-A son pesados, según la propia resolución.\n",
+ "campaign": null,
+ "date": "2026-12-23",
+ "deadline": null,
+ "doc_ref": "BOE-A-2026-26791",
+ "encargo_gestor": 126,
+ "event_date": "2026-12-16",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 43.04,
+  "lon": -1.61,
+  "place": "Puerto de Belate (Navarra)"
+ },
+ "id": "navarra-veta-de-dia-a-los-camiones-en-transito-por-la-n-121-w8bz",
+ "image": {
+  "alt": "Carretera vacía entre colinas (imagen de archivo de la A-316, en Jaén; no corresponde a la N-121-A)",
+  "credit": "orestescm76",
+  "license": "Dominio público",
+  "source": "https://www.flickr.com/photos/189854492@N03/50266752271",
+  "src": "img/b-8580ee7b4f83e7ec1bc98ad21801198a.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Horario de la prohibición",
+   "source": "Resolución 6302E/2026, BOE del 22-12-2026",
+   "value": "de 6:00 a 22:00, todos los días"
+  },
+  {
+   "label": "Tramo cerrado por las obras",
+   "source": "Resolución 6302E/2026, BOE del 22-12-2026",
+   "value": "km 31,2 a 33 de la N-121-A"
+  },
+  {
+   "label": "Tráfico en los túneles",
+   "source": "Resolución 6302E/2026, BOE del 22-12-2026",
+   "value": "8.900–9.200 vehículos diarios de media en 2024–2026"
+  },
+  {
+   "label": "Pesados en tránsito internacional",
+   "source": "Resolución 6302E/2026, BOE del 22-12-2026",
+   "value": "cerca del 87 % del tráfico pesado"
+  }
+ ],
+ "key_fact": "De 6 a 22 horas, todos los días, para camiones de cuatro o más ejes en tránsito",
+ "kicker": "Restricciones · Carretera y mercancías",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "mercancias-carretera"
+ ],
+ "next": "La restricción acaba cuando se reabran del todo los túneles, y las fuentes consultadas no dan fecha. El 1 de enero de 2027 entran en vigor las nuevas tarifas de la AP-15, para las que Navarra ha anunciado un descuento equivalente al actual.",
+ "origen": "gestor",
+ "published_at": "2026-12-23T10:23:00+01:00",
+ "published_time": "10:23",
+ "reg_kind": "resolución",
+ "relevance": "MEDIA",
+ "relevance_for": "Transportistas internacionales y cargadores que cruzan por Irun, empresas de las comarcas de Baztan, Bidasoa y Ultzama, y operadores de autobús regular y discrecional que pasan por Belate.",
+ "review_note": "La restricción, los tramos, las exenciones y los datos de tráfico salen de la resolución publicada en el BOE. La causa del cierre y el descuento en la AP-15 proceden de medios y de una asociación de transportistas que citan al Gobierno de Navarra.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Desde el 18 de diciembre, los camiones de cuatro o más ejes en tránsito no pueden usar la N-121-A de 6 a 22 horas. Tramos, exenciones y desvíos.",
+ "seo_title": "N-121-A: Navarra prohíbe los camiones en tránsito de día",
+ "sources": [
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-12-22",
+   "title": "Resolución 6302E/2026, de 16 de diciembre, de la Dirección del Servicio de Tráfico de Navarra (BOE-A-2026-26791)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26791"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medios",
+   "outlet": "Guitrans",
+   "published": "2026-12-18",
+   "title": "Prohibida la circulación a los vehículos pesados por la N-121-A y en el Puerto de Belate",
+   "url": "https://www.guitrans.eus/2026/12/17/cortada-al-trafico-la-n-121-a-en-ambos-sentidos-entre-los-puntos-kilometricos-34-y-26/"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medios",
+   "outlet": "Información Logística",
+   "published": "2026-12-18",
+   "title": "Navarra cierra la N-121-A a los camiones en tránsito y los desvía por la A-15",
+   "url": "https://informacionlogistica.com/navarra-cierra-la-n-121-a-a-los-camiones-en-transito-y-los-desvia-por-la-a-15/"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medios",
+   "outlet": "OKDiario Navarra",
+   "published": "2026-12-11",
+   "title": "Cierran por sorpresa la N-121-A en Navarra tras detectar fisuras en el asfalto",
+   "url": "https://navarra.okdiario.com/navarra/cierran-sorpresa-n-121-navarra-detectar-fisuras-asfalto-trafico-desvia-puerto-velate/20261211191124670609.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "carretera",
+ "subsector": "carretera",
+ "subtitle": "La prohibición rige de 6 a 22 horas, sin fecha de fin; los autobuses y el transporte local quedan exentos",
+ "summary": "Navarra prohíbe desde el 18 de diciembre que los camiones de cuatro o más ejes en tránsito circulen por la N-121-A entre las 6 y las 22 horas, todos los días. La medida durará hasta que se restablezca el paso por los túneles de Belate y Almandoz, cerrados desde el 11 de diciembre. El BOE publicó la resolución el 22 de diciembre. Quedan exentos el transporte local y el de viajeros.",
+ "tags": [
+  "N-121-A",
+  "túneles de Belate",
+  "Gobierno de Navarra",
+  "AP-15",
+  "camiones",
+  "transporte de mercancías por carretera",
+  "restricciones de tráfico"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras",
+  "regulacion"
+ ],
+ "territorios": [
+  "navarra"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-11",
+   "text": "Cierre total del tramo entre los túneles, desde las 15:00"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "Tráfico de Navarra firma la Resolución 6302E/2026"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "Entra en vigor la prohibición diurna"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "El BOE publica la resolución"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Entran en vigor las tarifas de 2027 de la AP-15"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Navarra veta de día a los camiones en tránsito por la N-121-A mientras sigan cerrados los túneles de Belate",
+ "why": "La N-121-A es la alternativa sin peaje a la AP-15 y la A-15. Cerca del 87 % de sus vehículos pesados está de paso y ahora debe pagar otra ruta o circular de noche por un puerto de montaña, en pleno invierno."
+}
