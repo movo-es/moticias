@@ -1,0 +1,172 @@
+{
+ "actors": "El comité de empresa de la Autoridad Portuaria de Barcelona, con Coordinadora, CCOO y UGT; la Autoridad Portuaria, que preside José Alberto Carbonell; y la Intervención General de la Administración del Estado, cuya auditoría está en el origen del ajuste.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Autoridad Portuaria de Barcelona",
+ "body_md": "La plantilla de la Autoridad Portuaria de Barcelona ha acordado en asamblea general convocar paros contra el recorte de sus retribuciones, según el [comunicado del comité de empresa](https://www.coordinadora.org/web/2026/12/23/la-plantilla-de-la-autoridad-portuaria-de-barcelona-anuncia-la-convocatoria-de-paros-y-no-descarta-la-huelga) que difundió el 23 de diciembre el sindicato Coordinadora. No hay fechas, horarios ni duración. La huelga no está convocada: el comité dice que no la descarta, tampoco la indefinida.\n\nEl conflicto afecta a más de 450 personas, según el comité. Son empleados del organismo público que gestiona el puerto, no de las empresas que operan en él.\n\n## El recorte\n\nEl comité sostiene que, desde el 1 de enero de 2027, la plantilla no cobrará completa la subida salarial del sector público y que se congelarán y reducirán los complementos de productividad. No da cifras.\n\nLas publica [Crónica Global](https://cronicaglobal.elespanol.com/business/20261223/comisiones-obreras-movilizaciones-puerto-barcelona-protestar-salariales/1003742823063_0.html): las subidas, del 0,5 % para 2026 y del 4,5 % para 2027, se compensarían en parte con una rebaja del plus de ordenación salarial equivalente al 0,5 % en 2026 y al 2,25 % en 2027. En octubre, el comité cifró el desfase de la masa salarial en 1,8 millones de euros, según [Metrópoli Abierta](https://metropoliabierta.elespanol.com/el-pulso-de-la-ciudad/20261028/trabajadores-port-barcelona-movilizan-recortes-salariales-amenazan-huelgas/1003742807167_0.html).\n\n## La posición del puerto\n\nLa Autoridad Portuaria atribuye las medidas a la obligación de corregir desviaciones históricas en la masa salarial, que le exigen los órganos de fiscalización del Estado. Su presidente, José Alberto Carbonell, afirma que el margen de maniobra «es prácticamente nulo», según recoge [El Mercantil](https://elmercantil.com/2026/12/23/plantilla-autoridad-portuaria-de-barcelona-convoca-paros/).\n\nEl origen es una auditoría de la Intervención General de la Administración del Estado sobre el ejercicio 2023, que halló diferencias entre la masa salarial autorizada y la pagada. En julio, la dirección defendía que los salarios seguirían subiendo, pero a menor ritmo, según [Metrópoli Abierta](https://metropoliabierta.elespanol.com/el-pulso-de-la-ciudad/20260715/plantilla-port-barcelona-amenaza-huelgas-posible-recorte-salarial-trabajadores/1003742779917_0.html).\n\n## El precedente\n\nEl 14 de julio, una asamblea con más de 350 trabajadores ya aprobó por unanimidad [movilizarse con un calendario de paros y huelgas](https://www.coordinadora.org/web/2026/07/15/el-comite-de-empresa-de-la-autoridad-portuaria-de-barcelona-anuncia-movilizaciones-ante-el-posible-recorte-salarial-de-la-plantilla). El 22 de julio se concentraron más de 200 personas durante el consejo de administración, según [CCOO](https://es.ccoo.cat/noticies/ccoo-es-mobilitza-per-denunciar-les-retallades-salarials-a-lautoritat-portuaria-de-barcelona/). A finales de octubre, una marcha cortó el tráfico junto a la terminal de cruceros, según Metrópoli Abierta.\n\n## Lo que hay que vigilar\n\nLa fecha de los primeros paros y los servicios a los que alcancen. El comité anuncia «impacto económico» por la afectación de la actividad portuaria, pero no concreta si tocará a cruceros, ferris o mercancías.",
+ "campaign": null,
+ "date": "2026-12-23",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 131,
+ "event_date": "2026-12-23",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 41.351,
+  "lon": 2.169,
+  "place": "Puerto de Barcelona"
+ },
+ "id": "la-plantilla-de-la-autoridad-portuaria-de-barcelona-acuerda-q7bz",
+ "image": {
+  "alt": "Crucero atracado en el puerto de Barcelona (imagen de archivo)",
+  "credit": "Ank Kumar",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2014-_MV_Arcadia_Cruise_Ship,_Port_of_Barcelona,_Spain_(_Ank_Kumar_)_04.jpg",
+  "src": "img/puerto-barcelona-crucero-arcadia.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Trabajadores afectados",
+   "source": "Comité de empresa, vía Coordinadora, 23-12-2026",
+   "value": "más de 450"
+  },
+  {
+   "label": "Subidas salariales",
+   "source": "Crónica Global, 23-12-2026",
+   "value": "0,5 % en 2026 y 4,5 % en 2027"
+  },
+  {
+   "label": "Rebaja del plus que las compensaría en parte",
+   "source": "Crónica Global, 23-12-2026",
+   "value": "0,5 % en 2026 y 2,25 % en 2027"
+  },
+  {
+   "label": "Desfase de la masa salarial",
+   "source": "Comité de empresa, vía Metrópoli Abierta, 28-10-2026",
+   "value": "1,8 millones de euros"
+  }
+ ],
+ "key_fact": "Más de 450 trabajadores afectados",
+ "kicker": "Conflicto laboral · Puertos",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "El comité tiene que fijar las fechas y el alcance de los paros. El recorte que denuncia se aplicaría desde el 1 de enero de 2027. Si no hay acuerdo, no descarta la huelga.",
+ "origen": "gestor",
+ "published_at": "2026-12-23T15:21:25+01:00",
+ "published_time": "15:21",
+ "reg_kind": null,
+ "relevance": "ALTA",
+ "relevance_for": "Navieras de cruceros y de ferris, terminales, consignatarios, transitarios y transportistas que operan en el puerto de Barcelona, y las demás autoridades portuarias.",
+ "review_note": "Crítica por precaución: es un conflicto laboral con una entidad identificada y las quejas proceden de una de las partes. Los hechos se toman del comunicado del comité de empresa y la posición de la Autoridad Portuaria, de un medio profesional. Los porcentajes los publica un solo medio. No consta la fecha de la asamblea.",
+ "risk": "critica",
+ "section": "mar",
+ "sources": [
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "Coordinadora (comunicado del comité de empresa)",
+   "published": "2026-12-23",
+   "title": "La plantilla de la Autoridad Portuaria de Barcelona anuncia la convocatoria de paros y no descarta la huelga",
+   "url": "https://www.coordinadora.org/web/2026/12/23/la-plantilla-de-la-autoridad-portuaria-de-barcelona-anuncia-la-convocatoria-de-paros-y-no-descarta-la-huelga"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medios",
+   "outlet": "El Mercantil",
+   "published": "2026-12-23",
+   "title": "La plantilla de la Autoridad Portuaria de Barcelona convoca paros por los recortes salariales",
+   "url": "https://elmercantil.com/2026/12/23/plantilla-autoridad-portuaria-de-barcelona-convoca-paros/"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medios",
+   "outlet": "Crónica Global",
+   "published": "2026-12-23",
+   "title": "Comisiones Obreras prepara movilizaciones en el Puerto de Barcelona para protestar contra los recortes salariales y sociales",
+   "url": "https://cronicaglobal.elespanol.com/business/20261223/comisiones-obreras-movilizaciones-puerto-barcelona-protestar-salariales/1003742823063_0.html"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medios",
+   "outlet": "Metrópoli Abierta",
+   "published": "2026-10-28",
+   "title": "Trabajadores del Port de Barcelona se movilizan contra los recortes salariales y amenazan con huelgas",
+   "url": "https://metropoliabierta.elespanol.com/el-pulso-de-la-ciudad/20261028/trabajadores-port-barcelona-movilizan-recortes-salariales-amenazan-huelgas/1003742807167_0.html"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "CCOO de Catalunya",
+   "published": "2026-07-23",
+   "title": "CCOO se moviliza para denunciar los recortes salariales a la Autoridad Portuaria de Barcelona",
+   "url": "https://es.ccoo.cat/noticies/ccoo-es-mobilitza-per-denunciar-les-retallades-salarials-a-lautoritat-portuaria-de-barcelona/"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "Coordinadora (comunicado del comité de empresa)",
+   "published": "2026-07-15",
+   "title": "El comité de empresa de la Autoridad Portuaria de Barcelona anuncia movilizaciones ante el posible recorte salarial de la plantilla",
+   "url": "https://www.coordinadora.org/web/2026/07/15/el-comite-de-empresa-de-la-autoridad-portuaria-de-barcelona-anuncia-movilizaciones-ante-el-posible-recorte-salarial-de-la-plantilla"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medios",
+   "outlet": "Metrópoli Abierta",
+   "published": "2026-07-15",
+   "title": "La plantilla del Port de Barcelona amenaza con huelgas por un posible recorte salarial a 400 trabajadores",
+   "url": "https://metropoliabierta.elespanol.com/el-pulso-de-la-ciudad/20260715/plantilla-port-barcelona-amenaza-huelgas-posible-recorte-salarial-trabajadores/1003742779917_0.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "Más de 450 empleados protestan por el recorte de complementos desde enero; la huelga no está convocada, pero no se descarta",
+ "summary": "La plantilla de la Autoridad Portuaria de Barcelona ha acordado en asamblea convocar paros contra el recorte de sus retribuciones a partir del 1 de enero de 2027. El comité de empresa no ha fijado fechas y no descarta una huelga, tampoco indefinida. El conflicto afecta a más de 450 personas. La Autoridad Portuaria responde que debe corregir desviaciones de la masa salarial por exigencia de los órganos de fiscalización del Estado y que apenas tiene margen.",
+ "tags": [
+  "puerto de Barcelona",
+  "Autoridad Portuaria de Barcelona",
+  "huelga",
+  "Coordinadora",
+  "CCOO",
+  "conflicto laboral"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "seguridad"
+ ],
+ "territorios": [
+  "cataluna"
+ ],
+ "timeline": [
+  {
+   "date": "2026-07-14",
+   "text": "Una asamblea de más de 350 trabajadores aprueba movilizarse"
+  },
+  {
+   "date": "2026-07-22",
+   "text": "Concentración de más de 200 personas durante el consejo de administración"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "El comité comunica el acuerdo de convocar paros, sin fechas"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Fecha desde la que se aplicaría el recorte, según el comité"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "La plantilla de la Autoridad Portuaria de Barcelona acuerda convocar paros, todavía sin fecha",
+ "why": "Un paro en el organismo que gestiona el puerto puede alcanzar a servicios que usan todos los operadores. El fondo del conflicto, corregir a la baja una masa salarial que el Estado considera excedida, interesa también a otras autoridades portuarias."
+}

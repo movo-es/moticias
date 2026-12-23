@@ -1,0 +1,30 @@
+[
+ {
+  "encontrado_en": "barrido a demanda 20 (aviso de sensores), 2026-12-23 15:11",
+  "titulo": "El tranvía de Jaén entra en servicio el 23 de diciembre, quince años después de quedar parado",
+  "resumen": "La Junta de Andalucía puso en servicio el miércoles 23 de diciembre el tranvía de Jaén: 4,8 kilómetros, diez paradas y cinco vehículos. La Junta cita más de 40 millones de euros de inversión y 33 millones adjudicados para la operación y el mantenimiento; un medio local habla de 30 millones, y hay que aclarar la diferencia antes de publicar. MOTICIAS analizó su cuenta de explotación el 28 de noviembre («La cuenta que paró el tranvía»), pero no ha contado la apertura.",
+  "event_date": "2026-12-23",
+  "fuentes": [
+   {
+    "outlet": "Junta de Andalucía",
+    "url": "https://www.juntadeandalucia.es/presidencia/portavoz/infraestructuras/221569/tranviadejaen/inauguracion/servicio/dotacion/JuntadeAndalucia",
+    "published": "2026-12-21"
+   },
+   {
+    "outlet": "Hora Jaén",
+    "url": "https://www.horajaen.com/2026/12/23/entra-servicio-tranvia-jaen-16-anos-espera/",
+    "published": "2026-12-23"
+   },
+   {
+    "outlet": "Railin",
+    "url": "https://www.railin.net/es/noticias/flash/el-tranvia-de-jaen-inicia-su-servicio-comercial-tras-15-anos-de-espera/",
+    "published": "2026-12-23"
+   },
+   {
+    "outlet": "Carrilbus",
+    "url": "https://carrilbus.com/el-tranvia-de-jaen-entra-en-servicio-tras-16-anos-de-espera-operado-por-grupo-ruiz-y-barraqueiro",
+    "published": "2026-12-23"
+   }
+  ]
+ }
+]
