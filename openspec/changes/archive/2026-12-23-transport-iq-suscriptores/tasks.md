@@ -8,5 +8,5 @@
 - [x] 6. Apartado de privacidad que sale solo con la sección encendida.
 - [x] 7. Noticias propias: paso en `/tendencias-semana`.
 - [x] 8. Sí de Rainer al texto de datos de personas y a las pantallas (23-12-2026, tarjeta: «Encender todo mañana»).
-- [ ] 9. Encender, comprobar en el sitio real un alta de principio a fin y la entrega de la mañana siguiente.
-- [ ] 10. Tarea de los miércoles que valora los «me gustaría encontrar aquí…» y los presenta como proyectos de mejora.
+- [x] 9. Encendido el 23-12-2026 y comprobado en el sitio real: alta con correo de verdad, confirmación, contraseña, los ocho apartados a 390 px, entrar de nuevo, enlace por correo y baja. La entrega de la mañana siguiente (24-12-2026) queda en `docs/PENDIENTE.md`.
+- [x] 10. Tarea de los miércoles a las 18:23 (`trig_01S8UnSVYoxn7DzM5aRorAre`): valora los «me gustaría encontrar aquí…», sin leer quién los pide, y los presenta como proyectos de mejora.
