@@ -67,6 +67,10 @@ def test_llave():
     for c in ({}, {"Authorization": "Bearer ñ"}, {"Authorization": LLAVE}): assert pide("GET", "sensores/titulares", cab=c)[0] == 401
     os.environ["MOXO_LLAVE"] = "corta"
     assert pide("GET", "sensores/titulares", cab={"Authorization": "Bearer corta"})[0] == 503
+    # Pegada en Vercel con un salto de línea en medio y comillas: vale igual.
+    os.environ["MOXO_LLAVE"] = " «" + LLAVE[:20] + "\n " + LLAVE[20:] + "»\n"
+    assert pide("GET", "sensores/titulares", q={"desde": "2026-12-23T00:00:00Z"})[0] == 200
+    assert pide("GET", "sensores/titulares", cab={"Authorization": "Bearer " + LLAVE[:-1] + "_"})[0] == 401
     os.environ["MOXO_LLAVE"] = LLAVE
 def test_titulares():
     v = "2026-12-23T%02d:00:00+00:00"
