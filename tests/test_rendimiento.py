@@ -114,6 +114,12 @@ class Rendimiento(unittest.TestCase):
                 self.assertNotIn(x["pieza"], [y["id"] for y in x["valor"]])
                 self.assertLessEqual(len(x["valor"]), 3)
 
+    def test_no_cambia_un_titulo_pensado_que_casi_cabe(self):
+        arts = {"a": pieza("a", title="Titular", seo_title="x" * 61), "b": pieza("b", title="Titular", seo_title="x" * 90)}
+        claves = [(x["pieza"], x["tipo"]) for x in RE.elegir_arreglos(arts, self.foto([], arts=arts), [], AJ, HOY)]
+        self.assertNotIn(("a", "seo_title"), claves)
+        self.assertIn(("b", "seo_title"), claves)
+
     def test_correo(self):
         arts = {"guia": pieza("guia", kind="analisis", title='<b>"Guía"</b>')}
         r = self.foto(visitas("/guia/", 200, 500), arts=arts)

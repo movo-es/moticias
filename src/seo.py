@@ -137,7 +137,8 @@ def proponer_ia(a, tipo, clave, modelo=None):
     sistema = ("Eres editor SEO de MOTICIAS, medio profesional de transporte y movilidad en España. Escribes en español de España, claro y "
                "sin adjetivos vacíos. Regla absoluta: no añadas ninguna cifra, fecha, nombre ni hecho que no esté en el texto que te dan.")
     usuario = ("Escribe %s de como máximo %d caracteres para esta pieza. Pon delante lo que buscaría un profesional (organismo, modo, lugar, "
-               "qué cambia). Sin comillas ni punto final en el título. Devuelve solo el texto.\n\nTitular: %s\nSubtítulo: %s\nResumen: %s") % (
+               "qué cambia), con los nombres enteros que la gente busca y sin siglas poco conocidas. No des por ocurrido lo que solo está "
+               "anunciado, acordado, previsto o pendiente. Sin comillas ni punto final en el título. Devuelve solo el texto.\n\nTitular: %s\nSubtítulo: %s\nResumen: %s") % (
         que, n, a.get("title"), a.get("subtitle") or "", a.get("summary") or "")
     mensajes = [{"role": "system", "content": sistema}, {"role": "user", "content": usuario}]
     for _ in range(2):  # si se pasa de largo se le pide más corto: cortarlo a la fuerza dejaba frases a medias (24-12-2026)

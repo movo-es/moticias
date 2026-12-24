@@ -444,6 +444,8 @@ def elegir_arreglos(arts, r, cambios, aj, hoy=None):
     # 2. Arreglar lo que no funciona: primero lo que más sale en buscadores o más se lee.
     cands = {}
     for p in SEO.propuestas(tocables, 100000):
+        if p["tipo"] == "seo_title" and tocables[p["pieza"]].get("seo_title") and len(tocables[p["pieza"]]["seo_title"]) <= 66:
+            continue  # ya tiene un título pensado para buscadores y casi cabe: cambiarlo lo empeora (24-12-2026)
         d = dato(p["pieza"])
         cands[(p["pieza"], p["tipo"])] = (p["impacto"] * (1 + math.log1p(d["apariciones"]) + math.log1p(d["lecturas"])), p["problema"])
     for pid in tocables:
