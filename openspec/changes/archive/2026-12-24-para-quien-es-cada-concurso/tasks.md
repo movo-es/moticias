@@ -1,0 +1,3 @@
+- [x] Interruptor apagado y filtro en el servidor — `python3 -I tests/test_iq.py`
+- [x] Pantalla: desplegable «Para quién es» — abierta en el navegador con el paquete real, a 390 px
+- [x] Comando «licitaciones-semana» y spec

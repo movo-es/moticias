@@ -67,8 +67,8 @@ class Buzon:
         return re.search(r'#enlace=([^"]+)"', self.cartas[-1][1]).group(1)
 
 
-def conf(activo=True):
-    return dict(copy.deepcopy(IQ.config()), activo=activo)
+def conf(activo=True, **mas):
+    return dict(copy.deepcopy(IQ.config()), activo=activo, **mas)
 
 
 def formulario(**cambios):
@@ -278,6 +278,12 @@ class Entrega(unittest.TestCase):
 
     def test_el_laboratorio_no_sale(self):
         self.assertEqual([m["id"] for m in IQ.para_suscriptor(PAQUETE)["modelos"]], ["a"])
+
+    def test_para_quien_es_solo_si_esta_encendido(self):
+        p = dict(PAQUETE, concursos=[{"titulo": "Ruta escolar", "para_quien": ["Quien tenga dos autocares"], "parecidos": {"frase": "6 de 10"}}])
+        self.assertEqual(IQ.para_suscriptor(p, conf(para_quien=False))["concursos"], [{"titulo": "Ruta escolar"}])
+        self.assertEqual(IQ.para_suscriptor(p, conf(para_quien=True))["concursos"], p["concursos"])
+        self.assertIs(IQ.config()["para_quien"], False)
 
 
 class LecturaDelDia(unittest.TestCase):
