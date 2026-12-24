@@ -1,0 +1,125 @@
+{
+    "id": "fuengirola-estrena-autobus-al-hospital-costa-del-sol-w5jc",
+    "geo": {
+        "lat": 36.5417,
+        "lon": -4.625,
+        "place": "Fuengirola, Málaga"
+    },
+    "why": "Es una de las mejoras prometidas con la mayor concesión de autobús de Andalucía, y da conexión directa con un hospital.",
+    "date": "2026-12-24",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "Quedan por ver la demanda y si las frecuencias se mantienen cuando llegue la temporada alta.",
+    "risk": "rutinaria",
+    "tags": [
+        "Consorcio de Transporte Metropolitano del Área de Málaga",
+        "autobús interurbano",
+        "Fuengirola",
+        "Torremolinos",
+        "Hospital Costa del Sol",
+        "Junta de Andalucía"
+    ],
+    "image": {
+        "alt": "Autobús del Consorcio de Málaga en una parada de Benalmádena, en 2009 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Bus_Consorcio_M%C3%A1laga_en_parada.jpg/1280px-Bus_Consorcio_M%C3%A1laga_en_parada.jpg",
+        "credit": "Miwipedia",
+        "source": "https://commons.wikimedia.org/wiki/File:Bus_Consorcio_M%C3%A1laga_en_parada.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "autobus"
+    ],
+    "temas": [
+        "empresas"
+    ],
+    "title": "Fuengirola estrena autobús directo al Hospital Costa del Sol y Torremolinos cambia su línea urbana",
+    "actors": "El Consorcio de Transporte Metropolitano del Área de Málaga, que gestiona las líneas, y la Junta de Andalucía, titular de la concesión Málaga–Algeciras.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Servicios · Autobús metropolitano",
+    "status": "publicado",
+    "body_md": "El Consorcio de Transporte Metropolitano del Área de Málaga puso en marcha el lunes 21 de diciembre dos rutas de autobús. La [M-224](https://ctmam.es/nuevo-servicio-m-224-fuengirola-calahonda-hospital-costa-del-sol-desde-el-21-de-diciembre/) une Fuengirola, Las Lagunas, La Cala de Mijas y Calahonda con el Hospital Costa del Sol, en Marbella: nueve viajes de ida y vuelta de lunes a viernes laborables y cinco los sábados, domingos y festivos. Se suma a la M-220, Fuengirola–Marbella, con un recorrido más directo al hospital.\n\nLa [M-128](https://ctmam.es/nueva-ruta-m-128-torremolinos-playamar-plaza-mayor-desde-el-21-de-diciembre/) sustituye a la línea urbana T-2 de Torremolinos. Da servicio a Playamar y Los Álamos y se prolonga hasta el centro comercial Plaza Mayor.\n\nLa conexión con el hospital era una de las mejoras anunciadas con la concesión Málaga–Algeciras, en servicio desde el 14 de diciembre. Ese día, la M-131 Málaga–Cártama ganó además 13 viajes diarios, un 40 % más de oferta, según las [notas del consorcio](https://ctmam.es/noticias/). MOTICIAS contó el estreno del contrato el 18 de diciembre.\n\nLas notas no dan horarios completos, coste ni previsión de viajeros.",
+    "doc_ref": null,
+    "section": "tierra",
+    "sources": [
+        {
+            "url": "https://ctmam.es/nuevo-servicio-m-224-fuengirola-calahonda-hospital-costa-del-sol-desde-el-21-de-diciembre/",
+            "kind": "oficial",
+            "title": "Nuevo servicio M-224 Fuengirola-Calahonda-Hospital Costa del Sol desde el 21 de diciembre",
+            "outlet": "Consorcio de Transporte Metropolitano del Área de Málaga",
+            "accessed": "2026-12-24",
+            "published": "2026-12-22"
+        },
+        {
+            "url": "https://ctmam.es/nueva-ruta-m-128-torremolinos-playamar-plaza-mayor-desde-el-21-de-diciembre/",
+            "kind": "oficial",
+            "title": "Nueva ruta M-128 Torremolinos-Playamar-Plaza Mayor desde el 21 de diciembre",
+            "outlet": "Consorcio de Transporte Metropolitano del Área de Málaga",
+            "accessed": "2026-12-24",
+            "published": "2026-12-22"
+        },
+        {
+            "url": "https://ctmam.es/noticias/",
+            "kind": "oficial",
+            "title": "Noticias del consorcio",
+            "outlet": "Consorcio de Transporte Metropolitano del Área de Málaga",
+            "accessed": "2026-12-24",
+            "published": ""
+        }
+    ],
+    "submodo": "autobus",
+    "summary": "El Consorcio de Transporte Metropolitano del Área de Málaga estrenó el 21 de diciembre dos rutas de autobús. La M-224 une Fuengirola, La Cala de Mijas y Calahonda con el Hospital Costa del Sol, en Marbella, con nueve viajes de ida y vuelta en laborables y cinco en sábados y festivos. La M-128 sustituye a la línea urbana T-2 de Torremolinos y llega hasta Plaza Mayor.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "M-224, viajes en laborables",
+            "value": "9 de ida y vuelta",
+            "source": "Consorcio de Málaga, 22-12-2026"
+        },
+        {
+            "label": "M-224, sábados, domingos y festivos",
+            "value": "5 de ida y vuelta",
+            "source": "Consorcio de Málaga, 22-12-2026"
+        },
+        {
+            "label": "M-131 Málaga–Cártama",
+            "value": "13 viajes diarios más (+40 %)",
+            "source": "Consorcio de Málaga, 16-12-2026"
+        }
+    ],
+    "key_fact": "Nueve viajes de ida y vuelta al hospital en días laborables",
+    "reg_kind": null,
+    "subtitle": "El consorcio de Málaga puso en marcha el 21 de diciembre las rutas M-224 y M-128",
+    "timeline": [
+        {
+            "date": "2026-12-14",
+            "text": "Empieza la concesión Málaga–Algeciras"
+        },
+        {
+            "date": "2026-12-21",
+            "text": "Se estrenan las rutas M-224 y M-128"
+        }
+    ],
+    "authority": null,
+    "relevance": "MEDIA",
+    "seo_title": "Autobús de Fuengirola al Hospital Costa del Sol: M-224",
+    "subsector": "autobús",
+    "event_date": "2026-12-21",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 2,
+    "review_note": "Notas del propio consorcio, que gestiona las líneas.",
+    "territorios": [
+        "andalucia"
+    ],
+    "published_at": "2026-12-24T07:37:03+01:00",
+    "relevance_for": "Operadores de autobús de la Costa del Sol, ayuntamientos de la zona y centros sanitarios que dependen del transporte público.",
+    "published_time": "07:37",
+    "tipo_contenido": "noticia",
+    "seo_description": "El consorcio de Málaga estrena la M-224 al Hospital Costa del Sol y la M-128 de Torremolinos a Plaza Mayor: recorridos y número de viajes al día.",
+    "taxonomia_manual": true,
+    "importancia_agente": 2
+}

@@ -1,0 +1,146 @@
+{
+    "date": "2026-12-24",
+    "number": 48,
+    "ticker": [
+        {
+            "ref": "BOE-A-2026-27044",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27044",
+            "text": "España crea la Tarjeta Europea de Discapacidad y la de estacionamiento"
+        },
+        {
+            "ref": "BOE-B-2026-42323",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42323",
+            "text": "Barcelona busca socio para electrificar los muelles del puerto"
+        },
+        {
+            "ref": "BOE-A-2026-27037",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27037",
+            "text": "Publicada la convalidación de los descuentos del transporte para 2027"
+        },
+        {
+            "ref": "BOE-B-2026-42317",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42317",
+            "text": "Cambia el pliego del Bus Nàutic de Eivissa"
+        },
+        {
+            "ref": "BOE-B-2026-42230",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42230",
+            "text": "Defensa contrata autocares discrecionales por un millón de euros"
+        },
+        {
+            "ref": "BOE-B-2026-42313",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42313",
+            "text": "Tarragona aprueba las condiciones del servicio de barqueo"
+        },
+        {
+            "ref": "BOE-B-2026-42315",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42315",
+            "text": "Tarragona alarga casi diez años la terminal de Euroenergo"
+        },
+        {
+            "ref": "BOE-B-2026-42318",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42318",
+            "text": "Adif expone la relación de terrenos para estabilizar dos taludes de la línea 780"
+        },
+        {
+            "ref": "BOE-B-2026-42322",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42322",
+            "text": "Expropiaciones para reparar dos puentes de la línea Ferrol–Pravia en Cudillero"
+        },
+        {
+            "ref": "BOE-B-2026-42321",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42321",
+            "text": "Expropiaciones para hacer accesible la estación de Villabona, en Llanera"
+        }
+    ],
+    "lead_id": "aena-vuelve-a-licitar-tenerife-sur-por-580-millones-q8wz",
+    "document": {
+        "ref": "Real Decreto 1105/2026 (BOE-A-2026-27044)",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27044",
+        "date": "2026-12-24",
+        "title": "La Tarjeta Europea de Discapacidad llega al transporte",
+        "kicker": "Documento del día · Real decreto",
+        "source": "Boletín Oficial del Estado",
+        "summary": "Las ventajas para personas con discapacidad valdrán para los titulares de cualquier país de la Unión.\nLos operadores de viajes transfronterizos informarán de ellas en cada etapa.\nLa tarjeta de estacionamiento abre gratis las zonas de bajas emisiones.\nLos grandes centros de actividad reservarán una plaza de cada cuarenta.\nEntra en vigor el 5 de junio de 2028."
+    },
+    "boe_range": [
+        "2026-12-24",
+        "2026-12-24"
+    ],
+    "closed_at": "07:37",
+    "boe_series": {
+        "2026-12-09": {
+            "lic": 7,
+            "disp": 7,
+            "total": 23
+        },
+        "2026-12-10": {
+            "lic": 4,
+            "disp": 3,
+            "total": 13
+        },
+        "2026-12-11": {
+            "lic": 5,
+            "disp": 2,
+            "total": 10
+        },
+        "2026-12-12": {
+            "lic": 0,
+            "disp": 3,
+            "total": 4
+        },
+        "2026-12-14": {
+            "lic": 18,
+            "disp": 1,
+            "total": 27
+        },
+        "2026-12-15": {
+            "lic": 11,
+            "disp": 4,
+            "total": 29
+        },
+        "2026-12-16": {
+            "lic": 5,
+            "disp": 0,
+            "total": 12
+        },
+        "2026-12-17": {
+            "lic": 21,
+            "disp": 2,
+            "total": 25
+        },
+        "2026-12-18": {
+            "lic": 7,
+            "disp": 2,
+            "total": 15
+        },
+        "2026-12-19": {
+            "lic": 0,
+            "disp": 4,
+            "total": 4
+        },
+        "2026-12-21": {
+            "lic": 21,
+            "disp": 8,
+            "total": 32
+        },
+        "2026-12-22": {
+            "lic": 17,
+            "disp": 4,
+            "total": 30
+        },
+        "2026-12-23": {
+            "lic": 9,
+            "disp": 8,
+            "total": 25
+        },
+        "2026-12-24": {
+            "lic": 13,
+            "disp": 5,
+            "total": 39
+        }
+    },
+    "analysis_id": "cerrar-la-linea-o-trabajar-de-noche-y4fm",
+    "ticker_label": "Boletines",
+    "note_metodologica": "Edición nº 48 de MOTICIAS, cerrada a las 07:37 (CET) del jueves 24 de diciembre de 2026. Nueve piezas: ocho noticias y un análisis. Se ha barrido el BOE del 24 de diciembre (núm. 318): 39 referencias relacionadas con el transporte, 11 de ellas en los boletines. Fuentes primarias abiertas en esta sesión: el Real Decreto 1105/2026 y el anuncio del concurso del puerto de Barcelona, publicados hoy; el DORA 2027-2031; el convenio de los accesos al puerto de Barcelona; las leyes 21/2013, 29/1998 y 39/2015 y la Ley de Tráfico; los artículos sobre obras del Reglamento (UE) 2026/1184; una respuesta del Gobierno al Congreso, y las webs de los gestores de aeropuertos y de la red ferroviaria, del consorcio de transportes de Málaga, de la Comunidad de Madrid y del gestor ferroviario alemán. Se apoyan en medios citados en el texto, a falta de la nota o del documento original, la nueva licitación de las terminales canarias, la admisión del recurso por el Supremo, la adjudicación de los túneles de la C-5, el anuncio del acceso ferroviario al puerto de Barcelona y la petición del sector a Tráfico. Son cálculos de la redacción, y así se dice en cada pieza, las fechas de fin de las obras de Tenerife Sur y de la C-5, la longitud total de los túneles y el ritmo mensual de obra del análisis. La pieza sobre el Supremo trata de un litigio abierto. El análisis corresponde al ámbito Ferrocarril, según la rotación, y lleva la declaración de intereses. La búsqueda de noticias y los borradores se apoyan en inteligencia artificial bajo supervisión editorial."
+}

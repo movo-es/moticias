@@ -1,0 +1,147 @@
+{
+    "id": "el-transporte-pide-a-trafico-parar-las-multas-t9bn",
+    "geo": {
+        "lat": 40.4168,
+        "lon": -3.7038,
+        "place": "Madrid"
+    },
+    "why": "Con la sede caída no se puede alegar, pagar con descuento ni identificar al conductor por vía electrónica, y los plazos siguen corriendo.",
+    "date": "2026-12-24",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "La decisión es de Tráfico, que no ha dado fecha para recuperar los servicios. Cada día vencen los plazos de las multas notificadas veinte días antes.",
+    "risk": "rutinaria",
+    "tags": [
+        "Dirección General de Tráfico",
+        "ciberataque",
+        "Comité Nacional del Transporte por Carretera",
+        "Fenadismer",
+        "sanciones",
+        "plazos administrativos"
+    ],
+    "image": {
+        "alt": "Autocar estacionado junto a la carretera en Hondarribia, Gipuzkoa (imagen de archivo)",
+        "src": "img/autocar-discrecional-hondarribia.jpg",
+        "credit": "Vasconium",
+        "source": "https://www.flickr.com/photos/97147533@N02/27280557862",
+        "license": "CC BY-SA 2.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "autobus",
+        "mercancias-carretera"
+    ],
+    "temas": [
+        "regulacion",
+        "tecnologia"
+    ],
+    "title": "El transporte pide a Tráfico parar las multas y ampliar plazos mientras siga caída su sede electrónica",
+    "actors": "El Comité Nacional del Transporte por Carretera; la federación Fenadismer, que prepara un escrito al Ministerio del Interior; y la Dirección General de Tráfico, que dirige Pere Navarro.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Sanciones · Transporte por carretera",
+    "status": "publicado",
+    "body_md": "El Comité Nacional del Transporte por Carretera (CNTC) ha pedido al director general de Tráfico, Pere Navarro, una resolución que paralice los expedientes sancionadores mientras no funcionen la sede electrónica y la aplicación miDGT. La petición sale de su departamento de mercancías y la difundió el 23 de diciembre la asociación [Guitrans](https://www.guitrans.eus/2026/12/23/ciberataque-a-la-dgt-el-cntc-solicita-alternativas). A última hora de ese día los dos servicios seguían caídos y Tráfico no daba fecha, según [Merca2](https://www.merca2.es/2026/12/23/ciberataque-dgt-multas-midgt-2588200/).\n\n## Lo que pide\n\n- Parar de forma cautelar las sanciones en curso hasta que los canales digitales funcionen del todo.\n- Ampliar todos los plazos: para abrir notificaciones, alegar, aportar pruebas y recurrir.\n- Reforzar la atención presencial en las jefaturas provinciales para los trámites de vehículos de transporte.\n\nLa federación Fenadismer anuncia un escrito parecido al Ministerio del Interior y añade el pago con descuento a los plazos que habría que alargar. Calcula que Tráfico pone unas 15.000 sanciones al día ([Transporte 3](https://transporte3.com/noticia/25047-el-ciberataque-a-la-dgt-impide-gestionar-miles-de-multas-de-trafico-cada-dia/)).\n\n## Lo que permite la ley\n\n**El descuento.** Quien paga en los veinte días naturales siguientes a la notificación se ahorra la mitad de la multa. Es el mismo plazo que hay para alegar ([Ley de Tráfico](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722), artículos 94 y 95). Una denuncia notificada el 4 de diciembre vence hoy, día 24.\n\n**La ampliación.** La [Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565) prevé este caso. Si falla un sistema informático, la Administración puede ampliar los plazos no vencidos, y debe publicarlo en su sede electrónica (artículo 32.4). Si la causa es un ciberincidente, puede acordar una ampliación general (artículo 32.5). No es automática: hasta que alguien la acuerde, los plazos corren.\n\n**El límite.** El artículo 32.3 impide ampliar un plazo que ya ha vencido. Cada día sin resolución deja fuera a las multas cuyo plazo termina ese día. El BOE de hoy no publica ninguna ampliación.\n\n## Qué cambia para las empresas\n\nLas de autobús y camión tienen otros dos problemas. No pueden consultar el saldo de puntos de sus conductores, según Fenadismer, y tampoco identificar por vía electrónica a quien llevaba el vehículo. Quien tenga un plazo abierto necesita una prueba del fallo: capturas de la pantalla de error con la fecha y la hora, y el número del expediente.\n\nMOTICIAS contó el 23 de diciembre el efecto del ataque en las matriculaciones y las transferencias de vehículos.",
+    "doc_ref": null,
+    "section": "regulacion",
+    "sources": [
+        {
+            "url": "https://www.guitrans.eus/2026/12/23/ciberataque-a-la-dgt-el-cntc-solicita-alternativas",
+            "kind": "medios",
+            "title": "Ciberataque a la DGT: el CNTC solicita medidas temporales mientras no se restablezca el servicio",
+            "outlet": "Guitrans",
+            "accessed": "2026-12-24",
+            "published": "2026-12-23"
+        },
+        {
+            "url": "https://transporte3.com/noticia/25047-el-ciberataque-a-la-dgt-impide-gestionar-miles-de-multas-de-trafico-cada-dia/",
+            "kind": "medios",
+            "title": "El ciberataque a la DGT impide gestionar miles de multas de tráfico cada día",
+            "outlet": "Transporte 3",
+            "accessed": "2026-12-24",
+            "published": "2026-12-23"
+        },
+        {
+            "url": "https://www.merca2.es/2026/12/23/ciberataque-dgt-multas-midgt-2588200/",
+            "kind": "medios",
+            "title": "Multas de la DGT por ciberataque: caen la sede electrónica y miDGT y bloquean consultar o recurrir sanciones",
+            "outlet": "Merca2",
+            "accessed": "2026-12-24",
+            "published": "2026-12-23"
+        },
+        {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+            "kind": "oficial",
+            "title": "Real Decreto Legislativo 6/2015, Ley sobre Tráfico (artículos 94 y 95)",
+            "outlet": "BOE",
+            "accessed": "2026-12-24",
+            "published": "2015-10-31"
+        },
+        {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+            "kind": "oficial",
+            "title": "Ley 39/2015, del Procedimiento Administrativo Común (artículo 32)",
+            "outlet": "BOE",
+            "accessed": "2026-12-24",
+            "published": "2015-10-02"
+        }
+    ],
+    "submodo": "carretera",
+    "summary": "El Comité Nacional del Transporte por Carretera ha pedido a la Dirección General de Tráfico que paralice los expedientes sancionadores y amplíe todos los plazos mientras no funcionen la sede electrónica y la aplicación miDGT, afectadas por el ciberataque reconocido el 21 de diciembre. La ley permite esa ampliación, pero no es automática y no alcanza a los plazos ya vencidos.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Plazo para alegar o pagar con el 50 %",
+            "value": "20 días naturales desde el día siguiente a la notificación",
+            "source": "Real Decreto Legislativo 6/2015, artículos 94 y 95"
+        },
+        {
+            "label": "Sanciones de Tráfico",
+            "value": "Unas 15.000 al día, según Fenadismer",
+            "source": "Transporte 3, 23-12-2026"
+        },
+        {
+            "label": "Norma que permite ampliar plazos",
+            "value": "Ley 39/2015, artículos 32.4 y 32.5",
+            "source": "BOE-A-2015-10565"
+        }
+    ],
+    "key_fact": "Veinte días naturales para alegar o pagar con el 50 % de descuento",
+    "reg_kind": null,
+    "subtitle": "Una multa notificada el 4 de diciembre agota hoy sus veinte días, y la ley no deja ampliar un plazo ya vencido",
+    "timeline": [
+        {
+            "date": "2026-12-21",
+            "text": "Tráfico reconoce el ciberataque"
+        },
+        {
+            "date": "2026-12-23",
+            "text": "Se conoce la petición del comité del transporte"
+        },
+        {
+            "date": "2026-12-24",
+            "text": "Vencen los veinte días de las multas notificadas el 4 de diciembre"
+        }
+    ],
+    "authority": null,
+    "relevance": "ALTA",
+    "seo_title": "Multas de la DGT: qué plazos corren tras el ciberataque",
+    "subsector": "carretera",
+    "event_date": "2026-12-23",
+    "fiabilidad": "secundaria",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Petición difundida por una asociación que forma parte del sector y confirmada en parte por un medio profesional; la base legal, leída en el BOE.",
+    "territorios": [
+        "estado"
+    ],
+    "published_at": "2026-12-24T07:37:03+01:00",
+    "relevance_for": "Empresas de autobús, autocar y camión con multas o alegaciones en plazo, gestorías y asesorías, y responsables de flota que controlan los puntos de sus conductores.",
+    "published_time": "07:37",
+    "tipo_contenido": "noticia",
+    "seo_description": "El transporte pide parar las sanciones y ampliar plazos con la sede de Tráfico caída. Qué permite la ley y qué multas vencen ya sin poder alegar.",
+    "taxonomia_manual": true,
+    "importancia_agente": 4
+}

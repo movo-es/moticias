@@ -1,0 +1,141 @@
+{
+    "id": "adif-adjudica-a-copasa-cuatro-tuneles-de-la-c-5-m6pt",
+    "geo": {
+        "lat": 40.3855,
+        "lon": -3.7608,
+        "place": "Estación de Aluche, Madrid"
+    },
+    "why": "Es la obra de seguridad de la línea con más viajeros de Cercanías Madrid, y se hará a la vez que la señalización y varias estaciones.",
+    "date": "2026-12-24",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "Falta formalizar el contrato. Con 40 meses de plazo, la obra acabará como pronto en la primavera de 2030.",
+    "risk": "rutinaria",
+    "tags": [
+        "Adif",
+        "Copasa",
+        "Cercanías Madrid",
+        "C-5",
+        "túneles",
+        "seguridad ferroviaria",
+        "Renfe"
+    ],
+    "image": {
+        "alt": "Tren de la línea C-5 de Cercanías Madrid a su llegada a Las Retamas, en 2016 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/C-5_Renfe_Cercan%C3%ADas_arrives_at_Las_Retamas_station_in_Madrid%2C_Spain_in_December%2C_2016.jpg/1280px-C-5_Renfe_Cercan%C3%ADas_arrives_at_Las_Retamas_station_in_Madrid%2C_Spain_in_December%2C_2016.jpg",
+        "credit": "Tim Adams",
+        "source": "https://commons.wikimedia.org/wiki/File:C-5_Renfe_Cercan%C3%ADas_arrives_at_Las_Retamas_station_in_Madrid%2C_Spain_in_December%2C_2016.jpg",
+        "license": "CC BY 3.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "tren-viajeros"
+    ],
+    "temas": [
+        "concesiones",
+        "infraestructuras"
+    ],
+    "title": "Adif adjudica a Copasa por 89,75 millones la obra de cuatro túneles de la C-5: 40 meses con trenes",
+    "actors": "Adif, que contrata; Copasa, que se lleva la obra entre 18 ofertas; Renfe, que opera la línea y pone 700 de los 1.350 millones del plan.",
+    "amount": "89,75 M€",
+    "author": "G. Jordan",
+    "kicker": "Contratos · Cercanías",
+    "status": "publicado",
+    "body_md": "Adif ha adjudicado a Copasa la obra civil y las instalaciones de seguridad de cuatro túneles de la línea C-5 de Cercanías Madrid por 89,75 millones de euros, un 12,5 % menos que el presupuesto de licitación, de [102,54 millones](https://www.adif.es/w/adif-destinara-mas-100-millones-euros-mejora-tuneles-linea-c-5-cercanias-madrid). El plazo es de 40 meses, según publicó [Railin](https://www.railin.net/es/noticias/copasa-reformara-los-tuneles-de-la-c-5-de-cercanias-madrid/) el 23 de diciembre. A la obra se suma la asistencia técnica, por 4,39 millones.\n\n## La obra\n\nLos cuatro túneles suman 15,3 kilómetros (cálculo de la redacción):\n\n- **Atocha–Las Águilas**, 9,8 kilómetros y cinco estaciones: doce salidas de emergencia nuevas, que se añaden a las cuatro de hoy, trece zonas seguras y tres pozos de ventilación.\n- **Méndez Álvaro**, 1,8 kilómetros: una salida y tres zonas seguras.\n- **Doce de Octubre**, 1,6 kilómetros: dos zonas seguras.\n- **Puente Alcocer**, 2,1 kilómetros: cuatro salidas y seis zonas seguras.\n\nHabrá además detección de incendios, alumbrado y señalización de emergencia, videovigilancia e hidrantes, detalla [El Diario de Madrid](https://www.eldiariodemadrid.es/sociedad/movilidad/adif-obras-seguridad-tuneles-c5-cercanias-madrid-89-millones/20261223133504150156.html).\n\n## El concurso\n\nSe presentaron 18 ofertas. Adif excluyó cuatro por bajas que consideró desproporcionadas, entre ellas la de Vías y Construcciones, filial de ACS, según Railin.\n\n## Con los trenes en marcha\n\nLa nota de la licitación, del 5 de junio, dice que los trabajos se harán «sin afectar a la circulación ferroviaria». Ni esa nota ni las noticias de la adjudicación cuentan cuántas horas por noche habrá para trabajar ni cuándo empieza la obra. En los mismos túneles coincidirán la señalización nueva entre Atocha y Móstoles-El Soto, adjudicada a la UTE Hitachi-Sistem (MOTICIAS, 21 de diciembre), y las obras de varias estaciones subterráneas. El análisis de hoy trata de eso: qué cuesta trabajar de noche y qué cuesta cerrar.\n\nEl plan de la línea asciende a 1.350 millones: unos 650 de Adif, en 28 actuaciones, y 700 de Renfe, en trenes y talleres. El contrato de los túneles podrá recibir fondos europeos FEDER.",
+    "doc_ref": null,
+    "section": "licitaciones",
+    "sources": [
+        {
+            "url": "https://www.adif.es/w/adif-destinara-mas-100-millones-euros-mejora-tuneles-linea-c-5-cercanias-madrid",
+            "kind": "oficial",
+            "title": "Adif destinará más de 100 millones de euros a la mejora de los túneles de la línea C-5 de las Cercanías de Madrid",
+            "outlet": "Adif",
+            "accessed": "2026-12-24",
+            "published": "2026-06-05"
+        },
+        {
+            "url": "https://www.railin.net/es/noticias/copasa-reformara-los-tuneles-de-la-c-5-de-cercanias-madrid/",
+            "kind": "medios",
+            "title": "Copasa reformará los túneles de la C-5 de Cercanías Madrid",
+            "outlet": "Railin",
+            "accessed": "2026-12-24",
+            "published": "2026-12-23"
+        },
+        {
+            "url": "https://www.eldiariodemadrid.es/sociedad/movilidad/adif-obras-seguridad-tuneles-c5-cercanias-madrid-89-millones/20261223133504150156.html",
+            "kind": "medios",
+            "title": "La seguridad de la C-5 se refuerza con una inversión de casi 90 millones en cuatro túneles",
+            "outlet": "El Diario de Madrid",
+            "accessed": "2026-12-24",
+            "published": "2026-12-23"
+        }
+    ],
+    "submodo": "ferrocarril",
+    "summary": "Adif ha adjudicado a Copasa, por 89,75 millones de euros, la reforma de cuatro túneles de la línea C-5 de Cercanías Madrid: 17 salidas de emergencia nuevas, 24 zonas seguras, ventilación, alumbrado y comunicaciones. El plazo es de 40 meses y la obra se hará con los trenes en circulación. La C-5 llevó 72 millones de viajeros en 2025 y tiene un plan de renovación de 1.350 millones.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Adjudicación",
+            "value": "89,75 M€, un 12,5 % menos que la licitación",
+            "source": "Railin, 23-12-2026; Adif, 05-06-2026"
+        },
+        {
+            "label": "Plazo",
+            "value": "40 meses",
+            "source": "Railin, 23-12-2026"
+        },
+        {
+            "label": "Salidas de emergencia nuevas",
+            "value": "17, y 24 zonas seguras",
+            "source": "Adif, 05-06-2026; El Diario de Madrid, 23-12-2026"
+        },
+        {
+            "label": "Viajeros de la C-5 en 2025",
+            "value": "72 millones",
+            "source": "Adif, 05-06-2026"
+        },
+        {
+            "label": "Plan de la C-5",
+            "value": "1.350 M€ (650 de Adif y 700 de Renfe)",
+            "source": "Adif, 05-06-2026"
+        }
+    ],
+    "key_fact": "89,75 millones, 40 meses y 17 salidas de emergencia nuevas",
+    "reg_kind": "adjudicación",
+    "subtitle": "Habrá 17 salidas de emergencia nuevas en la línea más usada de Cercanías Madrid, sin cortar el servicio",
+    "timeline": [
+        {
+            "date": "2026-06-05",
+            "text": "Adif licita la obra por 102,54 millones"
+        },
+        {
+            "date": "2026-12-23",
+            "text": "Se conoce la adjudicación a Copasa"
+        },
+        {
+            "date": "2030",
+            "text": "Fin previsible, con 40 meses de plazo (cálculo de la redacción)"
+        }
+    ],
+    "authority": "Adif",
+    "relevance": "ALTA",
+    "seo_title": "Copasa hará los túneles de la C-5 por 89,75 millones",
+    "subsector": "ferrocarril",
+    "event_date": "2026-12-23",
+    "fiabilidad": "secundaria",
+    "author_role": "Redactor responsable",
+    "importancia": 5,
+    "review_note": "Adjudicación recogida por dos medios que coinciden en el importe; la obra y el plan, en la nota de Adif de la licitación.",
+    "territorios": [
+        "madrid"
+    ],
+    "published_at": "2026-12-24T07:37:03+01:00",
+    "relevance_for": "Constructoras e ingenierías ferroviarias, Renfe, el Consorcio Regional de Transportes de Madrid y los municipios del suroeste.",
+    "published_time": "07:37",
+    "tipo_contenido": "noticia",
+    "seo_description": "Adif adjudica la reforma de cuatro túneles de la C-5 de Cercanías Madrid: 17 salidas de emergencia, 40 meses de plazo y sin cortar los trenes.",
+    "taxonomia_manual": true,
+    "importancia_agente": 5
+}

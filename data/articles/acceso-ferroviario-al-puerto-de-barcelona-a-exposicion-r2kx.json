@@ -1,0 +1,164 @@
+{
+    "id": "acceso-ferroviario-al-puerto-de-barcelona-a-exposicion-r2kx",
+    "geo": {
+        "lat": 41.34,
+        "lon": 2.15,
+        "place": "Puerto de Barcelona"
+    },
+    "why": "Permitirá que trenes de mercancías de hasta 750 metros entren directos a las terminales. Lo pagan entre Adif, el puerto y el Ministerio.",
+    "date": "2026-12-24",
+    "kind": "noticia",
+    "modo": "logistica",
+    "next": "Tras la información pública habrá que incorporar cambios, aprobar el proyecto y licitar. El Mercantil sitúa la obra entre las primeras grandes licitaciones del próximo Gobierno.",
+    "risk": "rutinaria",
+    "tags": [
+        "puerto de Barcelona",
+        "Adif",
+        "acceso ferroviario",
+        "trenes de mercancías",
+        "Autoridad Portuaria de Barcelona",
+        "Corredor Mediterráneo"
+    ],
+    "image": {
+        "alt": "Grúas y contenedores en el muelle Sur del puerto de Barcelona, vistos desde Montjuïc, en 2016 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/024_Port_de_Barcelona%2C_grues_i_contenidors_al_moll_del_Sud%2C_des_del_Castell_de_Montju%C3%AFc.jpg/1280px-024_Port_de_Barcelona%2C_grues_i_contenidors_al_moll_del_Sud%2C_des_del_Castell_de_Montju%C3%AFc.jpg",
+        "credit": "Enric",
+        "source": "https://commons.wikimedia.org/wiki/File:024_Port_de_Barcelona%2C_grues_i_contenidors_al_moll_del_Sud%2C_des_del_Castell_de_Montju%C3%AFc.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "mar",
+    "modos": [
+        "tren-mercancias",
+        "puertos"
+    ],
+    "temas": [
+        "infraestructuras"
+    ],
+    "title": "El acceso ferroviario al puerto de Barcelona saldrá a información pública en semanas, con 650 millones",
+    "actors": "La Autoridad Portuaria de Barcelona, que aporta 200 millones; Adif, que redacta el proyecto y hará la obra; el Ministerio de Transportes y Puertos del Estado.",
+    "amount": "Unos 650 M€",
+    "author": "G. Jordan",
+    "kicker": "Infraestructuras · Puertos",
+    "status": "publicado",
+    "body_md": "El proyecto constructivo del nuevo acceso ferroviario al puerto de Barcelona se someterá a información pública «durante las próximas semanas». Lo anunció el martes 22 de diciembre el presidente de la Autoridad Portuaria, José Alberto Carbonell, que cifra la inversión en unos 650 millones de euros, según [El Mercantil](https://elmercantil.com/2026/12/22/projecte-ferroportuari-barcelona/) y [Diario El Canal](https://www.diarioelcanal.com/jose-alberto-carbonell-la-fuerza-del-puerto-de-barcelona-es-la-de-su-comunidad-portuaria/).\n\n## Qué se va a construir\n\nEl documento de referencia es el [convenio](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-150) entre el Ministerio de Transportes, Adif, Puertos del Estado y la Autoridad Portuaria, publicado en el BOE el 3 de enero de 2025. Divide los accesos sur en dos proyectos. Uno, solo viario, lo redacta la Dirección General de Carreteras. El otro lo redacta Adif e incluye el ferrocarril y parte de la carretera. El objetivo es que los trenes de mercancías de hasta 750 metros entren desde la línea general hasta las terminales.\n\nDentro del puerto, la parte viaria va por delante: el Consejo de Ministros [autorizó el 28 de julio](https://cdn.transportes.gob.es/portal-web-transportes/recursos-web/transportes/media/press_release/260728-np-cm-barcelona-autorizacion-acceso-puerto-barcelona.pdf) licitar por 98 millones, sin IVA, el nudo que unirá la ampliación sur con la futura autovía de acceso.\n\n## Quién paga\n\nPor importe y contenido, el proyecto anunciado se corresponde con el de Adif, para el que el convenio reserva 637,6 millones hasta 2032:\n\n- Adif: 266,3 millones.\n- Autoridad Portuaria de Barcelona: 200 millones, cantidad fija.\n- Ministerio de Transportes: 171,3 millones.\n\nLa cifra que maneja ahora el puerto es, por tanto, casi la misma.\n\n## El calendario\n\n**Las fechas aprietan.** El convenio preveía gastar 75 millones en este proyecto en 2027. En noviembre de 2025, en una [respuesta al Congreso](https://www.congreso.es/entradap/l15p/e8/e_0088132_n_000.pdf), el Gobierno mantenía el inicio de las obras en 2027 y el final en 2032. A una semana de que empiece ese año, el proyecto no se ha expuesto al público, y después faltarán su aprobación y el concurso. El gasto previsto para 2027 parece difícil de alcanzar (valoración de la redacción).\n\n**La declaración ambiental.** Los accesos se apoyan en una declaración de impacto de 2007, prorrogada en 2013, que el convenio da por vigente «sin plazo de caducidad». El Tribunal Supremo acaba de admitir un recurso sobre cuánto duran las declaraciones de esos años, a propósito de la ampliación del puerto de Valencia. MOTICIAS lo cuenta hoy en otra noticia.",
+    "doc_ref": null,
+    "section": "mar",
+    "sources": [
+        {
+            "url": "https://elmercantil.com/2026/12/22/projecte-ferroportuari-barcelona/",
+            "kind": "medios",
+            "title": "El projecte constructiu dels accessos ferroportuaris de Barcelona surt a consulta pública (en catalán)",
+            "outlet": "El Mercantil",
+            "accessed": "2026-12-24",
+            "published": "2026-12-22"
+        },
+        {
+            "url": "https://www.diarioelcanal.com/jose-alberto-carbonell-la-fuerza-del-puerto-de-barcelona-es-la-de-su-comunidad-portuaria/",
+            "kind": "medios",
+            "title": "José Alberto Carbonell: «La fuerza del puerto de Barcelona es la de su comunidad portuaria»",
+            "outlet": "Diario El Canal",
+            "accessed": "2026-12-24",
+            "published": "2026-12-23"
+        },
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-150",
+            "kind": "oficial",
+            "title": "Convenio de los nuevos accesos sur, viario y ferroviario, al puerto de Barcelona, BOE-A-2025-150",
+            "outlet": "BOE",
+            "accessed": "2026-12-24",
+            "published": "2025-01-03"
+        },
+        {
+            "url": "https://www.congreso.es/entradap/l15p/e8/e_0088132_n_000.pdf",
+            "kind": "oficial",
+            "title": "Respuesta del Gobierno a la pregunta escrita 184/28998 sobre los accesos al puerto de Barcelona",
+            "outlet": "Congreso de los Diputados",
+            "accessed": "2026-12-24",
+            "published": "2025-11-06"
+        },
+        {
+            "url": "https://cdn.transportes.gob.es/portal-web-transportes/recursos-web/transportes/media/press_release/260728-np-cm-barcelona-autorizacion-acceso-puerto-barcelona.pdf",
+            "kind": "oficial",
+            "title": "El Gobierno autoriza a licitar los accesos viarios al puerto de Barcelona por 98 millones de euros",
+            "outlet": "Ministerio de Transportes",
+            "accessed": "2026-12-24",
+            "published": "2026-07-28"
+        }
+    ],
+    "submodo": "logistica-mar",
+    "summary": "El presidente del puerto de Barcelona, José Alberto Carbonell, anunció el 22 de diciembre que el primer proyecto constructivo del nuevo acceso ferroviario se someterá a información pública en las próximas semanas. La inversión ronda los 650 millones de euros, casi lo mismo que reservaba el convenio publicado en enero de 2025. El Gobierno mantenía hace un año el inicio de las obras en 2027 y el final en 2032.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Inversión anunciada",
+            "value": "Unos 650 M€",
+            "source": "El Mercantil, 22-12-2026"
+        },
+        {
+            "label": "Reserva del convenio para el proyecto de Adif",
+            "value": "637,6 M€ hasta 2032",
+            "source": "BOE-A-2025-150"
+        },
+        {
+            "label": "Aportación de la Autoridad Portuaria",
+            "value": "200 M€",
+            "source": "BOE-A-2025-150"
+        },
+        {
+            "label": "Gasto previsto en 2027",
+            "value": "75 M€",
+            "source": "BOE-A-2025-150"
+        },
+        {
+            "label": "Longitud de tren",
+            "value": "Hasta 750 metros",
+            "source": "BOE-A-2025-150"
+        }
+    ],
+    "key_fact": "Unos 650 millones de euros para el primer proyecto del acceso ferroviario",
+    "reg_kind": null,
+    "subtitle": "Es el mayor de los dos proyectos de los accesos sur; el convenio contaba con gastar ya 75 millones en 2027",
+    "timeline": [
+        {
+            "date": "2007-10-22",
+            "text": "Se aprueba el estudio informativo de los accesos sur"
+        },
+        {
+            "date": "2025-01-03",
+            "text": "El BOE publica el convenio de financiación"
+        },
+        {
+            "date": "2026-07-28",
+            "text": "El Gobierno autoriza licitar el nudo viario de la ampliación sur"
+        },
+        {
+            "date": "2026-12-22",
+            "text": "El puerto anuncia la información pública"
+        },
+        {
+            "date": "2032",
+            "text": "Fin previsto de las obras"
+        }
+    ],
+    "authority": "Autoridad Portuaria de Barcelona",
+    "relevance": "ALTA",
+    "seo_title": "Acceso ferroviario al puerto de Barcelona: 650 millones",
+    "subsector": "marítimo",
+    "event_date": "2026-12-22",
+    "fiabilidad": "secundaria",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Anuncio público del presidente del puerto recogido por dos medios que coinciden; reparto del dinero y calendario, en el BOE y en la respuesta del Gobierno.",
+    "territorios": [
+        "cataluna"
+    ],
+    "published_at": "2026-12-24T07:37:03+01:00",
+    "relevance_for": "Operadores de tren de mercancías, terminales y navieras del puerto, constructoras ferroviarias y cargadores del corredor mediterráneo.",
+    "published_time": "07:37",
+    "tipo_contenido": "noticia",
+    "seo_description": "El proyecto saldrá a información pública en semanas. Quién paga los accesos sur del puerto de Barcelona, qué calendario tienen y qué falta para la obra.",
+    "taxonomia_manual": true,
+    "importancia_agente": 4
+}

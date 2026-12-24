@@ -1,0 +1,130 @@
+{
+    "id": "barcelona-busca-socio-para-electrificar-los-muelles-c4zn",
+    "geo": {
+        "lat": 41.362,
+        "lon": 2.18,
+        "place": "Puerto de Barcelona"
+    },
+    "why": "El puerto entra en el capital en lugar de limitarse a cobrar un canon: comparte la inversión y el riesgo de que los buques se conecten o no.",
+    "date": "2026-12-24",
+    "kind": "noticia",
+    "modo": "mar",
+    "next": "La documentación se puede pedir hasta el 12 de marzo de 2027 y las ofertas se cierran el 30 de abril a las 12:00.",
+    "risk": "rutinaria",
+    "tags": [
+        "puerto de Barcelona",
+        "Autoridad Portuaria de Barcelona",
+        "OPS",
+        "electrificación de muelles",
+        "concesiones portuarias"
+    ],
+    "image": {
+        "alt": "Buque de carga rodada en el puerto de Barcelona, en 2014 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/2014-_EUROCARGO_GENOVA_Cargo_Ship%2C_Port_of_Barcelona%2C_Spain_%28_Ank_Kumar_%29_03.jpg/1280px-2014-_EUROCARGO_GENOVA_Cargo_Ship%2C_Port_of_Barcelona%2C_Spain_%28_Ank_Kumar_%29_03.jpg",
+        "credit": "Ank Kumar",
+        "source": "https://commons.wikimedia.org/wiki/File:2014-_EUROCARGO_GENOVA_Cargo_Ship%2C_Port_of_Barcelona%2C_Spain_%28_Ank_Kumar_%29_03.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "mar",
+    "modos": [
+        "puertos"
+    ],
+    "temas": [
+        "concesiones",
+        "tecnologia"
+    ],
+    "title": "El puerto de Barcelona busca un socio privado para dar electricidad a los buques durante 30 años",
+    "actors": "La Autoridad Portuaria de Barcelona, que convoca y será socia, y las empresas eléctricas, constructoras e ingenierías que opten al 70 %.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Concesiones · Puertos",
+    "status": "publicado",
+    "body_md": "La Autoridad Portuaria de Barcelona [ha convocado](https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42323) el concurso para elegir al socio que diseñará, construirá y explotará el suministro eléctrico a los buques atracados, conocido por las siglas OPS. El anuncio sale hoy en el BOE. La concesión será de 30 años, prorrogables, y la tendrá una sociedad anónima con un 70 % del socio privado y un 30 % de la propia Autoridad Portuaria.\n\n## Lo que se pide\n\n- Patrimonio neto mínimo de 33 millones de euros, que varias empresas pueden sumar si van juntas.\n- Tres proyectos en los últimos cinco años de suministro eléctrico de alta potencia, de más de 1 kilovoltio y al menos 2 megavoltamperios.\n- Garantía provisional de 3,2 millones. La de construcción será el 5 % del proyecto.\n\nLa concesión empieza con 20.227,5 metros cuadrados repartidos por varios muelles, ampliables si se añaden conexiones que hoy no están previstas. El anuncio no da el importe de la inversión ni el número de atraques: remite al pliego.\n\n## Por qué así\n\nEn una concesión corriente, el puerto otorga el espacio y cobra una tasa. Aquí será además accionista, con el 30 % del capital. El puerto de Algeciras ha elegido otra vía para sus muelles, un contrato por 70,6 millones (MOTICIAS, 22 de diciembre). El plan de inversiones de Barcelona reservaba 93 millones hasta 2029 para sostenibilidad, sobre todo para electrificar muelles, según la [nota del Ministerio](https://cdn.transportes.gob.es/portal-web-transportes/recursos-web/transportes/media/press_release/260728-np-cm-barcelona-autorizacion-acceso-puerto-barcelona.pdf) de julio.",
+    "doc_ref": "BOE-B-2026-42323",
+    "section": "licitaciones",
+    "sources": [
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42323",
+            "kind": "oficial",
+            "title": "Concurso para la concesión del suministro eléctrico a buques en el puerto de Barcelona, BOE-B-2026-42323",
+            "outlet": "BOE",
+            "accessed": "2026-12-24",
+            "published": "2026-12-24"
+        },
+        {
+            "url": "https://cdn.transportes.gob.es/portal-web-transportes/recursos-web/transportes/media/press_release/260728-np-cm-barcelona-autorizacion-acceso-puerto-barcelona.pdf",
+            "kind": "oficial",
+            "title": "El Gobierno autoriza a licitar los accesos viarios al puerto de Barcelona por 98 millones de euros",
+            "outlet": "Ministerio de Transportes",
+            "accessed": "2026-12-24",
+            "published": "2026-07-28"
+        }
+    ],
+    "submodo": "puertos",
+    "summary": "La Autoridad Portuaria de Barcelona ha sacado a concurso la concesión para diseñar, construir y explotar la red que dará electricidad a los buques atracados. La gestionará durante 30 años una sociedad anónima con un 70 % del socio que gane y un 30 % del puerto. Pide un patrimonio neto de 33 millones de euros y una garantía provisional de 3,2 millones. Las ofertas se presentan hasta el 30 de abril de 2027.",
+    "campaign": null,
+    "deadline": "2027-04-30",
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Capital de la sociedad",
+            "value": "70 % socio privado, 30 % Autoridad Portuaria",
+            "source": "BOE-B-2026-42323"
+        },
+        {
+            "label": "Plazo",
+            "value": "30 años, prorrogable",
+            "source": "BOE-B-2026-42323"
+        },
+        {
+            "label": "Garantía provisional",
+            "value": "3,2 M€",
+            "source": "BOE-B-2026-42323"
+        },
+        {
+            "label": "Patrimonio neto mínimo",
+            "value": "33 M€",
+            "source": "BOE-B-2026-42323"
+        }
+    ],
+    "key_fact": "70 % para el socio privado y 30 % para la Autoridad Portuaria, durante 30 años",
+    "reg_kind": "concesión",
+    "subtitle": "La sociedad tendrá un 70 % de capital privado y un 30 % de la Autoridad Portuaria; ofertas hasta el 30 de abril",
+    "timeline": [
+        {
+            "date": "2026-11-25",
+            "text": "El consejo de la Autoridad Portuaria aprueba el concurso"
+        },
+        {
+            "date": "2026-12-24",
+            "text": "Anuncio en el BOE"
+        },
+        {
+            "date": "2027-03-12",
+            "text": "Último día para pedir documentación y hacer consultas"
+        },
+        {
+            "date": "2027-04-30",
+            "text": "Fin del plazo de ofertas, a las 12:00"
+        }
+    ],
+    "authority": "Autoridad Portuaria de Barcelona",
+    "relevance": "ALTA",
+    "seo_title": "Barcelona busca socio para la electricidad a buques",
+    "subsector": "marítimo",
+    "event_date": "2026-12-24",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Anuncio oficial en el BOE del día.",
+    "territorios": [
+        "cataluna"
+    ],
+    "published_at": "2026-12-24T07:37:03+01:00",
+    "relevance_for": "Compañías eléctricas y de ingeniería, navieras de cruceros, ferris y contenedores, terminales y otras autoridades portuarias que preparan contratos parecidos.",
+    "published_time": "07:37",
+    "tipo_contenido": "noticia",
+    "seo_description": "Concurso del puerto de Barcelona para la red OPS: 30 años, 70 % de capital privado, 33 millones de patrimonio y ofertas hasta el 30 de abril de 2027.",
+    "taxonomia_manual": true,
+    "importancia_agente": 4
+}

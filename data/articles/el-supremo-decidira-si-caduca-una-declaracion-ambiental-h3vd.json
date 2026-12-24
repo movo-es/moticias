@@ -1,0 +1,167 @@
+{
+    "id": "el-supremo-decidira-si-caduca-una-declaracion-ambiental-h3vd",
+    "geo": {
+        "lat": 39.444,
+        "lon": -0.318,
+        "place": "Puerto de Valencia"
+    },
+    "why": "No hay doctrina sobre cuánto duran las declaraciones anteriores a 2008. Lo que diga el Supremo se aplicará a cualquier infraestructura hecha por fases.",
+    "date": "2026-12-24",
+    "kind": "noticia",
+    "modo": "mar",
+    "next": "El recurso sigue su trámite y no hay fecha conocida para la sentencia. Mientras tanto, el proyecto sigue siendo válido.",
+    "risk": "critica",
+    "tags": [
+        "Tribunal Supremo",
+        "puerto de Valencia",
+        "Acció Ecologista-Agró",
+        "evaluación ambiental",
+        "ampliación norte",
+        "Autoridad Portuaria de Valencia"
+    ],
+    "image": {
+        "alt": "Vista aérea del puerto de Valencia y de la ciudad (imagen de archivo)",
+        "src": "img/puerto-valencia.jpg",
+        "credit": "LAS NAVES - Centre d'Innovació",
+        "source": "https://www.flickr.com/photos/75616375@N02/9197668051",
+        "license": "CC BY 2.0"
+    },
+    "medio": "mar",
+    "modos": [
+        "puertos"
+    ],
+    "temas": [
+        "regulacion",
+        "infraestructuras"
+    ],
+    "title": "El Supremo decidirá si caduca una declaración ambiental de 2007: el caso es el muelle norte de Valencia",
+    "actors": "La Sala de lo Contencioso-Administrativo del Tribunal Supremo; Acció Ecologista-Agró, que recurre; la Autoridad Portuaria de Valencia, que aprobó el proyecto, y el Tribunal Superior de Justicia valenciano, que lo avaló.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Tribunales · Puertos",
+    "status": "publicado",
+    "body_md": "El Tribunal Supremo va a decidir si una declaración de impacto ambiental de 2007 sigue sirviendo para construir casi veinte años después. Ha admitido el recurso de casación de Acció Ecologista-Agró contra la sentencia que avaló el muelle de contenedores de la ampliación norte del puerto de Valencia, según adelantó [elDiario.es](https://www.eldiario.es/comunitat-valenciana/valencia/supremo-analizara-legalidad-declaracion-impacto-ambiental-ampliacion-puerto-valencia_1_13746195.html) el 18 de diciembre. Las noticias publicadas no dan la fecha del auto ni el número del recurso.\n\n## Lo que se decide\n\nEl tribunal ve interés casacional en tres cuestiones:\n\n- Si las declaraciones anteriores al Real Decreto Legislativo 1/2008 tienen vigencia indefinida cuando el proyecto es largo y se ejecuta por fases o con interrupciones.\n- Si, al modificar un proyecto ya evaluado, basta con mirar cuánto cambia la obra o hay que mirar también si ha cambiado el entorno.\n- Qué órgano decide si esos cambios obligan a una evaluación nueva.\n\nPara resolverlo interpretará los artículos 7.2.c) y 9 y la disposición transitoria primera de la [Ley 21/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-12913), de evaluación ambiental. Esa disposición dice que las declaraciones publicadas antes de la ley caducan si la obra no había empezado en los seis años siguientes a su entrada en vigor, el 12 de diciembre de 2013. No dice qué ocurre con las obras empezadas y hechas por partes.\n\n## El caso\n\nLa declaración de Valencia se formuló el 30 de julio de 2007. El consejo de la Autoridad Portuaria aprobó el proyecto del muelle el 2 de diciembre de 2022, sobre un diseño de 2021. El Tribunal Superior de Justicia de la Comunitat Valenciana dio la razón al puerto: la declaración seguía viva porque la primera fase no había terminado y la segunda formaba parte del mismo proyecto. Los cambios de 2021, aunque grandes, no tenían a su juicio efectos adversos significativos ([Cadena de Suministro](https://www.cadenadesuministro.es/transporte-maritimo/alivio-autoridad-portuaria-valencia-justicia-avala-tramitacion-proyecto-terminal-norte_1518177_102.html), 8 de septiembre). La sentencia es del 31 de julio, según [EFE en Diario del Puerto](https://www.diariodelpuerto.com/maritimo/el-supremo-admite-un-recurso-de-agro-sobre-la-dia-de-la-ampliacion-norte-del-puerto-de-valencia-PB27154281).\n\n## Qué cambia ahora\n\n**La obra.** De inmediato, nada. En la jurisdicción contenciosa el recurso no paraliza por sí solo lo que se discute: hay que pedir una medida cautelar y que el tribunal la conceda ([Ley 29/1998](https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718), artículos 129 y 130).\n\n**El riesgo.** Si el Supremo concluye que la declaración caducó, el proyecto podría necesitar otra evaluación con el muelle ya en construcción.\n\n**Los demás puertos.** Valencia no es el único que se apoya en un permiso de esa época. El [convenio de los accesos sur al puerto de Barcelona](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-150), publicado en enero de 2025, afirma que su declaración de impacto, de 2007 y prorrogada en 2013, está «vigente sin plazo de caducidad». No es el mismo caso, porque allí hubo prórroga. Pero la doctrina que salga de Valencia dirá cuánto aguanta esa frase.",
+    "doc_ref": null,
+    "section": "regulacion",
+    "sources": [
+        {
+            "url": "https://www.eldiario.es/comunitat-valenciana/valencia/supremo-analizara-legalidad-declaracion-impacto-ambiental-ampliacion-puerto-valencia_1_13746195.html",
+            "kind": "medios",
+            "title": "El Supremo analizará la legalidad de la declaración de impacto ambiental de la ampliación del Puerto de Valencia",
+            "outlet": "elDiario.es",
+            "accessed": "2026-12-24",
+            "published": "2026-12-18"
+        },
+        {
+            "url": "https://www.diariodelpuerto.com/maritimo/el-supremo-admite-un-recurso-de-agro-sobre-la-dia-de-la-ampliacion-norte-del-puerto-de-valencia-PB27154281",
+            "kind": "medios",
+            "title": "El Supremo admite un recurso de Agró sobre la DIA de la Ampliación Norte del Puerto de Valencia",
+            "outlet": "Diario del Puerto",
+            "accessed": "2026-12-24",
+            "published": "2026-12-23"
+        },
+        {
+            "url": "https://www.cadenadesuministro.es/transporte-maritimo/alivio-autoridad-portuaria-valencia-justicia-avala-tramitacion-proyecto-terminal-norte_1518177_102.html",
+            "kind": "medios",
+            "title": "Alivio para la Autoridad Portuaria de Valencia: la Justicia avala la tramitación del proyecto de la terminal norte",
+            "outlet": "Cadena de Suministro",
+            "accessed": "2026-12-24",
+            "published": "2026-09-08"
+        },
+        {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12913",
+            "kind": "oficial",
+            "title": "Ley 21/2013, de evaluación ambiental (disposición transitoria primera)",
+            "outlet": "BOE",
+            "accessed": "2026-12-24",
+            "published": "2013-12-11"
+        },
+        {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1998-16718",
+            "kind": "oficial",
+            "title": "Ley 29/1998, reguladora de la Jurisdicción Contencioso-administrativa (artículos 129 y 130)",
+            "outlet": "BOE",
+            "accessed": "2026-12-24",
+            "published": "1998-07-14"
+        },
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-150",
+            "kind": "oficial",
+            "title": "Convenio de los nuevos accesos sur al puerto de Barcelona, BOE-A-2025-150",
+            "outlet": "BOE",
+            "accessed": "2026-12-24",
+            "published": "2025-01-03"
+        }
+    ],
+    "submodo": "puertos",
+    "summary": "El Tribunal Supremo ha admitido el recurso de casación de Acció Ecologista-Agró contra la sentencia que avaló el muelle de contenedores de la ampliación norte del puerto de Valencia, de más de 660 millones de euros. Quiere aclarar si las declaraciones de impacto ambiental anteriores a 2008 valen sin límite de tiempo cuando la obra se hace por fases. La de Valencia es de julio de 2007. La admisión no suspende por sí sola los trabajos.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 2,
+    "key_data": [
+        {
+            "label": "Declaración de impacto ambiental",
+            "value": "30 de julio de 2007",
+            "source": "Cadena de Suministro, 08-09-2026"
+        },
+        {
+            "label": "Aprobación del proyecto del muelle",
+            "value": "2 de diciembre de 2022",
+            "source": "Cadena de Suministro, 08-09-2026"
+        },
+        {
+            "label": "Presupuesto de licitación",
+            "value": "Más de 660 M€",
+            "source": "Cadena de Suministro, 08-09-2026"
+        },
+        {
+            "label": "Plazo de la ley para empezar la obra",
+            "value": "Seis años desde el 12-12-2013",
+            "source": "Ley 21/2013, disposición transitoria primera"
+        }
+    ],
+    "key_fact": "Una declaración ambiental del 30 de julio de 2007 para un muelle aprobado en diciembre de 2022",
+    "reg_kind": "casación",
+    "subtitle": "Admite el recurso de Acció Ecologista-Agró; el criterio servirá para otras obras largas con permisos anteriores a 2008",
+    "timeline": [
+        {
+            "date": "2007-07-30",
+            "text": "Declaración de impacto ambiental de la ampliación norte"
+        },
+        {
+            "date": "2013-12-12",
+            "text": "Entra en vigor la Ley 21/2013"
+        },
+        {
+            "date": "2022-12-02",
+            "text": "La Autoridad Portuaria aprueba el proyecto del muelle"
+        },
+        {
+            "date": "2026-07-31",
+            "text": "El tribunal valenciano desestima el recurso ecologista"
+        },
+        {
+            "date": "2026-12-18",
+            "text": "Se conoce que el Supremo admite la casación"
+        }
+    ],
+    "authority": "Tribunal Supremo",
+    "relevance": "ALTA",
+    "seo_title": "El Supremo revisa la ampliación norte de Valencia",
+    "subsector": "marítimo",
+    "event_date": "2026-12-18",
+    "fiabilidad": "secundaria",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Litigio abierto sobre una obra de una autoridad portuaria. Los hechos salen de dos medios que coinciden y las normas, del BOE; no se ha podido leer el auto.",
+    "territorios": [
+        "comunidad-valenciana"
+    ],
+    "published_at": "2026-12-24T07:37:03+01:00",
+    "relevance_for": "Autoridades portuarias y gestores con obras largas que se apoyan en permisos antiguos, constructoras y concesionarios de la terminal, y juristas de medio ambiente.",
+    "published_time": "07:37",
+    "tipo_contenido": "noticia",
+    "seo_description": "Admite el recurso contra el muelle norte del puerto de Valencia: decidirá si una declaración ambiental de 2007 sigue vigente en una obra por fases.",
+    "taxonomia_manual": true,
+    "importancia_agente": 4
+}

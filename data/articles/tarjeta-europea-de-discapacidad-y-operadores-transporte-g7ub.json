@@ -1,0 +1,118 @@
+{
+    "id": "tarjeta-europea-de-discapacidad-y-operadores-transporte-g7ub",
+    "geo": {
+        "lat": 40.4168,
+        "lon": -3.7038,
+        "place": "Madrid"
+    },
+    "why": "Un descuento pensado para residentes con tarjeta española pasa a valer para visitantes de toda la Unión, y eso obliga a revisar condiciones de venta, máquinas y control de billetes.",
+    "date": "2026-12-24",
+    "kind": "noticia",
+    "modo": "transversal",
+    "next": "Hasta el 4 de junio de 2028 se podrán expedir las tarjetas actuales. Las de estacionamiento emitidas antes del 5 de junio de 2028 caducan el 4 de diciembre de 2029.",
+    "risk": "rutinaria",
+    "tags": [
+        "Tarjeta Europea de Discapacidad",
+        "accesibilidad",
+        "zonas de bajas emisiones",
+        "aparcamiento",
+        "derechos de los viajeros"
+    ],
+    "image": {
+        "alt": "Plaza de aparcamiento reservada para personas con discapacidad en Málaga (imagen de archivo de 2022)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Disabled_Parking_Space_in_M%C3%A1laga.jpg/1280px-Disabled_Parking_Space_in_M%C3%A1laga.jpg",
+        "credit": "Daniel Capilla",
+        "source": "https://commons.wikimedia.org/wiki/File:Disabled_Parking_Space_in_M%C3%A1laga.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "varios",
+    "modos": [
+        "tren-viajeros",
+        "autobus"
+    ],
+    "temas": [
+        "regulacion"
+    ],
+    "title": "España crea la Tarjeta Europea de Discapacidad: qué tendrán que hacer los operadores de transporte",
+    "actors": "El Gobierno, que aprueba la norma; las administraciones que expiden las tarjetas, y los operadores de transporte público y privado.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Normativa · Accesibilidad",
+    "status": "publicado",
+    "body_md": "El BOE publica hoy el [Real Decreto 1105/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27044), de 22 de diciembre, que crea en España la Tarjeta Europea de Discapacidad y la Tarjeta Europea de Estacionamiento. Entrará en vigor el 5 de junio de 2028. Para el transporte trae cuatro cambios.\n\n## Qué cambia\n\n**Las ventajas.** El sector público y los operadores privados que ofrezcan condiciones favorables o trato preferente a personas con discapacidad tendrán que dárselas a cualquier titular de la tarjeta, sea cual sea el país de la Unión que la emitió. La norma cita el transporte público y el privado. No obliga a crear descuentos: obliga a no reservarlos a los residentes. Se aplica a estancias cortas y alcanza también a los acompañantes y a los animales de asistencia cuando la ventaja los incluya.\n\n**La información.** Los operadores de servicios transfronterizos de viajeros deberán contar, de forma clara y accesible, qué ventajas hay en cada etapa del viaje. Los operadores privados que las ofrezcan tendrán que publicarlas en formatos accesibles.\n\n**Las zonas de bajas emisiones.** Quien tenga la tarjeta de estacionamiento podrá entrar, circular y aparcar gratis en ellas con cualquier vehículo, sin mirar la etiqueta ambiental. Lo hace un cambio en el Real Decreto 1052/2022.\n\n**Los aparcamientos.** Los grandes centros de actividad, definidos en la Ley de Movilidad Sostenible, reservarán al menos una plaza de cada cuarenta.\n\nTambién podrán tener tarjeta de estacionamiento las entidades sociales con vehículos dedicados solo al transporte colectivo de personas con discapacidad. Irá ligada a la matrícula.\n\n## El calendario\n\n- Hasta el 4 de junio de 2028 se pueden expedir los modelos actuales.\n- El 5 de junio de 2028 entra en vigor la norma y solo se expiden los europeos.\n- El 4 de diciembre de 2029 dejan de valer las tarjetas de estacionamiento antiguas.",
+    "doc_ref": "BOE-A-2026-27044",
+    "section": "regulacion",
+    "sources": [
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27044",
+            "kind": "oficial",
+            "title": "Real Decreto 1105/2026, por el que se establecen la Tarjeta Europea de Discapacidad y la Tarjeta Europea de Estacionamiento, BOE-A-2026-27044",
+            "outlet": "BOE",
+            "accessed": "2026-12-24",
+            "published": "2026-12-24"
+        }
+    ],
+    "submodo": "transversal",
+    "summary": "El BOE publica hoy el Real Decreto 1105/2026, que crea en España la Tarjeta Europea de Discapacidad y la de estacionamiento. Los operadores públicos y privados que den ventajas a personas con discapacidad tendrán que reconocérselas a los titulares de cualquier país de la Unión, también en el transporte. Las empresas de viajes transfronterizos deberán informar de esas ventajas en cada etapa. Entra en vigor el 5 de junio de 2028.",
+    "campaign": null,
+    "deadline": "2028-06-05",
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Entrada en vigor",
+            "value": "5 de junio de 2028",
+            "source": "BOE-A-2026-27044"
+        },
+        {
+            "label": "Plazas reservadas en grandes centros de actividad",
+            "value": "Una de cada 40",
+            "source": "BOE-A-2026-27044, disposición adicional primera"
+        },
+        {
+            "label": "Fin de las tarjetas de estacionamiento antiguas",
+            "value": "4 de diciembre de 2029",
+            "source": "BOE-A-2026-27044, disposición transitoria segunda"
+        }
+    ],
+    "key_fact": "En vigor el 5 de junio de 2028",
+    "reg_kind": "real decreto",
+    "subtitle": "Entra en vigor el 5 de junio de 2028; la de estacionamiento abrirá gratis las zonas de bajas emisiones",
+    "timeline": [
+        {
+            "date": "2026-12-22",
+            "text": "El Consejo de Ministros aprueba el real decreto"
+        },
+        {
+            "date": "2026-12-24",
+            "text": "Publicación en el BOE"
+        },
+        {
+            "date": "2028-06-05",
+            "text": "Entrada en vigor"
+        },
+        {
+            "date": "2029-12-04",
+            "text": "Caducan las tarjetas de estacionamiento antiguas"
+        }
+    ],
+    "authority": "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+    "relevance": "ALTA",
+    "seo_title": "Tarjeta Europea de Discapacidad: qué cambia al viajar",
+    "subsector": "transversal",
+    "event_date": "2026-12-24",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 5,
+    "review_note": "Real decreto publicado en el BOE del día, leído completo.",
+    "territorios": [
+        "estado",
+        "ue"
+    ],
+    "published_at": "2026-12-24T07:37:03+01:00",
+    "relevance_for": "Empresas de tren, autobús, avión y barco con descuentos o plazas para personas con discapacidad, ayuntamientos con zonas de bajas emisiones y gestores de estaciones y aparcamientos.",
+    "published_time": "07:37",
+    "tipo_contenido": "noticia",
+    "seo_description": "El Real Decreto 1105/2026 obliga a operadores de transporte a reconocer la tarjeta de toda la UE y abre gratis las zonas de bajas emisiones en 2028.",
+    "taxonomia_manual": true,
+    "importancia_agente": 5
+}
