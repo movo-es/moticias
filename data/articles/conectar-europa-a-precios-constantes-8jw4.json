@@ -12,6 +12,7 @@
  "doc_ref": null,
  "event_date": "2026-11-10",
  "featured": 0,
+ "fiabilidad": "primaria",
  "firma_motivo": "posición propia de MOTICIAS sobre un debate de Estado (financiación del transporte, liberalización, mapa concesional)",
  "geo": {
   "lat": 50.8386,
@@ -27,6 +28,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg",
   "src": "img/parlamento-europeo-hemiciclo-estrasburgo.jpg"
  },
+ "importancia": 5,
+ "importancia_agente": 5,
  "key_data": [
   {
    "label": "Dotación pedida por el Parlamento",
@@ -67,12 +70,28 @@
  "key_fact": "91.280 M€ a precios corrientes (81.000 M€ de 2025) frente a 81.420 M€ de la propuesta de la Comisión",
  "kicker": "Análisis · Infraestructuras y Europa",
  "kind": "analisis",
+ "medio": "varios",
  "modo": "transversal",
+ "modos": [],
  "motivo_importante": "posición propia de MOTICIAS sobre un debate de Estado (financiación del transporte, liberalización, mapa concesional)",
  "next": "El pleno debe confirmar el mandato de negociación, sin fecha conocida; después, trílogos con el Consejo, que tiene una orientación general parcial desde el 15 de diciembre de 2025. La cifra final depende del acuerdo sobre el marco financiero plurianual; el programa debe estar operativo a principios de 2028.",
  "published_at": "2026-11-13T07:45:50+01:00",
  "published_time": "07:45",
  "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "el-clima-futuro-llega-antes-que-los-planes-3r3u",
+   "titulo": "El clima futuro llega antes que los planes"
+  },
+  {
+   "id": "cerrar-la-linea-o-trabajar-de-noche-y4fm",
+   "titulo": "Cerrar la línea o trabajar de noche"
+  },
+  {
+   "id": "analisis-despues-de-urda-quien-manda-en-la-via",
+   "titulo": "Después de Urda: quién manda en la vía"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Ministerio de Transportes, Adif, Puertos del Estado y autoridades portuarias; gobiernos autonómicos con tramos de corredor; constructoras e ingenierías; operadores ferroviarios de mercancías y viajeros; gestores de fondos europeos.",
  "review_note": "Crítica por la firma: análisis firmado por el editor jefe dentro del cupo (src/firma.py); en el fondo se apoya en la nota oficial del Parlamento Europeo y en sus fichas del tren legislativo y del Observatorio Legislativo y no trata del mercado de ninguna empresa del grupo. Aprobado y publicado por el director el 13 de noviembre de 2026 a las 08:00.",
@@ -172,12 +191,7 @@
    "text": "Fin del periodo de programación 2028-2034"
   }
  ],
- "title": "Conectar Europa a precios constantes",
- "why": "El Mecanismo Conectar Europa es la principal fuente de financiación europea directa para los corredores transeuropeos y sus tramos fronterizos; su dotación real y sus prioridades condicionan qué proyectos españoles podrán cofinanciarse entre 2028 y 2034.",
  "tipo_contenido": "editorial",
- "medio": "varios",
- "modos": [],
- "importancia_agente": 5,
- "fiabilidad": "primaria",
- "importancia": 5
+ "title": "Conectar Europa a precios constantes",
+ "why": "El Mecanismo Conectar Europa es la principal fuente de financiación europea directa para los corredores transeuropeos y sus tramos fronterizos; su dotación real y sus prioridades condicionan qué proyectos españoles podrán cofinanciarse entre 2028 y 2034."
 }

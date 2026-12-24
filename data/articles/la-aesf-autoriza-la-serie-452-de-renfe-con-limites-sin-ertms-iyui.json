@@ -72,11 +72,27 @@
  "next": "Formación de maquinistas y personal de mantenimiento; autorización de cada unidad conforme al tipo; primeras unidades con viajeros en el primer trimestre o la primavera de 2027; acreditación de la compatibilidad con ERTMS y de las configuraciones excluidas.",
  "published_at": "2026-11-26T07:48:00+01:00",
  "published_time": "07:48",
+ "relacionadas": [
+  {
+   "id": "renfe-consigna-lzb-40kmh-aitat-urda",
+   "titulo": "Renfe anula en horas su consigna de 40 km/h ante fallos del LZB en plena investigación"
+  },
+  {
+   "id": "el-csic-ensayara-los-carriles-rotos-de-adamuz-seis-meses-a7gs",
+   "titulo": "El CSIC ensayará los carriles rotos de Adamuz durante seis meses y la investigación rebasará el plazo legal"
+  },
+  {
+   "id": "plan-seguridad-alta-velocidad-recorte-frecuencias",
+   "titulo": "Plan de seguridad en alta velocidad: doble validación en el CRC y menos trenes a Sevilla"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Renfe y operadores de cercanías; Rodalies de Catalunya y autoridades de transporte metropolitano; fabricantes y mantenedores de material rodante; Adif y responsables de señalización; administraciones que planifican el servicio de 2027.",
  "review_note": "Rutinaria: la autorización y sus condiciones las publican dos medios profesionales (Railin y ACN) y Alstom las confirma; el contrato y las fechas prometidas salen de notas oficiales del Ministerio y de Alstom. No atribuye conducta indebida.",
  "risk": "rutinaria",
  "section": "tierra",
+ "seo_description": "Los trenes de gran capacidad de Alstom para Rodalies y otras redes, autorizados con límites: sin ERTMS y con los primeros trenes previstos para 2027.",
+ "seo_title": "La AESF autoriza la serie 452 de Renfe, sin ERTMS",
  "sources": [
   {
    "accessed": "2026-11-26",
@@ -199,7 +215,5 @@
  ],
  "tipo_contenido": "noticia",
  "title": "La AESF autoriza la serie 452 de Renfe con límites: sin ERTMS y con los primeros trenes previstos para 2027",
- "why": "Es el material que debe aliviar las redes de cercanías más cargadas, empezando por Rodalies, tras años de retrasos. La autorización llega con límites que condicionan dónde podrán circular los trenes hasta que se acredite la compatibilidad con ERTMS.",
- "seo_title": "La AESF autoriza la serie 452 de Renfe, sin ERTMS",
- "seo_description": "Los trenes de gran capacidad de Alstom para Rodalies y otras redes, autorizados con límites: sin ERTMS y con los primeros trenes previstos para 2027."
+ "why": "Es el material que debe aliviar las redes de cercanías más cargadas, empezando por Rodalies, tras años de retrasos. La autorización llega con límites que condicionan dónde podrán circular los trenes hasta que se acredite la compatibilidad con ERTMS."
 }

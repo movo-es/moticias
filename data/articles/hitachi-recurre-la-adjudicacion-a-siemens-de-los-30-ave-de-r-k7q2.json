@@ -77,11 +77,27 @@
  "published_at": "2026-11-29T07:26:00+01:00",
  "published_time": "07:26",
  "reg_kind": "recurso",
+ "relacionadas": [
+  {
+   "id": "renfe-adjudica-siemens-30-trenes-velaro-novo",
+   "titulo": "Renfe adjudica a Siemens 30 trenes de alta velocidad Velaro Novo por 1.218 millones"
+  },
+  {
+   "id": "anetra-pide-a-la-nueva-presidenta-de-renfe-que-desista-k4nt",
+   "titulo": "Anetra pide a la nueva presidenta de Renfe que desista del concurso de autobuses y de su sociedad participada"
+  },
+  {
+   "id": "caf-suministrara-16-trenes-de-bateria-a-db-regio-para-la-lin-k192",
+   "titulo": "CAF suministrará 16 trenes de batería a DB Regio para la línea Múnich–Ratisbona–Hof"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Operadores ferroviarios, fabricantes de material rodante y proveedores de mantenimiento, Adif, responsables de contratación de entidades de los sectores especiales y analistas del mercado de alta velocidad.",
  "review_note": "Rutinaria: el recurso lo publican dos medios profesionales que coinciden (Merca2 y Railin); sin resolución del TACRC ni nota de Renfe, el marco legal sale del BOE; la pieza describe un recurso administrativo sin atribuir conductas indebidas.",
  "risk": "rutinaria",
  "section": "licitaciones",
+ "seo_description": "La reclamación ante el TACRC paraliza por ley la firma del pedido de 1.218,1 millones; el tribunal tiene cinco días hábiles para decidir las cautelares.",
+ "seo_title": "Hitachi recurre la adjudicación a Siemens de 30 AVE de Renfe",
  "sources": [
   {
    "accessed": "2026-11-29",
@@ -191,7 +207,5 @@
  ],
  "tipo_contenido": "noticia",
  "title": "Hitachi recurre la adjudicación a Siemens de los 30 AVE de Renfe y deja en suspenso la firma del contrato",
- "why": "Es el gran pedido de alta velocidad de Renfe y el recurso congela su formalización por mandato legal. El calendario de entregas —cinco unidades antes del mes 40— empieza a contar con el contrato, y el resultado fijará cómo puede defenderse una adjudicación que pondera un 70 % la técnica frente a un 30 % el precio.",
- "seo_title": "Hitachi recurre la adjudicación a Siemens de 30 AVE de Renfe",
- "seo_description": "La reclamación ante el TACRC paraliza por ley la firma del pedido de 1.218,1 millones; el tribunal tiene cinco días hábiles para decidir las cautelares."
+ "why": "Es el gran pedido de alta velocidad de Renfe y el recurso congela su formalización por mandato legal. El calendario de entregas —cinco unidades antes del mes 40— empieza a contar con el contrato, y el resultado fijará cómo puede defenderse una adjudicación que pondera un 70 % la técnica frente a un 30 % el precio."
 }

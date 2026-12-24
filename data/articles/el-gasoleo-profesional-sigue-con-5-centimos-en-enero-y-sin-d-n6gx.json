@@ -97,6 +97,20 @@
  "published_at": "2026-12-22T07:35:29+01:00",
  "published_time": "07:35",
  "reg_kind": "real decreto-ley",
+ "relacionadas": [
+  {
+   "id": "el-real-decreto-ley-41-2026-lleva-el-comercio-de-emisiones-a-8pjg",
+   "titulo": "El Real Decreto-ley 41/2026 lleva el comercio de emisiones a navieras, aerolíneas y combustibles de carretera"
+  },
+  {
+   "id": "convalidado-el-real-decreto-ley-41-2026-que-lleva-el-comerci-vdv9",
+   "titulo": "Convalidado el decreto-ley que lleva el comercio de emisiones a navieras, aerolíneas y combustibles"
+  },
+  {
+   "id": "siete-sindicatos-convocan-huelga-indefinida-en-el-autobus-y-h8c2",
+   "titulo": "Siete sindicatos convocan huelga indefinida en el autobús y el camión desde el 15 de enero"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Responsables financieros y de flota de empresas de autobús y camión, taxistas y VTC, operadores ferroviarios de mercancías, navieras de cabotaje, gestorías y responsables de recursos humanos.",
  "review_note": "Rutinaria: texto del BOE leído entero en lo que toca al transporte. La reacción de Fenadismer va atribuida. Nota de intereses: la ayuda alcanza a titulares de autobuses y autocares.",

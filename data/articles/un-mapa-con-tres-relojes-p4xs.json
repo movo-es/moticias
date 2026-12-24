@@ -1,279 +1,293 @@
 {
-    "id": "un-mapa-con-tres-relojes-p4xs",
-    "geo": {
-        "lat": 40.4168,
-        "lon": -3.7038,
-        "place": "Madrid"
-    },
-    "why": "El calendario legal del mapa tiene un hueco: las concesiones viejas se extinguen seis meses antes de que venza el plazo para licitar las nuevas.",
-    "date": "2026-12-22",
-    "kind": "analisis",
-    "modo": "tierra",
-    "next": "El 21 de enero se cierran las ofertas de Madrid–Valencia. El 21 de junio de 2027 acaba el plazo para iniciar las licitaciones y el 21 de junio de 2028, el de las concesiones caducadas.",
-    "risk": "critica",
-    "tags": [
-        "mapa concesional",
-        "Gobierno en funciones",
-        "concesiones de autobús",
-        "Ley 9/2025",
-        "Ministerio de Transportes",
-        "contratación pública",
-        "corredor Madrid–Valencia"
-    ],
-    "image": {
-        "alt": "Fachada del Palacio de la Moncloa, sede de la Presidencia del Gobierno (imagen de archivo)",
-        "src": "img/b-b6e41ac0aea2acd271a97527cf2f1112.jpg",
-        "credit": "Yeray Díaz",
-        "source": "https://www.flickr.com/photos/29688980@N06/3743585364",
-        "license": "CC BY 2.0"
-    },
-    "medio": "tierra",
-    "modos": [
-        "autobus"
-    ],
-    "scope": "Regulación y gobernanza",
-    "temas": [
-        "analisis",
-        "regulacion"
-    ],
-    "title": "Un mapa con tres relojes",
-    "actors": "El Consejo de Ministros en funciones; el próximo Gobierno y su ministro de Transportes; las Cortes que se constituyen el 23 de diciembre; las empresas con concesiones caducadas y las que quieran sustituirlas.",
-    "amount": null,
-    "author": "Rainer Uphoff",
-    "kicker": "Análisis · Regulación y gobernanza",
-    "status": "publicado",
-    "body_md": "El lunes 21 de diciembre, dos días antes de que se constituyan las Cortes elegidas el 29 de noviembre, un Gobierno en funciones aprobó los 31 proyectos que completan el mapa concesional del autobús estatal. No ha licitado ninguno. Ha puesto en marcha tres plazos que correrán en el despacho de otro.\n\nDe lo que ese Consejo de Ministros aprobó para el transporte, casi todo se puede dejar en un cajón. El mapa, no.\n\n## La regla\n\nEl artículo 21.3 de la [Ley del Gobierno](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336) limita al Ejecutivo en funciones al «despacho ordinario de los asuntos públicos». Solo puede ir más allá por urgencia acreditada o por razones de interés general que justifique de forma expresa.\n\n**El Supremo** trazó la línea en 2005, al resolver sobre un indulto denegado por un Gobierno en funciones, la misma figura que el lunes alcanzó al maquinista de Angrois. Que una decisión tenga motivo político no basta para sacarla del despacho ordinario, según la [síntesis de la Abogacía de la Comunidad de Madrid](https://comunidad.madrid/sites/default/files/las_limitaciones_del_gobierno_en_funciones.pdf). Lo que no cabe es introducir directrices nuevas.\n\nCon esa vara, el mapa pasa. La directriz no es del Consejo: es de la [Ley 9/2025](https://www.boe.es/buscar/act.php?id=BOE-A-2025-24545), que ordenó aprobarlo en un año. Ese año acabó el 5 de diciembre. Cumplir una ley con la fecha vencida se parece más a ponerse al día que a gobernar de más.\n\n## Lo aprobado\n\n**El acto** es el que pide el artículo 70 de la [Ley de Ordenación de los Transportes Terrestres](https://www.boe.es/buscar/act.php?id=BOE-A-1987-17803): ningún servicio regular permanente de uso general se presta sin un acuerdo previo del Consejo de Ministros que lo establezca y apruebe su proyecto. Eso hay ahora para 31 servicios, que se suman a los tres ya convocados.\n\nLa ley de movilidad pide algo más. Separa el establecimiento de cada servicio, que va antes, de la aprobación del mapa, que es un acuerdo con «la relación de todos los servicios». La [nota del Ministerio](https://www.murcia.com/nacional/noticias/2026/12/21-el-gobierno-completa-el-nuevo-mapa-concesional-de-autobuses-estatales-con-la-aprobacion-de-los-31-co.asp) habla de proyectos que completan el mapa y no menciona ese segundo acuerdo.\n\nNo es un matiz de juristas. Los tres plazos corren desde la aprobación del mapa, no desde la de sus piezas. El BOE del 22 de diciembre no trae ni una cosa ni la otra. Mientras no publique la lista y la fecha, el día cero se puede discutir, y lo discutirá quien gane o pierda meses con él: las empresas que explotan concesiones caducadas.\n\n## Los relojes\n\n**Seis meses** para empezar a licitar. Desde el 21 de diciembre, acaban el 21 de junio de 2027, con una única prórroga de otros seis.\n\n**Dieciocho meses** para las concesiones vencidas. El 21 de junio de 2028 se extinguen las que sigan sin contrato nuevo. Después solo cabe una adjudicación provisional, de nueve meses como máximo.\n\n**Dos años** para tenerlo todo licitado, hasta el 21 de diciembre de 2028.\n\n>> La ley obliga a licitar 31 contratos en 24 meses. En 2026 se licitaron tres.\n\nEl orden de los plazos esconde una trampa. Las concesiones viejas se extinguen seis meses antes de que venza el plazo para convocar a sus sustitutas. Quien agote los dos años cumplirá la ley y dejará líneas sin contrato.\n\nEl primer precedente afina la cuenta. Bilbao–Castro-Urdiales salió a concurso el [9 de febrero](https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-3668). La mesa de contratación propuso adjudicatario a [finales de agosto](https://www.deia.eus/bilbao/2026/08/28/transportes-propone-grupo-socibus-secorbus-bilbao-castro-11479408.html) y el 15 de diciembre, a los diez meses, el BOE no había publicado ni la adjudicación ni el contrato, según la revisión que hizo MOTICIAS. Si los demás tardan lo mismo, los 31 concursos tienen que estar en la calle en agosto de 2027. Esa fecha no figura en la ley. Es la que manda.\n\nTampoco ayuda el tiempo que pasa entre la aprobación y el anuncio. Fueron dos meses y medio en el primer corredor, dos en Madrid–Zaragoza–Cataluña y siete en [Madrid–Valencia](https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40039), el que estrenaba la subasta de la ayuda pública.\n\n## Lo que se deshace\n\n**Los contratos.** Los 348 vagones de Adif y la conexión eléctrica de los muelles de Algeciras, aprobados el mismo lunes, son autorizaciones para contratar. El artículo 324 de la [Ley de Contratos](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902) las define como genéricas y anteriores a la aprobación del expediente y del gasto. Si el próximo Gobierno no los quiere, basta con no convocarlos.\n\n**La rebaja del gasóleo**, que hoy publica el BOE en el [Real Decreto-ley 49/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26787), caduca sola el 31 de enero. El nuevo Congreso tiene que convalidarla en treinta días, como manda el [artículo 86 de la Constitución](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229).\n\n**El mapa** es distinto. El siguiente ministro podrá corregir un corredor con otro acuerdo del Consejo, pero no dejar de licitar. A eso le obliga una ley, y las leyes las cambian las Cortes. Una vez convocado un concurso, el artículo 152 de la Ley de Contratos solo permite renunciar antes de la firma por interés público justificado o por un defecto insubsanable del procedimiento, y compensando a quienes se presentaron.\n\n## El dinero\n\nEn junio, el Ministerio calculaba [8,6 millones al año](https://www.confebus.org/publicaciones/ver/5250/transportes-saca-a-informacion-publica-los-31-corredores-pendientes-de-autobuses-y-licita-el-corredor-madridzaragozacatalunya) para sostener diez corredores. Ahora son 180 millones en quince años para quince: doce al año de media. A la vez, la rebaja media de tarifas se ha quedado en el 19,7 %, desde el 22 %.\n\nLa aritmética no engaña. Lo que no paga el viajero lo paga el Presupuesto, y el de 2027 volverá a ser el de 2023, [prorrogado por cuarta vez](https://www.cronista.com/espana/politica-es/el-gobierno-prorroga-por-cuarta-vez-los-presupuestos-de-2023-seguiran-vigentes-hasta-que-se-aprueben-nuevas-cuentas/) en ese mismo Consejo. El próximo Gobierno tendrá que encajar la primera anualidad en unas cuentas pensadas para otro mapa.\n\n## Lo que toca\n\nTres fechas sirven para medir si el mapa va en serio. La primera no tiene día: la publicación en el BOE del acuerdo con los 34 servicios. La segunda es el 21 de enero, cuando se cierran las ofertas de Madrid–Valencia. Ahí la ayuda que pida cada empresa vale un 15 % de la puntuación, y se verá si 180 millones son muchos o pocos.\n\nLa tercera es agosto de 2027. Quien reciba la cartera de Transportes hereda un mapa aprobado y bastante menos tiempo del que dice la ley.\n",
-    "doc_ref": null,
-    "section": "analisis",
-    "sources": [
-        {
-            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336",
-            "kind": "oficial",
-            "title": "Ley 50/1997, de 27 de noviembre, del Gobierno (artículo 21)",
-            "outlet": "BOE",
-            "accessed": "2026-12-22",
-            "published": "1997-11-28"
-        },
-        {
-            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-24545",
-            "kind": "oficial",
-            "title": "Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible (disposición transitoria segunda)",
-            "outlet": "BOE",
-            "accessed": "2026-12-22",
-            "published": "2025-12-04"
-        },
-        {
-            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-17803",
-            "kind": "oficial",
-            "title": "Ley 16/1987, de Ordenación de los Transportes Terrestres (artículo 70, redacción vigente)",
-            "outlet": "BOE",
-            "accessed": "2026-12-22",
-            "published": "1987-07-31"
-        },
-        {
-            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
-            "kind": "oficial",
-            "title": "Ley 9/2017, de Contratos del Sector Público (artículos 152 y 324)",
-            "outlet": "BOE",
-            "accessed": "2026-12-22",
-            "published": "2017-11-09"
-        },
-        {
-            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26787",
-            "kind": "oficial",
-            "title": "Real Decreto-ley 49/2026, de 21 de diciembre (BOE-A-2026-26787)",
-            "outlet": "BOE",
-            "accessed": "2026-12-22",
-            "published": "2026-12-22"
-        },
-        {
-            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
-            "kind": "oficial",
-            "title": "Constitución Española (artículo 86)",
-            "outlet": "BOE",
-            "accessed": "2026-12-22",
-            "published": "1978-12-29"
-        },
-        {
-            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742",
-            "kind": "oficial",
-            "title": "Real Decreto 806/2026, de disolución de las Cortes y convocatoria de elecciones (artículo 5)",
-            "outlet": "BOE",
-            "accessed": "2026-12-22",
-            "published": "2026-10-06"
-        },
-        {
-            "url": "https://www.murcia.com/nacional/noticias/2026/12/21-el-gobierno-completa-el-nuevo-mapa-concesional-de-autobuses-estatales-con-la-aprobacion-de-los-31-co.asp",
-            "kind": "oficial",
-            "title": "El Gobierno completa el nuevo mapa concesional de autobuses estatales con la aprobación de los 31 corredores pendientes",
-            "outlet": "Ministerio de Transportes y Movilidad Sostenible (texto íntegro reproducido por Murcia.com)",
-            "accessed": "2026-12-22",
-            "published": "2026-12-21"
-        },
-        {
-            "url": "https://cdn.transportes.gob.es/portal-web-transportes/recursos-web/transportes/media/press_release/261201-np-madrid-valencia-lic-corredor-mapa-concesional.pdf",
-            "kind": "oficial",
-            "title": "Transportes licita el contrato del nuevo mapa concesional para el corredor Madrid-Valencia",
-            "outlet": "Ministerio de Transportes y Movilidad Sostenible",
-            "accessed": "2026-12-22",
-            "published": "2026-12-01"
-        },
-        {
-            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40039",
-            "kind": "oficial",
-            "title": "BOE-B-2026-40039. Licitación de la concesión Madrid–Valencia",
-            "outlet": "BOE",
-            "accessed": "2026-12-22",
-            "published": "2026-12-04"
-        },
-        {
-            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-3668",
-            "kind": "oficial",
-            "title": "BOE-B-2026-3668. Licitación de la concesión Bilbao–Castro-Urdiales",
-            "outlet": "BOE",
-            "accessed": "2026-12-22",
-            "published": "2026-02-09"
-        },
-        {
-            "url": "https://comunidad.madrid/sites/default/files/las_limitaciones_del_gobierno_en_funciones.pdf",
-            "kind": "oficial",
-            "title": "Las limitaciones del Gobierno en funciones (Fernando Luque Regueiro), sobre la sentencia del Tribunal Supremo de 2 de diciembre de 2005",
-            "outlet": "Abogacía General de la Comunidad de Madrid",
-            "accessed": "2026-12-22",
-            "published": ""
-        },
-        {
-            "url": "https://www.confebus.org/publicaciones/ver/5250/transportes-saca-a-informacion-publica-los-31-corredores-pendientes-de-autobuses-y-licita-el-corredor-madridzaragozacatalunya",
-            "kind": "medios",
-            "title": "Transportes saca a información pública los 31 corredores pendientes de autobuses y licita el corredor Madrid–Zaragoza–Catalunya",
-            "outlet": "Confebus",
-            "accessed": "2026-12-22",
-            "published": "2026-06-22"
-        },
-        {
-            "url": "https://www.deia.eus/bilbao/2026/08/28/transportes-propone-grupo-socibus-secorbus-bilbao-castro-11479408.html",
-            "kind": "medios",
-            "title": "Transportes propone al grupo Socibus-Secorbus para gestionar la línea de autobús entre Bilbao y Castro",
-            "outlet": "Deia",
-            "accessed": "2026-12-22",
-            "published": "2026-08-28"
-        },
-        {
-            "url": "https://www.cronista.com/espana/politica-es/el-gobierno-prorroga-por-cuarta-vez-los-presupuestos-de-2023-seguiran-vigentes-hasta-que-se-aprueben-nuevas-cuentas/",
-            "kind": "medios",
-            "title": "El Gobierno prorroga por cuarta vez los Presupuestos de 2023",
-            "outlet": "El Cronista",
-            "accessed": "2026-12-22",
-            "published": "2026-12-21"
-        }
-    ],
-    "submodo": "autobus",
-    "summary": "Un Gobierno en funciones ha aprobado los 31 corredores que faltaban del mapa del autobús. La decisión cabe en sus límites, porque ejecuta una ley, pero activa tres plazos que obligan al siguiente. El más corto en la práctica no está escrito: para no dejar líneas sin contrato, los concursos tendrían que estar convocados en agosto de 2027.",
-    "campaign": null,
-    "deadline": null,
-    "featured": 0,
-    "key_data": [
-        {
-            "label": "Corredores aprobados el 21-12-2026",
-            "value": "31, que con los 3 ya convocados completan 34",
-            "source": "Ministerio de Transportes, 21-12-2026"
-        },
-        {
-            "label": "Retraso sobre el plazo legal",
-            "value": "16 días (vencía el 5-12-2026)",
-            "source": "Ley 9/2025, disposición transitoria segunda.1"
-        },
-        {
-            "label": "Plazo para iniciar las licitaciones",
-            "value": "6 meses, prorrogables una vez otros 6",
-            "source": "Ley 9/2025, disposición transitoria segunda.3"
-        },
-        {
-            "label": "Vida máxima de las concesiones caducadas",
-            "value": "18 meses, más 9 de adjudicación provisional",
-            "source": "Ley 9/2025, disposición transitoria segunda.4"
-        },
-        {
-            "label": "Plazo para tener todo licitado",
-            "value": "2 años",
-            "source": "Ley 9/2025, disposición transitoria segunda.3"
-        },
-        {
-            "label": "Compensación",
-            "value": "180 M€ de 2027 a 2041 (12 M€ al año de media); en junio, 8,6 M€ al año",
-            "source": "Ministerio de Transportes, 21-12-2026 y 15-6-2026"
-        },
-        {
-            "label": "Peso de la ayuda pedida en Madrid–Valencia",
-            "value": "15 % de la puntuación",
-            "source": "BOE-B-2026-40039"
-        }
-    ],
-    "key_fact": "31 contratos por licitar en 24 meses; en 2026 se licitaron tres",
-    "reg_kind": null,
-    "subtitle": "El último Consejo de Ministros en funciones deja aprobadas 31 concesiones de autobús que otro Gobierno tendrá que licitar, y a tiempo",
-    "timeline": [
-        {
-            "date": "2025-11-25",
-            "text": "El Consejo de Ministros aprueba Bilbao–Castro-Urdiales, el primer corredor"
-        },
-        {
-            "date": "2025-12-05",
-            "text": "Entra en vigor la Ley 9/2025"
-        },
-        {
-            "date": "2026-02-09",
-            "text": "Licitación de Bilbao–Castro-Urdiales"
-        },
-        {
-            "date": "2026-06-22",
-            "text": "Licitación de Madrid–Zaragoza–Cataluña en el BOE, dos meses después de aprobarse"
-        },
-        {
-            "date": "2026-12-04",
-            "text": "Licitación de Madrid–Valencia en el BOE, siete meses después de aprobarse"
-        },
-        {
-            "date": "2026-12-21",
-            "text": "El Consejo de Ministros en funciones aprueba los otros 31"
-        },
-        {
-            "date": "2027-01-21",
-            "text": "Fin del plazo de ofertas de Madrid–Valencia"
-        },
-        {
-            "date": "2027-06-21",
-            "text": "Límite para iniciar las licitaciones"
-        },
-        {
-            "date": "2028-06-21",
-            "text": "Se extinguen las concesiones caducadas sin nuevo contrato"
-        },
-        {
-            "date": "2028-12-21",
-            "text": "Límite para tenerlo todo licitado"
-        }
-    ],
-    "authority": null,
-    "relevance": "ALTA",
-    "seo_title": "Mapa del autobús: los tres plazos que hereda el Gobierno",
-    "subsector": "autobús",
-    "event_date": "2026-12-21",
-    "fiabilidad": "primaria",
-    "author_note": "Rainer Uphoff es cofundador de Movenbus, operador de transporte de viajeros. MOTICIAS no cubre operaciones propias de Movenbus y declara esta relación en toda pieza que toque su mercado.",
-    "author_role": "Editor jefe de MOTICIAS",
-    "importancia": 5,
-    "review_note": "Análisis del ámbito Regulación y gobernanza. Trata el mercado del autobús (nota de intereses) y juzga una decisión del Gobierno; las fechas límite y la de agosto de 2027 son cálculo propio, explicado en el texto.",
-    "territorios": [
-        "estado"
-    ],
-    "firma_motivo": "adjudicación, concesión o licitación que reordena un mercado (más de 50 millones o un mapa concesional entero)",
-    "published_at": "2026-12-22T07:35:29+01:00",
-    "relevance_for": "Operadores de autobús, administraciones con paradas en la red estatal, juristas de contratación pública, equipos de transición de Gobierno y patronales del sector.",
-    "published_time": "07:35",
-    "tipo_contenido": "editorial",
-    "seo_description": "Análisis: el mapa concesional aprobado en funciones obliga al próximo Gobierno a licitar 31 corredores. Por qué la fecha real es agosto de 2027.",
-    "taxonomia_manual": true,
-    "motivo_importante": "adjudicación, concesión o licitación que reordena un mercado (más de 50 millones o un mapa concesional entero)",
-    "importancia_agente": 5
+ "actors": "El Consejo de Ministros en funciones; el próximo Gobierno y su ministro de Transportes; las Cortes que se constituyen el 23 de diciembre; las empresas con concesiones caducadas y las que quieran sustituirlas.",
+ "amount": null,
+ "author": "Rainer Uphoff",
+ "author_note": "Rainer Uphoff es cofundador de Movenbus, operador de transporte de viajeros. MOTICIAS no cubre operaciones propias de Movenbus y declara esta relación en toda pieza que toque su mercado.",
+ "author_role": "Editor jefe de MOTICIAS",
+ "authority": null,
+ "body_md": "El lunes 21 de diciembre, dos días antes de que se constituyan las Cortes elegidas el 29 de noviembre, un Gobierno en funciones aprobó los 31 proyectos que completan el mapa concesional del autobús estatal. No ha licitado ninguno. Ha puesto en marcha tres plazos que correrán en el despacho de otro.\n\nDe lo que ese Consejo de Ministros aprobó para el transporte, casi todo se puede dejar en un cajón. El mapa, no.\n\n## La regla\n\nEl artículo 21.3 de la [Ley del Gobierno](https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336) limita al Ejecutivo en funciones al «despacho ordinario de los asuntos públicos». Solo puede ir más allá por urgencia acreditada o por razones de interés general que justifique de forma expresa.\n\n**El Supremo** trazó la línea en 2005, al resolver sobre un indulto denegado por un Gobierno en funciones, la misma figura que el lunes alcanzó al maquinista de Angrois. Que una decisión tenga motivo político no basta para sacarla del despacho ordinario, según la [síntesis de la Abogacía de la Comunidad de Madrid](https://comunidad.madrid/sites/default/files/las_limitaciones_del_gobierno_en_funciones.pdf). Lo que no cabe es introducir directrices nuevas.\n\nCon esa vara, el mapa pasa. La directriz no es del Consejo: es de la [Ley 9/2025](https://www.boe.es/buscar/act.php?id=BOE-A-2025-24545), que ordenó aprobarlo en un año. Ese año acabó el 5 de diciembre. Cumplir una ley con la fecha vencida se parece más a ponerse al día que a gobernar de más.\n\n## Lo aprobado\n\n**El acto** es el que pide el artículo 70 de la [Ley de Ordenación de los Transportes Terrestres](https://www.boe.es/buscar/act.php?id=BOE-A-1987-17803): ningún servicio regular permanente de uso general se presta sin un acuerdo previo del Consejo de Ministros que lo establezca y apruebe su proyecto. Eso hay ahora para 31 servicios, que se suman a los tres ya convocados.\n\nLa ley de movilidad pide algo más. Separa el establecimiento de cada servicio, que va antes, de la aprobación del mapa, que es un acuerdo con «la relación de todos los servicios». La [nota del Ministerio](https://www.murcia.com/nacional/noticias/2026/12/21-el-gobierno-completa-el-nuevo-mapa-concesional-de-autobuses-estatales-con-la-aprobacion-de-los-31-co.asp) habla de proyectos que completan el mapa y no menciona ese segundo acuerdo.\n\nNo es un matiz de juristas. Los tres plazos corren desde la aprobación del mapa, no desde la de sus piezas. El BOE del 22 de diciembre no trae ni una cosa ni la otra. Mientras no publique la lista y la fecha, el día cero se puede discutir, y lo discutirá quien gane o pierda meses con él: las empresas que explotan concesiones caducadas.\n\n## Los relojes\n\n**Seis meses** para empezar a licitar. Desde el 21 de diciembre, acaban el 21 de junio de 2027, con una única prórroga de otros seis.\n\n**Dieciocho meses** para las concesiones vencidas. El 21 de junio de 2028 se extinguen las que sigan sin contrato nuevo. Después solo cabe una adjudicación provisional, de nueve meses como máximo.\n\n**Dos años** para tenerlo todo licitado, hasta el 21 de diciembre de 2028.\n\n>> La ley obliga a licitar 31 contratos en 24 meses. En 2026 se licitaron tres.\n\nEl orden de los plazos esconde una trampa. Las concesiones viejas se extinguen seis meses antes de que venza el plazo para convocar a sus sustitutas. Quien agote los dos años cumplirá la ley y dejará líneas sin contrato.\n\nEl primer precedente afina la cuenta. Bilbao–Castro-Urdiales salió a concurso el [9 de febrero](https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-3668). La mesa de contratación propuso adjudicatario a [finales de agosto](https://www.deia.eus/bilbao/2026/08/28/transportes-propone-grupo-socibus-secorbus-bilbao-castro-11479408.html) y el 15 de diciembre, a los diez meses, el BOE no había publicado ni la adjudicación ni el contrato, según la revisión que hizo MOTICIAS. Si los demás tardan lo mismo, los 31 concursos tienen que estar en la calle en agosto de 2027. Esa fecha no figura en la ley. Es la que manda.\n\nTampoco ayuda el tiempo que pasa entre la aprobación y el anuncio. Fueron dos meses y medio en el primer corredor, dos en Madrid–Zaragoza–Cataluña y siete en [Madrid–Valencia](https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40039), el que estrenaba la subasta de la ayuda pública.\n\n## Lo que se deshace\n\n**Los contratos.** Los 348 vagones de Adif y la conexión eléctrica de los muelles de Algeciras, aprobados el mismo lunes, son autorizaciones para contratar. El artículo 324 de la [Ley de Contratos](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902) las define como genéricas y anteriores a la aprobación del expediente y del gasto. Si el próximo Gobierno no los quiere, basta con no convocarlos.\n\n**La rebaja del gasóleo**, que hoy publica el BOE en el [Real Decreto-ley 49/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26787), caduca sola el 31 de enero. El nuevo Congreso tiene que convalidarla en treinta días, como manda el [artículo 86 de la Constitución](https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229).\n\n**El mapa** es distinto. El siguiente ministro podrá corregir un corredor con otro acuerdo del Consejo, pero no dejar de licitar. A eso le obliga una ley, y las leyes las cambian las Cortes. Una vez convocado un concurso, el artículo 152 de la Ley de Contratos solo permite renunciar antes de la firma por interés público justificado o por un defecto insubsanable del procedimiento, y compensando a quienes se presentaron.\n\n## El dinero\n\nEn junio, el Ministerio calculaba [8,6 millones al año](https://www.confebus.org/publicaciones/ver/5250/transportes-saca-a-informacion-publica-los-31-corredores-pendientes-de-autobuses-y-licita-el-corredor-madridzaragozacatalunya) para sostener diez corredores. Ahora son 180 millones en quince años para quince: doce al año de media. A la vez, la rebaja media de tarifas se ha quedado en el 19,7 %, desde el 22 %.\n\nLa aritmética no engaña. Lo que no paga el viajero lo paga el Presupuesto, y el de 2027 volverá a ser el de 2023, [prorrogado por cuarta vez](https://www.cronista.com/espana/politica-es/el-gobierno-prorroga-por-cuarta-vez-los-presupuestos-de-2023-seguiran-vigentes-hasta-que-se-aprueben-nuevas-cuentas/) en ese mismo Consejo. El próximo Gobierno tendrá que encajar la primera anualidad en unas cuentas pensadas para otro mapa.\n\n## Lo que toca\n\nTres fechas sirven para medir si el mapa va en serio. La primera no tiene día: la publicación en el BOE del acuerdo con los 34 servicios. La segunda es el 21 de enero, cuando se cierran las ofertas de Madrid–Valencia. Ahí la ayuda que pida cada empresa vale un 15 % de la puntuación, y se verá si 180 millones son muchos o pocos.\n\nLa tercera es agosto de 2027. Quien reciba la cartera de Transportes hereda un mapa aprobado y bastante menos tiempo del que dice la ley.\n",
+ "campaign": null,
+ "date": "2026-12-22",
+ "deadline": null,
+ "doc_ref": null,
+ "event_date": "2026-12-21",
+ "featured": 0,
+ "fiabilidad": "primaria",
+ "firma_motivo": "adjudicación, concesión o licitación que reordena un mercado (más de 50 millones o un mapa concesional entero)",
+ "geo": {
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "place": "Madrid"
+ },
+ "id": "un-mapa-con-tres-relojes-p4xs",
+ "image": {
+  "alt": "Fachada del Palacio de la Moncloa, sede de la Presidencia del Gobierno (imagen de archivo)",
+  "credit": "Yeray Díaz",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/29688980@N06/3743585364",
+  "src": "img/b-b6e41ac0aea2acd271a97527cf2f1112.jpg"
+ },
+ "importancia": 5,
+ "importancia_agente": 5,
+ "key_data": [
+  {
+   "label": "Corredores aprobados el 21-12-2026",
+   "source": "Ministerio de Transportes, 21-12-2026",
+   "value": "31, que con los 3 ya convocados completan 34"
+  },
+  {
+   "label": "Retraso sobre el plazo legal",
+   "source": "Ley 9/2025, disposición transitoria segunda.1",
+   "value": "16 días (vencía el 5-12-2026)"
+  },
+  {
+   "label": "Plazo para iniciar las licitaciones",
+   "source": "Ley 9/2025, disposición transitoria segunda.3",
+   "value": "6 meses, prorrogables una vez otros 6"
+  },
+  {
+   "label": "Vida máxima de las concesiones caducadas",
+   "source": "Ley 9/2025, disposición transitoria segunda.4",
+   "value": "18 meses, más 9 de adjudicación provisional"
+  },
+  {
+   "label": "Plazo para tener todo licitado",
+   "source": "Ley 9/2025, disposición transitoria segunda.3",
+   "value": "2 años"
+  },
+  {
+   "label": "Compensación",
+   "source": "Ministerio de Transportes, 21-12-2026 y 15-6-2026",
+   "value": "180 M€ de 2027 a 2041 (12 M€ al año de media); en junio, 8,6 M€ al año"
+  },
+  {
+   "label": "Peso de la ayuda pedida en Madrid–Valencia",
+   "source": "BOE-B-2026-40039",
+   "value": "15 % de la puntuación"
+  }
+ ],
+ "key_fact": "31 contratos por licitar en 24 meses; en 2026 se licitaron tres",
+ "kicker": "Análisis · Regulación y gobernanza",
+ "kind": "analisis",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "motivo_importante": "adjudicación, concesión o licitación que reordena un mercado (más de 50 millones o un mapa concesional entero)",
+ "next": "El 21 de enero se cierran las ofertas de Madrid–Valencia. El 21 de junio de 2027 acaba el plazo para iniciar las licitaciones y el 21 de junio de 2028, el de las concesiones caducadas.",
+ "published_at": "2026-12-22T07:35:29+01:00",
+ "published_time": "07:35",
+ "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "el-maquinista-por-decreto-el-conductor-por-expediente-95pp",
+   "titulo": "El maquinista por decreto, el conductor por expediente"
+  },
+  {
+   "id": "seis-meses-de-certeza-para-el-autobus-4d0k",
+   "titulo": "Seis meses de certeza para el autobús"
+  },
+  {
+   "id": "el-abono-se-cobra-en-diferido-6bku",
+   "titulo": "El abono se cobra en diferido"
+  }
+ ],
+ "relevance": "ALTA",
+ "relevance_for": "Operadores de autobús, administraciones con paradas en la red estatal, juristas de contratación pública, equipos de transición de Gobierno y patronales del sector.",
+ "review_note": "Análisis del ámbito Regulación y gobernanza. Trata el mercado del autobús (nota de intereses) y juzga una decisión del Gobierno; las fechas límite y la de agosto de 2027 son cálculo propio, explicado en el texto.",
+ "risk": "critica",
+ "scope": "Regulación y gobernanza",
+ "section": "analisis",
+ "seo_description": "Análisis: el mapa concesional aprobado en funciones obliga al próximo Gobierno a licitar 31 corredores. Por qué la fecha real es agosto de 2027.",
+ "seo_title": "Mapa del autobús: los tres plazos que hereda el Gobierno",
+ "sources": [
+  {
+   "accessed": "2026-12-22",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "1997-11-28",
+   "title": "Ley 50/1997, de 27 de noviembre, del Gobierno (artículo 21)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1997-25336"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2025-12-04",
+   "title": "Ley 9/2025, de 3 de diciembre, de Movilidad Sostenible (disposición transitoria segunda)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-24545"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "1987-07-31",
+   "title": "Ley 16/1987, de Ordenación de los Transportes Terrestres (artículo 70, redacción vigente)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-17803"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2017-11-09",
+   "title": "Ley 9/2017, de Contratos del Sector Público (artículos 152 y 324)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-12-22",
+   "title": "Real Decreto-ley 49/2026, de 21 de diciembre (BOE-A-2026-26787)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26787"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "1978-12-29",
+   "title": "Constitución Española (artículo 86)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-10-06",
+   "title": "Real Decreto 806/2026, de disolución de las Cortes y convocatoria de elecciones (artículo 5)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "oficial",
+   "outlet": "Ministerio de Transportes y Movilidad Sostenible (texto íntegro reproducido por Murcia.com)",
+   "published": "2026-12-21",
+   "title": "El Gobierno completa el nuevo mapa concesional de autobuses estatales con la aprobación de los 31 corredores pendientes",
+   "url": "https://www.murcia.com/nacional/noticias/2026/12/21-el-gobierno-completa-el-nuevo-mapa-concesional-de-autobuses-estatales-con-la-aprobacion-de-los-31-co.asp"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "oficial",
+   "outlet": "Ministerio de Transportes y Movilidad Sostenible",
+   "published": "2026-12-01",
+   "title": "Transportes licita el contrato del nuevo mapa concesional para el corredor Madrid-Valencia",
+   "url": "https://cdn.transportes.gob.es/portal-web-transportes/recursos-web/transportes/media/press_release/261201-np-madrid-valencia-lic-corredor-mapa-concesional.pdf"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-12-04",
+   "title": "BOE-B-2026-40039. Licitación de la concesión Madrid–Valencia",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40039"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-02-09",
+   "title": "BOE-B-2026-3668. Licitación de la concesión Bilbao–Castro-Urdiales",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-3668"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "oficial",
+   "outlet": "Abogacía General de la Comunidad de Madrid",
+   "published": "",
+   "title": "Las limitaciones del Gobierno en funciones (Fernando Luque Regueiro), sobre la sentencia del Tribunal Supremo de 2 de diciembre de 2005",
+   "url": "https://comunidad.madrid/sites/default/files/las_limitaciones_del_gobierno_en_funciones.pdf"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "Confebus",
+   "published": "2026-06-22",
+   "title": "Transportes saca a información pública los 31 corredores pendientes de autobuses y licita el corredor Madrid–Zaragoza–Catalunya",
+   "url": "https://www.confebus.org/publicaciones/ver/5250/transportes-saca-a-informacion-publica-los-31-corredores-pendientes-de-autobuses-y-licita-el-corredor-madridzaragozacatalunya"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "Deia",
+   "published": "2026-08-28",
+   "title": "Transportes propone al grupo Socibus-Secorbus para gestionar la línea de autobús entre Bilbao y Castro",
+   "url": "https://www.deia.eus/bilbao/2026/08/28/transportes-propone-grupo-socibus-secorbus-bilbao-castro-11479408.html"
+  },
+  {
+   "accessed": "2026-12-22",
+   "kind": "medios",
+   "outlet": "El Cronista",
+   "published": "2026-12-21",
+   "title": "El Gobierno prorroga por cuarta vez los Presupuestos de 2023",
+   "url": "https://www.cronista.com/espana/politica-es/el-gobierno-prorroga-por-cuarta-vez-los-presupuestos-de-2023-seguiran-vigentes-hasta-que-se-aprueben-nuevas-cuentas/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "autobus",
+ "subsector": "autobús",
+ "subtitle": "El último Consejo de Ministros en funciones deja aprobadas 31 concesiones de autobús que otro Gobierno tendrá que licitar, y a tiempo",
+ "summary": "Un Gobierno en funciones ha aprobado los 31 corredores que faltaban del mapa del autobús. La decisión cabe en sus límites, porque ejecuta una ley, pero activa tres plazos que obligan al siguiente. El más corto en la práctica no está escrito: para no dejar líneas sin contrato, los concursos tendrían que estar convocados en agosto de 2027.",
+ "tags": [
+  "mapa concesional",
+  "Gobierno en funciones",
+  "concesiones de autobús",
+  "Ley 9/2025",
+  "Ministerio de Transportes",
+  "contratación pública",
+  "corredor Madrid–Valencia"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "analisis",
+  "regulacion"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2025-11-25",
+   "text": "El Consejo de Ministros aprueba Bilbao–Castro-Urdiales, el primer corredor"
+  },
+  {
+   "date": "2025-12-05",
+   "text": "Entra en vigor la Ley 9/2025"
+  },
+  {
+   "date": "2026-02-09",
+   "text": "Licitación de Bilbao–Castro-Urdiales"
+  },
+  {
+   "date": "2026-06-22",
+   "text": "Licitación de Madrid–Zaragoza–Cataluña en el BOE, dos meses después de aprobarse"
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Licitación de Madrid–Valencia en el BOE, siete meses después de aprobarse"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "El Consejo de Ministros en funciones aprueba los otros 31"
+  },
+  {
+   "date": "2027-01-21",
+   "text": "Fin del plazo de ofertas de Madrid–Valencia"
+  },
+  {
+   "date": "2027-06-21",
+   "text": "Límite para iniciar las licitaciones"
+  },
+  {
+   "date": "2028-06-21",
+   "text": "Se extinguen las concesiones caducadas sin nuevo contrato"
+  },
+  {
+   "date": "2028-12-21",
+   "text": "Límite para tenerlo todo licitado"
+  }
+ ],
+ "tipo_contenido": "editorial",
+ "title": "Un mapa con tres relojes",
+ "why": "El calendario legal del mapa tiene un hueco: las concesiones viejas se extinguen seis meses antes de que venza el plazo para licitar las nuevas."
 }

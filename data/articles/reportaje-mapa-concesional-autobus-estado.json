@@ -5,6 +5,7 @@
  "date": "2026-11-04",
  "event_date": "2026-11-04",
  "featured": 0,
+ "fiabilidad": "primaria",
  "geo": {
   "lat": 40.444,
   "lon": -3.692,
@@ -19,6 +20,8 @@
   "source": "https://commons.wikimedia.org/w/index.php?curid=37644949",
   "src": "img/estacion-sur-autobuses-madrid.jpg"
  },
+ "importancia": 4,
+ "importancia_agente": 4,
  "key_data": [
   {
    "label": "Corredores del nuevo mapa",
@@ -74,6 +77,7 @@
  "key_fact": "34 corredores, 3 aprobados, 2 licitados y 0 adjudicados a un mes del plazo legal del 5-12-2026",
  "kicker": "Reportaje · Mapa concesional estatal",
  "kind": "reportaje",
+ "medio": "tierra",
  "menciones": [
   {
    "cta": "Transporte a la demanda con MUFMI",
@@ -97,11 +101,29 @@
    "url": "https://mufmi.com?utm_source=moticias&utm_medium=contenido-patrocinado&utm_campaign=moticias-grupo-mufmi&utm_content=reportaje-mapa-concesional-autobus-estado"
   }
  ],
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
  "published_at": "2026-11-04T16:25:00+01:00",
  "published_time": "16:25",
  "relevance": "ALTA",
+ "review_note": "Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original.",
+ "revisiones": [
+  {
+   "accion": "sin estado y en borrador en Ghost desde su edición: pasa a la cola de aprobación del editor jefe",
+   "en": "2026-11-15T21:30+01:00",
+   "por": "sistema"
+  },
+  {
+   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)",
+   "en": "2026-12-18T20:15:00+01:00",
+   "por": "redacción"
+  }
+ ],
  "scope": "tierra",
  "section": "tierra",
+ "seo_title": "Mapa concesional del autobús: 2 de 34 corredores licitados",
  "sources": [
   {
    "accessed": "2026-11-04",
@@ -376,6 +398,8 @@
    "url": "https://www.elnacional.cat/es/politica/sanchez-nombra-vicepresidente-cuerpo-sustituto-puente-frente-transportes_1720260_102.html"
   }
  ],
+ "status": "publicado",
+ "submodo": "autobus",
  "subsector": "autobús",
  "subtitle": "La Ley de Movilidad Sostenible exige aprobarlo antes del 5 de diciembre. Hay tres corredores aprobados, dos en licitación y ninguno adjudicado, y el plazo vencerá con el Gobierno en funciones",
  "summary": "El nuevo mapa concesional estatal de autobuses tiene 34 corredores. A 4 de noviembre de 2026, tres tienen proyecto aprobado, dos están en licitación y ninguno tiene adjudicación publicada. Los otros 31 salieron a información pública en junio. La Ley 9/2025 fija el 5 de diciembre para aprobar el mapa, seis días después de las elecciones.",
@@ -388,6 +412,13 @@
   "licitaciones",
   "Reglamento 1370/2007",
   "comunidades autónomas"
+ ],
+ "temas": [
+  "concesiones",
+  "regulacion"
+ ],
+ "territorios": [
+  "estado"
  ],
  "timeline": [
   {
@@ -439,36 +470,6 @@
    "text": "Inicio previsto del contrato Madrid–Valencia"
   }
  ],
- "title": "El mapa concesional del autobús llega a su plazo con dos corredores licitados de 34",
- "modo": "tierra",
- "submodo": "autobus",
- "temas": [
-  "concesiones",
-  "regulacion"
- ],
- "territorios": [
-  "estado"
- ],
  "tipo_contenido": "editorial",
- "status": "publicado",
- "revisiones": [
-  {
-   "en": "2026-11-15T21:30+01:00",
-   "por": "sistema",
-   "accion": "sin estado y en borrador en Ghost desde su edición: pasa a la cola de aprobación del editor jefe"
-  },
-  {
-   "en": "2026-12-18T20:15:00+01:00",
-   "por": "redacción",
-   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)"
-  }
- ],
- "medio": "tierra",
- "modos": [
-  "autobus"
- ],
- "importancia_agente": 4,
- "fiabilidad": "primaria",
- "importancia": 4,
- "review_note": "Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original."
+ "title": "El mapa concesional del autobús llega a su plazo con dos corredores licitados de 34"
 }

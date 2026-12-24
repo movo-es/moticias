@@ -1,143 +1,157 @@
 {
-    "id": "el-csic-ensayara-los-carriles-rotos-de-adamuz-seis-meses-a7gs",
-    "geo": {
-        "lat": 38.0266,
-        "lon": -4.5214,
-        "place": "Adamuz (Córdoba)"
-    },
-    "why": "De estos ensayos depende la explicación técnica de cómo se rompió la vía. El calendario la deja para el verano de 2027, año y medio después del accidente.",
-    "date": "2026-12-23",
-    "kind": "noticia",
-    "modo": "tierra",
-    "next": "El CSIC debe presentar su plan antes del 7 de enero. El 18 de enero se cumple el plazo legal del informe. La autoridad puede ampliarlo por periodos de hasta seis meses si publica un informe provisional.",
-    "risk": "critica",
-    "tags": [
-        "Adamuz",
-        "AITAT",
-        "CSIC",
-        "seguridad ferroviaria",
-        "investigación de accidentes",
-        "alta velocidad",
-        "Adif"
-    ],
-    "image": {
-        "alt": "La línea de alta velocidad Madrid–Sevilla a su paso por Adamuz (Córdoba), con un tren junto a un túnel, en enero de 2017 (imagen de archivo, anterior al accidente)",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/AVE._Adamuz_%2851252904498%29.jpg/1280px-AVE._Adamuz_%2851252904498%29.jpg",
-        "credit": "Pablo Nieto Abad",
-        "source": "https://commons.wikimedia.org/wiki/File:AVE._Adamuz_(51252904498).jpg",
-        "license": "CC BY-SA 2.0"
-    },
-    "medio": "tierra",
-    "modos": [
-        "tren-viajeros"
-    ],
-    "temas": [
-        "seguridad"
-    ],
-    "title": "El CSIC ensayará los carriles rotos de Adamuz durante seis meses y la investigación rebasará el plazo legal",
-    "actors": "La Autoridad para la Investigación Técnica de Accidentes (AITAT), que encarga y paga; el Centro Nacional de Investigaciones Metalúrgicas del CSIC, que hará los ensayos; y el Tribunal de Instancia de Montoro, que autoriza la entrega de las piezas.",
-    "amount": null,
-    "author": "G. Jordan",
-    "kicker": "Seguridad · Ferrocarril",
-    "status": "publicado",
-    "body_md": "El Consejo Superior de Investigaciones Científicas (CSIC) analizará en laboratorio los carriles fracturados del accidente ferroviario de Adamuz (Córdoba), ocurrido el 18 de enero de 2026. El BOE publica hoy, 23 de diciembre, el [acuerdo](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26991) con la autoridad que investiga los accidentes de transporte, la AITAT. Los trabajos durarán seis meses desde que se entreguen las piezas, así que los resultados no llegarán antes del verano de 2027.\n\n## El encargo\n\nLa AITAT explica que no tiene laboratorio metalúrgico propio. Por eso encomienda los ensayos al Centro Nacional de Investigaciones Metalúrgicas, un instituto del CSIC, por 53.454,99 euros con cargo a 2027. El objetivo es identificar el tipo de fractura, sus etapas —inicio, propagación y rotura final— y los factores que pudieron generarla: los propios del material y los externos, como la ejecución de la soldadura, el ambiente o el paso de los trenes. El texto no adelanta ninguna conclusión. La investigación sigue en curso.\n\nLos ensayos van en tres fases. Primero, inspecciones que no alteran las piezas. Después, el corte de los carriles para sacar probetas, que es irreversible. Por último, las pruebas sobre esas probetas.\n\n## Las garantías\n\nSolo hay un lote de muestras y cortarlo no admite repetición. El acuerdo prevé por eso dos juegos equivalentes de probetas: uno para el CSIC y otro reservado, por si hay que contrastar los resultados. La AITAT podrá enviar además observadores externos.\n\nEl juzgado también cuenta. El Tribunal de Instancia de Montoro autorizó las pruebas en una providencia del 30 de octubre, y el traslado de las piezas necesita su permiso. Recibirá el plan de trabajo a la vez que la autoridad.\n\n## El plazo\n\nLa [ley que creó la AITAT](https://www.boe.es/buscar/act.php?id=BOE-A-2024-15937) pide publicar el informe, en principio, en un máximo de doce meses desde el accidente (artículo 11). Se cumplen el 18 de enero. Con seis meses de ensayos por delante, no alcanza. La norma permite ampliar el plazo por periodos de hasta seis meses, con un acuerdo motivado, y en ese caso obliga a publicar un informe provisional con los avances y las cuestiones de seguridad planteadas.\n\n**Las fechas.** El CSIC tiene quince días naturales, hasta el 7 de enero, para presentar su plan, y la AITAT una semana para aprobarlo. Si las piezas se entregaran a mediados de enero, los ensayos acabarían a mediados de julio, justo cuando vencería una primera prórroga. El margen es mínimo. La encomienda dura hasta el 31 de diciembre de 2027 y admite cuatro meses más.\n\n## Qué cambia\n\nPara Adif y los operadores, saber cómo se rompió el carril condiciona la forma de vigilar las soldaduras y la frecuencia de las inspecciones. Hasta el verano tendrán que decidir sin esa respuesta. La AITAT, que empezó a funcionar el 15 de julio y heredó el expediente de la antigua comisión ferroviaria, investiga además el accidente de Urda del 28 de octubre.\n\n## Lo que hay que vigilar\n\nEl 18 de enero. Si la autoridad amplía el plazo, tendrá que contar qué sabe y qué falta. Después, la fecha en que el juzgado permita trasladar los carriles: de ella depende todo el calendario.",
-    "doc_ref": "BOE-A-2026-26991",
-    "section": "tierra",
-    "sources": [
-        {
-            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26991",
-            "kind": "oficial",
-            "title": "Resolución de 22 de diciembre de 2026 por la que se publica el Acuerdo de encomienda de gestión entre la AITAT y el CSIC para los ensayos de los carriles de Adamuz (BOE-A-2026-26991)",
-            "outlet": "BOE",
-            "accessed": "2026-12-23",
-            "published": "2026-12-23"
-        },
-        {
-            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-15937",
-            "kind": "oficial",
-            "title": "Ley 2/2024, de 1 de agosto, de creación de la Autoridad para la Investigación Técnica de Accidentes (artículo 11)",
-            "outlet": "BOE",
-            "accessed": "2026-12-23",
-            "published": "2024-08-02"
-        }
-    ],
-    "submodo": "ferrocarril",
-    "summary": "El BOE publica el acuerdo por el que la autoridad que investiga los accidentes de transporte encarga al CSIC el análisis de los carriles fracturados en Adamuz (Córdoba) el 18 de enero de 2026. Los ensayos durarán seis meses desde que se entreguen las piezas, y la entrega necesita permiso judicial. La ley pide el informe en doce meses, así que la autoridad tendrá que ampliar el plazo y publicar un informe provisional.",
-    "campaign": null,
-    "deadline": null,
-    "featured": 1,
-    "key_data": [
-        {
-            "label": "Duración de los ensayos",
-            "value": "Seis meses desde la entrega de las muestras",
-            "source": "BOE-A-2026-26991, cláusula duodécima"
-        },
-        {
-            "label": "Coste",
-            "value": "53.454,99 €, con cargo a 2027",
-            "source": "BOE-A-2026-26991"
-        },
-        {
-            "label": "Plazo legal del informe",
-            "value": "12 meses desde el accidente, ampliables por periodos de hasta 6",
-            "source": "Ley 2/2024, artículo 11"
-        },
-        {
-            "label": "Vigencia del encargo",
-            "value": "Hasta el 31-12-2027, con prórroga de hasta cuatro meses",
-            "source": "BOE-A-2026-26991, cláusula duodécima"
-        }
-    ],
-    "key_fact": "Seis meses de ensayos desde la entrega de las piezas; el plazo legal acaba el 18 de enero",
-    "reg_kind": "resolución",
-    "subtitle": "El BOE publica el encargo de la autoridad de accidentes al laboratorio metalúrgico; la ley da doce meses para el informe, que se cumplen el 18 de enero",
-    "timeline": [
-        {
-            "date": "2026-01-18",
-            "text": "Accidente ferroviario de Adamuz"
-        },
-        {
-            "date": "2026-07-15",
-            "text": "La AITAT entra en funcionamiento y asume la investigación"
-        },
-        {
-            "date": "2026-10-30",
-            "text": "El Tribunal de Instancia de Montoro autoriza las pruebas"
-        },
-        {
-            "date": "2026-12-23",
-            "text": "El BOE publica el encargo al CSIC, que entra en vigor"
-        },
-        {
-            "date": "2027-01-07",
-            "text": "Límite para que el CSIC presente su plan de trabajo"
-        },
-        {
-            "date": "2027-01-18",
-            "text": "Se cumplen los doce meses que la ley da para el informe"
-        },
-        {
-            "date": "2027-12-31",
-            "text": "Fin de la vigencia del encargo"
-        }
-    ],
-    "authority": "AITAT",
-    "relevance": "ALTA",
-    "seo_title": "Adamuz: el CSIC ensayará seis meses los carriles fracturados",
-    "subsector": "ferrocarril",
-    "event_date": "2026-12-23",
-    "fiabilidad": "primaria",
-    "author_role": "Redactor responsable",
-    "importancia": 5,
-    "review_note": "Investigación técnica y judicial en curso sobre un accidente grave. La pieza se ciñe al acuerdo publicado en el BOE y a la ley; no adelanta causas ni atribuye responsabilidades. Que el plazo legal no alcanza es deducción de la redacción y se explica.",
-    "territorios": [
-        "andalucia"
-    ],
-    "published_at": "2026-12-23T07:35:39+01:00",
-    "relevance_for": "Adif y operadores de alta velocidad, fabricantes de carril y empresas de soldadura y mantenimiento de vía, aseguradoras, juristas y representantes de las víctimas.",
-    "published_time": "07:35",
-    "tipo_contenido": "noticia",
-    "seo_description": "El BOE publica el encargo al CSIC para analizar los carriles de Adamuz. Fases, garantías, coste y por qué el informe no llegará en el plazo legal.",
-    "taxonomia_manual": true,
-    "importancia_agente": 5
+ "actors": "La Autoridad para la Investigación Técnica de Accidentes (AITAT), que encarga y paga; el Centro Nacional de Investigaciones Metalúrgicas del CSIC, que hará los ensayos; y el Tribunal de Instancia de Montoro, que autoriza la entrega de las piezas.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "AITAT",
+ "body_md": "El Consejo Superior de Investigaciones Científicas (CSIC) analizará en laboratorio los carriles fracturados del accidente ferroviario de Adamuz (Córdoba), ocurrido el 18 de enero de 2026. El BOE publica hoy, 23 de diciembre, el [acuerdo](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26991) con la autoridad que investiga los accidentes de transporte, la AITAT. Los trabajos durarán seis meses desde que se entreguen las piezas, así que los resultados no llegarán antes del verano de 2027.\n\n## El encargo\n\nLa AITAT explica que no tiene laboratorio metalúrgico propio. Por eso encomienda los ensayos al Centro Nacional de Investigaciones Metalúrgicas, un instituto del CSIC, por 53.454,99 euros con cargo a 2027. El objetivo es identificar el tipo de fractura, sus etapas —inicio, propagación y rotura final— y los factores que pudieron generarla: los propios del material y los externos, como la ejecución de la soldadura, el ambiente o el paso de los trenes. El texto no adelanta ninguna conclusión. La investigación sigue en curso.\n\nLos ensayos van en tres fases. Primero, inspecciones que no alteran las piezas. Después, el corte de los carriles para sacar probetas, que es irreversible. Por último, las pruebas sobre esas probetas.\n\n## Las garantías\n\nSolo hay un lote de muestras y cortarlo no admite repetición. El acuerdo prevé por eso dos juegos equivalentes de probetas: uno para el CSIC y otro reservado, por si hay que contrastar los resultados. La AITAT podrá enviar además observadores externos.\n\nEl juzgado también cuenta. El Tribunal de Instancia de Montoro autorizó las pruebas en una providencia del 30 de octubre, y el traslado de las piezas necesita su permiso. Recibirá el plan de trabajo a la vez que la autoridad.\n\n## El plazo\n\nLa [ley que creó la AITAT](https://www.boe.es/buscar/act.php?id=BOE-A-2024-15937) pide publicar el informe, en principio, en un máximo de doce meses desde el accidente (artículo 11). Se cumplen el 18 de enero. Con seis meses de ensayos por delante, no alcanza. La norma permite ampliar el plazo por periodos de hasta seis meses, con un acuerdo motivado, y en ese caso obliga a publicar un informe provisional con los avances y las cuestiones de seguridad planteadas.\n\n**Las fechas.** El CSIC tiene quince días naturales, hasta el 7 de enero, para presentar su plan, y la AITAT una semana para aprobarlo. Si las piezas se entregaran a mediados de enero, los ensayos acabarían a mediados de julio, justo cuando vencería una primera prórroga. El margen es mínimo. La encomienda dura hasta el 31 de diciembre de 2027 y admite cuatro meses más.\n\n## Qué cambia\n\nPara Adif y los operadores, saber cómo se rompió el carril condiciona la forma de vigilar las soldaduras y la frecuencia de las inspecciones. Hasta el verano tendrán que decidir sin esa respuesta. La AITAT, que empezó a funcionar el 15 de julio y heredó el expediente de la antigua comisión ferroviaria, investiga además el accidente de Urda del 28 de octubre.\n\n## Lo que hay que vigilar\n\nEl 18 de enero. Si la autoridad amplía el plazo, tendrá que contar qué sabe y qué falta. Después, la fecha en que el juzgado permita trasladar los carriles: de ella depende todo el calendario.",
+ "campaign": null,
+ "date": "2026-12-23",
+ "deadline": null,
+ "doc_ref": "BOE-A-2026-26991",
+ "event_date": "2026-12-23",
+ "featured": 1,
+ "fiabilidad": "primaria",
+ "geo": {
+  "lat": 38.0266,
+  "lon": -4.5214,
+  "place": "Adamuz (Córdoba)"
+ },
+ "id": "el-csic-ensayara-los-carriles-rotos-de-adamuz-seis-meses-a7gs",
+ "image": {
+  "alt": "La línea de alta velocidad Madrid–Sevilla a su paso por Adamuz (Córdoba), con un tren junto a un túnel, en enero de 2017 (imagen de archivo, anterior al accidente)",
+  "credit": "Pablo Nieto Abad",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:AVE._Adamuz_(51252904498).jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/AVE._Adamuz_%2851252904498%29.jpg/1280px-AVE._Adamuz_%2851252904498%29.jpg"
+ },
+ "importancia": 5,
+ "importancia_agente": 5,
+ "key_data": [
+  {
+   "label": "Duración de los ensayos",
+   "source": "BOE-A-2026-26991, cláusula duodécima",
+   "value": "Seis meses desde la entrega de las muestras"
+  },
+  {
+   "label": "Coste",
+   "source": "BOE-A-2026-26991",
+   "value": "53.454,99 €, con cargo a 2027"
+  },
+  {
+   "label": "Plazo legal del informe",
+   "source": "Ley 2/2024, artículo 11",
+   "value": "12 meses desde el accidente, ampliables por periodos de hasta 6"
+  },
+  {
+   "label": "Vigencia del encargo",
+   "source": "BOE-A-2026-26991, cláusula duodécima",
+   "value": "Hasta el 31-12-2027, con prórroga de hasta cuatro meses"
+  }
+ ],
+ "key_fact": "Seis meses de ensayos desde la entrega de las piezas; el plazo legal acaba el 18 de enero",
+ "kicker": "Seguridad · Ferrocarril",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
+ "next": "El CSIC debe presentar su plan antes del 7 de enero. El 18 de enero se cumple el plazo legal del informe. La autoridad puede ampliarlo por periodos de hasta seis meses si publica un informe provisional.",
+ "published_at": "2026-12-23T07:35:39+01:00",
+ "published_time": "07:35",
+ "reg_kind": "resolución",
+ "relacionadas": [
+  {
+   "id": "plan-seguridad-alta-velocidad-recorte-frecuencias",
+   "titulo": "Plan de seguridad en alta velocidad: doble validación en el CRC y menos trenes a Sevilla"
+  },
+  {
+   "id": "real-decreto-ley-ayudas-urda-tope-precios",
+   "titulo": "Decreto-ley de Urda: 30 millones en ayudas y tope de precios al transporte alternativo"
+  },
+  {
+   "id": "renfe-consigna-lzb-40kmh-aitat-urda",
+   "titulo": "Renfe anula en horas su consigna de 40 km/h ante fallos del LZB en plena investigación"
+  }
+ ],
+ "relevance": "ALTA",
+ "relevance_for": "Adif y operadores de alta velocidad, fabricantes de carril y empresas de soldadura y mantenimiento de vía, aseguradoras, juristas y representantes de las víctimas.",
+ "review_note": "Investigación técnica y judicial en curso sobre un accidente grave. La pieza se ciñe al acuerdo publicado en el BOE y a la ley; no adelanta causas ni atribuye responsabilidades. Que el plazo legal no alcanza es deducción de la redacción y se explica.",
+ "risk": "critica",
+ "section": "tierra",
+ "seo_description": "El BOE publica el encargo al CSIC para analizar los carriles de Adamuz. Fases, garantías, coste y por qué el informe no llegará en el plazo legal.",
+ "seo_title": "Adamuz: el CSIC ensayará seis meses los carriles fracturados",
+ "sources": [
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-12-23",
+   "title": "Resolución de 22 de diciembre de 2026 por la que se publica el Acuerdo de encomienda de gestión entre la AITAT y el CSIC para los ensayos de los carriles de Adamuz (BOE-A-2026-26991)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26991"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2024-08-02",
+   "title": "Ley 2/2024, de 1 de agosto, de creación de la Autoridad para la Investigación Técnica de Accidentes (artículo 11)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-15937"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
+ "subsector": "ferrocarril",
+ "subtitle": "El BOE publica el encargo de la autoridad de accidentes al laboratorio metalúrgico; la ley da doce meses para el informe, que se cumplen el 18 de enero",
+ "summary": "El BOE publica el acuerdo por el que la autoridad que investiga los accidentes de transporte encarga al CSIC el análisis de los carriles fracturados en Adamuz (Córdoba) el 18 de enero de 2026. Los ensayos durarán seis meses desde que se entreguen las piezas, y la entrega necesita permiso judicial. La ley pide el informe en doce meses, así que la autoridad tendrá que ampliar el plazo y publicar un informe provisional.",
+ "tags": [
+  "Adamuz",
+  "AITAT",
+  "CSIC",
+  "seguridad ferroviaria",
+  "investigación de accidentes",
+  "alta velocidad",
+  "Adif"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "seguridad"
+ ],
+ "territorios": [
+  "andalucia"
+ ],
+ "timeline": [
+  {
+   "date": "2026-01-18",
+   "text": "Accidente ferroviario de Adamuz"
+  },
+  {
+   "date": "2026-07-15",
+   "text": "La AITAT entra en funcionamiento y asume la investigación"
+  },
+  {
+   "date": "2026-10-30",
+   "text": "El Tribunal de Instancia de Montoro autoriza las pruebas"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "El BOE publica el encargo al CSIC, que entra en vigor"
+  },
+  {
+   "date": "2027-01-07",
+   "text": "Límite para que el CSIC presente su plan de trabajo"
+  },
+  {
+   "date": "2027-01-18",
+   "text": "Se cumplen los doce meses que la ley da para el informe"
+  },
+  {
+   "date": "2027-12-31",
+   "text": "Fin de la vigencia del encargo"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El CSIC ensayará los carriles rotos de Adamuz durante seis meses y la investigación rebasará el plazo legal",
+ "why": "De estos ensayos depende la explicación técnica de cómo se rompió la vía. El calendario la deja para el verano de 2027, año y medio después del accidente."
 }

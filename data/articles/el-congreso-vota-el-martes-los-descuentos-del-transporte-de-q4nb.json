@@ -81,6 +81,20 @@
  "published_at": "2026-12-19T07:19:43+01:00",
  "published_time": "07:19",
  "reg_kind": "real decreto-ley",
+ "relacionadas": [
+  {
+   "id": "descuentos-de-2027-el-boe-fija-un-20-en-abonos-un-50-joven-y-irhb",
+   "titulo": "Descuentos de 2027: el BOE fija un 20 % en abonos, un 50 % joven y 639 millones para comunidades y municipios"
+  },
+  {
+   "id": "el-segundo-semestre-lo-decide-otro-h3b0",
+   "titulo": "El segundo semestre lo decide otro"
+  },
+  {
+   "id": "el-congreso-convalida-los-descuentos-del-transporte-de-2027-c8vd",
+   "titulo": "El Congreso convalida los descuentos del transporte para 2027 con 36 votos a favor y seis en contra"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Consejerías y concejalías de transporte, consorcios y autoridades metropolitanas, Renfe, concesionarios estatales de autobús, operadores urbanos, navieras con planes de renovación de flota y transportistas autónomos en módulos.",
  "review_note": "Rutinaria: orden del día oficial del Congreso y textos del BOE; la composición de la Diputación Permanente procede de un medio citado.",

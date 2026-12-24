@@ -65,9 +65,30 @@
  "next": "Plan de acción del comité y paro de Semaf, el 23 de noviembre; elecciones, el 29; libro blanco hacia mediados de febrero de 2027; nuevo cómputo de la conducción, el 11 de mayo de 2027.",
  "published_at": "2026-11-20T07:44:00+01:00",
  "published_time": "07:44",
+ "relacionadas": [
+  {
+   "id": "analisis-despues-de-urda-quien-manda-en-la-via",
+   "titulo": "Después de Urda: quién manda en la vía"
+  },
+  {
+   "id": "despacho-ordinario-para-una-agenda-que-no-lo-es-q5ty",
+   "titulo": "Despacho ordinario para una agenda que no lo es"
+  },
+  {
+   "id": "cultura-justa-por-la-via-urgente-pd8b",
+   "titulo": "Cultura justa por la vía urgente"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Directivos de operadores ferroviarios y de Adif, Administración de Transportes, sindicatos, fabricantes y mantenedores, y los equipos que preparan la política de transportes de la próxima legislatura.",
  "review_note": "Crítica por la firma: análisis que firma el editor jefe dentro del cupo (motivo: ley, real decreto o reglamento que cambia las reglas de un modo o del sistema). Se apoya en normas leídas hoy en el BOE y no atribuye conductas indebidas a nadie. Espera su aprobación. Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original.",
+ "revisiones": [
+  {
+   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)",
+   "en": "2026-12-18T20:15:00+01:00",
+   "por": "redacción"
+  }
+ ],
  "risk": "critica",
  "scope": "Ferrocarril",
  "section": "analisis",
@@ -215,12 +236,5 @@
  ],
  "tipo_contenido": "editorial",
  "title": "Una semana para el plan, una legislatura para pagarlo",
- "why": "Separa lo que ya es ley firme de lo que solo es encargo o anuncio, y fija las fechas en que se sabrá si el sistema ferroviario tiene un plan con mandato y dinero.",
- "revisiones": [
-  {
-   "en": "2026-12-18T20:15:00+01:00",
-   "por": "redacción",
-   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)"
-  }
- ]
+ "why": "Separa lo que ya es ley firme de lo que solo es encargo o anuncio, y fija las fechas en que se sabrá si el sistema ferroviario tiene un plan con mandato y dinero."
 }

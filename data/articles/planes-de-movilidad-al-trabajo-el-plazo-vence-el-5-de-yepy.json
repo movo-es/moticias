@@ -8,6 +8,8 @@
  "date": "2026-11-10",
  "event_date": "2026-03-21",
  "featured": 0,
+ "fecha_limite": "2026-12-05",
+ "fiabilidad": "primaria",
  "firma_motivo": "sin motivo de importancia (`motivo_importante`)",
  "geo": null,
  "id": "planes-de-movilidad-al-trabajo-el-plazo-vence-el-5-de-yepy",
@@ -19,6 +21,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:UT_446_en_Majadahonda.jpg",
   "src": "img/cercanias-446-majadahonda.jpg"
  },
+ "importancia": 4,
+ "importancia_agente": 4,
  "key_data": [
   {
    "label": "Fecha límite",
@@ -59,9 +63,11 @@
  "key_fact": "5 de diciembre de 2026: vence el plazo para centros de más de 200 trabajadores o 100 por turno",
  "kicker": "Movilidad al trabajo · Regulación",
  "kind": "reportaje",
+ "medio": "varios",
  "menciones": [
   {
    "cta": "Comprobar si tu centro está obligado",
+   "en_web": "2026-11-15T19:20+01:00",
    "estado": "publicada",
    "exclusividad": "compartida",
    "motivo": "subsector transversal; sección regulacion; «plan de movilidad sostenible al trabajo» (cabecera); «planes de movilidad sostenible al trabajo»; «movilidad al trabajo» (cabecera); «ley 9/2025» (cabecera); PMST; centros de trabajo (cabecera); centro de trabajo; plantilla (cabecera); plantillas; representación legal; teletrabajo; aparcamiento; 200 personas (cabecera)",
@@ -72,11 +78,11 @@
    "propuesta_en": "2026-11-10T06:38+00:00",
    "puntuacion": 33,
    "texto": "Los centros de trabajo obligados por la Ley 9/2025 tienen que diagnosticar, negociar y aprobar su plan de movilidad sostenible al trabajo con plazo. MOVO recorre ese ciclo completo —diagnóstico, encuesta, medidas y documento negociable— en semanas.",
-   "url": "https://movo.es/pmst/?utm_source=moticias&utm_medium=contenido-patrocinado&utm_campaign=moticias-grupo-movo-pmst&utm_content=planes-de-movilidad-al-trabajo-el-plazo-vence-el-5-de-yepy",
-   "en_web": "2026-11-15T19:20+01:00"
+   "url": "https://movo.es/pmst/?utm_source=moticias&utm_medium=contenido-patrocinado&utm_campaign=moticias-grupo-movo-pmst&utm_content=planes-de-movilidad-al-trabajo-el-plazo-vence-el-5-de-yepy"
   }
  ],
  "modo": "transversal",
+ "modos": [],
  "next": "El 5 de diciembre vence el plazo. Están pendientes la orden de bases y las convocatorias de subvenciones de la disposición adicional vigesimoséptima y la designación, en cada comunidad autónoma, de la autoridad que recibe los planes. Aprobado un plan, hay tres meses para comunicarlo y dos años para el primer informe de seguimiento.",
  "published_at": "2026-11-10T06:56:22+01:00",
  "published_time": "06:56",
@@ -85,6 +91,7 @@
  "review_note": "Rutinaria: se apoya en el texto consolidado de la Ley 9/2025 y en el Real Decreto-ley 7/2026 leídos en el BOE, más la nota oficial de AUVASA; explica una obligación legal sin atribuir incumplimientos a nadie.",
  "risk": "rutinaria",
  "section": "regulacion",
+ "seo_title": "Planes de movilidad al trabajo: plazo 5 de diciembre",
  "sources": [
   {
    "accessed": "2026-11-10",
@@ -187,13 +194,7 @@
    "text": "Vence la obligación de disponer del plan"
   }
  ],
- "title": "Planes de movilidad al trabajo: el plazo vence el 5 de diciembre y no tenerlo puede costar las ayudas",
- "why": "Fija una obligación con fecha cierta que alcanza a todos los grandes centros de trabajo del país y que se negocia con las plantillas. El incentivo real no es la multa, leve y condicionada a un perjuicio, sino el reintegro de las ayudas directas del plan de crisis para quien no cumpla.",
  "tipo_contenido": "editorial",
- "medio": "varios",
- "modos": [],
- "importancia_agente": 4,
- "fiabilidad": "primaria",
- "fecha_limite": "2026-12-05",
- "importancia": 4
+ "title": "Planes de movilidad al trabajo: el plazo vence el 5 de diciembre y no tenerlo puede costar las ayudas",
+ "why": "Fija una obligación con fecha cierta que alcanza a todos los grandes centros de trabajo del país y que se negocia con las plantillas. El incentivo real no es la multa, leve y condicionada a un perjuicio, sino el reintegro de las ayudas directas del plan de crisis para quien no cumpla."
 }
