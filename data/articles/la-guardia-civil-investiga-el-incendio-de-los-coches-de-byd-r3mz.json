@@ -1,0 +1,122 @@
+{
+ "actors": "La Guardia Civil, que investiga; la Autoridad Portuaria de Gijón, que gestiona el recinto; el fabricante BYD, cuyos coches estaban almacenados allí; y las aseguradoras.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Guardia Civil",
+ "body_md": "La Guardia Civil investiga las causas del incendio que el 20 de diciembre calcinó 255 vehículos de la marca china BYD en el dique norte del puerto de Gijón. Hasta que acabe, los peritos de las aseguradoras no podrán empezar su análisis, según la Autoridad Portuaria, citada por [Diario del Puerto](https://www.diariodelpuerto.com/maritimo/la-guardia-civil-inicia-la-investigacion-del-incidente-en-el-puerto-de-gijon-LB27150685).\n\nLa investigación está en curso y no hay ninguna causa establecida. La presidenta de la Autoridad Portuaria, Nieves Roqueñí, dijo el mismo día 20 que todavía no se podía aventurar una, según recoge [Maldita.es](https://maldita.es/desinfo/20261223/la-fuerza-del-mar-arranco-60-metros-de-hormigon-del-espigon-del-puerto-de-gijon-antes-del-incendio-que-afecto-a-cientos-de-coches-electricos-chinos). Los agentes de Criminalística y de Policía Judicial entraron en la zona el lunes 21, de acuerdo con [Asturias Mundial](https://www.asturiasmundial.com/noticia/145598/desastre-musel-llega-china-byd-envia-representantes-gijon-futuro-negocio-coches-asiaticos-entra-una-fase-decisiva/).\n\n## Los daños\n\nEl balance provisional del puerto sigue en unos 320 vehículos dañados: 255 por el fuego y unos 70 porque el temporal los desplazó y chocaron. El traslado de los que no sufrieron daños continúa con normalidad, según la Autoridad Portuaria. No hay cifra oficial de pérdidas.\n\n## Lo que no está claro\n\nTampoco está cerrado qué tipo de coches eran. El Ayuntamiento habló de vehículos eléctricos el día del incendio, y así lo contó MOTICIAS el 21 de diciembre. Después se ha publicado que eran híbridos enchufables, un dato que [Maldita.es](https://maldita.es/desinfo/20261223/la-fuerza-del-mar-arranco-60-metros-de-hormigon-del-espigon-del-puerto-de-gijon-antes-del-incendio-que-afecto-a-cientos-de-coches-electricos-chinos) recoge de un medio local que lo atribuye a la Autoridad Portuaria. No hay un inventario público con los modelos.\n\nLas fuentes consultadas no dicen si interviene un juzgado.",
+ "campaign": null,
+ "date": "2026-12-24",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 142,
+ "event_date": "2026-12-20",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 43.5628,
+  "lon": -5.6833,
+  "place": "El Musel, Gijón"
+ },
+ "id": "la-guardia-civil-investiga-el-incendio-de-los-coches-de-byd-r3mz",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Vehículos calcinados",
+   "source": "Diario del Puerto, 23-12-2026",
+   "value": "255"
+  },
+  {
+   "label": "Vehículos dañados en total",
+   "source": "Autoridad Portuaria de Gijón vía Diario del Puerto, 23-12-2026",
+   "value": "unos 320 (balance provisional)"
+  }
+ ],
+ "key_fact": "255 vehículos calcinados y ninguna causa establecida",
+ "kicker": "Puertos · Seguridad",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "Primero debe terminar la Guardia Civil y después peritarán las aseguradoras. No se ha anunciado una fecha para ninguna de las dos cosas.",
+ "origen": "gestor",
+ "published_at": "2026-12-24T09:20:30+01:00",
+ "published_time": "09:20",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Autoridades portuarias, terminales de vehículos, importadores de coches, navieras de carga rodada y aseguradoras de mercancías.",
+ "review_note": "Crítica: investigación en curso sobre un incendio, con una empresa nombrada, y matiza la pieza del 21-12-2026, que hablaba de coches eléctricos. No atribuye causa ni responsabilidad. Tres medios coinciden en la investigación; no se localizó nota de la Guardia Civil ni de la Autoridad Portuaria.",
+ "risk": "critica",
+ "section": "mar",
+ "seo_description": "La Guardia Civil investiga el incendio que calcinó 255 coches de BYD en el puerto de Gijón. Las aseguradoras esperan para peritar.",
+ "seo_title": "El Musel: la Guardia Civil investiga el incendio de los BYD",
+ "sources": [
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "Diario del Puerto",
+   "published": "2026-12-23",
+   "title": "La Guardia Civil inicia la investigación del incidente en el Puerto de Gijón",
+   "url": "https://www.diariodelpuerto.com/maritimo/la-guardia-civil-inicia-la-investigacion-del-incidente-en-el-puerto-de-gijon-LB27150685"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "Maldita.es",
+   "published": "2026-12-23",
+   "title": "Qué sabemos sobre el incendio de coches almacenados en el Puerto de El Musel (Gijón) el 20 de diciembre durante la borrasca Diane",
+   "url": "https://maldita.es/desinfo/20261223/la-fuerza-del-mar-arranco-60-metros-de-hormigon-del-espigon-del-puerto-de-gijon-antes-del-incendio-que-afecto-a-cientos-de-coches-electricos-chinos"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "Asturias Mundial",
+   "published": "2026-12-23",
+   "title": "El desastre de El Musel llega a China: BYD envía representantes a Gijón y el futuro del negocio de los coches asiáticos entra en una fase decisiva",
+   "url": "https://www.asturiasmundial.com/noticia/145598/desastre-musel-llega-china-byd-envia-representantes-gijon-futuro-negocio-coches-asiaticos-entra-una-fase-decisiva/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "Los peritos de las aseguradoras esperan a que termine para empezar su análisis. La causa sigue sin conocerse",
+ "summary": "La Guardia Civil investiga las causas del incendio que calcinó 255 vehículos de la marca BYD en el dique norte del puerto de Gijón la madrugada del 20 de diciembre, durante un temporal. La Autoridad Portuaria explica que los peritos de las aseguradoras empezarán su análisis cuando los agentes terminen. El traslado de los coches no dañados continúa. No hay causa establecida ni cifra oficial de pérdidas.",
+ "tags": [
+  "puerto de Gijón",
+  "Autoridad Portuaria de Gijón",
+  "El Musel",
+  "Guardia Civil",
+  "BYD",
+  "incendios"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "seguridad"
+ ],
+ "territorios": [
+  "asturias"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-20",
+   "text": "Incendio en el dique norte durante el temporal"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Criminalística y Policía Judicial acceden a la zona"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "La Autoridad Portuaria explica que las aseguradoras peritarán cuando termine la Guardia Civil"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "La Guardia Civil investiga el incendio de los coches de BYD en El Musel",
+ "why": "De la causa dependerá quién paga los daños y si los puertos deben cambiar cómo almacenan vehículos junto a un dique expuesto al oleaje."
+}

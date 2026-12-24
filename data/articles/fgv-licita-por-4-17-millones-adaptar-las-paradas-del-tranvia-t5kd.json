@@ -1,0 +1,142 @@
+{
+ "actors": "Ferrocarrils de la Generalitat Valenciana (FGV), que licita; Stadler, que fabrica los tranvías; y los municipios de València, Burjassot y Paterna, por donde pasan las líneas afectadas.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Ferrocarrils de la Generalitat Valenciana (FGV)",
+ "body_md": "Ferrocarrils de la Generalitat Valenciana (FGV) ha sacado a licitación las obras para que los nuevos tranvías de Stadler puedan parar en la red de Metrovalencia. El contrato suma 4.166.753,32 euros, IVA incluido, y prevé tres meses de trabajos, según un comunicado de la Generalitat recogido por [Europa Press en Valencia Plaza](https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/fgv-licita-por-41-millones-la-adecuacion-de-la-red-tranviaria-para-la-llegada-de-las-nuevas-unidades-a-metrovalencia).\n\nLa razón es la longitud. Los vehículos de la serie 4500 pasan de 45 metros y tienen 285 plazas. Hay que modificar andenes y reubicar bolardos, muretes, postes de catenaria, señales, armarios y farolas.\n\n## Los lotes\n\n- **Lote 1:** 1.626.176,54 euros. Tramo Marítim–Doctor Lluch–Trinitat–Tossal del Rei, de las líneas 4, 6 y 8, en València.\n- **Lote 2:** 2.366.346,05 euros. Tramo Trinitat–Mas del Rosari, de la línea 4, en València, Burjassot y Paterna.\n\nLos otros 174.230,74 euros son para la dirección de obra. [Actualidad Valencia](https://actualidadvalencia.com/fgv-adaptacion-red-metrovalencia-nuevos-tranvias-2027/) y [Railin](https://www.railin.net/en/news/flash/fgv-tenders-adaptation-of-metrovalencia-line-4-for-series-4500-trams/) dan las mismas cifras.\n\n## Los trenes\n\nFGV ha comprado 22 tranvías por 140 millones de euros, con IVA y repuestos. Dieciséis son para Metrovalencia y seis para el TRAM d'Alacant. En València sustituirán a la serie 3800 de Siemens, en servicio desde 1994.\n\nLa otra obra previa es la de los Talleres de Tarongers. FGV la [adjudicó este mes](https://www.elperiodic.com/valencia/adjudica-millones-euros-adecuacion-talleres-tarongers-para-nuevos-tranvias-metrovalencia_1106467) por 4.556.836,27 euros, con nueve meses de plazo.",
+ "campaign": null,
+ "date": "2026-12-24",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 141,
+ "event_date": "2026-12-23",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 39.4699,
+  "lon": -0.3763,
+  "place": "València"
+ },
+ "id": "fgv-licita-por-4-17-millones-adaptar-las-paradas-del-tranvia-t5kd",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Presupuesto total",
+   "source": "Generalitat Valenciana vía Europa Press, 23-12-2026",
+   "value": "4.166.753,32 €, IVA incluido"
+  },
+  {
+   "label": "Lote 1 (líneas 4, 6 y 8)",
+   "source": "Europa Press, 23-12-2026",
+   "value": "1.626.176,54 €"
+  },
+  {
+   "label": "Lote 2 (línea 4)",
+   "source": "Europa Press, 23-12-2026",
+   "value": "2.366.346,05 €"
+  },
+  {
+   "label": "Plazo de obra",
+   "source": "Europa Press, 23-12-2026",
+   "value": "3 meses"
+  },
+  {
+   "label": "Tranvías comprados",
+   "source": "elperiodic.com, 9-12-2026",
+   "value": "22 por 140 M€ (16 para Metrovalencia)"
+  }
+ ],
+ "key_fact": "4.166.753,32 euros, IVA incluido, y tres meses de obra",
+ "kicker": "Licitaciones · Tranvía",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "metro-tranvia"
+ ],
+ "next": "Falta adjudicar los dos lotes. Las fuentes consultadas no dan la fecha límite para presentar ofertas ni dicen si habrá cortes de servicio. Los tranvías llegarán durante 2027.",
+ "origen": "gestor",
+ "published_at": "2026-12-24T09:20:30+01:00",
+ "published_time": "09:20",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Constructoras e ingenierías de obra ferroviaria y urbana, operadores de tranvía que cambian a vehículos más largos y ayuntamientos con paradas en la calle.",
+ "review_note": "Rutinaria: tres medios que coinciden en todas las cifras, uno de ellos con el comunicado de la Generalitat vía Europa Press. No se pudo abrir la nota oficial ni se localizó el anuncio de la plataforma de contratación.",
+ "risk": "rutinaria",
+ "section": "licitaciones",
+ "seo_description": "FGV licita por 4,17 millones la adaptación de andenes y señales de las líneas 4, 6 y 8 de Metrovalencia a los nuevos tranvías de Stadler.",
+ "seo_title": "FGV adapta el tranvía de València a los trenes de 45 metros",
+ "sources": [
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "Valencia Plaza (Europa Press)",
+   "published": "2026-12-23",
+   "title": "FGV licita por 4,1 millones la adecuación de la red tranviaria para la llegada de las nuevas unidades a Metrovalencia",
+   "url": "https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/fgv-licita-por-41-millones-la-adecuacion-de-la-red-tranviaria-para-la-llegada-de-las-nuevas-unidades-a-metrovalencia"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "Actualidad Valencia",
+   "published": "2026-12-23",
+   "title": "FGV licita por 4,17 millones la adaptación de Metrovalencia a los nuevos tranvías",
+   "url": "https://actualidadvalencia.com/fgv-adaptacion-red-metrovalencia-nuevos-tranvias-2027/"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "Railin",
+   "published": "2026-12-23",
+   "title": "FGV tenders adaptation of Metrovalencia Line 4 for Series 4500 trams",
+   "url": "https://www.railin.net/en/news/flash/fgv-tenders-adaptation-of-metrovalencia-line-4-for-series-4500-trams/"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "elperiodic.com",
+   "published": "2026-12-09",
+   "title": "FGV adjudica por 4,5 millones de euros la adecuación de los Talleres de Tarongers para los nuevos tranvías de Metrovalencia",
+   "url": "https://www.elperiodic.com/valencia/adjudica-millones-euros-adecuacion-talleres-tarongers-para-nuevos-tranvias-metrovalencia_1106467"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "urbano",
+ "subsector": "urbano",
+ "subtitle": "Dos lotes y tres meses de obra en las líneas 4, 6 y 8. Los tranvías de la serie 4500 de Stadler llegarán a lo largo de 2027",
+ "summary": "Ferrocarrils de la Generalitat Valenciana (FGV) ha licitado por 4.166.753,32 euros, IVA incluido, las obras para adaptar la red de tranvía de Metrovalencia a los nuevos trenes de Stadler. Hay que modificar andenes y mover postes, señales y armarios, porque los vehículos superan los 45 metros. El contrato se divide en dos lotes y la obra durará tres meses. Los tranvías llegarán de forma progresiva durante 2027.",
+ "tags": [
+  "FGV",
+  "Metrovalencia",
+  "Stadler",
+  "tranvía",
+  "Generalitat Valenciana",
+  "andenes"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones",
+  "infraestructuras"
+ ],
+ "territorios": [
+  "comunidad-valenciana"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-09",
+   "text": "Se conoce la adjudicación de las obras de los Talleres de Tarongers"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "La Generalitat anuncia la licitación de la adaptación de la red de tranvía"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "FGV licita por 4,17 millones adaptar el tranvía de València a los nuevos trenes de 45 metros",
+ "why": "Un tranvía más largo no cabe en cualquier parada. FGV gasta aquí 4,17 millones, y otros 4,56 en los talleres, para poder usar los trenes que ya ha comprado."
+}
