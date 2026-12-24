@@ -1,0 +1,223 @@
+{
+ "actors": "Operadores de autobús urbano; ayuntamientos y consorcios que preparan pliegos; la Junta Asesora de Contratación Pública de Euskadi, que informó sobre el contrato de Bilbobus; la CNMC, que fija los peajes eléctricos.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "El megavatio hora costó en el mercado diario español una media de [167,89 euros en noviembre](https://www.eficaesoluciones.com/analisis-del-mercado-electrico-en-noviembre-de-2026/), casi el triple que un año antes. La subida llega con las ciudades metidas de lleno en la compra de autobuses eléctricos. Hamburgo acaba de anunciar [280 más hasta 2030](https://www.electrive.net/2026/12/22/hamburg-beschaft-280-elektrobusse/). Para un operador o un ayuntamiento español, la cuestión práctica está en el contrato: cuánto de ese precio entra en la cochera y qué dice el pliego cuando entra.\n\nEl último ejemplo documentado invita a repasarlos. En la fórmula con la que Bilbao quiere revisar su próximo contrato de autobús urbano, la electricidad pesa un 1 %. El carburante, un 8 %.\n\n## Qué ha subido\n\nHay que separar dos cosas: el precio del mercado y la factura. Los 167,89 euros son la media del mercado diario. En noviembre de 2025 fueron [59,39](https://www.eficaesoluciones.com/analisis-del-mercado-electrico-en-noviembre-de-2026/), según la consultora Eficae; Próxima Energía da el mismo dato para este año y [58,64](https://proximaenergia.com/el-mercado-electrico-en-noviembre-de-2026/) para el anterior. A eso se suman los servicios de ajuste, que cubren el coste de mantener estable la red: 21,36 euros más. Los dos conceptos juntos llegan a 189,25 euros por megavatio hora, unos 19 céntimos por kilovatio hora. Faltan los peajes, los cargos, el margen del comercializador y los impuestos.\n\nEl mercado no espera una vuelta rápida. Los futuros que recoge [Próxima Energía](https://proximaenergia.com/el-mercado-electrico-en-noviembre-de-2026/) rondaban los 165 euros para el primer trimestre de 2027 y los 121 para el conjunto del año. Es menos que ahora y el doble de lo que se pagaba en noviembre de 2025.\n\n**El gasóleo tampoco es barato.** El 13 de diciembre costaba de media [1,653 euros por litro](https://elfolio.es/precio-de-la-gasolina-13-de-diciembre-2026/) en las estaciones de servicio españolas, con una rebaja fiscal de 20 céntimos ya descontada. Comparar los dos costes por kilómetro exige el consumo real de cada flota, y ese dato no está en ninguna de las fuentes consultadas. De la subida de la luz no se deduce que el autobús eléctrico haya dejado de compensar.\n\n## La hora\n\nLa media esconde lo que más interesa a una cochera. En noviembre, la franja de once a dieciséis horas salió a [115,31 euros](https://www.eficaesoluciones.com/analisis-del-mercado-electrico-en-noviembre-de-2026/); la madrugada, de cero a cinco, a 158,11; y la tarde-noche, de diecisiete a veintidós, a 225,88. Cargar al volver del servicio, sin programar la hora, es hacerlo en el peor momento: casi el doble que a mediodía.\n\nLa carga nocturna ha dejado de ser la más barata en el mercado. En los peajes, sí lo es. La [Circular 3/2020 de la CNMC](https://www.boe.es/buscar/act.php?id=BOE-A-2020-1066) reparte el año en seis periodos y reserva el último, el P6, para las horas de cero a ocho de los días laborables y para todas las de sábados, domingos y festivos nacionales. En la Península, un laborable de noviembre coloca la franja de nueve a catorce horas en el segundo periodo; en diciembre, enero, febrero y julio, en el primero.\n\nLas dos señales tiran en sentido contrario. El sol abarata la energía a mediodía y el peaje empuja hacia la noche. Cuál gana depende de la potencia contratada, de la tarifa y de cuántos autobuses puedan estar parados a las doce de la mañana. Es una cuenta de cada cochera, y conviene rehacerla: la CNMC cerró el 16 de diciembre el [trámite sobre los peajes de 2027](https://www.cnmc.es/consultas-publicas/energia/propuesta-resolucion-peajes-acceso-2027).\n\n## El contrato de energía\n\nUn operador con precio fijo firmado antes del verano apenas habrá notado noviembre. Lo notará al renovar. Uno con precio indexado al mercado horario lo ha pagado entero, pero puede defenderse moviendo la carga. Entre ambos hay fórmulas mixtas, con una parte cerrada y otra a mercado.\n\nMadrid ofrece una medida del golpe, en otro modo de transporte. El gasto de Metro en alta tensión para 2026 ha pasado de [68,9 a 92,5 millones de euros](https://hoydiario.es/noticias/madrid/madrid/madrid-460-millones-autobuses-emt-2027-23-millones-luz-metro.html), aunque consumirá menos de lo presupuestado. La Comunidad ha tenido que aprobar 23,5 millones extraordinarios. Metro tiene detrás a una administración que cubre el desvío. Un concesionario de autobús tiene una cláusula de revisión, si la tiene.\n\n## Lo que dice la ley\n\nLa [Ley 9/2017 de Contratos del Sector Público](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902) trata la revisión de precios como excepción. Su artículo 103 la permite, además de en obras y en suministro de energía, en contratos cuyo periodo de recuperación de la inversión sea de cinco años o más. También en otros más cortos cuando las materias primas, los bienes intermedios y la energía superen juntos el 20 % del presupuesto base.\n\nTres límites importan aquí:\n\n- **La fórmula no se toca.** El pliego la detalla y queda invariable mientras dure el contrato.\n- **No actúa desde el principio.** Hace falta haber ejecutado el 20 % del importe y que haya pasado un año desde la formalización. Lo ejecutado antes queda fuera. El informe vasco sobre Bilbao aplica los dos años del Real Decreto 55/2017.\n- **No todo se revisa.** Quedan excluidos las amortizaciones, los costes financieros, los gastos generales y el beneficio industrial.\n\nLos contratos de suministro de energía escapan al segundo límite. El operador que compra la luz a mercado puede ver subir su factura desde el primer mes y su precio, no.\n\n## El caso de Bilbao\n\nEl Ayuntamiento prepara un contrato de diez años para Bilbobus. La Junta Asesora de Contratación Pública de Euskadi examinó en enero su estructura de costes, y su [informe 1/2026](https://www.euskadi.eus/contenidos/informacion/kpecpe_jasesora_com_perm/es_def/adjuntos/Informe-1-2026-Ayto-Bilbao-Transporte-publico-2026.pdf) publica la fórmula completa del servicio regular: personal, 70 %; carburantes, 8 %; mantenimiento, 4 %; electricidad, 1 %; y un 17 % que no se revisa.\n\nEl peso tiene una consecuencia aritmética. Si el índice de la electricidad se duplicase, el precio del contrato subiría un 1 %. Los operadores consultados por el Ayuntamiento declararon que la electricidad supone entre el 0,30 % y el 7,31 % de sus costes, con una media del 2,95 %. Para el que está en el extremo alto, la misma duplicación encarecería sus costes más de un 7 %.\n\nEl informe no explica por qué se elige el 1 % ni dice cuántos autobuses eléctricos habrá al empezar y al terminar el contrato. Ahí está el punto débil de una fórmula inmóvil: en diez años la flota puede cambiar de energía y los pesos, no.\n\n**El índice.** La fórmula actualiza la electricidad con el subíndice «Electricidad» del IPC. Ese índice mide lo que pagan los hogares. Una cochera contrata en otra tensión, con otra tarifa y a otras horas. Las dos facturas pueden moverse en la misma dirección y no en la misma medida. El propio informe recomienda aclarar qué dato del índice se usará en cada revisión.\n\n## Qué revisar\n\n**Los operadores**, cuatro cosas: si su contrato de energía es fijo o indexado y cuándo vence; en qué horas carga de verdad la flota; qué peso tiene hoy la electricidad en sus costes, frente al que figura en la fórmula; y desde qué fecha puede aplicarse la revisión.\n\n**Los ayuntamientos y consorcios**, antes de publicar el pliego: calcular los pesos con la flota prevista a mitad de contrato, además de la inicial; justificar el índice elegido; y decir por escrito quién contrata la electricidad de la cochera. Si la compra la administración, el riesgo es suyo y también la posibilidad de agregar consumos. Si la compra el operador, las ofertas incorporarán ese riesgo en el precio.\n\n## Lo que hay que vigilar\n\nPrimero, los peajes definitivos de 2027, que la CNMC debe aprobar y que fijarán cuánto vale cargar de noche. Segundo, si los futuros se cumplen: 121 euros de media anual darían un respiro, no un regreso a 2025. Tercero, los pliegos que salgan en los próximos meses. Los que copien los pesos de un contrato diésel trasladarán el problema a la siguiente década.",
+ "campaign": null,
+ "date": "2026-12-24",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 137,
+ "event_date": "2026-12-03",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "sin motivo de importancia (`motivo_importante`)",
+ "geo": {
+  "lat": 43.263,
+  "lon": -2.935,
+  "place": "Bilbao"
+ },
+ "id": "luz-cara-autobus-electrico-contratos-operadores-ayuntamientos-w5tn",
+ "image": {
+  "alt": "Autobús eléctrico articulado de Vitoria-Gasteiz detenido bajo un punto de carga (imagen de archivo)",
+  "credit": "Euskalkoli",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Autobus_BEi_Irizar_ieTram.jpg",
+  "src": "img/bei-vitoria-irizar-ie-tram.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Mercado diario, noviembre de 2026",
+   "source": "Eficae Soluciones, 3-12-2026; Próxima Energía, 1-12-2026",
+   "value": "167,89 €/MWh"
+  },
+  {
+   "label": "Mercado diario, noviembre de 2025",
+   "source": "Eficae Soluciones, 3-12-2026 (58,64 según Próxima Energía)",
+   "value": "59,39 €/MWh"
+  },
+  {
+   "label": "Franja de 11 a 16 h, noviembre de 2026",
+   "source": "Eficae Soluciones, 3-12-2026",
+   "value": "115,31 €/MWh"
+  },
+  {
+   "label": "Franja de 17 a 22 h, noviembre de 2026",
+   "source": "Eficae Soluciones, 3-12-2026",
+   "value": "225,88 €/MWh"
+  },
+  {
+   "label": "Peso de la electricidad en la fórmula de Bilbobus",
+   "source": "Junta Asesora de Contratación Pública de Euskadi, informe 1/2026",
+   "value": "1 %; carburantes, 8 %; personal, 70 %"
+  },
+  {
+   "label": "Electricidad en los costes de los operadores consultados",
+   "source": "Junta Asesora de Contratación Pública de Euskadi, informe 1/2026",
+   "value": "Del 0,30 % al 7,31 %; media, 2,95 %"
+  },
+  {
+   "label": "Condición para empezar a revisar",
+   "source": "Ley 9/2017, artículo 103.5",
+   "value": "20 % ejecutado y un año desde la formalización"
+  },
+  {
+   "label": "Gasóleo, media en España",
+   "source": "El Folio, con datos comunicados al Ministerio",
+   "value": "1,653 €/litro el 13-12-2026"
+  }
+ ],
+ "key_fact": "1 %: peso de la electricidad en la fórmula de revisión prevista para Bilbobus; el carburante, 8 %",
+ "kicker": "Análisis · Autobús eléctrico y contratos",
+ "kind": "analisis",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "La CNMC debe aprobar los peajes de 2027 tras cerrar su consulta el 16 de diciembre. Los futuros apuntan a unos 121 euros por megavatio hora de media en 2027.",
+ "origen": "gestor",
+ "published_at": "2026-12-24T08:30:11+01:00",
+ "published_time": "08:30",
+ "reg_kind": null,
+ "relevance": "ALTA",
+ "relevance_for": "Direcciones financieras y de operaciones de empresas de autobús, órganos de contratación municipales, autoridades de transporte y responsables de compra de energía.",
+ "review_note": "Los precios del mercado eléctrico proceden de dos consultoras que coinciden en la media de noviembre de 2026 y difieren en la de 2025; se dan las dos. La fórmula de Bilbobus es la de un proyecto de contrato, tal como la publicó en enero el informe de la Junta Asesora; no se ha comprobado si el pliego definitivo la mantiene. El efecto de duplicar el índice es un cálculo de la redacción a partir de los pesos publicados. No se calcula un coste por kilómetro porque no hay un consumo oficial en las fuentes.",
+ "risk": "rutinaria",
+ "scope": "Contratación y energía",
+ "section": "analisis",
+ "seo_description": "La luz casi triplica su precio de hace un año. Qué llega a la cochera, a qué hora conviene cargar y qué dice la ley sobre la revisión de precios.",
+ "seo_title": "Autobús eléctrico y luz cara: qué revisar en los contratos",
+ "sources": [
+  {
+   "accessed": "2026-12-24",
+   "kind": "oficial",
+   "outlet": "Junta Asesora de Contratación Pública de Euskadi",
+   "published": "2026-01-23",
+   "title": "Informe 1/2026, sobre la estructura de costes del contrato de transporte urbano de Bilbao",
+   "url": "https://www.euskadi.eus/contenidos/informacion/kpecpe_jasesora_com_perm/es_def/adjuntos/Informe-1-2026-Ayto-Bilbao-Transporte-publico-2026.pdf"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2017-11-09",
+   "title": "Ley 9/2017, de Contratos del Sector Público (artículo 103)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2020-01-24",
+   "title": "Circular 3/2020 de la CNMC, metodología de los peajes de electricidad (artículo 7)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-1066"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "oficial",
+   "outlet": "CNMC",
+   "published": "2026-12-01",
+   "title": "Trámite sobre la propuesta de resolución de peajes de acceso para 2027",
+   "url": "https://www.cnmc.es/consultas-publicas/energia/propuesta-resolucion-peajes-acceso-2027"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "Eficae Soluciones",
+   "published": "2026-12-03",
+   "title": "Análisis del mercado eléctrico en noviembre de 2026",
+   "url": "https://www.eficaesoluciones.com/analisis-del-mercado-electrico-en-noviembre-de-2026/"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "Próxima Energía",
+   "published": "2026-12-01",
+   "title": "El mercado eléctrico en noviembre de 2026",
+   "url": "https://proximaenergia.com/el-mercado-electrico-en-noviembre-de-2026/"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "electrive.net",
+   "published": "2026-12-22",
+   "title": "Hamburg will bis 2030 weitere 280 E-Busse beschaffen",
+   "url": "https://www.electrive.net/2026/12/22/hamburg-beschaft-280-elektrobusse/"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "Hoy Diario",
+   "published": "2026-12-16",
+   "title": "460,6 millones para los autobuses de la EMT en 2027 y 23,5 extra para la luz de Metro",
+   "url": "https://hoydiario.es/noticias/madrid/madrid/madrid-460-millones-autobuses-emt-2027-23-millones-luz-metro.html"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "El Folio",
+   "published": "2026-12-13",
+   "title": "Precio de la gasolina y el diésel, 13 de diciembre de 2026",
+   "url": "https://elfolio.es/precio-de-la-gasolina-13-de-diciembre-2026/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "autobus",
+ "subsector": "autobus",
+ "subtitle": "El mercado eléctrico casi triplicó en noviembre su precio de hace un año. En la fórmula prevista para Bilbobus, la electricidad pesa un 1 % y no se podrá cambiar en toda la vida del contrato",
+ "summary": "El precio medio del mercado diario de la electricidad en España fue de 167,89 euros por megavatio hora en noviembre, casi el triple que un año antes. Cuánto llega a una cochera de autobuses depende del contrato de energía, de los peajes y de la hora de carga: a mediodía costó la mitad que por la tarde-noche. La ley obliga a que la fórmula de revisión de precios no cambie durante el contrato. La prevista en Bilbao da a la electricidad un peso del 1 % y al carburante, del 8 %.",
+ "tags": [
+  "autobús eléctrico",
+  "precio de la electricidad",
+  "revisión de precios",
+  "Bilbobus",
+  "contratación pública",
+  "CNMC",
+  "cocheras"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "analisis",
+  "concesiones",
+  "tecnologia"
+ ],
+ "territorios": [
+  "estado",
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2017-11-09",
+   "text": "El BOE publica la Ley 9/2017, que limita la revisión de precios en los contratos públicos"
+  },
+  {
+   "date": "2020-01-24",
+   "text": "El BOE publica la Circular 3/2020 de la CNMC, con los seis periodos horarios de los peajes"
+  },
+  {
+   "date": "2026-01-23",
+   "text": "Informe 1/2026 de la Junta Asesora vasca sobre el futuro contrato de Bilbobus"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "La CNMC saca a consulta los peajes eléctricos de 2027"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "Acaba el plazo de la consulta; Madrid aprueba 23,5 millones extraordinarios por la luz de Metro"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Se conoce el plan de Hamburgo para comprar 280 autobuses eléctricos más hasta 2030"
+  }
+ ],
+ "tipo_contenido": "editorial",
+ "title": "La luz se encarece justo cuando el autobús eléctrico se generaliza: qué revisar en los contratos",
+ "why": "Los contratos de autobús duran hasta diez años o más y su fórmula de revisión no se puede retocar. Un peso de la electricidad pensado para una flota diésel deja el riesgo del precio en quien explota el servicio."
+}

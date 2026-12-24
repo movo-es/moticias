@@ -1,0 +1,133 @@
+{
+ "actors": "La Comisión Europea; Toyota Motor Corporation, Daimler Truck y Volvo Group, los tres socios; y cellcentric, con más de 560 empleados.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "La Comisión Europea ha autorizado sin condiciones que Toyota entre en cellcentric, la empresa de pilas de combustible de hidrógeno de Daimler Truck y Volvo. El anuncio llegó el lunes 21 de diciembre, según [The Brussels Times](https://www.brusselstimes.com/eu-affairs/2461169/toyota-secures-eu-approval-for-hydrogen-venture-signalling-truck-innovation). Cada uno de los tres grupos tendrá [un tercio del capital](https://www.electrive.com/2026/12/22/eu-commission-approves-toyotas-entry-into-cellcentric/).\n\nLa operación se notificó el 16 de noviembre y se resolvió en la primera fase de examen. Bruselas miró sobre todo si los tres se harían menos competencia en investigación. Concluyó que no habrá un [efecto significativo sobre la competencia ni sobre la innovación](https://www.sustainabletruckvan.com/european-commission-approves-toyota-cellcentric/). Las ventas europeas de estos sistemas para vehículos pesados se limitan hoy a prototipos.\n\n## Qué fabrica\n\nCellcentric nació en 2021. Desarrolla pilas de combustible para transporte pesado por carretera, y la [nota de Volvo](https://www.volvogroup.com/en/news-and-media/news/2026/jul/toyota-motor-corporation--volvo-group-and-daimler-truck-have-signed-binding-agreement-for-toyota-to-join-cellcentric-as-equal-shareholder.html) añade autocares, ferrocarril, maquinaria pesada y generación eléctrica estacionaria. Tiene más de 560 empleados en Alemania y Canadá. Con Toyota seguirá siendo una empresa independiente.\n\n## El calendario\n\nLos tres grupos firmaron el acuerdo vinculante en julio y prevén el cierre entre finales de 2026 y comienzos de 2027. El producto va más despacio. La fábrica de Weilheim an der Teck, en Alemania, acumula retraso, y Daimler Truck ha aplazado a la década de 2030 la producción en serie de camiones de hidrógeno, según [electrive](https://www.electrive.com/2026/12/22/eu-commission-approves-toyotas-entry-into-cellcentric/).",
+ "campaign": null,
+ "date": "2026-12-24",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 139,
+ "event_date": "2026-12-21",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 50.8467,
+  "lon": 4.3525,
+  "place": "Bruselas"
+ },
+ "id": "bruselas-autoriza-toyota-cellcentric-pila-combustible-h2xd",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Reparto del capital",
+   "source": "Volvo Group, 27-7-2026; electrive, 22-12-2026",
+   "value": "Un tercio para cada socio"
+  },
+  {
+   "label": "Plantilla de cellcentric",
+   "source": "Volvo Group, 27-7-2026",
+   "value": "Más de 560 personas"
+  }
+ ],
+ "key_fact": "Un tercio del capital para cada socio, sin condiciones de Bruselas",
+ "kicker": "Empresas · Hidrógeno para vehículos pesados",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus",
+  "mercancias-carretera"
+ ],
+ "next": "Falta el cierre de la operación, previsto entre finales de 2026 y comienzos de 2027.",
+ "origen": "gestor",
+ "published_at": "2026-12-24T08:30:11+01:00",
+ "published_time": "08:30",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Fabricantes de camiones, autobuses y autocares; operadores que estudian el hidrógeno para rutas largas; administraciones que financian flotas y estaciones de repostaje.",
+ "review_note": "La autorización se apoya en tres medios profesionales que coinciden; la nota de la Comisión (IP/26/2884) no se pudo abrir. El acuerdo entre los socios, el reparto y los usos proceden de la nota de Volvo Group.",
+ "risk": "rutinaria",
+ "section": "empresas",
+ "seo_description": "La Comisión autoriza sin condiciones que Toyota comparta con Daimler Truck y Volvo su empresa de pilas de combustible para camiones y autocares.",
+ "seo_title": "Bruselas aprueba la entrada de Toyota en cellcentric",
+ "sources": [
+  {
+   "accessed": "2026-12-24",
+   "kind": "oficial",
+   "outlet": "Volvo Group",
+   "published": "2026-07-27",
+   "title": "Toyota, Volvo Group and Daimler Truck have signed binding agreement for Toyota to join cellcentric as equal shareholder",
+   "url": "https://www.volvogroup.com/en/news-and-media/news/2026/jul/toyota-motor-corporation--volvo-group-and-daimler-truck-have-signed-binding-agreement-for-toyota-to-join-cellcentric-as-equal-shareholder.html"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "electrive",
+   "published": "2026-12-22",
+   "title": "EU Commission approves Toyota’s entry into Cellcentric",
+   "url": "https://www.electrive.com/2026/12/22/eu-commission-approves-toyotas-entry-into-cellcentric/"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "The Brussels Times",
+   "published": "2026-12-22",
+   "title": "Toyota secures EU approval for hydrogen venture, signalling truck innovation",
+   "url": "https://www.brusselstimes.com/eu-affairs/2461169/toyota-secures-eu-approval-for-hydrogen-venture-signalling-truck-innovation"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "Sustainable Truck&Van",
+   "published": "2026-12-23",
+   "title": "European Commission approves Toyota’s entry into cellcentric joint venture",
+   "url": "https://www.sustainabletruckvan.com/european-commission-approves-toyota-cellcentric/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "autobus",
+ "subsector": "autobus",
+ "subtitle": "La Comisión no pone condiciones. Los tres grupos tendrán un tercio cada uno y prevén cerrar la operación entre finales de año y comienzos de 2027",
+ "summary": "La Comisión Europea ha autorizado sin condiciones que Toyota entre en cellcentric, la empresa de pilas de combustible de hidrógeno que crearon Daimler Truck y Volvo. La decisión se anunció el 21 de diciembre. Cada socio tendrá un tercio del capital. Los sistemas se destinan sobre todo a camiones pesados, pero también a autocares, ferrocarril y generación eléctrica.",
+ "tags": [
+  "cellcentric",
+  "Toyota",
+  "Daimler Truck",
+  "Volvo",
+  "hidrógeno",
+  "pila de combustible",
+  "Comisión Europea"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas",
+  "tecnologia"
+ ],
+ "territorios": [
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2026-07-27",
+   "text": "Toyota, Volvo y Daimler Truck anuncian el acuerdo vinculante"
+  },
+  {
+   "date": "2026-11-16",
+   "text": "La operación se notifica a la Comisión"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "La Comisión anuncia la autorización sin condiciones"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Bruselas autoriza que Toyota entre en cellcentric, la empresa de pilas de combustible de Daimler Truck y Volvo",
+ "why": "Tres de los grandes fabricantes mundiales comparten el coste de una tecnología que en Europa sigue en fase de prototipo para vehículos pesados."
+}
