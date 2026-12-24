@@ -2791,6 +2791,18 @@
   "decidido": "2026-11-16",
   "cambio": "panel-seo-llm",
   "regla": "Panel SEO y asistentes de IA dentro del gestor del editor jefe (pestaña «SEO»). Buscadores: Search Console cuando el editor jefe dé acceso (paso a paso en el panel). Asistentes: una batería fija de preguntas del sector, repetida cada semana, que registra si citan a MOTICIAS y a las marcas del grupo con sus asociaciones. Propuestas ordenadas por impacto esperado, con «Hazlo con IA»: títulos, descripciones, enlaces internos y marcado se aplican directo y avisan (deshacer, editar, regenerar); lo que toque el texto de una pieza, con vista previa (aprobar, editar, regenerar, descartar). Ninguna clave en el repositorio.",
+  "rendimiento": {
+   "decidido": "2026-12-24",
+   "cambio": "rendimiento-diario",
+   "regla": "Petición de Rainer: ver qué triunfa, qué cae y qué sube, y un repaso diario que arregle lo que no funciona y refuerce lo que funciona, con informe; los miércoles por la tarde, el informe por correo con enlaces para intervenir. Solo toca título y descripción para buscadores y enlaces entre piezas; nunca el texto. «cambio_pct» y «minimo» dicen desde cuándo algo «sube» o «cae»; «reposo_dias», cuánto se deja quieto lo ya cambiado.",
+   "activo": true,
+   "textos_dia": 6,
+   "enlaces_dia": 15,
+   "refuerzos_dia": 4,
+   "reposo_dias": 28,
+   "minimo": 10,
+   "cambio_pct": 30
+  },
   "limites": {
    "seo_title": 60,
    "seo_description": 155,
@@ -2883,7 +2895,7 @@
     ]
    }
   ],
-  "frecuencia": "semanal: domingo 06:10 UTC (cron de Vercel seo_bateria); y a mano con «Pasar la batería ahora»",
+  "frecuencia": "una ronda por semana, repartida: cada día ocho preguntas (cron de Vercel seo_bateria, 05:10 UTC); y a mano con «Pasar la batería ahora»",
   "search_console": {
    "conectado": false,
    "propiedad": "https://www.moticias.com/",

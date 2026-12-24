@@ -108,13 +108,13 @@
      ]
     },
     {
-     "titulo": "SEO y asistentes",
-     "texto": "Si los asistentes de IA citan moticias.com.",
+     "titulo": "Rendimiento y SEO",
+     "texto": "Qué triunfa, qué sube, qué cae y qué conviene hacer; el repaso de cada mañana y si los asistentes de IA citan moticias.com.",
      "ir": "/gestor/?vista=seo",
      "papeles": [
       "superadmin"
      ],
-     "ejemplo": "el domingo se pregunta a cuatro asistentes de IA por el transporte a demanda y se mira si citan moticias.com."
+     "ejemplo": "una noticia ha pasado de 300 a 40 lecturas: la ves en «Lo que ha caído» y pulsas «Darle otro enfoque»."
     }
    ]
   },

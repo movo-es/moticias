@@ -139,12 +139,19 @@ def proponer_ia(a, tipo, clave, modelo=None):
     usuario = ("Escribe %s de como máximo %d caracteres para esta pieza. Pon delante lo que buscaría un profesional (organismo, modo, lugar, "
                "qué cambia). Sin comillas ni punto final en el título. Devuelve solo el texto.\n\nTitular: %s\nSubtítulo: %s\nResumen: %s") % (
         que, n, a.get("title"), a.get("subtitle") or "", a.get("summary") or "")
-    texto, _ = ia([{"role": "system", "content": sistema}, {"role": "user", "content": usuario}], modelo or os.environ.get("MODELO_IA") or "anthropic/claude-opus-5.5", clave, 300)
-    texto = " ".join(texto.strip().strip('"«»').split())
-    if tipo == "seo_title":
-        texto = texto.rstrip(".")
-    if len(texto) > n:
-        texto = texto[:n].rsplit(" ", 1)[0]
+    mensajes = [{"role": "system", "content": sistema}, {"role": "user", "content": usuario}]
+    for _ in range(2):  # si se pasa de largo se le pide más corto: cortarlo a la fuerza dejaba frases a medias (24-12-2026)
+        texto, _j = ia(mensajes, modelo or os.environ.get("MODELO_IA") or "anthropic/claude-opus-5.5", clave, 2000)
+        texto = " ".join(texto.strip().strip('"«»').split())
+        if tipo == "seo_title":
+            texto = texto.rstrip(".")
+        if not texto:
+            raise ValueError("la IA no devolvió texto")
+        if len(texto) <= n:
+            break
+        mensajes += [{"role": "assistant", "content": texto}, {"role": "user", "content": "Tiene %d caracteres. Escríbelo entero en %d como máximo." % (len(texto), n - 5)}]
+    else:
+        raise ValueError("la propuesta se pasa de %d caracteres" % n)
     # control: ninguna cifra que no esté en la pieza
     base = " ".join(str(a.get(k) or "") for k in ("title", "subtitle", "summary", "body_md"))
     nuevas = [x for x in re.findall(r"\d[\d.,]*", texto) if x not in base]
