@@ -19,6 +19,8 @@ import os
 import re
 import subprocess
 import sys
+import time
+import urllib.error
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -117,6 +119,25 @@ def url(a):
     return "%s/%s/" % (WEB, a["id"])
 
 
+def _baja(s, intentos=4):
+    """Los bytes de una foto, con la espera que pida el servidor si está ocupado; None si no llega."""
+    for n in range(intentos):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(s, headers={"User-Agent": UA}), timeout=40) as r:
+                return r.read()
+        except urllib.error.HTTPError as x:
+            if x.code in (429, 503) and n < intentos - 1:
+                e = x.headers.get("Retry-After") or ""
+                time.sleep(min(60, int(e) + 2 if e.isdigit() else 10 * (n + 1)))
+                continue
+            print("Sin foto (%s): %s" % (x, s), file=sys.stderr)
+            return None
+        except OSError as x:
+            print("Sin foto (%s): %s" % (x, s), file=sys.stderr)
+            return None
+    return None
+
+
 def foto(a):
     """Ruta local de la foto de la pieza (la descarga una vez) o None. Sin crédito no hay foto."""
     im = a.get("image") or {}
@@ -133,11 +154,8 @@ def foto(a):
     p = os.path.join(SALIDA, "fotos", hashlib.md5(s.encode()).hexdigest()[:12] + ".jpg")
     if not os.path.exists(p):
         os.makedirs(os.path.dirname(p), exist_ok=True)
-        try:
-            with urllib.request.urlopen(urllib.request.Request(s, headers={"User-Agent": UA}), timeout=40) as r:
-                b = r.read()
-        except OSError as x:
-            print("Sin foto (%s): %s" % (x, s), file=sys.stderr)
+        b = _baja(s)
+        if not b:
             return None
         with open(p, "wb") as f:
             f.write(b)
@@ -564,9 +582,10 @@ def diario(d, h):
     if tira:
         tira = '<a class="k" href="%s">En cifras · %s</a>%s' % (E(url(otro)), E((otro.get("kicker") or "").split(" · ")[-1]), tira)
     p1 = ('<section class="pag diario">%s<header class="dcab">%s<div><b>El diario de la mañana</b>%s<br>Edición n.º %s · cierre %s</div></header>'
-          '<div class="lead">%s<div><span class="k">%s</span><h1><a href="%s">%s</a></h1><p>%s</p></div></div>'
+          '<div class="lead%s">%s<div><span class="k">%s</span><h1><a href="%s">%s</a></h1><p>%s</p></div></div>'
           '<div class="tira">%s</div><div class="seg">%s</div>%s</section>') % (
         carril(DIAS[d.weekday()]), MARCA, E(larga(d)), E(ed.get("number")), E(ed.get("closed_at") or h.strftime("%H:%M")),
+        "" if fl else " sinfoto",
         '<figure class="foto"><img src="file://%s" alt="%s"><figcaption>%s</figcaption></figure>' % (E(fl), E(lead["image"]["alt"]), E(credito(lead))) if fl else "",
         E(lead["kicker"]), E(url(lead)), E(lead["title"]), E(lead["summary"]), tira, seg, pie("MOTICIAS · www.moticias.com"))
     izq = ""
