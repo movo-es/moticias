@@ -1,0 +1,1 @@
+- [x] Encender el interruptor y ajustar su prueba (`python3 -I tests/test_iq.py`)
