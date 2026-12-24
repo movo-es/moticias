@@ -1,0 +1,124 @@
+{
+ "actors": "Terquimsa, la terminal de graneles líquidos participada por Royal Vopak y Exolum, que dirige Eduardo Sañudo.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Terquimsa",
+ "body_md": "Terquimsa ha empezado a construir cinco tanques de 5.000 metros cúbicos cada uno en el muelle de la Química del puerto de Tarragona. La terminal pasará así de 447.000 a 472.000 metros cúbicos, según [Diario del Puerto](https://www.diariodelpuerto.com/maritimo/el-proyecto-sunrise-reforzara-la-capacidad-logistica-de-terquimsa-en-el-puerto-de-tarragona-FB27151163) y [Diari de Tarragona](https://www.diaridetarragona.com/economia/278904/terquimsa-inicia-obras-cinco-nuevos-tanques-port-tarragona.html), que citan a la empresa. La puesta en servicio está prevista para el segundo trimestre de 2028.\n\nEs la primera fase del proyecto Sunrise. Los tanques guardarán productos químicos a granel, como glicoles, metanol y etanol. Estarán conectados con el atraque y con el resto de la terminal, y habrá más instalaciones para cargar cisternas.\n\n## Lo que viene después\n\nLa empresa se propone añadir otros cuatro tanques de 4.400 metros cúbicos, de acuerdo con [El Mercantil](https://elmercantil.com/2026/12/23/vopak-terquimsa-inicia-obras-ampliacion-tarragona/). Con ellos la ampliación llegaría a 42.600 metros cúbicos. No hay fecha para esa parte.\n\nEl mismo medio cifra la inversión en 30 millones de euros, sin precisar si cubre solo la primera fase o las dos. Es el único de los consultados que da un importe.\n\nTerquimsa está participada por Royal Vopak y Exolum.",
+ "campaign": null,
+ "date": "2026-12-24",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 145,
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 41.1,
+  "lon": 1.22,
+  "place": "Muelle de la Química, puerto de Tarragona"
+ },
+ "id": "terquimsa-empieza-a-construir-cinco-tanques-en-tarragona-n8sb",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Capacidad nueva, primera fase",
+   "source": "Diario del Puerto y Diari de Tarragona, 23-12-2026",
+   "value": "25.000 m³ (5 tanques de 5.000)"
+  },
+  {
+   "label": "Capacidad total al terminar la fase",
+   "source": "Diario del Puerto y Diari de Tarragona, 23-12-2026",
+   "value": "472.000 m³ (hoy, 447.000)"
+  },
+  {
+   "label": "Inversión",
+   "source": "El Mercantil, 23-12-2026",
+   "value": "30 M€; no consta si es para una fase o para las dos"
+  },
+  {
+   "label": "Puesta en servicio",
+   "source": "El Mercantil y Diario del Puerto, 23-12-2026",
+   "value": "segundo trimestre de 2028"
+  }
+ ],
+ "key_fact": "Cinco tanques de 5.000 metros cúbicos cada uno",
+ "kicker": "Puertos · Graneles líquidos",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "La primera fase debe estar en servicio en el segundo trimestre de 2028. Después la empresa se propone construir otros cuatro tanques, sin fecha conocida.",
+ "origen": "gestor",
+ "published_at": "2026-12-24T10:15:59+01:00",
+ "published_time": "10:15",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Empresas químicas de Tarragona, navieras de productos líquidos, transportistas de cisternas y otras terminales de almacenamiento.",
+ "review_note": "Rutinaria: tres medios que coinciden en los cinco tanques y en la fecha, todos con información de la empresa. No se localizó la nota de Terquimsa. La inversión sale de un solo medio y la pieza lo dice.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "Terquimsa construye cinco tanques en el puerto de Tarragona: 25.000 metros cúbicos más, en servicio en el segundo trimestre de 2028.",
+ "seo_title": "Terquimsa amplía su terminal del puerto de Tarragona",
+ "sources": [
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "El Mercantil",
+   "published": "2026-12-23",
+   "title": "Terquimsa inicia las obras para ganar capacidad en el puerto de Tarragona",
+   "url": "https://elmercantil.com/2026/12/23/vopak-terquimsa-inicia-obras-ampliacion-tarragona/"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "Diario del Puerto",
+   "published": "2026-12-23",
+   "title": "El proyecto Sunrise reforzará la capacidad logística de Terquimsa en el Puerto de Tarragona",
+   "url": "https://www.diariodelpuerto.com/maritimo/el-proyecto-sunrise-reforzara-la-capacidad-logistica-de-terquimsa-en-el-puerto-de-tarragona-FB27151163"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "Diari de Tarragona",
+   "published": "2026-12-23",
+   "title": "Terquimsa sumará 25.000 m³ de almacenamiento en el Port de Tarragona",
+   "url": "https://www.diaridetarragona.com/economia/278904/terquimsa-inicia-obras-cinco-nuevos-tanques-port-tarragona.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "La terminal química pasará de 447.000 a 472.000 metros cúbicos. La primera fase debe funcionar en el segundo trimestre de 2028",
+ "summary": "Terquimsa ha empezado las obras de cinco tanques de 5.000 metros cúbicos en el muelle de la Química del puerto de Tarragona. Es la primera fase del proyecto Sunrise y subirá la capacidad de la terminal de 447.000 a 472.000 metros cúbicos. La empresa prevé ponerla en servicio en el segundo trimestre de 2028. Los tanques son para productos químicos a granel, como glicoles, metanol y etanol.",
+ "tags": [
+  "Terquimsa",
+  "puerto de Tarragona",
+  "Vopak",
+  "Exolum",
+  "graneles líquidos",
+  "productos químicos"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras"
+ ],
+ "territorios": [
+  "cataluna"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-23",
+   "text": "Se conoce el inicio de las obras"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Terquimsa empieza a construir cinco tanques para 25.000 metros cúbicos más en el puerto de Tarragona",
+ "why": "Los tanques nuevos permitirán dedicar los pequeños a especialidades químicas. También tendrán conexión directa con el atraque y carga de camiones cisterna."
+}

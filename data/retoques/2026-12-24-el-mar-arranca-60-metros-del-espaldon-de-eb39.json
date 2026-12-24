@@ -1,9 +1,26 @@
 {
- "estado": "pendiente",
+ "estado": "aplicado",
  "id": "2026-12-24-el-mar-arranca-60-metros-del-espaldon-de-eb39",
  "instruccion": "Matizar el tipo de vehículo: la pieza dice «coches eléctricos» (titular, resumen, texto y datos). Maldita.es (23-12-2026) recoge que un medio local atribuye a la Autoridad Portuaria que eran híbridos enchufables, y no hay inventario público. Verificarlo y, si sigue sin estar cerrado, usar una redacción que no lo dé por hecho, con nota de revisión.",
  "pedido_en": "2026-12-24T09:20+01:00",
  "pedido_por": "redacción",
  "pieza": "el-mar-arranca-60-metros-del-espaldon-de-el-musel-y-un-incen-8e99",
- "resultado": null
+ "resultado": {
+  "cambios": [
+   "titular",
+   "resumen",
+   "texto",
+   "por qué importa",
+   "para quién",
+   "descripción para buscadores",
+   "etiquetas",
+   "fuentes"
+  ],
+  "en": "2026-12-24T10:16+01:00",
+  "fuentes": [
+   "https://migijon.com/incendio-el-musel-coches-hibridos-enchufables/",
+   "https://maldita.es/desinfo/20261223/la-fuerza-del-mar-arranco-60-metros-de-hormigon-del-espigon-del-puerto-de-gijon-antes-del-incendio-que-afecto-a-cientos-de-coches-electricos-chinos/"
+  ],
+  "resumen": "La pieza ya no da por hecho que los coches fueran eléctricos: dice «255 coches» y un apartado nuevo explica las dos versiones. No se localizó documento público de la Autoridad Portuaria. Misma corrección en el análisis el-clima-futuro-llega-antes-que-los-planes-3r3u."
+ }
 }

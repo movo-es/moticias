@@ -1,0 +1,138 @@
+{
+ "actors": "La Autoridad Portuaria de Huelva, que promueve la obra y preside Alberto Santana, y la Unión Europea, que la cofinancia con el FEDER.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Autoridad Portuaria de Huelva",
+ "body_md": "El Puerto de Huelva empezará en el primer semestre de 2027 las obras de la vía general 2 de su red ferroviaria interior. El tramo va de El Paso de las Metas al enlace con la vía 2S2 y mide 5.590 metros. El presupuesto es de 5,9 millones de euros y el plazo, de diez meses, según la [nota de la Autoridad Portuaria](https://www.puertohuelva.com/2026/12/23/el-puerto-de-huelva-ejecutara-en-el-ano-2027-las-obras-del-proyecto-ferroviario-de-rehabilitacion-de-la-via-general-2-entre-el-paso-de-las-metas-y-enlace-con-via-2s2/) del 23 de diciembre. La Unión Europea la cofinancia con cargo al FEDER.\n\n## La obra\n\nSe renovarán el balasto y el sub-balasto, y se sustituirán las traviesas de madera y el carril RN-45. El proyecto mejora también el drenaje, el camino de servicio y las intersecciones especiales.\n\nLa otra vía general, la 1, ya se renovó en parte: hasta el punto kilométrico 4,515, con carril soldado y traviesas de hormigón, según [Andalucía Información](https://www.andaluciainformacion.es/articulo/huelva/andalucia-huelva-puertos-puerto-huelva-licita-obras-via-2-infraestructuras-ferroviarias/202611051746123527692.html).\n\nEl puerto tiene más de 30 kilómetros de vías en su zona de servicio. Por ellas pasan 2.000 unidades al año, de acuerdo con la nota.\n\n## El contrato\n\nLa obra salió a licitación a principios de noviembre. El valor estimado es de 5.988.272,85 euros, y el presupuesto base, de 7.245.810,15 euros, según [Cadena de Suministro](https://www.cadenadesuministro.es/transporte-maritimo/puerto-huelva-rehabilitara-sus-vias-ferreas-generales_1519430_102.html). El plazo para presentar ofertas terminó el 18 de diciembre. La nota del puerto no dice si hay adjudicatario.",
+ "campaign": null,
+ "date": "2026-12-24",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 143,
+ "event_date": "2026-12-23",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 37.2,
+  "lon": -6.93,
+  "place": "Puerto de Huelva"
+ },
+ "id": "el-puerto-de-huelva-rehabilitara-en-2027-la-via-general-2-v6hd",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Longitud del tramo",
+   "source": "Autoridad Portuaria de Huelva, 23-12-2026",
+   "value": "5.590 m"
+  },
+  {
+   "label": "Presupuesto",
+   "source": "Autoridad Portuaria de Huelva, 23-12-2026",
+   "value": "5,9 M€"
+  },
+  {
+   "label": "Presupuesto base de licitación",
+   "source": "Cadena de Suministro, 5-11-2026",
+   "value": "7.245.810,15 €"
+  },
+  {
+   "label": "Plazo de obra",
+   "source": "Autoridad Portuaria de Huelva, 23-12-2026",
+   "value": "10 meses"
+  },
+  {
+   "label": "Red ferroviaria del puerto",
+   "source": "Autoridad Portuaria de Huelva, 23-12-2026",
+   "value": "más de 30 km; 2.000 unidades al año"
+  }
+ ],
+ "key_fact": "5.590 metros de vía, 5,9 millones de euros y diez meses de obra",
+ "kicker": "Puertos · Ferrocarril de mercancías",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos",
+  "tren-mercancias"
+ ],
+ "next": "Falta conocer la adjudicación. El plazo de ofertas acabó el 18 de diciembre y el puerto prevé empezar las obras en el primer semestre de 2027.",
+ "origen": "gestor",
+ "published_at": "2026-12-24T10:15:59+01:00",
+ "published_time": "10:15",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Operadores ferroviarios de mercancías, cargadores de graneles, constructoras de vía y autoridades portuarias con red ferroviaria propia.",
+ "review_note": "Rutinaria: nota oficial de la Autoridad Portuaria de Huelva del 23-12-2026. Los datos de la licitación salen de dos medios de noviembre; no se localizó la adjudicación.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "El Puerto de Huelva rehabilitará en 2027 5.590 metros de su vía general 2, con 5,9 millones de presupuesto, diez meses de plazo y fondos FEDER.",
+ "seo_title": "Puerto de Huelva: obras en la vía general 2 en 2027",
+ "sources": [
+  {
+   "accessed": "2026-12-24",
+   "kind": "oficial",
+   "outlet": "Autoridad Portuaria de Huelva",
+   "published": "2026-12-23",
+   "title": "El Puerto de Huelva ejecutará en el año 2027 las obras del proyecto ferroviario de rehabilitación de la vía general 2, entre El Paso de las Metas y enlace con Vía 2S2",
+   "url": "https://www.puertohuelva.com/2026/12/23/el-puerto-de-huelva-ejecutara-en-el-ano-2027-las-obras-del-proyecto-ferroviario-de-rehabilitacion-de-la-via-general-2-entre-el-paso-de-las-metas-y-enlace-con-via-2s2/"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "Cadena de Suministro",
+   "published": "2026-11-05",
+   "title": "El puerto de Huelva invertirá hasta 7,2 millones de euros en rehabilitar una de sus vías férreas generales",
+   "url": "https://www.cadenadesuministro.es/transporte-maritimo/puerto-huelva-rehabilitara-sus-vias-ferreas-generales_1519430_102.html"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "Andalucía Información",
+   "published": "2026-11-05",
+   "title": "El Puerto de Huelva anuncia la licitación de las obras para la vía 2 ferroviaria",
+   "url": "https://www.andaluciainformacion.es/articulo/huelva/andalucia-huelva-puertos-puerto-huelva-licita-obras-via-2-infraestructuras-ferroviarias/202611051746123527692.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "Las obras empezarán en el primer semestre y durarán diez meses, con cofinanciación europea. El puerto no dice si ya hay adjudicatario",
+ "summary": "El Puerto de Huelva empezará en el primer semestre de 2027 la rehabilitación de la vía general 2 de su red ferroviaria interior, entre El Paso de las Metas y el enlace con la vía 2S2. Son 5.590 metros, con un presupuesto de 5,9 millones de euros y diez meses de plazo. La obra está cofinanciada por la Unión Europea con cargo al FEDER. La nota del puerto no dice si el contrato, licitado en noviembre, ya está adjudicado.",
+ "tags": [
+  "puerto de Huelva",
+  "Autoridad Portuaria de Huelva",
+  "tren de mercancías",
+  "vía general 2",
+  "FEDER",
+  "intermodalidad"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras"
+ ],
+ "territorios": [
+  "andalucia"
+ ],
+ "timeline": [
+  {
+   "date": "2026-11-05",
+   "text": "Se conoce la licitación de la obra"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "Termina el plazo para presentar ofertas"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "El puerto anuncia que las obras empezarán en el primer semestre de 2027"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El puerto de Huelva rehabilitará en 2027 su vía general 2: 5.590 metros y 5,9 millones de presupuesto",
+ "why": "La vía 2 conserva traviesas de madera y un tipo de carril antiguo. Renovarla completa una red interior por la que, según el puerto, pasan 2.000 unidades al año."
+}

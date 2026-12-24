@@ -1,0 +1,145 @@
+{
+ "actors": "APM Terminals Barcelona, la terminal del grupo Maersk en el muelle Sur; ZPMC, que fabrica las grúas; y FCC Construcción, que renueva el muelle.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "APM Terminals Barcelona",
+ "body_md": "APM Terminals Barcelona ha recibido las dos grúas de muelle que le faltaban de su pedido al fabricante chino ZPMC. Llegaron por mar y su descarga llevará unos ocho días, según publicaron el 23 de diciembre [El Mercantil](https://elmercantil.com/2026/12/23/apm-terminals-barcelona-gruas-zpmc/) y [El Estrecho Digital](https://www.elestrechodigital.com/2026/12/23/apm-terminals-barcelona-incorpora-dos-nuevas-gruas-para-atender-a-grandes-portacontenedores). Se suman a las tres entregadas en marzo de 2025.\n\nLas grúas tienen 56 metros de altura libre y 66 metros de alcance, y sirven para barcos de hasta 24 filas de contenedores. Con ellas la terminal tendrá 12 grúas de muelle, de acuerdo con El Mercantil. Cuando anunció el pedido, en [febrero de 2025](https://www.apmterminals.com/es/barcelona/practical-information/news/2025/250207-apm-terminals-barcelona-upgrades-with-five-new-sts-triple-e-cranes), la empresa esperaba recibirlas a mediados de 2026.\n\n## El plan\n\nLas grúas entran en un plan de más de 156 millones de euros para renovar la terminal. Esa cifra no es solo el precio de las grúas, y las fuentes consultadas no la desglosan.\n\nLa otra parte es el muelle Sur. FCC Construcción trabaja en él desde agosto de 2025 para reforzarlo y llevar el calado a 15 metros, según [El Canal](https://www.diarioelcanal.com/apm-terminals-continua-el-plan-de-modernizacion-de-la-terminal-de-barcelona-con-la-llegada-de-dos-nuevas-gruas/). La primera sección debe estar lista en el primer trimestre de 2027 y el conjunto, en el tercer trimestre de 2028. Entonces la terminal prevé atender dos grandes portacontenedores a la vez.",
+ "campaign": null,
+ "date": "2026-12-24",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 144,
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 41.345,
+  "lon": 2.155,
+  "place": "Muelle Sur, puerto de Barcelona"
+ },
+ "id": "apm-terminals-recibe-en-barcelona-las-dos-ultimas-gruas-zpmc-j4wq",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Grúas recibidas",
+   "source": "El Mercantil, 23-12-2026",
+   "value": "2 (cierran un grupo de 5)"
+  },
+  {
+   "label": "Alcance y altura",
+   "source": "APM Terminals, 7-2-2025, y El Canal, 23-12-2026",
+   "value": "66 m y 56 m; hasta 24 filas"
+  },
+  {
+   "label": "Plan de inversión de la terminal",
+   "source": "El Canal, 23-12-2026",
+   "value": "más de 156 M€"
+  },
+  {
+   "label": "Calado previsto en el muelle Sur",
+   "source": "El Mercantil y El Canal, 23-12-2026",
+   "value": "15 m"
+  }
+ ],
+ "key_fact": "Dos grúas con 66 metros de alcance, para barcos de 24 filas",
+ "kicker": "Puertos · Contenedores",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "Primero hay que descargar las grúas. La primera sección renovada del muelle está prevista para el primer trimestre de 2027. No consta cuándo entrarán en servicio las grúas.",
+ "origen": "gestor",
+ "published_at": "2026-12-24T10:15:59+01:00",
+ "published_time": "10:15",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Navieras de contenedores, transitarios y cargadores que usan el puerto de Barcelona, y otras terminales que preparan muelles para barcos mayores.",
+ "review_note": "Rutinaria: tres medios que coinciden sobre la llegada y la nota de la empresa de febrero de 2025 para el pedido y las medidas. No se localizó una nota de la empresa de diciembre de 2026.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "APM Terminals Barcelona recibe las dos últimas grúas de su pedido a ZPMC, para barcos de 24 filas, dentro de un plan de más de 156 millones.",
+ "seo_title": "APM Terminals Barcelona recibe dos grúas de ZPMC",
+ "sources": [
+  {
+   "accessed": "2026-12-24",
+   "kind": "oficial",
+   "outlet": "APM Terminals",
+   "published": "2025-02-07",
+   "title": "APM Terminals Barcelona refuerza sus servicios al transporte marítimo con cinco nuevas grúas STS Triple-E",
+   "url": "https://www.apmterminals.com/es/barcelona/practical-information/news/2025/250207-apm-terminals-barcelona-upgrades-with-five-new-sts-triple-e-cranes"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "El Mercantil",
+   "published": "2026-12-23",
+   "title": "APM Terminals Barcelona recibe las dos últimas grúas de muelle encargadas a ZPMC",
+   "url": "https://elmercantil.com/2026/12/23/apm-terminals-barcelona-gruas-zpmc/"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "El Canal Marítimo y Logístico",
+   "published": "2026-12-23",
+   "title": "APM Terminals continúa el plan de modernización de la terminal de Barcelona con la llegada de dos nuevas grúas",
+   "url": "https://www.diarioelcanal.com/apm-terminals-continua-el-plan-de-modernizacion-de-la-terminal-de-barcelona-con-la-llegada-de-dos-nuevas-gruas/"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "El Estrecho Digital",
+   "published": "2026-12-23",
+   "title": "APM Terminals Barcelona incorpora dos nuevas grúas para atender a grandes portacontenedores",
+   "url": "https://www.elestrechodigital.com/2026/12/23/apm-terminals-barcelona-incorpora-dos-nuevas-gruas-para-atender-a-grandes-portacontenedores"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "Alcanzan barcos de hasta 24 filas de contenedores. Descargarlas llevará unos ocho días, mientras sigue la obra del muelle Sur",
+ "summary": "APM Terminals Barcelona ha recibido las dos grúas de muelle que le faltaban del pedido hecho al fabricante chino ZPMC. Se suman a las tres que llegaron en marzo de 2025. Tienen 66 metros de alcance y sirven para barcos de hasta 24 filas de contenedores. Forman parte de un plan de más de 156 millones de euros que incluye la renovación del muelle Sur y termina en el tercer trimestre de 2028.",
+ "tags": [
+  "APM Terminals",
+  "puerto de Barcelona",
+  "ZPMC",
+  "grúas portuarias",
+  "contenedores",
+  "muelle Sur"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras",
+  "empresas"
+ ],
+ "territorios": [
+  "cataluna"
+ ],
+ "timeline": [
+  {
+   "date": "2025-02-07",
+   "text": "APM Terminals anuncia cinco grúas nuevas de ZPMC para Barcelona"
+  },
+  {
+   "date": "2025-03",
+   "text": "Llegan las tres primeras"
+  },
+  {
+   "date": "2025-08",
+   "text": "Empieza la renovación del muelle Sur"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Se conoce la llegada de las dos últimas grúas"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "APM Terminals recibe en Barcelona las dos últimas grúas de muelle de su pedido a ZPMC",
+ "why": "Las grúas y la obra del muelle van juntas: al terminar el plan, la terminal quiere atender dos grandes portacontenedores a la vez."
+}
