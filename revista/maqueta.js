@@ -58,9 +58,23 @@
   window.maquetar = async function () {
     await document.fonts.ready;
     await Promise.all([...document.images].map((i) => i.decode().catch(() => avisos.push("Foto que no carga: " + i.src))));
+    document.querySelectorAll("h1,h2,h3").forEach((h) => { // «C-5» y «N-121-A» no se parten al final de una línea
+      const w = document.createTreeWalker(h, NodeFilter.SHOW_TEXT); let t;
+      while ((t = w.nextNode())) t.data = t.data.replace(/\b([A-Z]{1,3}|\d{1,3})-(?=[0-9A-Z])/g, "$1-\u2060");
+    });
     document.querySelectorAll("article.art").forEach(articulo);
     document.querySelectorAll("[data-qr]").forEach((s) => { const q = qrcode(0, "M"); q.addData(s.dataset.qr); q.make(); s.outerHTML = q.createSvgTag({ cellSize: 2, margin: 0, scalable: true }); });
     document.querySelectorAll(".ajusta").forEach(ajusta);
+    document.querySelectorAll(".lead").forEach((l) => { // la apertura entera: antes que taparla, se aprieta la página y se quita su última frase
+      const mal = () => { const b = l.getBoundingClientRect().bottom + 1; return [...l.querySelectorAll("h1,p,figure")].some((x) => x.getBoundingClientRect().bottom > b); };
+      if (mal()) l.closest(".pag").classList.add("justo");
+      const p = l.querySelector("p");
+      while (mal()) {
+        const f = p.textContent.split(/(?<=[.!?»])\s+(?=[A-ZÁÉÍÓÚÑ«¿¡0-9])/); if (f.length < 2) break;
+        f.pop(); p.textContent = f.join(" ");
+      }
+      if (mal()) avisos.push("La apertura no cabe en su sitio");
+    });
     const pags = [...document.querySelectorAll(".pag")];
     pags.forEach((p, i) => { const s = p.querySelector(".pie strong"); if (s) s.textContent = i + 1;
       const m = p.getBoundingClientRect();

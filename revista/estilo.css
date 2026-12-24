@@ -157,6 +157,7 @@ h1,h2,h3.t,.cifra{font-family:Newsreader,serif;font-weight:600;letter-spacing:-.
 .dcab div:last-child{text-align:right;font:400 7.2pt/1.45 Mono}
 .dcab div:last-child b{display:block;font:700 11pt/1.15 Newsreader}
 .lead{display:grid;grid-template-columns:88mm 1fr;gap:6mm;margin-top:4.5mm;flex:1 1 auto;min-height:62mm}
+.lead.sinfoto{grid-template-columns:1fr;min-height:0}.lead.sinfoto h1{font-size:28pt}
 .lead .foto{height:100%;min-height:0;display:flex;flex-direction:column;background:none}
 .lead .foto img{flex:1;min-height:0}
 .lead h1{font-size:21.5pt;line-height:1.03;margin:1.6mm 0 2.6mm}
@@ -171,6 +172,7 @@ h1,h2,h3.t,.cifra{font-family:Newsreader,serif;font-weight:600;letter-spacing:-.
 .seg h2{font-size:12.6pt;line-height:1.08;margin:1mm 0 1.4mm}
 .seg p{font-size:8pt;line-height:1.38;color:var(--texto2)}
 .seg img{width:100%;height:25mm;object-fit:cover;margin-bottom:1.8mm;display:block}
+.justo .seg img{height:19mm}.justo .lead h1{font-size:19.5pt}
 .dos{display:grid;grid-template-rows:minmax(0,1fr);grid-template-columns:1fr 58mm;gap:7mm;flex:1;min-height:0;margin-top:4mm}
 .col{display:flex;flex-direction:column;min-height:0;gap:4mm}
 .ana{background:var(--azul);color:#fff;padding:5mm 5.5mm;flex:none}
