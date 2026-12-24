@@ -101,7 +101,9 @@ def huella(em):
     vacia = {"semana": None, "preguntas": 0, "citas": 0}
     if not em.get("huella"):
         return 200, vacia
-    ult = BD.leer("seo_llm", select="ronda", error="is.null", order="ronda.desc", limit="1")
+    # la ronda de esta semana se va haciendo cada día (cambio rendimiento-diario): se da la última que ya está entera
+    entera = (datetime.date.today() - datetime.timedelta(days=6)).isoformat()
+    ult = BD.leer("seo_llm", select="ronda", error="is.null", ronda="lte." + entera, order="ronda.desc", limit="1")
     if not ult:
         return 200, vacia
     filas = BD.leer("seo_llm", select="marcas,cita_moticias", ronda="eq." + ult[0]["ronda"], error="is.null", limit="1000")

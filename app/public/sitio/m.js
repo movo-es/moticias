@@ -371,6 +371,12 @@
     try { if (navigator.sendBeacon && navigator.sendBeacon(API + "/api/gestor?a=evento", new Blob([cuerpo], {type: "text/plain"}))) return; } catch (e) {}
     try { fetch(API + "/api/gestor?a=evento", {method: "POST", body: cuerpo, keepalive: true, mode: "no-cors"}); } catch (e) {}
   }
+  // Una lectura por página abierta (cambio rendimiento-diario, 24-12-2026): solo el recuento, sin cookies ni nada de quien lee.
+  // Si la página se precarga sin verse, cuenta cuando se ve.
+  if (!d.querySelector(".error-page, .error-content")) {
+    if (d.visibilityState === "visible") contar("pagina", "", "p");
+    else d.addEventListener("visibilitychange", function ver() { if (d.visibilityState === "visible") { d.removeEventListener("visibilitychange", ver); contar("pagina", "", "p"); } });
+  }
   function datos(el) {
     if (el.hasAttribute("data-mtx")) return [el.getAttribute("data-mtx"), el.getAttribute("data-mtx-h")];
     return ["caja:" + el.getAttribute("data-producto"), "texto-" + (el.getAttribute("data-posicion") || "estandar")];

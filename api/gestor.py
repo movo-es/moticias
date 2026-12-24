@@ -47,6 +47,7 @@ import prensa as PR  # noqa: E402  (prensa: medios, periodistas, envíos y cober
 import tipos as T  # noqa: E402
 import agenda_gestor as AG  # noqa: E402  (agenda de eventos: openspec agenda-de-eventos)
 import compartir as CP  # noqa: E402  (botón «Compartir en LinkedIn» de cada pieza; openspec compartir-en-linkedin)
+import rendimiento as RE  # noqa: E402  (rendimiento, repaso diario y correo semanal; openspec rendimiento-diario)
 import buscadores as BU  # noqa: E402  (aviso a Bing de lo recién publicado; openspec aviso-a-buscadores)
 import iq as IQ  # noqa: E402  (Transport IQ, la sección «Suscriptores»; openspec transport-iq-suscriptores)
 import restaurar as RS  # noqa: E402  (restauración desde el gestor; openspec restaurar-copia)  (tipos de contenido: marca y rel en un solo sitio; openspec tipos-de-contenido)
@@ -1246,12 +1247,12 @@ def _anotar_fotos():
         return False
 
 
-def _subir(a, v, estado=None):
+def _subir(a, v, estado=None, conservar_destacado=False):
     url, key = os.environ.get("GHOST_URL"), os.environ.get("GHOST_ADMIN_KEY")
     if not url or not key or ":" not in key:
         return False, "sin clave de Ghost en el gestor: se verá en la próxima publicación"
     try:
-        res, err = (G.publicar_con_estado(a, v, url.rstrip("/"), key, estado) if estado else G.republicar(a, v, url.rstrip("/"), key))
+        res, err = (G.publicar_con_estado(a, v, url.rstrip("/"), key, estado) if estado else G.republicar(a, v, url.rstrip("/"), key, conservar_destacado=conservar_destacado))
     except Exception as e:  # noqa: BLE001
         return False, "Ghost: %s" % e
     if err:
@@ -2613,12 +2614,252 @@ def seo_panel():
             filas = BD.leer("seo_llm", select="ronda,modelo,pregunta_n,pregunta,cita_moticias,marcas,error,citas", order="ronda.desc", limit="400")
             rondas = sorted({f["ronda"] for f in filas}, reverse=True)[:2]
             for r in rondas:
-                fs = [f for f in filas if f["ronda"] == r]
+                fs = _sin_repetir([f for f in filas if f["ronda"] == r])
                 out["rondas"].append({"ronda": r, "resumen": SEO.resumen(fs), "detalle": fs if r == rondas[0] else None})
-            out["cambios"] = BD.leer("seo_cambios", select="id,pieza,tipo,antes,despues,estado,quien,creado_at", order="creado_at.desc", limit="40")
+            out["cambios"] = BD.leer("seo_cambios", select="id,pieza,tipo,antes,despues,estado,quien,creado_at", order="creado_at.desc", limit="300")
         except BD.ErrorBD as e:
             out["error_bd"] = str(e)
+        try:
+            out["rendimiento"] = {k: x for k, x in rendimiento_ahora(v).items() if k != "_paginas"}
+            inf = BD.leer("seo_informes", select="dia,tipo,estado,datos", order="dia.desc,tipo.asc", limit="14")
+            out["informes"] = [{"dia": i["dia"], "tipo": i["tipo"], "estado": i["estado"], "repaso": (i.get("datos") or {}).get("repaso"),
+                                "enviado_a": (i.get("datos") or {}).get("enviado_a")} for i in inf]
+            out["semanal_para"] = _ajuste("semanal_para") or []
+        except (BD.ErrorBD, KeyError, ValueError) as e:
+            out["error_rendimiento"] = str(e)[:200]
     return out
+
+
+def _sin_repetir(filas):
+    """Una respuesta por asistente y pregunta: si una falló y se repitió, vale la buena."""
+    mejor = {}
+    for f in filas:
+        k = (f["modelo"], f.get("pregunta_n") or f.get("pregunta"))
+        if k not in mejor or (mejor[k].get("error") and not f.get("error")):
+            mejor[k] = f
+    return list(mejor.values())
+
+
+# ---------- rendimiento, repaso diario y correo semanal (cambio rendimiento-diario, 24-12-2026; migración 024) ----------
+def _ajuste(clave):
+    f = BD.leer("seo_ajustes", select="valor", clave="eq." + clave, limit="1")
+    return f[0]["valor"] if f else None
+
+
+def _hoy_madrid():
+    from zoneinfo import ZoneInfo
+    return datetime.datetime.now(ZoneInfo("Europe/Madrid")).date()
+
+
+def _asistentes():
+    """La última ronda de preguntas a los asistentes que ya está entera (la de esta semana se va haciendo cada día)."""
+    tope = (datetime.date.today() - datetime.timedelta(days=6)).isoformat()
+    ult = BD.leer("seo_llm", select="ronda", error="is.null", ronda="lte." + tope, order="ronda.desc", limit="1")
+    if not ult:
+        return None
+    fs = [f for f in _sin_repetir(BD.leer("seo_llm", select="modelo,pregunta_n,cita_moticias,error", ronda="eq." + ult[0]["ronda"], limit="500")) if not f.get("error")]
+    return {"ronda": ult[0]["ronda"], "preguntas": len(fs), "citan": sum(1 for f in fs if f.get("cita_moticias"))}
+
+
+def rendimiento_ahora(v, arts=None):
+    hoy = _hoy_madrid()
+    datos = BD.peticion("POST", "rpc/rendimiento_datos", cuerpo={"p_desde": (hoy - datetime.timedelta(days=35)).isoformat(), "p_hasta": hoy.isoformat()})
+    return RE.calcular(datos, arts or SEO.articulos(), RE.ajustes(v), hoy, _asistentes(),
+                       {"bing": bool(os.environ.get("BING_WEBMASTER_KEY")), "google": bool(os.environ.get("GSC_CLIENT_EMAIL") and os.environ.get("GSC_PRIVATE_KEY"))})
+
+
+def _traer_buscadores(v):
+    """Guarda lo que dicen Bing y Google. Que uno falle no para el repaso: se apunta."""
+    out, sitio = {}, "https://%s/" % v.get("domain", "www.moticias.com")
+    desde = (datetime.date.today() - datetime.timedelta(days=60)).isoformat()
+    lectores = []
+    if os.environ.get("BING_WEBMASTER_KEY"):
+        lectores.append(("bing", lambda: RE.leer_bing(os.environ["BING_WEBMASTER_KEY"].strip(), sitio)))
+    if os.environ.get("GSC_CLIENT_EMAIL") and os.environ.get("GSC_PRIVATE_KEY"):
+        lectores.append(("google", lambda: RE.leer_google(os.environ["GSC_CLIENT_EMAIL"].strip(), os.environ["GSC_PRIVATE_KEY"], sitio)))
+    for nombre, lee in lectores:
+        try:
+            filas = [f for f in lee() if f["dia"] >= desde]
+            for i in range(0, len(filas), 500):
+                BD.peticion("POST", "buscador_diario", {"on_conflict": "fuente,clase,dia,clave"}, filas[i:i + 500], prefer="resolution=merge-duplicates,return=minimal")
+            out[nombre] = {"ok": True, "filas": len(filas)}
+        except Exception as e:  # noqa: BLE001
+            out[nombre] = {"ok": False, "error": str(e)[:200]}
+    return out
+
+
+def _subir_pendientes(ids, v, hasta):
+    """Sube a la web las piezas arregladas mientras quede tiempo. Devuelve (las que faltan, fallos)."""
+    faltan, fallos = list(ids), []
+    while faltan and time.time() < hasta:
+        pid = faltan.pop(0)
+        a, _ = leer(_ruta_pieza(pid))
+        if not a or a.get("status") != "publicado":
+            continue
+        ok, det = _subir(a, v, conservar_destacado=True)
+        if not ok:
+            fallos.append({"pieza": pid, "error": str(det)[:160]})
+    return faltan, fallos
+
+
+def _arreglar(plan, v, clave, hasta):
+    """Aplica el plan del día en un solo commit y lo apunta. Devuelve (hechos, avisos)."""
+    piezas, hechos, avisos = {}, [], []
+    for x in plan:
+        pid, tipo = x["pieza"], x["tipo"]
+        if time.time() > hasta:
+            avisos.append("sin tiempo para %s de %s" % (tipo, pid))
+            continue
+        if pid not in piezas:
+            a, sha = leer(_ruta_pieza(pid))
+            if not a or not sha or a.get("status") != "publicado":
+                continue
+            piezas[pid] = [a, sha, False]
+        a = piezas[pid][0]
+        valor = x.get("valor")
+        if valor is None:
+            if not clave:
+                avisos.append("sin IA: %s de %s" % (tipo, pid))
+                continue
+            try:
+                valor = SEO.proponer_ia(a, tipo, clave)
+            except Exception as e:  # noqa: BLE001  (una propuesta mala o una IA caída no para las demás)
+                avisos.append("%s de %s: %s" % (tipo, pid, str(e)[:120]))
+                continue
+        if not valor or valor == a.get(tipo):
+            continue
+        antes, a[tipo] = a.get(tipo), valor
+        piezas[pid][2] = True
+        hechos.append({"pieza": pid, "tipo": tipo, "antes": antes, "despues": valor, "titulo": a.get("title"), "motivo": x["motivo"]})
+    cambiadas = {p: x for p, x in piezas.items() if x[2]}
+    if not cambiadas:
+        return [], avisos
+    ok, det = _commit_lote([{"ruta": _ruta_pieza(p), "base": sha, "texto": json.dumps(a, ensure_ascii=False, indent=1, sort_keys=True) + "\n"}
+                            for p, (a, sha, _) in cambiadas.items()], "Repaso diario de SEO: %d arreglos en %d piezas" % (len(hechos), len(cambiadas)),
+                           "G. Jordan", "redaccion@moticias.com", rutas=("data/articles/",))
+    if not ok:
+        raise RuntimeError("no se pudo guardar: %s" % det)
+    filas = BD.insertar("seo_cambios", [{"pieza": h["pieza"], "tipo": h["tipo"], "antes": h["antes"], "despues": h["despues"], "estado": "aplicado",
+                                         "quien": RE.QUIEN, "nota": h["motivo"][:300]} for h in hechos])
+    for h, f in zip(hechos, filas):
+        h["id"] = f["id"]
+    return hechos, avisos
+
+
+def repaso_diario(cab, ahora=None):
+    """Una vez al día: trae las cifras, mira qué sube y qué cae, arregla lo que puede arreglar solo y deja el informe. El cron pasa
+    cada hora: si ya está hecho solo termina de subir lo que quedara; si falló, lo repite (tres veces como mucho)."""
+    v, inicio = vertical(), time.time()
+    if not RE.ajustes(v)["activo"]:
+        return {"ok": True, "nada": "apagado"}
+    dia = _hoy_madrid().isoformat()
+    utc = datetime.datetime.now(datetime.timezone.utc)
+    f = BD.leer("seo_informes", select="estado,datos,creado_at", dia="eq." + dia, tipo="eq.diario")
+    previo = (f[0].get("datos") or {}) if f else {}
+    guardar = lambda estado, datos: BD.actualizar("seo_informes", {"dia": "eq." + dia, "tipo": "eq.diario"}, {"estado": estado, "datos": datos})  # noqa: E731
+    if f and f[0]["estado"] == "hecho":
+        por_subir = (previo.get("repaso") or {}).get("por_subir") or []
+        if not por_subir:
+            return {"ok": True, "nada": "el repaso de hoy ya está hecho"}
+        quedan, fallos = _subir_pendientes(por_subir, v, inicio + 200)
+        previo["repaso"].update(por_subir=quedan, fallos_web=(previo["repaso"].get("fallos_web") or []) + fallos)
+        guardar("hecho", previo)
+        return {"ok": True, "subidas": len(por_subir) - len(quedan), "quedan": len(quedan)}
+    intentos = int(previo.get("intentos") or 0) + 1
+    if f:
+        reciente = (utc - datetime.datetime.fromisoformat(f[0]["creado_at"].replace("Z", "+00:00"))).total_seconds() < 900
+        if intentos > 3 or (f[0]["estado"] == "en_curso" and reciente):
+            return {"ok": f[0]["estado"] != "fallo", "nada": "en curso o sin más intentos"}
+        guardar("en_curso", {"intentos": intentos})
+    else:
+        BD.insertar("seo_informes", {"dia": dia, "tipo": "diario", "datos": {"intentos": intentos}})  # si otra pasada se adelanta, la base lo rechaza
+    try:
+        aj, arts = RE.ajustes(v), SEO.articulos()
+        fuentes = _traer_buscadores(v)
+        r = rendimiento_ahora(v, arts)
+        cambios = BD.leer("seo_cambios", select="pieza,tipo,estado,nota,creado_at", order="creado_at.desc", limit="1000")
+        # lo que una persona deshizo o escribió a mano no se vuelve a tocar, por antiguo que sea
+        cambios += BD.leer("seo_cambios", select="pieza,tipo,estado,nota,creado_at", quien="neq." + RE.QUIEN, order="creado_at.desc", limit="1000")
+        cambios += BD.leer("seo_cambios", select="pieza,tipo,estado,nota,creado_at", estado="eq.deshecho", order="creado_at.desc", limit="1000")
+        plan = RE.elegir_arreglos(arts, r, cambios, aj, _hoy_madrid())
+        hechos, avisos = _arreglar(plan, v, SEO._clave(cab), inicio + 130)
+        por_subir, fallos = _subir_pendientes(list(dict.fromkeys(h["pieza"] for h in hechos)), v, inicio + 240)
+        r.pop("_paginas", None)
+        r["repaso"] = {"hechos": [{k: h.get(k) for k in ("id", "pieza", "tipo", "titulo", "motivo")} for h in hechos], "avisos": avisos,
+                       "por_subir": por_subir, "fallos_web": fallos, "fuentes": fuentes}
+        r["intentos"] = intentos
+        guardar("hecho", r)
+        malas = ["%s: %s" % (k, x["error"]) for k, x in fuentes.items() if not x["ok"]]
+        if malas:
+            _avisar_sistema(v, "El repaso diario no pudo leer un buscador", "; ".join(malas))
+        return {"ok": True, "arreglos": len(hechos), "por_subir": len(por_subir), "fallos_web": fallos, "avisos": avisos, "fuentes": fuentes}
+    except Exception as e:  # noqa: BLE001
+        guardar("fallo", {"intentos": intentos, "error": str(e)[:300]})
+        if intentos >= 3:
+            _avisar_sistema(v, "El repaso diario de SEO ha fallado hoy", str(e)[:300])
+        return {"ok": False, "error": str(e)[:300]}
+
+
+def _avisar_sistema(v, asunto, texto):
+    M.enviar_correo("MOTICIAS · " + asunto, "<p>%s</p><p>Panel: <a href='%s'>%s</a></p>" % (html_esc(texto), RE.enlace(), RE.enlace()), M.para_sistema(v), M.remitentes_avisos(v))
+
+
+def informe_semanal(ahora=None):
+    """El correo de los miércoles por la tarde, una vez por semana, o en cuanto se pide («semanal_pedido»). A quién va lo dice la
+    base privada (seo_ajustes.semanal_para), nunca el repositorio."""
+    ahora = ahora or datetime.datetime.now(datetime.timezone.utc)
+    pedido = bool(_ajuste("semanal_pedido"))
+    if not pedido and not (ahora.weekday() == 2 and ahora.hour >= 15):
+        return {"ok": True, "nada": "hoy no toca"}
+    para, dia = _ajuste("semanal_para") or [], _hoy_madrid().isoformat()
+    f = BD.leer("seo_informes", select="estado,datos", dia="eq." + dia, tipo="eq.semanal")
+    if not para or (not pedido and f and f[0]["estado"] == "hecho"):
+        return {"ok": True, "nada": "ya enviado o sin destinatario"}
+    v, arts = vertical(), SEO.articulos()
+    r = rendimiento_ahora(v, arts)
+    r.pop("_paginas", None)
+    cs = BD.leer("seo_cambios", select="id,pieza,tipo,despues", quien="eq." + RE.QUIEN, estado="eq.aplicado", order="creado_at.desc", limit="300",
+                 creado_at="gte." + (ahora - datetime.timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%SZ"))
+    for c in cs:
+        c["titulo"] = (arts.get(c["pieza"]) or {}).get("title") or c["pieza"]
+    asunto, cuerpo = RE.correo_semanal(r, cs, ahora)
+    if pedido:  # se quita antes de enviar: mejor un correo de menos que dos
+        BD.actualizar("seo_ajustes", {"clave": "eq.semanal_pedido"}, {"valor": False})
+    ok, det = M.enviar_correo(asunto, cuerpo, para, M.remitentes_avisos(v))
+    BD.upsert("seo_informes", {"dia": dia, "tipo": "semanal", "estado": "hecho" if ok else "fallo", "datos": dict(r, enviado_a=para, detalle=str(det)[:200])}, "dia,tipo")
+    if not ok:
+        _avisar_sistema(v, "El informe semanal no salió", str(det)[:300])
+    return {"ok": ok, "detalle": str(det)[:200]}
+
+
+def bateria_diaria(clave, maximo=8):
+    """La ronda semanal de preguntas a los asistentes, repartida: cada día unas pocas de las que falten (mismo gasto que antes)."""
+    if not clave or not BD.configurada():
+        return {"ok": False, "error": "falta la clave de la IA o la base privada"}
+    cfg, hoy = vertical().get("seo") or {}, datetime.date.today()
+    ronda = (hoy - datetime.timedelta(days=(hoy.weekday() + 1) % 7)).isoformat()
+    filas = BD.leer("seo_llm", select="modelo,pregunta_n,error", ronda="eq." + ronda, limit="500")
+    hechas = {(f["modelo"], f["pregunta_n"]) for f in filas if not f.get("error")}
+    veces = {}
+    for f in filas:
+        veces[(f["modelo"], f["pregunta_n"])] = veces.get((f["modelo"], f["pregunta_n"]), 0) + 1
+    faltan = [(n, q, m) for n, q in enumerate(cfg.get("preguntas") or [], 1) for m in cfg.get("modelos") or []
+              if (m["id"], n) not in hechas and veces.get((m["id"], n), 0) < 3][:maximo]
+    if not faltan:
+        return {"ok": True, "ronda": ronda, "nada": "la ronda de esta semana ya está completa"}
+    from concurrent.futures import ThreadPoolExecutor
+
+    def una(t):
+        out = []
+        SEO.bateria(clave, ronda, [t[2]], [t[1]], guardar=out.append)
+        out[0]["pregunta_n"] = t[0]
+        return out[0]
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        nuevas = list(ex.map(una, faltan))
+    # todas las filas con las mismas columnas: PostgREST rechaza un lote desigual
+    cols = {k for f in nuevas for k in f}
+    BD.insertar("seo_llm", [{k: f.get(k) for k in cols} for f in nuevas])
+    return {"ok": True, "ronda": ronda, "hechas": len(nuevas), "fallos": sum(1 for f in nuevas if f.get("error"))}
 
 
 def _seo_aplicar(ses, pid, tipo, valor, antes=None, nota=None):
@@ -2635,7 +2876,7 @@ def _seo_aplicar(ses, pid, tipo, valor, antes=None, nota=None):
     ok, det = escribir(ruta, a, sha, "SEO: %s de %s (%s)" % (tipo, pid, ses["nombre"]))
     if not ok:
         return 502, {"error": det}
-    g_ok, g = _subir(a, vertical())
+    g_ok, g = _subir(a, vertical(), conservar_destacado=True)  # lo de buscadores no mueve la portada
     fila = None
     try:
         fila = BD.insertar("seo_cambios", {"pieza": pid, "tipo": tipo, "antes": previo if antes is None else antes, "despues": valor, "estado": "aplicado",
@@ -2686,6 +2927,17 @@ def seo_accion(ses, d, cab):
             if not valor or (lim and len(valor) > lim):
                 return 400, {"error": "tiene que tener entre 1 y %s caracteres" % lim}
         return _seo_aplicar(ses, c["pieza"], c["tipo"], valor, nota="editado a mano")
+    if op == "semanal_para":  # a quién va el correo de los miércoles (se guarda en la base privada)
+        para = [x.strip().lower() for x in re.split(r"[,;\s]+", str(d.get("para") or "")) if x.strip()]
+        if not para or len(para) > 5 or any(not re.fullmatch(r"[^@\s]+@[^@\s]+\.[a-z]{2,}", x) for x in para):
+            return 400, {"error": "escribe entre uno y cinco correos válidos, separados por comas"}
+        BD.upsert("seo_ajustes", {"clave": "semanal_para", "valor": para}, "clave")
+        BD.registrar(ses["nombre"], "seo_semanal_para", None, {"n": len(para)})
+        return 200, {"ok": True, "para": para}
+    if op == "semanal_ahora":
+        BD.upsert("seo_ajustes", {"clave": "semanal_pedido", "valor": True}, "clave")
+        r = informe_semanal()
+        return (200 if r.get("ok") else 502), dict(r, **({} if r.get("ok") else {"error": r.get("detalle") or "no salió"}))
     if op == "bateria":  # un modelo por llamada (cada llamada cabe en el tiempo de una función)
         return seo_bateria(d.get("modelo"), SEO._clave(cab))
     return 400, {"error": "acción desconocida"}
@@ -3216,12 +3468,26 @@ class handler(BaseHTTPRequestHandler):
             if not sec or not hmac.compare_digest(self.headers.get("Authorization") or "", "Bearer " + sec):
                 return self._enviar(401, {"error": "solo el cron"})
             return self._enviar(200, copias_vigilar())
-        if a == "seo_bateria":  # Vercel Cron (domingos, cuatro pasadas): un modelo de la batería de asistentes por pasada
+        if a == "rendimiento":  # Vercel Cron (cada hora de 5 a 17 UTC): repaso diario y, los miércoles por la tarde, el correo
             sec = os.environ.get("CRON_SECRET")
             if not sec or not hmac.compare_digest(self.headers.get("Authorization") or "", "Bearer " + sec):
                 return self._enviar(401, {"error": "solo el cron"})
-            st, r = seo_bateria(None, SEO._clave(self._cab()))
-            return self._enviar(st, r)
+            out = {}
+            for nombre, hace in (("semanal", informe_semanal), ("diario", lambda: repaso_diario(self._cab()))):
+                try:
+                    out[nombre] = hace()
+                except Exception as e:  # noqa: BLE001
+                    out[nombre] = {"ok": False, "error": str(e)[:300]}
+            print("rendimiento · " + json.dumps(out, ensure_ascii=False)[:1500], flush=True)
+            return self._enviar(200, out)
+        if a == "seo_bateria":  # Vercel Cron (cada día): unas pocas preguntas de la ronda semanal a los asistentes
+            sec = os.environ.get("CRON_SECRET")
+            if not sec or not hmac.compare_digest(self.headers.get("Authorization") or "", "Bearer " + sec):
+                return self._enviar(401, {"error": "solo el cron"})
+            try:
+                return self._enviar(200, bateria_diaria(SEO._clave(self._cab())))
+            except Exception as e:  # noqa: BLE001
+                return self._enviar(200, {"ok": False, "error": str(e)[:300]})
         if a == "aplicar_buzon":  # Vercel Cron (cada 10 min): sube a main lo que las tareas dejaron en el buzón (migración 008)
             sec = os.environ.get("CRON_SECRET")
             if not sec or not hmac.compare_digest(self.headers.get("Authorization") or "", "Bearer " + sec):
@@ -3471,6 +3737,9 @@ class handler(BaseHTTPRequestHandler):
                 return self._enviar(403 if "token" in str(e) else 502, {"error": str(e)[:200]})
             return self._enviar(200, {"ok": True, "id": fila})
         if a == "evento":  # pública: visualizaciones y clics que manda el script de moticias.com (sendBeacon, texto plano)
+            if d.get("t") == "p":  # una lectura de página: solo se suma a su recuento del día
+                RE.visita(d, self.headers.get("User-Agent"))
+                return self._enviar(204, {}, cors="*")
             S.evento(d, self.headers.get("User-Agent"))
             S.evento_ampliado(d, self.headers.get("User-Agent"))
             return self._enviar(204, {}, cors="*")

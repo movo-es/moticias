@@ -15,6 +15,7 @@ def leer(tabla, **f):
         if k in ("select", "order", "limit", "offset"): continue
         if v.startswith("eq."): r = [x for x in r if str(x.get(k)) == v[3:]]
         elif v.startswith("gte."): r = [x for x in r if x[k] >= v[4:]]
+        elif v.startswith("lte."): r = [x for x in r if x[k] <= v[4:]]
         elif v == "is.null": r = [x for x in r if x.get(k) is None]
         elif v == "not.like.int-*": r = [x for x in r if not x[k].startswith("int-")]
         else: raise AssertionError(v)
@@ -87,8 +88,8 @@ def test_titulares():
 def test_huella():
     assert pide("GET", "emisores/movo/huella") == (200, {"semana": None, "preguntas": 0, "citas": 0})
     a = lambda r, m, e=None, c=False: {"ronda": r, "marcas": {"movo": {"mencion": m}}, "error": e, "cita_moticias": c}
-    B["seo_llm"] = [a("2026-12-13", True), a("2026-12-20", True), a("2026-12-20", False, c=True), a("2026-12-20", True, "fallo")]
-    assert pide("GET", "emisores/movo/huella")[1] == {"semana": "2026-12-14", "preguntas": 2, "citas": 1}
+    B["seo_llm"] = [a("2026-11-29", True), a("2026-12-06", True), a("2026-12-06", False, c=True), a("2026-12-06", True, "fallo"), a(M.datetime.date.today().isoformat(), True)]  # la de esta semana, a medias, no cuenta
+    assert pide("GET", "emisores/movo/huella")[1] == {"semana": "2026-11-30", "preguntas": 2, "citas": 1}
     assert pide("GET", "emisores/moticias/huella")[1]["citas"] == 1
     assert pide("GET", "emisores/buq/huella")[1] == {"semana": None, "preguntas": 0, "citas": 0}
 def test_repercusion():

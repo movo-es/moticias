@@ -1,0 +1,10 @@
+- [x] 1.1 Migración 024, aplicada dos veces en un Postgres local y con los permisos comprobados.
+- [x] 1.2 Recuento de lecturas en `m.js` y en `/api/gestor?a=evento`.
+- [x] 1.3 Lectura de Bing y de Google Search Console.
+- [x] 2.1 Cálculo de lo que triunfa, sube y cae, con recomendaciones (`src/rendimiento.py`).
+- [x] 2.2 Pestaña «Rendimiento y SEO», mirada a 390 y a 1.200 px.
+- [x] 3.1 Repaso diario con informe, reintentos y aviso a sistema si falla.
+- [x] 3.2 Correo de los miércoles, a mano desde el panel y con destinatario en la base privada.
+- [x] 3.3 Ronda de asistentes repartida por días; la puerta de la agencia da la última ronda entera.
+- [x] 4.1 `tests/test_rendimiento.py` (14 pruebas) y todas las demás en verde.
+- La primera pasada en la web, la conexión con Google y medir el efecto de los arreglos van a `docs/PENDIENTE.md`.

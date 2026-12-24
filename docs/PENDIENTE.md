@@ -16,8 +16,11 @@ Lista de pendientes del proyecto (norma del centro, 07-12-2026): al fusionar un 
 - Comprobar que reciben correo redaccion@moticias.com y prensa@moticias.com (de `publicar-en-ghost-v1`); privacidad@avionline.es ya recibe (comprobado el 22-12-2026).
 - Primer envío de prueba de la base de prensa a una dirección propia (de `prensa-y-medios`).
 - Copia de seguridad en el Mac: no consta ninguna (tabla `copias_registro` vacía el 22-12-2026).
+- Conectar Google Search Console con el panel (de `rendimiento-diario`): cuenta de servicio que crea Rainer; hasta entonces no hay clics ni búsquedas de Google.
+- Primera pasada del repaso diario y primer informe por correo, mirados en la web (de `rendimiento-diario`).
 
 ## Mejoras para más adelante
+- Medir si los arreglos del repaso funcionan, comparando 14 días antes y 14 después de cada uno, desde mediados de enero de 2027 (de `rendimiento-diario`).
 - Alta gratuita con consentimientos separados y tema de Ghost versionado en `ghost/theme/` (de `publicar-en-ghost-v1`).
 - Partir el índice del buscador por años al pasar de 2 MB, previsto para 2028 (de `navegacion-y-buscador`).
 - Al abrir buq.es al público: activar su marca en `grupo.marcas` y publicar `src/ghost_grupo.py` (de `seguimiento-y-seo`).

@@ -158,6 +158,14 @@ details summary{cursor:pointer;color:var(--mute);font-size:14px;padding:6px 0}
 .q-ops{display:flex;flex-wrap:wrap;gap:6px}.q-op{border:1px solid var(--line);background:#fff;border-radius:14px;padding:5px 11px;font-size:14px}.q-op.on{background:var(--ink);color:#fff;border-color:var(--ink)}.q-op:disabled{opacity:.45}
 .q-pie{display:flex;gap:8px;margin-top:16px}.q-pie button{flex:1}
 body.q-con-bloque{padding-bottom:80px}
+/* rendimiento-diario (24-12-2026) */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:14px 0}
+.kpi{border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:2px;font-size:13px}.kpi b{font-size:26px;line-height:1.15;font-variant-numeric:tabular-nums}
+.sube{color:#1c6b4a;white-space:nowrap}.baja{color:#a12b2b;white-space:nowrap}
+.barras{margin:14px 0 0}.barras div{display:flex;align-items:flex-end;gap:2px;height:90px;border-bottom:1px solid var(--line);margin-top:6px}.barras i{flex:1;max-width:36px;background:#1c6b4a;border-radius:3px 3px 0 0}.barras p{display:flex;justify-content:space-between;margin:4px 0 0;font-size:12px}
+.orig{display:grid;grid-template-columns:minmax(110px,34%) 1fr auto;gap:10px;align-items:center;padding:6px 0;font-size:14px}.orig i{height:8px;background:var(--line);border-radius:4px;overflow:hidden}.orig u{display:block;height:100%;background:#1c6b4a}
+.tseo{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}.tseo th,.tseo td{padding:6px 4px;border-top:1px solid var(--line);text-align:right}.tseo th:first-child,.tseo td:first-child{text-align:left}
+a.b2{text-decoration:none;display:inline-block}.paso.aqui{outline:2px solid #1c6b4a;outline-offset:4px;border-radius:6px}
 </style>
 </head>
 <body>
@@ -171,7 +179,7 @@ body.q-con-bloque{padding-bottom:80px}
       <button class="on" data-v="piezas"><b>Piezas</b><small>Lo publicado y lo que falta por salir</small></button>
       <button data-v="noticia" hidden><b>Nueva noticia</b><small>Pega un texto o un enlace y la redacción escribe la pieza</small></button>
       <button data-v="agenda" hidden><b>Agenda</b><small>Ferias, congresos y jornadas de la agenda de eventos</small></button>
-      <button data-v="seo" hidden><b>SEO</b><small>Buscadores y asistentes de IA: qué mejorar</small></button>
+      <button data-v="seo" hidden><b>Rendimiento y SEO</b><small>Qué triunfa, qué cae y qué sube; buscadores y asistentes de IA</small></button>
     </div></details>
     <details class="grupo" data-grupo="comercial"><summary>Comercial</summary><div class="hoja">
       <button data-v="anuncios"><b>Publicidad</b><small>Cajas de publicidad y patrocinio, con su seguimiento</small></button>
@@ -755,8 +763,43 @@ function qBloque(xs){
 
 // ---------- Panel SEO y asistentes de IA (cambio panel-seo-llm, 16-11-2026) ----------
 const SEO_TIPO = {seo_title: "Título para buscadores", seo_description: "Descripción para buscadores", relacionadas: "Piezas relacionadas (enlaces internos)", marcado: "Marcado de datos", texto: "Texto de la pieza"};
+// Rendimiento (cambio rendimiento-diario, 24-12-2026): qué se lee, qué sube, qué cae, qué conviene hacer y lo que arregló hoy el repaso.
+const nES = x => x === null || x === undefined ? "—" : Number(x).toLocaleString("es-ES", {maximumFractionDigits: 1, useGrouping: "always"});
+const diaES = s => new Date(s + "T12:00").toLocaleDateString("es-ES", {day: "numeric", month: "short"});
+const pctES = p => p === null || p === undefined ? "" : ` <span class="${p >= 0 ? "sube" : "baja"}">${p > 0 ? "▲ +" : p < 0 ? "▼ " : ""}${nES(p)} %</span>`;
+function htmlRendimiento(d){
+  const r = d.rendimiento;
+  if (!r) return `<div class="card"><h1>Rendimiento y SEO</h1><p class="warn">No he podido leer las cifras: ${E(d.error_rendimiento || d.error_bd || "la base privada no responde")}</p></div>`;
+  const n = r.dias_comparados, G = (r.buscadores || {}).google, B = (r.buscadores || {}).bing, A = r.asistentes;
+  const kpi = (t, v, p) => `<div class="kpi"><small>${t}</small><b>${v}</b><span>${p}</span></div>`;
+  const busca = (nom, x, falta) => kpi("Clics desde " + nom, x ? nES(x.clics) : "—", x ? (pctES(x.pct) || "") + ` ${nES(x.apariciones)} apariciones` : falta);
+  const pieza = (f, extra) => `<div class="paso" style="display:block"><b>${E(f.titulo)}</b><div style="font-size:14px">${extra}</div><p class="row" style="margin:6px 0 0"><a class="b2" href="https://www.moticias.com${E(f.pagina)}" target="_blank" rel="noopener">Leer</a>${f.pieza ? `<a class="b2" href="?pieza=${encodeURIComponent(f.pieza)}">Abrir en el gestor</a>` : ""}${f.pieza && f.normal === false ? `<a class="b2" href="?pieza=${encodeURIComponent(f.pieza)}&accion=ia">Darle otro enfoque</a>` : ""}</p></div>`;
+  const lect = f => `${nES(f.lecturas)} lecturas${f.antes !== null && f.antes !== undefined ? ` <span class="mute">(antes ${nES(f.antes)})</span>` : ""}${pctES(f.pct)}${f.origen ? ` <span class="mute">· origen principal: ${E(f.origen)}</span>` : ""}`;
+  const lista = (t, sub, fs, vacio, ex) => { const h = fs.map(f => pieza(f, ex(f))); return `<div class="card"><h2>${t}</h2><p class="mute">${sub}</p>${h.length ? h.slice(0, 5).join("") + (h.length > 5 ? `<details><summary>Ver ${h.length - 5} más</summary>${h.slice(5).join("")}</details>` : "") : `<p>${vacio}</p>`}</div>`; };
+  const max = Math.max(1, ...r.por_dia.map(x => x.n)), ptot = Math.max(1, ...r.origenes.map(o => o.lecturas));
+  const inf = (d.informes || []).find(i => i.tipo === "diario"), rep = inf && inf.repaso, sem = (d.informes || []).find(i => i.tipo === "semanal" && i.estado === "hecho");
+  const caidas = r.caen.filter(f => !f.normal), normales = r.caen.length - caidas.length;
+  const espera = "Las subidas y caídas salen cuando haya cinco días completos contados.";
+  const bus = [];
+  for (const [nom, x] of [["Google", G], ["Bing", B]]) if (x) { x.caen.forEach(f => bus.push([-1, nom, f])); x.suben.forEach(f => bus.push([1, nom, f])); }
+  return `<div class="card"><h1>Rendimiento y SEO</h1><p class="mute">${n ? `Los últimos ${n} días completos frente a los ${n} anteriores.` : r.desde ? `Contamos lecturas desde el ${diaES(r.desde)}. ${espera}` : "Todavía no hay lecturas contadas."}</p>
+      <div class="kpis">${kpi("Lecturas", nES(r.lecturas), pctES(r.pct))}${busca("Google", G, r.conexiones.google ? "sin cifras aún" : "sin conectar")}${busca("Bing", B, "sin cifras aún")}${kpi("Lecturas desde asistentes de IA", nES(r.ia_lecturas), A ? `nos citan en ${nES(A.citan)} de ${nES(A.preguntas)} respuestas` : "")}</div>
+      ${r.por_dia.length > 1 ? `<figure class="barras" role="img" aria-label="Lecturas por día, del ${diaES(r.por_dia[0].dia)} al ${diaES(r.por_dia[r.por_dia.length - 1].dia)}"><figcaption class="mute">Lecturas por día · el día con más, ${nES(max)}</figcaption><div>${r.por_dia.map(x => `<i style="height:${Math.max(2, Math.round(x.n * 100 / max))}%" title="${diaES(x.dia)}: ${nES(x.n)} lecturas"></i>`).join("")}</div><p class="mute"><span>${diaES(r.por_dia[0].dia)}</span><span>${diaES(r.por_dia[r.por_dia.length - 1].dia)}</span></p></figure>` : ""}</div>
+    <div class="card"><h2>Qué conviene hacer</h2>${r.recomendaciones.length ? r.recomendaciones.map(x => `<div class="paso" style="display:block"><b>${E(x.titulo)}</b><div style="font-size:14px">${E(x.motivo)}</div><p style="margin:6px 0 0"><a class="b2" href="${E(x.enlace.endsWith("?vista=seo") ? (/Google/.test(x.titulo) ? "#seo-google" : "#seo-ia") : x.enlace)}">${E(x.boton)}</a></p></div>`).join("") : `<p>Nada urgente hoy.</p>`}</div>
+    <div class="card"><h2>El repaso ${inf && inf.dia !== new Date().toLocaleDateString("sv-SE", {timeZone: "Europe/Madrid"}) ? "del " + diaES(inf.dia) : "de hoy"}</h2><p class="mute">Cada mañana arregla solo títulos y descripciones para buscadores y enlaces entre piezas, y enlaza más a lo que funciona. Nunca toca el texto de una pieza. Lo que deshagas o edites no lo vuelve a tocar.</p>
+      ${!inf ? `<p>Todavía no ha pasado ninguno.</p>` : inf.estado !== "hecho" ? `<p class="warn">${inf.estado === "fallo" ? "No ha terminado bien; lo reintenta solo a la hora siguiente." : "Está pasando ahora mismo."}</p>` : `<p><b>${rep.hechos.length} arreglos</b>${rep.por_subir.length ? ` · ${rep.por_subir.length} piezas por subir a la web en la próxima hora` : ""}${rep.fallos_web.length ? ` · ${rep.fallos_web.length} no han llegado a la web` : ""}</p>${Object.entries(rep.fuentes || {}).filter(([k, x]) => !x.ok).map(([k, x]) => `<p class="warn">No he podido leer ${k === "bing" ? "Bing" : "Google"} hoy.</p>`).join("")}
+      <details><summary>Ver qué ha cambiado</summary>${rep.hechos.map(h => `<div class="paso" style="display:block"><b>${E(SEO_TIPO[h.tipo] || h.tipo)}</b> · ${E(h.titulo)}<div class="mute" style="font-size:13px">${E(h.motivo)}</div>${h.id ? `<p style="margin:6px 0 0"><button class="b2" data-ver-cambio="${h.id}">Ver y corregir</button></p>` : ""}</div>`).join("")}</details>`}</div>
+    ${lista("Lo que triunfa", n ? `Lo más leído en ${n} días.` : "Lo más leído hasta ahora.", r.triunfan, "Todavía no hay lecturas.", lect)}
+    ${n ? lista("Lo que sube", "Ha crecido de forma clara.", r.suben, "Nada ha subido con claridad.", lect) + lista("Lo que ha caído", "Piezas que deberían seguir leyéndose y han bajado." + (normales ? ` Además, ${normales} noticias de días pasados se leen menos, que es lo normal.` : ""), caidas, "Ninguna caída que preocupe.", lect) : ""}
+    ${bus.length ? `<div class="card"><h2>Sube y cae en buscadores</h2><p class="mute">Veces que cada página sale en los resultados, frente a la semana anterior.</p>${bus.map(([s, nom, f]) => `<div class="paso" style="display:block"><b>${E(f.titulo)}</b><div style="font-size:14px">${nom}: ${nES(f.apariciones)} apariciones <span class="mute">(antes ${nES(f.apariciones_antes)})</span>${pctES(f.pct)} · ${nES(f.clics)} clics${f.posicion ? ` · posición ${nES(f.posicion)}` : ""}</div></div>`).join("")}</div>` : ""}
+    ${r.consultas.length ? `<div class="card"><h2>Con qué nos encuentran</h2><p class="mute">Lo que la gente escribe en el buscador cuando salimos.</p><div style="overflow-x:auto"><table class="tseo"><tr><th>Búsqueda</th><th>Clics</th><th>Sale</th><th>Posición</th></tr>${r.consultas.map(c => `<tr><td>${E(c.consulta)} <small class="mute">${c.fuente === "bing" ? "Bing" : "Google"}</small></td><td>${nES(c.clics)}</td><td>${nES(c.apariciones)}</td><td>${nES(c.posicion)}</td></tr>`).join("")}</table></div></div>` : ""}
+    ${r.origenes.length ? `<div class="card"><h2>De dónde llegan</h2>${r.origenes.map(o => `<div class="orig"><span>${E(o.nombre)}</span><i><u style="width:${Math.round(o.lecturas * 100 / ptot)}%"></u></i><b>${nES(o.lecturas)}</b></div>`).join("")}</div>` : ""}
+    <div class="card"><h2>Informe por correo</h2><p class="mute">Los miércoles por la tarde, con lo que sube, lo que cae y un enlace para intervenir en cada cosa.${sem ? ` El último salió el ${diaES(sem.dia)}.` : ""}</p>
+      <label for="sem-para">A quién se manda (varios, separados por comas)</label><input id="sem-para" type="text" inputmode="email" autocomplete="off" value="${E((d.semanal_para || []).join(", "))}">
+      <p class="row"><button class="b2" id="sem-guarda">Guardar</button><button class="b2" id="sem-ahora"${(d.semanal_para || []).length ? "" : " disabled"}>Mandármelo ahora</button></p></div>`;
+}
 async function verSeo(){
-  app.innerHTML = `<div class="vacio"><span class="spin"></span>Cargando el panel SEO…</div>`;
+  app.innerHTML = `<div class="vacio"><span class="spin"></span>Cargando el rendimiento…</div>`;
   let d; try { d = await api("seo"); } catch (e) { app.innerHTML = `<div class="card"><h1>SEO</h1><p class="mute">${E(e.message)}</p></div>`; return; }
   const R = (d.rondas || [])[0], R0 = (d.rondas || [])[1], nombres = Object.fromEntries((d.modelos || []).map(m => [m.id, m.nombre]));
   const celda = (x, k) => { const m = ((x || {}).marcas || {})[k] || {}; return `${m.mencion || 0}<small class="mute"> / ${m.asociada || 0} bien</small>`; };
@@ -768,19 +811,19 @@ async function verSeo(){
     <p class="mute">Ronda del ${E(R.ronda)}. En las marcas: cuántas respuestas la nombran / cuántas la asocian con lo suyo (MOVO con PMST y consultoría de movilidad; Movenbus con el autobús por carretera; MUFMI con el transporte a la demanda).</p>
     <details><summary>Ver las ${(R.detalle || []).length} respuestas</summary>${(R.detalle || []).map(f => `<div class="paso" style="display:block"><b>${E(nombres[f.modelo] || f.modelo)}</b> · ${E(f.pregunta)}<br>
       <span class="mute">${f.error ? "Sin respuesta: " + E(f.error) : (f.cita_moticias ? "✓ cita moticias.com" : "✗ no cita moticias.com") + " · " + Object.entries(f.marcas || {}).filter(([k, m]) => m.mencion).map(([k, m]) => k + (m.asociada ? " ✓" : " ?")).join(", ")}</span></div>`).join("")}</details>`
-    : `<p class="mute">Todavía no hay ninguna ronda. Pasa la batería ahora o espera al domingo (se pasa sola cada semana).</p>`;
-  app.innerHTML = `<div class="card"><h1>SEO y asistentes de IA</h1><p class="mute">Cómo nos encuentran los buscadores y los asistentes de IA, y qué arreglar primero. Los títulos, descripciones y enlaces internos se aplican al momento y se pueden deshacer; lo que toque el texto de una pieza pasa por la vista previa del editor.</p></div>
-    <div class="card"><h2>Asistentes de IA</h2><p class="mute">Las mismas ${d.preguntas.length} preguntas del sector, cada semana, a ${d.modelos.length} asistentes.</p>${tabla}
+    : `<p class="mute">Todavía no hay ninguna ronda. Se pasa sola, unas pocas preguntas cada día; también puedes pasarla ahora.</p>`;
+  app.innerHTML = htmlRendimiento(d) + `
+    <div class="card" id="seo-ia"><h2>Asistentes de IA</h2><p class="mute">Las mismas ${d.preguntas.length} preguntas del sector a ${d.modelos.length} asistentes: una ronda por semana, repartida por días.</p>${tabla}
       <p><button class="b2" id="seo-bat">Pasar la batería ahora</button> <span class="mute" id="seo-bat-est"></span></p></div>
-    <div class="card"><h2>Buscadores (Google)</h2>${d.search_console.conectado ? `<p class="okbox">Search Console conectado.</p>` :
+    <div class="card" id="seo-google"><h2>Conexión con Google</h2>${d.search_console.conectado ? `<p class="okbox">Search Console conectado.</p>` :
       `<p class="warn">Search Console todavía no está conectado. Sin él no puedo darte impresiones, clics ni posiciones en Google. Son cinco pasos, una sola vez:</p><ol>${d.search_console.pasos.map(p => `<li style="margin:6px 0">${E(p).replace(/(https:\/\/[^\s)]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>')}</li>`).join("")}</ol>`}</div>
-    <div class="card"><h2>Propuestas por impacto</h2><p class="mute">Impacto = importancia de la pieza × peso del problema × frescura (lo que no caduca pesa siempre).</p>
-      ${d.propuestas.slice(0, 40).map((p, i) => `<div class="paso" style="display:block" id="sp-${i}"><div class="row" style="justify-content:space-between"><b>${E(SEO_TIPO[p.tipo] || p.tipo)}</b><span class="chip">impacto ${p.impacto}</span></div>
+    <div class="card"><h2>Propuestas por impacto</h2><p class="mute">El repaso las va haciendo solo cada mañana; aquí puedes adelantar la que quieras. Impacto = importancia de la pieza × peso del problema × frescura (lo que no caduca pesa siempre).</p>
+      <details><summary>Ver las primeras ${Math.min(40, d.propuestas.length)} de ${d.propuestas.length}</summary>${d.propuestas.slice(0, 40).map((p, i) => `<div class="paso" style="display:block" id="sp-${i}"><div class="row" style="justify-content:space-between"><b>${E(SEO_TIPO[p.tipo] || p.tipo)}</b><span class="chip">impacto ${p.impacto}</span></div>
         <div class="mute">${E(p.titulo)}</div><div style="font-size:14px">${E(p.problema)}</div>${p.actual ? `<div class="mute" style="font-size:13px">Ahora: «${E(p.actual)}»</div>` : ""}
-        <p style="margin:6px 0 0"><button class="b2" data-ia="${i}">Hazlo con IA</button></p></div>`).join("")}</div>
-    <div class="card"><h2>Cambios aplicados</h2>${(d.cambios || []).length ? d.cambios.map(c => `<div class="paso" style="display:block"><b>${E(SEO_TIPO[c.tipo] || c.tipo)}</b> · ${E(c.pieza)} <span class="chip ${c.estado === "aplicado" ? "pub" : ""}">${E(c.estado)}</span>
+        <p style="margin:6px 0 0"><button class="b2" data-ia="${i}">Hazlo con IA</button></p></div>`).join("")}</details></div>
+    <div class="card"><h2>Cambios aplicados</h2>${(d.cambios || []).length ? `<details id="seo-cambios"><summary>Ver los últimos ${d.cambios.length}</summary>` + d.cambios.map(c => `<div class="paso" style="display:block" id="cambio-${c.id}"><b>${E(SEO_TIPO[c.tipo] || c.tipo)}</b> · ${E(c.pieza)} <span class="chip ${c.estado === "aplicado" ? "pub" : ""}">${E(c.estado)}</span>
         <div class="mute" style="font-size:13px">Antes: ${E(typeof c.antes === "string" ? c.antes : JSON.stringify(c.antes || "—")).slice(0, 220)}<br>Ahora: ${E(typeof c.despues === "string" ? c.despues : (c.despues || []).map(x => x.titulo).join(" · ")).slice(0, 260)}</div>
-        ${c.estado === "aplicado" ? `<p class="row" style="margin:6px 0 0"><button class="b2" data-des="${c.id}">Deshacer</button>${typeof c.despues === "string" ? `<button class="b2" data-edi="${c.id}">Editar</button>` : ""}<button class="b2" data-reg="${E(c.pieza)}|${E(c.tipo)}">Regenerar</button></p>` : ""}</div>`).join("") : `<p class="mute">Todavía ninguno.</p>`}</div>
+        ${c.estado === "aplicado" ? `<p class="row" style="margin:6px 0 0"><button class="b2" data-des="${c.id}">Deshacer</button>${typeof c.despues === "string" ? `<button class="b2" data-edi="${c.id}">Editar</button>` : ""}<button class="b2" data-reg="${E(c.pieza)}|${E(c.tipo)}">Regenerar</button></p>` : ""}</div>`).join("") + `</details>` : `<p class="mute">Todavía ninguno.</p>`}</div>
     ${d.asesor ? `<div class="card"><h2>Lo que dijo el asesor (${E(d.asesor.fecha)})</h2><p class="mute">Las propuestas del asesor de los lunes que tocan el texto se hacen desde el editor de cada pieza, con vista previa.</p>
       <details><summary>Leer</summary><pre style="white-space:pre-wrap;font-size:13px">${E(d.asesor.extracto)}</pre></details><p><a href="https://github.com/movo-es/moticias/blob/main/${E(d.asesor.fichero)}" target="_blank" rel="noopener">Informe completo</a></p></div>` : ""}`;
   app.querySelectorAll("[data-ia]").forEach(b => b.onclick = async () => { const p = d.propuestas[+b.dataset.ia]; b.disabled = true; b.innerHTML = `<span class="spin"></span>Haciendo…`;
@@ -791,6 +834,14 @@ async function verSeo(){
   app.querySelectorAll("[data-edi]").forEach(b => b.onclick = () => { const c = d.cambios.find(x => x.id === +b.dataset.edi); const box = b.closest(".paso");
     box.insertAdjacentHTML("beforeend", `<label>Texto</label><input id="ed-${c.id}" value="${E(c.despues)}"><p><button class="b" id="ok-${c.id}">Guardar</button></p>`);
     $("#ok-" + c.id).onclick = async () => { try { await api("seo", {op: "editar", id: c.id, valor: $("#ed-" + c.id).value}); aviso("Guardado y publicado"); verSeo(); } catch (e) { aviso(e.message, true); } }; });
+  // «Ver y corregir», también desde el correo (?vista=seo&cambio=…): abre la lista en ese cambio
+  const irCambio = id => { const c = $("#cambio-" + id); if (!c) return aviso("Ese cambio ya no está entre los últimos", true); $("#seo-cambios").open = true; c.classList.add("aqui"); c.scrollIntoView({block: "center"}); };
+  app.querySelectorAll("[data-ver-cambio]").forEach(b => b.onclick = () => irCambio(b.dataset.verCambio));
+  const cam = params().get("cambio"); if (/^\d+$/.test(cam || "")) { history.replaceState(null, "", "?vista=seo"); irCambio(cam); }
+  if ($("#sem-guarda")) {
+    $("#sem-guarda").onclick = async e => { const b = e.currentTarget; b.disabled = true; try { await api("seo", {op: "semanal_para", para: $("#sem-para").value}); aviso("Guardado"); $("#sem-ahora").disabled = false; } catch (x) { aviso(x.message, true); } b.disabled = false; };
+    $("#sem-ahora").onclick = async e => { const b = e.currentTarget; b.disabled = true; try { await api("seo", {op: "semanal_ahora"}); aviso("Enviado"); } catch (x) { aviso(x.message, true); } b.disabled = false; };
+  }
   $("#seo-bat").onclick = async () => { const b = $("#seo-bat"), est = $("#seo-bat-est"); b.disabled = true;
     for (const m of d.modelos) { est.textContent = "Preguntando a " + m.nombre + "…"; try { await api("seo", {op: "bateria", modelo: m.id}); } catch (e) { aviso(m.nombre + ": " + e.message, true); } }
     est.textContent = ""; aviso("Batería pasada"); verSeo(); };
