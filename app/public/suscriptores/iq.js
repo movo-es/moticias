@@ -137,8 +137,10 @@
   const opciones = (lista, elegido) => lista.map(([v, t]) => H`<option value="${v}" ${v === elegido && crudo('selected')}>${t}</option>`);
   const selRol = () => H`<label>Leer como<select data-rol>${opciones(ROLES, E.rol)}</select></label>`;
   const fuera = (url, texto, ev = '') => H`<a href="${dir(url)}" target="_blank" rel="noopener" data-ev="${ev}">${texto}</a>`;
+  // Solo llega con `transport_iq.para_quien` encendido; el servidor lo quita si no.
+  const paraQuien = (c) => (c.para_quien?.length || c.parecidos?.frase) && H`<details><summary>Para quién es</summary><ul class="peq">${(c.para_quien || []).map((f) => H`<li>${f}</li>`)}${c.parecidos?.frase && H`<li>${c.parecidos.frase}</li>`}</ul></details>`;
   const filaConcurso = (c) => H`<li><div><h3>${fuera(c.url, c.titulo, `concurso:${c.cierre}`)}</h3>
-    <p class="peq">${[c.organo, c.comunidad, TIPO_CONCURSO[c.segmento] || c.segmento].filter(Boolean).join(' · ')}</p></div>
+    <p class="peq">${[c.organo, c.comunidad, TIPO_CONCURSO[c.segmento] || c.segmento].filter(Boolean).join(' · ')}</p>${paraQuien(c)}</div>
     <p class="dato">${c.importe ? eur(c.importe) : 'Sin importe'}<small class="${faltan(c.cierre) <= 7 ? 'urge' : ''}">${plazo(c)}, ${dia(c.cierre)}</small></p></li>`;
   const filaBoe = (b) => H`<li class="apila"><div><h3>${fuera(b.url, b.titulo, `norma:${b.id}`)}</h3><p class="peq">BOE del ${dia(b.fecha)}</p></div></li>`;
   const deseo = () => H`<section class="deseo noimprime" aria-labelledby="d-t"><div><h2 id="d-t">Me gustaría encontrar aquí…</h2>

@@ -107,9 +107,11 @@ def atrasada(momento, bd=None, desde=17):
     return None if dia >= momento.date().isoformat() else "la lectura de hoy no ha llegado; la última es del %s (GitHub, movo-es/conocimiento, «Transport IQ · lectura diaria»)" % dia
 
 
-def para_suscriptor(p):
-    """Lo que ve quien se suscribe: todo menos los modelos que aún están en el laboratorio de MOVO."""
-    q = dict(p)
+def para_suscriptor(p, c=None):
+    """Lo que ve quien se suscribe: todo menos los modelos que aún están en el laboratorio de MOVO.
+    «Para quién es» cada concurso solo sale con `transport_iq.para_quien` encendido."""
+    q, ve = dict(p), (c or config()).get("para_quien") is True
+    q["concursos"] = [k if ve else {a: b for a, b in k.items() if a not in ("para_quien", "parecidos")} for k in p.get("concursos") or []]
     q["modelos"] = [m for m in p.get("modelos") or [] if m.get("fase") == "suscriptor"]
     return q
 

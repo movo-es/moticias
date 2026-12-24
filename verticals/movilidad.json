@@ -3988,6 +3988,8 @@
   "portada": true,
   "menu": true,
   "version": "2026-12-23",
+  "para_quien": false,
+  "para_quien_nota": "En `true`, cada concurso abierto enseña al suscriptor para qué tipo de empresa es y cuántas ofertas suelen recibir los parecidos (cambio para-quien-es-cada-concurso, 24-12-2026). Lo enciende Rainer; el orden previsto es que Movenbus lo tenga antes.",
   "aplicacion": "https://app.moticias.com",
   "pagina": "suscriptores",
   "aviso_prueba": "Modo de prueba: la suscripción es gratuita y sin tarjeta solo mientras dure la prueba. Te avisaremos antes de cualquier cambio y nunca te cobraremos sin tu sí.",
