@@ -34,7 +34,7 @@ Cada página abierta en moticias.com suma una lectura a su recuento del día y d
 - ENTONCES la caída se cuenta como normal y no se propone tocarla
 
 ### Requisito: repaso diario
-Una vez al día se leen los buscadores, se corrigen solos títulos y descripciones para buscadores y enlaces entre piezas, dentro de los topes de `seo.rendimiento`, y las piezas parecidas pasan a enlazar a las que funcionan. Queda un informe con cada arreglo y su motivo, y cada uno se puede deshacer o editar. Nunca se toca el texto, el titular ni la firma, ni las columnas de opinión, ni la portada.
+Una vez al día se leen los buscadores, se corrigen solos títulos y descripciones para buscadores y enlaces entre piezas, dentro de los topes de `seo.rendimiento`, y las piezas parecidas pasan a enlazar a las que funcionan. Queda un informe con cada arreglo y su motivo, y cada uno se puede deshacer o editar. Nunca se toca el texto, el titular ni la firma, ni las columnas de opinión, ni la portada. Un título para buscadores ya puesto que solo se pasa unos caracteres no se cambia, y ningún título da por ocurrido lo que solo está anunciado o acordado.
 
 #### Escenario: lo que una persona ha corregido
 - DADO un arreglo que el editor jefe deshizo o editó
