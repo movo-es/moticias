@@ -283,7 +283,7 @@ class Entrega(unittest.TestCase):
         p = dict(PAQUETE, concursos=[{"titulo": "Ruta escolar", "para_quien": ["Quien tenga dos autocares"], "parecidos": {"frase": "6 de 10"}}])
         self.assertEqual(IQ.para_suscriptor(p, conf(para_quien=False))["concursos"], [{"titulo": "Ruta escolar"}])
         self.assertEqual(IQ.para_suscriptor(p, conf(para_quien=True))["concursos"], p["concursos"])
-        self.assertIs(IQ.config()["para_quien"], False)
+        self.assertIs(IQ.config()["para_quien"], True)  # sí de Rainer, 24-12-2026
 
 
 class LecturaDelDia(unittest.TestCase):

@@ -37,7 +37,11 @@ Todo indicador, concurso, norma y modelo enseña de dónde sale y de qué día e
 <!-- Del cambio `para-quien-es-cada-concurso`, archivado el 2026-12-24 -->
 
 ## Requisito: para quién es cada concurso
-La lectura diaria trae de cada concurso para qué tipo de empresa es y cuántas ofertas suelen recibir los parecidos, sin nombrar a ninguna empresa. El suscriptor lo ve solo con `verticals/movilidad.json → transport_iq.para_quien` en `true`; apagado, el servidor lo quita antes de responder.
+La lectura diaria trae de cada concurso para qué tipo de empresa es y cuántas ofertas suelen recibir los parecidos, sin nombrar a ninguna empresa. El suscriptor lo ve solo con `verticals/movilidad.json → transport_iq.para_quien` en `true`; apagado, el servidor lo quita antes de responder. Encendido desde el 24-12-2026 (decisión de Rainer).
+
+#### Escenario: encendido
+- CUANDO un suscriptor abre «Concursos» y el concurso trae el dato
+- ENTONCES ve «Para quién es» bajo ese concurso, sin el nombre de ninguna empresa.
 
 #### Escenario: apagado
 - CUANDO un suscriptor abre «Concursos» y `para_quien` está en `false`
