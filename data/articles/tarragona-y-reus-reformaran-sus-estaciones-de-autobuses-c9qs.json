@@ -1,0 +1,113 @@
+{
+    "id": "tarragona-y-reus-reformaran-sus-estaciones-de-autobuses-c9qs",
+    "geo": {
+        "lat": 41.1561,
+        "lon": 1.1069,
+        "place": "Reus (Tarragona)"
+    },
+    "why": "Son dos terminales por las que pasan unas cincuenta líneas interurbanas, y la reforma lleva a la vez información, accesibilidad y seguridad.",
+    "date": "2026-12-25",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "Las obras empezarán en el verano de 2027. La estación nueva de Reus no tiene fecha ni presupuesto conocidos.",
+    "risk": "rutinaria",
+    "tags": [
+        "Generalitat de Catalunya",
+        "estaciones de autobuses",
+        "autobús interurbano",
+        "Tarragona",
+        "Reus",
+        "accesibilidad"
+    ],
+    "image": {
+        "alt": "Dársenas de la estación de autobuses de Reus, en febrero de 2022 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Estaci%C3%B3_d%27autobusos_de_Reus.jpg/1280px-Estaci%C3%B3_d%27autobusos_de_Reus.jpg",
+        "credit": "Pitxiquin",
+        "source": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3_d%27autobusos_de_Reus.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "autobus"
+    ],
+    "temas": [
+        "infraestructuras"
+    ],
+    "title": "Tarragona y Reus reformarán sus estaciones de autobuses por 3,5 millones, con obras desde el verano",
+    "actors": "El Departamento de Territorio, Vivienda y Transición Ecológica de la Generalitat de Catalunya, que licita, y las empresas de autobús interurbano que usan las dos estaciones.",
+    "amount": "3,5 M€",
+    "author": "G. Jordan",
+    "kicker": "Estaciones · Autobús interurbano",
+    "status": "publicado",
+    "body_md": "La Generalitat de Catalunya ha sacado a licitación, por 3,5 millones de euros, la mejora de las estaciones de autobuses de Tarragona y Reus. Lo anunció el Departamento de Territorio el 20 de diciembre y las obras empezarán el próximo verano, según [Merca2](https://www.merca2.es/2026/12/20/licitadas-por-35-millones-de-euros-las-obras-de-las-estaciones-de-autobuses-de-tarragona-y-reus-2583631/) y [Autobuses & Autocares](https://www.autobusesyautocares.com/texto-diario/mostrar/6144798/cataluna-impulsa-obras-estaciones-autobuses-tarragona-reus).\n\n## Las obras\n\n- **Tarragona**, con unas 30 líneas interurbanas: control de acceso de los autobuses, pantallas con horarios, megafonía, cámaras, bancos y arreglo de la estructura del aparcamiento y del drenaje.\n- **Reus**, con unas 20: pavimento nuevo en la zona de espera y en la de maniobras, drenaje, pantallas, guías para personas con discapacidad visual y un desfibrilador.\n\nLas dos tendrán un sistema de accesibilidad para personas con discapacidad auditiva.\n\nReus tendrá además una estación nueva. El Departamento redacta el proyecto básico, sin fecha ni presupuesto conocidos.\n\n## Lo que falta por saber\n\nLo publicado no separa el importe de cada estación ni explica cómo funcionarán durante las obras. La Generalitat las enmarca en un plan para unas veinte estaciones, ya reformadas o en marcha, que suma 11,5 millones.",
+    "doc_ref": null,
+    "section": "licitaciones",
+    "sources": [
+        {
+            "url": "https://www.merca2.es/2026/12/20/licitadas-por-35-millones-de-euros-las-obras-de-las-estaciones-de-autobuses-de-tarragona-y-reus-2583631/",
+            "kind": "medios",
+            "title": "Licitadas por 3,5 millones de euros las obras de las estaciones de autobuses de Tarragona y Reus",
+            "outlet": "Merca2",
+            "accessed": "2026-12-25",
+            "published": "2026-12-20"
+        },
+        {
+            "url": "https://www.autobusesyautocares.com/texto-diario/mostrar/6144798/cataluna-impulsa-obras-estaciones-autobuses-tarragona-reus",
+            "kind": "medios",
+            "title": "Cataluña impulsa las obras de las estaciones de autobuses de Tarragona y Reus",
+            "outlet": "Autobuses & Autocares",
+            "accessed": "2026-12-25",
+            "published": "2026-12-24"
+        }
+    ],
+    "submodo": "autobus",
+    "summary": "La Generalitat de Catalunya ha sacado a licitación por 3,5 millones de euros la mejora de las estaciones de autobuses de Tarragona y Reus, que usan unas 30 y unas 20 líneas interurbanas. Habrá pantallas con horarios, control de accesos, pavimento y drenaje nuevos y ayudas para personas con discapacidad. Las obras empezarán el próximo verano. Reus tendrá además una estación nueva, todavía en proyecto básico.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Importe de licitación",
+            "value": "3,5 M€ para las dos estaciones",
+            "source": "Merca2, 20-12-2026"
+        },
+        {
+            "label": "Líneas interurbanas",
+            "value": "Unas 30 en Tarragona y unas 20 en Reus",
+            "source": "Merca2, 20-12-2026"
+        },
+        {
+            "label": "Plan de estaciones de la Generalitat",
+            "value": "Unas 20 estaciones y 11,5 M€",
+            "source": "Merca2, 20-12-2026"
+        }
+    ],
+    "key_fact": "3,5 millones de euros para dos estaciones con unas 50 líneas interurbanas",
+    "reg_kind": "licitación",
+    "subtitle": "La Generalitat licita mejoras en las terminales que usan unas 50 líneas interurbanas mientras redacta el proyecto de una estación nueva para Reus",
+    "timeline": [
+        {
+            "date": "2026-12-20",
+            "text": "Anuncio de la licitación"
+        }
+    ],
+    "authority": "Generalitat de Catalunya",
+    "relevance": "MEDIA",
+    "seo_title": "Estaciones de autobuses de Tarragona y Reus: 3,5 M€",
+    "subsector": "autobús",
+    "event_date": "2026-12-20",
+    "fiabilidad": "secundaria",
+    "author_role": "Redactor responsable",
+    "importancia": 3,
+    "review_note": "Rutinaria: dos medios que coinciden y reproducen la nota de la Generalitat (govern.cat, 907084), que no admitió lectura automática; de Autobuses & Autocares se leyó el titular y la entradilla.",
+    "territorios": [
+        "cataluna"
+    ],
+    "published_at": "2026-12-25T07:43:26+01:00",
+    "relevance_for": "Operadores de autobús interurbano del Camp de Tarragona, constructoras, proveedores de información al viajero y ayuntamientos con estación propia.",
+    "published_time": "07:43",
+    "tipo_contenido": "noticia",
+    "seo_description": "La Generalitat licita por 3,5 millones la reforma de las estaciones de autobuses de Tarragona y Reus. Qué obras incluye, cuándo empiezan y qué falta.",
+    "taxonomia_manual": true,
+    "importancia_agente": 3
+}

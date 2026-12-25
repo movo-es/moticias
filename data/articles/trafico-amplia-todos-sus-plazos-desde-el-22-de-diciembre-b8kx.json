@@ -1,0 +1,151 @@
+{
+    "id": "trafico-amplia-todos-sus-plazos-desde-el-22-de-diciembre-b8kx",
+    "geo": {
+        "lat": 40.4168,
+        "lon": -3.7038,
+        "place": "Madrid"
+    },
+    "why": "Con la sede caída no se podía alegar ni identificar al conductor por vía electrónica. La ampliación evita perder ese derecho por un fallo ajeno, con dos límites: lo ya vencido y el descuento.",
+    "date": "2026-12-25",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "Tráfico avisará del fin de la ampliación cuando recupere los servicios. Falta conocer el texto completo y si el pago con descuento también se alarga.",
+    "risk": "rutinaria",
+    "tags": [
+        "Dirección General de Tráfico",
+        "ciberataque",
+        "plazos administrativos",
+        "sanciones",
+        "Comité Nacional del Transporte por Carretera",
+        "Ley de Tráfico"
+    ],
+    "image": {
+        "alt": "Camión articulado en la autovía A-68 (imagen de archivo)",
+        "src": "img/camion-autovia-a68.jpg",
+        "credit": "Txemari",
+        "source": "https://commons.wikimedia.org/wiki/File:Autov%C3%ADa_A-68_-_50887599328.jpg",
+        "license": "CC0 1.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "autobus",
+        "mercancias-carretera"
+    ],
+    "temas": [
+        "regulacion",
+        "tecnologia"
+    ],
+    "title": "Tráfico amplía los plazos de todos sus trámites desde el 22 de diciembre, sin fecha de fin",
+    "actors": "La Dirección General de Tráfico, que adopta la medida; el Comité Nacional del Transporte por Carretera y Fenadismer, que la habían pedido; y las empresas, gestorías y conductores con trámites abiertos.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Trámites · Transporte por carretera",
+    "status": "publicado",
+    "body_md": "La Dirección General de Tráfico (DGT) anunció el jueves 24 de diciembre que amplía los términos y los plazos de todos los procedimientos administrativos que gestiona. La resolución tiene efecto desde el martes 22 y se mantendrá hasta que los servicios electrónicos vuelvan con seguridad. Lo publican [Transporte 3](https://transporte3.com/noticia/25049-ciberataque-dgt-ampliacion-plazos-administrativos/) y [Diario de Transporte](https://www.diariodetransporte.com/general/la-dgt-amplia-los-plazos-de-todos-los-tramites-de-trafico-por-el-ciberataque/); MOTICIAS no ha podido abrir el texto de la resolución.\n\n## Qué cubre\n\nTodo lo que Tráfico tramita sobre vehículos, conductores y sanciones. No hay fecha de fin: avisará por sus canales cuando restablezca los sistemas, que suspendió por un ciberataque reconocido el lunes 21 y todavía en investigación.\n\nEl sector lo había pedido un día antes. El Comité Nacional del Transporte por Carretera reclamaba, además, paralizar los expedientes sancionadores. Esa parte no aparece en lo anunciado: los plazos se alargan, las multas no se paran. MOTICIAS contó la petición el 24 de diciembre.\n\n## Lo que dice la ley\n\nLa [Ley 39/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565) permite ampliar todos los plazos a la vez cuando un ciberincidente afecta gravemente a los sistemas de tramitación (artículo 32.5). También prohíbe alargar un plazo ya vencido (artículo 32.3).\n\n**La frontera.** Para alegar contra una multa hay veinte días naturales ([Ley de Tráfico](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722), artículo 95). La denuncia notificada el 1 de diciembre agotó el plazo el 21 y queda fuera. La notificada el 2 vencía el 22 y entra, si la fecha de efecto se aplica como se ha anunciado (cálculo de MOTICIAS).\n\n**El descuento.** Pagar dentro de esos mismos veinte días rebaja la multa a la mitad (artículo 94). Lo publicado no dice si ese pago también se alarga. Hasta que Tráfico lo aclare, es arriesgado darlo por hecho.\n\n## Lo que hay que vigilar\n\nDos cosas. El texto completo de la resolución, que tendría que explicar cómo se cuentan los días cuando acabe la ampliación. Y la fecha de vuelta de la sede electrónica: desde ese momento volverán a correr los plazos de quien tenga a medias una matriculación, una transferencia o la identificación de un conductor.",
+    "doc_ref": null,
+    "section": "regulacion",
+    "sources": [
+        {
+            "url": "https://transporte3.com/noticia/25049-ciberataque-dgt-ampliacion-plazos-administrativos/",
+            "kind": "medios",
+            "title": "Ciberataque a la DGT: Tráfico amplía los plazos de todos los procedimientos administrativos",
+            "outlet": "Transporte 3",
+            "accessed": "2026-12-25",
+            "published": "2026-12-24"
+        },
+        {
+            "url": "https://www.diariodetransporte.com/general/la-dgt-amplia-los-plazos-de-todos-los-tramites-de-trafico-por-el-ciberataque/",
+            "kind": "medios",
+            "title": "La DGT amplía los plazos de todos los trámites de Tráfico por el ciberataque",
+            "outlet": "Diario de Transporte",
+            "accessed": "2026-12-25",
+            "published": "2026-12-24"
+        },
+        {
+            "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/Comunicado-de-la-Direccion-General-de-Trafico-DGT-./",
+            "kind": "oficial",
+            "title": "Comunicado de la Dirección General de Tráfico (DGT)",
+            "outlet": "Ministerio del Interior",
+            "accessed": "2026-12-25",
+            "published": "2026-12-21"
+        },
+        {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565",
+            "kind": "oficial",
+            "title": "Ley 39/2015, del Procedimiento Administrativo Común, artículo 32",
+            "outlet": "BOE",
+            "accessed": "2026-12-25",
+            "published": "2015-10-02"
+        },
+        {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722",
+            "kind": "oficial",
+            "title": "Real Decreto Legislativo 6/2015, Ley de Tráfico, artículos 94 y 95",
+            "outlet": "BOE",
+            "accessed": "2026-12-25",
+            "published": "2015-10-31"
+        }
+    ],
+    "submodo": "carretera",
+    "summary": "Tráfico amplía los términos y los plazos de todos sus procedimientos —vehículos, conductores y sanciones— con efecto desde el 22 de diciembre y sin fecha de fin, por el ciberataque que dejó sin servicio su sede electrónica el día 21. La ley permite esa ampliación general, pero no recuperar los plazos que ya habían vencido. Lo anunciado no paraliza las multas ni aclara si también se alarga el pago con el 50 % de descuento.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Efecto de la ampliación",
+            "value": "Desde el 22 de diciembre de 2026, sin fecha de fin",
+            "source": "Transporte 3 y Diario de Transporte, 24-12-2026"
+        },
+        {
+            "label": "Plazo para alegar o pagar con descuento",
+            "value": "20 días naturales",
+            "source": "Ley de Tráfico, artículos 94 y 95"
+        },
+        {
+            "label": "Descuento por pago en plazo",
+            "value": "50 %",
+            "source": "Ley de Tráfico, artículo 94"
+        }
+    ],
+    "key_fact": "Plazos ampliados desde el 22 de diciembre, sin fecha de fin",
+    "reg_kind": "resolución",
+    "subtitle": "La medida cubre vehículos, conductores y sanciones; la ley no deja recuperar lo ya vencido y falta aclarar el descuento de las multas",
+    "timeline": [
+        {
+            "date": "2026-12-21",
+            "text": "Tráfico reconoce el ciberataque"
+        },
+        {
+            "date": "2026-12-22",
+            "text": "Fecha desde la que tiene efecto la ampliación"
+        },
+        {
+            "date": "2026-12-23",
+            "text": "El Comité Nacional pide ampliar los plazos y paralizar las multas"
+        },
+        {
+            "date": "2026-12-24",
+            "text": "Tráfico anuncia la ampliación"
+        }
+    ],
+    "authority": "Dirección General de Tráfico",
+    "relevance": "ALTA",
+    "seo_title": "La DGT amplía todos los plazos tras el ciberataque",
+    "subsector": "carretera",
+    "event_date": "2026-12-24",
+    "fiabilidad": "secundaria",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Rutinaria: dos medios profesionales que coinciden; el texto de la resolución no se localizó en dgt.es ni en interior.gob.es. Las leyes, leídas en el BOE.",
+    "territorios": [
+        "estado"
+    ],
+    "published_at": "2026-12-25T07:43:26+01:00",
+    "relevance_for": "Empresas de autobús, autocar y camión, gestorías, concesionarios y responsables de flota con multas, matriculaciones o transferencias en plazo.",
+    "published_time": "07:43",
+    "tipo_contenido": "noticia",
+    "seo_description": "Tráfico alarga los plazos de vehículos, conductores y sanciones desde el 22 de diciembre. Qué queda fuera y qué pasa con el descuento de las multas.",
+    "taxonomia_manual": true,
+    "importancia_agente": 4
+}

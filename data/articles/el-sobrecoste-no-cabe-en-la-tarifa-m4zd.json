@@ -1,0 +1,211 @@
+{
+    "id": "el-sobrecoste-no-cabe-en-la-tarifa-m4zd",
+    "geo": {
+        "lat": 28.0445,
+        "lon": -16.5725,
+        "place": "Aeropuerto de Tenerife Sur"
+    },
+    "why": "Las obras grandes se encarecen justo cuando se cierra la cuenta que las paga. La norma protege al pasajero hasta 2031 y deja sin proteger a los aeropuertos medianos.",
+    "date": "2026-12-25",
+    "kind": "analisis",
+    "modo": "aire",
+    "next": "El pliego de Tenerife Sur dirá si el 25 % es solo precio. AESA tiene hasta abril de 2028 para su primer informe sobre las inversiones de 2027. El gasto mínimo de las obras estratégicas se mide el 31 de diciembre de 2031.",
+    "risk": "rutinaria",
+    "tags": [
+        "Aena",
+        "DORA 2027-2031",
+        "aeropuerto de Tenerife Sur",
+        "tarifas aeroportuarias",
+        "AESA",
+        "CNMC",
+        "obras aeroportuarias"
+    ],
+    "image": {
+        "alt": "Vista aérea del aeropuerto de Tenerife Sur, en noviembre de 2008 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Flughaveno_Tenerifo_Suda%2C_23.jpeg/1280px-Flughaveno_Tenerifo_Suda%2C_23.jpeg",
+        "credit": "Aisano",
+        "source": "https://commons.wikimedia.org/wiki/File:Flughaveno_Tenerifo_Suda,_23.jpeg",
+        "license": "CC BY-SA 3.0"
+    },
+    "medio": "aire",
+    "modos": [
+        "aeropuertos"
+    ],
+    "scope": "Aéreo",
+    "temas": [
+        "analisis",
+        "regulacion"
+    ],
+    "title": "El sobrecoste no cabe en la tarifa",
+    "actors": "Aena, que invierte y licita; el Ministerio de Transportes, que aprobó el DORA; la agencia de seguridad aérea, AESA, que vigila las inversiones; la CNMC, que supervisa las tarifas; y las aerolíneas, que las pagan.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Análisis · Aéreo",
+    "status": "publicado",
+    "body_md": "El 22 de diciembre Aena [volvió a sacar a concurso](https://www.eldiario.es/canariasahora/tenerifeahora/aena-licita-remodelacion-aeropuerto-tenerife-sur_1_13754197.html) la reforma de la terminal de Tenerife Sur por 580 millones de euros. En julio pedía [464](https://www.aena.es/es/prensa/aena-licita-las-principales-obras-de-remodelacion-del-aeropuerto-de---tenerife-sur-por-mas-de-500-millones-de-euros.html&p=1575078740846), y aquel concurso quedó desierto. El 1 de enero empieza el Documento de Regulación Aeroportuaria (DORA) 2027-2031, que fija cuánto invierte Aena y cuánto puede cobrar por ello. La obra se ha encarecido un 25 % antes de que arranque el presupuesto que la paga.\n\n## La regla\n\n**El DORA** es una cuenta cerrada a cinco años. El [texto del BOE](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19507) reconoce una inversión de 9.991,1 millones y calcula con ella lo que Aena puede ingresar por pasajero: parte de los 10,52 euros de 2026 y sube un 0,33 % al año, más un índice de precios que aprueba la CNMC.\n\nSi una obra sale más cara, ese ingreso no se mueve. Lo dice el propio documento con una claridad poco frecuente en el boletín:\n\n>> El DORA «no garantiza la recuperación de los costes en los que realmente Aena incurra durante el quinquenio».\n\nLas desviaciones, de coste o de demanda, las asume «con carácter general» la compañía.\n\n## La puerta de atrás\n\n**Tampoco vale esperar a la tarifa siguiente.** Lo que Aena gaste por encima del total reconocido no entrará, como norma, en la base de activos con la que se calculará la de 2032. Hay una excepción: obras necesarias, imprevisibles y aprobadas aparte por la vía de la [Ley 18/2014](https://www.boe.es/buscar/act.php?id=BOE-A-2014-10517).\n\nLa excepción no sirve aquí. El artículo 31.5 admite desviaciones inaplazables e imprevisibles de hasta el 3 % de la inversión de cada año, siempre que «no afecten a las inversiones definidas como estratégicas». Tenerife Sur lo es. También lo son la ampliación de la T4 de Barajas y la reforma de la T1 de El Prat.\n\nQuedan dos bolsillos: el del accionista y el de las demás obras.\n\n## Los vasos comunicantes\n\n**Dentro del total**, Aena puede mover el dinero de un aeropuerto a otro. A las inversiones estratégicas no les puede cambiar el alcance ni la fecha. A las que el DORA llama relevantes, sí: puede anularlas, sustituirlas o aplazarlas. El Consejo de Ministros lo dejó autorizado de antemano. Solo hace falta que la agencia de seguridad aérea, AESA, compruebe que el servicio no empeora.\n\nLa aritmética hace el resto. Quince obras estratégicas tienen un gasto mínimo que Aena debe cumplir antes de que acabe 2031, y entre todas suman 2.952,5 millones, casi el 30 % del total (cálculo de MOTICIAS con la tabla 5.5). Si se encarecen, el total no crece con ellas. Lo que ganan unas lo pierden otras: una plataforma, un pavimento, una terminal mediana que no sale en la tabla. Aena está obligada a avisar a AESA cuando el recorte en un aeropuerto pasa del 20 % de lo previsto para ese año. Por debajo de ese umbral, el recorte solo se ve en el informe anual de supervisión.\n\n## El reloj\n\n**El tercer bolsillo es el tiempo.** La obra de Tenerife dura 96 meses y el DORA solo exige 151,9 millones ejecutados antes de 2032, el 26 % del nuevo presupuesto. El resto, hasta 428 millones, puede caer en el quinquenio siguiente. Allí ya no será un sobrecoste. Será inversión prevista, con sus precios y su rentabilidad, que en este periodo es del 8,32 % antes de impuestos sobre la base de activos.\n\nAhí está la asimetría. El euro de más que se gasta antes de 2032 lo pone Aena o lo pierde otra obra. El que se gasta después, si el regulador lo reconoce, lo pagan las aerolíneas y sus viajeros. Cada cien millones reconocidos son 8,32 millones al año de coste de capital, con la tasa de hoy.\n\nRetrasarse, en cambio, cuesta poco. La penalización por una obra estratégica no puede pasar del 5 % de su programación anual, ni la de todas juntas, del 2 % de la inversión del año. En 2031, el año más cargado, ese techo rondaría los 50 millones (cálculo de MOTICIAS).\n\n## El precio del hormigón\n\nEl mismo consejo que repitió Tenerife aprobó licitar la terminal de Lanzarote por [248 millones](https://fly-news.es/aeropuerto/aena-renovacion-barcelona-lanzarote-menorca-tenerife-sur/) y cinco obras en Barajas por [unos 1.008](https://fly-news.es/aeropuerto/aena-ampliacion-madrid-barajas/). Son presupuestos de salida. Las informaciones consultadas no explican por qué quedó desierto el primer concurso de Tenerife, y esa respuesta importa a todos los que vienen detrás. Si fue el precio, ya se ha corregido. Si fue el riesgo de construir ocho años con la terminal abierta, subir el importe no basta.\n\nLa cuenta de julio, además, ya no cuadra. Aena calculaba entonces más de 550 millones para todo el conjunto, con el equipamiento y el tratamiento de equipajes en un concurso posterior. Ahora esta licitación sola pide 580, y lo publicado no aclara si ya incluye esas partidas.\n\nLa CNMC había pedido en junio [más dureza](https://cnmc.es/ca/node/420721?back=news): bajar la tarifa un 0,59 % al año y retribuir el capital al 7,4 %, no al 9 % que planteaba Aena. El Gobierno se quedó en medio en las dos cosas. Aquella discusión era sobre el precio del dinero. La que empieza ahora es sobre el precio del hormigón.\n\n## Lo que toca\n\nPrimero, el pliego: dirá si el 25 % es solo precio o si cambian las fases, el reparto de riesgos y la revisión de precios. Después, el primer informe de AESA sobre 2027, que la ley le manda adoptar en los cuatro primeros meses de 2028: ahí se verá qué obras han cedido dinero a las grandes. Y al final, el 31 de diciembre de 2031, cuando se cuente lo ejecutado. La penalización por no llegar empieza en abril de 2032. La tarifa nueva, tres meses antes.",
+    "doc_ref": "BOE-A-2026-19507",
+    "section": "analisis",
+    "sources": [
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19507",
+            "kind": "oficial",
+            "title": "Resolución de 16 de septiembre de 2026, de la Dirección General de Aviación Civil, por la que se publica el DORA 2027-2031 (BOE-A-2026-19507)",
+            "outlet": "BOE",
+            "accessed": "2026-12-25",
+            "published": "2026-09-19"
+        },
+        {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-10517",
+            "kind": "oficial",
+            "title": "Ley 18/2014, de medidas urgentes para el crecimiento, la competitividad y la eficiencia, artículos 27 y 31",
+            "outlet": "BOE",
+            "accessed": "2026-12-25",
+            "published": "2014-10-17"
+        },
+        {
+            "url": "https://www.aena.es/es/prensa/aena-licita-las-principales-obras-de-remodelacion-del-aeropuerto-de---tenerife-sur-por-mas-de-500-millones-de-euros.html&p=1575078740846",
+            "kind": "oficial",
+            "title": "Aena licita las principales obras de remodelación del aeropuerto de Tenerife Sur",
+            "outlet": "Aena",
+            "accessed": "2026-12-25",
+            "published": "2026-07-30"
+        },
+        {
+            "url": "https://cnmc.es/ca/node/420721?back=news",
+            "kind": "oficial",
+            "title": "La CNMC concluye que las tarifas aeroportuarias deberían reducirse entre 2027 y 2031 (STP/DTSP/001/26)",
+            "outlet": "CNMC",
+            "accessed": "2026-12-25",
+            "published": "2026-06-02"
+        },
+        {
+            "url": "https://www.eldiario.es/canariasahora/tenerifeahora/aena-licita-remodelacion-aeropuerto-tenerife-sur_1_13754197.html",
+            "kind": "medios",
+            "title": "Aena licita la remodelación del aeropuerto de Tenerife Sur",
+            "outlet": "elDiario.es",
+            "accessed": "2026-12-25",
+            "published": "2026-12-22"
+        },
+        {
+            "url": "https://fly-news.es/aeropuerto/aena-renovacion-barcelona-lanzarote-menorca-tenerife-sur/",
+            "kind": "medios",
+            "title": "Aena: renovación en Barcelona, Lanzarote, Menorca y Tenerife Sur",
+            "outlet": "Fly News",
+            "accessed": "2026-12-25",
+            "published": "2026-12-23"
+        },
+        {
+            "url": "https://fly-news.es/aeropuerto/aena-ampliacion-madrid-barajas/",
+            "kind": "medios",
+            "title": "Aena: ampliación de Madrid-Barajas",
+            "outlet": "Fly News",
+            "accessed": "2026-12-25",
+            "published": "2026-12-22"
+        }
+    ],
+    "submodo": "aeropuertos",
+    "summary": "Tenerife Sur ha subido 116 millones antes de empezar. El DORA 2027-2031 impide pasar ese exceso a la tarifa, también a la del quinquenio siguiente. Pero deja que Aena se lo quite a otras obras y permite que casi tres cuartas partes del gasto lleguen después de 2031, cuando volverá a entrar en la cuenta de las aerolíneas.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Tenerife Sur, presupuesto de licitación",
+            "value": "580 M€, frente a 464 M€ en julio (+25 %)",
+            "source": "elDiario.es, 22-12-2026; Aena, 30-7-2026"
+        },
+        {
+            "label": "Inversión total reconocida 2027-2031",
+            "value": "9.991,1 M€",
+            "source": "DORA 2027-2031, apartado 5.5.1 (BOE-A-2026-19507)"
+        },
+        {
+            "label": "Ingreso máximo por pasajero",
+            "value": "10,52 € en 2026 y +0,33 % al año",
+            "source": "DORA 2027-2031, apartado 6.3"
+        },
+        {
+            "label": "Retribución del capital",
+            "value": "8,32 % antes de impuestos; la CNMC pedía el 7,4 %",
+            "source": "DORA 2027-2031, apartado 6.2; CNMC, 2-6-2026"
+        },
+        {
+            "label": "Gasto mínimo en Tenerife Sur antes de 2032",
+            "value": "151,9 M€",
+            "source": "DORA 2027-2031, tabla 5.5"
+        },
+        {
+            "label": "Gasto mínimo de las 15 obras estratégicas",
+            "value": "2.952,5 M€, casi el 30 % del total",
+            "source": "Cálculo de MOTICIAS sobre la tabla 5.5"
+        },
+        {
+            "label": "Tope de la penalización por retraso",
+            "value": "5 % de la programación anual de cada obra y 2 % de la total",
+            "source": "DORA 2027-2031, anexo 7.2"
+        }
+    ],
+    "key_fact": "580 millones de euros, un 25 % más que en julio, en una obra con 151,9 millones de gasto mínimo antes de 2032",
+    "reg_kind": null,
+    "subtitle": "Aena vuelve a sacar Tenerife Sur con 116 millones más, días antes de que empiece el DORA 2027-2031: la norma no deja cargar el exceso al pasajero, pero sí quitárselo a otras obras",
+    "timeline": [
+        {
+            "date": "2026-06-02",
+            "text": "La CNMC pide bajar las tarifas un 0,59 % al año"
+        },
+        {
+            "date": "2026-07-30",
+            "text": "Aena licita Tenerife Sur por 464 millones"
+        },
+        {
+            "date": "2026-09-19",
+            "text": "El BOE publica el DORA 2027-2031"
+        },
+        {
+            "date": "2026-12-22",
+            "text": "Aena vuelve a licitar la obra, por 580 millones"
+        },
+        {
+            "date": "2027-01-01",
+            "text": "Empieza el DORA 2027-2031"
+        },
+        {
+            "date": "2028-04",
+            "text": "Límite para el informe de AESA sobre las inversiones de 2027"
+        },
+        {
+            "date": "2031-12-31",
+            "text": "Se mide el gasto mínimo de las obras estratégicas"
+        },
+        {
+            "date": "2032-04",
+            "text": "Empieza la penalización si no se cumple"
+        },
+        {
+            "date": "2033-12",
+            "text": "Fecha de fin de la obra de Tenerife Sur en el DORA"
+        }
+    ],
+    "authority": null,
+    "relevance": "ALTA",
+    "seo_title": "Quién paga el sobrecoste de las obras de Aena",
+    "subsector": "aéreo",
+    "event_date": "2026-12-22",
+    "fiabilidad": "primaria",
+    "author_note": "El editor jefe de MOTICIAS es cofundador de Movenbus, operador de transporte de viajeros. MOTICIAS no cubre operaciones propias de Movenbus y declara esta relación en toda pieza que toque su mercado.",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Análisis de la redacción sobre el DORA y la Ley 18/2014, leídos en el BOE; no atribuye conductas indebidas a personas ni empresas. Las sumas y porcentajes propios van señalados como cálculo.",
+    "territorios": [
+        "canarias",
+        "estado"
+    ],
+    "published_at": "2026-12-25T07:43:26+01:00",
+    "relevance_for": "Aerolíneas, constructoras e ingenierías que se presentan a concursos de Aena, gobiernos autonómicos con obras pendientes en sus aeropuertos y accionistas de la compañía.",
+    "published_time": "07:43",
+    "tipo_contenido": "editorial",
+    "seo_description": "Tenerife Sur sube un 25 % antes de empezar. El DORA 2027-2031 no deja cargarlo al pasajero: quién lo paga hasta 2031 y qué puede pasar después.",
+    "taxonomia_manual": true,
+    "motivo_importante": null,
+    "importancia_agente": 4
+}

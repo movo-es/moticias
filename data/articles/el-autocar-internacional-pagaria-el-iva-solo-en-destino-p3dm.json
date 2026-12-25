@@ -1,0 +1,157 @@
+{
+    "id": "el-autocar-internacional-pagaria-el-iva-solo-en-destino-p3dm",
+    "geo": {
+        "lat": 50.8467,
+        "lon": 4.3525,
+        "place": "Bruselas"
+    },
+    "why": "Un autocar que cruza tres países reparte hoy el impuesto entre los tres. Con la reforma haría una sola cuenta, aunque el avión seguiría sin pagar en la misma ruta.",
+    "date": "2026-12-25",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "El Consejo tiene que consultar al Parlamento Europeo y votar por unanimidad, sin fecha. Los Estados tendrían hasta el 30 de junio de 2029 para adaptar sus leyes y la norma se aplicaría al día siguiente.",
+    "risk": "rutinaria",
+    "tags": [
+        "IVA",
+        "Comisión Europea",
+        "IRU",
+        "autocar",
+        "transporte discrecional",
+        "fiscalidad del transporte"
+    ],
+    "image": {
+        "alt": "Banderas de la UE ante el edificio Berlaymont, sede de la Comisión Europea en Bruselas (imagen de archivo)",
+        "src": "img/bruselas-parlamento.jpg",
+        "credit": "DesignRecipe",
+        "source": "https://www.flickr.com/photos/124913477@N08/14086693619",
+        "license": "CC BY 2.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "autobus"
+    ],
+    "temas": [
+        "regulacion",
+        "empresas"
+    ],
+    "title": "Bruselas quiere que el autocar internacional pague el IVA solo en el país de llegada desde 2029",
+    "actors": "La Comisión Europea, que propone; el Consejo de la Unión, que decide por unanimidad; la IRU, que representa a las empresas de transporte por carretera; y unas 16.300 pymes del transporte terrestre, según el cálculo de Bruselas.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Fiscalidad · Autocar internacional",
+    "status": "publicado",
+    "body_md": "La Comisión Europea propuso el 16 de diciembre que el transporte de viajeros entre países de la Unión pague todo su IVA en el Estado de llegada, y no repartido por los kilómetros hechos en cada uno. El 22 de diciembre la Unión Internacional de Transportes por Carretera (IRU), la organización mundial del sector, [dio por bueno el cambio](https://www.iru.org/news-resources/newsroom/eu-proposes-vat-reform-cross-border-coach-travel) y pidió cerrar tres huecos. Si los gobiernos lo aprueban, se aplicará desde el 1 de julio de 2029.\n\n## Cómo se paga hoy\n\nEn un viaje Madrid–París, la empresa calcula qué parte del billete corresponde a los kilómetros españoles y cuál a los franceses, y paga el impuesto en cada país. La [ley española del IVA](https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740) lo recoge así: grava el transporte de pasajeros «por la parte de trayecto que discurra por el territorio de aplicación del Impuesto» (artículo 70), al 10 % (artículo 91). Hay una ventanilla única europea para declararlo, pero solo vale para ventas a particulares y no permite deducir el IVA soportado, según la [propuesta](https://data.consilium.europa.eu/doc/document/ST-17389-2026-INIT/en/pdf).\n\n## Lo que cambia\n\n**El lugar.** El nuevo artículo 48 de la directiva del IVA situaría el servicio en el Estado «donde el transporte termina realmente para el viajero» (traducción de MOTICIAS).\n\n**La vuelta.** Cuenta como un viaje distinto. En un Madrid–París de ida y vuelta, la ida pagaría IVA francés y la vuelta, español.\n\n**El tránsito.** Se acaban los registros fiscales en los países que el autocar solo cruza.\n\nLa Comisión calcula que la reforma ahorrará en trámites entre 98 y 293 millones de euros al año a unas 16.300 pymes del transporte terrestre.\n\n## El avión sigue aparte\n\nLa norma valdría para todos los modos, pero no iguala sus facturas. Los billetes internacionales de avión y de barco van a tipo cero en toda la Unión. La propuesta facilita que un Estado los grave, porque elimina el reparto por kilómetros, y aclara que no obliga a hacerlo. Mientras ninguno dé ese paso, el autocar pagará IVA y el avión que hace la misma ruta, no.\n\n## Los tres huecos\n\n- **Viajes con origen o destino fuera de la Unión.** La IRU quiere saber si se cobraría IVA europeo por kilómetros hechos en terceros países.\n- **Empresas de fuera.** Pide un registro sencillo y garantías contra la doble imposición.\n- **Circuitos por varios países.** Si cada tramo cuenta como un viaje, el papeleo puede crecer en vez de bajar.\n\nEl tercero es el que más toca al autocar turístico, que encadena varios países en una misma ruta.\n\n## Lo que hay que vigilar\n\nLos impuestos se deciden por unanimidad, así que un solo gobierno puede frenar la reforma. El Consejo tiene que consultar antes al Parlamento Europeo y al Comité Económico y Social, y no hay calendario. Si sale adelante, cada Estado tendrá hasta el 30 de junio de 2029 para cambiar su ley.",
+    "doc_ref": "COM(2026) 673",
+    "section": "regulacion",
+    "sources": [
+        {
+            "url": "https://data.consilium.europa.eu/doc/document/ST-17389-2026-INIT/en/pdf",
+            "kind": "oficial",
+            "title": "COM(2026) 673 final: propuesta de Directiva del Consejo sobre las normas del IVA aplicables a los viajes (en inglés)",
+            "outlet": "Consejo de la Unión Europea",
+            "accessed": "2026-12-25",
+            "published": "2026-12-16"
+        },
+        {
+            "url": "https://www.iru.org/news-resources/newsroom/eu-proposes-vat-reform-cross-border-coach-travel",
+            "kind": "oficial",
+            "title": "EU proposes VAT reform for cross-border coach travel (en inglés)",
+            "outlet": "IRU",
+            "accessed": "2026-12-25",
+            "published": "2026-12-22"
+        },
+        {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740",
+            "kind": "oficial",
+            "title": "Ley 37/1992, del Impuesto sobre el Valor Añadido, artículos 70 y 91",
+            "outlet": "BOE",
+            "accessed": "2026-12-25",
+            "published": "1992-12-29"
+        },
+        {
+            "url": "https://www.eureporter.co/economy/vat/2026/12/18/commission-presents-fairer-and-simpler-vat-rules-for-travel-agents-and-passenger-transport/",
+            "kind": "medios",
+            "title": "Commission presents fairer and simpler VAT rules for travel agents and passenger transport (en inglés)",
+            "outlet": "EU Reporter",
+            "accessed": "2026-12-25",
+            "published": "2026-12-18"
+        },
+        {
+            "url": "https://www.diariodetransporte.com/carretera/pasajeros/reforma-del-iva-en-la-ue-para-viajes-en-autocar-como-afecta-al-transporte-internacional/",
+            "kind": "medios",
+            "title": "Reforma del IVA en la UE para viajes en autocar: ¿Cómo afecta al transporte internacional?",
+            "outlet": "Diario de Transporte",
+            "accessed": "2026-12-25",
+            "published": "2026-12-24"
+        }
+    ],
+    "submodo": "autobus",
+    "summary": "Bruselas propone que los viajes entre países de la Unión paguen todo el IVA en el Estado de llegada, en vez de repartirlo por kilómetros. El autocar es el más afectado, porque el avión y el barco van hoy a tipo cero en las rutas internacionales. La IRU apoya la reforma desde el 22 de diciembre, pero pide aclarar los viajes con terceros países, las empresas de fuera de la Unión y los circuitos. Necesita unanimidad y se aplicaría desde el 1 de julio de 2029.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Aplicación prevista",
+            "value": "1 de julio de 2029",
+            "source": "COM(2026) 673, 16-12-2026"
+        },
+        {
+            "label": "Ahorro en trámites",
+            "value": "Entre 98 y 293 M€ al año",
+            "source": "COM(2026) 673, 16-12-2026"
+        },
+        {
+            "label": "Pymes del transporte terrestre",
+            "value": "Unas 16.300",
+            "source": "COM(2026) 673, 16-12-2026"
+        },
+        {
+            "label": "IVA del transporte de viajeros en España",
+            "value": "10 %",
+            "source": "Ley 37/1992, artículo 91"
+        }
+    ],
+    "key_fact": "IVA solo en el país de llegada desde el 1 de julio de 2029, si los Veintisiete lo aprueban",
+    "reg_kind": "propuesta de directiva",
+    "subtitle": "La organización mundial del transporte por carretera apoya el cambio y pide aclarar los viajes con terceros países; los Estados deben aprobarlo por unanimidad",
+    "timeline": [
+        {
+            "date": "2026-12-16",
+            "text": "La Comisión Europea presenta la propuesta"
+        },
+        {
+            "date": "2026-12-22",
+            "text": "La IRU la apoya y pide tres aclaraciones"
+        },
+        {
+            "date": "2029-06-30",
+            "text": "Límite propuesto para que los Estados adapten sus leyes"
+        },
+        {
+            "date": "2029-07-01",
+            "text": "Fecha de aplicación propuesta"
+        }
+    ],
+    "authority": "Comisión Europea",
+    "relevance": "ALTA",
+    "seo_title": "IVA del autocar internacional: solo en el país de llegada",
+    "subsector": "autobús",
+    "event_date": "2026-12-22",
+    "fiabilidad": "primaria",
+    "author_note": "El editor jefe de MOTICIAS es cofundador de Movenbus, operador de transporte de viajeros. MOTICIAS no cubre operaciones propias de Movenbus y declara esta relación en toda pieza que toque su mercado.",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Rutinaria: propuesta de directiva leída en el registro del Consejo, posición de la IRU en su web y ley española en el BOE. El hecho del 16-12 entra como seguimiento por la posición de la IRU del 22-12.",
+    "territorios": [
+        "ue",
+        "estado"
+    ],
+    "published_at": "2026-12-25T07:43:26+01:00",
+    "relevance_for": "Empresas de autocar con líneas o servicios discrecionales internacionales, agencias de viajes, asesorías fiscales y operadores ferroviarios transfronterizos.",
+    "published_time": "07:43",
+    "tipo_contenido": "noticia",
+    "seo_description": "Bruselas propone que los viajes entre países de la UE paguen todo el IVA en destino desde 2029. Qué cambia para el autocar y qué dudas ve el sector.",
+    "taxonomia_manual": true,
+    "importancia_agente": 4
+}

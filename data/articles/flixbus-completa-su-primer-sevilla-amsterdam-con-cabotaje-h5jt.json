@@ -1,0 +1,122 @@
+{
+    "id": "flixbus-completa-su-primer-sevilla-amsterdam-con-cabotaje-h5jt",
+    "geo": {
+        "lat": 37.3914,
+        "lon": -6.003,
+        "place": "Sevilla"
+    },
+    "why": "Según la compañía, es la primera línea internacional que vende trayectos entre ciudades españolas, un mercado que en España se adjudica por concesión.",
+    "date": "2026-12-25",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "Falta saber si la inspección acaba en expediente. La decisión del Tribunal General de la Unión sobre el cabotaje en líneas regulares sigue pendiente, sin fecha conocida.",
+    "risk": "critica",
+    "tags": [
+        "FlixBus",
+        "cabotaje",
+        "Ministerio de Transportes",
+        "Socitransa",
+        "concesiones de autobús",
+        "autobús de largo recorrido",
+        "Sevilla"
+    ],
+    "image": {
+        "alt": "Autobús de FlixBus junto a la Puerta de Alcalá, en Madrid, en octubre de 2025 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/FlixBus_en_Madrid.jpg/1280px-FlixBus_en_Madrid.jpg",
+        "credit": "Hemeroterca",
+        "source": "https://commons.wikimedia.org/wiki/File:FlixBus_en_Madrid.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "autobus"
+    ],
+    "temas": [
+        "concesiones",
+        "empresas"
+    ],
+    "title": "FlixBus completa el primer Sevilla–Ámsterdam con cabotaje, con una inspección de Transportes en Madrid",
+    "actors": "FlixBus, que vende los billetes; Socitransa, la empresa gallega que presta el servicio; el Ministerio de Transportes, que hizo la inspección; y las autoridades neerlandesas, que autorizaron la línea.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Cabotaje · Autobús de largo recorrido",
+    "status": "publicado",
+    "body_md": "El primer autobús de FlixBus entre Sevilla y Ámsterdam que vende trayectos dentro de España salió el martes 22 de diciembre de la estación de Plaza de Armas y llegó con retraso a su destino. La compañía lo atribuye a una inspección del Ministerio de Transportes en la parada de Madrid, con apoyo de la Guardia Civil y la Policía, que demoró la salida más de media hora. Lo cuentan [SevillaPress](https://sevillapress.com/story/2026/12/24/dOp8_el-primer-autobus-directo-de-sevilla-a-amsterdam-completa-el-viaje-con) y [Diario de Transporte](https://www.diariodetransporte.com/carretera/pasajeros/flixbus-realiza-el-primer-viaje-sevilla-amsterdam-con-cabotaje-en-espana-fotos/) a partir de un comunicado de la empresa.\n\n## El viaje\n\nViajaron unas cien personas. Alrededor de dos tercios hicieron un trayecto internacional, con París como destino más repetido (más de treinta viajeros). El resto se movió entre paradas españolas. La línea pasa por Mérida, Talavera de la Reina, Madrid, Burgos, Bilbao y San Sebastián antes de entrar en Francia.\n\nEl servicio lo presta Socitransa, una empresa gallega, con cuatro autobuses y dos equipos de dos conductores.\n\n## La discusión\n\nVender billetes entre ciudades españolas dentro de una línea internacional es cabotaje. FlixBus lo apoya en una autorización de las autoridades neerlandesas, dada tras una decisión de la Comisión Europea. En España, las líneas regulares entre ciudades se adjudican por concesión, y el Estado discute ante el Tribunal General de la Unión Europea que el cabotaje pueda esquivar ese sistema. MOTICIAS explicó el caso el 16 de diciembre en «FlixBus venderá viajes entre ciudades españolas en su línea Ámsterdam–Sevilla tras el aval de Bruselas».\n\nLas informaciones publicadas no dicen qué revisó la inspección ni si abrió expediente. En las fuentes consultadas no hay versión del Ministerio.\n\n## Lo que hay que vigilar\n\nDos datos: el resultado de esa inspección y la decisión del Tribunal General, sin fecha conocida.",
+    "doc_ref": null,
+    "section": "tierra",
+    "sources": [
+        {
+            "url": "https://sevillapress.com/story/2026/12/24/dOp8_el-primer-autobus-directo-de-sevilla-a-amsterdam-completa-el-viaje-con",
+            "kind": "medios",
+            "title": "El primer autobús directo de Sevilla a Ámsterdam completa el viaje con unos cien pasajeros",
+            "outlet": "SevillaPress",
+            "accessed": "2026-12-25",
+            "published": "2026-12-24"
+        },
+        {
+            "url": "https://www.diariodetransporte.com/carretera/pasajeros/flixbus-realiza-el-primer-viaje-sevilla-amsterdam-con-cabotaje-en-espana-fotos/",
+            "kind": "medios",
+            "title": "FlixBus realiza el primer viaje Sevilla-Ámsterdam con cabotaje en España",
+            "outlet": "Diario de Transporte",
+            "accessed": "2026-12-25",
+            "published": "2026-12-24"
+        }
+    ],
+    "submodo": "autobus",
+    "summary": "El primer autobús de FlixBus entre Sevilla y Ámsterdam que vende trayectos dentro de España salió el 22 de diciembre con unos cien viajeros. Cerca de un tercio se movió entre ciudades españolas. La compañía atribuye el retraso con el que llegó a una inspección del Ministerio de Transportes en la parada de Madrid. Las informaciones publicadas no dicen qué se revisó ni si hay expediente. El cabotaje en líneas regulares sigue en discusión ante el Tribunal General de la Unión Europea.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Viajeros del primer viaje",
+            "value": "Unos cien; alrededor de dos tercios, internacionales",
+            "source": "SevillaPress y Diario de Transporte, 24-12-2026"
+        },
+        {
+            "label": "Demora en Madrid",
+            "value": "Más de media hora",
+            "source": "FlixBus, en Diario de Transporte, 24-12-2026"
+        },
+        {
+            "label": "Medios asignados",
+            "value": "Cuatro autobuses y dos equipos de dos conductores",
+            "source": "Diario de Transporte, 24-12-2026"
+        }
+    ],
+    "key_fact": "Unos cien viajeros en el primer viaje, alrededor de un tercio entre ciudades españolas",
+    "reg_kind": null,
+    "subtitle": "Cerca de un tercio del centenar de viajeros se movió entre ciudades españolas; la empresa atribuye el retraso al control",
+    "timeline": [
+        {
+            "date": "2026-12-15",
+            "text": "FlixBus anuncia la línea"
+        },
+        {
+            "date": "2026-12-22",
+            "text": "Sale de Sevilla el primer autobús"
+        }
+    ],
+    "authority": "Ministerio de Transportes y Movilidad Sostenible",
+    "relevance": "ALTA",
+    "seo_title": "FlixBus estrena el Sevilla–Ámsterdam con inspección",
+    "subsector": "autobús",
+    "event_date": "2026-12-22",
+    "fiabilidad": "secundaria",
+    "author_note": "El editor jefe de MOTICIAS es cofundador de Movenbus, operador de transporte de viajeros. MOTICIAS no cubre operaciones propias de Movenbus y declara esta relación en toda pieza que toque su mercado.",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Crítica: cuenta una inspección oficial a una empresa con nombre, con un litigio europeo abierto y en un mercado vecino al del grupo. Los hechos salen del comunicado de la compañía recogido por dos medios; va atribuido y dice que no consta la versión del Ministerio.",
+    "territorios": [
+        "andalucia",
+        "estado",
+        "ue"
+    ],
+    "published_at": "2026-12-25T07:43:26+01:00",
+    "relevance_for": "Concesionarias de autobús de largo recorrido, administraciones que licitan líneas regulares, operadores internacionales y estaciones de autobuses.",
+    "published_time": "07:43",
+    "tipo_contenido": "noticia",
+    "seo_description": "El primer autobús con cabotaje entre ciudades españolas llevó unos cien viajeros y pasó una inspección de Transportes en Madrid. Qué falta por saber.",
+    "taxonomia_manual": true,
+    "importancia_agente": 4
+}

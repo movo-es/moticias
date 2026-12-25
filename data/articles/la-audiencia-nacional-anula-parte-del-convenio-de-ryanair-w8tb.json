@@ -1,0 +1,128 @@
+{
+    "id": "la-audiencia-nacional-anula-parte-del-convenio-de-ryanair-w8tb",
+    "geo": {
+        "lat": 40.4168,
+        "lon": -3.7038,
+        "place": "Madrid"
+    },
+    "why": "Dos razonamientos sirven más allá de esta aerolínea: sumar vuelos a un turno ya fijado exige cinco días de aviso, y un comité intercentros no puede representar a un solo colectivo.",
+    "date": "2026-12-25",
+    "kind": "noticia",
+    "modo": "aire",
+    "next": "Las partes tienen cinco días hábiles desde la notificación para preparar el recurso ante el Tribunal Supremo. Mientras tanto, la sentencia se cumple.",
+    "risk": "critica",
+    "tags": [
+        "Ryanair",
+        "Audiencia Nacional",
+        "USO",
+        "Comisiones Obreras",
+        "convenio colectivo",
+        "tripulantes de cabina",
+        "negociación colectiva"
+    ],
+    "image": {
+        "alt": "Boeing 737-800 de Ryanair rodando en el aeropuerto de Gran Canaria (imagen de archivo)",
+        "src": "img/ryanair-737-las-palmas.jpg",
+        "credit": "Handelsgeselschaft",
+        "source": "https://commons.wikimedia.org/wiki/File:9H-QAU_Boeing_737-8AS_Ryanair_Las_Palmas.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "aire",
+    "modos": [
+        "aerolineas"
+    ],
+    "temas": [
+        "regulacion",
+        "empresas"
+    ],
+    "title": "La Audiencia Nacional anula seis puntos del convenio de Ryanair para sus tripulantes en España",
+    "actors": "La Sala de lo Social de la Audiencia Nacional; USO, que demandó; Ryanair y Comisiones Obreras, firmantes del convenio; y los tripulantes de cabina de la aerolínea en España.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Convenios · Aerolíneas",
+    "status": "publicado",
+    "body_md": "La Audiencia Nacional ha anulado seis puntos del primer convenio colectivo de Ryanair para sus tripulantes de cabina en España. El BOE publica hoy la [sentencia 189/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27224), del 30 de noviembre, que da la razón en parte al sindicato USO. Enfrente estaban la compañía y Comisiones Obreras, que firmaron el texto. El resto del convenio sigue en vigor hasta el 31 de marzo de 2030.\n\n## Lo que cae\n\n- **Más vuelos en el día.** La empresa puede cambiar un turno el mismo día, pero no para añadir vuelos (artículo 7.2.9). Más tramos son más horas de trabajo, y eso obliga a avisar con cinco días, según el artículo 34.2 del Estatuto de los Trabajadores.\n- **El inglés.** Era falta leve dirigirse a la compañía en otro idioma durante las horas de trabajo (9.3, apartado V). El tribunal la anula por genérica: no se limitaba a las comunicaciones operativas.\n- **Los procesos penales.** Era falta muy grave no comunicar a la empresa cualquier proceso penal (9.3, apartado XXXI). La sentencia no encuentra ninguna norma que permita a la aerolínea tratar esos datos. La comprobación de antecedentes para la tarjeta del aeropuerto es otra cosa, y se mantiene.\n- **El salto salarial.** Quien tuviera el contrato suspendido «por cualquier causa» al menos un 35 % del año no subía de nivel (5.9). Esas tres palabras desaparecen, porque hay suspensiones que la ley protege.\n- **La prescripción.** El plazo para sancionar no empezaba hasta que la oficina de Dublín conocía los hechos (9.7). Basta con que los conozca quien manda en España.\n- **El comité intercentros.** No puede representar solo a los tripulantes (15.1). El Estatuto lo concibe para toda la plantilla.\n\n## Lo que se mantiene\n\nUSO había impugnado once bloques del convenio. La Audiencia respalda la regulación de las vacaciones y su paga variable, la falta por incumplir las políticas internas, el examen médico obligatorio aunque no haya baja y las causas para no aplicar el convenio. También permite suspender de forma ocasional las normas de programación, previa consulta con los representantes de la plantilla.\n\n## Qué cambia para otras empresas\n\nLa sentencia solo obliga a las partes. Pero el razonamiento sobre los vuelos añadidos se apoya en doctrina del Supremo sobre el trabajo a turnos, y ahí están también otras aerolíneas y muchas empresas de transporte: cambiar la hora del turno es una cosa, y alargarlo sin aviso, otra.\n\nEl tribunal deja además una salida para la representación. Los firmantes pueden crear un órgano para los tripulantes por otra vía, la del artículo 61 del Estatuto, si respeta las funciones de los comités de empresa.\n\n## Lo que hay que vigilar\n\nEl recurso. Se prepara en cinco días hábiles desde la notificación, y la sentencia se cumple mientras se resuelve. La Dirección General de Trabajo la ha inscrito ya en el registro de convenios.",
+    "doc_ref": "BOE-A-2026-27224",
+    "section": "aire",
+    "sources": [
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27224",
+            "kind": "oficial",
+            "title": "Resolución de 14 de diciembre de 2026, de la Dirección General de Trabajo, por la que se publica la sentencia 189/2026 de la Audiencia Nacional sobre el I Convenio colectivo de Ryanair DAC en España para los tripulantes de cabina",
+            "outlet": "BOE",
+            "accessed": "2026-12-25",
+            "published": "2026-12-25"
+        }
+    ],
+    "submodo": "aerolineas",
+    "summary": "El BOE publica hoy la sentencia de la Audiencia Nacional que anula seis puntos del primer convenio de Ryanair para sus tripulantes de cabina en España. El sindicato USO gana en parte el pleito contra la compañía y Comisiones Obreras, que firmaron el texto. La empresa no podrá añadir vuelos el mismo día sin el aviso legal de cinco, sancionar por no hablar inglés ni exigir que se le comunique cualquier proceso penal. El resto del convenio sigue en vigor hasta marzo de 2030.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 2,
+    "key_data": [
+        {
+            "label": "Puntos anulados",
+            "value": "Seis",
+            "source": "Sentencia 189/2026, BOE-A-2026-27224"
+        },
+        {
+            "label": "Aviso para añadir horas de trabajo",
+            "value": "Cinco días",
+            "source": "Artículo 34.2 del Estatuto de los Trabajadores, citado en la sentencia"
+        },
+        {
+            "label": "Vigencia del convenio",
+            "value": "Hasta el 31 de marzo de 2030",
+            "source": "Sentencia 189/2026, BOE-A-2026-27224"
+        },
+        {
+            "label": "Plazo para preparar el recurso",
+            "value": "Cinco días hábiles desde la notificación",
+            "source": "Sentencia 189/2026, BOE-A-2026-27224"
+        }
+    ],
+    "key_fact": "Seis puntos anulados; el resto del convenio sigue en vigor hasta el 31 de marzo de 2030",
+    "reg_kind": "sentencia",
+    "subtitle": "Caen la sanción por no hablar inglés en horas de trabajo, la posibilidad de añadir vuelos el mismo día y el comité intercentros; cabe recurso ante el Supremo",
+    "timeline": [
+        {
+            "date": "2026-01-17",
+            "text": "El BOE publica el convenio"
+        },
+        {
+            "date": "2026-10-27",
+            "text": "Juicio en la Audiencia Nacional"
+        },
+        {
+            "date": "2026-11-30",
+            "text": "Fecha de la sentencia"
+        },
+        {
+            "date": "2026-12-25",
+            "text": "El BOE publica la sentencia"
+        },
+        {
+            "date": "2030-03-31",
+            "text": "Fin de la vigencia del convenio"
+        }
+    ],
+    "authority": "Audiencia Nacional",
+    "relevance": "ALTA",
+    "seo_title": "Convenio de Ryanair: la Audiencia Nacional anula seis puntos",
+    "subsector": "aéreo",
+    "event_date": "2026-12-25",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Crítica: sentencia recurrible que anula cláusulas de una empresa y un sindicato con nombre. Escrita solo desde el texto publicado en el BOE; no hay valoración de las partes.",
+    "territorios": [
+        "estado"
+    ],
+    "published_at": "2026-12-25T07:43:26+01:00",
+    "relevance_for": "Aerolíneas con tripulaciones contratadas en España, departamentos laborales, sindicatos del sector aéreo y empresas de transporte que organizan el trabajo por turnos.",
+    "published_time": "07:43",
+    "tipo_contenido": "noticia",
+    "seo_description": "El BOE publica la sentencia que anula seis puntos del convenio de los tripulantes de Ryanair en España: vuelos añadidos, inglés y procesos penales.",
+    "taxonomia_manual": true,
+    "importancia_agente": 4
+}

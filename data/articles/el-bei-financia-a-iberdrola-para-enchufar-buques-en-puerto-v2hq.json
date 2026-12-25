@@ -1,0 +1,126 @@
+{
+    "id": "el-bei-financia-a-iberdrola-para-enchufar-buques-en-puerto-v2hq",
+    "geo": {
+        "lat": 40.4168,
+        "lon": -3.7038,
+        "place": "Madrid"
+    },
+    "why": "Enchufar buques exige invertir antes de cobrar el primer kilovatio. El préstamo da respaldo europeo a una de las empresas que pueden optar a esas concesiones.",
+    "date": "2026-12-25",
+    "kind": "noticia",
+    "modo": "mar",
+    "next": "Quedan por firmar hasta 210 millones de euros. En España, Barcelona tiene abierto su concurso y Algeciras prepara el suyo.",
+    "risk": "rutinaria",
+    "tags": [
+        "Banco Europeo de Inversiones",
+        "Iberdrola",
+        "suministro eléctrico a buques",
+        "OPS",
+        "recarga eléctrica"
+    ],
+    "image": {
+        "alt": "Instalación de suministro eléctrico a buques en un muelle del puerto de Kiel, en Alemania, en 2019 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/2019-10-03_-_Landstromanlage_Port_of_Kiel.jpg/1280px-2019-10-03_-_Landstromanlage_Port_of_Kiel.jpg",
+        "credit": "Fabian Horst",
+        "source": "https://commons.wikimedia.org/wiki/File:2019-10-03_-_Landstromanlage_Port_of_Kiel.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "mar",
+    "modos": [
+        "puertos"
+    ],
+    "temas": [
+        "empresas",
+        "infraestructuras"
+    ],
+    "title": "El BEI financia con hasta 310 millones un plan de Iberdrola que incluye enchufar buques en puerto",
+    "actors": "El Banco Europeo de Inversiones, que presta; Iberdrola, que invierte; y las autoridades portuarias que sacan a concurso el suministro eléctrico a buques.",
+    "amount": "Hasta 310 M€",
+    "author": "G. Jordan",
+    "kicker": "Financiación · Electricidad en los puertos",
+    "status": "publicado",
+    "body_md": "El Banco Europeo de Inversiones (BEI) [anunció el 23 de diciembre](https://www.eib.org/en/press/all/2026-535-eib-approves-up-to-eur310-million-in-green-financing-for-iberdrola-to-accelerate-electrification-in-spain-italy-and-portugal) hasta 310 millones de euros de financiación verde para Iberdrola. Parte del dinero irá a instalar tomas de corriente para que los buques se conecten a la red mientras están en el muelle. Las dos entidades han firmado en Madrid un primer tramo de 100 millones.\n\n## Cuánto va al puerto\n\nLa [ficha del proyecto](https://www.eib.org/en/projects/all/20250348) da un coste total aproximado de 628 millones y este reparto:\n\n- 37 %, almacenamiento térmico para la industria.\n- 35 %, placas solares para empresas y autoconsumo compartido.\n- 18 %, recarga de vehículos eléctricos.\n- 10 %, suministro eléctrico a buques.\n\nEse último 10 % son unos 63 millones de euros, y la recarga, unos 113 (cálculos de MOTICIAS). El programa abarca España, Italia y Portugal y llega hasta 2031. Los documentos del banco no dicen en qué puertos se invertirá.\n\n## El momento\n\nLos puertos españoles están sacando esas instalaciones a concurso. MOTICIAS contó el 24 de diciembre que Barcelona busca un socio privado para una concesión de 30 años, y el 22, que Algeciras prepara un concurso de 70,6 millones. La obligación europea que hay detrás está explicada en el análisis «Cada puerto, su enchufe», del 19 de noviembre.\n\nEl préstamo no da a Iberdrola ninguno de esos contratos. La ficha recoge además que el banco no la considera obligada, por ser una empresa privada, a seguir las normas europeas de contratación pública en sus compras. Si la evaluación concluye otra cosa, se las exigirá.\n\n## Lo que hay que vigilar\n\nEl destino de los 210 millones que quedan por firmar, y a qué concursos portuarios se presenta la compañía.",
+    "doc_ref": null,
+    "section": "mar",
+    "sources": [
+        {
+            "url": "https://www.eib.org/en/press/all/2026-535-eib-approves-up-to-eur310-million-in-green-financing-for-iberdrola-to-accelerate-electrification-in-spain-italy-and-portugal",
+            "kind": "oficial",
+            "title": "EIB approves up to €310 million in green financing for Iberdrola (en inglés)",
+            "outlet": "Banco Europeo de Inversiones",
+            "accessed": "2026-12-25",
+            "published": "2026-12-23"
+        },
+        {
+            "url": "https://www.eib.org/en/projects/all/20250348",
+            "kind": "oficial",
+            "title": "Iberdrola Electrification Solutions, ficha 20250348 (en inglés)",
+            "outlet": "Banco Europeo de Inversiones",
+            "accessed": "2026-12-25",
+            "published": "2026-09-22"
+        },
+        {
+            "url": "https://capital.es/empresas/el-bei-aprueba-hasta-310-millones-para-electrificacion-de-iberdrola-con-espana-como-principal-destino/244515",
+            "kind": "medios",
+            "title": "El BEI aprueba hasta 310 millones para electrificación de Iberdrola, con España como principal destino",
+            "outlet": "Capital",
+            "accessed": "2026-12-25",
+            "published": "2026-12-23"
+        }
+    ],
+    "submodo": "puertos",
+    "summary": "El Banco Europeo de Inversiones financiará con hasta 310 millones de euros un programa de electrificación de Iberdrola en España, Italia y Portugal hasta 2031. El suministro eléctrico a buques atracados es el 10 % de un plan de 628 millones: unos 63, según el cálculo de MOTICIAS. El primer tramo, de 100 millones, ya está firmado. Los documentos del banco no dicen en qué puertos se invertirá. Llega cuando Barcelona y Algeciras preparan sus concursos para enchufar barcos.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Financiación aprobada",
+            "value": "Hasta 310 M€, con un primer tramo firmado de 100 M€",
+            "source": "BEI, 23-12-2026"
+        },
+        {
+            "label": "Coste total del programa",
+            "value": "Unos 628 M€",
+            "source": "BEI, ficha 20250348"
+        },
+        {
+            "label": "Parte para suministro eléctrico a buques",
+            "value": "10 % (unos 63 M€, cálculo de MOTICIAS)",
+            "source": "BEI, ficha 20250348"
+        }
+    ],
+    "key_fact": "Unos 63 millones para conectar buques, dentro de un programa de 628",
+    "reg_kind": null,
+    "subtitle": "El suministro eléctrico a barcos es el 10 % de un programa de 628 millones en España, Italia y Portugal hasta 2031",
+    "timeline": [
+        {
+            "date": "2026-10-01",
+            "text": "El BEI aprueba la operación"
+        },
+        {
+            "date": "2026-12-23",
+            "text": "Anuncio y firma del primer tramo"
+        }
+    ],
+    "authority": null,
+    "relevance": "MEDIA",
+    "seo_title": "El BEI financia a Iberdrola para enchufar buques",
+    "subsector": "marítimo",
+    "event_date": "2026-12-23",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 3,
+    "review_note": "Rutinaria: nota y ficha del propio banco. Los importes por ámbito son cálculo de la redacción sobre los porcentajes de la ficha.",
+    "territorios": [
+        "estado",
+        "ue"
+    ],
+    "published_at": "2026-12-25T07:43:26+01:00",
+    "relevance_for": "Autoridades portuarias, navieras de ferris, cruceros y contenedores, empresas energéticas y responsables de recarga de vehículos eléctricos.",
+    "published_time": "07:43",
+    "tipo_contenido": "noticia",
+    "seo_description": "Hasta 310 millones del BEI para un plan de Iberdrola. El 10 % es para suministro eléctrico a buques en puerto: cuánto dinero es y qué falta por saber.",
+    "taxonomia_manual": true,
+    "importancia_agente": 3
+}

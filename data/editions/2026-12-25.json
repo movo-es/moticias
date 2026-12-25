@@ -1,0 +1,146 @@
+{
+    "date": "2026-12-25",
+    "number": 49,
+    "ticker": [
+        {
+            "ref": "BOE-A-2026-27224",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27224",
+            "text": "La Audiencia Nacional anula seis puntos del convenio de Ryanair"
+        },
+        {
+            "ref": "BOE-A-2026-27223",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27223",
+            "text": "Enaire y sus controladores añaden medidas de igualdad a su convenio"
+        },
+        {
+            "ref": "BOE-A-2026-27044",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27044",
+            "text": "España crea la Tarjeta Europea de Discapacidad y la de estacionamiento"
+        },
+        {
+            "ref": "BOE-B-2026-42323",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42323",
+            "text": "Barcelona busca socio para electrificar los muelles del puerto"
+        },
+        {
+            "ref": "BOE-A-2026-27037",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27037",
+            "text": "Publicada la convalidación de los descuentos del transporte para 2027"
+        },
+        {
+            "ref": "BOE-B-2026-42317",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42317",
+            "text": "Cambia el pliego del Bus Nàutic de Eivissa"
+        },
+        {
+            "ref": "BOE-B-2026-42230",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42230",
+            "text": "Defensa contrata autocares discrecionales por un millón de euros"
+        },
+        {
+            "ref": "BOE-B-2026-42313",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42313",
+            "text": "Tarragona aprueba las condiciones del servicio de barqueo"
+        },
+        {
+            "ref": "BOE-B-2026-42315",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42315",
+            "text": "Tarragona alarga casi diez años la terminal de Euroenergo"
+        },
+        {
+            "ref": "BOE-B-2026-42318",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42318",
+            "text": "Adif expone la relación de terrenos para estabilizar dos taludes de la línea 780"
+        }
+    ],
+    "lead_id": "zaragoza-adjudica-a-avanza-el-autobus-por-1160-millones-n7cv",
+    "document": {
+        "ref": "Sentencia 189/2026 (BOE-A-2026-27224)",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27224",
+        "date": "2026-12-25",
+        "title": "Lo que la Audiencia Nacional quita del convenio de Ryanair",
+        "kicker": "Documento del día · Sentencia",
+        "source": "Boletín Oficial del Estado",
+        "summary": "Anula seis puntos del primer convenio de los tripulantes de cabina en España.\nAñadir vuelos el mismo día exige un aviso de cinco días.\nNo hablar inglés en horas de trabajo deja de ser una falta.\nLa aerolínea no puede exigir que se le comunique cualquier proceso penal.\nLa sentencia se cumple ya, aunque cabe recurso ante el Supremo."
+    },
+    "boe_range": [
+        "2026-12-25",
+        "2026-12-25"
+    ],
+    "closed_at": "07:43",
+    "boe_series": {
+        "2026-12-10": {
+            "lic": 4,
+            "disp": 3,
+            "total": 13
+        },
+        "2026-12-11": {
+            "lic": 5,
+            "disp": 2,
+            "total": 10
+        },
+        "2026-12-12": {
+            "lic": 0,
+            "disp": 3,
+            "total": 4
+        },
+        "2026-12-14": {
+            "lic": 18,
+            "disp": 1,
+            "total": 27
+        },
+        "2026-12-15": {
+            "lic": 11,
+            "disp": 4,
+            "total": 29
+        },
+        "2026-12-16": {
+            "lic": 5,
+            "disp": 0,
+            "total": 12
+        },
+        "2026-12-17": {
+            "lic": 21,
+            "disp": 2,
+            "total": 25
+        },
+        "2026-12-18": {
+            "lic": 7,
+            "disp": 2,
+            "total": 15
+        },
+        "2026-12-19": {
+            "lic": 0,
+            "disp": 4,
+            "total": 4
+        },
+        "2026-12-21": {
+            "lic": 21,
+            "disp": 8,
+            "total": 32
+        },
+        "2026-12-22": {
+            "lic": 17,
+            "disp": 4,
+            "total": 30
+        },
+        "2026-12-23": {
+            "lic": 9,
+            "disp": 8,
+            "total": 25
+        },
+        "2026-12-24": {
+            "lic": 13,
+            "disp": 5,
+            "total": 39
+        },
+        "2026-12-25": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        }
+    },
+    "analysis_id": "el-sobrecoste-no-cabe-en-la-tarifa-m4zd",
+    "ticker_label": "Boletines",
+    "note_metodologica": "Edición nº 49 de MOTICIAS, cerrada a las 07:43 (CET) del viernes 25 de diciembre de 2026, día de Navidad. Nueve piezas: ocho noticias y un análisis. Se ha barrido el BOE del 25 de diciembre (núm. 319): dos referencias del sector, las dos en los boletines; el teletipo se completa con las del día 24. Fuentes primarias abiertas en esta sesión: la sentencia de la Audiencia Nacional publicada hoy; la propuesta europea de directiva sobre el IVA de los viajes y la posición de la organización mundial del transporte por carretera; los catálogos de cortes del gestor de la red ferroviaria de julio y de noviembre; el DORA 2027-2031 y la Ley 18/2014; la nota y la ficha del Banco Europeo de Inversiones; los pliegos y el expediente del autobús urbano de Zaragoza; la nota de julio del gestor de aeropuertos y la de junio del regulador, y las leyes del IVA, de contratos, de procedimiento administrativo y de tráfico. Se apoyan en medios citados en el texto, a falta de la nota o del documento original, la adjudicación de Zaragoza, la ampliación de plazos de Tráfico, el primer viaje de la línea Sevilla–Ámsterdam, las obras de las estaciones de Tarragona y Reus y el retraso de las locomotoras. La propuesta sobre el IVA es del 16 de diciembre y el catálogo ferroviario, del 26 de noviembre; entran por los hechos de esta semana que cuenta cada pieza. Son cálculos de la redacción, y así se dice, el coste por kilómetro en Zaragoza, las fechas límite de las multas, los importes por ámbito del préstamo europeo y las sumas del análisis. La sentencia sobre el convenio admite recurso, y el cabotaje en líneas regulares sigue pendiente ante el Tribunal General de la Unión Europea. El análisis corresponde al ámbito Aéreo, según la rotación, y lleva la declaración de intereses. La búsqueda de noticias y los borradores se apoyan en inteligencia artificial bajo supervisión editorial."
+}
