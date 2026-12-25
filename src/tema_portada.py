@@ -31,7 +31,9 @@ def cabecera(c):
     """El trozo de `default.hbs` que sustituye a `<title>{{meta_title}}</title>`. Tres casos: la portada, con sus textos; las
     páginas de etiqueta, con descripción siempre y fuera de buscadores mientras tengan pocas piezas; y lo demás, como estaba."""
     e = lambda s: html.escape(str(s), quote=True).replace("{", "&#123;")  # noqa: E731
-    img = c["url"].rstrip("/") + '{{asset "marca/portada.jpg"}}'  # quien comparte necesita la dirección entera
+    # Dirección fija y entera: en moticias.com `{{asset}}` ya devuelve el dominio, así que ponérselo delante lo repetía (25-12-2026).
+    with open(IMAGEN, "rb") as f:
+        img = c["url"].rstrip("/") + "/assets/marca/portada.jpg?v=" + hashlib.sha256(f.read()).hexdigest()[:8]
     # JSON-LD: el espacio tras cada llave evita que Handlebars lea «}}» o «{{» dentro del guion.
     ld = json.dumps({"@context": "https://schema.org", "@type": "WebSite", "@id": c["url"] + "#web", "url": c["url"], "name": c["nombre"],
                      "alternateName": c.get("otros_nombres") or [], "description": c["descripcion"], "inLanguage": "es-ES",
@@ -61,6 +63,9 @@ def cabecera(c):
         '{{#match pagination.total "<" %d}}<meta name="robots" content="noindex, follow">{{/match}}' % int(c.get("etiqueta_minimo") or 3),
         social("{{meta_title}}", desc_tag, '{{#tag}}{{url absolute="true"}}{{/tag}}') + '{{ghost_head exclude="social_data"}}',
         "{{else}}",
+        # Una pieza sin foto se comparte con la imagen de MOTICIAS y no con la de muestra de Ghost: manda la primera etiqueta.
+        "{{#unless post.feature_image}}{{#unless post.og_image}}"
+        '<meta property="og:image" content="%s"><meta name="twitter:image" content="%s">{{/unless}}{{/unless}}' % (img, img),
         "{{ghost_head}}",
         "{{/is}}",
         "{{/is}}",
@@ -139,6 +144,9 @@ def _bien(base, c, nom):
     """¿Responden enteras, con la versión nueva, la portada y la primera pieza que enlaza?"""
     t = _leer(base + "/")
     if puesta(t) != nom or html.escape(c["titulo"], quote=True) not in t or "</footer>" not in t or "<article" not in t:
+        return False
+    foto = re.search(r'<meta property="og:image" content="([^"]*)"', t)
+    if not foto or foto.group(1).count("://") != 1:
         return False
     m = re.search(r'<h2><a href="(?:https?://[^/"]+)?(/[a-z0-9-]+/)"', t)
     if not m:
