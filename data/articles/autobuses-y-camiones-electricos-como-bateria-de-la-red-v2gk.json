@@ -1,0 +1,196 @@
+{
+ "actors": "Ministerio para la Transición Ecológica, que debe aprobar el reglamento; Red Eléctrica y la CNMC, con encargos a uno y tres meses; EMT de Madrid, con carga inteligente en servicio; Acciona Energía, con un piloto bidireccional en Baleares; fabricantes de vehículos y cargadores.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+ "body_md": "Un autobús urbano pasa la noche parado y enchufado. Un camión de reparto, también. La idea de usar esas baterías para devolver energía cuando la red la necesita ha entrado en el Boletín Oficial del Estado con el [Real Decreto 1063/2026, de 26 de noviembre](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24925), en vigor desde el día 28. La parte que interesa a las flotas, sin embargo, está publicada y dormida: no produce efectos hasta que el Gobierno apruebe un reglamento para el que no se ha puesto fecha.\n\n## Los hechos\n\nEl preámbulo del real decreto dice que una modalidad que se beneficiará de la nueva regulación es la asociada al vehículo eléctrico, cuyas baterías podrán hacer el mismo papel que las fijas. Lo llama «el primer paso para el despliegue del denominado vehículo a red».\n\nLa regla está en la disposición adicional tercera. Permite montar cualquiera de las modalidades de autoconsumo del Real Decreto 244/2019 con una batería asociada al consumidor «como si de una instalación de generación o producción se tratara», aunque no haya placas solares. La norma llama a esto autoconsumo con almacenamiento distribuido, y le da el mismo régimen económico que a las renovables, incluida la compensación simplificada.\n\nLa ventaja económica está en el apartado 3: la energía que consuman esas instalaciones queda exenta de los peajes de transporte y distribución y de los cargos del sistema. Quien guarde energía de madrugada para usarla o devolverla por la tarde no pagaría esos conceptos por la que almacena.\n\n>> La exención de peajes está en el boletín. Todavía no está en la factura.\n\n## Lo que falta\n\nEl apartado 4 remite a un reglamento los términos y las condiciones de todo lo anterior, y también las particularidades de la exención según la batería esté en la red interior del consumidor o al otro lado de la red pública. La disposición final segunda lo remacha: el real decreto entra en vigor al día siguiente de publicarse, salvo la adicional tercera, que lo hará cuando exista esa norma.\n\nEl texto no fija plazo para aprobarla. Sí lo hace para otros trabajos. El operador del sistema tiene un mes para proponer los cambios en los procedimientos de operación, y la Comisión Nacional de los Mercados y la Competencia, tres para adaptar los formatos con los que se comunican distribuidoras y comercializadoras. En esos mismos tres meses, la CNMC y el Ministerio informarán sobre si hay que cambiar el cálculo de peajes y cargos. Las empresas eléctricas dispondrán después de otros tres meses para poner al día sus sistemas.\n\nLa norma tampoco nombra autobuses ni camiones. Habla del vehículo eléctrico una sola vez, en el preámbulo, y su razonamiento parte del ámbito residencial. Cómo encaja una cochera con decenas de vehículos es una de las cosas que el reglamento tendrá que decir.\n\n## Lo que ya funciona\n\nConviene separar dos cosas que se venden juntas. La **carga inteligente** decide a qué hora y con cuánta potencia se carga cada vehículo. La **carga bidireccional** permite además que la batería devuelva energía al edificio o a la red. La primera no necesita ninguna norma nueva.\n\nLa EMT de Madrid la tiene en servicio en Fuencarral. El contrato, de [4.012.233,68 euros](https://www.madrid.es/UnidadesDescentralizadas/OficinaDigital/Nav_OfDigital/ficheros/proyectosMCD/204.pdf), cubre veinte autobuses con pantógrafo invertido. El sistema reparte la potencia según la batería de cada vehículo y su hora de salida, dentro de un máximo de [2.000 kilovatios](https://enertic.org/wp-content/uploads/2025/09/Premio-Enertic-EMT-Madrid.pdf). Según la candidatura que la empresa presentó a unos premios del sector, cien kilómetros en eléctrico le cuestan 17,01 euros en energía, frente a 33,98 con gas natural. Es un dato de la propia empresa, que no detalla el método.\n\nEn ese mismo documento, la devolución de energía figura como una capacidad futura para la que el sistema está preparado. No como algo que se haga hoy.\n\n## Los que ya devuelven\n\nDonde sí hay carga bidireccional en España es a otra escala. Acciona Energía mantiene en Baleares un [piloto experimental](https://www.acciona-energia.com/es/tecnologias-y-soluciones/soluciones/movilidad-electrica/proyecto-v2g-islas-baleares) con ocho coches y dieciséis puntos de recarga en empresas y entidades de las islas. Costó 831.670 euros, con 317.062 de ayuda pública. No hay autobuses ni camiones.\n\nEn Francia ha pasado de piloto a producto. Renault y la empresa Tohmo anunciaron el 21 de diciembre una [oferta comercial](https://www.electrive.com/2026/12/21/renault-and-tohmo-bring-bidirectional-charging-to-multi-family-homes/) para garajes de viviendas: un cargador de 799 euros que devuelve hasta seis kilovatios por coche. El ahorro que calculan es de unos 120 euros al año, con el vehículo enchufado trece horas al día. Es una estimación de las empresas, no un resultado medido.\n\nEl proyecto europeo Mobilities for EU, con demostradores en Madrid y Dresde, prueba la devolución de energía [solo en la ciudad alemana](https://www.cartif.es/mobilities-for-eu-lleva-la-movilidad-sostenible-al-corazon-de-las-ciudades/). En Madrid se queda en la gestión inteligente de la carga.\n\nEn las fuentes consultadas no consta ningún operador español de autobuses o de camiones que devuelva energía a la red, ni un precio publicado por hacerlo.\n\n## Qué cambia para una flota\n\n**El horario.** El autobús urbano suele volver a la cochera de noche y salir antes de que amanezca. La batería que se vacíe para la red hay que llenarla otra vez antes de la salida. El margen está en los vehículos de reserva, en los fines de semana y en las flotas que paran por la tarde, como las escolares. Cada operador tiene el suyo y se mide con sus cuadrantes, no con una media.\n\n**El contrato.** En una concesión, la energía la suele pagar el operador y la cochera puede ser del ayuntamiento. Si un día la batería genera un ingreso, el pliego tendrá que decir de quién es, quién asume el desgaste y si cuenta en la compensación. Los que se redactan ahora pueden dejarlo previsto con una cláusula; los firmados tendrán que negociarlo.\n\n**La garantía.** Devolver energía añade ciclos a una batería que se compró para mover viajeros. Antes de hacerlo hay que tener por escrito que el fabricante lo admite y con qué límite.\n\n**La obra.** La zanja, la acometida y el transformador se hacen una vez. Dejar previstos entonces el espacio, las comunicaciones y un contador que mida en los dos sentidos, que la norma exige en algunos de los casos, evita abrirla de nuevo.\n\n## El calendario\n\n- 27 de noviembre de 2026: publicación del Real Decreto 1063/2026.\n- 28 de noviembre de 2026: entrada en vigor, salvo la disposición adicional tercera.\n- 28 de diciembre de 2026: vence el mes del operador del sistema para presentar su propuesta.\n- 28 de febrero de 2027: vencen los tres meses de la CNMC y del informe conjunto sobre peajes y cargos.\n- Sin fecha: reglamento que activa el almacenamiento distribuido y su exención.\n\n## Lo que hay que vigilar\n\nTres respuestas decidirán si esto llega a las cocheras. La primera, si el reglamento trata un vehículo que entra y sale como una batería fija o le pone condiciones propias. La segunda, si la exención de peajes alcanza a la energía que después se gasta en rodar o solo a la que se devuelve. La tercera, la fecha. Hasta entonces, la inversión que se sostiene sola es la que ya funciona: cargar cuando la energía cuesta menos y no pagar más potencia de la necesaria.\n",
+ "campaign": null,
+ "cola_tema": 366,
+ "date": "2026-12-25",
+ "deadline": null,
+ "doc_ref": "Real Decreto 1063/2026, de 26 de noviembre",
+ "encargo_gestor": 156,
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "sin motivo de importancia (`motivo_importante`)",
+ "geo": null,
+ "id": "autobuses-y-camiones-electricos-como-bateria-de-la-red-v2gk",
+ "image": {
+  "alt": "Autobús eléctrico articulado en servicio en la línea H16 de Barcelona (imagen de archivo)",
+  "credit": "Oleksandr Dede",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Barcelona,_Irizar_ie_tram_18m_%C4%8D._8539.jpg",
+  "src": "img/tmb-irizar-ie-tram-h16.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Entrada en vigor del real decreto",
+   "source": "BOE-A-2026-24925, disposición final segunda",
+   "value": "28 de noviembre de 2026, salvo la disposición adicional tercera"
+  },
+  {
+   "label": "Exención de peajes y cargos para la energía que consuma la batería",
+   "source": "BOE-A-2026-24925, disposición adicional tercera",
+   "value": "Prevista, sin efecto hasta que haya reglamento"
+  },
+  {
+   "label": "Carga inteligente de la EMT de Madrid en Fuencarral",
+   "source": "Ayuntamiento de Madrid, ficha del proyecto 204 (2025)",
+   "value": "20 autobuses; 4.012.233,68 €"
+  },
+  {
+   "label": "Coste de energía por 100 km, según la EMT",
+   "source": "EMT de Madrid, candidatura enerTIC (2025)",
+   "value": "17,01 € en eléctrico; 33,98 € con gas natural"
+  },
+  {
+   "label": "Piloto bidireccional de Baleares",
+   "source": "Acciona Energía",
+   "value": "8 coches y 16 puntos; 831.670 €, con 317.062 € de ayuda"
+  },
+  {
+   "label": "Devolución por coche en la oferta francesa",
+   "source": "electrive, 21-12-2026",
+   "value": "Hasta 6 kW; cargador de 799 €"
+  }
+ ],
+ "key_fact": "La disposición que equipara las baterías a una instalación de autoconsumo y las exime de peajes está publicada, pero no produce efectos hasta que se apruebe su reglamento, que no tiene fecha",
+ "kicker": "Análisis · Energía en la cochera",
+ "kind": "analisis",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus",
+  "mercancias-carretera"
+ ],
+ "next": "El operador del sistema debe entregar su propuesta técnica antes del 28 de diciembre y la CNMC, sus formatos antes del 28 de febrero. El reglamento que activa la exención de peajes no tiene plazo.",
+ "origen": "gestor",
+ "published_at": "2026-12-25T18:43:00+01:00",
+ "published_time": "18:43",
+ "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "recarga-de-camiones-electricos-que-exige-europa-a-espana-g8ar",
+   "titulo": "Recarga de camiones eléctricos: qué exige Europa a España en 2027 y 2030 y qué hay instalado"
+  }
+ ],
+ "relevance": "ALTA",
+ "relevance_for": "Operadores de autobús y de transporte por carretera con flota eléctrica o pedidos en curso; ayuntamientos y consorcios que preparan pliegos; responsables de cocheras y de compras de energía; fabricantes de cargadores.",
+ "review_note": "Rutinaria. Real decreto leído íntegro en el BOE el 25-12-2026. Los costes por kilómetro son de la propia EMT y el ahorro francés, una estimación de las empresas; el texto lo dice. No se ha encontrado ningún operador español de autobuses o camiones que devuelva energía a la red.",
+ "risk": "rutinaria",
+ "section": "analisis",
+ "seo_description": "El Real Decreto 1063/2026 prevé que el vehículo eléctrico devuelva energía a la red, pero esa parte espera un reglamento. Qué puede hacer hoy una cochera.",
+ "seo_title": "V2G en autobuses y camiones: qué permite ya la norma española",
+ "sin_menciones": true,
+ "sources": [
+  {
+   "accessed": "2026-12-25",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-11-27",
+   "title": "Real Decreto 1063/2026, de 26 de noviembre, sobre autoconsumo e impulso al almacenamiento distribuido",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24925"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "oficial",
+   "outlet": "Ayuntamiento de Madrid",
+   "published": "2025",
+   "title": "Proyecto 204: carga inteligente de autobuses eléctricos de la EMT",
+   "url": "https://www.madrid.es/UnidadesDescentralizadas/OficinaDigital/Nav_OfDigital/ficheros/proyectosMCD/204.pdf"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "oficial",
+   "outlet": "EMT de Madrid",
+   "published": "2025-09",
+   "title": "Descarbonización del transporte público mediante carga inteligente (candidatura enerTIC)",
+   "url": "https://enertic.org/wp-content/uploads/2025/09/Premio-Enertic-EMT-Madrid.pdf"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "oficial",
+   "outlet": "Acciona Energía",
+   "published": null,
+   "title": "Proyecto V2G en Islas Baleares",
+   "url": "https://www.acciona-energia.com/es/tecnologias-y-soluciones/soluciones/movilidad-electrica/proyecto-v2g-islas-baleares"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "oficial",
+   "outlet": "CARTIF",
+   "published": "2026-09-16",
+   "title": "Mobilities for EU lleva la movilidad sostenible al corazón de las ciudades",
+   "url": "https://www.cartif.es/mobilities-for-eu-lleva-la-movilidad-sostenible-al-corazon-de-las-ciudades/"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "medios",
+   "outlet": "electrive",
+   "published": "2026-12-21",
+   "title": "Renault and Tohmo bring bidirectional charging to multi-family homes",
+   "url": "https://www.electrive.com/2026/12/21/renault-and-tohmo-bring-bidirectional-charging-to-multi-family-homes/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "carretera",
+ "subsector": "autobús",
+ "subtitle": "El Real Decreto 1063/2026 abre la puerta a que un vehículo aparcado devuelva energía, pero esa parte no tiene efecto hasta que se apruebe un reglamento sin fecha. Entretanto, lo que rinde en una cochera es cargar a la hora buena",
+ "summary": "El Real Decreto 1063/2026 reconoce el papel de las baterías de los vehículos eléctricos en el autoconsumo y las exime de peajes y cargos. Esa parte no produce efectos: espera un reglamento sin plazo. Una cochera de autobuses o una base de camiones puede ordenar hoy sus horas de carga, como hace la EMT de Madrid en Fuencarral, pero no contar con ingresos por devolver energía.",
+ "tags": [
+  "vehículo a red",
+  "carga bidireccional",
+  "Real Decreto 1063/2026",
+  "autobús eléctrico",
+  "camión eléctrico",
+  "EMT Madrid",
+  "autoconsumo",
+  "cocheras"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion",
+  "tecnologia"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2019-04-05",
+   "text": "Real Decreto 244/2019, que regula las modalidades de autoconsumo"
+  },
+  {
+   "date": "2026-10-13",
+   "text": "El Consejo de Ministros autoriza la tramitación urgente del real decreto"
+  },
+  {
+   "date": "2026-11-27",
+   "text": "El BOE publica el Real Decreto 1063/2026"
+  },
+  {
+   "date": "2026-11-28",
+   "text": "Entra en vigor, salvo la disposición adicional tercera"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Renault y Tohmo anuncian en Francia una oferta comercial de carga bidireccional para garajes"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "Vence el plazo del operador del sistema para presentar su propuesta técnica"
+  },
+  {
+   "date": "2027-02-28",
+   "text": "Vencen los plazos de la CNMC y del informe sobre peajes y cargos"
+  }
+ ],
+ "tipo_contenido": "editorial",
+ "title": "Autobuses y camiones eléctricos como batería de la red: qué permite ya la norma española y qué falta",
+ "why": "Las cocheras que se proyectan ahora durarán más que el reglamento que falta. Un cargador que solo carga cierra una puerta; pagar hoy de más por uno que también devuelve, sin saber en qué condiciones se cobrará, es apostar sin conocer las reglas."
+}

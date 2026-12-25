@@ -1,0 +1,237 @@
+{
+ "actors": "Cargadores, transitarios, navieras y fletadores, que contratan o pagan la cobertura; aseguradoras y corredores; el Joint War Committee de Londres, que publica la lista de zonas de riesgo; BIMCO, que redacta las cláusulas de fletamento más usadas.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Cortes Generales; Joint War Committee del mercado de Londres",
+ "body_md": "**Respuesta directa.** La póliza marítima normal no cubre la guerra. En España lo dice el artículo 418 de la Ley de Navegación Marítima, que deja fuera también el bloqueo, la piratería, el terrorismo y las huelgas. Se puede contratar aparte. En los fletamentos más habituales la prima adicional la acaba pagando el fletador, y la carga necesita una cobertura propia.\n\nEsta guía reúne lo que dicen la ley española, las cláusulas internacionales más usadas y la prensa profesional, a 25 de diciembre de 2026. No sustituye la lectura de cada póliza, que es la que manda.\n\n## Lo que excluye la ley\n\nEl [artículo 418 de la Ley 14/2014](https://boe.es/buscar/act.php?id=BOE-A-2014-7877) enumera cinco grupos de riesgos que quedan fuera del seguro marítimo:\n\n- la guerra, declarada o no, civil o internacional, el bloqueo y los apresamientos que resulten de ella;\n- la captura, el embargo o la detención por orden de una autoridad, nacional o extranjera;\n- la piratería, el motín, el terrorismo y las alteraciones del orden público;\n- las huelgas y los cierres patronales;\n- las explosiones nucleares y la contaminación radiactiva.\n\nEl artículo no añade «salvo pacto», y eso confunde. La respuesta está once artículos antes. El 407 establece que, salvo disposición expresa en otro sentido, las partes «podrán pactar libremente las condiciones de cobertura». Es la puerta por la que entra el seguro de guerra.\n\nLa ley general va en la misma línea. El [artículo 44 de la Ley de Contrato de Seguro](https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501), que se aplica en lo que la marítima no prevé, dice que el asegurador no cubre los daños derivados de conflictos armados «salvo pacto en contrario».\n\n## Las zonas de riesgo\n\nEl mercado de Londres publica una lista de zonas en las que percibe un riesgo mayor. La elabora el [Joint War Committee](https://www.iua.co.uk/IUA_Member/IUANew/UnderwritingItems/Committees/Joint_War_Committee_Risk_List.aspx), que reúne a aseguradores de Lloyd's y de las compañías de la plaza. La vigente es la [circular JWLA-035](https://lmalloyds.com/wp-content/uploads/2026/09/JWLA-035-Black-Sea.pdf), de 16 de septiembre de 2026. Antes hubo otra en marzo, por Irán, y otra en julio, por Arabia Saudí.\n\nLa última cambió el mar Negro. Lo incluye entero, menos las aguas territoriales de los países ribereños que no sean Rusia y Ucrania. Una escala en Constanza o en Varna queda, por tanto, fuera de la lista mientras el buque navegue por aguas rumanas o búlgaras. En la lista siguen el golfo Pérsico, el de Omán, el de Adén y el sur del mar Rojo.\n\nLa lista no es una norma ni fija precios. La propia circular dice que su aplicación a cada contrato se negocia. Lo que hace es señalar dónde el asegurador pedirá que se le avise y, casi siempre, una prima adicional.\n\n## Quién paga\n\n**La prima anual del buque** es del armador. La cobertura básica de guerra se contrata por años y se paga se navegue o no por zonas de riesgo.\n\n**La prima adicional por entrar en una zona** suele trasladarse. En el fletamento por tiempo, la cláusula [CONWARTIME 2025](https://www.bimco.org/contractual-affairs/bimco-clauses/current-clauses/war_risks_clause_for_time_charters_2025/) de BIMCO obliga al fletador a reembolsar al armador el coste del seguro añadido, y también las primas y salarios extra de la tripulación. En el fletamento por viaje, [VOYWAR 2025](https://www.bimco.org/contractual-affairs/bimco-clauses/current-clauses/war_risks_clause_for_voyage_charter_parties_2025/) reparte igual: la prima anual, para el armador; la adicional, para el fletador.\n\nLas dos protegen además al armador que no quiere entrar. El buque no está obligado a dirigirse a una zona que el capitán o el armador consideren, de forma razonable, peligrosa. En el fletamento por viaje, si el contrato da varios puertos a elegir, el fletador tiene 72 horas para nombrar otro que sea seguro.\n\n>> Pagar la prima no compra el derecho a que el buque entre.\n\nSon cláusulas tipo: valen si el contrato las recoge y en la edición que cite. BIMCO recomienda sustituir las de 2013.\n\n## La carga va por su cuenta\n\nEl seguro del buque no paga la mercancía. Quien la envía o la recibe necesita su propia póliza y, dentro de ella, la extensión de guerra. Tres límites sorprenden a quien no los conoce.\n\n**Solo vale a bordo.** La cobertura de guerra de la carga se limita a los envíos [por mar o por aire](https://www.nti.com.au/news-and-resources/news/2026/understanding-cargo-war-risks-2026). No cubre la mercancía en un almacén ni en un camión. La ley española permite extender el seguro ordinario «de almacén a almacén», en su artículo 456, pero eso no arrastra consigo la guerra en tierra.\n\n**No cubre que el viaje se frustre.** Si la carga llega tarde, o no llega porque el buque se da la vuelta, y no ha sufrido daños, la pérdida comercial queda fuera.\n\n**Puede cancelarse en siete días.** Es lo que fija la [cláusula del Instituto de Aseguradores de Londres](https://www.if.lt/globalassets/lt/taisykles/kroviniu/institute-war-cancellation-clause-cargo-cl.271.pdf) para la carga. La cancelación no afecta a los envíos cuya cobertura ya haya empezado. Una póliza abierta que cubría en noviembre puede no cubrir el embarque de enero.\n\n## Lo que cuesta\n\nNo hay tarifa oficial. En Ormuz, el corredor McGill and Partners situaba a mediados de diciembre la prima en torno al [7 % del valor del buque](https://www.ttnews.com/articles/hormuz-war-insurance-costs), desde un 5 % en las semanas anteriores y un 10 % en los peores momentos. Para un petrolero de cien millones de dólares son unos siete millones. Algunos operadores consiguen pagar entre un cuarto y un tercio de ese precio de catálogo.\n\nSon cifras de un corredor, para un paso y unas fechas. No sirven para presupuestar otra ruta.\n\n## Los buques atrapados\n\nEl caso del Golfo enseña para qué se paga. Unos cuatrocientos buques llevan retenidos allí desde el 28 de febrero, según la estimación que recoge [Seatrade Maritime](https://www.seatrade-maritime.com/security/marine-insurers-face-billions-in-total-loss-claims-for-ships-trapped-inside-hormuz). Un socio del bufete Kennedys explica que, con la ley inglesa, el propietario privado de su buque durante doce meses podría reclamarlo como pérdida total. Calcula que esas reclamaciones sumarían entre 5.000 y 15.000 millones de dólares, sin contar la carga.\n\n## Qué mirar antes de embarcar\n\n- **Si la extensión de guerra está contratada**, y si incluye huelgas, piratería y terrorismo, que la ley excluye en apartados distintos.\n- **Qué lista de zonas cita la póliza** y qué ocurre si cambia con la mercancía en el mar.\n- **Cuándo hay que avisar.** El artículo 423 obliga a comunicar, tan pronto como sea posible, lo que agrave el riesgo. Un desvío hacia una zona de la lista lo agrava.\n- **Dónde empieza y acaba.** Por defecto, según el artículo 455, el seguro de la mercancía va desde que deja tierra para embarcar hasta que está en tierra en destino.\n- **Quién la contrata** en la compraventa. Conviene pedir el certificado y no la palabra del vendedor.\n- **Cómo se reclama.** El siniestro se comunica en siete días desde que se conoce, según el artículo 426.\n\n## Lo que hay que vigilar\n\nLa próxima circular del comité, que saldrá cuando cambie el riesgo y no en fecha fija. El 28 de febrero de 2027, cuando se cumplan doce meses de los primeros buques atrapados. Y las renovaciones de las pólizas abiertas de carga: es el momento en que una cobertura que se daba por hecha puede volver con una exclusión.\n",
+ "campaign": null,
+ "cola_tema": 367,
+ "date": "2026-12-25",
+ "deadline": null,
+ "doc_ref": "Ley 14/2014, artículo 418",
+ "encargo_gestor": 157,
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "sin motivo de importancia (`motivo_importante`)",
+ "geo": null,
+ "id": "seguro-de-guerra-en-el-mar-que-excluye-la-poliza-y-quien-paga-w7rm",
+ "image": {
+  "alt": "Buque portacontenedores ante las grúas de una terminal (imagen de archivo; el buque no tiene relación con lo que se cuenta)",
+  "credit": "LN9267",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ummqarn_21-11-2021.jpg",
+  "src": "img/hapag-lloyd-umm-qarn.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Riesgos que excluye la póliza marítima en España",
+   "source": "Ley 14/2014, artículo 418 (BOE)",
+   "value": "Guerra, bloqueo, embargo por autoridad, piratería, terrorismo, huelgas y riesgo nuclear"
+  },
+  {
+   "label": "Lista vigente de zonas de riesgo",
+   "source": "Joint War Committee",
+   "value": "JWLA-035, de 16 de septiembre de 2026"
+  },
+  {
+   "label": "Preaviso para cancelar la cobertura de guerra de la carga",
+   "source": "Institute War Cancellation Clause (Cargo), CL.271",
+   "value": "7 días"
+  },
+  {
+   "label": "Prima adicional en Ormuz",
+   "source": "McGill and Partners, en Transport Topics, 18-12-2026",
+   "value": "En torno al 7 % del valor del buque a mediados de diciembre"
+  },
+  {
+   "label": "Buques retenidos en el Golfo",
+   "source": "Seatrade Maritime, 22-12-2026",
+   "value": "Unos 400 desde el 28 de febrero de 2026 (estimación)"
+  },
+  {
+   "label": "Plazo para comunicar el siniestro",
+   "source": "Ley 14/2014, artículo 426 (BOE)",
+   "value": "7 días desde que se conoce"
+  }
+ ],
+ "key_fact": "El artículo 418 de la Ley de Navegación Marítima excluye del seguro la guerra, el bloqueo, la piratería, el terrorismo y las huelgas; el 407 permite pactar esa cobertura",
+ "kicker": "Referencia · Seguro marítimo",
+ "kind": "reportaje",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "carga-maritima",
+  "puertos"
+ ],
+ "next": "La lista de zonas se revisa cuando cambia el riesgo: en 2026 ya se ha tocado al menos tres veces. El 28 de febrero de 2027 se cumplen doce meses de los primeros buques atrapados en el Golfo, plazo que abogados del sector señalan para reclamar la pérdida total.",
+ "origen": "gestor",
+ "published_at": "2026-12-25T18:43:00+01:00",
+ "published_time": "18:43",
+ "reg_kind": "referencia",
+ "relacionadas": [
+  {
+   "id": "boluda-compra-el-mayor-operador-de-remolque-portuario-de-ucr-m8vx",
+   "titulo": "Boluda compra el mayor operador de remolque portuario de Ucrania con los puertos del mar Negro bajo ataque"
+  }
+ ],
+ "relevance": "ALTA",
+ "relevance_for": "Exportadores e importadores con carga hacia el golfo Pérsico, el mar Rojo o el mar Negro; transitarios; navieras y fletadores; responsables de riesgos y de compras; corredores de seguros.",
+ "review_note": "Rutinaria: guía de referencia. Artículos de las leyes 14/2014 y 50/1980 leídos en la API de datos abiertos del BOE el 25-12-2026. Las primas son de un corredor citado por la prensa profesional y se dan con su fecha. No es asesoramiento jurídico y el texto lo dice.",
+ "risk": "rutinaria",
+ "section": "regulacion",
+ "seo_description": "La póliza marítima normal excluye guerra, piratería y huelgas. Qué dice la ley española, quién paga la prima extra en un fletamento y qué revisar en la carga.",
+ "seo_title": "Seguro de guerra marítimo: qué cubre, quién lo paga y qué mirar",
+ "sin_menciones": true,
+ "sources": [
+  {
+   "accessed": "2026-12-25",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2014-07-25",
+   "title": "Ley 14/2014, de 24 de julio, de Navegación Marítima (artículos 407, 418, 423, 426, 455 y 456)",
+   "url": "https://boe.es/buscar/act.php?id=BOE-A-2014-7877"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "1980-10-17",
+   "title": "Ley 50/1980, de 8 de octubre, de Contrato de Seguro (artículo 44)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1980-22501"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "oficial",
+   "outlet": "Joint War Committee",
+   "published": "2026-09-16",
+   "title": "JWLA-035 Hull War, Piracy, Terrorism and Related Perils: Listed Areas",
+   "url": "https://lmalloyds.com/wp-content/uploads/2026/09/JWLA-035-Black-Sea.pdf"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "oficial",
+   "outlet": "International Underwriting Association",
+   "published": "2026-09-17",
+   "title": "Joint War Committee Risk List",
+   "url": "https://www.iua.co.uk/IUA_Member/IUANew/UnderwritingItems/Committees/Joint_War_Committee_Risk_List.aspx"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "oficial",
+   "outlet": "BIMCO",
+   "published": "2025",
+   "title": "War Risks Clause for Time Chartering 2025 (CONWARTIME 2025)",
+   "url": "https://www.bimco.org/contractual-affairs/bimco-clauses/current-clauses/war_risks_clause_for_time_charters_2025/"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "oficial",
+   "outlet": "BIMCO",
+   "published": "2025",
+   "title": "War Risks Clause for Voyage Charter Parties 2025 (VOYWAR 2025)",
+   "url": "https://www.bimco.org/contractual-affairs/bimco-clauses/current-clauses/war_risks_clause_for_voyage_charter_parties_2025/"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "oficial",
+   "outlet": "BIMCO",
+   "published": "2025-04-09",
+   "title": "BIMCO adopts reviews of War Risk Clauses",
+   "url": "https://www.bimco.org/news-insights/press-media/press-releases/2025/20250409-war-risks/"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "oficial",
+   "outlet": "Institute of London Underwriters",
+   "published": "1982-12-01",
+   "title": "Institute War Cancellation Clause (Cargo), CL.271",
+   "url": "https://www.if.lt/globalassets/lt/taisykles/kroviniu/institute-war-cancellation-clause-cargo-cl.271.pdf"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "medios",
+   "outlet": "NTI",
+   "published": "2026-03-06",
+   "title": "Understanding Cargo War Risks 2026",
+   "url": "https://www.nti.com.au/news-and-resources/news/2026/understanding-cargo-war-risks-2026"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "medios",
+   "outlet": "Transport Topics",
+   "published": "2026-12-18",
+   "title": "Hormuz war insurance costs",
+   "url": "https://www.ttnews.com/articles/hormuz-war-insurance-costs"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "medios",
+   "outlet": "Seatrade Maritime",
+   "published": "2026-12-22",
+   "title": "Marine insurers face billions in total loss claims for ships trapped inside Hormuz",
+   "url": "https://www.seatrade-maritime.com/security/marine-insurers-face-billions-in-total-loss-claims-for-ships-trapped-inside-hormuz"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "La ley española excluye la guerra, la piratería y las huelgas del seguro marítimo salvo que se contraten aparte. En el fletamento la prima suele acabar en el fletador, y la carga necesita su propia cobertura",
+ "summary": "En España, la póliza marítima normal no cubre la guerra, el bloqueo, la piratería, el terrorismo ni las huelgas: lo dice el artículo 418 de la Ley de Navegación Marítima. Se pueden contratar aparte. En los contratos de fletamento más usados, la prima adicional por entrar en zona de riesgo la reembolsa el fletador. La carga necesita su propia cobertura, que solo vale a bordo y puede cancelarse con siete días de aviso.",
+ "tags": [
+  "seguro marítimo",
+  "riesgo de guerra",
+  "Ley de Navegación Marítima",
+  "fletamento",
+  "estrecho de Ormuz",
+  "mar Negro",
+  "Joint War Committee",
+  "BIMCO"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion",
+  "seguridad"
+ ],
+ "territorios": [
+  "estado",
+  "internacional"
+ ],
+ "timeline": [
+  {
+   "date": "1980-10-08",
+   "text": "Ley de Contrato de Seguro, cuyo artículo 44 excluye los conflictos armados salvo pacto en contrario"
+  },
+  {
+   "date": "2014-07-24",
+   "text": "Ley de Navegación Marítima, con la lista de riesgos excluidos del artículo 418"
+  },
+  {
+   "date": "2025-04-09",
+   "text": "BIMCO aprueba las nuevas cláusulas de guerra para fletamentos por tiempo y por viaje"
+  },
+  {
+   "date": "2026-02-28",
+   "text": "Fecha desde la que se cuentan los buques atrapados en el Golfo"
+  },
+  {
+   "date": "2026-07-29",
+   "text": "Circular JWLA-034, sobre Arabia Saudí"
+  },
+  {
+   "date": "2026-09-16",
+   "text": "Circular JWLA-035, que redefine el mar Negro"
+  },
+  {
+   "date": "2027-02-28",
+   "text": "Doce meses de los primeros buques atrapados en el Golfo"
+  }
+ ],
+ "tipo_contenido": "editorial",
+ "title": "Seguro de guerra en el mar: qué deja fuera la póliza normal, quién paga la prima extra y qué mirar antes de embarcar",
+ "why": "Con cientos de buques retenidos en el Golfo y ataques en el mar Negro, la diferencia entre tener la cobertura o darla por supuesta es el valor entero de la mercancía. Y el hueco no se ve hasta que hay que reclamar."
+}
