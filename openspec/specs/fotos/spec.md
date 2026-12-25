@@ -32,3 +32,6 @@ Salen siempre con foto las noticias principales (importancia 4–5), las piezas 
 - DADO una pieza de importancia 4 o de fondo sin foto pertinente
 - CUANDO se han agotado las búsquedas
 - ENTONCES queda en espera y la redacción horaria vuelve a buscarla
+
+### Requisito: fotos con ancho bastante (25-12-2026)
+La foto de Wikimedia se pide a 1280 px; si el original es menor, entero. Google solo la enseña en grande desde 1200 px.

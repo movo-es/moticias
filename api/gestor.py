@@ -3064,8 +3064,21 @@ def iq_al_dia():
     return {"ok": False, "error": tarde, "pagina": r} if tarde else r
 
 
+def tema_al_dia():
+    """El tema de moticias.com sale del repositorio (cambio mas-visitas): se sube y se activa solo cuando cambia."""
+    import tema_portada as TP
+    url, key = os.environ.get("GHOST_URL"), os.environ.get("GHOST_ADMIN_KEY")
+    if not url or not key:
+        return {"ok": False, "error": "faltan GHOST_URL o GHOST_ADMIN_KEY"}
+    if not BD.configurada():  # sin el registro no se sabría si una versión ya falló
+        return {"ok": False, "error": "sin base privada"}
+    return TP.al_dia(url, key, vertical(),
+                     revertido=lambda nom: bool(BD.leer("gestor_registro", select="id", accion="eq.tema_revertido", objeto="eq." + nom, limit="1")),
+                     registrar=lambda accion, nom, d: BD.registrar("cron", accion, nom, d))
+
+
 PASOS_VIGILADOS = {"agenda": "la agenda de eventos", "ediciones": "las ediciones especiales", "socios": "el directorio de socios",
-                   "legales": "las páginas legales", "iq": "la página de Transport IQ", "boletin": "el boletín diario", "buscadores": "el aviso a los buscadores"}
+                   "legales": "las páginas legales", "iq": "la página de Transport IQ", "boletin": "el boletín diario", "tema": "el aspecto de la web (tema de Ghost)", "buscadores": "el aviso a los buscadores"}
 
 
 def _fallo_de(x):
@@ -3416,7 +3429,7 @@ class handler(BaseHTTPRequestHandler):
                 r["socios"] = socios_al_dia()
             except Exception as e:  # noqa: BLE001
                 r["socios"] = {"ok": False, "error": str(e)[:300]}
-            for clave, paso in (("legales", legales_al_dia), ("iq", iq_al_dia), ("boletin", boletin_al_dia), ("ajustes", ajustes_al_dia)):
+            for clave, paso in (("tema", tema_al_dia), ("legales", legales_al_dia), ("iq", iq_al_dia), ("boletin", boletin_al_dia), ("ajustes", ajustes_al_dia)):
                 try:
                     if clave != "boletin" or (r.get("ok") and not r.get("publicadas")):  # el boletín, con la portada de hoy ya puesta
                         r[clave] = paso()

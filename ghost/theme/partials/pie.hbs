@@ -1,0 +1,24 @@
+<footer class="site">
+  <div class="wrap">
+    {{> "suscribir"}}
+    <div class="grid">
+      <div>
+        <img class="logo-neg" src="{{asset "marca/moticias-logo-horizontal-negativo.svg"}}" alt="MOTICIAS · Noticias con M de Movilidad y Transportes" width="351" height="61">
+        <p class="about">Medio profesional de noticias, análisis y referencia regulatoria del transporte de personas por tierra, mar y aire en España. Dirección editorial: Rainer Uphoff. Titular: Avionline S.L.</p>
+        <p class="interests">El director de MOTICIAS es cofundador de Movenbus, operador de transporte de viajeros. MOTICIAS no cubre operaciones propias de Movenbus y lo declara en toda pieza que toque su mercado.</p>
+      </div>
+      <div>
+        <h5>Secciones</h5>
+        <p><a href="{{@site.url}}/">Portada</a><br><a href="{{@site.url}}/tierra/">Tierra</a><br><a href="{{@site.url}}/mar/">Mar</a><br><a href="{{@site.url}}/aire/">Aire</a><br><a href="{{@site.url}}/regulacion/">Regulación</a><br><a href="{{@site.url}}/licitaciones/">Licitaciones</a><br><a href="{{@site.url}}/analisis/">Análisis</a><br><a href="{{@site.url}}/logistica/">Logística</a></p>
+      </div>
+      <div>
+        <h5>Sobre la cabecera</h5>
+        <p>{{#get "pages" filter="slug:[como-trabajamos,aviso-legal,politica-de-privacidad,politica-de-cookies]" fields="title,url,slug" order="title asc" limit="4"}}{{#foreach pages}}<a href="{{url}}">{{title}}</a><br>{{/foreach}}{{/get}}<a href="mailto:redaccion@moticias.com">redaccion@moticias.com</a></p>
+      </div>
+    </div>
+    <div class="end">
+      <span>© {{date format="YYYY"}} Avionline S.L. · MOTICIAS</span>
+      <span><a href="{{@site.url}}/rss/">RSS</a> · <a href="{{@site.url}}/sitemap.xml">Mapa del sitio</a> · <a href="{{@site.url}}/llms.txt">llms.txt</a></span>
+    </div>
+  </div>
+</footer>

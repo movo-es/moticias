@@ -1,0 +1,16 @@
+{{!-- Suscripción a mano (cambio mas-visitas): un solo campo, donde el lector ya está leyendo. La del pie sigue y es la que
+     deja elegir temas y regiones. No sale a quien ya tiene la sesión abierta. --}}
+{{#if @site.members_enabled}}{{#unless @member}}
+<aside class="mt-alta" aria-label="Suscripción gratuita">
+  <div class="mt-alta-t"><b>Lo que pasa en el transporte, cada mañana en tu correo</b><span>Normas, contratos, obras y empresas, con sus fuentes. Gratis, y te das de baja con un clic.</span></div>
+  <form data-members-form="signup" class="sub-form mt-alta-form">
+    <label class="sr-only" for="alta-{{sitio}}">Correo electrónico</label>
+    <input id="alta-{{sitio}}" data-members-email type="email" required placeholder="tu@empresa.es" autocomplete="email">
+    <input type="hidden" data-members-label value="alta:{{sitio}}">
+    <button type="submit">Suscribirme gratis</button>
+    <p class="msg ok" data-members-success>Revisa tu correo: te hemos enviado un enlace para confirmar.</p>
+    <p class="msg err" data-members-error></p>
+    <p class="legal">Al suscribirte aceptas la <a href="/privacidad/">política de privacidad</a>. Responsable: Avionline S.L. <a href="#mt-alta-pie">Elegir temas y regiones</a></p>
+  </form>
+</aside>
+{{/unless}}{{/if}}

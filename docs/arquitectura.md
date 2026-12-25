@@ -43,10 +43,11 @@ Respuesta corta: este repositorio es la única fuente de verdad de MOTICIAS. Tod
 | Sala de prensa (módulo 8; `sala-de-prensa-v1`) | Público: `data/notas-de-prensa/<id>.json`, `docs/prensa/`, página `app/public/prensa/` + `api/prensa.py`. Privado (Supabase «moticias»): `prensa_notas` (pedidos), y de la base de prensa `medios`, `periodistas`, `prensa_envios`, `prensa_destinatarios`, `prensa_coberturas` | `/prensa-buzon`, `/prensa-difusion`, `/prensa-impacto`; `src/prensa_*.py` |
 | Notas de Amarantia en ensayo (`pedidos-de-amarantia`) | Privado: `prensa_pedidos_ensayo` (aparte de `prensa_notas`: ninguna rutina publica ni envía desde ahí). Contrato en `docs/prensa/contratos/` | `api/amarantia.py`; se ven en la pestaña «Prensa» del gestor |
 | Puerta de la agencia digital (`puerta-de-la-agencia`) | Lee `sensores_titulares`, `seo_llm`, `prensa_notas` y `prensa_coberturas`; escribe `prensa_pedidos_ensayo` (origen «agencia»), `agencia_peticiones` y el CRM. Emisores en `verticals → agencia`; contrato en `docs/prensa/contratos/` | `api/agencia.py`; qué es tragedia, `src/tragedia.py` |
-| Tema de Ghost | `ghost/theme/` y `ghost/theme.json` | `src/ghost_theme.py` (descargar · reemplazar · subir) |
+| Tema de Ghost | `ghost/theme/` y `verticals → portada_web` | `src/tema_portada.py`, en el cron `ghost_al_dia` (sube, activa, comprueba y vuelve atrás) |
+| Mapa de noticias para Google | lo publicado en Ghost en los dos últimos días | `api/noticias.py` y `src/mapa_noticias.py` → https://app.moticias.com/noticias.xml |
 | Conocimiento (fuentes primarias) | repositorio `movo-es/conocimiento`, solo lectura desde aquí (05-12-2026) | su ingesta de los miércoles |
 | Textos legales | `docs/legal/` (con los datos de Avionline) → páginas de Ghost | Rainer (revisión profesional después) |
-| Tema de moticias.com y textos de referencia de `llms.txt` | `ghost/theme/`, `ghost/` | `src/ghost_theme.py`; nunca el panel de Ghost |
+| Tema de moticias.com y textos de referencia de `llms.txt` | `ghost/theme/`, `ghost/` | `src/tema_portada.py`; nunca el panel de Ghost |
 | Estrategia 2027 y su cambio | `docs/estrategia-2027.md`, `openspec/changes/plataforma-2027/` | Rainer y Code, método OpenSpec |
 | Copia de seguridad en el Mac (respaldo, nunca dependencia) | guiones en `scripts/copia-mac/`; copias en `~/Copias/MOTICIAS/` del Mac (base privada y Ghost, cifradas); registro sin datos en `copias_registro` (migración 010); espejo privado del repositorio `movo-es/moticias-respaldo` (`.github/workflows/espejo.yml`); `docs/copia-de-seguridad.md` | el Mac cada día (launchd); el cron `copias_vigilar` avisa si faltan copias |
 | Trabajo temporal de una sesión | `work/` (ignorado por git) | nadie lo conserva |
