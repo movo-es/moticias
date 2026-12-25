@@ -27,7 +27,10 @@ class Componer(unittest.TestCase):
 
     def test_portada_y_etiquetas(self):
         self.assertIn(C["titulo"], self.d)
-        self.assertIn('content="https://www.moticias.com{{asset "marca/portada.jpg"}}"', self.d)
+        fotos = re.findall(r'(?:og|twitter):image" content="([^"]*)"', self.d)
+        self.assertGreaterEqual(len(fotos), 6)  # portada, etiqueta y pieza sin foto
+        for f in fotos:
+            self.assertRegex(f, r"^https://www\.moticias\.com/assets/marca/portada\.jpg\?v=[0-9a-f]{8}$")
         self.assertIn('{{#match pagination.total "<" 3}}<meta name="robots" content="noindex, follow">', self.d)
 
     def test_robots(self):
@@ -43,6 +46,7 @@ class AlDia(unittest.TestCase):
     def setUp(self):
         self.nom = T.componer(C)[0]
         self.puesto, self.activados, self.registro, self.falla = None, [], [], False
+        self.foto = "https://www.moticias.com/assets/marca/portada.jpg"
         self.guardado = {k: getattr(T, k) for k in ("_leer", "_subir", "_pedir")}
         T._leer = self.leer
         T._subir = lambda adm, key, nom, datos: nom
@@ -61,10 +65,16 @@ class AlDia(unittest.TestCase):
         if self.falla and self.puesto == self.nom:
             return ""
         m = '<meta name="moticias-tema" content="%s">' % self.puesto if self.puesto else ""
+        m += '<meta property="og:image" content="%s">' % self.foto
         return m + C["titulo"] + '<article><h2><a href="/una-pieza/">x</a></h2><div class="article-main"></div></article></footer>'
 
     def pasar(self, **k):
         return T.al_dia("https://x.test", "k", V, registrar=lambda a, n, d: self.registro.append(a), esperar=lambda s: None, **k)
+
+    def test_vuelve_atras_si_la_imagen_al_compartir_sale_mal(self):
+        self.foto = "https://www.moticias.com" + self.foto  # lo que pasó el 25-12-2026
+        self.assertNotIn("activado", self.pasar())
+        self.assertIsNone(self.puesto)
 
     def test_sube_una_vez(self):
         self.assertEqual(self.pasar()["activado"], self.nom)
