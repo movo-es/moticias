@@ -682,7 +682,7 @@
       // Logística (modos de mercancías de cualquier medio), Temas (con Regulación y Licitaciones) y Regiones.
       var ref = nav.querySelector(".nav-regulacion") || analisis;
       if (m.logistica && m.logistica.modos.length) boton(m.logistica.nombre, function () { return "<h4>Logística</h4>" + enlace({nombre: "Toda la logística", url: m.logistica.url}, true) + m.logistica.modos.map(function (x) { return enlace(x); }).join(""); }, ref, m.logistica.url);
-      boton("Temas", function () { return "<h4>Temas</h4>" + m.secciones.map(function (x) { return enlace(x, true); }).join("") + '<div class="mtx-sep"></div>' + m.temas.map(function (x) { return enlace(x); }).join(""); }, ref);
+      boton("Temas", function () { return "<h4>Temas</h4>" + enlace({nombre: "Huelgas: calendario y mínimos", url: "/huelgas/"}, true) + m.secciones.map(function (x) { return enlace(x, true); }).join("") + '<div class="mtx-sep"></div>' + m.temas.map(function (x) { return enlace(x); }).join(""); }, ref);
       boton("Regiones", function () {
         var sup = m.regiones.filter(function (x) { return x.tipo !== "ccaa"; }), cc = m.regiones.filter(function (x) { return x.tipo === "ccaa"; });
         return "<h4>Regiones</h4>" + sup.map(function (x) { return enlace(x, true); }).join("") + '<div class="mtx-sep"></div>' + cc.map(function (x) { return enlace(x); }).join("");

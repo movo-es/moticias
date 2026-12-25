@@ -1,0 +1,397 @@
+{
+ "revisada_el": "2026-12-25",
+ "notas": {
+  "tierra": "En los trenes de España, el Ministerio de Transportes no ha publicado servicios mínimos de ninguna huelga para diciembre ni enero."
+ },
+ "huelgas": [
+  {
+   "id": "autobus-y-camion-enero-2027",
+   "nombre": "Autobús y camión",
+   "lugar": "Toda España",
+   "medio": "tierra",
+   "estado": "pendiente",
+   "inicio": "2027-01-15",
+   "fin": null,
+   "cuando": "Indefinida desde el viernes 15 de enero",
+   "para": "Conductores de viajeros en autobús y de mercancías por carretera",
+   "convocan": "CCOO, UGT, CGT, USO, SLT, CIG y CST",
+   "motivo": "Los coeficientes reductores, que permiten adelantar la jubilación de los conductores.",
+   "minimos": null,
+   "falta": "Que la ratifiquen los órganos de cada sindicato. En los servicios públicos hay que avisar con diez días naturales, así que el límite para parar el día 15 es el 5 de enero.",
+   "fuentes": [
+    {
+     "nombre": "CCOO",
+     "url": "https://fsc.ccoo.es/noticia:775090--Convocada_huelga_indefinida_a_partir_del_15_de_enero_en_el_transporte_por_carretera",
+     "tipo": "sindicato"
+    },
+    {
+     "nombre": "UGT",
+     "url": "https://www.fesmcugt.org/sectores/carreteras-urbanos-y-logistica/noticias/actualidad/ugt-resto-sindicatos-acuerdan-convocar-huelga-indefinida-transporte-carretera",
+     "tipo": "sindicato"
+    }
+   ],
+   "pieza": "siete-sindicatos-convocan-huelga-indefinida-en-el-autobus-y-h8c2",
+   "comprobada_el": "2026-12-25"
+  },
+  {
+   "id": "tranvia-de-zaragoza",
+   "nombre": "Tranvía",
+   "lugar": "Zaragoza",
+   "medio": "tierra",
+   "estado": "convocada",
+   "inicio": "2026-12-04",
+   "fin": "2027-01-05",
+   "dias": [
+    "2026-12-04",
+    "2026-12-11",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-26",
+    "2026-12-31",
+    "2027-01-02",
+    "2027-01-05"
+   ],
+   "cuando": "Paros parciales: 26 y 31 de diciembre, 2 y 5 de enero",
+   "horario": [
+    "Sábado 26 de diciembre, de 19.00 a 21.20",
+    "Jueves 31 de diciembre, de 12.00 a 14.20",
+    "Sábado 2 de enero, de 18.00 a 20.20",
+    "Martes 5 de enero, de 20.00 a 22.20"
+   ],
+   "para": "Toda la plantilla del tranvía",
+   "convocan": "El comité de empresa",
+   "motivo": "El convenio colectivo: jornada, descansos, seguridad y salarios.",
+   "minimos": {
+    "texto": "60 % el 31 de diciembre y 50 % los otros tres días.",
+    "url": "https://www.hoyaragon.es/zaragoza/nueva-huelga-tranvia-zaragoza-navidad-fechas-horarios/20261204102707154893.html",
+    "fuente": "Hoy Aragón",
+    "oficial": false
+   },
+   "falta": null,
+   "fuentes": [
+    {
+     "nombre": "Aragón Noticias",
+     "url": "https://www.aragonplay.es/aragonnoticias/zaragoza/son-todos-paros-tranvia-zaragoza-dias-puente-diciembre-navidad-reyes.html",
+     "tipo": "prensa"
+    },
+    {
+     "nombre": "Hoy Aragón",
+     "url": "https://www.hoyaragon.es/zaragoza/nueva-huelga-tranvia-zaragoza-navidad-fechas-horarios/20261204102707154893.html",
+     "tipo": "prensa"
+    }
+   ],
+   "pieza": null,
+   "comprobada_el": "2026-12-25",
+   "lugar_corto": "Zaragoza"
+  },
+  {
+   "id": "vigilantes-metro-bilbao",
+   "nombre": "Vigilantes de Metro Bilbao",
+   "lugar": "Bilbao, líneas 1 y 2",
+   "medio": "tierra",
+   "estado": "convocada",
+   "inicio": "2026-12-06",
+   "fin": "2027-01-01",
+   "dias": [
+    "2026-12-06",
+    "2026-12-12",
+    "2026-12-19",
+    "2026-12-25",
+    "2027-01-01"
+   ],
+   "cuando": "Paros parciales: 25 de diciembre y 1 de enero",
+   "horario": [
+    "Viernes 25 de diciembre, de 13.00 a 17.00",
+    "Viernes 1 de enero, de 1.00 a 3.00 y de 7.00 a 9.00"
+   ],
+   "para": "Unos 180 vigilantes de Prosegur e I-SEC. No es una huelga del personal de los trenes",
+   "convocan": "LSB-USO y CCOO",
+   "motivo": "Más protección frente a las agresiones y mejoras salariales.",
+   "minimos": {
+    "texto": "90 % del servicio de seguridad, fijado por el Gobierno Vasco. Los sindicatos lo rechazan.",
+    "url": "https://elfolio.es/huelga-metro-bilbao-servicios-minimos-90-por-ciento/",
+    "fuente": "El Folio",
+    "oficial": false
+   },
+   "falta": null,
+   "fuentes": [
+    {
+     "nombre": "LSB-USO",
+     "url": "https://lsb-uso.com/2026/11/huelga-vigilantes-metro-bilbao/",
+     "tipo": "sindicato"
+    }
+   ],
+   "pieza": null,
+   "comprobada_el": "2026-12-25",
+   "lugar_corto": "Bilbao"
+  },
+  {
+   "id": "maquinistas-portugal-tren-celta",
+   "nombre": "Maquinistas portugueses",
+   "lugar": "Portugal; puede afectar al Tren Celta entre Vigo y Oporto",
+   "medio": "tierra",
+   "estado": "convocada",
+   "inicio": "2026-12-30",
+   "fin": "2027-01-01",
+   "cuando": "30 y 31 de diciembre y 1 de enero",
+   "para": "Los maquinistas portugueses",
+   "convocan": "El sindicato SMAQ",
+   "motivo": null,
+   "minimos": null,
+   "falta": "Renfe avisa de que el Tren Celta puede cambiar su recorrido, sin decir qué trenes. Avisará por SMS o correo a quien tenga billete.",
+   "fuentes": [
+    {
+     "nombre": "El Progreso",
+     "url": "https://www.elprogreso.es/galicia/huelga-maquinistas-portugal-podria-afectar-trenes-vigo-oporto-nochevieja-ano-nuevo/202612231744192022899.html",
+     "tipo": "prensa"
+    }
+   ],
+   "pieza": null,
+   "comprobada_el": "2026-12-25",
+   "lugar_corto": "Tren Celta Vigo-Oporto"
+  },
+  {
+   "id": "controladores-saerco",
+   "nombre": "Controladores de ocho torres",
+   "lugar": "Sevilla, Jerez, A Coruña, Vigo, Lanzarote, Fuerteventura, La Palma y Madrid-Cuatro Vientos",
+   "medio": "aire",
+   "estado": "convocada",
+   "inicio": "2026-04-17",
+   "fin": null,
+   "cuando": "Indefinida desde el 17 de abril de 2026",
+   "para": "98 trabajadores de las torres que gestiona Saerco",
+   "convocan": "USCA y CCOO",
+   "motivo": null,
+   "minimos": {
+    "texto": "Distintos en cada aeropuerto y más altos en Navidad, hasta el 10 de enero. Vigentes hasta el 31 de enero.",
+    "url": "https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/56_26-12-01--resolucion_huelga_saerco_vi.pdf",
+    "fuente": "Ministerio de Transportes",
+    "oficial": true,
+    "hasta": "2027-01-31"
+   },
+   "falta": null,
+   "fuentes": [
+    {
+     "nombre": "Resolución del Ministerio",
+     "url": "https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/56_26-12-01--resolucion_huelga_saerco_vi.pdf",
+     "tipo": "oficial"
+    }
+   ],
+   "pieza": "ocho-torres-de-control-pasan-la-navidad-en-huelga-transportes-j8pb",
+   "comprobada_el": "2026-12-25",
+   "lugar_corto": "Ocho aeropuertos"
+  },
+  {
+   "id": "pasarelas-tke-barajas",
+   "nombre": "Pasarelas de embarque",
+   "lugar": "Madrid-Barajas",
+   "medio": "aire",
+   "estado": "convocada",
+   "inicio": "2027-01-11",
+   "fin": "2027-01-28",
+   "dias": [
+    "2027-01-11",
+    "2027-01-20",
+    "2027-01-27",
+    "2027-01-28"
+   ],
+   "cuando": "11, 20, 27 y 28 de enero, todo el día",
+   "para": "136 trabajadores de Grupo TKE en Barajas",
+   "convocan": "CCOO de Industria y FICA-UGT",
+   "motivo": null,
+   "minimos": {
+    "texto": "75 % en los vuelos con las islas y de servicio público; 56 % en los internacionales y en los peninsulares con alternativa de cinco horas o más; 32 % en el resto de los peninsulares.",
+    "url": "https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/2026/61-26-12-17--Resoluci%C3%B3n%20GRUPO%20TKE_vi.pdf",
+    "fuente": "Ministerio de Transportes",
+    "oficial": true
+   },
+   "falta": null,
+   "fuentes": [
+    {
+     "nombre": "Resolución del Ministerio",
+     "url": "https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/2026/61-26-12-17--Resoluci%C3%B3n%20GRUPO%20TKE_vi.pdf",
+     "tipo": "oficial"
+    }
+   ],
+   "pieza": null,
+   "comprobada_el": "2026-12-25"
+  },
+  {
+   "id": "equipajes-outsmart-barajas",
+   "nombre": "Sistema de equipajes",
+   "lugar": "Madrid-Barajas",
+   "medio": "aire",
+   "estado": "convocada",
+   "inicio": "2026-12-11",
+   "fin": null,
+   "dias_semana": [
+    0,
+    3,
+    4,
+    5,
+    6
+   ],
+   "cuando": "Indefinida: todos los días menos martes y miércoles",
+   "horario": [
+    "De 6.00 a 7.00, de 14.00 a 15.00 y de 22.00 a 23.00"
+   ],
+   "para": "Quienes mantienen el sistema automático de equipajes (Outsmart)",
+   "convocan": "El sindicato ASC",
+   "motivo": null,
+   "minimos": {
+    "texto": "50 % de la plantilla. Vigentes hasta el 31 de enero.",
+    "url": "https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/2026/60_26-12-11%20--Resoluci%C3%B3n%20OUTSMART%20-SATE-MAD_vi.pdf",
+    "fuente": "Ministerio de Transportes",
+    "oficial": true,
+    "hasta": "2027-01-31"
+   },
+   "falta": null,
+   "fuentes": [
+    {
+     "nombre": "Resolución del Ministerio",
+     "url": "https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/2026/60_26-12-11%20--Resoluci%C3%B3n%20OUTSMART%20-SATE-MAD_vi.pdf",
+     "tipo": "oficial"
+    }
+   ],
+   "pieza": null,
+   "comprobada_el": "2026-12-25"
+  },
+  {
+   "id": "limpieza-serveo-barajas",
+   "nombre": "Limpieza de las terminales T1, T2 y T3",
+   "lugar": "Madrid-Barajas",
+   "medio": "aire",
+   "estado": "convocada",
+   "inicio": "2026-11-25",
+   "fin": null,
+   "cuando": "Indefinida desde el 25 de noviembre",
+   "para": "319 trabajadores de Serveo. No incluye la limpieza de los aviones",
+   "convocan": "El comité de empresa",
+   "motivo": null,
+   "minimos": {
+    "texto": "50 % o 25 % de la plantilla, según la tarea. Vigentes hasta el 31 de enero.",
+    "url": "https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/2026/55_26-11-25----resolucion-huelga-serveo-facility-management---mad_vi.pdf",
+    "fuente": "Ministerio de Transportes",
+    "oficial": true,
+    "hasta": "2027-01-31"
+   },
+   "falta": null,
+   "fuentes": [
+    {
+     "nombre": "Resolución del Ministerio",
+     "url": "https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/2026/55_26-11-25----resolucion-huelga-serveo-facility-management---mad_vi.pdf",
+     "tipo": "oficial"
+    }
+   ],
+   "pieza": null,
+   "comprobada_el": "2026-12-25"
+  },
+  {
+   "id": "filtros-el-prat",
+   "nombre": "Filtros de seguridad",
+   "lugar": "Barcelona-El Prat",
+   "medio": "aire",
+   "estado": "suspenso",
+   "inicio": "2026-12-04",
+   "fin": "2027-01-07",
+   "dias": [
+    "2027-01-01",
+    "2027-01-05",
+    "2027-01-06",
+    "2027-01-07"
+   ],
+   "cuando": "En el aire: 1, 5, 6 y 7 de enero",
+   "para": "Los vigilantes de I-SEC en los controles de pasajeros",
+   "convocan": "CSIF",
+   "motivo": "Las jornadas, las vacaciones y las sanciones.",
+   "minimos": null,
+   "falta": "Que se cumpla el acuerdo del 22 de diciembre. Se revisa hasta el 30 de diciembre; si no se cumple, los paros de enero siguen convocados.",
+   "fuentes": [
+    {
+     "nombre": "CSIF",
+     "url": "https://www.csif.es/es/articulo/cataluna/general/101283",
+     "tipo": "sindicato"
+    },
+    {
+     "nombre": "Qué!",
+     "url": "https://www.que.es/2026/12/23/huelga-aeropuerto-el-prat-desconvocada",
+     "tipo": "prensa"
+    }
+   ],
+   "pieza": "aena-espera-133-648-vuelos-en-navidad-y-los-filtros-de-el-p-r8tc",
+   "comprobada_el": "2026-12-25"
+  },
+  {
+   "id": "navieras-y-estibadoras-valencia",
+   "nombre": "Navieras, consignatarias y estibadoras",
+   "lugar": "Valencia",
+   "medio": "mar",
+   "estado": "anunciada",
+   "inicio": null,
+   "fin": null,
+   "cuando": "Varias jornadas en enero, sin fecha",
+   "para": "Los trabajadores del convenio, más de 3.000",
+   "convocan": "La asamblea de delegados lo ha pedido a CCOO y UGT",
+   "motivo": "La negociación del convenio.",
+   "minimos": null,
+   "falta": "Fijar los días y registrar la convocatoria.",
+   "fuentes": [
+    {
+     "nombre": "CCOO",
+     "url": "https://www.pv.ccoo.es/noticia:775346",
+     "tipo": "sindicato"
+    }
+   ],
+   "pieza": "ccoo-y-ugt-preparan-huelga-en-enero-en-navieras-y-consignata-z5qe",
+   "comprobada_el": "2026-12-25"
+  },
+  {
+   "id": "autoridad-portuaria-barcelona",
+   "nombre": "Autoridad Portuaria",
+   "lugar": "Barcelona",
+   "medio": "mar",
+   "estado": "anunciada",
+   "inicio": null,
+   "fin": null,
+   "cuando": "Paros acordados, sin fecha",
+   "para": "Una plantilla de más de 450 personas",
+   "convocan": "La asamblea de trabajadores",
+   "motivo": "El recorte salarial previsto desde el 1 de enero.",
+   "minimos": null,
+   "falta": "Fijar los días. No descartan la huelga indefinida.",
+   "fuentes": [
+    {
+     "nombre": "Coordinadora",
+     "url": "https://www.coordinadora.org/web/2026/12/23/la-plantilla-de-la-autoridad-portuaria-de-barcelona-anuncia-la-convocatoria-de-paros-y-no-descarta-la-huelga",
+     "tipo": "sindicato"
+    }
+   ],
+   "pieza": "la-plantilla-de-la-autoridad-portuaria-de-barcelona-acuerda-q7bz",
+   "comprobada_el": "2026-12-25"
+  },
+  {
+   "id": "autobus-y-camion-diciembre-2026",
+   "nombre": "Autobús y camión",
+   "lugar": "Toda España",
+   "medio": "tierra",
+   "estado": "desconvocada",
+   "inicio": "2026-12-23",
+   "fin": "2026-12-24",
+   "cuando": "23 y 24 de diciembre",
+   "para": "Conductores de viajeros y de mercancías",
+   "convocan": "Los sindicatos del transporte por carretera",
+   "motivo": null,
+   "minimos": null,
+   "falta": null,
+   "fuentes": [
+    {
+     "nombre": "CCOO",
+     "url": "https://fsc.ccoo.es/noticia:775090--Convocada_huelga_indefinida_a_partir_del_15_de_enero_en_el_transporte_por_carretera",
+     "tipo": "sindicato"
+    }
+   ],
+   "pieza": "siete-sindicatos-convocan-huelga-indefinida-en-el-autobus-y-h8c2",
+   "comprobada_el": "2026-12-25"
+  }
+ ]
+}
