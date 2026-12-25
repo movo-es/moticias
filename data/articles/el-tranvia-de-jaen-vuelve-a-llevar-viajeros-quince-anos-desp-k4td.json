@@ -20,11 +20,11 @@
  },
  "id": "el-tranvia-de-jaen-vuelve-a-llevar-viajeros-quince-anos-desp-k4td",
  "image": {
-  "src": "img/tranvia-jaen-las-batallas.jpg",
   "alt": "Tranvía de Jaén en la parada de Las Batallas durante su primera prueba, en febrero de 2011 (imagen de archivo)",
   "credit": "Rlinx (Wikimedia Commons), modificada: personas del fondo difuminadas",
   "license": "CC BY 3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Ja%C3%A9n_-_Tranv%C3%ADa_en_Las_Batallas.JPG"
+  "source": "https://commons.wikimedia.org/wiki/File:Ja%C3%A9n_-_Tranv%C3%ADa_en_Las_Batallas.JPG",
+  "src": "img/tranvia-jaen-las-batallas.jpg"
  },
  "importancia": 3,
  "importancia_agente": 3,
@@ -67,12 +67,26 @@
  "origen": "gestor",
  "published_at": "2026-12-23T17:15:45+01:00",
  "published_time": "17:15",
+ "relacionadas": [
+  {
+   "id": "la-cuenta-que-paro-el-tranvia-pv2n",
+   "titulo": "La cuenta que paró el tranvía"
+  },
+  {
+   "id": "la-junta-licitara-en-2027-por-mas-de-170-millones-el-quinto-oyop",
+   "titulo": "La Junta licitará en 2027 por más de 170 millones el quinto tramo de la línea 3 del metro de Sevilla"
+  },
+  {
+   "id": "el-metro-de-malaga-une-los-tuneles-de-los-dos-primeros-tramos-h7wq",
+   "titulo": "El Metro de Málaga une los túneles de los dos primeros tramos de la ampliación al Hospital Civil"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Administraciones que financian metros y tranvías, operadores de transporte urbano, consorcios metropolitanos y ayuntamientos que comparten déficit con su comunidad autónoma.",
  "review_note": "Datos de la línea, tarifas, inversión y reparto del déficit, de la nota oficial de la Junta del 21 de diciembre. La apertura efectiva y el horario, de dos medios que coinciden. El importe del contrato de operación, de un medio profesional. El coste neto es el de la tabla 4 del anexo 8: de 7,98 a 8,44 millones al año entre 2026 y 2029, sin IVA y anterior a la adjudicación.",
  "risk": "rutinaria",
  "section": "tierra",
- "seo_description": "El tranvía de Jaén abre el 23 de diciembre de 2026: 4,8 km, diez paradas, billete de 1,35 euros y dos previsiones de demanda, 1,5 millones o 476.000 viajeros.",
+ "seo_description": "El tranvía de Jaén opera desde el 23 de diciembre con diez paradas. La Junta de Andalucía espera más de 1,5 millones de viajeros al año; su plan, 476.000",
  "seo_title": "Tranvía de Jaén: horario, precio y quién lo opera",
  "sources": [
   {

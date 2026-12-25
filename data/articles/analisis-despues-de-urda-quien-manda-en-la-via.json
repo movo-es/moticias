@@ -6,6 +6,8 @@
  "date": "2026-11-04",
  "event_date": "2026-11-03",
  "featured": 0,
+ "fecha_limite": "2026-11-05",
+ "fiabilidad": "primaria",
  "id": "analisis-despues-de-urda-quien-manda-en-la-via",
  "image": {
   "alt": "Morro de un AVE serie 100 de Renfe junto al de un Frecciarossa rojo de Iryo en Santa Justa",
@@ -15,13 +17,46 @@
   "source": "https://commons.wikimedia.org/wiki/File:Renfe_Series_100_AVE_and_Iryo_Frecciarossa_at_Sevilla_Santa_Justa_(53296528997).jpg",
   "src": "img/ave-s100-iryo-santa-justa.jpg"
  },
+ "importancia": 4,
+ "importancia_agente": 4,
  "key_fact": "Tres operadores, un gestor de infraestructura, un regulador y un investigador comparten el corredor sur. Ninguno tiene hoy una mesa donde sentarse con los demás.",
  "kicker": "Análisis · Gobernanza ferroviaria",
  "kind": "analisis",
+ "medio": "tierra",
  "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
  "published_at": "2026-11-04T07:30:00+01:00",
  "published_time": "07:30",
+ "relacionadas": [
+  {
+   "id": "una-semana-para-el-plan-una-legislatura-para-pagarlo-nyrv",
+   "titulo": "Una semana para el plan, una legislatura para pagarlo"
+  },
+  {
+   "id": "despacho-ordinario-para-una-agenda-que-no-lo-es-q5ty",
+   "titulo": "Despacho ordinario para una agenda que no lo es"
+  },
+  {
+   "id": "cultura-justa-por-la-via-urgente-pd8b",
+   "titulo": "Cultura justa por la vía urgente"
+  }
+ ],
  "relevance": "ALTA",
+ "review_note": "Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original.",
+ "revisiones": [
+  {
+   "accion": "sin estado y en borrador en Ghost desde su edición: pasa a la cola de aprobación del editor jefe",
+   "en": "2026-11-15T21:30+01:00",
+   "por": "sistema"
+  },
+  {
+   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)",
+   "en": "2026-12-18T20:15:00+01:00",
+   "por": "redacción"
+  }
+ ],
  "scope": "ferrocarril",
  "section": "regulacion",
  "sources": [
@@ -122,6 +157,7 @@
    "url": "https://www.elespanol.com/invertia/observatorios/movilidad/20261027/renfe-relanza-lotes-concurso-crear-empresa-autobuses-reves-judicial/1003744437239_0.html"
   }
  ],
+ "status": "publicado",
  "submodo": "ferrocarril",
  "subsector": "ferrocarril",
  "subtitle": "Dos accidentes en nueve meses, 170 fallos del LZB en un mismo corredor y una consigna de velocidad anulada en horas describen una alta velocidad que se liberalizó antes de darse una gobernanza",
@@ -140,28 +176,6 @@
  "territorios": [
   "castilla-la-mancha"
  ],
- "title": "Después de Urda: quién manda en la vía",
  "tipo_contenido": "editorial",
- "status": "publicado",
- "revisiones": [
-  {
-   "en": "2026-11-15T21:30+01:00",
-   "por": "sistema",
-   "accion": "sin estado y en borrador en Ghost desde su edición: pasa a la cola de aprobación del editor jefe"
-  },
-  {
-   "en": "2026-12-18T20:15:00+01:00",
-   "por": "redacción",
-   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)"
-  }
- ],
- "medio": "tierra",
- "modos": [
-  "tren-viajeros"
- ],
- "importancia_agente": 4,
- "fiabilidad": "primaria",
- "fecha_limite": "2026-11-05",
- "importancia": 4,
- "review_note": "Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original."
+ "title": "Después de Urda: quién manda en la vía"
 }

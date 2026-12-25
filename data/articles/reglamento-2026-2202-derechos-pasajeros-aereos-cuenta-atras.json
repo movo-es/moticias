@@ -7,6 +7,7 @@
  "doc_ref": "Reglamento (UE) 2026/2202, DOUE L de 2.10.2026 (ref. BOE DOUE-L-2026-81503)",
  "event_date": "2026-10-22",
  "featured": 0,
+ "fiabilidad": "primaria",
  "geo": {
   "lat": 50.8503,
   "lon": 4.3517,
@@ -21,6 +22,8 @@
   "source": "https://www.rawpixel.com/image/6112338/photo-image-public-domain-technology-sky",
   "src": "img/iberia.jpg"
  },
+ "importancia": 4,
+ "importancia_agente": 4,
  "key_data": [
   {
    "label": "Norma",
@@ -66,6 +69,7 @@
  "key_fact": "Compensaciones de 250, 400 y 600 € por retrasos superiores a tres horas, sin cambios; nueve meses para reclamar",
  "kicker": "Derechos de pasajeros · Aéreo",
  "kind": "noticia",
+ "medio": "aire",
  "menciones": [
   {
    "cta": "Cómo trabaja Movenbus con operadores y contratantes",
@@ -82,6 +86,10 @@
    "url": "https://movenbus.com?utm_source=moticias&utm_medium=contenido-patrocinado&utm_campaign=moticias-grupo-movenbus&utm_content=reglamento-2026-2202-derechos-pasajeros-aereos-cuenta-atras"
   }
  ],
+ "modo": "aire",
+ "modos": [
+  "aerolineas"
+ ],
  "next": "La aplicación arranca el 23 de octubre de 2027. Antes, la Comisión debe aprobar los actos de ejecución de la etiqueta europea de derechos, los aeropuertos de más de cuatro millones de pasajeros preparar sus planes de contingencia y las aerolíneas revisar sus sistemas de reembolso, información y reclamaciones. En paralelo, el Tribunal de Justicia resolverá la cuestión prejudicial del Tribunal de Instancia de A Coruña sobre el cobro de la maleta de cabina, sin fecha de sentencia.",
  "published_at": "2026-11-04T07:30:00+01:00",
  "published_time": "07:30",
@@ -90,6 +98,7 @@
  "relevance_for": "Aerolíneas con base en España, aeropuertos y agentes de asistencia en tierra; agencias de viajes y plataformas que intermedian billetes; asociaciones de consumidores; abogados especializados en reclamaciones aéreas; operadores de autobús que prestan transporte alternativo en incidencias.",
  "revised_at": "2026-11-04T16:25:00+01:00",
  "section": "regulacion",
+ "seo_title": "Derechos de pasajeros aéreos UE: reforma aplicable en 2027",
  "sources": [
   {
    "accessed": "2026-11-04",
@@ -148,12 +157,20 @@
    "url": "https://www.legal500.com/intelligence/malta/transport/strengthening-eu-air-passenger-rights-the-2026-reform-explained"
   }
  ],
+ "status": "publicado",
+ "submodo": "aerolineas",
  "subsector": "aéreo",
  "subtitle": "Publicado en el DOUE el 2 de octubre de 2026 y en vigor desde el 22, mantiene las tres horas de retraso y fija un accesorio personal gratuito de 40×30×15 cm",
  "summary": "El Reglamento (UE) 2026/2202, de 16 de septiembre de 2026, modifica los Reglamentos (CE) 261/2004 y 2027/97. Se publicó en el DOUE el 2 de octubre, entró en vigor el 22 y será aplicable desde el 23 de octubre de 2027. Mantiene la compensación por retraso a la llegada superior a tres horas y las cuantías de 250, 400 y 600 euros, e introduce un plazo de nueve meses para reclamar. Reconoce un accesorio personal gratuito de 40×30×15 cm o que quepa bajo el asiento. Si no se ofrece transporte alternativo en tres horas, el pasajero puede organizarlo y reclamar hasta el 400 % del billete.",
  "tags": [
   "aéreo",
   "norma publicada"
+ ],
+ "temas": [
+  "regulacion"
+ ],
+ "territorios": [
+  "ue"
  ],
  "timeline": [
   {
@@ -193,23 +210,7 @@
    "text": "Aplicación de la reforma y fecha límite de los actos de ejecución sobre la etiqueta"
   }
  ],
- "title": "Reglamento (UE) 2026/2202: un año para adaptar la reforma de los derechos aéreos",
- "why": "La norma zanja parte del debate sobre el equipaje: el accesorio personal es gratuito, el bulto de mano depende de la capacidad de cabina y la tarifa que lo incluye debe mostrarse por defecto. Choca con el artículo 97 de la Ley de Navegación Aérea, que obliga a llevar gratis en cabina el equipaje de mano. Introduce obligaciones nuevas: informar de los derechos en las 96 horas siguientes a la conclusión del viaje, pagar o motivar en 30 días y una lista no exhaustiva de circunstancias extraordinarias, con la carga de la prueba en la compañía. El plazo de nueve meses para reclamar recorta el margen actual en España.",
- "modo": "aire",
- "submodo": "aerolineas",
- "temas": [
-  "regulacion"
- ],
- "territorios": [
-  "ue"
- ],
  "tipo_contenido": "noticia",
- "status": "publicado",
- "medio": "aire",
- "modos": [
-  "aerolineas"
- ],
- "importancia_agente": 4,
- "fiabilidad": "primaria",
- "importancia": 4
+ "title": "Reglamento (UE) 2026/2202: un año para adaptar la reforma de los derechos aéreos",
+ "why": "La norma zanja parte del debate sobre el equipaje: el accesorio personal es gratuito, el bulto de mano depende de la capacidad de cabina y la tarifa que lo incluye debe mostrarse por defecto. Choca con el artículo 97 de la Ley de Navegación Aérea, que obliga a llevar gratis en cabina el equipaje de mano. Introduce obligaciones nuevas: informar de los derechos en las 96 horas siguientes a la conclusión del viaje, pagar o motivar en 30 días y una lista no exhaustiva de circunstancias extraordinarias, con la carga de la prueba en la compañía. El plazo de nueve meses para reclamar recorta el margen actual en España."
 }

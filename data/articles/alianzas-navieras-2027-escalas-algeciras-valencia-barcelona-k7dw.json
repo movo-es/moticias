@@ -77,6 +77,20 @@
  "origen": "gestor",
  "published_at": "2026-12-19T15:07:00+01:00",
  "published_time": "15:07",
+ "relacionadas": [
+  {
+   "id": "la-lista-que-deja-fuera-a-nador-hihb",
+   "titulo": "La lista que deja fuera a Nador"
+  },
+  {
+   "id": "puerto-malaga-licita-muelle-8-graneles-agroalimentarios",
+   "titulo": "Málaga licitará por 48,4 millones un nuevo muelle para graneles agroalimentarios"
+  },
+  {
+   "id": "londres-aplaza-en-europa-se-paga-xfti",
+   "titulo": "Londres aplaza, en Europa se paga"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Autoridades portuarias, terminales de contenedores, navieras, transitarios, cargadores con tráfico asiático y operadores ferroviarios y de carretera que trabajan con los puertos.",
  "review_note": "El recorte de escalas, los cambios de servicios de 2026 y la lista europea de puertos proceden de documentos de las navieras y del diario oficial. Las escalas de Gemini en Algeciras, Valencia y Barcelona en 2027 se toman de un solo medio, que cita las rotaciones de Maersk; la nota de la naviera no las detalla. La red de Premier se ha leído en la nota de ONE reproducida por un medio, y la de Yang Ming coincide. Los porcentajes de tránsito son cálculos de MOTICIAS con datos provisionales de Puertos del Estado hasta julio, los últimos por puerto que se han podido consultar completos; los de octubre son de prensa.",

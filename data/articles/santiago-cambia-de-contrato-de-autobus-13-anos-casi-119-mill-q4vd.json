@@ -81,12 +81,26 @@
  "origen": "gestor",
  "published_at": "2026-12-19T12:31:28+01:00",
  "published_time": "12:31",
+ "relacionadas": [
+  {
+   "id": "opa-cosmen-asterion-mobico-alsa",
+   "titulo": "Los Cosmen y Asterion formalizan la opa sobre Mobico para recuperar el control de Alsa"
+  },
+  {
+   "id": "a-coruna-estructura-costes-nuevo-contrato-bus-urbano",
+   "titulo": "A Coruña fija la estructura de costes del futuro contrato de autobús urbano eléctrico"
+  },
+  {
+   "id": "anetra-pide-a-la-nueva-presidenta-de-renfe-que-desista-k4nt",
+   "titulo": "Anetra pide a la nueva presidenta de Renfe que desista del concurso de autobuses y de su sociedad participada"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Ayuntamientos que preparan la licitación de su autobús urbano, operadores de transporte urbano, fabricantes de autobuses eléctricos y de gas, y responsables de personal en cambios de contrato.",
  "review_note": "Crítica: el sindicato CIG atribuye incumplimientos laborales a una empresa con nombre; va como versión sindical y no consta respuesta de la empresa en las fuentes abiertas. Fuente oficial: anuncio del diario europeo de contratación. La adjudicación se apoya en dos medios que coinciden: no se pudo abrir la web municipal ni el expediente de la Plataforma de Contratación. Discrepancias entre fuentes, dichas en el texto: eléctricos de la flota definitiva (18 o 15), precio de la firma (113,8 millones en un medio) y abono escolar.",
  "risk": "critica",
  "section": "tierra",
- "seo_description": "El contrato del bus urbano de Santiago: 13 años, casi 119 millones, 67 autobuses, 16 líneas, tarifas pendientes del pleno y lo que falta por llegar en 2027.",
+ "seo_description": "Santiago de Compostela estrena contrato de autobús urbano Stela con Monbus: 13 años y casi 119 millones. Flota provisional; tarifas pendientes del pleno",
  "seo_title": "Nuevo autobús urbano de Santiago: contrato, flota y tarifas",
  "sources": [
   {

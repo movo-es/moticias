@@ -6,6 +6,8 @@
  "date": "2026-11-05",
  "event_date": "2026-11-04",
  "featured": 0,
+ "fecha_limite": "2026-11-06",
+ "fiabilidad": "primaria",
  "id": "despacho-ordinario-para-una-agenda-que-no-lo-es-q5ty",
  "image": {
   "alt": "Fachada del Congreso de los Diputados, en Madrid",
@@ -15,6 +17,8 @@
   "source": "https://www.flickr.com/photos/21550937@N03/6394604433",
   "src": "img/congreso-diputados.jpg"
  },
+ "importancia": 4,
+ "importancia_agente": 4,
  "key_data": [
   {
    "label": "Norma de la suplencia",
@@ -50,10 +54,41 @@
  "key_fact": "Entre el 4 y el 29 de noviembre: un tope de precios que vence el día 10, una audiencia que se cierra el 12, seis jornadas de huelga y una presidencia de Adif vacante",
  "kicker": "Análisis · Regulación y gobernanza",
  "kind": "analisis",
+ "medio": "varios",
  "modo": "transversal",
+ "modos": [
+  "tren-viajeros"
+ ],
  "published_at": "2026-11-05T07:11:00+01:00",
  "published_time": "07:11",
+ "relacionadas": [
+  {
+   "id": "una-semana-para-el-plan-una-legislatura-para-pagarlo-nyrv",
+   "titulo": "Una semana para el plan, una legislatura para pagarlo"
+  },
+  {
+   "id": "analisis-despues-de-urda-quien-manda-en-la-via",
+   "titulo": "Después de Urda: quién manda en la vía"
+  },
+  {
+   "id": "el-segundo-semestre-lo-decide-otro-h3b0",
+   "titulo": "El segundo semestre lo decide otro"
+  }
+ ],
  "relevance": "ALTA",
+ "review_note": "Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original.",
+ "revisiones": [
+  {
+   "accion": "sin estado y en borrador en Ghost desde su edición: pasa a la cola de aprobación del editor jefe",
+   "en": "2026-11-15T21:30+01:00",
+   "por": "sistema"
+  },
+  {
+   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)",
+   "en": "2026-12-18T20:15:00+01:00",
+   "por": "redacción"
+  }
+ ],
  "scope": "Regulación y gobernanza",
  "section": "analisis",
  "sources": [
@@ -154,6 +189,7 @@
    "url": "https://www.railin.net/es/noticias/flash/luis-pedro-marco-de-la-pena-dimite-adif/"
   }
  ],
+ "status": "publicado",
  "submodo": "transversal",
  "subsector": "transversal",
  "subtitle": "El Real Decreto 975/2026 confía Transportes a Carlos Cuerpo por suplencia. En veinticinco días vencen un tope de precios y una audiencia pública, hay seis jornadas de huelga y el administrador de la red no tiene presidente",
@@ -200,28 +236,6 @@
    "text": "El Gobierno pasa a estar en funciones"
   }
  ],
- "title": "Despacho ordinario para una agenda que no lo es",
  "tipo_contenido": "editorial",
- "status": "publicado",
- "revisiones": [
-  {
-   "en": "2026-11-15T21:30+01:00",
-   "por": "sistema",
-   "accion": "sin estado y en borrador en Ghost desde su edición: pasa a la cola de aprobación del editor jefe"
-  },
-  {
-   "en": "2026-12-18T20:15:00+01:00",
-   "por": "redacción",
-   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)"
-  }
- ],
- "medio": "varios",
- "modos": [
-  "tren-viajeros"
- ],
- "importancia_agente": 4,
- "fiabilidad": "primaria",
- "fecha_limite": "2026-11-06",
- "importancia": 4,
- "review_note": "Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original."
+ "title": "Despacho ordinario para una agenda que no lo es"
 }

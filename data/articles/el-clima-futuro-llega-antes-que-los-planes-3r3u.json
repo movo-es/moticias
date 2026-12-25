@@ -79,6 +79,20 @@
  "published_at": "2026-12-21T07:21:50+01:00",
  "published_time": "07:21",
  "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "el-mar-arranca-60-metros-del-espaldon-de-el-musel-y-un-incen-8e99",
+   "titulo": "El mar arranca 60 metros del espaldón de El Musel y un incendio calcina 255 coches"
+  },
+  {
+   "id": "la-lista-que-deja-fuera-a-nador-hihb",
+   "titulo": "La lista que deja fuera a Nador"
+  },
+  {
+   "id": "tarragona-adjudica-por-12-7-millones-el-sistema-que-conectar-l64v",
+   "titulo": "Tarragona adjudica por 12,7 millones el sistema que conectará los cruceros a la red en el muelle de Baleares"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Autoridades portuarias, Puertos del Estado, terminales y concesionarios, navieras de carga rodada, aseguradoras, ingenierías y responsables de la planificación de infraestructuras.",
  "review_note": "Rutinaria: análisis sobre documentos de Puertos del Estado, de las autoridades portuarias de Gijón, Santander y Valencia, del BOE y del Consejo de la UE, con los datos del suceso de EFE. No atribuye la rotura del espaldón a nadie: deja la causa a la evaluación en curso. El hito de 2025 se cita tal como lo recoge el boletín de la Autoridad Portuaria de Santander.",

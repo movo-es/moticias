@@ -1,222 +1,236 @@
 {
-    "id": "cerrar-la-linea-o-trabajar-de-noche-y4fm",
-    "geo": {
-        "lat": 40.4168,
-        "lon": -3.7038,
-        "place": "Madrid"
-    },
-    "why": "España tiene por delante años de obras en líneas llenas. Elegir entre la noche y el cierre reparte el coste entre el contratista, el operador y el viajero, y hoy esa elección se anuncia sin explicar la cuenta.",
-    "date": "2026-12-24",
-    "kind": "analisis",
-    "modo": "tierra",
-    "next": "Metro prevé reabrir el tramo de la línea 6 tras el 4 de enero. Adif tiene que formalizar el contrato de la C-5. El primer horario con las nuevas reglas europeas empieza el 14 de diciembre de 2030.",
-    "risk": "rutinaria",
-    "tags": [
-        "Adif",
-        "Metro de Madrid",
-        "Cercanías Madrid",
-        "C-5",
-        "línea 6",
-        "Deutsche Bahn",
-        "mantenimiento ferroviario",
-        "capacidad ferroviaria"
-    ],
-    "image": {
-        "alt": "Montaje de puertas de andén en la estación de Legazpi, línea 6 de Metro de Madrid, en febrero de 2026",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/2_Instalaci%C3%B3n_de_puertas_de_and%C3%A9n_para_la_automatizaci%C3%B3n_de_la_l%C3%ADnea_6.jpg/1280px-2_Instalaci%C3%B3n_de_puertas_de_and%C3%A9n_para_la_automatizaci%C3%B3n_de_la_l%C3%ADnea_6.jpg",
-        "credit": "MaGrc",
-        "source": "https://commons.wikimedia.org/wiki/File:2_Instalaci%C3%B3n_de_puertas_de_and%C3%A9n_para_la_automatizaci%C3%B3n_de_la_l%C3%ADnea_6.jpg",
-        "license": "CC BY-SA 4.0"
-    },
-    "medio": "tierra",
-    "modos": [
-        "tren-viajeros",
-        "metro-tranvia"
-    ],
-    "scope": "Ferrocarril",
-    "temas": [
-        "analisis",
-        "infraestructuras"
-    ],
-    "title": "Cerrar la línea o trabajar de noche",
-    "actors": "Adif, Metro de Madrid y la Comunidad de Madrid; Deutsche Bahn y el Ministerio de Transporte alemán; el comité técnico que asesora al Gobierno sobre el ferrocarril; y las instituciones europeas, que han regulado las restricciones por obras.",
-    "amount": null,
-    "author": "G. Jordan",
-    "kicker": "Análisis · Ferrocarril",
-    "status": "publicado",
-    "body_md": "En la misma semana, Madrid enseña las dos maneras de arreglar un túnel ferroviario con viajeros dentro. Adif ha adjudicado por 89,75 millones de euros la reforma de cuatro túneles de la C-5: [40 meses](https://www.railin.net/es/noticias/copasa-reformara-los-tuneles-de-la-c-5-de-cercanias-madrid/) de obra con los trenes en circulación. Y Metro cerrará [del 26 de diciembre al 4 de enero](https://www.eldebate.com/espana/madrid/20261221/cortes-metro-madrid-estas-navidades-fechas-estaciones-afectadas-alternativas_493209.html) un tramo de la línea 6, entre Ciudad Universitaria y Plaza Elíptica, para completar puertas de andén y probarlas.\n\n## La noche\n\n**Trabajar sin cortar** tiene una ventaja que cualquier responsable político entiende: nadie sale en las noticias esperando un autobús. La [nota de Adif](https://www.adif.es/w/adif-destinara-mas-100-millones-euros-mejora-tuneles-linea-c-5-cercanias-madrid) promete hacer la obra «sin afectar a la circulación ferroviaria». No dice cuántas horas tendrá cada noche el contratista, a qué velocidad pasarán los trenes junto a la obra ni qué ocurre si una mañana la vía no se entrega a tiempo. De esos tres datos depende que una obra de 40 meses dure 40 meses.\n\nLa C-5 llevó 72 millones de viajeros en 2025. En los mismos túneles coincidirán las salidas de emergencia, la señalización nueva hasta Móstoles y la reforma de varias estaciones. Todo entra por la misma puerta: las pocas horas que van del último tren al primero.\n\nEl comité que asesora al Gobierno tras los accidentes de este año puso el dedo ahí en el [plan de acción](https://www.railin.net/es/a-fondo/plan-de-accion-del-sistema-ferroviario/) que entregó el 18 de diciembre. Pide medir las bandas de mantenimiento, las horas reservadas para trabajar en la vía, por el tiempo efectivo: sin contar desplazamientos, protecciones, preparación y entrega. Y propone ampliarlas los dos días laborables de menos demanda, aunque haya que suprimir los últimos trenes, o reservar ventanas extraordinarias algunos días al mes. Dicho de otro modo: la hora que figura en el plan no es la hora que se trabaja.\n\n## El cierre\n\n**Cerrar** concentra el daño. Metro lo hizo en 2025 con la línea 6: [168,5 millones de presupuesto](https://www.comunidad.madrid/node/89623), el anillo partido en dos arcos, hasta 2.000 operarios en turnos de 24 horas y autobuses gratuitos cada tres a cinco minutos para una línea de 400.000 viajeros diarios. Empezó el 31 de mayo y [reabrió entera el 20 de diciembre](https://www.comunidad.madrid/press-releases/download/106951), once días antes de lo previsto y con 86 kilómetros de carril renovados.\n\n>> El cierre se ve en un cartel; la noche se paga igual, pero no sale en el horario.\n\n**La diferencia de ritmo** es enorme. Metro ejecutó unos 25 millones de obra al mes; el contrato de la C-5 sale a 2,2 (cálculo de la redacción sobre los dos presupuestos). No son obras iguales: una cambiaba la vía de un anillo entero y la otra abre salidas y monta instalaciones. Pero la proporción, de once a uno, dice cuánto pesa tener la vía libre todo el día. También dice quién paga cada opción: en el cierre, el viajero, durante unos meses; en la noche, el contrato, durante años.\n\nTampoco acabó ahí. Las puertas de andén se montan de noche desde enero, con la línea cerrada a las once de domingo a jueves, y ahora hacen falta otros diez días de corte. El cierre largo no evitó la obra nocturna. La acortó.\n\n## Alemania\n\n**El ejemplo que todos citan** es el alemán: cerrar corredores enteros durante meses y renovarlos de una vez. Hamburgo–Berlín, 278 kilómetros y 470 trenes al día, cerró el 1 de agosto de 2025 y [no reabrió entera hasta el 14 de junio de 2026](https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Bahnstrecke-Hamburg-Berlin-nach-Korridorsanierung-wieder-in-Betrieb-13949376). Deutsche Bahn culpó del retraso al invierno. Hicieron falta 170 autobuses.\n\nEl 9 de octubre, el Ministerio de Transporte alemán y la gestora de la red [bajaron de 21 a 13](https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/BMV-und-DB-InfraGO-entwickeln-Strategie-der-Generalsanierungen-umfassend-weiter-14064596) los corredores que se cerrarán entre 2027 y 2031. Los demás se aplazan. No renuncian al método: sostienen que en Núremberg–Ratisbona las incidencias de la infraestructura han caído más de un 90 %. Renuncian a hacerlo todo a la vez, porque la red no da para tantos desvíos ni el sector de la construcción para tanta obra.\n\nLa lección no es que cerrar sea un error. Es que el cierre pide lo que no se improvisa: una ruta alternativa preparada, autobuses contratados y un contratista que cumpla.\n\n## La regla\n\nEuropa ya ha legislado sobre esto. El [Reglamento (UE) 2026/1184](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=OJ:L_202601184), de 20 de mayo, obliga al gestor de la red a planificar las restricciones por obras, a consultarlas con los operadores y a sopesar su propio beneficio con el perjuicio que les causa (artículo 11). En las de mayor impacto, los operadores pueden pedir otra planificación y el gestor debe indicar qué capacidad alternativa ofrece. Los cambios importantes sobre lo ya asignado tendrán penalización (artículo 42). El primer horario con estas reglas empieza el 14 de diciembre de 2030, meses después de la fecha en que debería acabar la obra de la C-5.\n\n## El autobús\n\n**El servicio sustitutorio** es media obra. En la línea 6 lo presta la EMT, una empresa municipal con flota propia. En un cierre largo de Cercanías habría que contratarlo, y una flota de decenas de autobuses con conductor no se encuentra en una semana. Si la administración no publica con tiempo qué necesitará y cuándo, paga más y elige menos.\n\n## Lo que toca\n\nUna obra de 90 millones en la línea más cargada de Cercanías Madrid merece una página más en su expediente: cuánto costaría hacerla cerrando por tramos, cuántos meses ahorraría, qué valdrían los autobuses y cuántos trenes se pierden en cada opción. Esa cuenta puede hacerla Adif sin esperar a 2030 y sin cambiar ninguna ley. Si gana la noche, que se sepa por cuánto.\n\nHay dos citas para comprobarlo. Después del 4 de enero se verá si Metro reabre a tiempo. Y cuando Adif formalice el contrato de la C-5 debería constar el dato que hoy falta: cuántas horas de vía por noche compran 40 meses de obra.",
-    "doc_ref": null,
-    "section": "analisis",
-    "sources": [
-        {
-            "url": "https://www.adif.es/w/adif-destinara-mas-100-millones-euros-mejora-tuneles-linea-c-5-cercanias-madrid",
-            "kind": "oficial",
-            "title": "Adif destinará más de 100 millones de euros a la mejora de los túneles de la línea C-5 de las Cercanías de Madrid",
-            "outlet": "Adif",
-            "accessed": "2026-12-24",
-            "published": "2026-06-05"
-        },
-        {
-            "url": "https://www.comunidad.madrid/node/89623",
-            "kind": "oficial",
-            "title": "La Comunidad de Madrid inicia el 31 de mayo las obras para transformar la Línea 6 de Metro",
-            "outlet": "Comunidad de Madrid",
-            "accessed": "2026-12-24",
-            "published": ""
-        },
-        {
-            "url": "https://www.comunidad.madrid/press-releases/download/106951",
-            "kind": "oficial",
-            "title": "Díaz Ayuso anuncia la reapertura completa de la Línea 6 de Metro el 20 de diciembre",
-            "outlet": "Comunidad de Madrid",
-            "accessed": "2026-12-24",
-            "published": "2025-12-11"
-        },
-        {
-            "url": "https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Bahnstrecke-Hamburg-Berlin-nach-Korridorsanierung-wieder-in-Betrieb-13949376",
-            "kind": "oficial",
-            "title": "Bahnstrecke Hamburg–Berlin nach Korridorsanierung wieder in Betrieb (en alemán)",
-            "outlet": "Deutsche Bahn",
-            "accessed": "2026-12-24",
-            "published": "2026-06-14"
-        },
-        {
-            "url": "https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/BMV-und-DB-InfraGO-entwickeln-Strategie-der-Generalsanierungen-umfassend-weiter-14064596",
-            "kind": "oficial",
-            "title": "BMV und DB InfraGO entwickeln Strategie der Korridorsanierungen umfassend weiter (en alemán)",
-            "outlet": "Deutsche Bahn y Ministerio de Transporte alemán",
-            "accessed": "2026-12-24",
-            "published": "2026-10-09"
-        },
-        {
-            "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=OJ:L_202601184",
-            "kind": "oficial",
-            "title": "Reglamento (UE) 2026/1184, sobre el uso de la capacidad de infraestructura ferroviaria",
-            "outlet": "Diario Oficial de la Unión Europea",
-            "accessed": "2026-12-24",
-            "published": "2026-06-10"
-        },
-        {
-            "url": "https://www.railin.net/es/noticias/copasa-reformara-los-tuneles-de-la-c-5-de-cercanias-madrid/",
-            "kind": "medios",
-            "title": "Copasa reformará los túneles de la C-5 de Cercanías Madrid",
-            "outlet": "Railin",
-            "accessed": "2026-12-24",
-            "published": "2026-12-23"
-        },
-        {
-            "url": "https://www.railin.net/es/a-fondo/plan-de-accion-del-sistema-ferroviario/",
-            "kind": "medios",
-            "title": "Plan de acción del sistema ferroviario",
-            "outlet": "Railin",
-            "accessed": "2026-12-24",
-            "published": "2026-12-19"
-        },
-        {
-            "url": "https://www.eldebate.com/espana/madrid/20261221/cortes-metro-madrid-estas-navidades-fechas-estaciones-afectadas-alternativas_493209.html",
-            "kind": "medios",
-            "title": "Cortes de Metro de Madrid estas Navidades: fechas, estaciones afectadas y alternativas",
-            "outlet": "El Debate",
-            "accessed": "2026-12-24",
-            "published": "2026-12-21"
-        }
-    ],
-    "submodo": "ferrocarril",
-    "summary": "Adif reformará los túneles de la C-5 en 40 meses sin cortar el servicio. Metro de Madrid cerró su línea 6 por mitades y vuelve a cerrar un tramo en Navidad. Alemania, que apostó por los cierres largos, acaba de aplazar una parte. Ninguna opción es gratis, y en España la comparación no se publica.",
-    "campaign": null,
-    "deadline": null,
-    "featured": 0,
-    "key_data": [
-        {
-            "label": "Túneles de la C-5",
-            "value": "89,75 M€ y 40 meses, con trenes en circulación",
-            "source": "Railin, 23-12-2026; Adif, 05-06-2026"
-        },
-        {
-            "label": "Viajeros de la C-5 en 2025",
-            "value": "72 millones",
-            "source": "Adif, 05-06-2026"
-        },
-        {
-            "label": "Línea 6 de Metro, obra de 2025",
-            "value": "168,5 M€ de presupuesto; 400.000 viajeros diarios",
-            "source": "Comunidad de Madrid"
-        },
-        {
-            "label": "Línea 6, nuevo cierre",
-            "value": "Del 26 de diciembre al 4 de enero",
-            "source": "El Debate, 21-12-2026"
-        },
-        {
-            "label": "Obra ejecutada al mes",
-            "value": "Unos 25 M€ en la línea 6 cerrada; 2,2 M€ en la C-5 de noche",
-            "source": "Cálculo de la redacción"
-        },
-        {
-            "label": "Hamburgo–Berlín",
-            "value": "278 km cerrados del 1-8-2025 al 14-6-2026",
-            "source": "Deutsche Bahn, 14-06-2026"
-        },
-        {
-            "label": "Corredores alemanes que se cerrarán en 2027-2031",
-            "value": "13, en lugar de 21",
-            "source": "Deutsche Bahn, 09-10-2026"
-        }
-    ],
-    "key_fact": "40 meses de obra con trenes en la C-5; diez días de cierre en la línea 6 de Metro",
-    "reg_kind": null,
-    "subtitle": "Madrid ensaya a la vez las dos formas de renovar un túnel con viajeros dentro; falta publicar cuánto cuesta cada una",
-    "timeline": [
-        {
-            "date": "2025-05-31",
-            "text": "Metro cierra el primer arco de la línea 6"
-        },
-        {
-            "date": "2025-12-20",
-            "text": "La línea 6 reabre entera, once días antes de lo previsto"
-        },
-        {
-            "date": "2026-06-14",
-            "text": "Alemania reabre Hamburgo–Berlín"
-        },
-        {
-            "date": "2026-10-09",
-            "text": "Berlín aplaza ocho de los 21 cierres previstos hasta 2031"
-        },
-        {
-            "date": "2026-12-23",
-            "text": "Se conoce la adjudicación de los túneles de la C-5"
-        },
-        {
-            "date": "2027-01-04",
-            "text": "Último día del corte navideño de la línea 6"
-        },
-        {
-            "date": "2030-12-14",
-            "text": "Primer horario ferroviario con las nuevas reglas europeas de capacidad"
-        }
-    ],
-    "authority": null,
-    "relevance": "ALTA",
-    "seo_title": "Cerrar una línea de tren o trabajar de noche",
-    "subsector": "ferrocarril",
-    "event_date": "2026-12-23",
-    "fiabilidad": "primaria",
-    "author_note": "El editor jefe de MOTICIAS es cofundador de Movenbus, operador de transporte de viajeros. MOTICIAS no cubre operaciones propias de Movenbus y declara esta relación en toda pieza que toque su mercado.",
-    "author_role": "Redactor responsable",
-    "importancia": 4,
-    "review_note": "Análisis de la redacción sobre documentos públicos; no atribuye conductas a personas ni empresas y toca el mercado del autobús sustitutorio, con declaración de intereses.",
-    "territorios": [
-        "madrid",
-        "ue"
-    ],
-    "firma_motivo": "sin motivo de importancia (`motivo_importante`)",
-    "published_at": "2026-12-24T07:37:03+01:00",
-    "relevance_for": "Gestores de infraestructura, operadores ferroviarios y de metro, autoridades de transporte y empresas de autobús que prestan el servicio sustitutorio.",
-    "published_time": "07:37",
-    "tipo_contenido": "editorial",
-    "seo_description": "La C-5 hará obras con trenes 40 meses; la línea 6 de Metro cierra por tramos. Qué enseña Alemania y qué cuenta debería publicar Adif.",
-    "taxonomia_manual": true,
-    "motivo_importante": null,
-    "importancia_agente": 4
+ "actors": "Adif, Metro de Madrid y la Comunidad de Madrid; Deutsche Bahn y el Ministerio de Transporte alemán; el comité técnico que asesora al Gobierno sobre el ferrocarril; y las instituciones europeas, que han regulado las restricciones por obras.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_note": "El editor jefe de MOTICIAS es cofundador de Movenbus, operador de transporte de viajeros. MOTICIAS no cubre operaciones propias de Movenbus y declara esta relación en toda pieza que toque su mercado.",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "En la misma semana, Madrid enseña las dos maneras de arreglar un túnel ferroviario con viajeros dentro. Adif ha adjudicado por 89,75 millones de euros la reforma de cuatro túneles de la C-5: [40 meses](https://www.railin.net/es/noticias/copasa-reformara-los-tuneles-de-la-c-5-de-cercanias-madrid/) de obra con los trenes en circulación. Y Metro cerrará [del 26 de diciembre al 4 de enero](https://www.eldebate.com/espana/madrid/20261221/cortes-metro-madrid-estas-navidades-fechas-estaciones-afectadas-alternativas_493209.html) un tramo de la línea 6, entre Ciudad Universitaria y Plaza Elíptica, para completar puertas de andén y probarlas.\n\n## La noche\n\n**Trabajar sin cortar** tiene una ventaja que cualquier responsable político entiende: nadie sale en las noticias esperando un autobús. La [nota de Adif](https://www.adif.es/w/adif-destinara-mas-100-millones-euros-mejora-tuneles-linea-c-5-cercanias-madrid) promete hacer la obra «sin afectar a la circulación ferroviaria». No dice cuántas horas tendrá cada noche el contratista, a qué velocidad pasarán los trenes junto a la obra ni qué ocurre si una mañana la vía no se entrega a tiempo. De esos tres datos depende que una obra de 40 meses dure 40 meses.\n\nLa C-5 llevó 72 millones de viajeros en 2025. En los mismos túneles coincidirán las salidas de emergencia, la señalización nueva hasta Móstoles y la reforma de varias estaciones. Todo entra por la misma puerta: las pocas horas que van del último tren al primero.\n\nEl comité que asesora al Gobierno tras los accidentes de este año puso el dedo ahí en el [plan de acción](https://www.railin.net/es/a-fondo/plan-de-accion-del-sistema-ferroviario/) que entregó el 18 de diciembre. Pide medir las bandas de mantenimiento, las horas reservadas para trabajar en la vía, por el tiempo efectivo: sin contar desplazamientos, protecciones, preparación y entrega. Y propone ampliarlas los dos días laborables de menos demanda, aunque haya que suprimir los últimos trenes, o reservar ventanas extraordinarias algunos días al mes. Dicho de otro modo: la hora que figura en el plan no es la hora que se trabaja.\n\n## El cierre\n\n**Cerrar** concentra el daño. Metro lo hizo en 2025 con la línea 6: [168,5 millones de presupuesto](https://www.comunidad.madrid/node/89623), el anillo partido en dos arcos, hasta 2.000 operarios en turnos de 24 horas y autobuses gratuitos cada tres a cinco minutos para una línea de 400.000 viajeros diarios. Empezó el 31 de mayo y [reabrió entera el 20 de diciembre](https://www.comunidad.madrid/press-releases/download/106951), once días antes de lo previsto y con 86 kilómetros de carril renovados.\n\n>> El cierre se ve en un cartel; la noche se paga igual, pero no sale en el horario.\n\n**La diferencia de ritmo** es enorme. Metro ejecutó unos 25 millones de obra al mes; el contrato de la C-5 sale a 2,2 (cálculo de la redacción sobre los dos presupuestos). No son obras iguales: una cambiaba la vía de un anillo entero y la otra abre salidas y monta instalaciones. Pero la proporción, de once a uno, dice cuánto pesa tener la vía libre todo el día. También dice quién paga cada opción: en el cierre, el viajero, durante unos meses; en la noche, el contrato, durante años.\n\nTampoco acabó ahí. Las puertas de andén se montan de noche desde enero, con la línea cerrada a las once de domingo a jueves, y ahora hacen falta otros diez días de corte. El cierre largo no evitó la obra nocturna. La acortó.\n\n## Alemania\n\n**El ejemplo que todos citan** es el alemán: cerrar corredores enteros durante meses y renovarlos de una vez. Hamburgo–Berlín, 278 kilómetros y 470 trenes al día, cerró el 1 de agosto de 2025 y [no reabrió entera hasta el 14 de junio de 2026](https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Bahnstrecke-Hamburg-Berlin-nach-Korridorsanierung-wieder-in-Betrieb-13949376). Deutsche Bahn culpó del retraso al invierno. Hicieron falta 170 autobuses.\n\nEl 9 de octubre, el Ministerio de Transporte alemán y la gestora de la red [bajaron de 21 a 13](https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/BMV-und-DB-InfraGO-entwickeln-Strategie-der-Generalsanierungen-umfassend-weiter-14064596) los corredores que se cerrarán entre 2027 y 2031. Los demás se aplazan. No renuncian al método: sostienen que en Núremberg–Ratisbona las incidencias de la infraestructura han caído más de un 90 %. Renuncian a hacerlo todo a la vez, porque la red no da para tantos desvíos ni el sector de la construcción para tanta obra.\n\nLa lección no es que cerrar sea un error. Es que el cierre pide lo que no se improvisa: una ruta alternativa preparada, autobuses contratados y un contratista que cumpla.\n\n## La regla\n\nEuropa ya ha legislado sobre esto. El [Reglamento (UE) 2026/1184](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=OJ:L_202601184), de 20 de mayo, obliga al gestor de la red a planificar las restricciones por obras, a consultarlas con los operadores y a sopesar su propio beneficio con el perjuicio que les causa (artículo 11). En las de mayor impacto, los operadores pueden pedir otra planificación y el gestor debe indicar qué capacidad alternativa ofrece. Los cambios importantes sobre lo ya asignado tendrán penalización (artículo 42). El primer horario con estas reglas empieza el 14 de diciembre de 2030, meses después de la fecha en que debería acabar la obra de la C-5.\n\n## El autobús\n\n**El servicio sustitutorio** es media obra. En la línea 6 lo presta la EMT, una empresa municipal con flota propia. En un cierre largo de Cercanías habría que contratarlo, y una flota de decenas de autobuses con conductor no se encuentra en una semana. Si la administración no publica con tiempo qué necesitará y cuándo, paga más y elige menos.\n\n## Lo que toca\n\nUna obra de 90 millones en la línea más cargada de Cercanías Madrid merece una página más en su expediente: cuánto costaría hacerla cerrando por tramos, cuántos meses ahorraría, qué valdrían los autobuses y cuántos trenes se pierden en cada opción. Esa cuenta puede hacerla Adif sin esperar a 2030 y sin cambiar ninguna ley. Si gana la noche, que se sepa por cuánto.\n\nHay dos citas para comprobarlo. Después del 4 de enero se verá si Metro reabre a tiempo. Y cuando Adif formalice el contrato de la C-5 debería constar el dato que hoy falta: cuántas horas de vía por noche compran 40 meses de obra.",
+ "campaign": null,
+ "date": "2026-12-24",
+ "deadline": null,
+ "doc_ref": null,
+ "event_date": "2026-12-23",
+ "featured": 0,
+ "fiabilidad": "primaria",
+ "firma_motivo": "sin motivo de importancia (`motivo_importante`)",
+ "geo": {
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "place": "Madrid"
+ },
+ "id": "cerrar-la-linea-o-trabajar-de-noche-y4fm",
+ "image": {
+  "alt": "Montaje de puertas de andén en la estación de Legazpi, línea 6 de Metro de Madrid, en febrero de 2026",
+  "credit": "MaGrc",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:2_Instalaci%C3%B3n_de_puertas_de_and%C3%A9n_para_la_automatizaci%C3%B3n_de_la_l%C3%ADnea_6.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/2_Instalaci%C3%B3n_de_puertas_de_and%C3%A9n_para_la_automatizaci%C3%B3n_de_la_l%C3%ADnea_6.jpg/1280px-2_Instalaci%C3%B3n_de_puertas_de_and%C3%A9n_para_la_automatizaci%C3%B3n_de_la_l%C3%ADnea_6.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Túneles de la C-5",
+   "source": "Railin, 23-12-2026; Adif, 05-06-2026",
+   "value": "89,75 M€ y 40 meses, con trenes en circulación"
+  },
+  {
+   "label": "Viajeros de la C-5 en 2025",
+   "source": "Adif, 05-06-2026",
+   "value": "72 millones"
+  },
+  {
+   "label": "Línea 6 de Metro, obra de 2025",
+   "source": "Comunidad de Madrid",
+   "value": "168,5 M€ de presupuesto; 400.000 viajeros diarios"
+  },
+  {
+   "label": "Línea 6, nuevo cierre",
+   "source": "El Debate, 21-12-2026",
+   "value": "Del 26 de diciembre al 4 de enero"
+  },
+  {
+   "label": "Obra ejecutada al mes",
+   "source": "Cálculo de la redacción",
+   "value": "Unos 25 M€ en la línea 6 cerrada; 2,2 M€ en la C-5 de noche"
+  },
+  {
+   "label": "Hamburgo–Berlín",
+   "source": "Deutsche Bahn, 14-06-2026",
+   "value": "278 km cerrados del 1-8-2025 al 14-6-2026"
+  },
+  {
+   "label": "Corredores alemanes que se cerrarán en 2027-2031",
+   "source": "Deutsche Bahn, 09-10-2026",
+   "value": "13, en lugar de 21"
+  }
+ ],
+ "key_fact": "40 meses de obra con trenes en la C-5; diez días de cierre en la línea 6 de Metro",
+ "kicker": "Análisis · Ferrocarril",
+ "kind": "analisis",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros",
+  "metro-tranvia"
+ ],
+ "motivo_importante": null,
+ "next": "Metro prevé reabrir el tramo de la línea 6 tras el 4 de enero. Adif tiene que formalizar el contrato de la C-5. El primer horario con las nuevas reglas europeas empieza el 14 de diciembre de 2030.",
+ "published_at": "2026-12-24T07:37:03+01:00",
+ "published_time": "07:37",
+ "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "el-abono-se-cobra-en-diferido-6bku",
+   "titulo": "El abono se cobra en diferido"
+  },
+  {
+   "id": "fgc-igualada-adjudicacion-supresion-paso-nivel-estacion",
+   "titulo": "Acciona y Copcisa ejecutarán por 25,75 millones el soterramiento de FGC en Igualada"
+  },
+  {
+   "id": "adif-adjudica-a-copasa-cuatro-tuneles-de-la-c-5-m6pt",
+   "titulo": "Adif adjudica a Copasa por 89,75 millones la obra de cuatro túneles de la C-5: 40 meses con trenes"
+  }
+ ],
+ "relevance": "ALTA",
+ "relevance_for": "Gestores de infraestructura, operadores ferroviarios y de metro, autoridades de transporte y empresas de autobús que prestan el servicio sustitutorio.",
+ "review_note": "Análisis de la redacción sobre documentos públicos; no atribuye conductas a personas ni empresas y toca el mercado del autobús sustitutorio, con declaración de intereses.",
+ "risk": "rutinaria",
+ "scope": "Ferrocarril",
+ "section": "analisis",
+ "seo_description": "La C-5 hará obras con trenes 40 meses; la línea 6 de Metro cierra por tramos. Qué enseña Alemania y qué cuenta debería publicar Adif.",
+ "seo_title": "Cerrar una línea de tren o trabajar de noche",
+ "sources": [
+  {
+   "accessed": "2026-12-24",
+   "kind": "oficial",
+   "outlet": "Adif",
+   "published": "2026-06-05",
+   "title": "Adif destinará más de 100 millones de euros a la mejora de los túneles de la línea C-5 de las Cercanías de Madrid",
+   "url": "https://www.adif.es/w/adif-destinara-mas-100-millones-euros-mejora-tuneles-linea-c-5-cercanias-madrid"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "oficial",
+   "outlet": "Comunidad de Madrid",
+   "published": "",
+   "title": "La Comunidad de Madrid inicia el 31 de mayo las obras para transformar la Línea 6 de Metro",
+   "url": "https://www.comunidad.madrid/node/89623"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "oficial",
+   "outlet": "Comunidad de Madrid",
+   "published": "2025-12-11",
+   "title": "Díaz Ayuso anuncia la reapertura completa de la Línea 6 de Metro el 20 de diciembre",
+   "url": "https://www.comunidad.madrid/press-releases/download/106951"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "oficial",
+   "outlet": "Deutsche Bahn",
+   "published": "2026-06-14",
+   "title": "Bahnstrecke Hamburg–Berlin nach Korridorsanierung wieder in Betrieb (en alemán)",
+   "url": "https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Bahnstrecke-Hamburg-Berlin-nach-Korridorsanierung-wieder-in-Betrieb-13949376"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "oficial",
+   "outlet": "Deutsche Bahn y Ministerio de Transporte alemán",
+   "published": "2026-10-09",
+   "title": "BMV und DB InfraGO entwickeln Strategie der Korridorsanierungen umfassend weiter (en alemán)",
+   "url": "https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/BMV-und-DB-InfraGO-entwickeln-Strategie-der-Generalsanierungen-umfassend-weiter-14064596"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "oficial",
+   "outlet": "Diario Oficial de la Unión Europea",
+   "published": "2026-06-10",
+   "title": "Reglamento (UE) 2026/1184, sobre el uso de la capacidad de infraestructura ferroviaria",
+   "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=OJ:L_202601184"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "Railin",
+   "published": "2026-12-23",
+   "title": "Copasa reformará los túneles de la C-5 de Cercanías Madrid",
+   "url": "https://www.railin.net/es/noticias/copasa-reformara-los-tuneles-de-la-c-5-de-cercanias-madrid/"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "Railin",
+   "published": "2026-12-19",
+   "title": "Plan de acción del sistema ferroviario",
+   "url": "https://www.railin.net/es/a-fondo/plan-de-accion-del-sistema-ferroviario/"
+  },
+  {
+   "accessed": "2026-12-24",
+   "kind": "medios",
+   "outlet": "El Debate",
+   "published": "2026-12-21",
+   "title": "Cortes de Metro de Madrid estas Navidades: fechas, estaciones afectadas y alternativas",
+   "url": "https://www.eldebate.com/espana/madrid/20261221/cortes-metro-madrid-estas-navidades-fechas-estaciones-afectadas-alternativas_493209.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
+ "subsector": "ferrocarril",
+ "subtitle": "Madrid ensaya a la vez las dos formas de renovar un túnel con viajeros dentro; falta publicar cuánto cuesta cada una",
+ "summary": "Adif reformará los túneles de la C-5 en 40 meses sin cortar el servicio. Metro de Madrid cerró su línea 6 por mitades y vuelve a cerrar un tramo en Navidad. Alemania, que apostó por los cierres largos, acaba de aplazar una parte. Ninguna opción es gratis, y en España la comparación no se publica.",
+ "tags": [
+  "Adif",
+  "Metro de Madrid",
+  "Cercanías Madrid",
+  "C-5",
+  "línea 6",
+  "Deutsche Bahn",
+  "mantenimiento ferroviario",
+  "capacidad ferroviaria"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "analisis",
+  "infraestructuras"
+ ],
+ "territorios": [
+  "madrid",
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2025-05-31",
+   "text": "Metro cierra el primer arco de la línea 6"
+  },
+  {
+   "date": "2025-12-20",
+   "text": "La línea 6 reabre entera, once días antes de lo previsto"
+  },
+  {
+   "date": "2026-06-14",
+   "text": "Alemania reabre Hamburgo–Berlín"
+  },
+  {
+   "date": "2026-10-09",
+   "text": "Berlín aplaza ocho de los 21 cierres previstos hasta 2031"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Se conoce la adjudicación de los túneles de la C-5"
+  },
+  {
+   "date": "2027-01-04",
+   "text": "Último día del corte navideño de la línea 6"
+  },
+  {
+   "date": "2030-12-14",
+   "text": "Primer horario ferroviario con las nuevas reglas europeas de capacidad"
+  }
+ ],
+ "tipo_contenido": "editorial",
+ "title": "Cerrar la línea o trabajar de noche",
+ "why": "España tiene por delante años de obras en líneas llenas. Elegir entre la noche y el cierre reparte el coste entre el contratista, el operador y el viajero, y hoy esa elección se anuncia sin explicar la cuenta."
 }

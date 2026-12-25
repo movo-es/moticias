@@ -18,11 +18,11 @@
  },
  "id": "muere-un-trabajador-en-las-obras-de-la-terminal-norte-del-pu-nqjw",
  "image": {
+  "alt": "Vista del puerto y la marina de Valencia",
   "credit": "LAS NAVES - Centre d'Innovació",
   "license": "CC BY 2.0",
   "source": "https://www.flickr.com/photos/75616375@N02/9197668051",
-  "src": "img/puerto-valencia.jpg",
-  "alt": "Vista del puerto y la marina de Valencia"
+  "src": "img/puerto-valencia.jpg"
  },
  "importancia": 3,
  "importancia_agente": 3,
@@ -50,6 +50,20 @@
  "origen": "gestor",
  "published_at": "2026-12-19T17:40:00+01:00",
  "published_time": "17:40",
+ "relacionadas": [
+  {
+   "id": "el-mar-arranca-60-metros-del-espaldon-de-el-musel-y-un-incen-8e99",
+   "titulo": "El mar arranca 60 metros del espaldón de El Musel y un incendio calcina 255 coches"
+  },
+  {
+   "id": "el-clima-futuro-llega-antes-que-los-planes-3r3u",
+   "titulo": "El clima futuro llega antes que los planes"
+  },
+  {
+   "id": "el-supremo-decidira-si-caduca-una-declaracion-ambiental-h3vd",
+   "titulo": "El Supremo decidirá si caduca una declaración ambiental de 2007: el caso es el muelle norte de Valencia"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Autoridades portuarias, constructoras de obra marítima, responsables de prevención y coordinación de seguridad, y sindicatos.",
  "review_note": "El fallecimiento y la investigación los confirmó la Autoridad Portuaria de Valencia a varios medios, que coinciden en fecha y lugar. La investigación está en curso y las causas no se conocen. No se ha encontrado un comunicado oficial publicado ni declaraciones de las empresas.",

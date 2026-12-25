@@ -71,6 +71,20 @@
  "origen": "gestor",
  "published_at": "2026-12-19T09:27:56+01:00",
  "published_time": "09:27",
+ "relacionadas": [
+  {
+   "id": "doue-decision-2026-2402-reserva-estabilidad-ets2",
+   "titulo": "El DOUE publica el refuerzo de la reserva de estabilidad del ETS2 para carretera"
+  },
+  {
+   "id": "consulta-ce-simplificacion-transporte-carretera-omnibus",
+   "titulo": "Bruselas abre consulta sobre el ómnibus de simplificación del transporte por carretera"
+  },
+  {
+   "id": "tres-anos-mas-sin-contar-conductores-jb9d",
+   "titulo": "Tres años más sin contar conductores"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Fabricantes y proveedores de automoción, empresas de alquiler y renting, operadores de reparto, ayuntamientos con zona de bajas emisiones y responsables de ayudas a la compra.",
  "review_note": "Rutinaria: documentos oficiales del Parlamento, del Consejo y del BOE y nota de ANFAC. Parte de la prensa da 109 votos en contra; se publica la cifra del Parlamento, 189. La ficha del Observatorio Legislativo y el compromiso de la Presidencia (documento 17099/26) no se pudieron abrir.",

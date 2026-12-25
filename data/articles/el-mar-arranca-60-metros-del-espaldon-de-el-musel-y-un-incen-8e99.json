@@ -78,6 +78,20 @@
  "published_at": "2026-12-21T07:16:14+01:00",
  "published_time": "07:16",
  "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "el-clima-futuro-llega-antes-que-los-planes-3r3u",
+   "titulo": "El clima futuro llega antes que los planes"
+  },
+  {
+   "id": "la-planta-de-gnl-de-el-musel-entra-en-el-sistema-gasista-el-gs03",
+   "titulo": "La planta de GNL de El Musel entra en el sistema gasista el 1 de enero, trece años después de terminarse"
+  },
+  {
+   "id": "un-incendio-en-una-tuberia-de-hidrogeno-paraliza-durante-hor-elcf",
+   "titulo": "Un incendio en una tubería de hidrógeno paraliza durante horas las terminales de contenedores de la Maasvlakte"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Autoridades portuarias y Puertos del Estado, terminales de vehículos y de carga rodada, aseguradoras de mercancía, fabricantes e importadores de coches y responsables de emergencias en puertos.",
  "review_note": "Rutinaria: balance provisional de la Autoridad Portuaria de Gijón recogido por dos medios que coinciden (EFE en elDiario.es y El Independiente); la nota oficial no se localizó en puertogijon.es. No atribuye responsabilidades; el contexto de la obra y del convenio de bomberos sale de la web de la Autoridad Portuaria y del BOE.",

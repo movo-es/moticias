@@ -18,11 +18,11 @@
  },
  "id": "conduccion-asistida-de-tesla-que-se-podra-hacer-en-espana-t5mq",
  "image": {
-  "src": "img/tesla-model-3.jpg",
   "alt": "Tesla Model 3 ante un concesionario de la marca",
   "credit": "Wlb5V",
   "license": "CC0 1.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_Standard.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_Standard.jpg",
+  "src": "img/tesla-model-3.jpg"
  },
  "importancia": 3,
  "importancia_agente": 3,
@@ -75,6 +75,20 @@
  "origen": "gestor",
  "published_at": "2026-12-22T07:52:00+01:00",
  "published_time": "15:07",
+ "relacionadas": [
+  {
+   "id": "tres-anos-mas-sin-contar-conductores-jb9d",
+   "titulo": "Tres años más sin contar conductores"
+  },
+  {
+   "id": "el-2035-se-ablanda-en-estrasburgo-el-2040-sigue-en-la-ley-es-q4vn",
+   "titulo": "El 2035 se ablanda en Estrasburgo; el 2040 sigue en la ley española"
+  },
+  {
+   "id": "permiso-para-probar-no-para-circular-m4zs",
+   "titulo": "Permiso para probar, no para circular"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Gestores de flotas, empresas de alquiler y de VTC, aseguradoras, fabricantes, talleres y servicios jurídicos de empresas de transporte.",
  "review_note": "El procedimiento y las obligaciones del conductor se han leído en el Reglamento (UE) 2018/858, en la Ley de Tráfico y en las páginas de la RDW y la DGT. El resultado del voto, las condiciones aceptadas por Tesla y la previsión de enero proceden de la prensa especializada: no se ha encontrado una nota oficial de la Comisión ni el recuento de votos, y el texto de la decisión no está publicado. La DGT no se ha pronunciado expresamente sobre el voto, hasta donde consta.",

@@ -72,11 +72,27 @@
  "published_at": "2026-11-27T07:35:00+01:00",
  "published_time": "07:35",
  "reg_kind": "orden",
+ "relacionadas": [
+  {
+   "id": "el-mar-arranca-60-metros-del-espaldon-de-el-musel-y-un-incen-8e99",
+   "titulo": "El mar arranca 60 metros del espaldón de El Musel y un incendio calcina 255 coches"
+  },
+  {
+   "id": "puerto-malaga-licita-muelle-8-graneles-agroalimentarios",
+   "titulo": "Málaga licitará por 48,4 millones un nuevo muelle para graneles agroalimentarios"
+  },
+  {
+   "id": "marina-mercante-impone-llevar-el-med-emre-volcado-a-cartagen-mfqq",
+   "titulo": "Marina Mercante impone llevar el Med Emre volcado a Cartagena como lugar de refugio pese al rechazo de Murcia"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Autoridades portuarias con terminales de GNL; navieras de metaneros, consignatarios y servicios portuarios; comercializadores de gas; operadores de regasificadoras; administraciones del Principado de Asturias",
  "review_note": "Rutinaria: se apoya en la orden publicada en el BOE y en las normas que cita; no atribuye conductas ni toca al grupo.",
  "risk": "rutinaria",
  "section": "regulacion",
+ "seo_description": "La Orden TED/1273/2026 cierra el régimen temporal de la terminal de Gijón, de Enagás y Reganosa, trece años después de terminarse.",
+ "seo_title": "GNL de El Musel: entra en el sistema gasista el 1 de enero",
  "sources": [
   {
    "accessed": "2026-11-27",
@@ -189,7 +205,5 @@
  ],
  "tipo_contenido": "noticia",
  "title": "La planta de GNL de El Musel entra en el sistema gasista el 1 de enero, trece años después de terminarse",
- "why": "Pone fin a una de las historias más largas de una infraestructura portuaria construida y sin uso pleno, y suma una terminal de GNL al sistema con capacidad abierta a terceros. Cambia el modelo de negocio de la planta y, con él, el tráfico de metaneros que puede atraer El Musel.",
- "seo_title": "GNL de El Musel: entra en el sistema gasista el 1 de enero",
- "seo_description": "La Orden TED/1273/2026 cierra el régimen temporal de la terminal de Gijón, de Enagás y Reganosa, trece años después de terminarse."
+ "why": "Pone fin a una de las historias más largas de una infraestructura portuaria construida y sin uso pleno, y suma una terminal de GNL al sistema con capacidad abierta a terceros. Cambia el modelo de negocio de la planta y, con él, el tráfico de metaneros que puede atraer El Musel."
 }

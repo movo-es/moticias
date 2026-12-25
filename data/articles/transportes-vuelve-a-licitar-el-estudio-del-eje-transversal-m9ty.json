@@ -1,143 +1,157 @@
 {
-    "id": "transportes-vuelve-a-licitar-el-estudio-del-eje-transversal-m9ty",
-    "geo": {
-        "lat": 40.4168,
-        "lon": -3.7038,
-        "place": "Madrid"
-    },
-    "why": "Daría a Cercanías un paso por el centro que no depende de Atocha. Lleva 17 años en estudio y el nuevo contrato añade tres.",
-    "date": "2026-12-23",
-    "kind": "noticia",
-    "modo": "tierra",
-    "next": "Las empresas pueden presentar ofertas hasta el 1 de febrero de 2027. El contrato dura 36 meses; después haría falta información pública, declaración ambiental y proyecto antes de la obra.",
-    "risk": "rutinaria",
-    "tags": [
-        "Cercanías Madrid",
-        "eje transversal",
-        "Ministerio de Transportes",
-        "estudio informativo",
-        "Corredor del Henares",
-        "Príncipe Pío",
-        "licitaciones ferroviarias"
-    ],
-    "image": {
-        "alt": "Tren de Cercanías serie 446 de Renfe junto al andén en la red de Madrid (imagen de archivo)",
-        "src": "img/cercanias-446-majadahonda.jpg",
-        "credit": "Albergarri788",
-        "source": "https://commons.wikimedia.org/wiki/File:UT_446_en_Majadahonda.jpg",
-        "license": "CC0",
-        "orig_src": "img/cercanias-446-majadahonda.jpg"
-    },
-    "medio": "tierra",
-    "modos": [
-        "tren-viajeros"
-    ],
-    "temas": [
-        "concesiones",
-        "infraestructuras"
-    ],
-    "title": "Transportes vuelve a licitar el estudio del eje transversal de Cercanías Madrid, 17 años después del primero",
-    "actors": "La Dirección General del Sector Ferroviario del Ministerio de Transportes, que contrata; las ingenierías que concurran; y los ayuntamientos y viajeros del Corredor del Henares y del suroeste de Madrid.",
-    "amount": "2.270.000 €",
-    "author": "G. Jordan",
-    "kicker": "Licitaciones · Cercanías",
-    "status": "publicado",
-    "body_md": "El Ministerio de Transportes ha sacado a concurso los estudios informativos del eje transversal de Cercanías de Madrid, un ferrocarril nuevo de unos 32 kilómetros, 27 de ellos en túnel, entre el Corredor del Henares y el suroeste de la región. Lo publicó [Railin](https://www.railin.net/en/news/flash/informative-studies-for-cercanias-madrid-transversal-axis-tendered/) el 22 de diciembre. El contrato vale 2,27 millones de euros sin IVA, 2,75 con él, y las ofertas se cierran el 1 de febrero de 2027. MOTICIAS no ha localizado el anuncio original en la Plataforma de Contratación.\n\n## Los tres trazados\n\nUn análisis de viabilidad previo ha dejado tres opciones, que se distinguen por la estación central.\n\n- **Alonso Martínez**: 32,5 kilómetros y 35 minutos y 25 segundos de viaje. Es la que prefiere el análisis; el Ministerio debe confirmarla.\n- **Sol**: 32,1 kilómetros y 32 minutos y 56 segundos.\n- **Nuevos Ministerios**: 31,9 kilómetros y 34 minutos y 33 segundos.\n\nEl eje tendría seis estaciones subterráneas, entre ellas Canillejas, Avenida de América y Príncipe Pío. La ventaja es que los trenes evitarían Atocha, hoy saturada. El contrato incluye además el tramo de 4,9 kilómetros entre O'Donnell y San Fernando de Henares y el cierre del ramal de Coslada.\n\n## Los intentos anteriores\n\nEl proyecto no es nuevo. En julio de 2009 el entonces Ministerio de Fomento [licitó](https://vialibre-ffe.com/noticias.asp?not=3964), por 1.743.445 euros y 24 meses, el estudio informativo del tramo San Fernando de Henares–río Manzanares, dentro de un eje de unos 30 kilómetros, la mayor parte en túnel, y con intercambiador en Avenida de América. En diciembre de 2020 sacó otro contrato, de 1.511.895 euros con IVA y también 24 meses, para [actualizar el estudio funcional](https://www.espormadrid.es/2020/12/el-eje-transversal-este-suroeste-de.html).\n\n**La cuenta.** El contrato de ahora es, al menos, el tercero en 17 años y dura 36 meses. Si se adjudica en 2027, el estudio no estará completo antes de 2030. Solo entonces habría un trazado que someter a información pública y a evaluación ambiental.\n\n## Lo que hay que vigilar\n\nEl 1 de febrero se sabrá cuántas ingenierías se presentan. La decisión de fondo es la estación central: de ella depende con qué líneas de Metro y de Cercanías enlaza el eje.\n\n*Corrección (23-12-2026): se precisa que son al menos tres los contratos de estudio desde 2009 y que el eje previsto entonces iba en túnel en su mayor parte.*",
-    "doc_ref": null,
-    "section": "licitaciones",
-    "sources": [
-        {
-            "url": "https://www.railin.net/en/news/flash/informative-studies-for-cercanias-madrid-transversal-axis-tendered/",
-            "kind": "medios",
-            "title": "Informative studies for Cercanías Madrid transversal axis tendered (en inglés)",
-            "outlet": "Railin",
-            "accessed": "2026-12-23",
-            "published": "2026-12-22"
-        },
-        {
-            "url": "https://vialibre-ffe.com/noticias.asp?not=3964",
-            "kind": "medios",
-            "title": "Fomento licita el Estudio Informativo del nuevo Eje Transversal Este-Suroeste de Cercanías de Madrid",
-            "outlet": "Vía Libre",
-            "accessed": "2026-12-23",
-            "published": "2009-07-21"
-        },
-        {
-            "url": "https://www.espormadrid.es/2020/12/el-eje-transversal-este-suroeste-de.html",
-            "kind": "medios",
-            "title": "El eje transversal este-suroeste de Cercanías en Madrid a estudio",
-            "outlet": "Es por Madrid",
-            "accessed": "2026-12-23",
-            "published": "2020-12-28"
-        }
-    ],
-    "submodo": "ferrocarril",
-    "summary": "El Ministerio de Transportes ha sacado a concurso, por 2,27 millones sin IVA, los estudios informativos de un nuevo eje de Cercanías que cruzaría Madrid en túnel desde el Corredor del Henares hasta el suroeste sin pasar por Atocha. Las ofertas se cierran el 1 de febrero de 2027. El mismo estudio se licitó por primera vez en 2009 y se actualizó con otro contrato en 2020.",
-    "campaign": null,
-    "deadline": "2027-02-01",
-    "featured": 0,
-    "key_data": [
-        {
-            "label": "Presupuesto del contrato",
-            "value": "2,27 M€ sin IVA (2,75 M€ con IVA) y 36 meses",
-            "source": "Railin, 22-12-2026"
-        },
-        {
-            "label": "Trazado",
-            "value": "Unos 32 km, 27 en túnel, y seis estaciones subterráneas",
-            "source": "Railin, 22-12-2026"
-        },
-        {
-            "label": "Licitación de 2009",
-            "value": "1.743.445 € y 24 meses",
-            "source": "Vía Libre, 21-7-2009"
-        },
-        {
-            "label": "Licitación de 2020",
-            "value": "1.511.895 € con IVA y 24 meses",
-            "source": "Es por Madrid, 28-12-2020"
-        }
-    ],
-    "key_fact": "32 kilómetros, 27 en túnel; al menos tres contratos de estudio desde 2009",
-    "reg_kind": "licitación",
-    "subtitle": "El contrato, de 2,27 millones y 36 meses, comparará tres trazados de unos 32 kilómetros, 27 en túnel, por Alonso Martínez, Sol o Nuevos Ministerios",
-    "timeline": [
-        {
-            "date": "2009-07-21",
-            "text": "Fomento licita el primer estudio informativo del eje"
-        },
-        {
-            "date": "2020-12-28",
-            "text": "Sale a concurso la actualización del estudio funcional"
-        },
-        {
-            "date": "2026-12-22",
-            "text": "Se conoce la licitación de los nuevos estudios informativos"
-        },
-        {
-            "date": "2027-02-01",
-            "text": "Acaba el plazo de ofertas"
-        }
-    ],
-    "authority": "Ministerio de Transportes y Movilidad Sostenible",
-    "relevance": "ALTA",
-    "seo_title": "Eje transversal de Cercanías Madrid: otro estudio en marcha",
-    "subsector": "ferrocarril",
-    "event_date": "2026-12-22",
-    "fiabilidad": "secundaria",
-    "revised_at": "2026-12-23T08:02:08+01:00",
-    "author_role": "Redactor responsable",
-    "importancia": 3,
-    "review_note": "Licitación conocida por un medio ferroviario profesional; el anuncio de la Plataforma de Contratación no se ha localizado. Antecedentes en Vía Libre (2009) y en una web local que recoge el anuncio de 2020.",
-    "territorios": [
-        "madrid"
-    ],
-    "fecha_limite": "2027-02-01",
-    "published_at": "2026-12-23T07:35:39+01:00",
-    "relevance_for": "Ingenierías ferroviarias, Adif y Renfe, Comunidad y Ayuntamiento de Madrid, consorcio regional y operadores con intercambiadores en Avenida de América y Príncipe Pío.",
-    "published_time": "07:35",
-    "tipo_contenido": "noticia",
-    "seo_description": "Transportes licita por 2,27 millones los estudios del eje transversal de Cercanías Madrid. Trazados, estaciones, plazos y los intentos anteriores.",
-    "taxonomia_manual": true,
-    "importancia_agente": 3
+ "actors": "La Dirección General del Sector Ferroviario del Ministerio de Transportes, que contrata; las ingenierías que concurran; y los ayuntamientos y viajeros del Corredor del Henares y del suroeste de Madrid.",
+ "amount": "2.270.000 €",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Ministerio de Transportes y Movilidad Sostenible",
+ "body_md": "El Ministerio de Transportes ha sacado a concurso los estudios informativos del eje transversal de Cercanías de Madrid, un ferrocarril nuevo de unos 32 kilómetros, 27 de ellos en túnel, entre el Corredor del Henares y el suroeste de la región. Lo publicó [Railin](https://www.railin.net/en/news/flash/informative-studies-for-cercanias-madrid-transversal-axis-tendered/) el 22 de diciembre. El contrato vale 2,27 millones de euros sin IVA, 2,75 con él, y las ofertas se cierran el 1 de febrero de 2027. MOTICIAS no ha localizado el anuncio original en la Plataforma de Contratación.\n\n## Los tres trazados\n\nUn análisis de viabilidad previo ha dejado tres opciones, que se distinguen por la estación central.\n\n- **Alonso Martínez**: 32,5 kilómetros y 35 minutos y 25 segundos de viaje. Es la que prefiere el análisis; el Ministerio debe confirmarla.\n- **Sol**: 32,1 kilómetros y 32 minutos y 56 segundos.\n- **Nuevos Ministerios**: 31,9 kilómetros y 34 minutos y 33 segundos.\n\nEl eje tendría seis estaciones subterráneas, entre ellas Canillejas, Avenida de América y Príncipe Pío. La ventaja es que los trenes evitarían Atocha, hoy saturada. El contrato incluye además el tramo de 4,9 kilómetros entre O'Donnell y San Fernando de Henares y el cierre del ramal de Coslada.\n\n## Los intentos anteriores\n\nEl proyecto no es nuevo. En julio de 2009 el entonces Ministerio de Fomento [licitó](https://vialibre-ffe.com/noticias.asp?not=3964), por 1.743.445 euros y 24 meses, el estudio informativo del tramo San Fernando de Henares–río Manzanares, dentro de un eje de unos 30 kilómetros, la mayor parte en túnel, y con intercambiador en Avenida de América. En diciembre de 2020 sacó otro contrato, de 1.511.895 euros con IVA y también 24 meses, para [actualizar el estudio funcional](https://www.espormadrid.es/2020/12/el-eje-transversal-este-suroeste-de.html).\n\n**La cuenta.** El contrato de ahora es, al menos, el tercero en 17 años y dura 36 meses. Si se adjudica en 2027, el estudio no estará completo antes de 2030. Solo entonces habría un trazado que someter a información pública y a evaluación ambiental.\n\n## Lo que hay que vigilar\n\nEl 1 de febrero se sabrá cuántas ingenierías se presentan. La decisión de fondo es la estación central: de ella depende con qué líneas de Metro y de Cercanías enlaza el eje.\n\n*Corrección (23-12-2026): se precisa que son al menos tres los contratos de estudio desde 2009 y que el eje previsto entonces iba en túnel en su mayor parte.*",
+ "campaign": null,
+ "date": "2026-12-23",
+ "deadline": "2027-02-01",
+ "doc_ref": null,
+ "event_date": "2026-12-22",
+ "featured": 0,
+ "fecha_limite": "2027-02-01",
+ "fiabilidad": "secundaria",
+ "geo": {
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "place": "Madrid"
+ },
+ "id": "transportes-vuelve-a-licitar-el-estudio-del-eje-transversal-m9ty",
+ "image": {
+  "alt": "Tren de Cercanías serie 446 de Renfe junto al andén en la red de Madrid (imagen de archivo)",
+  "credit": "Albergarri788",
+  "license": "CC0",
+  "orig_src": "img/cercanias-446-majadahonda.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:UT_446_en_Majadahonda.jpg",
+  "src": "img/cercanias-446-majadahonda.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Presupuesto del contrato",
+   "source": "Railin, 22-12-2026",
+   "value": "2,27 M€ sin IVA (2,75 M€ con IVA) y 36 meses"
+  },
+  {
+   "label": "Trazado",
+   "source": "Railin, 22-12-2026",
+   "value": "Unos 32 km, 27 en túnel, y seis estaciones subterráneas"
+  },
+  {
+   "label": "Licitación de 2009",
+   "source": "Vía Libre, 21-7-2009",
+   "value": "1.743.445 € y 24 meses"
+  },
+  {
+   "label": "Licitación de 2020",
+   "source": "Es por Madrid, 28-12-2020",
+   "value": "1.511.895 € con IVA y 24 meses"
+  }
+ ],
+ "key_fact": "32 kilómetros, 27 en túnel; al menos tres contratos de estudio desde 2009",
+ "kicker": "Licitaciones · Cercanías",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
+ "next": "Las empresas pueden presentar ofertas hasta el 1 de febrero de 2027. El contrato dura 36 meses; después haría falta información pública, declaración ambiental y proyecto antes de la obra.",
+ "published_at": "2026-12-23T07:35:39+01:00",
+ "published_time": "07:35",
+ "reg_kind": "licitación",
+ "relacionadas": [
+  {
+   "id": "adif-adjudica-a-copasa-cuatro-tuneles-de-la-c-5-m6pt",
+   "titulo": "Adif adjudica a Copasa por 89,75 millones la obra de cuatro túneles de la C-5: 40 meses con trenes"
+  },
+  {
+   "id": "renfe-relanza-14-lotes-autobuses-planes-alternativos",
+   "titulo": "Renfe relanza en 14 lotes su concurso de autobuses para planes alternativos"
+  },
+  {
+   "id": "adif-adjudica-a-la-ute-hitachi-sistem-por-28-6-millones-la-n-8ikl",
+   "titulo": "Adif adjudica a la UTE Hitachi-Sistem por 28,6 millones la nueva señalización de la C-5 hasta Móstoles"
+  }
+ ],
+ "relevance": "ALTA",
+ "relevance_for": "Ingenierías ferroviarias, Adif y Renfe, Comunidad y Ayuntamiento de Madrid, consorcio regional y operadores con intercambiadores en Avenida de América y Príncipe Pío.",
+ "review_note": "Licitación conocida por un medio ferroviario profesional; el anuncio de la Plataforma de Contratación no se ha localizado. Antecedentes en Vía Libre (2009) y en una web local que recoge el anuncio de 2020.",
+ "revised_at": "2026-12-23T08:02:08+01:00",
+ "risk": "rutinaria",
+ "section": "licitaciones",
+ "seo_description": "Transportes licita por 2,27 millones los estudios del eje transversal de Cercanías Madrid. Trazados, estaciones, plazos y los intentos anteriores.",
+ "seo_title": "Eje transversal de Cercanías Madrid: otro estudio en marcha",
+ "sources": [
+  {
+   "accessed": "2026-12-23",
+   "kind": "medios",
+   "outlet": "Railin",
+   "published": "2026-12-22",
+   "title": "Informative studies for Cercanías Madrid transversal axis tendered (en inglés)",
+   "url": "https://www.railin.net/en/news/flash/informative-studies-for-cercanias-madrid-transversal-axis-tendered/"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medios",
+   "outlet": "Vía Libre",
+   "published": "2009-07-21",
+   "title": "Fomento licita el Estudio Informativo del nuevo Eje Transversal Este-Suroeste de Cercanías de Madrid",
+   "url": "https://vialibre-ffe.com/noticias.asp?not=3964"
+  },
+  {
+   "accessed": "2026-12-23",
+   "kind": "medios",
+   "outlet": "Es por Madrid",
+   "published": "2020-12-28",
+   "title": "El eje transversal este-suroeste de Cercanías en Madrid a estudio",
+   "url": "https://www.espormadrid.es/2020/12/el-eje-transversal-este-suroeste-de.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
+ "subsector": "ferrocarril",
+ "subtitle": "El contrato, de 2,27 millones y 36 meses, comparará tres trazados de unos 32 kilómetros, 27 en túnel, por Alonso Martínez, Sol o Nuevos Ministerios",
+ "summary": "El Ministerio de Transportes ha sacado a concurso, por 2,27 millones sin IVA, los estudios informativos de un nuevo eje de Cercanías que cruzaría Madrid en túnel desde el Corredor del Henares hasta el suroeste sin pasar por Atocha. Las ofertas se cierran el 1 de febrero de 2027. El mismo estudio se licitó por primera vez en 2009 y se actualizó con otro contrato en 2020.",
+ "tags": [
+  "Cercanías Madrid",
+  "eje transversal",
+  "Ministerio de Transportes",
+  "estudio informativo",
+  "Corredor del Henares",
+  "Príncipe Pío",
+  "licitaciones ferroviarias"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones",
+  "infraestructuras"
+ ],
+ "territorios": [
+  "madrid"
+ ],
+ "timeline": [
+  {
+   "date": "2009-07-21",
+   "text": "Fomento licita el primer estudio informativo del eje"
+  },
+  {
+   "date": "2020-12-28",
+   "text": "Sale a concurso la actualización del estudio funcional"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Se conoce la licitación de los nuevos estudios informativos"
+  },
+  {
+   "date": "2027-02-01",
+   "text": "Acaba el plazo de ofertas"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Transportes vuelve a licitar el estudio del eje transversal de Cercanías Madrid, 17 años después del primero",
+ "why": "Daría a Cercanías un paso por el centro que no depende de Atocha. Lleva 17 años en estudio y el nuevo contrato añade tres."
 }

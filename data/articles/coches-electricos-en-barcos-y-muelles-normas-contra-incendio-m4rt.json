@@ -62,6 +62,7 @@
  "kicker": "Seguridad · Transporte marítimo",
  "kind": "reportaje",
  "medio": "mar",
+ "modo": "mar",
  "modos": [
   "pasaje-ferris",
   "carga-maritima",
@@ -72,6 +73,20 @@
  "origen": "gestor",
  "published_at": "2026-12-23T21:21:00+01:00",
  "published_time": "21:21",
+ "relacionadas": [
+  {
+   "id": "londres-aplaza-en-europa-se-paga-xfti",
+   "titulo": "Londres aplaza, en Europa se paga"
+  },
+  {
+   "id": "bruselas-abre-200-millones-del-fondo-de-innovacion-para-desc-9vq1",
+   "titulo": "Bruselas abre 200 millones del Fondo de Innovación para descarbonizar el transporte marítimo"
+  },
+  {
+   "id": "marina-mercante-impone-llevar-el-med-emre-volcado-a-cartagen-mfqq",
+   "titulo": "Marina Mercante impone llevar el Med Emre volcado a Cartagena como lugar de refugio pese al rechazo de Murcia"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Navieras de ferri y de carga rodada, terminales de vehículos, autoridades portuarias, capitanías marítimas, fabricantes y operadores logísticos de automóviles, aseguradoras y servicios de bomberos.",
  "review_note": "Reportaje de referencia con fuentes oficiales; no atribuye responsabilidades. La fecha de 2032 procede de DNV y no se ha podido confirmar en la OMI: el titular no la lleva y el texto la atribuye. Las condiciones de exención del Código IMDG se han leído en un análisis especializado, no en el texto del código. La parte final de la guía de la EMSA (desde el apartado 3.2.6) no se ha leído literalmente y no se cita. La lectura del Real Decreto 145/1989 es de MOTICIAS.",
@@ -194,6 +209,7 @@
   }
  ],
  "status": "publicado",
+ "submodo": "maritimo",
  "subsector": "marítimo",
  "subtitle": "Rigen reglas generales y una guía europea. Las directrices de la OMI están en preparación y el SOLAS no cambiaría antes de 2032",
  "summary": "No hay una norma internacional contra incendios específica para los coches eléctricos en ferris y buques de vehículos. Se aplican las reglas generales del convenio SOLAS, reforzadas en 2026 para los ferris nuevos, el código de mercancías peligrosas y una guía de la agencia europea EMSA. La OMI prepara directrices provisionales; las enmiendas obligatorias no llegarían antes de 2032, según DNV. En los muelles españoles rige un decreto de 1989 que no menciona estos vehículos.",
@@ -260,7 +276,5 @@
  ],
  "tipo_contenido": "editorial",
  "title": "Coches eléctricos en barcos y muelles: qué normas contra incendios hay hoy y cuáles siguen pendientes",
- "why": "Mientras no haya regla específica, el nivel de protección depende del protocolo de cada naviera y de cada terminal. Quien opera ahora tiene que decidir sin esperar a 2032, y ya hay obligaciones con fecha en 2026 y 2028.",
- "modo": "mar",
- "submodo": "maritimo"
+ "why": "Mientras no haya regla específica, el nivel de protección depende del protocolo de cada naviera y de cada terminal. Quien opera ahora tiene que decidir sin esperar a 2032, y ya hay obligaciones con fecha en 2026 y 2028."
 }
