@@ -1,0 +1,127 @@
+{
+ "actors": "Empresa Municipal de Transportes (EMT) de Tarragona, que preside Sonia Orts, y Ayuntamiento de Tarragona.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Empresa Municipal de Transportes de Tarragona",
+ "body_md": "La Empresa Municipal de Transportes (EMT) de Tarragona puso en servicio el martes 22 de diciembre su nueva red de autobuses, que reordena buena parte de las líneas diurnas y las tres nocturnas. El pleno municipal la había aprobado en mayo, según [Diari Més](https://www.diarimes.com/ca/tarragona/261106/reordenacio-linies-l-emt-entrara-funcionament-proxim-22-desembre-tarragona_241594.html).\n\n## Qué cambia\n\nLos cambios principales, según la [información de la EMT](https://www.emtanemambtu.com/noticies/nova-xarxa-dautobusos), son estos:\n\n- **Fusiones.** Las líneas 3 y 30 pasan a ser una sola, la L3, con un autobús cada 20 minutos en las franjas de mayor demanda. Las líneas 21 y 23 forman la nueva L20, cada 30 minutos en esas franjas.\n- **Más frecuencia.** La L34, con nuevo recorrido por La Granja, Torreforta y La Floresta, mejora a un autobús cada 20 minutos. La L85, de Sant Salvador, pasa a uno cada 10 a 20 minutos en las horas de más demanda.\n- **Conexión con el tren.** Las líneas 13 y 55 se alargan hasta la estación.\n- **Nuevo hospital.** La L54 cambia de itinerario para dar servicio al nuevo hospital y a la Anella Mediterrània.\n- **Noche.** Las líneas 71, 72 y 73 mantienen también en invierno los horarios y frecuencias de verano, con un autobús más.\n\nEn la L85, el servicio crece de dos a tres autobuses y de 57 a 81 salidas diarias, según Diari Més.\n\n## El estreno\n\nLa presidenta de la EMT, Sonia Orts, hizo una valoración positiva de las primeras horas y pidió un periodo de adaptación. La empresa habla de normalidad, sin incidencias destacables. [Infocamp](https://infocamp.cat/la-nova-xarxa-dautobusos-de-lemt-tarragona-inicia-el-seu-funcionament-amb-normalitat/) observó el primer día retrasos de hasta diez minutos en salidas de Sant Salvador y viajeros confundidos con el sentido de las nuevas paradas en ese barrio y en Bonavista.\n\nSeis informadores atendieron las paradas principales. La EMT mantiene personal en las paradas con más cambios los días 28 y 29 de diciembre y 8, 11 y 12 de enero.\n\nLas fuentes consultadas no dan el coste de la reordenación, los kilómetros anuales ni la previsión de viajeros.",
+ "campaign": null,
+ "cola_tema": 361,
+ "date": "2026-12-25",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 152,
+ "event_date": "2026-12-22",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 41.12,
+  "lon": 1.25,
+  "place": "Tarragona"
+ },
+ "id": "tarragona-estrena-la-nueva-red-de-autobuses-de-la-emt-w5kd",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Líneas fusionadas",
+   "source": "EMT de Tarragona, 2-12-2026",
+   "value": "L3 y L30 en la L3; L21 y L23 en la L20"
+  },
+  {
+   "label": "Frecuencia de la L34",
+   "source": "EMT de Tarragona, 2-12-2026",
+   "value": "Un autobús cada 20 minutos"
+  },
+  {
+   "label": "Salidas diarias de la L85",
+   "source": "Diari Més, 6-11-2026",
+   "value": "De 57 a 81"
+  }
+ ],
+ "key_fact": "Cuatro líneas de autobús fusionadas en dos",
+ "kicker": "Autobús · Red urbana",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "El equipo técnico de la EMT evaluará en las próximas semanas los tiempos de recorrido, el cumplimiento de los horarios y el comportamiento de las líneas.",
+ "origen": "gestor",
+ "published_at": "2026-12-25T10:19:30+01:00",
+ "published_time": "10:19",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Ayuntamientos y empresas municipales que reordenan su red, operadores de transporte urbano y planificadores de movilidad.",
+ "review_note": "Rutinaria: cambios de línea leídos en la web de la EMT; el estreno y la aprobación municipal, en dos medios locales. No constan coste, kilómetros ni viajeros y la pieza lo dice.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "La EMT de Tarragona estrena red: fusiona las líneas 3 y 30, y 21 y 23, mejora las frecuencias de la 34 y la 85 y refuerza las nocturnas en invierno.",
+ "seo_title": "Nueva red de autobuses de la EMT de Tarragona: qué cambia",
+ "sources": [
+  {
+   "accessed": "2026-12-25",
+   "kind": "oficial",
+   "outlet": "EMT de Tarragona",
+   "published": "2026-12-02",
+   "title": "Nova xarxa d'autobusos",
+   "url": "https://www.emtanemambtu.com/noticies/nova-xarxa-dautobusos"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "medios",
+   "outlet": "Infocamp",
+   "published": "2026-12-22",
+   "title": "La nova xarxa d'autobusos de l'EMT Tarragona inicia el seu funcionament amb normalitat",
+   "url": "https://infocamp.cat/la-nova-xarxa-dautobusos-de-lemt-tarragona-inicia-el-seu-funcionament-amb-normalitat/"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "medios",
+   "outlet": "Diari Més",
+   "published": "2026-11-06",
+   "title": "La reordenació de línies de l'EMT entrarà en funcionament el pròxim 22 de desembre a Tarragona",
+   "url": "https://www.diarimes.com/ca/tarragona/261106/reordenacio-linies-l-emt-entrara-funcionament-proxim-22-desembre-tarragona_241594.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "autobus",
+ "subsector": "autobús",
+ "subtitle": "Las líneas 34 y 85 ganan frecuencia y las nocturnas mantienen todo el año el servicio de verano. La empresa no detalla el coste",
+ "summary": "La Empresa Municipal de Transportes (EMT) de Tarragona puso en servicio el 22 de diciembre su nueva red de autobuses. Fusiona las líneas 3 y 30, y las 21 y 23, y mejora la frecuencia de otras. La empresa dice que el estreno fue normal; la prensa local recoge retrasos de hasta diez minutos.",
+ "tags": [
+  "EMT de Tarragona",
+  "autobús urbano",
+  "red de autobuses",
+  "Tarragona",
+  "Sonia Orts"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "cataluna"
+ ],
+ "timeline": [
+  {
+   "date": "2026-05",
+   "text": "El pleno municipal aprueba la reordenación de líneas"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "La nueva red entra en servicio"
+  },
+  {
+   "date": "2027-01-12",
+   "text": "Último día previsto con personal informador en las paradas"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Tarragona estrena la nueva red de autobuses de la EMT, con cuatro líneas fusionadas en dos",
+ "why": "Es una reordenación que toca a la vez las líneas diurnas y las nocturnas: junta recorridos, concentra frecuencia en los barrios de Ponent y Sant Salvador y lleva más líneas a la estación de tren."
+}

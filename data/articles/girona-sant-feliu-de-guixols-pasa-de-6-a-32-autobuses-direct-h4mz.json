@@ -1,0 +1,126 @@
+{
+ "actors": "Generalitat de Cataluña (Departamento de Territorio, Vivienda y Transición Ecológica, que dirige Sílvia Paneque), Teisa y Sarfa, del grupo Moventis.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Generalitat de Cataluña",
+ "body_md": "La Generalitat de Cataluña y Teisa aumentarán de 6 a 32 los viajes directos diarios en autobús entre Girona y Sant Feliu de Guíxols, de lunes a viernes, a partir del 4 de enero de 2027. Son 26 más, 13 por sentido, y unas 1.500 plazas adicionales al día, según [Girona Notícies](https://gironanoticies.com/teisa-i-la-generalitat-multipliquen-per-cinc-el-servei-de-bus-directe-entre-girona-i-sant-feliu-de-guixols). [Nació Digital](https://naciodigital.cat/girona/societat-girona/el-govern-reforca-els-busos-entre-girona-i-la-costa-brava-34-nous-viatges-i-dues-linies-ampliades.html) y [Ràdio Palafrugell](https://radiopalafrugell.cat/el-bus-expres-entre-palafrugell-i-girona-suma-vuit-expedicions-diaries-a-partir-del-4-de-gener/) coinciden en el número de viajes nuevos.\n\nEl trayecto directo dura 40 minutos y solo para en Quart y Santa Cristina d'Aro entre las dos ciudades. El servicio convencional, que pasa por Llambilles, Cassà de la Selva y Llagostera, mantiene horarios y frecuencias. Antes de las 8:00, las salidas directas desde Sant Feliu pasan de dos a cuatro.\n\n## Viajeros\n\nLa línea transportó a 652.000 viajeros en 2025, un 36 % más que en 2022. De enero a octubre de 2026 sumó unos 651.000, un 8,3 % más que en los mismos meses del año anterior, y Teisa prevé cerrar el ejercicio en torno a 700.000. Son datos publicados por Girona Notícies.\n\n## La línea exprés e3\n\nEl refuerzo incluye la e3, que opera Sarfa, del grupo Moventis, y une Girona con la zona de Palamós y Palafrugell. Pasará de 24 a 32 viajes en días laborables, con 464 plazas más al día. Llevó a 145.300 viajeros en 2025, frente a 90.600 en 2023, según Ràdio Palafrugell.\n\nEsa emisora cifra en 530.000 euros la inversión anual estimada para las dos líneas, de los que 250.000 corresponden a la e3. La consejera de Territorio, Sílvia Paneque, enmarcó la medida en la débil conexión histórica entre el Baix Empordà y Girona.\n\nLa Generalitat ha publicado una nota sobre el refuerzo, que MOTICIAS no ha podido abrir; los datos proceden de los tres medios citados.",
+ "campaign": null,
+ "cola_tema": 362,
+ "date": "2026-12-25",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 153,
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 41.78,
+  "lon": 3.03,
+  "place": "Sant Feliu de Guíxols"
+ },
+ "id": "girona-sant-feliu-de-guixols-pasa-de-6-a-32-autobuses-direct-h4mz",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Viajes directos Girona–Sant Feliu",
+   "source": "Girona Notícies, 24-12-2026",
+   "value": "De 6 a 32 al día, de lunes a viernes"
+  },
+  {
+   "label": "Viajeros de la línea, enero a octubre de 2026",
+   "source": "Girona Notícies, 24-12-2026",
+   "value": "Unos 651.000 (+8,3 %)"
+  },
+  {
+   "label": "Viajes de la línea e3",
+   "source": "Ràdio Palafrugell, 24-12-2026",
+   "value": "De 24 a 32 en días laborables"
+  },
+  {
+   "label": "Inversión anual estimada, las dos líneas",
+   "source": "Ràdio Palafrugell, 24-12-2026",
+   "value": "530.000 €"
+  }
+ ],
+ "key_fact": "De 6 a 32 viajes directos diarios",
+ "kicker": "Autobús · Interurbano",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "El nuevo horario empieza el lunes 4 de enero de 2027. Teisa espera acabar 2026 con unos 700.000 viajeros en la línea.",
+ "origen": "gestor",
+ "published_at": "2026-12-25T10:19:30+01:00",
+ "published_time": "10:19",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Operadores de autobús interurbano, administraciones que planifican líneas exprés, ayuntamientos del Baix Empordà y centros de trabajo y estudio de Girona.",
+ "review_note": "Rutinaria: tres medios que coinciden en los 26 viajes nuevos; el paso de 6 a 32, las plazas y los viajeros, en uno solo y atribuidos. La nota de la Generalitat existe pero no se pudo abrir, y la pieza lo dice.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Desde el 4 de enero de 2027 habrá 32 autobuses directos diarios entre Girona y Sant Feliu de Guíxols, y la línea e3 sumará ocho viajes en laborables.",
+ "seo_title": "Girona–Sant Feliu de Guíxols: de 6 a 32 autobuses directos",
+ "sources": [
+  {
+   "accessed": "2026-12-25",
+   "kind": "medios",
+   "outlet": "Girona Notícies",
+   "published": "2026-12-24",
+   "title": "TEISA i la Generalitat multipliquen per cinc el servei de bus directe entre Girona i Sant Feliu de Guíxols",
+   "url": "https://gironanoticies.com/teisa-i-la-generalitat-multipliquen-per-cinc-el-servei-de-bus-directe-entre-girona-i-sant-feliu-de-guixols"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "medios",
+   "outlet": "Nació Digital (ACN)",
+   "published": "2026-12-24",
+   "title": "El Govern reforça els busos entre Girona i la Costa Brava: 34 nous viatges i dues línies ampliades",
+   "url": "https://naciodigital.cat/girona/societat-girona/el-govern-reforca-els-busos-entre-girona-i-la-costa-brava-34-nous-viatges-i-dues-linies-ampliades.html"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "medios",
+   "outlet": "Ràdio Palafrugell",
+   "published": "2026-12-24",
+   "title": "El bus exprés entre Palafrugell i Girona suma vuit expedicions diàries a partir del 4 de gener",
+   "url": "https://radiopalafrugell.cat/el-bus-expres-entre-palafrugell-i-girona-suma-vuit-expedicions-diaries-a-partir-del-4-de-gener/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "autobus",
+ "subsector": "autobús",
+ "subtitle": "La Generalitat refuerza también la línea exprés de Girona a la zona de Palamós y Palafrugell, con ocho viajes más en días laborables",
+ "summary": "La Generalitat y Teisa añadirán 26 viajes directos diarios de lunes a viernes entre Girona y Sant Feliu de Guíxols a partir del 4 de enero de 2027: de 6 a 32. La línea exprés e3, de Sarfa, sumará otros ocho. El refuerzo de las dos líneas costará unos 530.000 euros al año.",
+ "tags": [
+  "Teisa",
+  "Sarfa",
+  "Moventis",
+  "Generalitat de Cataluña",
+  "autobús interurbano",
+  "Girona",
+  "Costa Brava"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "cataluna"
+ ],
+ "timeline": [
+  {
+   "date": "2027-01-04",
+   "text": "Empiezan los nuevos horarios"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El autobús directo entre Girona y Sant Feliu de Guíxols pasará de 6 a 32 viajes diarios el 4 de enero",
+ "why": "El servicio directo pasa de seis viajes diarios a una oferta frecuente en días laborables, en una línea cuya demanda ya crecía antes del refuerzo."
+}
