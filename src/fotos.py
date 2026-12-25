@@ -110,12 +110,12 @@ def leer_ficha(doc, titulo):
 
 
 def url_ancho(original, ancho_real):
-    """Miniatura estándar de Wikimedia (1280 o 960 px); si el original es menor, el original."""
-    for a in (1280, 960):
-        if ancho_real > a:
-            m = re.match(r"(https://upload\.wikimedia\.org/wikipedia/commons)/(./../)([^/]+)$", original)
-            if m:
-                return "%s/thumb/%s%s/%dpx-%s" % (m.group(1), m.group(2), m.group(3), a, m.group(3))
+    """Miniatura estándar de Wikimedia de 1280 px; si el original no llega, el original entero. Nunca menos ancho del que hay:
+    Google solo enseña la foto en grande desde 1200 px (cambio mas-visitas, 25-12-2026)."""
+    if ancho_real > 1280:
+        m = re.match(r"(https://upload\.wikimedia\.org/wikipedia/commons)/(./../)([^/]+)$", original)
+        if m:
+            return "%s/thumb/%s%s/1280px-%s" % (m.group(1), m.group(2), m.group(3), m.group(3))
     return original
 
 

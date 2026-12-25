@@ -27,7 +27,7 @@ ORIGENES = [
     ("google", r"(^|\.)google\.[a-z.]+$|^com\.google"), ("bing", r"(^|\.)bing\.com$"), ("duckduckgo", r"duckduckgo"),
     ("otro-buscador", r"(^|\.)(ecosia\.org|yahoo\.[a-z.]+|qwant\.com|yandex\.[a-z.]+|startpage\.com|search\.brave\.com)$"),
     ("linkedin", r"linkedin|^lnkd\.in$"), ("x", r"^(t\.co|x\.com|twitter\.com|twitter)$"),
-    ("otra-red", r"facebook|instagram|whatsapp|telegram|^t\.me$|bsky|mastodon|threads|reddit"),
+    ("otra-red", r"facebook|instagram|whatsapp|telegram|^t\.me$|bsky|mastodon|threads|reddit|^compartido$"),
     ("correo", r"^(newsletter|boletin|email|mail|moticias)|brevo|^mail\.|outlook|^ghost"), ("directo", r"^directo$"), ("interno", r"^interno$"),
 ]
 NOMBRES = {"chatgpt": "ChatGPT", "perplexity": "Perplexity", "gemini": "Gemini", "claude": "Claude", "copilot": "Copilot", "otra-ia": "Otra IA",

@@ -720,7 +720,7 @@
       return lista.map(function (x) { return '<label><input type="checkbox" value="' + E(x[0]) + '"> ' + E(x[1]) + "</label>"; }).join("");
     }
     function montar(f) {
-      if (f.querySelector(".mtx-pref") || f.classList.contains("mtx-ed-form")) return;  // la de una edición especial lleva sus casillas
+      if (f.querySelector(".mtx-pref") || f.classList.contains("mtx-ed-form") || f.classList.contains("mt-alta-form")) return;  // la de una edición especial lleva sus casillas
       var caja = d.createElement("fieldset"); caja.className = "mtx-pref";
       caja.innerHTML = "<legend>¿Qué quieres recibir? <small>Opcional: si no marcas nada, lo recibes todo.</small></legend>" +
         '<div class="mtx-pref-g"><b>Temas</b>' + casillas(TEMAS) + "</div>" +
@@ -746,7 +746,7 @@
       st.textContent = ".mtx-pref{flex:1 1 100%;width:100%;box-sizing:border-box;margin:12px 0 4px;padding:10px 12px;border:1px solid rgba(128,128,128,.45);border-radius:8px;text-align:left;font:13px/1.5 system-ui,sans-serif;min-width:0}" +
         ".mtx-pref legend{padding:0 6px;font-weight:600}.mtx-pref legend small{font-weight:400;opacity:.75}" +
         ".mtx-pref-g{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;margin:4px 0}.mtx-pref-g b{flex:0 0 100%;font-size:11px;letter-spacing:.06em;text-transform:uppercase;opacity:.75}" +
-        ".mtx-pref label{display:inline-flex;align-items:center;gap:5px;cursor:pointer;white-space:nowrap}.mtx-pref input[type=checkbox]{width:auto;min-width:0;margin:0;padding:0;flex:none}" +
+        ".mtx-pref label{display:inline-flex;align-items:center;gap:5px;cursor:pointer;white-space:nowrap}.mtx-pref input[type=checkbox]{-webkit-appearance:auto;appearance:auto;width:16px;height:16px;min-width:0;margin:0;padding:0;border-radius:0;flex:none}" +
         ".mtx-pref select{width:auto;min-width:0;font:inherit;padding:2px 4px;margin:0;flex:none}";
       d.head.appendChild(st);
       [].forEach.call(forms, montar);

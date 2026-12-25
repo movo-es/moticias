@@ -2,7 +2,8 @@ portal/*
 !portal/spain.js
 !portal/data
 hemeroteca/
-ghost/
+ghost/*
+!ghost/theme
 docs/*
 !docs/legal
 openspec/

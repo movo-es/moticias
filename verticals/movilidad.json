@@ -3994,6 +3994,33 @@
   ],
   "tipos": ["huelga", "accidente", "accidente", "cierre", "nombramiento", "norma", "quiebra"]
  },
+ "portada_web": {
+  "cambio": "mas-visitas",
+  "decidido": "2026-12-25",
+  "regla": "Título, descripción e imagen de la portada al compartirla, páginas de etiqueta con pocas piezas fuera de buscadores y mapas en robots.txt. Los pone el tema (src/tema_portada.py, cron ghost_al_dia); activo: false lo para, sin deshacer lo puesto.",
+  "activo": true,
+  "url": "https://www.moticias.com/",
+  "nombre": "MOTICIAS",
+  "otros_nombres": [
+   "Moticias",
+   "moticias.com"
+  ],
+  "titulo": "MOTICIAS: noticias de transporte, movilidad y logística en España",
+  "descripcion": "Noticias, normas y contratos del transporte en España, cada día y con sus fuentes: autobús, tren, aviación, puertos, movilidad urbana y logística.",
+  "etiqueta_minimo": 3,
+  "robots_no": [
+   "/ghost/",
+   "/email/",
+   "/members/api/comments/counts/",
+   "/r/",
+   "/webmentions/receive/",
+   "/.ghost/analytics/api/"
+  ],
+  "mapas": [
+   "https://www.moticias.com/sitemap.xml",
+   "https://app.moticias.com/noticias.xml"
+  ]
+ },
  "transport_iq": {
   "nota": "Transport IQ by movo, sección «Suscriptores» (src/iq.py, api/iq.py, app/public/suscriptores/; cambio transport-iq-suscriptores, 22-12-2026). Encendido el 23-12-2026 con el sí de Rainer (tarjeta: «Encender todo mañana»). `portada` enciende el recuadro de la home y `menu` la entrada del menú; los dos piden además `activo`.",
   "activo": true,

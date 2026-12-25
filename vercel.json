@@ -6,7 +6,7 @@
  "outputDirectory": "app/public",
  "functions": {
   "api/gestor.py": {
-   "includeFiles": "{src/**,verticals/**,data/**,docs/legal/**,portal/data/**,portal/img/**,portal/spain.js}",
+   "includeFiles": "{src/**,verticals/**,data/**,docs/legal/**,portal/data/**,portal/img/**,portal/spain.js,ghost/theme/**}",
    "maxDuration": 300
   },
   "api/prensa.py": {
@@ -24,6 +24,10 @@
   "api/agenda.py": {
    "includeFiles": "{src/**,verticals/**,data/eventos/**,portal/spain.js}",
    "maxDuration": 60
+  },
+  "api/noticias.py": {
+   "includeFiles": "{src/mapa_noticias.py,verticals/movilidad.json}",
+   "maxDuration": 30
   },
   "api/iq.py": {
    "includeFiles": "{src,verticals}/**",
@@ -176,6 +180,10 @@
   }
  ],
  "rewrites": [
+  {
+   "source": "/noticias.xml",
+   "destination": "/api/noticias"
+  },
   {
    "source": "/feed/agenda.ics",
    "destination": "/api/agenda?a=ics"

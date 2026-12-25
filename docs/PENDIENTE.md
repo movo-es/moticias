@@ -21,7 +21,9 @@ Lista de pendientes del proyecto (norma del centro, 07-12-2026): al fusionar un 
 
 ## Mejoras para más adelante
 - Medir si los arreglos del repaso funcionan, comparando 14 días antes y 14 después de cada uno, desde mediados de enero de 2027 (de `rendimiento-diario`).
-- Alta gratuita con consentimientos separados y tema de Ghost versionado en `ghost/theme/` (de `publicar-en-ghost-v1`).
+- Alta gratuita con consentimientos separados (de `publicar-en-ghost-v1`).
+- A mediados de enero de 2027, comparar lecturas, compartidos y altas con las 19 lecturas del 24-12-2026 (de `mas-visitas`).
+- Pasar a `ghost/theme/` los retoques que hoy hace `app/public/sitio/m.js`, poco a poco (de `mas-visitas`).
 - Partir el índice del buscador por años al pasar de 2 MB, previsto para 2028 (de `navegacion-y-buscador`).
 - Al abrir buq.es al público: activar su marca en `grupo.marcas` y publicar `src/ghost_grupo.py` (de `seguimiento-y-seo`).
 - Puerta de Amarantia (`api/amarantia.py`, solo en ensayo), construida el 22-12-2026. La enciende Rainer con una misma llave en los dos lados: `AMARANTIA_LLAVE` en Vercel de MOTICIAS y `MOTICIAS_LLAVE` en Vercel de Amarantia, con `MOTICIAS_API_URL` = `https://app.moticias.com/api/amarantia/v1`. Sin ella contesta «sin configurar».
