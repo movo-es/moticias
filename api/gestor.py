@@ -3064,6 +3064,18 @@ def iq_al_dia():
     return {"ok": False, "error": tarde, "pagina": r} if tarde else r
 
 
+def huelgas_al_dia():
+    """Cron ghost_al_dia: página fija /huelgas/ (cambio pagina-de-huelgas), y aviso si nadie la ha revisado hoy."""
+    import zoneinfo
+    import ghost_huelgas as HU
+    url, key = os.environ.get("GHOST_URL"), os.environ.get("GHOST_ADMIN_KEY")
+    if not url or not key:
+        return {"ok": False, "error": "faltan GHOST_URL o GHOST_ADMIN_KEY"}
+    r = HU.al_dia(url, key)
+    tarde = HU.sin_revisar(HU.leer(), datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Madrid")))
+    return {"ok": False, "error": tarde, "pagina": r} if tarde and r.get("ok") else r
+
+
 def tema_al_dia():
     """El tema de moticias.com sale del repositorio (cambio mas-visitas): se sube y se activa solo cuando cambia."""
     import tema_portada as TP
@@ -3078,7 +3090,7 @@ def tema_al_dia():
 
 
 PASOS_VIGILADOS = {"agenda": "la agenda de eventos", "ediciones": "las ediciones especiales", "socios": "el directorio de socios",
-                   "legales": "las páginas legales", "iq": "la página de Transport IQ", "boletin": "el boletín diario", "tema": "el aspecto de la web (tema de Ghost)", "buscadores": "el aviso a los buscadores"}
+                   "legales": "las páginas legales", "iq": "la página de Transport IQ", "huelgas": "la página de huelgas", "boletin": "el boletín diario", "tema": "el aspecto de la web (tema de Ghost)", "buscadores": "el aviso a los buscadores"}
 
 
 def _fallo_de(x):
@@ -3429,7 +3441,7 @@ class handler(BaseHTTPRequestHandler):
                 r["socios"] = socios_al_dia()
             except Exception as e:  # noqa: BLE001
                 r["socios"] = {"ok": False, "error": str(e)[:300]}
-            for clave, paso in (("tema", tema_al_dia), ("legales", legales_al_dia), ("iq", iq_al_dia), ("boletin", boletin_al_dia), ("ajustes", ajustes_al_dia)):
+            for clave, paso in (("tema", tema_al_dia), ("legales", legales_al_dia), ("iq", iq_al_dia), ("huelgas", huelgas_al_dia), ("boletin", boletin_al_dia), ("ajustes", ajustes_al_dia)):
                 try:
                     if clave != "boletin" or (r.get("ok") and not r.get("publicadas")):  # el boletín, con la portada de hoy ya puesta
                         r[clave] = paso()
