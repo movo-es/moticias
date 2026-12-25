@@ -1,0 +1,102 @@
+{
+ "actors": "Autoridad Portuaria de Gijón, que preside Nieves Roqueñí, y Aboño Generaciones Eléctricas, S. L. U., titular de la concesión.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Autoridad Portuaria de Gijón",
+ "body_md": "La Autoridad Portuaria de Gijón ha otorgado a Aboño Generaciones Eléctricas, S. L. U., una concesión de 35 años para una toma de agua de mar. Servirá para refrigerar la central térmica de Aboño y las instalaciones de hidrógeno renovable proyectadas en sus inmediaciones. Lo acordó su consejo de administración el miércoles 23 de diciembre, según [Gijón Radio TV](https://www.gijonradiotv.com/2026/12/23/el-puerto-de-gijon-concede-a-abono-una-toma-de-agua-de-mar-por-35-anos-para-su-central-termica-y-el-futuro-hidrogeno-verde/) y [Naucher](https://www.naucher.com/gijon-aprueba-una-concesion-de-35-anos-para-refrigerar-la-central-termica-de-abono/).\n\nNinguno de los dos medios da la superficie ocupada, las tasas ni la potencia de las plantas de hidrógeno. MOTICIAS no ha encontrado una nota del puerto ni el anuncio de la concesión en el BOE.\n\n## Otros acuerdos\n\nEl consejo extinguió también la concesión de tres naves industriales sin actividad desde 2021. Además, inicia la tramitación de un convenio con el Colegio de Ingenieros de Caminos, Canales y Puertos para el visado de trabajos en el ámbito portuario, con cuatro años de vigencia y otros cuatro de prórroga posible.\n\nLa presidenta, Nieves Roqueñí, informó a los consejeros de los daños del último temporal, que afectó a más de 60 metros de la parte superior del dique.",
+ "campaign": null,
+ "cola_tema": 363,
+ "date": "2026-12-25",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 150,
+ "event_date": "2026-12-23",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 43.56,
+  "lon": -5.73,
+  "place": "Aboño, puerto de Gijón"
+ },
+ "id": "gijon-concede-por-35-anos-la-toma-de-agua-de-mar-de-abono-r5tn",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Plazo de la concesión",
+   "source": "Gijón Radio TV, 23-12-2026, y Naucher, 24-12-2026",
+   "value": "35 años"
+  }
+ ],
+ "key_fact": "35 años de concesión para la toma de agua de mar",
+ "kicker": "Concesiones · Puertos",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "Falta por ver el texto de la concesión, con la superficie, las tasas y las condiciones. Las plantas de hidrógeno siguen en proyecto.",
+ "origen": "gestor",
+ "published_at": "2026-12-25T08:24:33+01:00",
+ "published_time": "08:24",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Empresas energéticas e industriales de Asturias, promotores de hidrógeno en suelo portuario, autoridades portuarias y concesionarios de El Musel.",
+ "review_note": "Rutinaria: dos medios que coinciden en titular, plazo y objeto; no se localizó la nota del puerto ni el anuncio en el BOE y la pieza lo dice.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "El puerto de Gijón otorga una concesión de 35 años para refrigerar con agua de mar la central térmica de Aboño y las futuras plantas de hidrógeno.",
+ "seo_title": "Gijón concede por 35 años la toma de agua de mar de Aboño",
+ "sources": [
+  {
+   "accessed": "2026-12-25",
+   "kind": "medios",
+   "outlet": "Gijón Radio TV",
+   "published": "2026-12-23",
+   "title": "El Puerto de Gijón concede a Aboño una toma de agua de mar por 35 años para su central térmica y el futuro hidrógeno verde",
+   "url": "https://www.gijonradiotv.com/2026/12/23/el-puerto-de-gijon-concede-a-abono-una-toma-de-agua-de-mar-por-35-anos-para-su-central-termica-y-el-futuro-hidrogeno-verde/"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "medios",
+   "outlet": "Naucher",
+   "published": "2026-12-24",
+   "title": "Gijón aprueba una concesión de 35 años para refrigerar la Central Térmica de Aboño",
+   "url": "https://www.naucher.com/gijon-aprueba-una-concesion-de-35-anos-para-refrigerar-la-central-termica-de-abono/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "La misma toma servirá a las plantas de hidrógeno renovable proyectadas junto a la central. No constan las tasas ni la superficie",
+ "summary": "El consejo de administración de la Autoridad Portuaria de Gijón otorgó el 23 de diciembre a Aboño Generaciones Eléctricas, S. L. U., una concesión de 35 años para una toma de agua de mar. Refrigerará la central térmica de Aboño y las instalaciones de hidrógeno renovable proyectadas a su lado. Los medios que informan del acuerdo no dan la superficie ocupada ni las tasas.",
+ "tags": [
+  "Autoridad Portuaria de Gijón",
+  "puerto de Gijón",
+  "Aboño",
+  "concesión portuaria",
+  "hidrógeno renovable"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones",
+  "tecnologia"
+ ],
+ "territorios": [
+  "asturias"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-23",
+   "text": "El consejo de administración del puerto de Gijón otorga la concesión"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Gijón concede por 35 años la toma de agua de mar que refrigerará la central de Aboño",
+ "why": "El acuerdo da un horizonte de 35 años al agua de refrigeración de la central y de las futuras plantas de hidrógeno, que dependen de una ocupación de dominio público portuario."
+}
