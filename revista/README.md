@@ -30,6 +30,8 @@ El paso a paso para preparar un número, en `.claude/commands/revista.md`. Las r
 - **Portada ilustrada**: un solo objeto de la movilidad convertido en la idea de la semana, dibujado en vectores. Nunca una foto de archivo.
 - **La voz del editor abre siempre**, sobre azul, en la página 3.
 
+El **número del diario** es el de la edición de la web de ese día; la semanal tiene su propia cuenta. Al pie va siempre «Más información en moticias.com».
+
 Cada pieza lleva en su cabecera el icono de compartir con correo, LinkedIn, X, Facebook y WhatsApp (`compartir()` en `src/revista.py`); son enlaces a su página de moticias.com que se pulsan en el PDF.
 
 ## Orden

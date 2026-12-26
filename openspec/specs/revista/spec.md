@@ -30,6 +30,18 @@ Diario y semanal, en PDF y en EPUB, siguen el orden de `src/orden.py`: tierra, m
 - CUANDO el plan de un número trae un artículo de aire antes que uno de tierra
 - ENTONCES la revista sale con el de tierra delante, también en el sumario.
 
+## Requisito: el número del diario es el de la web
+El diario, en PDF y en EPUB, lleva el número de la edición de moticias.com de ese día (`number` en `data/editions/`): en la cabecera o la portada, en el título del documento y en el pie. La semanal tiene su propia cuenta (n.º 1, n.º 2…).
+#### Escenario: del viernes al lunes
+- CUANDO entre dos diarios ha habido ediciones de la web sin diario (fines de semana y festivos)
+- ENTONCES el número salta, porque sigue al de la web.
+#### Escenario: edición sin número
+- CUANDO la edición del día no tiene número
+- ENTONCES no hay diario y lo dice.
+
+## Requisito: siempre «Más información en moticias.com»
+Va, con enlace, al pie de cada página del diario y de la semanal que lleva pie, y al final de cada capítulo del EPUB; en las piezas del EPUB lleva a la propia pieza.
+
 ## Requisito: la semanal abre con La voz del editor
 Tras portada y sumario va la columna del editor jefe. La portada es una ilustración propia. Cada artículo lleva un QR a su pieza.
 

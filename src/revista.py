@@ -34,6 +34,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REV = os.path.join(ROOT, "revista")
 SALIDA = os.path.join(ROOT, "work", "revista")
 WEB = "https://www.moticias.com"
+MAS_INFO = "Más información en moticias.com"  # al pie de cada página del PDF y de cada capítulo del EPUB (Rainer, 26-12-2026)
 UA = "fotos/1.0 (python-urllib)"
 MESES = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
 DIAS = "lunes martes miércoles jueves viernes sábado domingo".split()
@@ -272,7 +273,7 @@ def carril(t):
 
 
 def pie(t, marca=MARCA):
-    return '<div class="pie"><span>%s%s</span><strong></strong></div>' % (simbolo(marca), E(t))
+    return '<div class="pie"><span>%s%s · <a href="%s/">%s</a></span><strong></strong></div>' % (simbolo(marca), E(t), WEB, MAS_INFO)
 
 
 # ---------- gráficos (SVG con reglas fijas) ----------
@@ -612,6 +613,13 @@ def GE_vertical():
 
 
 # ---------- diario ----------
+def numero_diario(ed):
+    """El diario lleva el número de la edición de la web; la semanal tiene su propia cuenta."""
+    if not ed.get("number"):
+        sys.exit("La edición no tiene número: el diario no sale sin él")
+    return "MOTICIAS · Diario n.º %d" % ed["number"]
+
+
 def diario(d, h):
     if not laborable(d):
         print("festivo: el %s no sale el diario" % larga(d))
@@ -676,7 +684,7 @@ def diario(d, h):
         carril(DIAS[d.weekday()]), MARCA, E(larga(d)), E(ed.get("number")), E(ed.get("closed_at") or h.strftime("%H:%M")),
         "" if fl else " sinfoto",
         '<figure class="foto"><img src="file://%s" alt="%s"><figcaption>%s</figcaption></figure>' % (E(fl), E(lead["image"]["alt"]), E(credito(lead))) if fl else "",
-        E(lead["kicker"]), compartir(lead), E(url(lead)), E(lead["title"]), E(lead["summary"]), tira, toc, pie("MOTICIAS · www.moticias.com"))
+        E(lead["kicker"]), compartir(lead), E(url(lead)), E(lead["title"]), E(lead["summary"]), tira, toc, pie(numero_diario(ed)))
     der = ""
     if doc.get("title"):
         der += '<div class="boe" id="documento" data-ancla="documento"><span class="k">El documento del día</span><p style="font:600 11pt/1.16 Newsreader;margin:1.2mm 0 1.6mm"><a href="%s">%s</a></p><p style="font-size:7.8pt;line-height:1.36">%s</p></div>' % (E(doc["url"]), E(doc["title"]), E(frases((doc.get("summary") or "").replace("\n", " "), 330)))
@@ -693,8 +701,8 @@ def diario(d, h):
     cr = "Fotos: " + "; ".join("%s (%s)" % (a["image"]["credit"], a["image"].get("license") or "") for a in fotos) + "." if fotos else ""
     p2 = ('<section class="pag diario">%s<div class="flujo"></div><div class="fin">%s</div>%s'
           '<p class="fuente" style="margin-top:3mm;flex:none"><span data-mas></span>Hecho con lo publicado en moticias.com; cada titular lleva a su pieza, con sus fuentes. %s © %d Avionline S.L. y moticias.com</p>%s</section><template id="flujo">%s</template>') % (
-        carril("con M de Movilidad"), der, abajo, E(cr), d.year, pie("MOTICIAS · %s" % larga(d)), flujo)
-    return a_pdf("diario-moticias-" + d.isoformat(), "MOTICIAS · el diario de la mañana · " + larga(d), p1 + p2)
+        carril("con M de Movilidad"), der, abajo, E(cr), d.year, pie("%s · %s" % (numero_diario(ed), larga(d))), flujo)
+    return a_pdf("diario-moticias-" + d.isoformat(), "%s · %s" % (numero_diario(ed), larga(d)), p1 + p2)
 
 
 def main():

@@ -52,6 +52,14 @@ class Revista(unittest.TestCase):
             self.assertNotRegex(h, r"[\s«»]|%(?![0-9A-F]{2})")
         self.assertEqual(R.compartir(a).count("<a "), 5)
 
+    def test_el_diario_lleva_el_numero_de_la_web_y_remite_a_moticias(self):
+        for f in glob.glob(os.path.join(ROOT, "data", "editions", "*.json")):
+            ed = json.load(open(f, encoding="utf-8"))
+            self.assertEqual(R.numero_diario(ed), "MOTICIAS · Diario n.º %d" % ed["number"])
+        with self.assertRaises(SystemExit):
+            R.numero_diario({})
+        self.assertIn('<a href="https://www.moticias.com/">Más información en moticias.com</a>', R.pie("x"))
+
     def test_ninguna_direccion_de_correo_en_la_revista(self):
         fs = glob.glob(os.path.join(ROOT, "revista", "*.*")) + glob.glob(os.path.join(ROOT, "revista", "numeros", "*"))
         for f in fs + [os.path.join(ROOT, "src", "revista.py"), os.path.join(ROOT, ".claude", "commands", "revista.md")]:
