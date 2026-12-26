@@ -3077,7 +3077,7 @@ def huelgas_al_dia():
 
 
 def licitaciones_al_dia():
-    """Cron ghost_al_dia: página /licitaciones-abiertas/ (cambio licitaciones-abiertas); apagada hasta el sí de Rainer."""
+    """Cron ghost_al_dia: página /licitaciones-abiertas/ (cambio licitaciones-abiertas); se apaga en licitaciones_abiertas.activa."""
     import ghost_licitaciones as LI
     if not LI.activa():
         return {"ok": True, "apagada": True}

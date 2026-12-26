@@ -5,5 +5,5 @@
 - [x] 3. Paso del cron `ghost_al_dia` y su vigilancia.
 - [x] 4. Accesos desde el menú, la portada y «Licitaciones», con el mismo interruptor.
 - [x] 5. Hueco «licitaciones» y anuncio de MOVO, apagado.
-- [ ] 6. Encender la página con el sí de Rainer y comprobarla en moticias.com.
-- [ ] 7. Encender el anuncio con el sí de Rainer y cuando `movo.es/ofertas/licitacion` esté publicada.
+- [x] 6. Encender la página con el sí de Rainer (tarjeta, 26-12-2026: «Página ya; anuncio, después»).
+- [x] 7. Anuncio de MOVO aprobado en la misma tarjeta; encenderlo cuando `movo.es/ofertas/licitacion` esté publicada pasa a `docs/PENDIENTE.md`.

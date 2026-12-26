@@ -4295,7 +4295,7 @@
  },
  "licitaciones_abiertas": {
   "nota": "Página moticias.com/licitaciones-abiertas/ (Rainer, 26-12-2026; cambio licitaciones-abiertas). Con «activa» en false no se publica ni la enlaza nada. Los patrones son expresiones regulares sobre el titular del plazo.",
-  "activa": false,
+  "activa": true,
   "dominios_oficiales": [
    "boe.es",
    "ted.europa.eu",
