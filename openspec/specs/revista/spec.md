@@ -19,6 +19,17 @@ De lunes a viernes, salvo las fiestas de toda España. Las autonómicas no cuent
 - CUANDO la edición del día no está en `data/editions/`
 - ENTONCES no hay diario y lo dice.
 
+Bajo la apertura, una tabla de contenidos breve («Hoy») dice en qué página está cada apartado. Si las noticias no caben, se acortan primero las menos importantes y después se quedan fuera; el diario dice cuántas hay más en moticias.com.
+#### Escenario: un día con muchas noticias
+- CUANDO las noticias del día no caben en dos páginas
+- ENTONCES el diario sigue teniendo dos, conserva las más importantes y dice cuántas más hay en la web.
+
+## Requisito: el mismo orden en la tabla de contenidos y en las piezas
+Diario y semanal, en PDF y en EPUB, siguen el orden de `src/orden.py`: tierra, mar y aire; dentro de cada medio, transporte de personas y después logística; por modo; dentro del modo, infraestructura, servicios, gestión y resto; a igualdad, primero lo más importante. Al final, lo común a todos los medios, el documento del día, las cifras, los breves y la agenda. La apertura del diario sigue en portada y La voz del editor, al principio de la semanal. Un apartado sin noticias no se enseña.
+#### Escenario: un plan con los artículos desordenados
+- CUANDO el plan de un número trae un artículo de aire antes que uno de tierra
+- ENTONCES la revista sale con el de tierra delante, también en el sumario.
+
 ## Requisito: la semanal abre con La voz del editor
 Tras portada y sumario va la columna del editor jefe. La portada es una ilustración propia. Cada artículo lleva un QR a su pieza.
 
@@ -42,3 +53,12 @@ En la cabecera de cada pieza, en el diario y en la semanal, va el icono de compa
 #### Escenario: compartir por correo
 - CUANDO el lector pulsa el sobre
 - ENTONCES se abre un mensaje nuevo sin destinatario, con el titular en el asunto y el titular y el enlace en el texto; lo manda el lector.
+
+## Requisito: la misma edición, en EPUB
+`src/revista_epub.py` hace, con la misma selección que el PDF, un EPUB 3 de texto adaptable que vale para cualquier lector de libros. La portada es la primera página. Al principio dice qué es MOTICIAS, con enlace a moticias.com. Cada pieza lleva en su cabecera «Volver al índice» y los enlaces de compartir. No envía ni publica nada.
+#### Escenario: un gráfico sin versión para una columna
+- CUANDO el plan trae un tipo de gráfico que el EPUB no sabe redibujar
+- ENTONCES el EPUB no se genera y lo dice.
+#### Escenario: demasiadas fotos
+- CUANDO el fichero pasa de 7 MB, que el correo no admite
+- ENTONCES las fotos se encogen por igual y, si aun así no cabe, no se genera y lo dice.

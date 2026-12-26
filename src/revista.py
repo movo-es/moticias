@@ -27,6 +27,7 @@ import urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ghost_agenda as GA  # noqa: E402
 import ghost_edicion as GE  # noqa: E402
+from orden import apartado, clave, ordenar  # noqa: E402
 import tipos as T  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -184,7 +185,7 @@ def foto(a):
         if not s:
             return None
     p = os.path.join(SALIDA, "fotos", hashlib.md5(s.encode()).hexdigest()[:12] + ".jpg")
-    if not os.path.exists(p):
+    if not os.path.exists(p) or not os.path.getsize(p):   # una descarga cortada deja el fichero vacío
         os.makedirs(os.path.dirname(p), exist_ok=True)
         b = _baja(s)
         if not b:
@@ -453,7 +454,7 @@ def cierre(a, g=None):
 
 def p_articulo(p, a, num):
     voz, m = p["tipo"] == "voz", medio(a)
-    sec = "La voz del editor" if voz else p.get("seccion") or MEDIOS[m][0]
+    sec = "La voz del editor" if voz else MEDIOS[m][0]
     cls = "pag %s" % ("voz" if voz else m if m != "varios" else "")
     firma = '<div class="firma"><p>%s <span>· %s · %s</span></p>%s</div>' % (E(a["author"]), E(a.get("author_role") or ""), E(larga(fecha(a["date"]), False)), compartir(a))
     f = foto(a) if p.get("foto", True) else None
@@ -470,6 +471,26 @@ def p_articulo(p, a, num):
     otra = '<template class="otra"><section class="%s">%s<div class="texto"></div>%s</section></template>' % (cls, carril(sec), pie(num["pie"]))
     return '<article class="art" data-id="%s" data-paginas="%s"><section class="%s">%s%s<div class="texto"></div>%s</section>%s<template class="cuerpo">%s</template>%s</article>' % (
         E(a["id"]), p.get("paginas", ""), cls, carril(sec), cab, pie(num["pie"]), otra, cuerpo(a, p.get("omitir") or ()), cierre(a, p.get("grafico_final")))
+
+
+def en_orden(num, arts):
+    """Las páginas de un número en el orden de MOTICIAS (src/orden.py), venga como venga el plan: sumario y La voz del editor,
+    artículos por medio, bloque y modo, y al final lo demás (cifras, breves, agenda y contra)."""
+    q = num["paginas"]
+    delante = [p for p in q if p["tipo"] in ("sumario", "voz")]
+    artic = sorted((p for p in q if p["tipo"] == "articulo"), key=lambda p: clave(arts[p["pieza"]]))
+    detras = [p for p in q if p not in delante and p not in artic]
+    for p in detras:
+        if p["tipo"] == "breves":
+            p["piezas"] = sorted(p["piezas"], key=lambda x: clave(arts[x["pieza"]]))
+    return delante + artic + detras
+
+
+def rotulo(a, seccion=""):
+    """Cómo se llama el apartado de una pieza en el sumario: su modo y, si el plan le puso otro nombre, también ese."""
+    mo = apartado(a)["modo"]
+    n = mo["nombre"] if mo else ""
+    return " · ".join(x for x in (n, seccion if seccion in ("En portada", "Análisis") else "") if x) or seccion or MEDIOS[medio(a)][0]
 
 
 def semanal(n):
@@ -504,6 +525,7 @@ def semanal(n):
         pieza(i)
     if errores:
         sys.exit("\n".join(errores))
+    num["paginas"] = en_orden(num, arts)
     pt = num["portada"]
     with open(os.path.join(REV, "portadas", pt["ilustracion"]), encoding="utf-8") as f:
         arte = f.read()
@@ -515,16 +537,31 @@ def semanal(n):
     for p in num["paginas"]:
         t = p["tipo"]
         if t == "sumario":
-            filas = ""
+            filas, trio, grupo = "", "", None
+            fila = [q for q in num["paginas"] if q["tipo"] == "articulo"]
+            por = {}
+            for q in fila:
+                por.setdefault(medio(arts[q["pieza"]]), []).append(q)
+            solas = [x[-1] for x in por.values() if len(x) % 2]  # la impar de cada medio ocupa el ancho entero
             for q in num["paginas"]:
+                g = apartado(arts[q["pieza"]])["medio"] if q["tipo"] == "articulo" else {"id": "", "nombre": "Además"} if q["tipo"] == "cifras" or q.get("titulo") else None
+                if g and g["id"] != grupo and q["tipo"] not in ("sumario", "voz", "contra"):
+                    filas += '<h3 class="med %s">%s</h3>' % (g["id"], E(g["nombre"]))
+                    grupo = g["id"]
+                a_ = q["tipo"] in ("articulo", "voz")
                 if q["tipo"] in ("articulo", "voz"):
                     a = arts[q["pieza"]]
-                    k, ti, tx, cl, i = ("La voz del editor" if q["tipo"] == "voz" else q.get("seccion") or MEDIOS[medio(a)][0]), q.get("titular") or a["title"], q.get("resumen") or frases(a["summary"], 150), medio(a), a["id"]
+                    k, ti, tx, cl, i = ("La voz del editor" if q["tipo"] == "voz" else rotulo(a, q.get("seccion"))), q.get("titular") or a["title"], q.get("resumen") or frases(a["summary"], 150), medio(a), a["id"]
                 elif q.get("titulo"):
                     k, ti, tx, cl, i = q["seccion"], q["titulo"], q["entradilla"], "", q["tipo"]
                 else:
                     continue
-                filas += '<a class="%s"><span class="n" data-pag="%s"></span><div><span class="k">%s</span><h2>%s</h2><p>%s</p></div></a>' % (cl, E(i), E(k), E(ti), E(tx))
+                una = '<a class="%s"><span class="n" data-pag="%s"></span><div><span class="k">%s</span><h2>%s</h2><p>%s</p></div></a>' % ("%s%s" % (cl, " voz" if q["tipo"] == "voz" else " sola" if q in solas else "") if a_ else "corta", E(i), E(k), E(ti), E(tx))
+                if a_:
+                    filas += una
+                else:
+                    trio += una
+            filas += '<div class="trio">%s</div>' % trio
             out.append('<section class="pag sumario">%s<h1>En este número</h1><div class="sum">%s</div><div class="mancheta"><div><b>MOTICIAS, con M de Movilidad</b>Noticias, análisis y normas del transporte de personas y mercancías por tierra, mar y aire.</div>'
                        '<div><b>Rainer Uphoff</b>Editor jefe<br><b>G. Jordan</b>Redactor responsable</div><div><b>Edita Avionline S.L.</b>www.moticias.com<br>© %d Avionline S.L. y moticias.com</div></div>%s</section>' % (carril("Sumario"), filas, d1.year, pie(num["pie"])))
         elif t in ("articulo", "voz"):
@@ -589,21 +626,36 @@ def diario(d, h):
     if not os.path.exists(f):
         sys.exit("La edición de %s no está cerrada todavía: no hay diario" % d.isoformat())
     ed = _json("data", "editions", d.isoformat() + ".json")
-    arts.sort(key=lambda a: (a["id"] != ed["lead_id"], -peso(a), a["date"] != d.isoformat(), a["id"]))
-    lead = arts[0] if arts else sys.exit("No hay piezas publicadas para el diario")
-    ana = next((a for a in arts if a["id"] == ed.get("analysis_id")), None) or next((a for a in arts[1:] if a["kind"] in ("analisis", "opinion", "reportaje")), None)
-    resto = [a for a in arts[1:] if a is not ana]
-    vistas, seg = {(lead.get("image") or {}).get("src")}, ""
-    for i, a in enumerate(resto[:6]):
-        im = ""
+    lead = next((a for a in arts if a["id"] == ed["lead_id"]), None) or max(arts, key=lambda a: (peso(a), a["date"], a["id"]), default=None) or sys.exit("No hay piezas publicadas para el diario")
+    ana = next((a for a in arts if a["id"] == ed.get("analysis_id") and a is not lead), None) or next((a for a in ordenar(arts) if a is not lead and a["kind"] in ("analisis", "opinion", "reportaje")), None)
+    resto = ordenar([a for a in arts if a is not lead])
+    # las tres fotos, a las piezas más importantes; cada una sale en su sitio del orden
+    vistas, fotos = {(lead.get("image") or {}).get("src")}, []
+    for a in sorted(resto, key=lambda a: -peso(a)):
         s = (a.get("image") or {}).get("src")
-        if i < 3 and s not in vistas and foto(a):
+        if len(fotos) < 3 and a is not ana and s not in vistas and foto(a):
             vistas.add(s)
-            im = '<img src="file://%s" alt="%s">' % (E(foto(a)), E(a["image"]["alt"]))
-        seg += '<div class="sg" style="--c:%s">%s<div class="fk"><span class="k">%s</span>%s</div><a href="%s"><h2>%s</h2><p>%s</p></a></div>' % (
-            MEDIOS[medio(a)][1], '<a href="%s">%s</a>' % (E(url(a)), im) if im else "", E((a.get("kicker") or "").split(" · ")[-1]), compartir(a), E(url(a)), E(a["title"]), E(frases(a["summary"], 215 if i < 3 else 250)))
+            fotos.append(a)
+    flujo, indice, m0, d0 = "", {}, None, None
+    for a in resto:
+        x = apartado(a)
+        m, mo = x["medio"], x["modo"]
+        if m["id"] != m0:
+            flujo += '<h3 class="med" style="--c:%s">%s</h3>' % ("var(--gris)" if m["id"] == "varios" else MEDIOS[m["id"]][1], E(m["nombre"]))
+            m0, d0 = m["id"], None
+        k = (m["id"], mo["id"] if mo else "")
+        if k != d0 and mo:
+            flujo += '<h4 class="mod" data-m="%s-%s">%s</h4>' % (k[0], k[1], E(mo["nombre"]))
+        d0 = k
+        indice.setdefault(m["id"], []).append((k, mo["corto"] if mo else m["nombre"]))
+        cita = re.search(r"^>>?\s*(.+)$", a["body_md"], re.M) if a is ana else None
+        flujo += '<div class="np%s" data-imp="%d" data-m="%s-%s">%s<a href="%s">%s<b class="t">%s<i>.</i></b> <span class="l">%s</span><span class="c">%s</span></a> %s%s</div>' % (
+            " ana" if a is ana else "", peso(a), k[0], k[1],
+            '<span class="k">%s · %s</span>' % ("La voz del editor" if a["kind"] == "opinion" else "El análisis", E(a["author"])) if a is ana else "",
+            E(url(a)), '<img src="file://%s" alt="%s">' % (E(foto(a)), E(a["image"]["alt"])) if a in fotos else "",
+            E(a["title"].rstrip(".")), E(frases(a["summary"], 215)), E(frases(a["summary"], 120)), compartir(a),
+            '<p class="cita">%s</p>' % linea(cita.group(1)) if cita else "")
     fl = foto(lead)
-    con_foto = [lead] * bool(fl) + [a for a in resto[:3] if foto(a)]
     cif = GE.cifras_clave(lead)
     if len(cif) < 3:
         otro = max(arts, key=lambda a: (len(GE.cifras_clave(a)) >= 4, peso(a)))
@@ -614,25 +666,20 @@ def diario(d, h):
     tira = "".join('<div><div class="cifra">%s</div><p>%s</p></div>' % (E(unidad(c)), E(c["etiqueta"])) for c in cif)
     if tira:
         tira = '<a class="k" href="%s">En cifras · %s</a>%s' % (E(url(otro)), E((otro.get("kicker") or "").split(" · ")[-1]), tira)
+    doc = ed.get("document") or {}
+    col = lambda nom, c, filas: '<div style="--c:%s"><b>%s</b>%s</div>' % (c, E(nom), "".join('<a href="#%s"><span>%s</span><i data-ir="%s"></i></a>' % (E(k), E(t), E(k)) for k, t in filas))  # noqa: E731
+    toc = "".join(col(MEDIOS[m][0], MEDIOS[m][1], dict.fromkeys(("%s-%s" % k, t) for k, t in indice[m])) for m in ("tierra", "mar", "aire") if m in indice)
+    toc += col("Además", "var(--gris)", [("%s-%s" % k, t) for k, t in dict.fromkeys(indice.get("varios", []))] + [("documento", "Documento del día")] * bool(doc.get("title")) + [("fechas", "Fechas que vienen")])
     p1 = ('<section class="pag diario">%s<header class="dcab">%s<div><b>El diario de la mañana</b>%s<br>Edición n.º %s · cierre %s</div></header>'
           '<div class="lead%s">%s<div><div class="fk"><span class="k">%s</span>%s</div><h1><a href="%s">%s</a></h1><p>%s</p></div></div>'
-          '<div class="tira">%s</div><div class="seg">%s</div>%s</section>') % (
+          '<div class="tira">%s</div><nav class="hoy"><h2>Hoy</h2>%s</nav><div class="flujo"></div>%s</section>') % (
         carril(DIAS[d.weekday()]), MARCA, E(larga(d)), E(ed.get("number")), E(ed.get("closed_at") or h.strftime("%H:%M")),
         "" if fl else " sinfoto",
         '<figure class="foto"><img src="file://%s" alt="%s"><figcaption>%s</figcaption></figure>' % (E(fl), E(lead["image"]["alt"]), E(credito(lead))) if fl else "",
-        E(lead["kicker"]), compartir(lead), E(url(lead)), E(lead["title"]), E(lead["summary"]), tira, seg, pie("MOTICIAS · www.moticias.com"))
-    izq = ""
-    if ana:
-        cita = re.search(r"^>>?\s*(.+)$", ana["body_md"], re.M)
-        izq += '<div class="ana"><div class="fk"><span class="k">%s · %s</span>%s</div><h2><a href="%s">%s</a></h2><p>%s</p>%s</div>' % (
-            "La voz del editor" if ana["kind"] == "opinion" else "El análisis", E(ana["author"]), compartir(ana), E(url(ana)), E(ana["title"]), E(ana["summary"]), '<p class="cita">%s</p>' % linea(cita.group(1)) if cita else "")
-    bre = "".join('<div class="it" data-quitable="%d"><a href="%s"><i style="--c:%s"></i><b>%s.</b> %s</a> %s</div>' % (i, E(url(a)), MEDIOS[medio(a)][1], E(a["title"].rstrip(".")), E(frases(a["summary"], 120)), compartir(a)) for i, a in enumerate(resto[6:]))
-    if bre:
-        izq += '<div><h4>En breve</h4><div class="bre">%s</div></div>' % bre
-    doc = ed.get("document") or {}
+        E(lead["kicker"]), compartir(lead), E(url(lead)), E(lead["title"]), E(lead["summary"]), tira, toc, pie("MOTICIAS · www.moticias.com"))
     der = ""
     if doc.get("title"):
-        der += '<div class="boe"><span class="k">El documento del día</span><p style="font:600 11pt/1.16 Newsreader;margin:1.2mm 0 1.6mm"><a href="%s">%s</a></p><p style="font-size:7.8pt;line-height:1.36">%s</p></div>' % (E(doc["url"]), E(doc["title"]), E(frases((doc.get("summary") or "").replace("\n", " "), 330)))
+        der += '<div class="boe" id="documento" data-ancla="documento"><span class="k">El documento del día</span><p style="font:600 11pt/1.16 Newsreader;margin:1.2mm 0 1.6mm"><a href="%s">%s</a></p><p style="font-size:7.8pt;line-height:1.36">%s</p></div>' % (E(doc["url"]), E(doc["title"]), E(frases((doc.get("summary") or "").replace("\n", " "), 330)))
     pz = [x for x in _carpeta("agenda") if d.isoformat() <= x["date"] <= (d + datetime.timedelta(days=30)).isoformat()]
     pz.sort(key=lambda x: (x["date"], x.get("kind") != "vigor"))
     vis, fil = set(), []
@@ -640,13 +687,13 @@ def diario(d, h):
         if x["date"] not in vis and not re.match(r"Retirad", x["title"]):
             vis.add(x["date"])
             fil.append(x)
-    der += '<div class="pz"><h4>Fechas que vienen</h4>%s</div>' % "".join('<a class="it" data-quitable="%d" href="%s"><b>%d<small>%s</small></b><span>%s</span></a>' % (100 + i, E(x.get("url") or WEB), fecha(x["date"]).day, MESES[fecha(x["date"]).month - 1][:3], E(x["title"])) for i, x in enumerate(fil[:9]))
+    der += '<div class="pz" id="fechas" data-ancla="fechas"><h4>Fechas que vienen</h4><div class="ajusta" data-nombre="fechas">%s</div></div>' % "".join('<a class="it" data-quitable="%d" href="%s"><b>%d<small>%s</small></b><span>%s</span></a>' % (100 + i, E(x.get("url") or WEB), fecha(x["date"]).day, MESES[fecha(x["date"]).month - 1][:3], E(x["title"])) for i, x in enumerate(fil[:8]))
     tk = ed.get("ticker") or []
-    abajo = '<div style="flex:none;margin-top:4mm"><h4 style="font:700 12.5pt/1 Newsreader;border-bottom:.35mm solid;padding-bottom:1.4mm;margin-bottom:2mm">En el BOE</h4><div style="columns:3;column-gap:5mm">%s</div></div>' % "".join('<a class="it" style="display:block;break-inside:avoid;font-size:7.6pt;line-height:1.36;margin-bottom:2mm" href="%s">%s</a>' % (E(x["url"]), E(x["text"])) for x in tk[:6]) if tk else ""
-    cr = "Fotos: " + "; ".join("%s (%s)" % (a["image"]["credit"], a["image"].get("license") or "") for a in con_foto[1:]) + "." if con_foto[1:] else ""
-    p2 = ('<section class="pag diario">%s<div class="dos"><div class="col ajusta" data-nombre="columna ancha de la página 2">%s</div><div class="col ajusta" data-nombre="columna estrecha de la página 2">%s</div></div>%s'
-          '<p class="fuente" style="margin-top:3mm;flex:none">Hecho con lo publicado en moticias.com; cada titular lleva a su pieza, con sus fuentes. %s © %d Avionline S.L. y moticias.com</p>%s</section>') % (
-        carril("con M de Movilidad"), izq, der, abajo, E(cr), d.year, pie("MOTICIAS · %s" % larga(d)))
+    abajo = '<div style="flex:none;margin-top:4mm"><h4 style="font:700 12.5pt/1 Newsreader;border-bottom:.35mm solid;padding-bottom:1.4mm;margin-bottom:2mm">En el BOE</h4><div style="columns:3;column-gap:5mm">%s</div></div>' % "".join('<a class="it" style="display:block;break-inside:avoid;font-size:7.6pt;line-height:1.36;margin-bottom:2mm" href="%s">%s</a>' % (E(x["url"]), E(x["text"])) for x in tk[:4]) if tk else ""
+    cr = "Fotos: " + "; ".join("%s (%s)" % (a["image"]["credit"], a["image"].get("license") or "") for a in fotos) + "." if fotos else ""
+    p2 = ('<section class="pag diario">%s<div class="flujo"></div><div class="fin">%s</div>%s'
+          '<p class="fuente" style="margin-top:3mm;flex:none"><span data-mas></span>Hecho con lo publicado en moticias.com; cada titular lleva a su pieza, con sus fuentes. %s © %d Avionline S.L. y moticias.com</p>%s</section><template id="flujo">%s</template>') % (
+        carril("con M de Movilidad"), der, abajo, E(cr), d.year, pie("MOTICIAS · %s" % larga(d)), flujo)
     return a_pdf("diario-moticias-" + d.isoformat(), "MOTICIAS · el diario de la mañana · " + larga(d), p1 + p2)
 
 

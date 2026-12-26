@@ -1,0 +1,3 @@
+- [x] 1. Generador en el repositorio, sin dependencias nuevas de letras. Verificado con diarios de varios días y con el n.º 1.
+- [x] 2. EPUBCheck sin errores en todos ellos.
+- [x] 3. Prueba, spec, README y comando `/revista`.

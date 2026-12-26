@@ -7,6 +7,7 @@ Parte de MOTICIAS que se gestiona sola: hace, con lo ya publicado en moticias.co
 | Generador | `src/revista.py` |
 | Diseño (colores, letras, rejilla) | `revista/estilo.css` |
 | Reparto del texto en columnas y páginas | `revista/maqueta.js` |
+| La misma edición en EPUB | `src/revista_epub.py`, con `revista/epub.css` y `revista/fuentes/epub-*.ttf` |
 | De HTML a PDF | `revista/pdf.cjs` |
 | Plan de cada número semanal | `revista/numeros/NNN.json` |
 | Ilustración de cada portada | `revista/portadas/NNN.svg` |
@@ -17,6 +18,7 @@ Parte de MOTICIAS que se gestiona sola: hace, con lo ya publicado en moticias.co
 ```
 cd /home/user/moticias && python3 -I src/revista.py diario
 cd /home/user/moticias && python3 -I src/revista.py semanal --numero 1
+cd /home/user/moticias && python3 -I src/revista_epub.py 1
 ```
 
 El paso a paso para preparar un número, en `.claude/commands/revista.md`. Las reglas, en `openspec/specs/revista/spec.md`.
@@ -29,3 +31,6 @@ El paso a paso para preparar un número, en `.claude/commands/revista.md`. Las r
 - **La voz del editor abre siempre**, sobre azul, en la página 3.
 
 Cada pieza lleva en su cabecera el icono de compartir con correo, LinkedIn, X, Facebook y WhatsApp (`compartir()` en `src/revista.py`); son enlaces a su página de moticias.com que se pulsan en el PDF.
+
+## Orden
+Lo pone `src/orden.py`, no el plan. Para ver cómo queda un día: `python3 -I src/orden.py AAAA-MM-DD`.
