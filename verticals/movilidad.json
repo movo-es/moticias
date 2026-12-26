@@ -1442,6 +1442,23 @@
    "caducidad_dias_laborables": 3,
    "no_caducan": "Lo editorial (análisis, reportajes, «La voz del editor») y los textos de referencia o académicos no caducan nunca: bajan por fecha en su sección pero, con filtros del lector, pueden salir los primeros y no pierden peso con los días."
   },
+  "orden": {
+    "nota": "En qué orden se enseñan las piezas en el diario, la revista y las listas de moticias.com (Rainer, 26-12-2026). Lo aplica src/orden.py. Los puertos y los aeropuertos van entre las personas y la logística porque sirven a las dos; carreteras, tras los modos de personas.",
+    "medios": [
+      {"id": "tierra", "nombre": "Tierra", "personas": ["tren-viajeros", "metro-tranvia", "autobus", "transporte-demanda", "taxi-vtc", "bici-movilidad-personal", "carretera"], "logistica": ["tren-mercancias", "mercancias-carretera"]},
+      {"id": "mar", "nombre": "Mar", "personas": ["pasaje-ferris", "puertos"], "logistica": ["carga-maritima"]},
+      {"id": "aire", "nombre": "Aire", "personas": ["aerolineas", "aeropuertos", "drones"], "logistica": ["carga-aerea"]},
+      {"id": "varios", "nombre": "Para todos los medios"}
+    ],
+    "nombres": {"tren-viajeros": "Tren", "autobus": "Autobús", "transporte-demanda": "A la demanda", "bici-movilidad-personal": "Bici", "carretera": "Carretera", "mercancias-carretera": "Camión", "carga-maritima": "Carga", "carga-aerea": "Carga", "pasaje-ferris": "Ferris"},
+    "grupos": [
+      {"id": "infraestructura", "nombre": "Infraestructura", "temas": ["infraestructuras"]},
+      {"id": "servicios", "nombre": "Servicios", "temas": ["servicios"]},
+      {"id": "gestion", "nombre": "Gestión", "temas": ["concesiones", "empresas", "regulacion", "seguridad", "tecnologia"]},
+      {"id": "resto", "nombre": "Resto", "temas": []}
+    ],
+    "servicios_en_el_titular": "\\b(viajes diarios|frecuencias?|horarios?|nueva ruta|autobús directo|autobuses nocturnos|nueva red|vuelve a tener|pone un \\w+ avión|basa un \\w+ avión|estrena|línea \\w+[–-]\\w+|superará .* pasajeros|deja sin servicio|vuelta a)\\b"
+  },
   "orden_lector": "Con filtros: primero lo que mejor encaja, después la importancia y por último la fecha; las noticias pierden peso con los días, lo que no caduca no. Sin filtros (portada y secciones): por fecha, con la apertura que elige el editor jefe. El lector ve medio, modo, tema y región como etiquetas que se pueden pulsar y la fecha del hecho si es distinta de la de publicación; no ve importancia, fiabilidad ni quién lo propuso.",
   "modos": [
    {
