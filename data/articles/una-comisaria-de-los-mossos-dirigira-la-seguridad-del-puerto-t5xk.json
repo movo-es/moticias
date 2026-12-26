@@ -1,0 +1,124 @@
+{
+ "id": "una-comisaria-de-los-mossos-dirigira-la-seguridad-del-puerto-t5xk",
+ "geo": {
+  "lat": 41.37,
+  "lon": 2.18,
+  "place": "Puerto de Barcelona"
+ },
+ "why": "El cargo decide sobre pases, permisos y sanciones en todo el recinto portuario y cambia de manos cuando el control de accesos está en discusión en los puertos españoles y en Bruselas.",
+ "date": "2026-12-26",
+ "kind": "noticia",
+ "modo": "mar",
+ "next": "Estruch empieza el 1 de febrero y comparte el puesto con Baró hasta el 15 de marzo de 2027.",
+ "risk": "rutinaria",
+ "tags": [
+  "puerto de Barcelona",
+  "seguridad portuaria",
+  "Policía Portuaria",
+  "nombramientos",
+  "Mossos d'Esquadra"
+ ],
+ "image": {
+  "alt": "El puerto de Barcelona desde el edificio Colom, con la dársena de Sant Bertran, en octubre de 2022 (imagen de archivo)",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/018_Vista_des_de_l%27edifici_Colom%2C_amb_la_d%C3%A0rsena_de_Sant_Bertran_%28Port_de_Barcelona%29.jpg/1280px-018_Vista_des_de_l%27edifici_Colom%2C_amb_la_d%C3%A0rsena_de_Sant_Bertran_%28Port_de_Barcelona%29.jpg",
+  "credit": "Enric",
+  "source": "https://commons.wikimedia.org/wiki/File:018_Vista_des_de_l'edifici_Colom,_amb_la_d%C3%A0rsena_de_Sant_Bertran_(Port_de_Barcelona).jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "medio": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "temas": [
+  "seguridad",
+  "empresas"
+ ],
+ "title": "Una comisaria de los Mossos dirigirá la seguridad del puerto de Barcelona desde el 1 de febrero",
+ "actors": "La Autoridad Portuaria de Barcelona; Montserrat Estruch, nueva directora de Seguridad Corporativa; y Bernat Baró, que ocupa el cargo hasta marzo.",
+ "author": "G. Jordan",
+ "kicker": "Nombramientos · Puertos",
+ "status": "publicado",
+ "body_md": "La Autoridad Portuaria de Barcelona nombrará a Montserrat Estruch directora de Seguridad Corporativa. Empieza el 1 de febrero de 2027 y sustituye a Bernat Baró, que se jubila y seguirá hasta el 15 de marzo para hacer el traspaso. Lo publicaron el 23 de diciembre [Diario del Puerto](https://www.diariodelpuerto.com/maritimo/montserrat-estruch-sera-la-nueva-directora-de-seguridad-corporativa-de-port-de-barcelona-BB27151356) y [El Mercantil](https://elmercantil.com/2026/12/23/barcelona-montserrat-estruch-seguridad/). MOTICIAS no ha localizado la nota del puerto.\n\nEstruch es comisaria de los Mossos d'Esquadra. Su último destino fue la Región Policial Metropolitana Barcelona, con más de 3.000 profesionales. Baró, que llegó al puerto en 2010, procede del mismo cuerpo.\n\n## Lo que dirige\n\nEl cargo reúne la Policía Portuaria, con unos 150 efectivos, el departamento de protección portuaria y el de seguridad industrial. De él dependen los pases y permisos, los expedientes sancionadores, el plan de protección del puerto, el control de mercancías peligrosas y el convenio con los Bomberos de Barcelona. También más de 200 cámaras y una base de drones.\n\n## El momento\n\nEl presidente de la Autoridad Portuaria, José Alberto Carbonell, dijo el [22 de diciembre](https://www.diariodelpuerto.com/maritimo/carbonell-los-puertos-estamos-expuestos-pero-eso-no-es-excusa-para-normalizar-el-trafico-ilicito-CA27149469) ante la comunidad portuaria que los puertos están expuestos a las organizaciones criminales y que eso no sirve de excusa para darlo por normal. Baró sitúa hoy en la ciberdelincuencia la mayor amenaza para un puerto.\n\nQué debe comprobar la norma en quien trabaja en un muelle es el asunto del análisis de hoy en MOTICIAS, «El aeropuerto pide antecedentes; el puerto, un plan».",
+ "section": "mar",
+ "sources": [
+  {
+   "url": "https://www.diariodelpuerto.com/maritimo/montserrat-estruch-sera-la-nueva-directora-de-seguridad-corporativa-de-port-de-barcelona-BB27151356",
+   "kind": "medios",
+   "title": "Montserrat Estruch será la nueva directora de Seguridad Corporativa de Port de Barcelona",
+   "outlet": "Diario del Puerto",
+   "accessed": "2026-12-26",
+   "published": "2026-12-23"
+  },
+  {
+   "url": "https://elmercantil.com/2026/12/23/barcelona-montserrat-estruch-seguridad/",
+   "kind": "medios",
+   "title": "El puerto de Barcelona situará a Montserrat Estruch al frente de su seguridad corporativa",
+   "outlet": "El Mercantil",
+   "accessed": "2026-12-26",
+   "published": "2026-12-23"
+  },
+  {
+   "url": "https://www.diariodelpuerto.com/maritimo/carbonell-los-puertos-estamos-expuestos-pero-eso-no-es-excusa-para-normalizar-el-trafico-ilicito-CA27149469",
+   "kind": "medios",
+   "title": "Intervención del presidente de Port de Barcelona ante la comunidad portuaria",
+   "outlet": "Diario del Puerto",
+   "accessed": "2026-12-26",
+   "published": "2026-12-22"
+  }
+ ],
+ "submodo": "puertos",
+ "summary": "La Autoridad Portuaria de Barcelona nombrará a Montserrat Estruch directora de Seguridad Corporativa desde el 1 de febrero de 2027. Comisaria de los Mossos d'Esquadra, su último destino fue la Región Policial Metropolitana Barcelona, con más de 3.000 profesionales. Sustituye a Bernat Baró, que deja el cargo el 15 de marzo tras mes y medio de traspaso. El área reúne la Policía Portuaria, con unos 150 efectivos, la protección portuaria y la seguridad industrial.",
+ "campaign": null,
+ "featured": 0,
+ "key_data": [
+  {
+   "label": "Policía Portuaria de Barcelona",
+   "value": "unos 150 efectivos",
+   "source": "El Mercantil, 23-12-2026"
+  },
+  {
+   "label": "Red de videovigilancia",
+   "value": "más de 200 cámaras",
+   "source": "Diario del Puerto, 23-12-2026"
+  },
+  {
+   "label": "Traspaso",
+   "value": "del 1 de febrero al 15 de marzo de 2027",
+   "source": "El Mercantil, 23-12-2026"
+  }
+ ],
+ "key_fact": "Relevo el 1 de febrero de 2027 al frente de unos 150 policías portuarios y más de 200 cámaras",
+ "subtitle": "Montserrat Estruch releva a Bernat Baró y tendrá a su cargo la Policía Portuaria, los pases de acceso y más de 200 cámaras",
+ "timeline": [
+  {
+   "date": "2026-12-23",
+   "text": "Se conoce el relevo"
+  },
+  {
+   "date": "2027-02-01",
+   "text": "Empieza Montserrat Estruch"
+  },
+  {
+   "date": "2027-03-15",
+   "text": "Deja el cargo Bernat Baró"
+  }
+ ],
+ "relevance": "MEDIA",
+ "seo_title": "Nueva jefa de seguridad del puerto de Barcelona",
+ "subsector": "marítimo",
+ "event_date": "2026-12-23",
+ "fiabilidad": "secundaria",
+ "author_role": "Redactor responsable",
+ "importancia": 3,
+ "review_note": "Rutinaria: dos medios profesionales coinciden en el nombramiento, las fechas y las funciones. La nota del puerto no se localizó.",
+ "territorios": [
+  "cataluna"
+ ],
+ "published_at": "2026-12-26T07:38:00+01:00",
+ "relevance_for": "Terminales, empresas estibadoras, consignatarios, transportistas y proveedores de seguridad que trabajan en el puerto de Barcelona.",
+ "published_time": "07:38",
+ "tipo_contenido": "noticia",
+ "seo_description": "Montserrat Estruch, comisaria de los Mossos, dirigirá la seguridad del puerto de Barcelona desde el 1 de febrero de 2027. Qué tendrá a su cargo.",
+ "taxonomia_manual": true,
+ "importancia_agente": 3
+}

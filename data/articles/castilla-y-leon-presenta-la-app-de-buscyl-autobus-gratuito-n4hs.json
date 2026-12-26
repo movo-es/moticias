@@ -1,0 +1,137 @@
+{
+ "id": "castilla-y-leon-presenta-la-app-de-buscyl-autobus-gratuito-n4hs",
+ "geo": {
+  "lat": 41.6523,
+  "lon": -4.7245,
+  "place": "Valladolid"
+ },
+ "why": "Con un billete gratuito, la reserva es la forma de saber cuánta gente va a subir. La aplicación es la pieza que falta para ajustar la oferta a esa demanda.",
+ "date": "2026-12-26",
+ "kind": "noticia",
+ "modo": "tierra",
+ "next": "Falta que la Junta confirme cuándo se activan la reserva previa y el monedero para quien no tiene la tarjeta, y en qué líneas.",
+ "risk": "rutinaria",
+ "tags": [
+  "Buscyl",
+  "Junta de Castilla y León",
+  "autobús interurbano",
+  "transporte gratuito",
+  "billetaje",
+  "aplicación móvil"
+ ],
+ "image": {
+  "alt": "Autocar en la estación de autobuses de Ávila, junto a un edificio de la Junta de Castilla y León, en agosto de 2025 (imagen de archivo)",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Estaci%C3%B3n_de_autobuses_de_%C3%81vila.jpg/1280px-Estaci%C3%B3n_de_autobuses_de_%C3%81vila.jpg",
+  "credit": "Xemenendura",
+  "source": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_de_autobuses_de_%C3%81vila.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "medio": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "temas": [
+  "tecnologia"
+ ],
+ "title": "Castilla y León presenta la app de Buscyl, su autobús gratuito, tras casi 19 millones de viajes en un año",
+ "actors": "La Consejería de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León, que dirige Cristina Sanchidrián, y los operadores de las líneas autonómicas.",
+ "author": "G. Jordan",
+ "kicker": "Tecnología · Autobús interurbano",
+ "status": "publicado",
+ "body_md": "La Junta de Castilla y León ha presentado la aplicación móvil de Buscyl, el sistema que permite viajar gratis en el autobús metropolitano e interurbano a los empadronados en la comunidad. La enseñó la consejera de Movilidad, Cristina Sanchidrián, según publicó [Autobuses & Autocares](https://www.autobusesyautocares.com/texto-diario/mostrar/6144763/castilla-leon-presenta-aplicacion-movil-buscyl) el 24 de diciembre. MOTICIAS no ha localizado la nota de la Junta.\n\n## Lo que hace\n\nLa aplicación da horarios, ayuda a planificar el viaje y avisa de retrasos y cambios de ruta en tiempo real, según [Vivir Ediciones](https://vivirediciones.es/buscyl-aplicacion-transporte-castilla-leon/), que la describió el 21 de diciembre. Hasta ahora el viajero llevaba un código QR, que se pide en la web de Buscyl o en una oficina de registro. La [ficha del trámite](https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/_/1285524936298/Tramite) ya decía que en 2026 habría una aplicación para tener la tarjeta en formato digital.\n\n## Lo que falta\n\nEn octubre, la consejería explicó que la aplicación serviría además para reservar plaza y como monedero para quien no está empadronado o no se ha dado de alta, según [Diario de León](https://www.diariodeleon.es/castilla-y-leon/261003/2099147/movilidad-ensaya-reserva-previa-app-movil-buscyl-roza-19-millones-viajes-primer-ano.html). La reserva se probaba entonces en la línea León–Astorga–Vega de Espinareda. Las informaciones de esta semana no confirman que esas dos funciones estén activas.\n\nEs la parte que más interesa al operador. Cuando el billete no cuesta nada, reservar es lo que avisa de que un autobús se va a quedar pequeño.\n\n## Las cifras\n\n- **Tarjetas.** 856.123 enviadas hasta el 25 de septiembre de 2026.\n- **Viajes del primer año.** 18.984.305: 11,2 millones metropolitanos y 7,8 interurbanos.\n- **La línea con más demanda.** Santa Marta de Tormes–Salamanca, con casi 1,6 millones.\n\nLa gratuidad cubre solo los autobuses de titularidad de la Junta. Los urbanos de cada ciudad y las líneas del Estado quedan fuera.",
+ "section": "tierra",
+ "sources": [
+  {
+   "url": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/_/1285524936298/Tramite",
+   "kind": "oficial",
+   "title": "Tarjeta de transporte Buscyl: ficha del trámite en la sede electrónica",
+   "outlet": "Junta de Castilla y León",
+   "accessed": "2026-12-26",
+   "published": ""
+  },
+  {
+   "url": "https://www.autobusesyautocares.com/texto-diario/mostrar/6144763/castilla-leon-presenta-aplicacion-movil-buscyl",
+   "kind": "medios",
+   "title": "Castilla y León presenta la aplicación móvil Buscyl",
+   "outlet": "Autobuses & Autocares",
+   "accessed": "2026-12-26",
+   "published": "2026-12-24"
+  },
+  {
+   "url": "https://vivirediciones.es/buscyl-aplicacion-transporte-castilla-leon/",
+   "kind": "medios",
+   "title": "Buscyl: la nueva aplicación de la Junta para consultar el transporte público",
+   "outlet": "Vivir Ediciones",
+   "accessed": "2026-12-26",
+   "published": "2026-12-21"
+  },
+  {
+   "url": "https://www.diariodeleon.es/castilla-y-leon/261003/2099147/movilidad-ensaya-reserva-previa-app-movil-buscyl-roza-19-millones-viajes-primer-ano.html",
+   "kind": "medios",
+   "title": "Movilidad ensaya la reserva previa y la app móvil de Buscyl",
+   "outlet": "Diario de León (Ical)",
+   "accessed": "2026-12-26",
+   "published": "2026-10-03"
+  }
+ ],
+ "submodo": "autobus",
+ "summary": "La Junta de Castilla y León ha presentado la aplicación móvil de Buscyl, el sistema que da autobús metropolitano e interurbano gratis a los empadronados. Permite consultar horarios, planificar viajes y ver retrasos en tiempo real. La consejería anunció en octubre que servirá también para reservar plaza y pagar. En su primer año, hasta el 25 de septiembre, Buscyl sumó 856.123 tarjetas y 18,98 millones de viajes.",
+ "campaign": null,
+ "featured": 0,
+ "key_data": [
+  {
+   "label": "Viajes del primer año",
+   "value": "18.984.305",
+   "source": "Diario de León (Ical), 3-10-2026"
+  },
+  {
+   "label": "Tarjetas enviadas",
+   "value": "856.123",
+   "source": "Diario de León (Ical), 3-10-2026"
+  },
+  {
+   "label": "Viajes interurbanos",
+   "value": "7.753.455",
+   "source": "Diario de León (Ical), 3-10-2026"
+  },
+  {
+   "label": "Viajes metropolitanos",
+   "value": "11.230.850",
+   "source": "Diario de León (Ical), 3-10-2026"
+  }
+ ],
+ "key_fact": "18.984.305 viajes con Buscyl en su primer año, hasta el 25 de septiembre de 2026",
+ "subtitle": "De momento informa de horarios y retrasos; la Junta tiene anunciado que servirá también para reservar plaza y como monedero",
+ "timeline": [
+  {
+   "date": "2026-09-25",
+   "text": "Buscyl cierra su primer año con 18,98 millones de viajes"
+  },
+  {
+   "date": "2026-10-03",
+   "text": "La consejería anuncia que la aplicación tendrá reserva y monedero"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Se conoce la presentación de la aplicación"
+  }
+ ],
+ "relevance": "MEDIA",
+ "seo_title": "App de Buscyl: qué hace y qué falta por activar",
+ "subsector": "autobús",
+ "event_date": "2026-12-21",
+ "fiabilidad": "secundaria",
+ "author_role": "Redactor responsable",
+ "importancia": 3,
+ "review_note": "Rutinaria: dos medios coinciden en la presentación y la ficha oficial confirma la gratuidad y el plan de la aplicación. Las cifras son del primer año, con su fecha. La nota de la Junta no se localizó.",
+ "territorios": [
+  "castilla-y-leon"
+ ],
+ "published_at": "2026-12-26T07:38:00+01:00",
+ "relevance_for": "Operadores con concesiones autonómicas, comunidades que preparan un título gratuito o una reserva de plaza y proveedores de billetaje e información al viajero.",
+ "published_time": "07:38",
+ "tipo_contenido": "noticia",
+ "seo_description": "La Junta de Castilla y León presenta la aplicación de su autobús gratuito, con horarios y retrasos al momento. Faltan la reserva y el monedero.",
+ "taxonomia_manual": true,
+ "importancia_agente": 3
+}

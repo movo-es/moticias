@@ -1,0 +1,230 @@
+{
+ "id": "el-aeropuerto-pide-antecedentes-el-puerto-un-plan-v6qd",
+ "geo": {
+  "lat": 41.35,
+  "lon": 2.16,
+  "place": "Puerto de Barcelona"
+ },
+ "why": "La Comisión Europea considera los puertos un objetivo del crimen organizado. Sin una regla común, la respuesta a quién puede entrar cambia de un puerto a otro.",
+ "date": "2026-12-26",
+ "kind": "analisis",
+ "modo": "mar",
+ "next": "El 1 de febrero de 2027 empieza la nueva directora de seguridad en Barcelona y el 15 de marzo acaba el traspaso. La causa de Valencia sigue abierta. La propuesta europea no tiene fecha.",
+ "risk": "critica",
+ "tags": [
+  "seguridad portuaria",
+  "puerto de Barcelona",
+  "puerto de Valencia",
+  "estiba",
+  "Ministerio del Interior",
+  "Comisión Europea",
+  "narcotráfico"
+ ],
+ "image": {
+  "alt": "El muelle Sur y el dique del Este del puerto de Barcelona, vistos desde Montjuïc en 2016 (imagen de archivo)",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/022_Moll_del_Sud_i_dic_de_l%27Est_%28Port_de_Barcelona%29%2C_des_del_Castell_de_Montju%C3%AFc.jpg/1280px-022_Moll_del_Sud_i_dic_de_l%27Est_%28Port_de_Barcelona%29%2C_des_del_Castell_de_Montju%C3%AFc.jpg",
+  "credit": "Enric",
+  "source": "https://commons.wikimedia.org/wiki/File:022_Moll_del_Sud_i_dic_de_l%27Est_(Port_de_Barcelona),_des_del_Castell_de_Montju%C3%AFc.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "medio": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "scope": "Marítimo y puertos",
+ "temas": [
+  "analisis",
+  "seguridad"
+ ],
+ "title": "El aeropuerto pide antecedentes; el puerto, un plan",
+ "actors": "El Ministerio del Interior, que fija los contenidos mínimos de los planes de protección y los aprueba; las autoridades portuarias, que los aplican; el puerto de Barcelona, que cambia de responsable de seguridad; y la Comisión Europea, que prepara un marco común.",
+ "author": "G. Jordan",
+ "kicker": "Análisis · Seguridad portuaria",
+ "status": "publicado",
+ "body_md": "El puerto de Barcelona pondrá su seguridad en manos de una comisaria de los Mossos d'Esquadra, Montserrat Estruch, desde el 1 de febrero, según publicó [Diario del Puerto](https://www.diariodelpuerto.com/maritimo/montserrat-estruch-sera-la-nueva-directora-de-seguridad-corporativa-de-port-de-barcelona-BB27151356) el 23 de diciembre. La víspera, un juez de Valencia había dejado en [libertad provisional](https://www.elperiodicodeaqui.com/valencia/ciudad-de-valencia/libertad-provisional-dos-detenidos-por-caso-spider-en-valencia_100126120_102.html) a dos responsables de la bolsa de estibadores, en una causa abierta sobre la presunta entrada del narcotráfico en esos empleos.\n\nSon hechos distintos: un relevo por jubilación y una investigación penal en la que rige la presunción de inocencia. Los une una laguna de la norma. España escribe con detalle qué debe comprobar antes de dar un pase de aeropuerto. En los puertos lo deja a un plan que no se publica.\n\n## El muelle\n\n**El decreto.** La protección portuaria se rige por el [Real Decreto 1617/2007](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2007-21917), que aplica en España la directiva europea de 2005. Nació contra el terrorismo y alcanza también a las terminales de pasaje. Su artículo 20 resuelve el acceso en una línea: se controla «según lo dispuesto en el correspondiente plan de protección».\n\nLa palabra «antecedentes» sale una sola vez, en el anexo I. Allí se pide que la evaluación de cada puerto identifique al personal «que deba someterse a un control de antecedentes o a una habilitación de seguridad» por trabajar en zonas de alto riesgo. No dice qué puestos son, qué delitos cuentan, quién lo comprueba ni cada cuánto se repite.\n\nDesde fuera tampoco se puede averiguar. El artículo 21 obliga a mantener la confidencialidad de las evaluaciones y los planes. Con la posición de una cámara, el secreto protege. Con la regla que concede o niega un pase de trabajo, deja sin referencia a la empresa y al trabajador.\n\n## El aeropuerto\n\n**El contraste.** El [Programa Nacional de Seguridad para la Aviación Civil](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-814), aprobado en diciembre de 2025 y publicado en enero, sí lo pone por escrito. Quien necesita entrar en la zona restringida solo recibe la acreditación si supera una comprobación de antecedentes reforzada.\n\nEsa comprobación confirma la identidad, revisa los antecedentes penales de al menos cinco años en todos los países de residencia, repasa los empleos y los huecos del currículo y añade la información de inteligencia que las autoridades consideren pertinente. Se repite cada doce meses como máximo. Quien no la supera pierde el pase de inmediato.\n\nTambién hay una lista de delitos. El programa obliga a tener en cuenta, como mínimo, los que la directiva europea sobre datos de pasajeros considera graves. La [ley orgánica](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-10776) que regula esos datos en España incluye entre ellos el tráfico ilícito de estupefacientes. Los de terrorismo excluyen siempre.\n\n>> Una condena por narcotráfico cuenta para trabajar en la zona restringida de un aeropuerto. En un puerto depende de un plan confidencial.\n\n## El límite\n\n**Los datos penales.** Un puerto no puede pedir certificados de penales sin más. La [Ley Orgánica 3/2018](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2018-16673), en su artículo 10, solo permite tratar datos de condenas, fuera de la persecución de delitos, cuando lo ampara una norma europea, la propia ley orgánica u otra con rango de ley. El decreto portuario aplica una directiva y ofrece un apoyo, pero estrecho: no concreta puestos ni delitos. El primer pase denegado que llegue a los tribunales pondrá a prueba ese vacío.\n\n**La escala.** El presidente del puerto de Barcelona cifra su comunidad portuaria en [más de 40.000 profesionales](https://www.diariodelpuerto.com/maritimo/carbonell-los-puertos-estamos-expuestos-pero-eso-no-es-excusa-para-normalizar-el-trafico-ilicito-CA27149469). Comprobarlos a todos cada año no parece viable, y la aviación tampoco lo hace: mira a quien entra sin escolta en la zona restringida. El equivalente en un puerto es mucho menor. Son el patio de contenedores, las puertas y los sistemas que dicen dónde está cada caja y quién puede retirarla.\n\n## El dinero\n\nLos puertos del Estado tienen aprobado invertir [1.567 millones de euros](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes-movilidad-sostenible/paginas/2026/270726-plan-inversiones-puertos-espanoles.aspx) en 2027. A seguridad van 51,2 millones, el 3,3 % según el cálculo de MOTICIAS; a capacidad, 913,8. El dato no permite decir si es poco. Sí recuerda que la regla que falta no espera a ninguna obra.\n\n## Bruselas\n\nLa [Estrategia Portuaria de la UE](https://cyprus.representation.ec.europa.eu/news/commission-launches-eu-industrial-maritime-and-ports-strategies-boost-competitiveness-across-2026-03-04_en), del 4 de marzo, anuncia que la Comisión propondrá un marco para comprobar los antecedentes del personal portuario. No da fecha. El Consejo lo recogió en sus [conclusiones del 8 de junio](https://data.consilium.europa.eu/doc/document/ST-10345-2026-INIT/en/pdf) con un matiz: habla de un marco para facilitar la cooperación entre los Estados miembros.\n\nLeído así, Europa ayudará a intercambiar datos y la decisión de a quién se comprueba seguirá en cada país. Hace falta, porque los antecedentes de quien ha vivido fuera no están en un registro español. Pero España puede empezar antes. En juego está algo más que la carga: por los puertos de la Unión pasan unos [395 millones de viajeros](https://eprs.europarl.europa.eu/contents/publications/EPRS/2026/06/EPRS_BRI(2026)789350.html) al año.\n\n## La llave\n\n**Quién decide.** El mismo decreto de 2007 da al Ministerio del Interior dos funciones que pesan más que cualquier estrategia, en su artículo 5: fija los contenidos mínimos de los planes de protección y aprueba la evaluación y el plan de cada puerto. Interior ve todos los planes y puede pedir lo mismo a todos.\n\nTres decisiones cerrarían la laguna. Qué puestos pasan el filtro. Qué delitos lo bloquean, con el narcotráfico y la corrupción en la lista. Y cada cuánto se repite. A eso habría que sumar un recurso rápido para quien se quede sin pase, porque sin acceso al muelle no hay trabajo. Si la protección de datos exige más rango, las Cortes acaban de constituirse y tienen la legislatura por delante.\n\n## Lo que toca\n\nEl 1 de febrero de 2027 llega la nueva directora al puerto de Barcelona, con los pases y los permisos entre sus funciones; el traspaso acaba el 15 de marzo. La causa de Valencia sigue abierta. La propuesta de la Comisión no tiene día. Ninguna de esas citas resuelve la laguna. La norma común, que depende del Gobierno, no está en ningún calendario.",
+ "section": "analisis",
+ "sources": [
+  {
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2007-21917",
+   "kind": "oficial",
+   "title": "Real Decreto 1617/2007, de medidas para la mejora de la protección de los puertos y del transporte marítimo, artículos 5, 20 y 21 y anexo I",
+   "outlet": "BOE",
+   "accessed": "2026-12-26",
+   "published": "2007-12-20"
+  },
+  {
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-814",
+   "kind": "oficial",
+   "title": "Resolución de 1 de diciembre de 2025: parte pública del Programa Nacional de Seguridad para la Aviación Civil, puntos 1.2.3 y 11.1",
+   "outlet": "BOE",
+   "accessed": "2026-12-26",
+   "published": "2026-01-14"
+  },
+  {
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2020-10776",
+   "kind": "oficial",
+   "title": "Ley Orgánica 1/2020, sobre los datos del Registro de Nombres de Pasajeros: lista de delitos graves",
+   "outlet": "BOE",
+   "accessed": "2026-12-26",
+   "published": "2020-09-17"
+  },
+  {
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2018-16673",
+   "kind": "oficial",
+   "title": "Ley Orgánica 3/2018, de Protección de Datos Personales, artículo 10",
+   "outlet": "BOE",
+   "accessed": "2026-12-26",
+   "published": "2018-12-06"
+  },
+  {
+   "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/transportes-movilidad-sostenible/paginas/2026/270726-plan-inversiones-puertos-espanoles.aspx",
+   "kind": "oficial",
+   "title": "Transportes aprueba un plan de inversiones de más de 1.500 millones de euros en los puertos españoles para 2027",
+   "outlet": "Ministerio de Transportes y Movilidad Sostenible (La Moncloa)",
+   "accessed": "2026-12-26",
+   "published": "2026-07-27"
+  },
+  {
+   "url": "https://cyprus.representation.ec.europa.eu/news/commission-launches-eu-industrial-maritime-and-ports-strategies-boost-competitiveness-across-2026-03-04_en",
+   "kind": "oficial",
+   "title": "Commission launches EU Industrial Maritime and Ports Strategies to boost competitiveness across the maritime sector (en inglés)",
+   "outlet": "Comisión Europea",
+   "accessed": "2026-12-26",
+   "published": "2026-03-04"
+  },
+  {
+   "url": "https://data.consilium.europa.eu/doc/document/ST-10345-2026-INIT/en/pdf",
+   "kind": "oficial",
+   "title": "Conclusiones sobre la Estrategia Portuaria de la UE, documento 10345/26, párrafo 58 (en inglés)",
+   "outlet": "Consejo de la Unión Europea",
+   "accessed": "2026-12-26",
+   "published": "2026-06-09"
+  },
+  {
+   "url": "https://eprs.europarl.europa.eu/contents/publications/EPRS/2026/06/EPRS_BRI(2026)789350.html",
+   "kind": "oficial",
+   "title": "Informe sobre la estrategia portuaria y la estrategia industrial marítima (en inglés)",
+   "outlet": "Servicio de Estudios del Parlamento Europeo",
+   "accessed": "2026-12-26",
+   "published": "2026-06-18"
+  },
+  {
+   "url": "https://www.diariodelpuerto.com/maritimo/montserrat-estruch-sera-la-nueva-directora-de-seguridad-corporativa-de-port-de-barcelona-BB27151356",
+   "kind": "medios",
+   "title": "Montserrat Estruch será la nueva directora de Seguridad Corporativa de Port de Barcelona",
+   "outlet": "Diario del Puerto",
+   "accessed": "2026-12-26",
+   "published": "2026-12-23"
+  },
+  {
+   "url": "https://www.diariodelpuerto.com/maritimo/carbonell-los-puertos-estamos-expuestos-pero-eso-no-es-excusa-para-normalizar-el-trafico-ilicito-CA27149469",
+   "kind": "medios",
+   "title": "Intervención del presidente de Port de Barcelona ante la comunidad portuaria",
+   "outlet": "Diario del Puerto",
+   "accessed": "2026-12-26",
+   "published": "2026-12-22"
+  },
+  {
+   "url": "https://www.elperiodicodeaqui.com/valencia/ciudad-de-valencia/libertad-provisional-dos-detenidos-por-caso-spider-en-valencia_100126120_102.html",
+   "kind": "medios",
+   "title": "Libertad provisional para dos de los detenidos en la causa sobre la estiba de Valencia",
+   "outlet": "El Periódico de Aquí (EFE)",
+   "accessed": "2026-12-26",
+   "published": "2026-12-22"
+  }
+ ],
+ "submodo": "puertos",
+ "summary": "España comprueba cada año los antecedentes de quien entra sin escolta en la zona restringida de un aeropuerto. En los puertos, el decreto de 2007 solo pide que cada evaluación señale a quién comprobar. La causa abierta en Valencia y la estrategia europea dejan esa diferencia a la vista.",
+ "campaign": null,
+ "featured": 0,
+ "key_data": [
+  {
+   "label": "Repetición de la comprobación en la aviación",
+   "value": "cada 12 meses como máximo",
+   "source": "BOE-A-2026-814, punto 11.1.7"
+  },
+  {
+   "label": "Antecedentes penales que se revisan en la aviación",
+   "value": "al menos 5 años, en todos los países de residencia",
+   "source": "BOE-A-2026-814, punto 11.1.3"
+  },
+  {
+   "label": "Menciones a los antecedentes en el decreto portuario",
+   "value": "una, en el anexo I",
+   "source": "Real Decreto 1617/2007"
+  },
+  {
+   "label": "Seguridad en el plan de inversiones portuarias de 2027",
+   "value": "51,2 millones de euros de 1.567",
+   "source": "Ministerio de Transportes, 27-7-2026"
+  },
+  {
+   "label": "Comunidad portuaria de Barcelona",
+   "value": "más de 40.000 profesionales",
+   "source": "Diario del Puerto, 22-12-2026"
+  },
+  {
+   "label": "Viajeros en los puertos de la UE",
+   "value": "unos 395 millones al año",
+   "source": "Servicio de Estudios del Parlamento Europeo, 18-6-2026"
+  }
+ ],
+ "key_fact": "En la aviación, la comprobación de antecedentes reforzada se repite cada doce meses como máximo; el decreto portuario no fija plazo",
+ "subtitle": "La norma española dice qué hay que comprobar antes de dar un pase de aeropuerto; en los muelles lo deja a un plan confidencial de cada puerto",
+ "timeline": [
+  {
+   "date": "2007-12-20",
+   "text": "El BOE publica el Real Decreto 1617/2007, de protección de los puertos"
+  },
+  {
+   "date": "2026-01-14",
+   "text": "El BOE publica la actualización del programa de seguridad de la aviación civil"
+  },
+  {
+   "date": "2026-03-04",
+   "text": "La Comisión Europea presenta la Estrategia Portuaria y anuncia un marco de antecedentes"
+  },
+  {
+   "date": "2026-06-08",
+   "text": "El Consejo de la UE aprueba sus conclusiones sobre la estrategia"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Un juez de Valencia deja en libertad provisional a dos responsables de la bolsa de estibadores"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Se conoce el relevo en la seguridad del puerto de Barcelona"
+  },
+  {
+   "date": "2027-02-01",
+   "text": "La nueva directora de seguridad empieza en el puerto de Barcelona"
+  },
+  {
+   "date": "2027-03-15",
+   "text": "Termina el traspaso con su antecesor"
+  }
+ ],
+ "relevance": "ALTA",
+ "seo_title": "Antecedentes en los puertos: lo que no dice la norma",
+ "subsector": "marítimo",
+ "event_date": "2026-12-23",
+ "fiabilidad": "primaria",
+ "author_note": "El editor jefe de MOTICIAS es cofundador de Movenbus, operador de transporte de viajeros. MOTICIAS no cubre operaciones propias de Movenbus y declara esta relación en toda pieza que toque su mercado.",
+ "author_role": "Redactor responsable",
+ "importancia": 4,
+ "review_note": "Crítica por prudencia: cita una investigación judicial abierta en Valencia, sin nombrar a los investigados y con la presunción de inocencia. La tesis se apoya en los artículos citados del BOE; el 3,3 % es cálculo propio.",
+ "territorios": [
+  "estado",
+  "ue",
+  "cataluna"
+ ],
+ "published_at": "2026-12-26T07:38:00+01:00",
+ "relevance_for": "Autoridades portuarias, terminales de contenedores, ferris y cruceros, empresas estibadoras, centros portuarios de empleo, sindicatos y responsables de protección.",
+ "published_time": "07:38",
+ "tipo_contenido": "editorial",
+ "seo_description": "España exige antecedentes para el pase de aeropuerto. En los puertos lo deja a un plan confidencial. Qué dice cada norma y qué prepara Bruselas.",
+ "taxonomia_manual": true,
+ "motivo_importante": null,
+ "importancia_agente": 4
+}

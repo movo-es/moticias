@@ -1,0 +1,146 @@
+{
+ "date": "2026-12-26",
+ "number": 50,
+ "ticker": [
+  {
+   "ref": "BOE-A-2025-25961",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25961",
+   "text": "Las autopistas de SEITT suben un 2 % cada enero hasta 2032"
+  },
+  {
+   "ref": "BOE-A-2026-27224",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27224",
+   "text": "La Audiencia Nacional anula seis puntos del convenio de Ryanair"
+  },
+  {
+   "ref": "BOE-A-2026-27223",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27223",
+   "text": "Enaire y sus controladores añaden medidas de igualdad a su convenio"
+  },
+  {
+   "ref": "BOE-A-2026-27044",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27044",
+   "text": "España crea la Tarjeta Europea de Discapacidad y la de estacionamiento"
+  },
+  {
+   "ref": "BOE-B-2026-42323",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42323",
+   "text": "Barcelona busca socio para electrificar los muelles del puerto"
+  },
+  {
+   "ref": "BOE-A-2026-27037",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27037",
+   "text": "Publicada la convalidación de los descuentos del transporte para 2027"
+  },
+  {
+   "ref": "BOE-B-2026-42317",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42317",
+   "text": "Cambia el pliego del Bus Nàutic de Eivissa"
+  },
+  {
+   "ref": "BOE-B-2026-42230",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42230",
+   "text": "Defensa contrata autocares discrecionales por un millón de euros"
+  },
+  {
+   "ref": "BOE-B-2026-42313",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42313",
+   "text": "Tarragona aprueba las condiciones del servicio de barqueo"
+  },
+  {
+   "ref": "BOE-B-2026-42318",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42318",
+   "text": "Adif expone la relación de terrenos para estabilizar dos taludes de la línea 780"
+  }
+ ],
+ "lead_id": "los-peajes-subiran-el-1-de-enero-2-radiales-4-5-concesiones-k3tb",
+ "document": {
+  "ref": "Acuerdo del Consejo de Ministros de 9-12-2025 (BOE-A-2025-25961)",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25961",
+  "date": "2025-12-18",
+  "title": "Lo que subirán cada año las autopistas de SEITT hasta 2032",
+  "kicker": "Documento del día · Acuerdo",
+  "source": "Boletín Oficial del Estado",
+  "summary": "Fija un aumento máximo del 2 % cada enero, de 2026 a 2032.\nVale para las radiales de Madrid, la M-12, la AP-36, la AP-41 y la AP-7 Cartagena-Vera.\nDa la tarifa por kilómetro de cada tipo de vehículo, autocares incluidos.\nMantiene a cero euros la circunvalación de Alicante.\nNo alcanza a las autopistas en concesión, que siguen la fórmula de la Ley 14/2000."
+ },
+ "boe_range": [
+  "2026-12-26",
+  "2026-12-26"
+ ],
+ "closed_at": "07:43",
+ "boe_series": {
+  "2026-12-11": {
+   "lic": 5,
+   "disp": 2,
+   "total": 10
+  },
+  "2026-12-12": {
+   "lic": 0,
+   "disp": 3,
+   "total": 4
+  },
+  "2026-12-14": {
+   "lic": 18,
+   "disp": 1,
+   "total": 27
+  },
+  "2026-12-15": {
+   "lic": 11,
+   "disp": 4,
+   "total": 29
+  },
+  "2026-12-16": {
+   "lic": 5,
+   "disp": 0,
+   "total": 12
+  },
+  "2026-12-17": {
+   "lic": 21,
+   "disp": 2,
+   "total": 25
+  },
+  "2026-12-18": {
+   "lic": 7,
+   "disp": 2,
+   "total": 15
+  },
+  "2026-12-19": {
+   "lic": 0,
+   "disp": 4,
+   "total": 4
+  },
+  "2026-12-21": {
+   "lic": 21,
+   "disp": 8,
+   "total": 32
+  },
+  "2026-12-22": {
+   "lic": 17,
+   "disp": 4,
+   "total": 30
+  },
+  "2026-12-23": {
+   "lic": 9,
+   "disp": 8,
+   "total": 25
+  },
+  "2026-12-24": {
+   "lic": 13,
+   "disp": 5,
+   "total": 39
+  },
+  "2026-12-25": {
+   "lic": 0,
+   "disp": 2,
+   "total": 2
+  },
+  "2026-12-26": {
+   "lic": 0,
+   "disp": 0,
+   "total": 0
+  }
+ },
+ "analysis_id": "el-aeropuerto-pide-antecedentes-el-puerto-un-plan-v6qd",
+ "ticker_label": "Boletines",
+ "note_metodologica": "Edición nº 50 de MOTICIAS, cerrada a las 07:43 (CET) del sábado 26 de diciembre de 2026. Seis piezas: cinco noticias y un análisis. Se ha barrido el BOE del 26 de diciembre (núm. 320), que no trae ninguna referencia del sector; por eso hoy no hay boletines nuevos y el teletipo reúne los de días anteriores. Fuentes primarias abiertas en esta sesión: el acuerdo del Consejo de Ministros con las tarifas de las autopistas que gestiona el Estado, la Ley 14/2000 y el Real Decreto-ley 20/2022; el decreto de protección de los puertos, el programa de seguridad de la aviación civil, la ley de datos de pasajeros y la de protección de datos; el plan de inversiones de los puertos para 2027; la estrategia portuaria europea y las conclusiones del Consejo de la Unión; el anuncio europeo de licitación de la T2 de Barcelona y la nota de julio del gestor de aeropuertos; la nota de la empresa municipal de autobuses de Madrid y el plano del consorcio de transportes; y la ficha oficial de la tarjeta de transporte de Castilla y León. Se apoyan en medios citados en el texto, a falta de la nota original, la adjudicación de la T2 de Barcelona, la presentación de la aplicación de Castilla y León y el nombramiento en el puerto de Barcelona. La subida prevista en las autopistas en concesión es una estimación publicada por la prensa: la orden con las tarifas no consta a la hora del cierre. Son cálculos de la redacción, y así se dice, el coste por cien kilómetros de un autocar y de un camión y la parte de la inversión portuaria que va a seguridad. La presentación de la aplicación se conoció el 21 de diciembre y la adjudicación de la T2 es del 22; las dos piezas dicen su fecha. El análisis corresponde al ámbito Marítimo y puertos, según la rotación; cita una investigación judicial abierta, en la que rige la presunción de inocencia, y lleva la declaración de intereses. La búsqueda de noticias y los borradores se apoyan en inteligencia artificial bajo supervisión editorial."
+}

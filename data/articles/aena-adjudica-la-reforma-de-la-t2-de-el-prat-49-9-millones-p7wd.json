@@ -1,0 +1,157 @@
+{
+ "id": "aena-adjudica-la-reforma-de-la-t2-de-el-prat-49-9-millones-p7wd",
+ "geo": {
+  "lat": 41.303,
+  "lon": 2.0777,
+  "place": "Aeropuerto de Barcelona-El Prat, Terminal 2"
+ },
+ "why": "La T2 mueve el 35 % de la actividad del aeropuerto, unos 20 millones de pasajeros en 2025. Se reforma por dentro mientras la ampliación de El Prat, que es otro proyecto, espera a 2029.",
+ "date": "2026-12-26",
+ "kind": "noticia",
+ "modo": "aire",
+ "next": "Falta formalizar el contrato, que abre el plazo de 20 meses. No se ha publicado la fecha de inicio de la obra ni los anuncios de licitación de Menorca.",
+ "risk": "rutinaria",
+ "tags": [
+  "Aena",
+  "aeropuerto de Barcelona-El Prat",
+  "Acciona",
+  "Temocsa",
+  "aeropuerto de Menorca",
+  "DORA 2027-2031"
+ ],
+ "image": {
+  "alt": "Fachada de la Terminal 2A del aeropuerto de Barcelona-El Prat, en 2019 (imagen de archivo)",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Terminal_2A_Aeropuerto_Barcelona-El_Prat.jpg/1280px-Terminal_2A_Aeropuerto_Barcelona-El_Prat.jpg",
+  "credit": "Azulino",
+  "source": "https://commons.wikimedia.org/wiki/File:Terminal_2A_Aeropuerto_Barcelona-El_Prat.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "medio": "aire",
+ "modos": [
+  "aeropuertos"
+ ],
+ "temas": [
+  "infraestructuras",
+  "concesiones"
+ ],
+ "title": "Aena adjudica a Acciona y Temocsa la reforma de la T2 de El Prat por 49,9 millones y 20 meses de obra",
+ "actors": "Aena, que adjudica y licita; Acciona Construcción y Temocsa, adjudicatarias; y las aerolíneas que operan en la T2, que seguirá abierta durante las obras.",
+ "amount": "49,9 millones de euros",
+ "author": "G. Jordan",
+ "kicker": "Infraestructuras · Aeropuertos",
+ "status": "publicado",
+ "body_md": "El consejo de administración de Aena adjudicó el martes 22 de diciembre la adecuación de la Terminal 2 de Barcelona-El Prat a Acciona Construcción y Temocsa. Son 49,9 millones de euros y 20 meses de trabajo, según el diario [Ara](https://es.ara.cat/economia/aerolineas/aena-adjudica-obras-50-m-t2-prat_1_5951623.html) y [Fly News](https://fly-news.es/aeropuerto/aena-renovacion-barcelona-lanzarote-menorca-tenerife-sur/), que citan a la empresa. MOTICIAS no ha localizado la nota de Aena de ese día.\n\n## Qué se renueva\n\nEl contrato es la fase IIB de la adecuación. En la T2A cambian la zona de facturación y la recogida de equipajes. En la T2B, las salidas y las llegadas. También se renuevan los filtros de seguridad Intermodal y Olímpica, la iluminación y el cableado informático.\n\nNo es una ampliación. El programa completo de la T2 suma [153,4 millones](https://www.aena.es/doc/detalleprensa/260717-bcn-actuaciones-t2.pdf) entre 2027 y 2031 y mantiene la capacidad de la terminal, según explicó Aena en [julio](https://es.ara.cat/economia/aerolineas/aena-invertira-153-millones-remodelacion-integral-t2-prat_1_5801136.html). La T2 reúne el 35 % de la actividad del aeropuerto: unos 20 millones de pasajeros en 2025.\n\n## El precio decide\n\nEl [anuncio de licitación](https://ted.europa.eu/es/notice/151965-2026/pdf), del 4 de marzo, fijaba un valor estimado de 56,05 millones, sin IVA, y un solo criterio de adjudicación: el precio, con todos los puntos. La adjudicación queda unos seis millones por debajo, siempre que la cifra conocida tampoco lleve IVA, algo que las informaciones no aclaran.\n\n## Menorca, un paso antes\n\nEl mismo consejo aprobó sacar a concurso dos contratos para remodelar el aeropuerto de Menorca, según Fly News. Uno es la asistencia técnica para redactar el proyecto, que incluye la torre de control: 7,9 millones y 36 meses. El otro, la gestión y la dirección de la obra: 14,2 millones y 60 meses. El plan amplía la facturación, añade una segunda cinta de equipajes y sube del 50 % al 75 % las puertas de embarque con pasarela.\n\nLas licitaciones de Barajas, Tenerife Sur y Lanzarote, aprobadas ese mismo día, las contó MOTICIAS el 23 y el 24 de diciembre.\n\n## Lo que falta\n\nLa formalización del contrato de la T2, que pone en marcha los 20 meses, y la fecha de inicio, que no se ha publicado. La ampliación de El Prat va por otro camino: Aena quiere empezarla en 2029.",
+ "doc_ref": "TED 151965-2026",
+ "section": "aire",
+ "sources": [
+  {
+   "url": "https://ted.europa.eu/es/notice/151965-2026/pdf",
+   "kind": "oficial",
+   "title": "Anuncio 151965-2026: adecuación de la Terminal T2 del aeropuerto Josep Tarradellas Barcelona-El Prat",
+   "outlet": "TED (Diario Oficial de la UE)",
+   "accessed": "2026-12-26",
+   "published": "2026-03-04"
+  },
+  {
+   "url": "https://www.aena.es/doc/detalleprensa/260717-bcn-actuaciones-t2.pdf",
+   "kind": "oficial",
+   "title": "Actuaciones en la Terminal T2 de Barcelona-El Prat",
+   "outlet": "Aena",
+   "accessed": "2026-12-26",
+   "published": "2026-07-17"
+  },
+  {
+   "url": "https://es.ara.cat/economia/aerolineas/aena-adjudica-obras-50-m-t2-prat_1_5951623.html",
+   "kind": "medios",
+   "title": "Aena adjudica obras por 50 millones en la T2 de El Prat",
+   "outlet": "Ara",
+   "accessed": "2026-12-26",
+   "published": "2026-12-22"
+  },
+  {
+   "url": "https://fly-news.es/aeropuerto/aena-renovacion-barcelona-lanzarote-menorca-tenerife-sur/",
+   "kind": "medios",
+   "title": "Renovación de los aeropuertos de Barcelona, Lanzarote, Menorca y Tenerife Sur",
+   "outlet": "Fly News",
+   "accessed": "2026-12-26",
+   "published": "2026-12-23"
+  },
+  {
+   "url": "https://es.ara.cat/economia/aerolineas/aena-invertira-153-millones-remodelacion-integral-t2-prat_1_5801136.html",
+   "kind": "medios",
+   "title": "La T2 se renueva: así será la remodelación integral de la terminal",
+   "outlet": "Ara",
+   "accessed": "2026-12-26",
+   "published": "2026-07-17"
+  }
+ ],
+ "submodo": "aeropuertos",
+ "summary": "El consejo de administración de Aena adjudicó el 22 de diciembre la fase IIB de la adecuación de la Terminal 2 de Barcelona-El Prat a Acciona Construcción y Temocsa por 49,9 millones de euros y 20 meses. Renueva la facturación y la recogida de equipajes de la T2A, las salidas y llegadas de la T2B y dos filtros de seguridad. Forma parte de un programa de 153,4 millones hasta 2031 que no aumenta la capacidad. Para Menorca, Aena saca a concurso el proyecto y la dirección de la obra.",
+ "campaign": null,
+ "deadline": null,
+ "featured": 2,
+ "key_data": [
+  {
+   "label": "Adjudicación de la fase IIB de la T2",
+   "value": "49,9 millones de euros y 20 meses",
+   "source": "Ara, 22-12-2026"
+  },
+  {
+   "label": "Valor estimado en la licitación",
+   "value": "56.050.077,95 €, sin IVA",
+   "source": "TED 151965-2026, 4-3-2026"
+  },
+  {
+   "label": "Programa de la T2 entre 2027 y 2031",
+   "value": "153,4 millones de euros",
+   "source": "Aena, 17-7-2026"
+  },
+  {
+   "label": "Peso de la T2 en El Prat",
+   "value": "35 % de la actividad, unos 20 millones de pasajeros",
+   "source": "Ara, 17-7-2026"
+  },
+  {
+   "label": "Menorca: proyecto y dirección de obra",
+   "value": "7,9 y 14,2 millones de euros",
+   "source": "Fly News, 23-12-2026"
+  }
+ ],
+ "key_fact": "49,9 millones de euros y 20 meses de obra en la T2 de Barcelona-El Prat",
+ "reg_kind": "adjudicación",
+ "subtitle": "El precio era el único criterio del concurso; la obra renueva facturación, equipajes y controles sin añadir capacidad",
+ "timeline": [
+  {
+   "date": "2026-03-04",
+   "text": "Se publica la licitación en el diario oficial europeo"
+  },
+  {
+   "date": "2026-07-17",
+   "text": "Aena presenta el programa de reforma de la T2"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "El consejo de Aena adjudica la fase IIB"
+  }
+ ],
+ "authority": "Aena",
+ "relevance": "ALTA",
+ "seo_title": "Aena adjudica la reforma de la T2 de El Prat",
+ "subsector": "aéreo",
+ "event_date": "2026-12-22",
+ "fiabilidad": "secundaria",
+ "author_role": "Redactor responsable",
+ "importancia": 4,
+ "review_note": "Rutinaria: dos medios coinciden en importe, plazo y adjudicatario; el anuncio europeo de licitación y la nota de Aena de julio son fuentes oficiales. La nota del 22-12 no se localizó. Lo de Menorca sale de un solo medio y va atribuido.",
+ "territorios": [
+  "cataluna",
+  "baleares"
+ ],
+ "published_at": "2026-12-26T07:38:00+01:00",
+ "relevance_for": "Constructoras e ingenierías que trabajan para Aena, aerolíneas y empresas de asistencia en tierra de la T2, concesionarios comerciales y operadores de autobús con parada en El Prat.",
+ "published_time": "07:38",
+ "tipo_contenido": "noticia",
+ "seo_description": "Acciona y Temocsa renovarán la T2 de Barcelona-El Prat por 49,9 millones y 20 meses. Qué zonas cambian y qué prepara Aena en Menorca.",
+ "taxonomia_manual": true,
+ "importancia_agente": 4
+}
