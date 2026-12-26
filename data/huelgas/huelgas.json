@@ -100,18 +100,17 @@
     "2026-12-25",
     "2027-01-01"
    ],
-   "cuando": "Paros parciales: 25 de diciembre y 1 de enero",
+   "cuando": "Queda un día de paros parciales: el viernes 1 de enero",
    "horario": [
-    "Viernes 25 de diciembre, de 13.00 a 17.00",
     "Viernes 1 de enero, de 1.00 a 3.00 y de 7.00 a 9.00"
    ],
    "para": "Unos 180 vigilantes de Prosegur e I-SEC. No es una huelga del personal de los trenes",
    "convocan": "LSB-USO y CCOO",
    "motivo": "Más protección frente a las agresiones y mejoras salariales.",
    "minimos": {
-    "texto": "90 % del servicio de seguridad, fijado por el Gobierno Vasco. Los sindicatos lo rechazan.",
-    "url": "https://elfolio.es/huelga-metro-bilbao-servicios-minimos-90-por-ciento/",
-    "fuente": "El Folio",
+    "texto": "90 % del servicio de seguridad, fijado por el Gobierno Vasco. Los sindicatos lo han recurrido ante el Tribunal Superior de Justicia del País Vasco.",
+    "url": "https://www.eldiario.es/euskadi/vigilantes-seguridad-metro-bilbao-paran-nuevo-agresiones-dias-navidad-ano-nuevo_1_13757014.html",
+    "fuente": "elDiario.es",
     "oficial": false
    },
    "falta": null,
@@ -120,6 +119,11 @@
      "nombre": "LSB-USO",
      "url": "https://lsb-uso.com/2026/11/huelga-vigilantes-metro-bilbao/",
      "tipo": "sindicato"
+    },
+    {
+     "nombre": "elDiario.es",
+     "url": "https://www.eldiario.es/euskadi/vigilantes-seguridad-metro-bilbao-paran-nuevo-agresiones-dias-navidad-ano-nuevo_1_13757014.html",
+     "tipo": "prensa"
     }
    ],
    "pieza": null,
