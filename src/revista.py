@@ -21,6 +21,7 @@ import subprocess
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -117,6 +118,37 @@ def medio(a):
 
 def url(a):
     return "%s/%s/" % (WEB, a["id"])
+
+
+ICONOS = {
+    "compartir": '<circle cx="6" cy="12" r="3"/><circle cx="18" cy="5.5" r="3"/><circle cx="18" cy="18.5" r="3"/><path d="M8.6 10.6l6.8-3.7M8.6 13.4l6.8 3.7"/>',
+    "Correo": '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7.5l9 6 9-6"/>',
+    "LinkedIn": '<rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="M8 11v5.5M8 7.4v.1M12 16.5V11M16 16.5v-3.3a2 2 0 0 0-4 0"/>',
+    "X": '<path d="M4 4l11.7 16H20L8.3 4zM4 20l6.8-7.5M13.2 10.8L19.5 4"/>',
+    "Facebook": '<path d="M7 10v4h3v7h4v-7h3l1-4h-4V8a1 1 0 0 1 1-1h3V3h-3a5 5 0 0 0-5 5v2z"/>',
+    "WhatsApp": '<path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9z"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/>',
+}
+
+
+def icono(n):
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">%s</svg>' % ICONOS[n]
+
+
+def enlaces_compartir(a):
+    """Dónde se puede compartir una pieza: siempre su página de moticias.com, sin rastreadores. Quien comparte lo escribe y lo manda."""
+    q = lambda s: urllib.parse.quote(s, safe="")  # noqa: E731
+    u, t = q(url(a)), q(a["title"])
+    return [("Correo", "mailto:?subject=%s&body=%s%%0A%%0A%s" % (q("MOTICIAS: ") + t, t, u)),
+            ("LinkedIn", "https://www.linkedin.com/sharing/share-offsite/?url=" + u),
+            ("X", "https://x.com/intent/post?text=%s&url=%s" % (t, u)),
+            ("Facebook", "https://www.facebook.com/sharer/sharer.php?u=" + u),
+            ("WhatsApp", "https://wa.me/?text=%s%%20%s" % (t, u))]
+
+
+def compartir(a):
+    """El icono de compartir y, a su lado, correo y redes: cada uno se pulsa en el PDF."""
+    return '<span class="comp">%s%s</span>' % (icono("compartir"), "".join(
+        '<a href="%s" title="Compartir por %s" aria-label="Compartir por %s">%s</a>' % (E(h), n, n, icono(n)) for n, h in enlaces_compartir(a)))
 
 
 def _baja(s, intentos=4):
@@ -423,7 +455,7 @@ def p_articulo(p, a, num):
     voz, m = p["tipo"] == "voz", medio(a)
     sec = "La voz del editor" if voz else p.get("seccion") or MEDIOS[m][0]
     cls = "pag %s" % ("voz" if voz else m if m != "varios" else "")
-    firma = '<p class="firma">%s <span>· %s · %s</span></p>' % (E(a["author"]), E(a.get("author_role") or ""), E(larga(fecha(a["date"]), False)))
+    firma = '<div class="firma"><p>%s <span>· %s · %s</span></p>%s</div>' % (E(a["author"]), E(a.get("author_role") or ""), E(larga(fecha(a["date"]), False)), compartir(a))
     f = foto(a) if p.get("foto", True) else None
     if voz:
         cab = ('<header class="cab"><div class="sello">La voz del editor<span>Opinión</span></div><h1>%s</h1><p class="sub">%s</p>%s</header>' % (E(a["title"]), E(a["subtitle"]), firma))
@@ -516,7 +548,7 @@ def semanal(n):
                     c += '<h3 style="--c:%s">%s</h3>' % (col, nom)
                 for x in ps:
                     a = arts[x["pieza"]]
-                    c += '<a data-quitable="%d" href="%s"><b>%s</b><p>%s</p></a>' % (x.get("orden", 1), E(url(a)), E(x.get("titular") or a["title"]), E(frases(a["summary"], x.get("largo", 230))))
+                    c += '<div class="bv" data-quitable="%d"><a href="%s"><b>%s</b><p>%s</p></a>%s</div>' % (x.get("orden", 1), E(url(a)), E(x.get("titular") or a["title"]), E(frases(a["summary"], x.get("largo", 230))), compartir(a))
             out.append('<section class="pag" data-id="breves">%s<h1 class="titpag">%s</h1><p class="entr">%s</p><div class="breves ajusta" data-nombre="breves">%s</div>%s</section>' % (carril("La semana en breve"), E(p["titulo"]), E(p["entradilla"]), c, pie(num["pie"])))
         elif t == "agenda":
             ag = {x["id"]: x for x in _carpeta("agenda")}
@@ -568,7 +600,8 @@ def diario(d, h):
         if i < 3 and s not in vistas and foto(a):
             vistas.add(s)
             im = '<img src="file://%s" alt="%s">' % (E(foto(a)), E(a["image"]["alt"]))
-        seg += '<a href="%s" style="--c:%s">%s<span class="k">%s</span><h2>%s</h2><p>%s</p></a>' % (E(url(a)), MEDIOS[medio(a)][1], im, E((a.get("kicker") or "").split(" · ")[-1]), E(a["title"]), E(frases(a["summary"], 215 if i < 3 else 250)))
+        seg += '<div class="sg" style="--c:%s">%s<div class="fk"><span class="k">%s</span>%s</div><a href="%s"><h2>%s</h2><p>%s</p></a></div>' % (
+            MEDIOS[medio(a)][1], '<a href="%s">%s</a>' % (E(url(a)), im) if im else "", E((a.get("kicker") or "").split(" · ")[-1]), compartir(a), E(url(a)), E(a["title"]), E(frases(a["summary"], 215 if i < 3 else 250)))
     fl = foto(lead)
     con_foto = [lead] * bool(fl) + [a for a in resto[:3] if foto(a)]
     cif = GE.cifras_clave(lead)
@@ -582,18 +615,18 @@ def diario(d, h):
     if tira:
         tira = '<a class="k" href="%s">En cifras · %s</a>%s' % (E(url(otro)), E((otro.get("kicker") or "").split(" · ")[-1]), tira)
     p1 = ('<section class="pag diario">%s<header class="dcab">%s<div><b>El diario de la mañana</b>%s<br>Edición n.º %s · cierre %s</div></header>'
-          '<div class="lead%s">%s<div><span class="k">%s</span><h1><a href="%s">%s</a></h1><p>%s</p></div></div>'
+          '<div class="lead%s">%s<div><div class="fk"><span class="k">%s</span>%s</div><h1><a href="%s">%s</a></h1><p>%s</p></div></div>'
           '<div class="tira">%s</div><div class="seg">%s</div>%s</section>') % (
         carril(DIAS[d.weekday()]), MARCA, E(larga(d)), E(ed.get("number")), E(ed.get("closed_at") or h.strftime("%H:%M")),
         "" if fl else " sinfoto",
         '<figure class="foto"><img src="file://%s" alt="%s"><figcaption>%s</figcaption></figure>' % (E(fl), E(lead["image"]["alt"]), E(credito(lead))) if fl else "",
-        E(lead["kicker"]), E(url(lead)), E(lead["title"]), E(lead["summary"]), tira, seg, pie("MOTICIAS · www.moticias.com"))
+        E(lead["kicker"]), compartir(lead), E(url(lead)), E(lead["title"]), E(lead["summary"]), tira, seg, pie("MOTICIAS · www.moticias.com"))
     izq = ""
     if ana:
         cita = re.search(r"^>>?\s*(.+)$", ana["body_md"], re.M)
-        izq += '<div class="ana"><span class="k">%s · %s</span><h2><a href="%s">%s</a></h2><p>%s</p>%s</div>' % (
-            "La voz del editor" if ana["kind"] == "opinion" else "El análisis", E(ana["author"]), E(url(ana)), E(ana["title"]), E(ana["summary"]), '<p class="cita">%s</p>' % linea(cita.group(1)) if cita else "")
-    bre = "".join('<a class="it" data-quitable="%d" href="%s"><i style="--c:%s"></i><b>%s.</b> %s</a>' % (i, E(url(a)), MEDIOS[medio(a)][1], E(a["title"].rstrip(".")), E(frases(a["summary"], 120))) for i, a in enumerate(resto[6:]))
+        izq += '<div class="ana"><div class="fk"><span class="k">%s · %s</span>%s</div><h2><a href="%s">%s</a></h2><p>%s</p>%s</div>' % (
+            "La voz del editor" if ana["kind"] == "opinion" else "El análisis", E(ana["author"]), compartir(ana), E(url(ana)), E(ana["title"]), E(ana["summary"]), '<p class="cita">%s</p>' % linea(cita.group(1)) if cita else "")
+    bre = "".join('<div class="it" data-quitable="%d"><a href="%s"><i style="--c:%s"></i><b>%s.</b> %s</a> %s</div>' % (i, E(url(a)), MEDIOS[medio(a)][1], E(a["title"].rstrip(".")), E(frases(a["summary"], 120)), compartir(a)) for i, a in enumerate(resto[6:]))
     if bre:
         izq += '<div><h4>En breve</h4><div class="bre">%s</div></div>' % bre
     doc = ed.get("document") or {}

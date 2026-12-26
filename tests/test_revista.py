@@ -41,6 +41,17 @@ class Revista(unittest.TestCase):
         for f in glob.glob(os.path.join(ROOT, "revista", "*.css")) + glob.glob(os.path.join(ROOT, "revista", "portadas", "*.svg")) + [os.path.join(ROOT, "src", "revista.py")]:
             self.assertIsNone(re.search(r"#(e9b532|0f1f33|2b7a8c|c8452d)", open(f, encoding="utf-8").read(), re.I), f)
 
+    def test_cada_pieza_se_puede_compartir_por_correo_linkedin_y_redes(self):
+        a = {"id": "x", "title": "Un 25 % más & «obras»", "slug": "x"}
+        e = dict(R.enlaces_compartir(a))
+        self.assertEqual(list(e), ["Correo", "LinkedIn", "X", "Facebook", "WhatsApp"])
+        self.assertTrue(e["Correo"].startswith("mailto:?subject="))  # sin destinatario: lo pone quien comparte
+        from urllib.parse import quote
+        for h in e.values():
+            self.assertIn(quote(R.url(a), safe=""), h)
+            self.assertNotRegex(h, r"[\s«»]|%(?![0-9A-F]{2})")
+        self.assertEqual(R.compartir(a).count("<a "), 5)
+
     def test_ninguna_direccion_de_correo_en_la_revista(self):
         fs = glob.glob(os.path.join(ROOT, "revista", "*.*")) + glob.glob(os.path.join(ROOT, "revista", "numeros", "*"))
         for f in fs + [os.path.join(ROOT, "src", "revista.py"), os.path.join(ROOT, ".claude", "commands", "revista.md")]:
