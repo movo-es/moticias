@@ -39,6 +39,18 @@ class Datos(unittest.TestCase):
 
 
 class Estados(unittest.TestCase):
+    def test_la_resolucion_sola_no_prueba_que_siga(self):
+        r = [{"nombre": "Resolución", "tipo": "oficial", "url": "https://cdn.transportes.gob.es/x.pdf"}]
+        self.assertIn("no prueba", " ".join(HU.validar(datos(h(fuentes=r)), HOY)))
+        self.assertEqual(HU.validar(datos(h(fuentes=r + F)), HOY), [])
+        self.assertEqual(HU.validar(datos(h(fuentes=r, estado="desconvocada")), HOY), [])
+
+    def test_dice_si_una_lista_no_se_abria(self):
+        d = datos(h())
+        self.assertNotIn("no se abrían", HU.construir(d, HOY)["html"])
+        d["notas"] = {"fuentes": "Las listas no se abrían."}
+        self.assertIn("Las listas no se abrían.", HU.construir(d, HOY)["html"])
+
     def test_avanza_solo_con_la_fecha(self):
         self.assertEqual([HU.estado(h(), x) for x in (HOY, D(2026, 12, 28), D(2027, 1, 10), D(2027, 1, 11))], ["convocada", "en_marcha", "en_marcha", "terminada"])
 

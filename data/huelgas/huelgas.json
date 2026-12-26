@@ -1,7 +1,8 @@
 {
- "revisada_el": "2026-12-25",
+ "revisada_el": "2026-12-26",
  "notas": {
-  "tierra": "En los trenes de España, el Ministerio de Transportes no ha publicado servicios mínimos de ninguna huelga para diciembre ni enero."
+  "tierra": "En los trenes de España no nos consta ninguna huelga convocada para lo que queda de diciembre ni para enero.",
+  "fuentes": "El 26 de diciembre no se abrían las listas de servicios mínimos del Ministerio: hemos comprobado cada huelga en su resolución, en la web de quien la convoca o en la prensa."
  },
  "huelgas": [
   {
@@ -31,7 +32,7 @@
     }
    ],
    "pieza": "siete-sindicatos-convocan-huelga-indefinida-en-el-autobus-y-h8c2",
-   "comprobada_el": "2026-12-25"
+   "comprobada_el": "2026-12-26"
   },
   {
    "id": "tranvia-de-zaragoza",
@@ -122,7 +123,7 @@
     }
    ],
    "pieza": null,
-   "comprobada_el": "2026-12-25",
+   "comprobada_el": "2026-12-26",
    "lugar_corto": "Bilbao"
   },
   {
@@ -229,10 +230,15 @@
      "nombre": "Resolución del Ministerio",
      "url": "https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/56_26-12-01--resolucion_huelga_saerco_vi.pdf",
      "tipo": "oficial"
+    },
+    {
+     "nombre": "Aeropuertos en Red",
+     "url": "https://www.aeropuertosenred.com/noticias/aeropuerto-barcelona/las-huelgas-que-afectan-a-los-aeropuertos-espanoles-esta-navidad/",
+     "tipo": "prensa"
     }
    ],
    "pieza": "ocho-torres-de-control-pasan-la-navidad-en-huelga-transportes-j8pb",
-   "comprobada_el": "2026-12-25",
+   "comprobada_el": "2026-12-26",
    "lugar_corto": "Ocho aeropuertos"
   },
   {
@@ -265,10 +271,15 @@
      "nombre": "Resolución del Ministerio",
      "url": "https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/2026/61-26-12-17--Resoluci%C3%B3n%20GRUPO%20TKE_vi.pdf",
      "tipo": "oficial"
+    },
+    {
+     "nombre": "Aeropuertos en Red",
+     "url": "https://www.aeropuertosenred.com/noticias/aeropuerto-barcelona/las-huelgas-que-afectan-a-los-aeropuertos-espanoles-esta-navidad/",
+     "tipo": "prensa"
     }
    ],
    "pieza": null,
-   "comprobada_el": "2026-12-25"
+   "comprobada_el": "2026-12-26"
   },
   {
    "id": "equipajes-outsmart-barajas",
@@ -305,32 +316,66 @@
      "nombre": "Resolución del Ministerio",
      "url": "https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/2026/60_26-12-11%20--Resoluci%C3%B3n%20OUTSMART%20-SATE-MAD_vi.pdf",
      "tipo": "oficial"
+    },
+    {
+     "nombre": "Aeropuertos en Red",
+     "url": "https://www.aeropuertosenred.com/noticias/aeropuerto-barcelona/las-huelgas-que-afectan-a-los-aeropuertos-espanoles-esta-navidad/",
+     "tipo": "prensa"
     }
    ],
    "pieza": null,
-   "comprobada_el": "2026-12-25"
+   "comprobada_el": "2026-12-26"
+  },
+  {
+   "id": "pasarelas-bilbao",
+   "nombre": "Pasarelas de embarque",
+   "lugar": "Bilbao, aeropuerto de Loiu",
+   "medio": "aire",
+   "estado": "convocada",
+   "inicio": "2026-07-02",
+   "fin": null,
+   "cuando": "Indefinida desde el 2 de julio",
+   "para": "La plantilla de EFS Mantenimiento (Adelte), que maneja las pasarelas",
+   "convocan": "CSIF",
+   "motivo": null,
+   "minimos": null,
+   "falta": "Qué días hay paros y los servicios mínimos de diciembre y enero. El Gobierno Vasco la tenía como activa en su lista del 18 de diciembre.",
+   "fuentes": [
+    {
+     "nombre": "Gobierno Vasco, huelgas activas",
+     "url": "https://www.euskadi.eus/huelgas-activas/web01-a2langiz/es/",
+     "tipo": "oficial"
+    },
+    {
+     "nombre": "Aeropuertos en Red",
+     "url": "https://www.aeropuertosenred.com/noticias/aeropuerto-barcelona/las-huelgas-que-afectan-a-los-aeropuertos-espanoles-esta-navidad/",
+     "tipo": "prensa"
+    }
+   ],
+   "pieza": null,
+   "comprobada_el": "2026-12-26",
+   "lugar_corto": "Bilbao"
   },
   {
    "id": "limpieza-serveo-barajas",
    "nombre": "Limpieza de las terminales T1, T2 y T3",
    "lugar": "Madrid-Barajas",
    "medio": "aire",
-   "estado": "convocada",
+   "estado": "desconvocada",
    "inicio": "2026-11-25",
-   "fin": null,
-   "cuando": "Indefinida desde el 25 de noviembre",
+   "fin": "2026-11-27",
+   "cuando": "Del 25 al 27 de noviembre",
    "para": "319 trabajadores de Serveo. No incluye la limpieza de los aviones",
    "convocan": "El comité de empresa",
    "motivo": null,
-   "minimos": {
-    "texto": "50 % o 25 % de la plantilla, según la tarea. Vigentes hasta el 31 de enero.",
-    "url": "https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/2026/55_26-11-25----resolucion-huelga-serveo-facility-management---mad_vi.pdf",
-    "fuente": "Ministerio de Transportes",
-    "oficial": true,
-    "hasta": "2027-01-31"
-   },
+   "minimos": null,
    "falta": null,
    "fuentes": [
+    {
+     "nombre": "Gacetín Madrid",
+     "url": "https://gacetinmadrid.com/2026/11/28/desconvocada-huelga-limpieza-aeropuerto-madrid-barajas-serveo/",
+     "tipo": "prensa"
+    },
     {
      "nombre": "Resolución del Ministerio",
      "url": "https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/2026/55_26-11-25----resolucion-huelga-serveo-facility-management---mad_vi.pdf",
@@ -338,7 +383,7 @@
     }
    ],
    "pieza": null,
-   "comprobada_el": "2026-12-25"
+   "comprobada_el": "2026-12-26"
   },
   {
    "id": "filtros-el-prat",
@@ -373,7 +418,7 @@
     }
    ],
    "pieza": "aena-espera-133-648-vuelos-en-navidad-y-los-filtros-de-el-p-r8tc",
-   "comprobada_el": "2026-12-25"
+   "comprobada_el": "2026-12-26"
   },
   {
    "id": "navieras-y-estibadoras-valencia",
@@ -397,7 +442,7 @@
     }
    ],
    "pieza": "ccoo-y-ugt-preparan-huelga-en-enero-en-navieras-y-consignata-z5qe",
-   "comprobada_el": "2026-12-25"
+   "comprobada_el": "2026-12-26"
   },
   {
    "id": "autoridad-portuaria-barcelona",
@@ -418,10 +463,15 @@
      "nombre": "Coordinadora",
      "url": "https://www.coordinadora.org/web/2026/12/23/la-plantilla-de-la-autoridad-portuaria-de-barcelona-anuncia-la-convocatoria-de-paros-y-no-descarta-la-huelga",
      "tipo": "sindicato"
+    },
+    {
+     "nombre": "El Mercantil",
+     "url": "https://elmercantil.com/2026/12/23/plantilla-autoridad-portuaria-de-barcelona-convoca-paros/",
+     "tipo": "prensa"
     }
    ],
    "pieza": "la-plantilla-de-la-autoridad-portuaria-de-barcelona-acuerda-q7bz",
-   "comprobada_el": "2026-12-25"
+   "comprobada_el": "2026-12-26"
   },
   {
    "id": "autobus-y-camion-diciembre-2026",

@@ -21,6 +21,12 @@ Una huelga convocada SHALL pasar sola a «En marcha» y a «Terminada» con sus 
 ### Requisito: Revisión diaria
 La primera pasada de la redacción SHALL revisar cada día las listas del Ministerio y la fuente de cada huelga viva. Si a las 13 h de Madrid no consta la revisión, el sistema SHALL avisar por correo técnico; si pasa más de un día, la página SHALL decirlo al lector.
 
+Si las listas del Ministerio no se abren, la revisión SHALL hacerse con cada resolución, quien convoca y la prensa, y la página SHALL decir al lector qué lista no se abría.
+
+#### Escenario: Una huelga desconvocada conserva su resolución
+- **WHEN** la única fuente de una huelga viva es la resolución de servicios mínimos del Ministerio
+- **THEN** los datos no valen hasta que se añade una fuente de quien convoca o de la prensa
+
 #### Escenario: Nadie la revisa
 - **WHEN** la última revisión es de anteayer
 - **THEN** la página enseña un aviso rojo que pide comprobar la fuente antes de viajar

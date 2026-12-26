@@ -126,6 +126,8 @@ def validar(d, hoy=None):
         fuentes = h.get("fuentes") or []
         if not fuentes or any(not _url(x.get("url")) or not x.get("nombre") or x.get("tipo") not in TIPOS_FUENTE for x in fuentes):
             err.append("%s: hace falta al menos una fuente con nombre, tipo y enlace https" % i)
+        elif h.get("estado") not in ("desconvocada", None) and all("transportes.gob.es" in x["url"] for x in fuentes):
+            err.append("%s: la resolución del Ministerio fija los mínimos, no prueba que la huelga siga; falta quien convoca o la prensa" % i)
         try:
             ini, fin, comp = _f(h.get("inicio")), _f(h.get("fin")), _f(h.get("comprobada_el"))
             dias = [_f(x) for x in h.get("dias") or []]
@@ -294,6 +296,7 @@ def construir(d, hoy=None, foto=None):
               + calendario(vivas, hoy) + fichas
               + ("<h2 class=\"h-sec\">Las que ya no siguen</h2><details><summary>Terminadas y desconvocadas (%d)</summary><ul>%s</ul></details>" % (len(pasadas), ya) if pasadas else "")
               + '<h2 class="h-sec">Preguntas</h2>' + "".join("<details><summary>%s</summary><p>%s</p></details>" % (E(a), E(b)) for a, b in PREGUNTAS)
+              + ('<p class="h-nota">%s</p>' % E(d["notas"]["fuentes"]) if (d.get("notas") or {}).get("fuentes") else "")
               + '<p class="h-nota">%sDónde miramos cada día: los servicios mínimos del Ministerio de Transportes en %s y en %s, y las páginas de los sindicatos y las empresas. '
                 'Recogemos las huelgas de las que tenemos una fuente comprobada; puede haber otras locales que no estén aquí.</p>'
               % ("Para saber más: %s. " % _enlace("%s/%s/" % (BASE, GUIA), tg) if tg else "",
