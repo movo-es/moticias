@@ -4309,6 +4309,9 @@
    "madrid.org",
    "comunidad.madrid"
   ],
+  "importe_no_fiable": [
+   "juntadeandalucia.es"
+  ],
   "entra": "ofertas?\\b|concurso|licitaci",
   "no_entra": "^apertura|solicitudes alternativas|pedir documentaci|\\bayudas?\\b|libro blanco|mapa concesional|convocatoria de enaire|fecha anterior",
   "modos": [

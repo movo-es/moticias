@@ -3,7 +3,7 @@
 ## ADDED Requirements
 
 ### Requirement: Una página con todas las licitaciones abiertas
-El sistema MUST mantener `/licitaciones-abiertas/` con las licitaciones de transporte cuyo plazo de ofertas no ha terminado, en el orden de `src/orden.py`, y MUST enseñar de cada una organismo, cierre, importe («No consta» si falta) y enlace al anuncio oficial o, si no lo hay, a la noticia propia.
+El sistema MUST mantener `/licitaciones-abiertas/` con las licitaciones de transporte cuyo plazo de ofertas no ha terminado, en el orden de `src/orden.py`, y MUST enseñar de cada una organismo, cierre, importe («No consta» si falta; «Ver anuncio» si viene de un portal de `importe_no_fiable`, que enseña cifras equivocadas) y enlace al anuncio oficial o, si no lo hay, a la noticia propia.
 
 #### Scenario: Cierra un plazo
 - **WHEN** pasa el día de cierre de una licitación

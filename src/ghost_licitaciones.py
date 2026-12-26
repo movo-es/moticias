@@ -226,6 +226,10 @@ def reunir(concursos, hoy, c=None, agenda=None, noticias=None):
     clave = lambda y: (_liso(y["organo"]), y["cierre"], y["segmento"])
     con = {clave(y) for y in items if y["importe"] and "//ted.europa.eu/" not in (y["url"] or "")}
     items = [y for y in items if y.get("nuestro") or y["importe"] or "//ted.europa.eu/" not in y["url"] or clave(y) not in con]
+    # Hay portales que enseñan como importe solo el IVA (26-12-2026, Junta de Andalucía): su cifra no se da, se manda al anuncio.
+    for y in items:
+        if y["url"] and any(re.search(r"^https?://([\w-]+\.)*%s(/|$)" % re.escape(d), y["url"]) for d in c.get("importe_no_fiable", [])):
+            y["importe"], y["importe_en_anuncio"] = None, True
     for n, y in enumerate(items):
         y["id"], y["title"] = "%s-%012d-%04d" % (y["cierre"], 10 ** 12 - int(y["importe"] or 0) - 1, n), y["titulo"]
     return OR.ordenar(items), fuera
@@ -258,7 +262,7 @@ def _fila(y, hoy, c, ad):
                  % (E(ad["label"]), E(ad["text"]), E(u)))
     return ('<li class="l-f" data-c="%s"%s><div class="l-c%s">%s <small>%s</small></div><div class="l-t"><div class="l-n">%s</div><div class="l-o">%s</div>%s</div><div class="l-i">%s</div>%s</li>'
             % (y["cierre"], " data-v" if y["segmento"] else "", " ya" if dias <= 7 else "", cuando, pista, _enlace(y["url"], y["titulo"]) if y["url"] else E(y["titulo"]), pie,
-               '<span class="l-ojo">%s</span>' % E(y["aviso"][:1].upper() + y["aviso"][1:]) if y["aviso"] else "", euros(y["importe"]), ayuda))
+               '<span class="l-ojo">%s</span>' % E(y["aviso"][:1].upper() + y["aviso"][1:]) if y["aviso"] else "", "Ver anuncio" if y.get("importe_en_anuncio") else euros(y["importe"]), ayuda))
 
 
 def _secciones(items):

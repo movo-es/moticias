@@ -89,6 +89,17 @@ class Pagina(unittest.TestCase):
         self.assertIn("u=https%3A%2F%2Fcontrataciondelestado.es%2Fwps%2Fpoc%3Fx%3D1%26y%3D2", fila)
 
 
+class ImporteNoFiable(unittest.TestCase):
+    def test_de_un_portal_que_ensena_solo_el_iva_no_se_da_la_cifra(self):
+        x = {"titulo": "Transporte de deportistas", "organo": "Consejería de Cultura", "segmento": "discrecional", "comunidad": "Andalucía",
+             "cierre": "2027-01-15", "url": "https://www.juntadeandalucia.es/perfiles/detalle?id=1", "importe": 3207.84}
+        items, _ = LI.reunir([x], HOY, C, agenda=[], noticias={})
+        h = LI.construir(items, HOY, None, C)["html"]
+        self.assertIsNone(items[0]["importe"])
+        self.assertIn("Ver anuncio", h)
+        self.assertNotIn("3.20", h)
+
+
 class Interruptores(unittest.TestCase):
     def test_apagada_no_hace_nada_y_no_sale_en_el_menu(self):
         c = dict(C, activa=False)
