@@ -81,7 +81,7 @@
     }
    ],
    "pieza": null,
-   "comprobada_el": "2026-12-25",
+   "comprobada_el": "2026-12-26",
    "lugar_corto": "Zaragoza"
   },
   {
@@ -136,19 +136,27 @@
    "cuando": "30 y 31 de diciembre y 1 de enero",
    "para": "Los maquinistas portugueses",
    "convocan": "El sindicato SMAQ",
-   "motivo": null,
+   "motivo": "Los salarios, la carrera profesional, los descansos y la seguridad ferroviaria.",
    "minimos": null,
-   "falta": "Renfe avisa de que el Tren Celta puede cambiar su recorrido, sin decir qué trenes. Avisará por SMS o correo a quien tenga billete.",
+   "falta": "El horario del día 30. Renfe avisa de que el Tren Celta puede cambiar su recorrido, sin decir qué trenes. Avisará por SMS o correo a quien tenga billete.",
    "fuentes": [
     {
      "nombre": "El Progreso",
      "url": "https://www.elprogreso.es/galicia/huelga-maquinistas-portugal-podria-afectar-trenes-vigo-oporto-nochevieja-ano-nuevo/202612231744192022899.html",
      "tipo": "prensa"
+    },
+    {
+     "nombre": "Observador",
+     "url": "https://observador.pt/2026/12/14/cp-maquinistas-avancam-com-greve-total-na-sexta-feira-e-na-passagem-de-ano/",
+     "tipo": "prensa"
     }
    ],
    "pieza": null,
-   "comprobada_el": "2026-12-25",
-   "lugar_corto": "Tren Celta Vigo-Oporto"
+   "comprobada_el": "2026-12-26",
+   "lugar_corto": "Tren Celta Vigo-Oporto",
+   "horario": [
+    "Huelga total desde las 20.00 del jueves 31 de diciembre hasta las 6.00 del viernes 1 de enero"
+   ]
   },
   {
    "id": "controladores-saerco",

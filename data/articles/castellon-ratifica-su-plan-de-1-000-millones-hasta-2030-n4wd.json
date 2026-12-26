@@ -1,0 +1,141 @@
+{
+ "actors": "La Autoridad Portuaria de Castellón, que preside Rubén Ibáñez, y su consejo de administración.",
+ "amount": "1.000 M€",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Autoridad Portuaria de Castellón",
+ "body_md": "El consejo de administración de la Autoridad Portuaria de Castellón ratificó [el viernes 18 de diciembre](https://www.diarioelcanal.com/el-puerto-de-castellon-afianzara-su-diversificacion-en-su-proximo-ciclo-inversor/) su plan de empresa. El puerto prevé movilizar 1.000 millones de euros en cinco años, [entre fondos públicos y privados](https://infopuertos.com/portcastello-preve-invertir-1-000-millones-de-euros-en-cinco-anos-y-alcanzar-los-235-millones-de-toneladas-en-2030/), y mover 23,5 millones de toneladas en 2030. Para 2026 estima 19,5 millones.\n\nLa cifra es una previsión de conjunto, no un presupuesto. El puerto no ha detallado qué parte pondrá la Autoridad Portuaria y qué parte los concesionarios, ni el importe y el plazo de cada obra.\n\n## Las obras\n\nHay dos prioridades. La primera es el tren: la conexión con el Corredor Mediterráneo y la [estación intermodal](https://laplanaaldia.com/castello/noticias/272238/portcastello-preve-invertir-1-000-millones-y-alcanzar-los-23-5-millones-de-toneladas-en-2030). La segunda es la dársena sur, con el muelle Ribera de Costa.\n\nEl plan mantiene además bonificaciones en las tasas de hasta el 40 %, [el máximo que permite la ley](https://infopuertos.com/portcastello-preve-invertir-1-000-millones-de-euros-en-cinco-anos-y-alcanzar-los-235-millones-de-toneladas-en-2030/), según el puerto.\n\n## El tráfico\n\nCastellón llega a este plan con el tráfico al alza. Hasta noviembre creció [un 4,7 % respecto a 2025](https://elmercantil.com/2026/12/18/puerto-castellon-proyecta-inversion-mil-millones/). La mercancía general subió un 47 %, mientras que los graneles líquidos bajaron un 0,3 %.\n",
+ "campaign": null,
+ "date": "2026-12-26",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 158,
+ "event_date": "2026-12-18",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 39.968,
+  "lon": 0.018,
+  "place": "Grao de Castellón"
+ },
+ "id": "castellon-ratifica-su-plan-de-1-000-millones-hasta-2030-n4wd",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Inversión prevista en cinco años",
+   "source": "InfoPuertos, 21-12-2026",
+   "value": "1.000 M€, pública y privada"
+  },
+  {
+   "label": "Tráfico estimado en 2026",
+   "source": "El Mercantil, 18-12-2026",
+   "value": "19,5 millones de toneladas"
+  },
+  {
+   "label": "Tráfico previsto en 2030",
+   "source": "El Mercantil, 18-12-2026",
+   "value": "23,5 millones de toneladas"
+  },
+  {
+   "label": "Tráfico hasta noviembre de 2026",
+   "source": "El Mercantil, 18-12-2026",
+   "value": "+4,7 % interanual"
+  },
+  {
+   "label": "Bonificación máxima de tasas",
+   "source": "El Canal Marítimo y Logístico, 18-12-2026",
+   "value": "40 %"
+  }
+ ],
+ "key_fact": "1.000 millones de euros en cinco años, entre inversión pública y privada",
+ "kicker": "Puertos · Inversiones",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "Faltan el importe y el plazo de cada proyecto y el reparto entre el puerto y los inversores privados. El dato de cierre de 2026 dirá si se cumple la estimación de 19,5 millones de toneladas.",
+ "origen": "gestor",
+ "published_at": "2026-12-26T08:21:00+01:00",
+ "published_time": "08:21",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Navieras, terminalistas y cargadores que usan Castellón, operadores ferroviarios de mercancías, constructoras y puertos vecinos del Mediterráneo.",
+ "review_note": "No se ha encontrado accesible la nota original en la web de la Autoridad Portuaria. Los datos proceden de cuatro medios que coinciden en ellos; uno publica el texto como remitido. La fecha de la sesión sale de la información publicada el mismo viernes 18 de diciembre.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "El consejo de PortCastelló ratifica un plan de 1.000 millones en cinco años para pasar de 19,5 a 23,5 millones de toneladas en 2030.",
+ "seo_title": "Puerto de Castellón: plan de 1.000 millones hasta 2030",
+ "sources": [
+  {
+   "accessed": "2026-12-26",
+   "kind": "medio",
+   "outlet": "El Canal Marítimo y Logístico",
+   "published": "2026-12-18",
+   "title": "El puerto de Castellón afianzará su diversificación en el próximo ciclo inversor",
+   "url": "https://www.diarioelcanal.com/el-puerto-de-castellon-afianzara-su-diversificacion-en-su-proximo-ciclo-inversor/"
+  },
+  {
+   "accessed": "2026-12-26",
+   "kind": "medio",
+   "outlet": "El Mercantil",
+   "published": "2026-12-18",
+   "title": "Castellón proyecta movilizar inversiones de mil millones hasta el final de la década",
+   "url": "https://elmercantil.com/2026/12/18/puerto-castellon-proyecta-inversion-mil-millones/"
+  },
+  {
+   "accessed": "2026-12-26",
+   "kind": "medio",
+   "outlet": "La Plana al Día",
+   "published": "2026-12-18",
+   "title": "PortCastelló prevé invertir 1.000 millones y alcanzar los 23,5 millones de toneladas en 2030 (texto remitido)",
+   "url": "https://laplanaaldia.com/castello/noticias/272238/portcastello-preve-invertir-1-000-millones-y-alcanzar-los-23-5-millones-de-toneladas-en-2030"
+  },
+  {
+   "accessed": "2026-12-26",
+   "kind": "medio",
+   "outlet": "InfoPuertos",
+   "published": "2026-12-21",
+   "title": "PortCastelló prevé invertir 1.000 millones de euros en cinco años y alcanzar los 23,5 millones de toneladas en 2030",
+   "url": "https://infopuertos.com/portcastello-preve-invertir-1-000-millones-de-euros-en-cinco-anos-y-alcanzar-los-235-millones-de-toneladas-en-2030/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "El tren y la dársena sur concentran las obras; el puerto no detalla cuánto pone él y cuánto los inversores privados",
+ "summary": "El consejo de administración de la Autoridad Portuaria de Castellón ratificó el viernes 18 de diciembre su plan de empresa. Prevé movilizar 1.000 millones de euros en cinco años, entre dinero público y privado, y pasar de los 19,5 millones de toneladas estimados para 2026 a 23,5 millones en 2030. Las prioridades son la conexión ferroviaria y la dársena sur. No consta el reparto entre inversión pública y privada ni el importe de cada obra.",
+ "tags": [
+  "PortCastelló",
+  "Autoridad Portuaria de Castellón",
+  "plan de empresa",
+  "dársena sur",
+  "Corredor Mediterráneo",
+  "tasas portuarias"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras"
+ ],
+ "territorios": [
+  "comunidad-valenciana"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-18",
+   "text": "El consejo de administración ratifica el plan de empresa"
+  },
+  {
+   "date": "2030",
+   "text": "Horizonte del plan: 23,5 millones de toneladas"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El puerto de Castellón ratifica un plan de 1.000 millones para llegar a 23,5 millones de toneladas en 2030",
+ "why": "El plan fija hasta dónde quiere crecer Castellón y con qué obras. También mantiene rebajas de tasas de hasta el 40 %, que influyen en el coste de escala."
+}

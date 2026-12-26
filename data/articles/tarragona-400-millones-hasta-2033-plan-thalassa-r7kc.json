@@ -1,0 +1,166 @@
+{
+ "actors": "La Autoridad Portuaria de Tarragona, que preside Santiago J. Castellà. Asistieron el presidente del puerto de Barcelona, José Alberto Carbonell, y el Gobierno de Aragón.",
+ "amount": "400 M€",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Autoridad Portuaria de Tarragona",
+ "body_md": "La Autoridad Portuaria de Tarragona prevé unos [400 millones de euros de inversión pública y privada hasta 2033](https://www.diarioelcanal.com/tarragona-proyecta-un-puerto-mas-diversificado-para-el-2040-con-400-me-de-inversion/). La cifra acompaña a su plan estratégico 2026-2030, con horizonte en 2040, que el presidente del puerto, Santiago J. Castellà, presentó el lunes 21 de diciembre en la Cámara de Comercio de Zaragoza.\n\nNo consta cuánto corresponde a cada proyecto ni qué parte pondrán los inversores privados.\n\n## Las obras\n\n**El contradique.** El contradique de Ponent y sus muelles adosados servirán para cruceros y carga general. El presidente quiere empezar en 2029 y tener los muelles en servicio [entre 2030 y 2031](https://www.diarioelcanal.com/tarragona-proyecta-un-puerto-mas-diversificado-para-el-2040-con-400-me-de-inversion/). Antes hace falta el estudio de impacto ambiental, que se volvió a licitar en septiembre.\n\n**La eólica marina.** La ampliación del muelle de Balears cuenta con [24 millones de euros del IDAE](https://www.ultimahora.es/noticias/comunidades/2026/12/21/2774543/tarragona-busca-convertir-zaragoza-eje-nueva-red-logistica-industrial-noreste-peninsular.html).\n\n**La electricidad.** Conectar a la red a los buques atracados en los muelles de Andalusia y de Balears costará [unos 25 millones](https://www.diaridetarragona.com/tarragona/278735/port-tarragona-presenta-estrategia-futuro.html).\n\n**El tren y el suelo.** Entran la terminal de La Boella y la de Guadalajara-Marchamalo, que [sigue pendiente de Adif y de licitar su gestión](https://www.moticias.com/tarragona-quiere-al-puerto-de-barcelona-en-marchamalo-h3rq/). El puerto comercializará además [90 hectáreas de zona logística](https://www.diaridetarragona.com/tarragona/278735/port-tarragona-presenta-estrategia-futuro.html).\n\n## Las cargas\n\nLa petroquímica supone hoy [el 60 % del tráfico](https://www.diarioelcanal.com/tarragona-proyecta-un-puerto-mas-diversificado-para-el-2040-con-400-me-de-inversion/) y los graneles sólidos, hasta el 35 %. El puerto busca mineral de hierro, pasta de papel y vehículos eléctricos. En contenedores, Cosco y PTP prevén 350.000 TEU en 2030 en el muelle de Andalusia.\n\n## El plan\n\nEl documento se llama Thalassa Tarragona 2040. Tiene [cinco ejes, seis programas y 90 acciones](https://laciutat.cat/es/laciutatdetarragona/puerto-tarragona-presenta-estrategia-thalassa-tarragona-2040-con-90-acciones-foco-en-transicion-energetica_908297_102.html), entre ellas un plan energético, un plan director con las ciudades vecinas y otro de inteligencia artificial.\n",
+ "campaign": null,
+ "date": "2026-12-26",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 159,
+ "event_date": "2026-12-21",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 41.098,
+  "lon": 1.232,
+  "place": "Puerto de Tarragona"
+ },
+ "id": "tarragona-400-millones-hasta-2033-plan-thalassa-r7kc",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Inversión pública y privada hasta 2033",
+   "source": "El Canal Marítimo y Logístico, 21-12-2026",
+   "value": "unos 400 M€"
+  },
+  {
+   "label": "Ayuda del IDAE para el muelle de Balears",
+   "source": "Europa Press en Última Hora, 21-12-2026",
+   "value": "24 M€"
+  },
+  {
+   "label": "Electrificación de muelles",
+   "source": "Diari de Tarragona, 21-12-2026",
+   "value": "unos 25 M€"
+  },
+  {
+   "label": "Peso de la petroquímica en el tráfico",
+   "source": "El Canal Marítimo y Logístico, 21-12-2026",
+   "value": "60 %"
+  },
+  {
+   "label": "Contenedores previstos por Cosco y PTP en 2030",
+   "source": "El Canal Marítimo y Logístico, 21-12-2026",
+   "value": "350.000 TEU"
+  }
+ ],
+ "key_fact": "Unos 400 millones de euros de inversión pública y privada hasta 2033",
+ "kicker": "Puertos · Inversiones",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "El contradique de Ponent tiene pendiente el estudio de impacto ambiental, que se volvió a licitar en septiembre. El presidente quiere empezar la obra en 2029.",
+ "origen": "gestor",
+ "published_at": "2026-12-26T08:21:00+01:00",
+ "published_time": "08:21",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Terminalistas, navieras, compañías de cruceros, operadores ferroviarios de mercancías, industria de la eólica marina, constructoras y cargadores del valle del Ebro.",
+ "review_note": "No se ha encontrado accesible el documento del plan ni una nota oficial del puerto. La inversión total y su plazo coinciden en dos medios profesionales, y la estructura del plan, en otros tres. El reparto del tráfico, las fechas del contradique, el coste de la electrificación y la superficie logística proceden de una sola información cada uno, enlazada en el texto.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "El plan estratégico del puerto de Tarragona prevé unos 400 millones hasta 2033: contradique de Ponent, eólica marina, muelles eléctricos y tren.",
+ "seo_title": "Puerto de Tarragona: 400 millones hasta 2033",
+ "sources": [
+  {
+   "accessed": "2026-12-26",
+   "kind": "medio",
+   "outlet": "El Canal Marítimo y Logístico",
+   "published": "2026-12-21",
+   "title": "Tarragona proyecta un puerto más diversificado para el 2040 con 400 M€ de inversión",
+   "url": "https://www.diarioelcanal.com/tarragona-proyecta-un-puerto-mas-diversificado-para-el-2040-con-400-me-de-inversion/"
+  },
+  {
+   "accessed": "2026-12-26",
+   "kind": "medio",
+   "outlet": "Naucher",
+   "published": "2026-12-21",
+   "title": "Tarragona invertirá 400 millones para diversificar tráficos y reforzar las alianzas logísticas en su nuevo plan estratégico",
+   "url": "https://www.naucher.com/tarragona-invertira-400-millones-para-diversificar-traficos-y-reforzar-las-alianzas-logisticas-en-su-nuevo-plan-estrategico/"
+  },
+  {
+   "accessed": "2026-12-26",
+   "kind": "medio",
+   "outlet": "Diari de Tarragona",
+   "published": "2026-12-21",
+   "title": "Port Tarragona presenta su estrategia de futuro",
+   "url": "https://www.diaridetarragona.com/tarragona/278735/port-tarragona-presenta-estrategia-futuro.html"
+  },
+  {
+   "accessed": "2026-12-26",
+   "kind": "medio",
+   "outlet": "Última Hora (Europa Press)",
+   "published": "2026-12-21",
+   "title": "Tarragona busca convertir Zaragoza en el eje de una nueva red logística e industrial en el noreste peninsular",
+   "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/21/2774543/tarragona-busca-convertir-zaragoza-eje-nueva-red-logistica-industrial-noreste-peninsular.html"
+  },
+  {
+   "accessed": "2026-12-26",
+   "kind": "medio",
+   "outlet": "La Ciutat",
+   "published": "2026-12-21",
+   "title": "Puerto Tarragona presenta la Estrategia Thalassa Tarragona 2040 con 90 acciones y foco en la transición energética",
+   "url": "https://laciutat.cat/es/laciutatdetarragona/puerto-tarragona-presenta-estrategia-thalassa-tarragona-2040-con-90-acciones-foco-en-transicion-energetica_908297_102.html"
+  },
+  {
+   "accessed": "2026-12-26",
+   "kind": "medio",
+   "outlet": "Logística Profesional",
+   "published": "2026-12-22",
+   "title": "Port Tarragona trabajará durante los próximos cinco años para consolidarse como nodo intermodal de referencia en el Mediterráneo occidental",
+   "url": "https://www.logisticaprofesional.com/texto-diario/mostrar/6141731/port-tarragona-trabajara-durante-proximos-cinco-anos-consolidarse-como-nodo-intermodal-referencia-mediterraneo-occidental"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "El plan estratégico 2026-2030 del puerto reúne 90 acciones; el nuevo contradique empezaría en 2029",
+ "summary": "La Autoridad Portuaria de Tarragona presentó el 21 de diciembre en Zaragoza su plan estratégico 2026-2030, con horizonte en 2040. Prevé unos 400 millones de euros de inversión pública y privada hasta 2033. El dinero irá al contradique de Ponent y sus muelles, al muelle de Balears para la eólica marina, a la electrificación de muelles y a las terminales de La Boella y Guadalajara-Marchamalo. No constan el reparto por proyecto ni qué parte es privada.",
+ "tags": [
+  "puerto de Tarragona",
+  "Thalassa Tarragona 2040",
+  "plan estratégico",
+  "contradique de Ponent",
+  "eólica marina",
+  "electrificación de muelles",
+  "La Boella"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras"
+ ],
+ "territorios": [
+  "cataluna"
+ ],
+ "timeline": [
+  {
+   "date": "2026-09",
+   "text": "Se vuelve a licitar el estudio de impacto ambiental del contradique de Ponent"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "El puerto presenta el plan en Zaragoza"
+  },
+  {
+   "date": "2029",
+   "text": "Inicio previsto de la obra del contradique"
+  },
+  {
+   "date": "2033",
+   "text": "Fin del periodo de inversión"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Tarragona prevé 400 millones de inversión hasta 2033 para depender menos de la petroquímica y los graneles",
+ "why": "La petroquímica y los graneles sólidos suman casi todo el tráfico de Tarragona. El plan dice con qué cargas y con qué obras quiere cambiarlo."
+}
