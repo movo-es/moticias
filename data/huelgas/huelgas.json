@@ -126,6 +126,52 @@
    "lugar_corto": "Bilbao"
   },
   {
+   "id": "autobus-interurbano-leon",
+   "nombre": "Autobús interurbano",
+   "lugar": "Provincia de León",
+   "medio": "tierra",
+   "estado": "convocada",
+   "inicio": "2026-10-30",
+   "fin": "2026-12-30",
+   "dias": [
+    "2026-10-30",
+    "2026-11-02",
+    "2026-11-11",
+    "2026-11-24",
+    "2026-12-04",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-23",
+    "2026-12-30"
+   ],
+   "cuando": "Queda un día: el miércoles 30 de diciembre",
+   "para": "Unos 450 trabajadores del transporte interurbano de viajeros de la provincia",
+   "convocan": "CCOO y UGT",
+   "motivo": "La negociación del convenio colectivo.",
+   "minimos": {
+    "texto": "Los fija la Junta de Castilla y León por orden publicada en el Bocyl. En el transporte escolar, un conductor por ruta.",
+    "url": "https://www.heraldodeleon.es/comarcas/provincia-leon/junta-establece-servicios-minimos-nueve-jornadas-huelga-aututobuses/20261028151250115306.html",
+    "fuente": "Heraldo de León",
+    "oficial": false
+   },
+   "falta": "El horario del paro. CCOO no descarta una huelga indefinida si no hay avances, pero no la ha convocado.",
+   "fuentes": [
+    {
+     "nombre": "León 24 Horas",
+     "url": "https://www.leon24horas.net/leon/transporte-interurbano-leon-amenaza-huelga-indefinida-bloqueo-negociacion-convenio/20261223142010217815.html",
+     "tipo": "prensa"
+    },
+    {
+     "nombre": "Heraldo de León",
+     "url": "https://www.heraldodeleon.es/comarcas/provincia-leon/junta-establece-servicios-minimos-nueve-jornadas-huelga-aututobuses/20261028151250115306.html",
+     "tipo": "prensa"
+    }
+   ],
+   "pieza": null,
+   "comprobada_el": "2026-12-26",
+   "lugar_corto": "León"
+  },
+  {
    "id": "maquinistas-portugal-tren-celta",
    "nombre": "Maquinistas portugueses",
    "lugar": "Portugal; puede afectar al Tren Celta entre Vigo y Oporto",

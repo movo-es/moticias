@@ -1,0 +1,198 @@
+{
+ "actors": "Air France, grupo Lufthansa, ITA Airways, KLM, British Airways, Finnair, Iberia y la Agencia Europea de Seguridad Aérea (EASA).",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Cinco grandes marcas europeas han dejado para la primera quincena de enero la vuelta a Riad. Según el [recuento de The National del 16 de diciembre](https://www.thenationalnews.com/travel/2026/12/16/uae-dubai-abu-dhabi-flights-status/), Air France no vuela a la capital saudí hasta el 4 de enero; el grupo Lufthansa e ITA Airways, hasta el 7; KLM, hasta el 10, y British Airways, hasta el 11. El grupo alemán [incluye también Dammam](https://www.rustourismnews.com/2026/12/01/european-airlines-maintain-saudi-arabia-flight-suspensions-into-january-2027/), y KLM hace lo mismo.\n\nSon fechas de fin de la suspensión, no garantías de regreso. Varias se han movido ya: a finales de octubre, KLM situaba el final de su pausa en Riad y Dammam en [el 27 de noviembre](https://www.iamexpat.nl/expat-info/dutch-news/dubai-stays-klms-flight-schedule-until-march-2027).\n\n## Dubái, a medias\n\nDubái se recupera por partes. British Airways y Air France han vuelto, y el grupo Lufthansa ha retomado los vuelos desde Múnich y, con Eurowings, desde Berlín. Siguen sin servicio [Fráncfort, Zúrich y Viena, hasta el 27 de marzo](https://blog.wego.com/lufthansa-flight-status-2026/), el final de la temporada de invierno.\n\nEn esa misma fecha termina la pausa de KLM, de ITA y de Finnair. La aerolínea finlandesa lo confirma en su web: [Dubái queda cancelado del 25 de octubre al 27 de marzo](https://www.finnair.com/en/flight-information/travel-updates/finnair-suspends-dubai-flights-for-the-winter-season-2026-2027--4375358). Tampoco volará a Doha este invierno y mantiene suspendido Tel Aviv [«hasta nuevo aviso»](https://www.finnair.com/en/flight-information/travel-updates).\n\nWizz Air y airBaltic han renunciado a Dubái toda la temporada, y Virgin Atlantic, hasta octubre de 2027. British Airways no prevé regresar a Abu Dabi hasta el invierno de 2027-2028.\n\n## El aviso europeo llega al 31 de enero\n\nLa Agencia Europea de Seguridad Aérea (EASA) mantiene activo su boletín de zona de conflicto sobre Arabia Saudí. Lo revisó el 16 de noviembre para [prorrogarlo hasta el 31 de enero de 2027](https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-09-r2), sin cambiar las recomendaciones. Pide no volar, a ninguna altitud, en dos partes delimitadas de la región de información de vuelo de Yeda.\n\nLas fechas anunciadas para Riad son, por tanto, anteriores al vencimiento del boletín, que la agencia puede revisar antes. Son boletines consultivos: cada compañía decide con su propia evaluación del riesgo.\n\n## Desde España\n\nEn Madrid, el cambio conocido afecta a Tel Aviv. Iberia canceló [parte de sus vuelos entre el 25 de octubre y el 9 de diciembre](https://www.iberia.com/us/latest-update-of-our-flights/). Su página de avisos, en la versión del 22 de diciembre, no recoge cancelaciones posteriores. Air Europa mantiene la ruta, con horarios variables, [según The Traveler](https://www.thetraveler.org/iberia-trims-madrid-tel-aviv-flights-as-air-europa-continues-service/).\n\nNo hemos encontrado un aviso que confirme cambios en los vuelos directos desde Barcelona. Quien viaje desde España con conexión en París, Ámsterdam, Fráncfort, Roma o Londres sí depende de las fechas anteriores.\n",
+ "campaign": null,
+ "date": "2026-12-26",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 161,
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 24.71,
+  "lon": 46.68,
+  "place": "Riad, Arabia Saudí"
+ },
+ "id": "las-aerolineas-europeas-aplazan-a-enero-la-vuelta-a-riad-v4mk",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Riad: fin de la suspensión",
+   "source": "The National, 16-12-2026",
+   "value": "Air France, 4 de enero; Lufthansa e ITA, 7; KLM, 10; British Airways, 11"
+  },
+  {
+   "label": "Dubái con Finnair",
+   "source": "Finnair, 25-08-2026",
+   "value": "Cancelado del 25-10-2026 al 27-03-2027"
+  },
+  {
+   "label": "Boletín de la EASA sobre Arabia Saudí",
+   "source": "EASA, CZIB-2026-09-R2, 16-11-2026",
+   "value": "Vigente hasta el 31-01-2027"
+  },
+  {
+   "label": "Iberia, Madrid–Tel Aviv",
+   "source": "Iberia, versión del 22-12-2026",
+   "value": "Parte de los vuelos, cancelados del 25 de octubre al 9 de diciembre"
+  }
+ ],
+ "key_fact": "Riad, sin Air France, Lufthansa, ITA, KLM ni British Airways hasta fechas entre el 4 y el 11 de enero",
+ "kicker": "Aerolíneas · Oriente Medio",
+ "kind": "noticia",
+ "medio": "aire",
+ "modo": "aire",
+ "modos": [
+  "aerolineas"
+ ],
+ "next": "Entre el 4 y el 11 de enero se verá si las compañías vuelven a Riad o aplazan otra vez. El 31 de enero vence el boletín de la EASA y el 27 de marzo terminan las pausas de invierno en Dubái.",
+ "origen": "gestor",
+ "published_at": "2026-12-26T09:20:00+01:00",
+ "published_time": "09:20",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Aerolíneas, agencias y gestores de viajes de empresa, aeropuertos y viajeros desde España que conectan en otra capital europea.",
+ "review_note": "El boletín de la EASA y los avisos de Finnair e Iberia se han leído en sus webs. Las fechas de las demás compañías proceden de medios que citan a las aerolíneas; las de Riad son las del recuento más reciente, del 16 de diciembre, y pueden haber cambiado desde entonces. Conviene confirmar cada vuelo con la compañía.",
+ "risk": "rutinaria",
+ "section": "aire",
+ "seo_description": "Qué aerolíneas europeas siguen sin volar a Riad y Dubái, hasta qué fecha, y qué cambia para quien viaja desde Madrid o Barcelona.",
+ "seo_title": "Vuelos a Riad y Dubái: fechas de las aerolíneas europeas",
+ "sources": [
+  {
+   "accessed": "2026-12-26",
+   "kind": "oficial",
+   "outlet": "EASA",
+   "published": "2026-11-16",
+   "title": "CZIB-2026-09-R2, Airspace of Saudi Arabia (en inglés)",
+   "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-09-r2"
+  },
+  {
+   "accessed": "2026-12-26",
+   "kind": "oficial",
+   "outlet": "Finnair",
+   "published": "2026-08-25",
+   "title": "Finnair will not operate Dubai flights in the winter season (en inglés)",
+   "url": "https://www.finnair.com/en/flight-information/travel-updates/finnair-suspends-dubai-flights-for-the-winter-season-2026-2027--4375358"
+  },
+  {
+   "accessed": "2026-12-26",
+   "kind": "oficial",
+   "outlet": "Finnair",
+   "published": "",
+   "title": "Finnair flight disruptions and travel updates (en inglés)",
+   "url": "https://www.finnair.com/en/flight-information/travel-updates"
+  },
+  {
+   "accessed": "2026-12-26",
+   "kind": "oficial",
+   "outlet": "Iberia",
+   "published": "",
+   "title": "Latest update of our flights (en inglés; versión del 22-12-2026)",
+   "url": "https://www.iberia.com/us/latest-update-of-our-flights/"
+  },
+  {
+   "accessed": "2026-12-26",
+   "kind": "medio",
+   "outlet": "The National",
+   "published": "2026-12-16",
+   "title": "Middle East flights: Singapore Airlines and Cathay Pacific extend suspensions (en inglés)",
+   "url": "https://www.thenationalnews.com/travel/2026/12/16/uae-dubai-abu-dhabi-flights-status/"
+  },
+  {
+   "accessed": "2026-12-26",
+   "kind": "medio",
+   "outlet": "RusTourismNews",
+   "published": "2026-12-01",
+   "title": "European airlines maintain Saudi Arabia flight suspensions into January 2027 (en inglés)",
+   "url": "https://www.rustourismnews.com/2026/12/01/european-airlines-maintain-saudi-arabia-flight-suspensions-into-january-2027/"
+  },
+  {
+   "accessed": "2026-12-26",
+   "kind": "medio",
+   "outlet": "Wego",
+   "published": "2026-11-13",
+   "title": "Lufthansa Flight Status: Dubai Paused to March (en inglés)",
+   "url": "https://blog.wego.com/lufthansa-flight-status-2026/"
+  },
+  {
+   "accessed": "2026-12-26",
+   "kind": "medio",
+   "outlet": "IamExpat",
+   "published": "2026-10-27",
+   "title": "Dubai stays off KLM's flight schedule until March 2027 (en inglés)",
+   "url": "https://www.iamexpat.nl/expat-info/dutch-news/dubai-stays-klms-flight-schedule-until-march-2027"
+  },
+  {
+   "accessed": "2026-12-26",
+   "kind": "medio",
+   "outlet": "The Traveler",
+   "published": "2026-12-16",
+   "title": "Iberia trims Madrid–Tel Aviv flights as Air Europa continues service (en inglés)",
+   "url": "https://www.thetraveler.org/iberia-trims-madrid-tel-aviv-flights-as-air-europa-continues-service/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "aerolineas",
+ "subsector": "aéreo",
+ "subtitle": "Air France, Lufthansa, ITA, KLM y British Airways fijan fechas entre el 4 y el 11 de enero; el aviso de la EASA sobre Arabia Saudí vence el 31",
+ "summary": "Air France, el grupo Lufthansa, ITA Airways, KLM y British Airways mantienen suspendido Riad hasta fechas que van del 4 al 11 de enero. En Dubái, unas rutas han vuelto y otras esperan al 27 de marzo. El boletín de la EASA sobre Arabia Saudí sigue vigente hasta el 31 de enero.",
+ "tags": [
+  "Riad",
+  "Dubái",
+  "EASA",
+  "Lufthansa",
+  "KLM",
+  "British Airways",
+  "Iberia",
+  "zonas de conflicto"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas",
+  "seguridad"
+ ],
+ "territorios": [
+  "internacional",
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2026-11-16",
+   "text": "La EASA prorroga su boletín sobre Arabia Saudí"
+  },
+  {
+   "date": "2027-01-04",
+   "text": "Fin de la suspensión de Air France en Riad"
+  },
+  {
+   "date": "2027-01-07",
+   "text": "Fin de la suspensión del grupo Lufthansa y de ITA en Riad"
+  },
+  {
+   "date": "2027-01-10",
+   "text": "Fin de la suspensión de KLM en Riad y Dammam"
+  },
+  {
+   "date": "2027-01-11",
+   "text": "Fin de la suspensión de British Airways en Riad"
+  },
+  {
+   "date": "2027-01-31",
+   "text": "Vence el boletín de la EASA sobre Arabia Saudí"
+  },
+  {
+   "date": "2027-03-27",
+   "text": "Fin de las pausas de invierno de KLM, ITA y Finnair en Dubái"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Las aerolíneas europeas aplazan a enero la vuelta a Riad y dejan Dubái a medias hasta marzo",
+ "why": "Las compañías ajustan su oferta por separado y cambian las fechas a menudo. Un billete con conexión en Europa puede quedarse sin el segundo tramo aunque el vuelo desde España salga."
+}
