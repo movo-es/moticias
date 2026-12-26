@@ -255,11 +255,13 @@ def construir(dia, vertical):
                  '<tbody>%s</tbody></table></div></section>' % (len(bols), e(etiqueta), "".join(filas)))
     # Próximos plazos.
     if plazos:
-        h.append('<section class="m-plazos"><div class="m-sh licitaciones"><h2>Próximos plazos<small>ofertas, consultas y entradas en vigor</small></h2></div><div class="m-deadlines">%s</div></section>' % "".join(
+        h.append('<section class="m-plazos"><div class="m-sh licitaciones"><h2>Próximos plazos<small>ofertas, consultas y entradas en vigor</small></h2></div><div class="m-deadlines">%s</div>%s</section>' % ("".join(
             '<div class="m-deadline %s" data-date="%s"><div class="when"><span>%s · %s</span><b class="m-countdown"></b></div>'
             '<div class="what"><a href="%s" rel="noopener">%s</a></div><div class="who">%s</div></div>' % (
                 e(p.get("kind")), e(p.get("date")), e(puntos(p["date"])), e(TIPO_PLAZO.get(p.get("kind"), p.get("kind"))),
-                e(p.get("url")), e(p.get("title")), e(p.get("authority"))) for p in plazos))
+                e(p.get("url")), e(p.get("title")), e(p.get("authority"))) for p in plazos),
+            # Solo con la página encendida (cambio licitaciones-abiertas, 26-12-2026).
+            '<p class="m-todas"><a href="/licitaciones-abiertas/">Ver todas las licitaciones abiertas</a></p>' if (vertical.get("licitaciones_abiertas") or {}).get("activa") else ""))
     # Nota metodológica.
     if ed.get("note_metodologica"):
         h.append('<section class="m-nota"><div class="m-sh"><h2>Nota metodológica</h2></div><p>%s</p></section>' % e(ed["note_metodologica"]))
