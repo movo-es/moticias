@@ -3,4 +3,4 @@
 - [x] 3. Semanal y sumario. Verificado: n.º 1, 24 páginas, cero avisos.
 - [x] 4. EPUB de los dos, EPUBCheck sin errores.
 - [x] 5. Pruebas, spec, README y comando.
-- [ ] 6. Sí de Rainer tras ver la prueba.
+- [x] 6. Sí de Rainer (26-12-2026).
