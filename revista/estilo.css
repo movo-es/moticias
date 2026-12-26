@@ -66,7 +66,7 @@ h1,h2,h3.t,.cifra{font-family:Newsreader,serif;font-weight:600;letter-spacing:-.
 .cab .k{color:var(--gris)}
 .cab h1{font-size:33pt;margin:2mm 0 3mm}
 .cab .sub{font:400 13pt/1.3 Newsreader;color:var(--texto2);max-width:160mm;text-wrap:pretty}
-.cab .firma{font:600 7.4pt/1 Jakarta;margin-top:4mm;padding-top:2.6mm;border-top:.35mm solid var(--tinta)}
+.cab .firma{display:flex;justify-content:space-between;align-items:center;gap:4mm;font:600 7.4pt/1.2 Jakarta;margin-top:4mm;padding-top:2.6mm;border-top:.35mm solid var(--tinta)}
 .cab .firma span{font-weight:400;color:var(--gris)}
 .texto{flex:1 1 0;min-height:0;columns:3;column-gap:5.4mm;column-fill:auto;hyphens:auto;text-align:left;orphans:2;widows:2}
 .texto.final{flex:none;column-fill:balance}
@@ -130,7 +130,7 @@ h1,h2,h3.t,.cifra{font-family:Newsreader,serif;font-weight:600;letter-spacing:-.
 .breves{columns:3;column-gap:6mm;column-fill:auto;flex:1;min-height:0}
 .breves h3{font:700 19pt/1 Newsreader;border-top:1.4mm solid var(--c);padding-top:2mm;margin:0 0 3mm;break-after:avoid}
 .breves h3:not(:first-child){margin-top:5mm}
-.breves a{display:block;break-inside:avoid;padding-bottom:3mm;margin-bottom:3mm;border-bottom:.2mm solid var(--linea)}
+.breves .bv{display:block;break-inside:avoid;padding-bottom:3mm;margin-bottom:3mm;border-bottom:.2mm solid var(--linea)}
 .breves b{display:block;font:600 10.8pt/1.13 Newsreader;margin-bottom:1.1mm}
 .breves p{font-size:8pt;line-height:1.38;color:var(--texto2)}
 .titpag{font-size:40pt!important;margin-bottom:2mm}
@@ -168,7 +168,7 @@ h1,h2,h3.t,.cifra{font-family:Newsreader,serif;font-weight:600;letter-spacing:-.
 .tira p{font-size:7.3pt;line-height:1.3;margin-top:.8mm}
 .tira .fuente{color:#c9d2e6;font-size:5.6pt;margin-top:.8mm}
 .seg{display:grid;grid-template-columns:repeat(3,1fr);gap:4.5mm 5mm;margin-top:4.5mm;flex:none}
-.seg a{border-top:.5mm solid var(--c,var(--azul));padding-top:2mm;display:block}
+.seg .sg{border-top:.5mm solid var(--c,var(--azul));padding-top:2mm;display:block}
 .seg h2{font-size:12.6pt;line-height:1.08;margin:1mm 0 1.4mm}
 .seg p{font-size:8pt;line-height:1.38;color:var(--texto2)}
 .seg img{width:100%;height:25mm;object-fit:cover;margin-bottom:1.8mm;display:block}
@@ -205,3 +205,13 @@ h1,h2,h3.t,.cifra{font-family:Newsreader,serif;font-weight:600;letter-spacing:-.
 .leer{min-height:15mm}
 .texto h3{break-inside:avoid}
 .portada .sobre{flex-direction:column;gap:.8mm}
+/* compartir: el icono y, a su lado, correo y redes; cada uno es un enlace */
+.comp{display:inline-flex;align-items:center;flex:none;gap:.5mm;color:var(--azul);vertical-align:-.9mm;white-space:nowrap}
+.comp>svg{width:3.5mm;height:3.5mm;margin-right:.5mm;color:var(--gris)}
+.comp a{display:inline-flex;padding:.55mm;text-decoration:none}
+.comp a svg{width:3.3mm;height:3.3mm;display:block}
+.cab .comp{gap:1.2mm}.cab .comp>svg{width:4.6mm;height:4.6mm}.cab .comp a svg{width:4.4mm;height:4.4mm}
+.voz .cab .comp,.ana .comp{color:#fff}.voz .cab .comp>svg,.ana .comp>svg{color:var(--claro)}
+.fk{display:flex;justify-content:space-between;align-items:center;gap:2mm}
+.bv .comp{display:flex;margin-top:1.2mm}
+.seg .sg>a,.breves .bv>a{display:block}

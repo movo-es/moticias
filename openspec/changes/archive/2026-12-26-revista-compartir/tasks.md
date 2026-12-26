@@ -1,0 +1,3 @@
+- [x] Enlaces e iconos en `src/revista.py` y estilo en `revista/estilo.css`
+- [x] Diario del 24-12 y n.º 1 generados: 2 y 24 páginas, sin avisos; enlaces contados en el PDF
+- [x] Prueba en `tests/test_revista.py`, spec y README
