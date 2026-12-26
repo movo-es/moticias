@@ -1,0 +1,3 @@
+- [x] Número y pie en `src/revista.py` y `src/revista_epub.py`
+- [x] Diarios del 21 y 24-12 y n.º 1 de la semanal, en PDF y EPUB, sin avisos
+- [x] Prueba, spec y README
