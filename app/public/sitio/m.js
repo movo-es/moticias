@@ -192,6 +192,9 @@
     if (fin && (x = elegir(H["articulo-cierre"], usadas))) fin.innerHTML = caja(x, "articulo-cierre", false);
     // Estándar · huecos de la portada
     [].forEach.call(d.querySelectorAll(".ad-block .ad.ad-wide"), function (n) { var y = elegir(H["portada-medio"], usadas); if (y) n.outerHTML = caja(y, "portada-medio", true); });
+    // Licitaciones abiertas (26-12-2026): la página deja el sitio marcado y aquí se rellena.
+    var li = d.querySelector('[data-hueco="licitaciones"]');
+    if (li && (x = elegir(H.licitaciones, usadas))) li.innerHTML = caja(x, "licitaciones", true);
     // Básico · antes del pie
     var pie = d.querySelector("footer.site");
     if (pie && (x = elegir(H.pie, usadas))) { var p = d.createElement("div"); p.className = "mtx-hueco mtx-cab"; p.innerHTML = caja(x, "pie", true); pie.parentNode.insertBefore(p, pie); }
@@ -450,6 +453,10 @@
       if (!caja) { var sec0 = d.createElement("section"); sec0.className = "block"; caja = d.createElement("div"); caja.className = "wrap"; sec0.appendChild(caja); main.insertBefore(sec0, main.firstChild); }
       if (vacio) vacio.remove();
       if (!lista.length) { caja.insertAdjacentHTML("beforeend", '<p class="empty">' + (secActual === "la-voz-del-editor" ? "La primera columna se publicará un lunes, en cuanto el editor jefe apruebe la primera propuesta." : "Todavía no hay piezas en esta sección.") + "</p>"); return; }
+      if (secActual === "licitaciones") tiposJSON().then(function (t) {  // solo con la página encendida (licitaciones-abiertas)
+        var x = ((t && t.menu && t.menu.secciones) || []).filter(function (s) { return /\/licitaciones-abiertas\/$/.test(s.url); })[0];
+        if (x) caja.insertAdjacentHTML("afterbegin", '<p style="margin:0 0 22px;font:600 16px/1.4 system-ui,sans-serif"><a href="' + E(x.url) + '">Ver todas las licitaciones abiertas, con su plazo y su importe</a></p>');
+      });
       if (secActual === "la-voz-del-editor") { vozDesplegada(lista, caja); sinApilar(); return; }
       var ul = d.createElement("ul"); ul.className = "mtx-sec"; caja.appendChild(ul);
       var n = 0;

@@ -2153,6 +2153,7 @@
    "articulo-cierre": "Tras el artículo, antes de los comentarios",
    "pie": "Antes del pie de página, en todas las páginas",
    "boletin": "Boletín por correo (reservado)",
+   "licitaciones": "En moticias.com/licitaciones-abiertas/, tras las cifras y antes de la lista",
    "portada-premium": "Portada: un escalón por debajo de la apertura, a la derecha, en un formato de la rejilla; en el móvil, franja horizontal debajo de los titulares visuales"
   },
   "tipos": {
@@ -4291,5 +4292,85 @@
     "novedades": "Quiero recibir por correo novedades de Transport IQ, de MOTICIAS y de MOVO que tengan que ver con mi trabajo. Puedo dejarlo cuando quiera."
    }
   }
+ },
+ "licitaciones_abiertas": {
+  "nota": "Página moticias.com/licitaciones-abiertas/ (Rainer, 26-12-2026; cambio licitaciones-abiertas). Con «activa» en false no se publica ni la enlaza nada. Los patrones son expresiones regulares sobre el titular del plazo.",
+  "activa": true,
+  "dominios_oficiales": [
+   "boe.es",
+   "ted.europa.eu",
+   "contrataciondelestado.es",
+   "contractaciopublica.cat",
+   "contratosdegalicia.gal",
+   "juntadeandalucia.es",
+   "transportes.gob.es",
+   "euskadi.eus",
+   "navarra.es",
+   "madrid.org",
+   "comunidad.madrid"
+  ],
+  "importe_no_fiable": [
+   "juntadeandalucia.es"
+  ],
+  "entra": "ofertas?\\b|concurso|licitaci",
+  "no_entra": "^apertura|solicitudes alternativas|pedir documentaci|\\bayudas?\\b|libro blanco|mapa concesional|convocatoria de enaire|fecha anterior",
+  "modos": [
+   {
+    "medio": "tierra",
+    "patron": "autob[uú]s|transporte alternativo",
+    "modo": "autobus",
+    "tema": "servicios",
+    "segmento": "publico"
+   },
+   {
+    "medio": "tierra",
+    "patron": "autopista ferroviaria|portacontenedores",
+    "modo": "tren-mercancias"
+   },
+   {
+    "medio": "tierra",
+    "patron": "\\b(A|N|V|AV|B|AP)-\\d|\\bfirme\\b|marcas viales|[aá]reas de servicio|\\bcarreteras\\b",
+    "modo": "carretera"
+   },
+   {
+    "medio": "tierra",
+    "patron": ".",
+    "modo": "tren-viajeros"
+   },
+   {
+    "medio": "mar",
+    "patron": "bus n[aà]utic|ferri|pasaje",
+    "modo": "pasaje-ferris",
+    "tema": "servicios"
+   },
+   {
+    "medio": "mar",
+    "patron": "practicaje|limpieza",
+    "modo": "puertos",
+    "tema": "servicios"
+   },
+   {
+    "medio": "mar",
+    "patron": ".",
+    "modo": "puertos"
+   },
+   {
+    "medio": "aire",
+    "patron": "aeropuert|aer[oó]drom",
+    "modo": "aeropuertos"
+   }
+  ],
+  "gestion": "\\boficinas?\\b|gobierno del dato|\\bsede\\b|laboratorio",
+  "segmentos": {
+   "escolar": "Escolar",
+   "discrecional": "Discrecional",
+   "adaptado": "Adaptado",
+   "publico": "Servicio público",
+   "laboral": "Transporte de empleados",
+   "demanda": "A la demanda",
+   "consultoria": "Consultoría",
+   "otros": ""
+  },
+  "anuncio": "grupo-movo-ofertas"
  }
 }

@@ -18,6 +18,7 @@ Lista de pendientes del proyecto (norma del centro, 07-12-2026): al fusionar un 
 - Copia de seguridad en el Mac: no consta ninguna (tabla `copias_registro` vacía el 22-12-2026).
 - Conectar Google Search Console con el panel (de `rendimiento-diario`): cuenta de servicio que crea Rainer; hasta entonces no hay clics ni búsquedas de Google.
 - Primera pasada del repaso diario y primer informe por correo, mirados en la web (de `rendimiento-diario`).
+- Anuncio de MOVO en `/licitaciones-abiertas/` (de `licitaciones-abiertas`): aprobado por Rainer el 26-12-2026. Se enciende con `"status": "activo"` en `data/ads/grupo-movo-ofertas.json` cuando https://movo.es/ofertas/licitacion esté publicada y probada.
 
 ## Mejoras para más adelante
 - Medir si los arreglos del repaso funcionan, comparando 14 días antes y 14 después de cada uno, desde mediados de enero de 2027 (de `rendimiento-diario`).
