@@ -1,0 +1,43 @@
+@font-face{font-family:"Titular";src:url(fuentes/titular.ttf);font-weight:normal}
+@font-face{font-family:"Rotulo";src:url(fuentes/rotulo.ttf);font-weight:normal}
+body{margin:0;padding:0 2%;line-height:1.45}
+h1,h2,h3{text-align:left;hyphens:none;-webkit-hyphens:none;font-family:"Titular",serif;font-weight:normal;page-break-after:avoid;break-after:avoid}
+h1{overflow-wrap:break-word;font-size:1.8em;line-height:1.08;margin:.3em 0 .35em}
+h2{font-size:1.3em;line-height:1.15;margin:1.5em 0 .4em}
+h3{font-size:1.14em;line-height:1.2;margin:1.1em 0 .2em}
+p{margin:0}
+a{text-decoration:underline}
+.ancho{width:100%;height:auto;display:block}
+.sec{font-family:"Rotulo",sans-serif;font-size:.8em;text-transform:uppercase;letter-spacing:.07em;text-align:left;background-color:#0033a1;color:#ffffff;padding:.35em .7em;margin:0 0 1em}
+.tierra{background-color:#0b1b3f;color:#ffffff}.mar{background-color:#0033a1;color:#ffffff}.aire{background-color:#2e9be6;color:#0b1b3f}.varios{background-color:#0b1b3f;color:#ffffff}
+.k{font-family:"Rotulo",sans-serif;font-size:.74em;text-transform:uppercase;letter-spacing:.07em;text-align:left}
+.sub{font-size:1.12em;line-height:1.35;font-style:italic;text-align:left;margin:0 0 .9em}
+.firma{font-size:.82em;text-align:left;border-top:1px solid #0b1b3f;padding-top:.5em;margin:0 0 1.3em}
+.cabvoz{background-color:#0033a1;color:#ffffff;padding:1em 1em .5em;margin:0 0 1em}
+.cabvoz .sello{font-family:"Titular",serif;font-size:1.35em;line-height:1.1;border-bottom:2px solid #8fd0ff;padding-bottom:.4em;margin-bottom:.7em}
+.foto{margin:0 0 1em}.piefoto,.fuente{font-size:.72em;line-height:1.35;text-align:left;margin:.45em 0 0}
+.texto p{margin:0 0 .75em}
+.texto blockquote{font-family:"Titular",serif;font-size:1.35em;line-height:1.2;text-align:left;margin:1em 0;padding:.6em 0;border-top:3px solid #0033a1;border-bottom:1px solid #0b1b3f;page-break-inside:avoid;break-inside:avoid}
+.capital::first-letter{font-family:"Titular",serif;font-size:1.9em;line-height:1}
+.texto p.nota{font-size:.84em;font-style:italic}
+ul,ol{margin:.4em 0 1em;padding:0 0 0 1.3em}li{margin:0 0 .35em}
+.graf .ancho{max-width:25em}
+.graf{margin:.4em 0 1.6em;padding-top:.7em;border-top:3px solid #0033a1}.graf .tg{margin-top:0}.baj{font-size:.92em;text-align:left;margin:0 0 .8em}
+.porque{background-color:#e8ecf5;color:#0b1b3f;padding:.9em 1em;margin:1.6em 0;border-left:6px solid #0033a1;text-align:left}
+.volver{font-family:"Rotulo",sans-serif;font-size:.86em;text-align:left;margin:0 0 .3em;padding:.2em 0}.k{page-break-after:avoid;break-after:avoid}.fila h3{page-break-after:auto;break-after:auto}
+.comp{font-family:"Rotulo",sans-serif;font-size:.8em;text-align:left;line-height:2;margin:0 0 .9em}.comp a{white-space:nowrap;margin-right:.7em}.ic{width:1.25em;height:1.25em;vertical-align:middle}.pie{margin:1.4em 0 0;page-break-inside:avoid;break-inside:avoid}.peq{font-size:.72em;margin:.2em 0 1em}
+.voz .foto{width:68%}
+.fin{page-break-before:avoid;break-before:avoid;margin:1.2em 0 0;border-top:1px solid #0b1b3f;padding-top:.7em}
+.que{border-top:3px solid #0033a1;border-bottom:1px solid #0b1b3f;padding:.6em 0 .7em;margin:0 0 1.2em;text-align:left;font-size:.94em}.que .k{margin-bottom:.3em}
+.porque .k{margin-bottom:.4em}
+.datos{margin:0}.datos dt{font-family:"Titular",serif;font-size:1.2em;line-height:1.2;border-top:1px solid #0b1b3f;padding-top:.45em;text-align:left}.datos dd{margin:0 0 .8em;font-size:.9em;text-align:left}
+.fuentes{font-size:.8em;text-align:left}.web{margin:1.4em 0 0;font-family:"Rotulo",sans-serif;font-size:.86em}
+.cifra{border-top:1px solid #0b1b3f;padding:.5em 0 1em;page-break-inside:avoid;break-inside:avoid;text-align:left}.gran{font-family:"Titular",serif;font-size:2.7em;line-height:1;margin-bottom:.15em}.gran small{font-size:.5em}
+.medio{padding:.3em .55em}
+.cita{border-top:1px solid #0b1b3f;padding:.5em 0 .8em;page-break-inside:avoid;break-inside:avoid;text-align:left}.cita h3{margin:.1em 0 .15em}.dia{font-family:"Rotulo",sans-serif;font-size:.8em}
+.logo{width:70%;height:auto;display:block;margin:0 0 .5em}.num{font-size:.84em;text-align:left;margin:0 0 1em}
+.fila{border-top:1px solid #0b1b3f;padding:.6em 0 .9em;text-align:left}.fila h3{margin:.15em 0 .2em;font-size:1.25em}.fila h3 a{color:inherit;text-decoration:none}.fila p{font-size:.9em}.fila p.k{font-size:.7em}
+.port{text-align:center;margin:0;padding:0}.port img{max-width:100%;max-height:97vh;width:auto;height:auto}
+.creditos p{margin:0 0 .6em;font-size:.9em;text-align:left}
+
+.sumario .medio,.fila+.medio{margin:1.4em 0 .5em}

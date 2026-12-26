@@ -55,10 +55,60 @@
     if (mal()) avisos.push("No cabe: " + (caja.dataset.nombre || caja.className));
     if (q) caja.dataset.quitados = q;
   }
+  function flujo() { // el diario: una sola fila de noticias, en su orden, por las dos páginas; si no caben, se aprietan primero las menos importantes
+    const t = document.getElementById("flujo"); if (!t) return;
+    const cajas = [...document.querySelectorAll(".flujo")], todo = [...t.content.children].map((n) => document.importNode(n, true));
+    const ps = todo.filter((n) => n.classList.contains("np")), imp = (n) => +n.dataset.imp, ana = (n) => n.classList.contains("ana");
+    const nivel = (n, v) => { n.dataset.n = v; };
+    ps.forEach((n) => nivel(n, imp(n) >= 4 || ana(n) ? 3 : 2));
+    const fijas = [...ps].sort((a, b) => !!b.querySelector("img") - !!a.querySelector("img") || imp(b) - imp(a)).slice(0, 5); // las cinco de más peso conservan su texto aunque el día venga cargado
+    const titulo = (n) => /^H/.test(n.tagName);
+    const lista = () => { const q = todo.filter((n) => n.dataset.n !== "0"); // sin títulos que se hayan quedado sin noticias
+      return q.filter((n, i) => !titulo(n) || (q.slice(i + 1).find((x) => !titulo(x) || x.tagName <= n.tagName) || n).classList.contains("np")); };
+    const pon = () => { // ¿cabe todo?
+      const q = lista(); let hechos = 0;
+      for (const c of cajas) {
+        const resto = q.slice(hechos); if (!resto.length) { c.replaceChildren(); continue; }
+        const sigue = [];
+        if (hechos) for (const tag of ["H3", "H4"]) { // lo que sigue en la otra página repite su título
+          if (titulo(resto[0]) && (resto[0].tagName === "H3" || tag === "H4")) break;
+          const i = q.slice(0, hechos).map((n) => n.tagName).lastIndexOf(tag); if (i < 0 || (tag === "H4" && i < q.slice(0, hechos).map((n) => n.tagName).lastIndexOf("H3"))) continue;
+          const k = q[i].cloneNode(true); delete k.dataset.m; if (tag === "H3") k.textContent += " · sigue"; sigue.push(k);
+        }
+        let lo = 0, hi = resto.length;
+        while (lo < hi) { const m = Math.ceil((lo + hi) / 2); c.replaceChildren(...sigue, ...resto.slice(0, m)); if (desborda(c)) hi = m - 1; else lo = m; }
+        while (lo && lo < resto.length && titulo(resto[lo - 1])) lo--;
+        c.replaceChildren(...sigue, ...resto.slice(0, lo)); hechos += lo;
+      }
+      return hechos === q.length;
+    };
+    const baja = [[2, 2, 1], [3, 2, 1], [4, 3, 2], [1, 1, 0], [2, 1, 0], [4, 2, 1], [5, 3, 2], [3, 1, 0], [4, 1, 0]];
+    let ok = pon();
+    if (!ok) fijas.forEach((n) => { if (!ana(n) && !n.querySelector("img")) nivel(n, 2); });
+    for (const [i, de, a] of baja) {
+      const q = ps.filter((n) => !ana(n) && !fijas.includes(n) && imp(n) === i && +n.dataset.n === de).reverse();
+      while (!ok && q.length) { nivel(q.shift(), a); ok = pon(); }
+    }
+    for (const n of fijas) if (!ok && !ana(n)) { nivel(n, 1); ok = pon(); }
+    if (!ok) avisos.push("Las noticias no caben en las dos páginas");
+    for (const n of [...ps].sort((a, b) => imp(b) - imp(a))) if (ok && n.dataset.n === "0") { nivel(n, 1); if (!pon()) { nivel(n, 0); pon(); } }
+    for (const n of [...ps].sort((a, b) => imp(b) - imp(a))) while (ok && +n.dataset.n < 3 && +n.dataset.n > 0) { const v = +n.dataset.n; nivel(n, v + 1); if (!pon()) { nivel(n, v); pon(); break; } }
+    cajas.at(-1).style.columnFill = "balance";
+    if (desborda(cajas.at(-1))) cajas.at(-1).style.columnFill = "auto";
+    const fuera = ps.filter((n) => n.dataset.n === "0").length, mas = document.querySelector("[data-mas]");
+    if (fuera && mas) mas.textContent = fuera === 1 ? "Hay una noticia más en moticias.com. " : "Hay " + fuera + " noticias más en moticias.com. ";
+    const pags = [...document.querySelectorAll(".pag")];
+    document.querySelectorAll("[data-ir]").forEach((x) => {
+      const d = document.querySelector('.flujo [data-m="' + x.dataset.ir + '"],[data-ancla="' + x.dataset.ir + '"]');
+      if (!d) { x.closest("a").remove(); return; }
+      d.id = x.dataset.ir; x.textContent = pags.indexOf(d.closest(".pag")) + 1;
+    });
+  }
   window.maquetar = async function () {
     await document.fonts.ready;
     await Promise.all([...document.images].map((i) => i.decode().catch(() => avisos.push("Foto que no carga: " + i.src))));
-    document.querySelectorAll("h1,h2,h3").forEach((h) => { // «C-5» y «N-121-A» no se parten al final de una línea
+    flujo();
+    document.querySelectorAll("h1,h2,h3,.t,a.it").forEach((h) => { // «C-5» y «N-121-A» no se parten al final de una línea
       const w = document.createTreeWalker(h, NodeFilter.SHOW_TEXT); let t;
       while ((t = w.nextNode())) t.data = t.data.replace(/\b([A-Z]{1,3}|\d{1,3})-(?=[0-9A-Z])/g, "$1-\u2060");
     });
@@ -77,8 +127,10 @@
     });
     const pags = [...document.querySelectorAll(".pag")];
     pags.forEach((p, i) => { const s = p.querySelector(".pie strong"); if (s) s.textContent = i + 1;
-      const m = p.getBoundingClientRect();
-      p.querySelectorAll("h1,h2,p,.datos,.leer,.fuente,figcaption,.graf,.it").forEach((x) => { const r = x.getBoundingClientRect(); if (r.width && (r.bottom > m.bottom - 8 || r.right > m.right + 2)) avisos.push("Se sale en la página " + (i + 1) + ": " + x.textContent.trim().slice(0, 50)); });
+      const m = p.getBoundingClientRect(), pie = p.querySelector(":scope > .pie"), man = p.querySelector(":scope > .mancheta");
+      if (pie && man && man.getBoundingClientRect().bottom > pie.getBoundingClientRect().top) avisos.push("El sumario no cabe en la página " + (i + 1));
+      if (p.scrollHeight > p.clientHeight + 2) avisos.push("Contenido más alto que la página " + (i + 1));
+      p.querySelectorAll("h1,h2,p,.datos,.leer,.fuente,figcaption,.graf,.it,.np").forEach((x) => { const r = x.getBoundingClientRect(); if (r.width && (r.bottom > m.bottom - 8 || r.right > m.right + 2)) avisos.push("Se sale en la página " + (i + 1) + ": " + x.textContent.trim().slice(0, 50)); });
     });
     const num = {}; document.querySelectorAll("[data-id]").forEach((x) => { const p = x.matches(".pag") ? x : x.querySelector(".pag"); num[x.dataset.id] = pags.indexOf(p) + 1; });
     document.querySelectorAll("[data-pag]").forEach((x) => { x.textContent = num[x.dataset.pag] || "?"; if (!num[x.dataset.pag]) avisos.push("Sumario sin página: " + x.dataset.pag); });

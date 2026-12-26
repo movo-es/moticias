@@ -52,10 +52,43 @@ class Revista(unittest.TestCase):
             self.assertNotRegex(h, r"[\s«»]|%(?![0-9A-F]{2})")
         self.assertEqual(R.compartir(a).count("<a "), 5)
 
+    def test_el_diario_lleva_el_numero_de_la_web_y_remite_a_moticias(self):
+        for f in glob.glob(os.path.join(ROOT, "data", "editions", "*.json")):
+            ed = json.load(open(f, encoding="utf-8"))
+            self.assertEqual(R.numero_diario(ed), "MOTICIAS · Diario n.º %d" % ed["number"])
+        with self.assertRaises(SystemExit):
+            R.numero_diario({})
+        self.assertIn('<a href="https://www.moticias.com/">Más información en moticias.com</a>', R.pie("x"))
+
     def test_ninguna_direccion_de_correo_en_la_revista(self):
         fs = glob.glob(os.path.join(ROOT, "revista", "*.*")) + glob.glob(os.path.join(ROOT, "revista", "numeros", "*"))
         for f in fs + [os.path.join(ROOT, "src", "revista.py"), os.path.join(ROOT, ".claude", "commands", "revista.md")]:
             self.assertIsNone(re.search(r"[\w.]+@[\w-]+\.\w{2,}", open(f, encoding="utf-8").read()), f)
+
+    def test_el_orden_es_tierra_mar_aire_personas_y_logistica(self):
+        z = lambda i, medio, modos, temas=(), imp=3: {"id": i, "medio": medio, "modos": list(modos), "temas": list(temas), "importancia": imp, "title": ""}  # noqa: E731
+        with open(os.path.join(ROOT, "verticals", "movilidad.json"), encoding="utf-8") as f:
+            o = {m["id"]: m for m in json.load(f)["taxonomia"]["orden"]["medios"]}
+        q = [z("1", "tierra", o["tierra"]["personas"][:1], ["infraestructuras"]), z("2", "tierra", o["tierra"]["personas"][:1], ["regulacion"], 5),
+             z("3", "tierra", o["tierra"]["personas"][:1], ["regulacion"], 2), z("4", "tierra", o["tierra"]["personas"][1:2]), z("5", "tierra", o["tierra"]["logistica"][:1], imp=5),
+             z("6", "mar", o["mar"]["personas"][:1]), z("7", "mar", o["mar"]["logistica"][:1]), z("8", "aire", o["aire"]["personas"][:1], imp=5), z("9", "varios", [], imp=5)]
+        self.assertEqual([a["id"] for a in R.ordenar(q[::-1])], list("123456789"))
+        self.assertEqual(R.apartado({})["medio"]["id"], "varios")  # sin campos no falla: va al final
+
+    def test_la_semanal_ordena_aunque_el_plan_no(self):
+        arts = {i: {"id": i, "medio": i} for i in ("aire", "tierra", "mar")}
+        pg = lambda t, i=None: {"tipo": t, "pieza": i}  # noqa: E731
+        q = R.en_orden({"paginas": [pg("sumario"), pg("voz", "mar"), pg("cifras"), pg("articulo", "aire"), pg("articulo", "mar"), pg("articulo", "tierra"), pg("agenda"), pg("contra")]}, arts)
+        self.assertEqual([p["pieza"] or p["tipo"] for p in q], ["sumario", "mar", "tierra", "mar", "aire", "cifras", "agenda", "contra"])
+
+    def test_el_epub_sabe_redibujar_todos_los_graficos(self):
+        import revista_epub as X
+        d = {"etiqueta": "a", "valor": 2, "meses": 3, "fecha": "2026-12-28", "texto": "t", "titulo": "T", "rotulo": "r"}
+        for t in R.GRAFICOS:
+            g = {"tipo": t, "titulo": "G", "centro": "c", "centro_nota": "n", "datos": [d, d]}
+            self.assertTrue(X.g_html(g) and X.alt_g(g), t)
+        with self.assertRaises(SystemExit):
+            X.g_html({"tipo": "otro", "titulo": "G", "datos": [d]})
 
 
 if __name__ == "__main__":

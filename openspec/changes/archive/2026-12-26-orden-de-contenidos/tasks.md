@@ -1,0 +1,6 @@
+- [x] 1. Regla y listas. Verificada con los días 21 a 25-12.
+- [x] 2. Diario en dos páginas, con tabla. Verificado con 21, 22, 23 y 24-12, cero avisos.
+- [x] 3. Semanal y sumario. Verificado: n.º 1, 24 páginas, cero avisos.
+- [x] 4. EPUB de los dos, EPUBCheck sin errores.
+- [x] 5. Pruebas, spec, README y comando.
+- [x] 6. Sí de Rainer (26-12-2026).
