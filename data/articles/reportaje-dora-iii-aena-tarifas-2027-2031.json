@@ -85,6 +85,20 @@
  ],
  "published_at": "2026-11-04T16:25:00+01:00",
  "published_time": "16:25",
+ "relacionadas": [
+  {
+   "id": "air-europa-lleva-al-supremo-el-dora-2027-2031-por-el-reparto-rd0b",
+   "titulo": "Air Europa lleva al Supremo el DORA 2027-2031 por el reparto de la inversión en Barajas"
+  },
+  {
+   "id": "consulta-ce-evaluacion-reglamento-ruido-aeropuertos-598-2014",
+   "titulo": "Consulta europea sobre el reglamento de ruido en aeropuertos hasta el 19 de noviembre"
+  },
+  {
+   "id": "wizz-air-abre-su-base-de-madrid-y-entra-en-el-madrid-t3bx",
+   "titulo": "Wizz Air abre su base de Madrid y entra en el Madrid–Andalucía con un tope voluntario de 99,99 euros"
+  }
+ ],
  "relevance": "ALTA",
  "review_note": "Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original.",
  "revisiones": [
@@ -101,6 +115,7 @@
  ],
  "scope": "aire",
  "section": "aire",
+ "seo_description": "El Gobierno aprueba el Documento de Regulación Aeroportuaria 2027-2031: la tarifa de Aena subirá un 0,33 % anual con 9.991,1 millones de inversión prevista",
  "seo_title": "DORA III: tarifa de Aena +0,33 % anual e inversión x4",
  "sources": [
   {

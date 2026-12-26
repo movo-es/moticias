@@ -49,6 +49,20 @@
  "published_at": "2026-12-24T09:20:30+01:00",
  "published_time": "09:20",
  "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "el-mar-arranca-60-metros-del-espaldon-de-el-musel-y-un-incen-8e99",
+   "titulo": "El mar arranca 60 metros del espaldón de El Musel y un incendio calcina 255 coches"
+  },
+  {
+   "id": "marina-mercante-impone-llevar-el-med-emre-volcado-a-cartagen-mfqq",
+   "titulo": "Marina Mercante impone llevar el Med Emre volcado a Cartagena como lugar de refugio pese al rechazo de Murcia"
+  },
+  {
+   "id": "el-med-emre-queda-amarrado-en-escombreras-con-unas-7-000-ton-8es8",
+   "titulo": "El Med Emre queda amarrado en Escombreras con unas 7.000 toneladas de gasóleo y sin fugas detectadas"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Autoridades portuarias, terminales de vehículos, importadores de coches, navieras de carga rodada y aseguradoras de mercancías.",
  "review_note": "Crítica: investigación en curso sobre un incendio, con una empresa nombrada, y matiza la pieza del 21-12-2026, que hablaba de coches eléctricos. No atribuye causa ni responsabilidad. Tres medios coinciden en la investigación; no se localizó nota de la Guardia Civil ni de la Autoridad Portuaria.",

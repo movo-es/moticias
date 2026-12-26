@@ -65,6 +65,20 @@
  "published_at": "2026-12-23T10:23:00+01:00",
  "published_time": "10:23",
  "reg_kind": "resolución",
+ "relacionadas": [
+  {
+   "id": "siete-sindicatos-convocan-huelga-indefinida-en-el-autobus-y-h8c2",
+   "titulo": "Siete sindicatos convocan huelga indefinida en el autobús y el camión desde el 15 de enero"
+  },
+  {
+   "id": "reforma-zonas-bajas-emisiones-real-decreto-1052-2022-reparto",
+   "titulo": "El Gobierno obliga a los ayuntamientos a demostrar que sus zonas de bajas emisiones restringen de verdad"
+  },
+  {
+   "id": "el-maquinista-por-decreto-el-conductor-por-expediente-95pp",
+   "titulo": "El maquinista por decreto, el conductor por expediente"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Transportistas internacionales y cargadores que cruzan por Irun, empresas de las comarcas de Baztan, Bidasoa y Ultzama, y operadores de autobús regular y discrecional que pasan por Belate.",
  "review_note": "La restricción, los tramos, las exenciones y los datos de tráfico salen de la resolución publicada en el BOE. La causa del cierre y el descuento en la AP-15 proceden de medios y de una asociación de transportistas que citan al Gobierno de Navarra.",

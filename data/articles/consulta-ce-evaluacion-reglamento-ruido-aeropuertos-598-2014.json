@@ -8,6 +8,8 @@
  "doc_ref": "Iniciativa Ares(2025)5842314 – Evaluación del Reglamento (UE) 598/2014",
  "event_date": "2026-08-27",
  "featured": 0,
+ "fecha_limite": "2026-11-19",
+ "fiabilidad": "primaria",
  "geo": {
   "lat": 50.8503,
   "lon": 4.3517,
@@ -22,6 +24,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Canadair_CL-600-2B19_Regional_Jet_CRJ-200ER_-_Air_Nostrum_(Iberia_Regional)_-_EC-JEN_-_LEMD_-_200503051641.jpg",
   "src": "img/crj200-air-nostrum-aproximacion.jpg"
  },
+ "importancia": 3,
+ "importancia_agente": 3,
  "key_data": [
   {
    "label": "Cierre de la consulta pública",
@@ -67,10 +71,29 @@
  "key_fact": "774 contribuciones en la convocatoria de datos; consulta pública abierta hasta el 19 de noviembre de 2026",
  "kicker": "Ruido aeroportuario · Aéreo",
  "kind": "noticia",
+ "medio": "aire",
+ "modo": "aire",
+ "modos": [
+  "aeropuertos"
+ ],
  "next": "Cuestionario abierto hasta el 19 de noviembre de 2026 en el portal Díganos lo que piensa. La Comisión publicará un informe resumido en las ocho semanas siguientes y después el documento de trabajo, previsto entre el cuarto trimestre de 2026 y el primero de 2027. No hay propuesta legislativa anunciada; la evaluación se coordina con el control de adecuación de la legislación aeroportuaria de la UE, en curso.",
  "published_at": "2026-11-04T07:30:00+01:00",
  "published_time": "07:30",
  "reg_kind": "consulta",
+ "relacionadas": [
+  {
+   "id": "reportaje-dora-iii-aena-tarifas-2027-2031",
+   "titulo": "El DORA III deja la tarifa de Aena casi plana hasta 2031 y multiplica por cuatro la inversión regulada"
+  },
+  {
+   "id": "air-europa-lleva-al-supremo-el-dora-2027-2031-por-el-reparto-rd0b",
+   "titulo": "Air Europa lleva al Supremo el DORA 2027-2031 por el reparto de la inversión en Barajas"
+  },
+  {
+   "id": "aena-licita-soporte-control-pasaportes-ees-27-millones",
+   "titulo": "Aena licita por 27,2 millones auxiliares para el control de pasaportes del sistema EES"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Aerolíneas con operaciones nocturnas y de carga; Aena y gestores aeroportuarios; Ministerio de Transportes, AESA y Enaire; ayuntamientos del entorno aeroportuario y asociaciones vecinales; consultoras acústicas y ambientales; despachos que asesoran en planes directores y evaluaciones ambientales de aeropuertos.",
  "revised_at": "2026-11-04T16:25:00+01:00",
@@ -149,12 +172,24 @@
    "url": "https://www.aena.es/doc/detalleprensa/250610-bcn-acuerdo-ampliacion.pdf"
   }
  ],
+ "status": "publicado",
+ "submodo": "aeropuertos",
  "subsector": "aéreo",
  "subtitle": "La Comisión evalúa el Reglamento (UE) 598/2014 de «enfoque equilibrado», que rige las restricciones operativas por ruido en aeropuertos como Barajas o Palma",
  "summary": "La Comisión Europea mantiene abierta hasta el 19 de noviembre de 2026 la consulta pública sobre la evaluación del Reglamento (UE) 598/2014, el del «enfoque equilibrado», que regula las restricciones operativas por ruido en aeropuertos con más de 50.000 movimientos anuales. La consulta se abrió el 27 de agosto, tras una convocatoria de datos (29 de enero a 26 de febrero) con 774 contribuciones. La evaluación, que el reglamento exigía para 2021, medirá eficacia, eficiencia, pertinencia, coherencia y valor añadido, y se plasmará en un documento de trabajo de los servicios de la Comisión, no en una propuesta legislativa.",
  "tags": [
   "aéreo",
   "consulta abierta"
+ ],
+ "temas": [
+  "regulacion",
+  "infraestructuras"
+ ],
+ "territorios": [
+  "baleares",
+  "madrid",
+  "cataluna",
+  "ue"
  ],
  "timeline": [
   {
@@ -198,28 +233,7 @@
    "text": "Fin del calendario orientativo de la evaluación (primer trimestre de 2027)"
   }
  ],
- "title": "Consulta europea sobre el reglamento de ruido en aeropuertos hasta el 19 de noviembre",
- "why": "Las restricciones operativas por ruido determinan cuántos vuelos nocturnos caben en un aeropuerto y con qué aviones. El caso Schiphol, en el que la Comisión objetó en 2025 el recorte de 500.000 a 478.000 movimientos, demostró que Bruselas puede frenar decisiones nacionales. La ampliación de El Prat, prevista en el DORA 2027-2031, tendrá que convivir con lo que salga de esta evaluación, que puede desembocar en una propuesta de revisión al amparo del artículo 13 del reglamento.",
- "modo": "aire",
- "submodo": "aeropuertos",
- "temas": [
-  "regulacion",
-  "infraestructuras"
- ],
- "territorios": [
-  "baleares",
-  "madrid",
-  "cataluna",
-  "ue"
- ],
  "tipo_contenido": "noticia",
- "status": "publicado",
- "medio": "aire",
- "modos": [
-  "aeropuertos"
- ],
- "importancia_agente": 3,
- "fiabilidad": "primaria",
- "fecha_limite": "2026-11-19",
- "importancia": 3
+ "title": "Consulta europea sobre el reglamento de ruido en aeropuertos hasta el 19 de noviembre",
+ "why": "Las restricciones operativas por ruido determinan cuántos vuelos nocturnos caben en un aeropuerto y con qué aviones. El caso Schiphol, en el que la Comisión objetó en 2025 el recorte de 500.000 a 478.000 movimientos, demostró que Bruselas puede frenar decisiones nacionales. La ampliación de El Prat, prevista en el DORA 2027-2031, tendrá que convivir con lo que salga de esta evaluación, que puede desembocar en una propuesta de revisión al amparo del artículo 13 del reglamento."
 }

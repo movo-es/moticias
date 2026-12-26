@@ -69,6 +69,20 @@
  "origen": "gestor",
  "published_at": "2026-12-23T19:22:53+01:00",
  "published_time": "19:22",
+ "relacionadas": [
+  {
+   "id": "el-carbono-se-mide-en-kilometros-ed2j",
+   "titulo": "El carbono se mide en kilómetros"
+  },
+  {
+   "id": "aeropuertos-y-aerolineas-piden-poder-pausar-el-control-biom-c6wr",
+   "titulo": "Aeropuertos y aerolíneas piden poder pausar el control biométrico de fronteras ante las colas de Navidad"
+  },
+  {
+   "id": "wizz-air-abre-su-base-de-madrid-y-entra-en-el-madrid-t3bx",
+   "titulo": "Wizz Air abre su base de Madrid y entra en el Madrid–Andalucía con un tope voluntario de 99,99 euros"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Aerolíneas; gestores aeroportuarios; productores y distribuidores de combustible de aviación; responsables de política aérea y energética; asesorías regulatorias.",
  "review_note": "Rutinaria: análisis de una consulta de la Comisión y un informe de la EASA, sin atribuir conductas. El PDF completo del informe de la EASA no se pudo abrir: solo se cita su presentación oficial y el resumen de la Comisión. Calendario y rampa de cuotas, atribuidos a Flightglobal.",

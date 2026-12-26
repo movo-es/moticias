@@ -5,6 +5,8 @@
  "date": "2026-11-05",
  "event_date": "2026-11-03",
  "featured": 0,
+ "fecha_limite": "2026-11-06",
+ "fiabilidad": "primaria",
  "geo": {
   "lat": 40.4936,
   "lon": -3.5668,
@@ -19,6 +21,8 @@
   "source": "https://www.flickr.com/photos/37804979@N00/48794545827",
   "src": "img/b-09d1f57979554f873025d4154fad9476.jpg"
  },
+ "importancia": 3,
+ "importancia_agente": 3,
  "key_data": [
   {
    "label": "Aviones basados en Madrid",
@@ -64,9 +68,29 @@
  "key_fact": "2 aviones A321neo de 239 plazas, 27 rutas y 2,6 millones de asientos desde Madrid; un 44 % más de capacidad en España, según la compañía",
  "kicker": "Aerolíneas · Mercado doméstico",
  "kind": "noticia",
+ "medio": "aire",
+ "modo": "aire",
+ "modos": [
+  "aerolineas",
+  "aeropuertos"
+ ],
  "next": "El 6 de noviembre empiezan los vuelos Madrid–Sevilla y Madrid–Málaga, anunciados hasta mediados de diciembre. El 8 termina el refuerzo de 20.718 plazas del grupo Iberia con tarifa máxima de 99 euros. El 10 vence la limitación de precios del real decreto-ley para el corte ferroviario, que en todo caso no alcanza a los vuelos. Queda por ver si Wizz Air mantiene las dos rutas cuando el tren reabra con capacidad reducida.",
  "published_at": "2026-11-05T07:34:00+01:00",
  "published_time": "07:34",
+ "relacionadas": [
+  {
+   "id": "reportaje-dora-iii-aena-tarifas-2027-2031",
+   "titulo": "El DORA III deja la tarifa de Aena casi plana hasta 2031 y multiplica por cuatro la inversión regulada"
+  },
+  {
+   "id": "aire-puente-aereo-madrid-andalucia-urda",
+   "titulo": "Las aerolíneas sustituyen al AVE con Andalucía y el Gobierno topa los precios"
+  },
+  {
+   "id": "real-decreto-ley-32-2026-el-tope-de-precios-vence-el-10-h2vd",
+   "titulo": "Real Decreto-ley 32/2026: el tope de precios vence el 10 de noviembre y deja fuera a las aerolíneas"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Aerolíneas con rutas domésticas desde Madrid y Valencia; Aena y los aeropuertos de Asturias, Santiago, Palma, Sevilla y Málaga; operadores ferroviarios de alta velocidad, que pierden viajeros mientras dure el corte y competirán con menos frecuencias cuando reabra; agencias y gestores de viajes de empresa; autoridades de consumo y de competencia.",
  "section": "aire",
@@ -144,6 +168,8 @@
    "url": "https://www.infobae.com/espana/agencias/2026/11/04/facua-urge-a-actuar-ante-incumplimientos-en-los-topes-a-precios-tras-el-accidente-de-urda/"
   }
  ],
+ "status": "publicado",
+ "submodo": "aerolineas",
  "subsector": "aéreo",
  "subtitle": "La aerolínea basa dos Airbus A321neo en Barajas, ofrece 2,6 millones de asientos en 27 rutas y estrena el 6 de noviembre dos vuelos diarios a Sevilla y a Málaga; el real decreto-ley de Urda no obliga a las compañías aéreas mientras Bruselas no lo autorice",
  "summary": "Wizz Air inauguró el 3 de noviembre su base en el aeropuerto Adolfo Suárez Madrid-Barajas, anunciada en julio junto a la de Valencia, con dos Airbus A321neo de 239 plazas. La compañía cifra su oferta desde Madrid en 2,6 millones de asientos en 27 rutas a 12 países y en un 44 % el aumento de su capacidad en España. El 6 de noviembre abre Madrid–Sevilla y Madrid–Málaga, con dos vuelos diarios por ruta y tarifas de 45,99 a 99,99 euros, mientras siga cortada la alta velocidad. El tope es voluntario: el Real Decreto-ley 32/2026 no se aplica al transporte aéreo sin autorización de la Comisión Europea.",
@@ -154,6 +180,16 @@
   "tope de precios",
   "bajo coste",
   "Madrid–Andalucía"
+ ],
+ "temas": [
+  "regulacion",
+  "empresas"
+ ],
+ "territorios": [
+  "madrid",
+  "andalucia",
+  "castilla-la-mancha",
+  "ue"
  ],
  "timeline": [
   {
@@ -189,29 +225,7 @@
    "text": "Final previsto de las rutas temporales, a mediados de mes"
   }
  ],
- "title": "Wizz Air abre su base de Madrid y entra en el Madrid–Andalucía con un tope voluntario de 99,99 euros",
- "why": "Es la primera vez que Wizz Air tiene aviones y tripulaciones basados en España y la primera que opera rutas domésticas. Llega cuando la alta velocidad con Andalucía está cortada y cuando el plan de seguridad prevé menos trenes en Madrid–Sevilla hasta comienzos de 2027. El texto del real decreto-ley publicado el 4 de noviembre confirma que los precios máximos anunciados por las aerolíneas son compromisos comerciales, no obligaciones legales.",
- "modo": "aire",
- "submodo": "aerolineas",
- "temas": [
-  "regulacion",
-  "empresas"
- ],
- "territorios": [
-  "madrid",
-  "andalucia",
-  "castilla-la-mancha",
-  "ue"
- ],
  "tipo_contenido": "noticia",
- "status": "publicado",
- "medio": "aire",
- "modos": [
-  "aerolineas",
-  "aeropuertos"
- ],
- "importancia_agente": 3,
- "fiabilidad": "primaria",
- "fecha_limite": "2026-11-06",
- "importancia": 3
+ "title": "Wizz Air abre su base de Madrid y entra en el Madrid–Andalucía con un tope voluntario de 99,99 euros",
+ "why": "Es la primera vez que Wizz Air tiene aviones y tripulaciones basados en España y la primera que opera rutas domésticas. Llega cuando la alta velocidad con Andalucía está cortada y cuando el plan de seguridad prevé menos trenes en Madrid–Sevilla hasta comienzos de 2027. El texto del real decreto-ley publicado el 4 de noviembre confirma que los precios máximos anunciados por las aerolíneas son compromisos comerciales, no obligaciones legales."
 }

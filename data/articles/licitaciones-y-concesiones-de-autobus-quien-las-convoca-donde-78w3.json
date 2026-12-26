@@ -23,11 +23,11 @@
  },
  "id": "licitaciones-y-concesiones-de-autobus-quien-las-convoca-donde-78w3",
  "image": {
+  "alt": "Estación Sur de Autobuses de Madrid",
   "credit": "Asqueladd",
   "license": "CC BY-SA 3.0",
   "source": "https://commons.wikimedia.org/w/index.php?curid=37644949",
-  "src": "img/estacion-sur-autobuses-madrid.jpg",
-  "alt": "Estación Sur de Autobuses de Madrid"
+  "src": "img/estacion-sur-autobuses-madrid.jpg"
  },
  "importancia": 3,
  "importancia_agente": 3,
@@ -109,7 +109,7 @@
  "risk": "rutinaria",
  "section": "licitaciones",
  "seo_description": "Quién licita las concesiones de autobús en España, dónde se publica cada anuncio (perfil de contratante, Plataforma, BOE, DOUE) y cómo seguir plazos y recursos.",
- "seo_title": "Licitaciones de autobús en España: dónde se publican y cómo seguirlas",
+ "seo_title": "Licitaciones de autobús en España: dónde se publican",
  "sin_menciones": true,
  "sources": [
   {

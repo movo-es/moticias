@@ -62,6 +62,20 @@
  "origen": "gestor",
  "published_at": "2026-12-19T13:18:24+01:00",
  "published_time": "13:18",
+ "relacionadas": [
+  {
+   "id": "la-ue-acuerda-que-los-camiones-de-44-toneladas-crucen-fronte-w4hn",
+   "titulo": "La UE permitirá que los camiones de 44 toneladas crucen fronteras, con fecha de caducidad para el diésel"
+  },
+  {
+   "id": "el-real-decreto-ley-41-2026-lleva-el-comercio-de-emisiones-a-8pjg",
+   "titulo": "El Real Decreto-ley 41/2026 lleva el comercio de emisiones a navieras, aerolíneas y combustibles de carretera"
+  },
+  {
+   "id": "convalidado-el-real-decreto-ley-41-2026-que-lleva-el-comerci-vdv9",
+   "titulo": "Convalidado el decreto-ley que lleva el comercio de emisiones a navieras, aerolíneas y combustibles"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Empresas de camiones, autobuses y autocares, cargadores con cláusula de combustible en sus contratos y administraciones con contratos de transporte.",
  "review_note": "La petición y los 24 céntimos son de Fenadismer y se atribuyen. Los vencimientos se han leído en el BOE. Del comunicado de la Comisión solo se pudo leer el encabezado; los topes y la fecha salen de dos medios que coinciden. El Consejo de Ministros del 21 de diciembre y su contenido no tienen confirmación oficial.",

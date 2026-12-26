@@ -56,6 +56,20 @@
  "origen": "gestor",
  "published_at": "2026-12-19T15:07:00+01:00",
  "published_time": "15:07",
+ "relacionadas": [
+  {
+   "id": "euskadi-ejecutara-la-fase-1-de-la-variante-sur-ferroviaria-pr3j",
+   "titulo": "Euskadi ejecutará la fase 1 de la Variante Sur Ferroviaria de Bilbao: 438 millones a cuenta del cupo"
+  },
+  {
+   "id": "adif-licita-majadahonda-atocha-radiotelefonia-estaciones-cercanias",
+   "titulo": "Adif saca a concurso la remodelación de Majadahonda y la radiotelefonía de Atocha Cercanías"
+  },
+  {
+   "id": "el-topo-ya-cruza-donostia-bajo-tierra-4-2-kilometros-y-tres-ef54",
+   "titulo": "El Topo ya cruza Donostia bajo tierra: 4,2 kilómetros y tres estaciones nuevas en servicio desde el sábado"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Viajeros entre Gipuzkoa y el País Vasco francés, empresas con plantilla a los dos lados de la frontera, Euskotren, operadores de autobús de la zona y autoridades de transporte transfronterizo.",
  "review_note": "La fecha procede de declaraciones públicas de la consejera vasca de Movilidad Sostenible recogidas por varios medios, que coinciden. No hemos localizado una nota oficial del Gobierno Vasco, del Ministerio de Transportes ni de Renfe con la fecha. El acuerdo de julio y las series autorizadas se toman de prensa ferroviaria.",

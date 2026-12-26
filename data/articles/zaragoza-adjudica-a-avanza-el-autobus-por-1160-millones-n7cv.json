@@ -1,180 +1,194 @@
 {
-    "id": "zaragoza-adjudica-a-avanza-el-autobus-por-1160-millones-n7cv",
-    "geo": {
-        "lat": 41.6488,
-        "lon": -0.8891,
-        "place": "Zaragoza"
-    },
-    "why": "Un contrato de diez años con un solo licitador enseña cuánto cuesta hoy un kilómetro de autobús urbano con flota eléctrica y cómo se reparten los riesgos la ciudad y la empresa.",
-    "date": "2026-12-25",
-    "kind": "noticia",
-    "modo": "tierra",
-    "next": "El contrato no se puede firmar hasta quince días hábiles después de notificar la adjudicación. El 1 de febrero de 2027 cambian las líneas 41, 59 y Ci4. La prórroga del contrato actual acaba el 31 de julio.",
-    "risk": "rutinaria",
-    "tags": [
-        "Ayuntamiento de Zaragoza",
-        "Avanza",
-        "autobús urbano",
-        "concesiones de autobús",
-        "autobús eléctrico",
-        "Zaragoza"
-    ],
-    "image": {
-        "alt": "Autobús híbrido de Avanza en la línea 53 de Zaragoza, en agosto de 2022 (imagen de archivo)",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Bus_4656_de_Avanza_Zaragoza_en_la_l%C3%ADnea_53.jpg/1280px-Bus_4656_de_Avanza_Zaragoza_en_la_l%C3%ADnea_53.jpg",
-        "credit": "Javibus09",
-        "source": "https://commons.wikimedia.org/wiki/File:Bus_4656_de_Avanza_Zaragoza_en_la_l%C3%ADnea_53.jpg",
-        "license": "CC BY 4.0"
-    },
-    "medio": "tierra",
-    "modos": [
-        "autobus"
-    ],
-    "temas": [
-        "concesiones",
-        "empresas"
-    ],
-    "title": "Zaragoza adjudica a Avanza el autobús urbano por 1.160 millones y diez años: era la única oferta",
-    "actors": "El Ayuntamiento de Zaragoza, que preside Natalia Chueca; Avanza Zaragoza, adjudicataria y operadora actual; y el grupo municipal Zaragoza en Común, que critica el coste y el reparto de riesgos.",
-    "amount": "1.160.129.155,79 € (sin IVA)",
-    "author": "G. Jordan",
-    "kicker": "Concesiones · Autobús urbano",
-    "status": "publicado",
-    "body_md": "El Gobierno de Zaragoza adjudicó el miércoles 23 de diciembre el autobús urbano de la ciudad a Avanza Zaragoza por 1.160.129.155,79 euros, sin IVA, y diez años, con una prórroga posible de otros cinco. Es la empresa que ya presta el servicio y la única que se presentó al concurso, según [elDiario.es](https://www.eldiario.es/aragon/sociedad/zaragoza-adjudica-bus-urbano-avanza-1-160-millones-ano-despues-cerrar-concurso_1_13757269.html). Rebaja un 2,25 % el presupuesto de salida.\n\n## Lo contratado\n\n- **Kilómetros.** 21.768.083 útiles el primer año, un 12,5 % más que los 19.343.975 de hoy ([Eco de Zaragoza](https://ecodezaragoza.tv/zaragoza-cierra-el-ano-con-una-inversion-historica-de-mas-de-1-300-millones-en-bus-urbano-zonas-verdes-y-los-accesos-al-parque-de-atracciones/)). El pliego permite sumar hasta 15 millones más en los diez años.\n- **Flota.** Hasta 326 autobuses en la calle en un laborable de invierno, frente a unos 290 de ahora. Avanza pone 20 eléctricos más de los previstos. Ningún vehículo pasará de 16 años y en 2036 todos serán de cero emisiones.\n- **Primeros cambios.** El 1 de febrero de 2027, en las líneas 41, 59 y Ci4. Los demás llegarán de forma progresiva ([Diario de Zaragoza](https://diariodezaragoza.es/nuevo-contrato-autobus-urbano-zaragoza-avanza-1160-millones-lineas-febrero-2027/)).\n- **Pago.** Se podrá pagar con tarjeta bancaria en el propio autobús. No hay fecha.\n\n## El dinero\n\nEl primer año completo tiene un presupuesto de 100 millones de euros, según la [nota municipal](https://zaragoza.es/sede/servicio/noticia/344613) que presentó los pliegos en octubre de 2025. Sale a unos 4,60 euros por kilómetro útil (cálculo de MOTICIAS con el presupuesto anterior a la rebaja). Las cuentas municipales de 2025 destinaban al servicio 70,2 millones, según [El Español](https://www.elespanol.com/aragon/actualidad/zaragoza/20251120/elena-tomas-zec-denuncia-riesgo-pliegos-bus-compensara-empresa-variaciones-costes/1003744021791_0.html).\n\nLa oposición mira ahí. Zaragoza en Común sostiene que ese gasto consume más del 83 % del margen que la regla de gasto dejará a la ciudad en 2027, y atribuye la cuenta a la Intervención municipal. También critica que el Ayuntamiento compense a la empresa si suben los salarios o el combustible o si baja la demanda. La nota municipal añade otra parte del reparto: la concesionaria asume el riesgo tecnológico y parte del operacional.\n\nEn el concurso, el precio valía un 36 % de la puntuación, según el [expediente](https://www.zaragoza.es/sede/servicio/contratacion-publica/7615).\n\n## Lo que falta\n\n**La firma.** Una concesión de servicios de más de tres millones admite recurso especial. En ese caso, la [Ley de Contratos](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902) impide formalizarla hasta que pasen quince días hábiles desde la notificación (artículos 44 y 153).\n\n**El solape.** El contrato actual está prorrogado hasta el 31 de julio de 2027. Si el nuevo se firma antes, la empresa podría reclamar lo que deja de ganar con el viejo, advierte Zaragoza en Común.\n\n**Las cocheras.** El contrato depende de los terrenos para ampliar las municipales, que están en expropiación. Los propietarios discuten la tasación. Sin acuerdo, decidirá el Jurado Provincial de Expropiación Forzosa.\n\n## Lo que hay que vigilar\n\nSi alguien recurre en esos quince días hábiles, y cuándo están disponibles los terrenos. El primer examen será el eléctrico: la mitad de la flota en 2027 y el 60 % en 2028, según elDiario.es.",
-    "doc_ref": "Expediente 0034140-25",
-    "section": "licitaciones",
-    "sources": [
-        {
-            "url": "https://zaragoza.es/sede/servicio/noticia/344613",
-            "kind": "oficial",
-            "title": "El Gobierno de Zaragoza aprueba los pliegos de la futura contrata del autobús urbano",
-            "outlet": "Ayuntamiento de Zaragoza",
-            "accessed": "2026-12-25",
-            "published": "2025-10-24"
-        },
-        {
-            "url": "https://www.zaragoza.es/sede/servicio/contratacion-publica/7615",
-            "kind": "oficial",
-            "title": "Expediente 0034140-25: concesión del servicio público de transporte colectivo urbano por autobús",
-            "outlet": "Ayuntamiento de Zaragoza",
-            "accessed": "2026-12-25",
-            "published": "2025-10-28"
-        },
-        {
-            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
-            "kind": "oficial",
-            "title": "Ley 9/2017, de Contratos del Sector Público, artículos 44 y 153",
-            "outlet": "BOE",
-            "accessed": "2026-12-25",
-            "published": "2017-11-09"
-        },
-        {
-            "url": "https://www.eldiario.es/aragon/sociedad/zaragoza-adjudica-bus-urbano-avanza-1-160-millones-ano-despues-cerrar-concurso_1_13757269.html",
-            "kind": "medios",
-            "title": "Zaragoza adjudica el bus urbano a Avanza por 1.160 millones casi un año después de cerrar el concurso",
-            "outlet": "elDiario.es",
-            "accessed": "2026-12-25",
-            "published": "2026-12-23"
-        },
-        {
-            "url": "https://ecodezaragoza.tv/zaragoza-cierra-el-ano-con-una-inversion-historica-de-mas-de-1-300-millones-en-bus-urbano-zonas-verdes-y-los-accesos-al-parque-de-atracciones/",
-            "kind": "medios",
-            "title": "Zaragoza cierra el año con más de 1.300 millones en bus urbano, zonas verdes y accesos al Parque de Atracciones",
-            "outlet": "Eco de Zaragoza",
-            "accessed": "2026-12-25",
-            "published": "2026-12-23"
-        },
-        {
-            "url": "https://diariodezaragoza.es/nuevo-contrato-autobus-urbano-zaragoza-avanza-1160-millones-lineas-febrero-2027/",
-            "kind": "medios",
-            "title": "Zaragoza adjudica a Avanza el nuevo contrato del autobús urbano",
-            "outlet": "Diario de Zaragoza",
-            "accessed": "2026-12-25",
-            "published": "2026-12-23"
-        },
-        {
-            "url": "https://www.elespanol.com/aragon/actualidad/zaragoza/20251120/elena-tomas-zec-denuncia-riesgo-pliegos-bus-compensara-empresa-variaciones-costes/1003744021791_0.html",
-            "kind": "medios",
-            "title": "ZeC denuncia el riesgo de unos pliegos del bus que compensarán a la empresa por las variaciones de costes",
-            "outlet": "El Español",
-            "accessed": "2026-12-25",
-            "published": "2025-11-20"
-        }
-    ],
-    "submodo": "urbano",
-    "summary": "El Ayuntamiento de Zaragoza adjudicó el 23 de diciembre su autobús urbano a Avanza Zaragoza por 1.160 millones de euros, sin IVA, y diez años, prorrogables cinco más. La empresa ya presta el servicio y fue la única que presentó oferta. El contrato empieza con 21,8 millones de kilómetros al año, un 12,5 % más que ahora, y hasta 326 autobuses en la calle en un laborable de invierno. Las primeras líneas cambian el 1 de febrero de 2027.",
-    "campaign": null,
-    "deadline": null,
-    "featured": 1,
-    "key_data": [
-        {
-            "label": "Importe de adjudicación",
-            "value": "1.160.129.155,79 €, sin IVA (2,25 % menos que la licitación)",
-            "source": "elDiario.es, 23-12-2026"
-        },
-        {
-            "label": "Duración",
-            "value": "10 años, prorrogables otros 5",
-            "source": "Diario de Zaragoza, 23-12-2026"
-        },
-        {
-            "label": "Kilómetros útiles del primer año",
-            "value": "21.768.083, frente a 19.343.975",
-            "source": "Eco de Zaragoza, 23-12-2026"
-        },
-        {
-            "label": "Presupuesto del primer año completo",
-            "value": "100.025.616,16 €",
-            "source": "Ayuntamiento de Zaragoza, 24-10-2025"
-        },
-        {
-            "label": "Flota eléctrica",
-            "value": "50 % en 2027, 60 % en 2028 y 100 % en 2036",
-            "source": "elDiario.es, 23-12-2026"
-        }
-    ],
-    "key_fact": "1.160.129.155,79 euros, sin IVA, por diez años prorrogables otros cinco",
-    "reg_kind": "adjudicación",
-    "subtitle": "El contrato empieza con 21,8 millones de kilómetros al año, un 12,5 % más que hoy, y obliga a una flota sin emisiones en 2036; las primeras líneas cambian el 1 de febrero",
-    "timeline": [
-        {
-            "date": "2025-10-24",
-            "text": "El Gobierno de Zaragoza aprueba los pliegos"
-        },
-        {
-            "date": "2025-10-28",
-            "text": "Se publica la licitación"
-        },
-        {
-            "date": "2026-12-23",
-            "text": "Adjudicación a Avanza Zaragoza"
-        },
-        {
-            "date": "2027-02-01",
-            "text": "Cambian las líneas 41, 59 y Ci4"
-        },
-        {
-            "date": "2027-07-31",
-            "text": "Fin de la prórroga del contrato actual"
-        }
-    ],
-    "authority": "Ayuntamiento de Zaragoza",
-    "relevance": "ALTA",
-    "seo_title": "Autobús de Zaragoza: Avanza gana por 1.160 millones",
-    "subsector": "autobús",
-    "event_date": "2026-12-23",
-    "fiabilidad": "secundaria",
-    "author_role": "Redactor responsable",
-    "importancia": 5,
-    "review_note": "Rutinaria: adjudicación recogida por tres medios que coinciden en importe, plazo y kilómetros; pliegos y expediente, en la web municipal. Las críticas de la oposición van atribuidas. La nota municipal del 23-12 no se localizó.",
-    "territorios": [
-        "aragon"
-    ],
-    "published_at": "2026-12-25T07:43:26+01:00",
-    "relevance_for": "Operadores de autobús urbano, ayuntamientos que preparan una concesión, fabricantes de autobuses eléctricos y responsables de la financiación del transporte público.",
-    "published_time": "07:43",
-    "tipo_contenido": "noticia",
-    "seo_description": "Zaragoza adjudica su autobús urbano a Avanza por 1.160 millones y diez años. Fue la única oferta: kilómetros, flota eléctrica y líneas que cambian.",
-    "taxonomia_manual": true,
-    "importancia_agente": 5
+ "actors": "El Ayuntamiento de Zaragoza, que preside Natalia Chueca; Avanza Zaragoza, adjudicataria y operadora actual; y el grupo municipal Zaragoza en Común, que critica el coste y el reparto de riesgos.",
+ "amount": "1.160.129.155,79 € (sin IVA)",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Ayuntamiento de Zaragoza",
+ "body_md": "El Gobierno de Zaragoza adjudicó el miércoles 23 de diciembre el autobús urbano de la ciudad a Avanza Zaragoza por 1.160.129.155,79 euros, sin IVA, y diez años, con una prórroga posible de otros cinco. Es la empresa que ya presta el servicio y la única que se presentó al concurso, según [elDiario.es](https://www.eldiario.es/aragon/sociedad/zaragoza-adjudica-bus-urbano-avanza-1-160-millones-ano-despues-cerrar-concurso_1_13757269.html). Rebaja un 2,25 % el presupuesto de salida.\n\n## Lo contratado\n\n- **Kilómetros.** 21.768.083 útiles el primer año, un 12,5 % más que los 19.343.975 de hoy ([Eco de Zaragoza](https://ecodezaragoza.tv/zaragoza-cierra-el-ano-con-una-inversion-historica-de-mas-de-1-300-millones-en-bus-urbano-zonas-verdes-y-los-accesos-al-parque-de-atracciones/)). El pliego permite sumar hasta 15 millones más en los diez años.\n- **Flota.** Hasta 326 autobuses en la calle en un laborable de invierno, frente a unos 290 de ahora. Avanza pone 20 eléctricos más de los previstos. Ningún vehículo pasará de 16 años y en 2036 todos serán de cero emisiones.\n- **Primeros cambios.** El 1 de febrero de 2027, en las líneas 41, 59 y Ci4. Los demás llegarán de forma progresiva ([Diario de Zaragoza](https://diariodezaragoza.es/nuevo-contrato-autobus-urbano-zaragoza-avanza-1160-millones-lineas-febrero-2027/)).\n- **Pago.** Se podrá pagar con tarjeta bancaria en el propio autobús. No hay fecha.\n\n## El dinero\n\nEl primer año completo tiene un presupuesto de 100 millones de euros, según la [nota municipal](https://zaragoza.es/sede/servicio/noticia/344613) que presentó los pliegos en octubre de 2025. Sale a unos 4,60 euros por kilómetro útil (cálculo de MOTICIAS con el presupuesto anterior a la rebaja). Las cuentas municipales de 2025 destinaban al servicio 70,2 millones, según [El Español](https://www.elespanol.com/aragon/actualidad/zaragoza/20251120/elena-tomas-zec-denuncia-riesgo-pliegos-bus-compensara-empresa-variaciones-costes/1003744021791_0.html).\n\nLa oposición mira ahí. Zaragoza en Común sostiene que ese gasto consume más del 83 % del margen que la regla de gasto dejará a la ciudad en 2027, y atribuye la cuenta a la Intervención municipal. También critica que el Ayuntamiento compense a la empresa si suben los salarios o el combustible o si baja la demanda. La nota municipal añade otra parte del reparto: la concesionaria asume el riesgo tecnológico y parte del operacional.\n\nEn el concurso, el precio valía un 36 % de la puntuación, según el [expediente](https://www.zaragoza.es/sede/servicio/contratacion-publica/7615).\n\n## Lo que falta\n\n**La firma.** Una concesión de servicios de más de tres millones admite recurso especial. En ese caso, la [Ley de Contratos](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902) impide formalizarla hasta que pasen quince días hábiles desde la notificación (artículos 44 y 153).\n\n**El solape.** El contrato actual está prorrogado hasta el 31 de julio de 2027. Si el nuevo se firma antes, la empresa podría reclamar lo que deja de ganar con el viejo, advierte Zaragoza en Común.\n\n**Las cocheras.** El contrato depende de los terrenos para ampliar las municipales, que están en expropiación. Los propietarios discuten la tasación. Sin acuerdo, decidirá el Jurado Provincial de Expropiación Forzosa.\n\n## Lo que hay que vigilar\n\nSi alguien recurre en esos quince días hábiles, y cuándo están disponibles los terrenos. El primer examen será el eléctrico: la mitad de la flota en 2027 y el 60 % en 2028, según elDiario.es.",
+ "campaign": null,
+ "date": "2026-12-25",
+ "deadline": null,
+ "doc_ref": "Expediente 0034140-25",
+ "event_date": "2026-12-23",
+ "featured": 1,
+ "fiabilidad": "secundaria",
+ "geo": {
+  "lat": 41.6488,
+  "lon": -0.8891,
+  "place": "Zaragoza"
+ },
+ "id": "zaragoza-adjudica-a-avanza-el-autobus-por-1160-millones-n7cv",
+ "image": {
+  "alt": "Autobús híbrido de Avanza en la línea 53 de Zaragoza, en agosto de 2022 (imagen de archivo)",
+  "credit": "Javibus09",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bus_4656_de_Avanza_Zaragoza_en_la_l%C3%ADnea_53.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Bus_4656_de_Avanza_Zaragoza_en_la_l%C3%ADnea_53.jpg/1280px-Bus_4656_de_Avanza_Zaragoza_en_la_l%C3%ADnea_53.jpg"
+ },
+ "importancia": 5,
+ "importancia_agente": 5,
+ "key_data": [
+  {
+   "label": "Importe de adjudicación",
+   "source": "elDiario.es, 23-12-2026",
+   "value": "1.160.129.155,79 €, sin IVA (2,25 % menos que la licitación)"
+  },
+  {
+   "label": "Duración",
+   "source": "Diario de Zaragoza, 23-12-2026",
+   "value": "10 años, prorrogables otros 5"
+  },
+  {
+   "label": "Kilómetros útiles del primer año",
+   "source": "Eco de Zaragoza, 23-12-2026",
+   "value": "21.768.083, frente a 19.343.975"
+  },
+  {
+   "label": "Presupuesto del primer año completo",
+   "source": "Ayuntamiento de Zaragoza, 24-10-2025",
+   "value": "100.025.616,16 €"
+  },
+  {
+   "label": "Flota eléctrica",
+   "source": "elDiario.es, 23-12-2026",
+   "value": "50 % en 2027, 60 % en 2028 y 100 % en 2036"
+  }
+ ],
+ "key_fact": "1.160.129.155,79 euros, sin IVA, por diez años prorrogables otros cinco",
+ "kicker": "Concesiones · Autobús urbano",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "El contrato no se puede firmar hasta quince días hábiles después de notificar la adjudicación. El 1 de febrero de 2027 cambian las líneas 41, 59 y Ci4. La prórroga del contrato actual acaba el 31 de julio.",
+ "published_at": "2026-12-25T07:43:26+01:00",
+ "published_time": "07:43",
+ "reg_kind": "adjudicación",
+ "relacionadas": [
+  {
+   "id": "transportes-licita-por-73-millones-el-autobus-madrid-valenci-jk8t",
+   "titulo": "Transportes licita por 73 millones el autobús Madrid–Valencia, tercer contrato del nuevo mapa concesional"
+  },
+  {
+   "id": "opa-cosmen-asterion-mobico-alsa",
+   "titulo": "Los Cosmen y Asterion formalizan la opa sobre Mobico para recuperar el control de Alsa"
+  },
+  {
+   "id": "flixbus-completa-su-primer-sevilla-amsterdam-con-cabotaje-h5jt",
+   "titulo": "FlixBus completa el primer Sevilla–Ámsterdam con cabotaje, con una inspección de Transportes en Madrid"
+  }
+ ],
+ "relevance": "ALTA",
+ "relevance_for": "Operadores de autobús urbano, ayuntamientos que preparan una concesión, fabricantes de autobuses eléctricos y responsables de la financiación del transporte público.",
+ "review_note": "Rutinaria: adjudicación recogida por tres medios que coinciden en importe, plazo y kilómetros; pliegos y expediente, en la web municipal. Las críticas de la oposición van atribuidas. La nota municipal del 23-12 no se localizó.",
+ "risk": "rutinaria",
+ "section": "licitaciones",
+ "seo_description": "Zaragoza adjudica su autobús urbano a Avanza por 1.160 millones y diez años. Fue la única oferta: kilómetros, flota eléctrica y líneas que cambian.",
+ "seo_title": "Autobús de Zaragoza: Avanza gana por 1.160 millones",
+ "sources": [
+  {
+   "accessed": "2026-12-25",
+   "kind": "oficial",
+   "outlet": "Ayuntamiento de Zaragoza",
+   "published": "2025-10-24",
+   "title": "El Gobierno de Zaragoza aprueba los pliegos de la futura contrata del autobús urbano",
+   "url": "https://zaragoza.es/sede/servicio/noticia/344613"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "oficial",
+   "outlet": "Ayuntamiento de Zaragoza",
+   "published": "2025-10-28",
+   "title": "Expediente 0034140-25: concesión del servicio público de transporte colectivo urbano por autobús",
+   "url": "https://www.zaragoza.es/sede/servicio/contratacion-publica/7615"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2017-11-09",
+   "title": "Ley 9/2017, de Contratos del Sector Público, artículos 44 y 153",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "medios",
+   "outlet": "elDiario.es",
+   "published": "2026-12-23",
+   "title": "Zaragoza adjudica el bus urbano a Avanza por 1.160 millones casi un año después de cerrar el concurso",
+   "url": "https://www.eldiario.es/aragon/sociedad/zaragoza-adjudica-bus-urbano-avanza-1-160-millones-ano-despues-cerrar-concurso_1_13757269.html"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "medios",
+   "outlet": "Eco de Zaragoza",
+   "published": "2026-12-23",
+   "title": "Zaragoza cierra el año con más de 1.300 millones en bus urbano, zonas verdes y accesos al Parque de Atracciones",
+   "url": "https://ecodezaragoza.tv/zaragoza-cierra-el-ano-con-una-inversion-historica-de-mas-de-1-300-millones-en-bus-urbano-zonas-verdes-y-los-accesos-al-parque-de-atracciones/"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "medios",
+   "outlet": "Diario de Zaragoza",
+   "published": "2026-12-23",
+   "title": "Zaragoza adjudica a Avanza el nuevo contrato del autobús urbano",
+   "url": "https://diariodezaragoza.es/nuevo-contrato-autobus-urbano-zaragoza-avanza-1160-millones-lineas-febrero-2027/"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "medios",
+   "outlet": "El Español",
+   "published": "2025-11-20",
+   "title": "ZeC denuncia el riesgo de unos pliegos del bus que compensarán a la empresa por las variaciones de costes",
+   "url": "https://www.elespanol.com/aragon/actualidad/zaragoza/20251120/elena-tomas-zec-denuncia-riesgo-pliegos-bus-compensara-empresa-variaciones-costes/1003744021791_0.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "urbano",
+ "subsector": "autobús",
+ "subtitle": "El contrato empieza con 21,8 millones de kilómetros al año, un 12,5 % más que hoy, y obliga a una flota sin emisiones en 2036; las primeras líneas cambian el 1 de febrero",
+ "summary": "El Ayuntamiento de Zaragoza adjudicó el 23 de diciembre su autobús urbano a Avanza Zaragoza por 1.160 millones de euros, sin IVA, y diez años, prorrogables cinco más. La empresa ya presta el servicio y fue la única que presentó oferta. El contrato empieza con 21,8 millones de kilómetros al año, un 12,5 % más que ahora, y hasta 326 autobuses en la calle en un laborable de invierno. Las primeras líneas cambian el 1 de febrero de 2027.",
+ "tags": [
+  "Ayuntamiento de Zaragoza",
+  "Avanza",
+  "autobús urbano",
+  "concesiones de autobús",
+  "autobús eléctrico",
+  "Zaragoza"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones",
+  "empresas"
+ ],
+ "territorios": [
+  "aragon"
+ ],
+ "timeline": [
+  {
+   "date": "2025-10-24",
+   "text": "El Gobierno de Zaragoza aprueba los pliegos"
+  },
+  {
+   "date": "2025-10-28",
+   "text": "Se publica la licitación"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Adjudicación a Avanza Zaragoza"
+  },
+  {
+   "date": "2027-02-01",
+   "text": "Cambian las líneas 41, 59 y Ci4"
+  },
+  {
+   "date": "2027-07-31",
+   "text": "Fin de la prórroga del contrato actual"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Zaragoza adjudica a Avanza el autobús urbano por 1.160 millones y diez años: era la única oferta",
+ "why": "Un contrato de diez años con un solo licitador enseña cuánto cuesta hoy un kilómetro de autobús urbano con flota eléctrica y cómo se reparten los riesgos la ciudad y la empresa."
 }

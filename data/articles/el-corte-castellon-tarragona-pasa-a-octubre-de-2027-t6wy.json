@@ -1,159 +1,173 @@
 {
-    "id": "el-corte-castellon-tarragona-pasa-a-octubre-de-2027-t6wy",
-    "geo": {
-        "lat": 40.4707,
-        "lon": 0.4755,
-        "place": "Vinaròs (Castellón)"
-    },
-    "why": "Cinco meses sin trenes entre Castellón y Tarragona obligan a buscar otra ruta a viajeros y cargas, y la fecha decide cuándo llega el ancho internacional a ese tramo.",
-    "date": "2026-12-25",
-    "kind": "noticia",
-    "modo": "tierra",
-    "next": "Cortes nocturnos entre Castellón y Vinaròs hasta septiembre de 2027 y corte total de octubre de 2027 a febrero de 2028. La próxima edición del catálogo confirmará o moverá las fechas.",
-    "risk": "rutinaria",
-    "tags": [
-        "Adif",
-        "Corredor Mediterráneo",
-        "ancho internacional",
-        "Renfe Mercancías",
-        "Stadler",
-        "ERTMS",
-        "Castellón",
-        "Tarragona"
-    ],
-    "image": {
-        "alt": "Locomotora Euro6000 de la serie 256 de Renfe Mercancías en la rampa de Pajares, en abril de 2023 (imagen de archivo)",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/256.1_Pajares.jpg/1280px-256.1_Pajares.jpg",
-        "credit": "Danielwipf",
-        "source": "https://commons.wikimedia.org/wiki/File:256.1_Pajares.jpg",
-        "license": "CC BY-SA 4.0"
-    },
-    "medio": "tierra",
-    "modos": [
-        "tren-viajeros",
-        "tren-mercancias"
-    ],
-    "temas": [
-        "infraestructuras",
-        "tecnologia"
-    ],
-    "title": "El corte total entre Castellón y Tarragona para cambiar el ancho de vía se retrasa a octubre de 2027",
-    "actors": "Adif, que ejecuta la obra y fija los cortes; Renfe Viajeros y Renfe Mercancías; Stadler, fabricante de las locomotoras; y los operadores de mercancías que usan la línea.",
-    "amount": null,
-    "author": "G. Jordan",
-    "kicker": "Infraestructura ferroviaria · Corredor Mediterráneo",
-    "status": "publicado",
-    "body_md": "Adif ha retrasado medio año el corte con el que pasará a ancho internacional la vía entre Castellón y el cambiador de La Boella, en Tarragona. Estaba previsto de abril a septiembre de 2027 y queda de octubre de 2027 a febrero de 2028. La fecha está en el [catálogo de restricciones de capacidad](https://www.adif.es/documents/d/adif/20261125_adif_2027_rtc) que Adif actualizó el 26 de noviembre; la dio a conocer [Railin](https://www.railin.net/es/noticias/adif-retrasa-la-migracion-a-ancho-internacional-del-tramo-castellon-la-boella/) el 24 de diciembre.\n\n## Qué se corta\n\nSon 157 kilómetros y cinco meses sin trenes a ninguna hora. El catálogo lo registra como corte total de la línea y avisa de que no hay desvío posible. Según Railin, es el único tramo del corredor donde el ancho ibérico desaparece sin dejar un tercer carril.\n\nOtras dos fechas cambian respecto a la [edición de julio](https://www.adif.es/documents/d/adif/20260701_07_dr_adif_2027_rtc-2):\n\n- **Castellón–Vinaròs.** Los cortes nocturnos de ocho horas siguen hasta septiembre de 2027. Iban a terminar en abril.\n- **L'Aldea–Tortosa.** Esta parte de la línea 620 se corta desde septiembre de 2027. Iba a cortarse desde marzo.\n\n## Los trenes\n\nSe quedan sin paso los Euromed, los Intercity, los regionales y las mercancías. Renfe preparará un plan alternativo para los viajeros. Las mercancías irán por Zaragoza y Teruel, y las que circulan en ancho ibérico seguirán por ahí para siempre. Ese rodeo necesita que la línea Sagunto–Teruel esté reabierta, según Railin.\n\n## Las locomotoras\n\nTambién se retrasan las máquinas pensadas para este corredor. Renfe Mercancías y Stadler han cambiado el contrato de doce locomotoras Euro6000, la serie 256. Tenían que estar entregadas a finales de 2025 y ahora la fecha es diciembre de 2027, según [Railin](https://www.railin.net/es/noticias/flash/12-256-renfe-retrasan-diciembre-2027/). El motivo es la homologación del ERTMS, el sistema europeo de control de trenes, que llevan a bordo. MOTICIAS no ha encontrado la modificación en una fuente oficial, y la entradilla de esa misma información da otra fecha, diciembre de 2026.\n\n## Lo que hay que vigilar\n\nEl catálogo es el aviso con el que las empresas programan sus trenes. Recoge los cortes de más de siete días que obligan a cancelar, desviar o sustituir más del 30 % del tráfico de una línea, según la Decisión Delegada (UE) 2017/2075. Adif lo revisa tras las sesiones de coordinación con las operadoras; esta edición recoge la de octubre y la próxima dirá si la fecha se mantiene. Dos obras la condicionan: la electrificación previa del tramo y la reapertura de Sagunto–Teruel.",
-    "doc_ref": null,
-    "section": "tierra",
-    "sources": [
-        {
-            "url": "https://www.adif.es/documents/d/adif/20261125_adif_2027_rtc",
-            "kind": "oficial",
-            "title": "Declaración sobre la Red 2027: catálogo de restricciones de capacidad, edición de 26-11-2026",
-            "outlet": "Adif",
-            "accessed": "2026-12-25",
-            "published": "2026-11-26"
-        },
-        {
-            "url": "https://www.adif.es/documents/d/adif/20260701_07_dr_adif_2027_rtc-2",
-            "kind": "oficial",
-            "title": "Declaración sobre la Red 2027: catálogo de restricciones de capacidad, edición de 1-7-2026",
-            "outlet": "Adif",
-            "accessed": "2026-12-25",
-            "published": "2026-07-01"
-        },
-        {
-            "url": "https://www.railin.net/es/noticias/adif-retrasa-la-migracion-a-ancho-internacional-del-tramo-castellon-la-boella/",
-            "kind": "medios",
-            "title": "Adif retrasa la migración a ancho internacional del tramo Castellón-La Boella",
-            "outlet": "Railin",
-            "accessed": "2026-12-25",
-            "published": "2026-12-24"
-        },
-        {
-            "url": "https://www.railin.net/es/noticias/flash/12-256-renfe-retrasan-diciembre-2027/",
-            "kind": "medios",
-            "title": "Las entregas de las 12 nuevas 256 de Renfe se retrasan hasta diciembre de 2027",
-            "outlet": "Railin",
-            "accessed": "2026-12-25",
-            "published": "2026-12-24"
-        }
-    ],
-    "submodo": "ferrocarril",
-    "summary": "El cambio de ancho entre Castellón y La Boella (Tarragona), que dejará cinco meses sin trenes 157 kilómetros del Corredor Mediterráneo, pasa de abril a octubre de 2027 y terminará en febrero de 2028. Lo recoge el catálogo de restricciones de Adif del 26 de noviembre. Los viajeros tendrán un plan alternativo y las mercancías se desviarán por Zaragoza y Teruel. Las doce locomotoras que Renfe Mercancías compró para el corredor se retrasan a diciembre de 2027.",
-    "campaign": null,
-    "deadline": null,
-    "featured": 0,
-    "key_data": [
-        {
-            "label": "Corte total Castellón–La Boella",
-            "value": "De octubre de 2027 a febrero de 2028; antes, de abril a septiembre de 2027",
-            "source": "Adif, catálogos de 26-11-2026 y 1-7-2026"
-        },
-        {
-            "label": "Longitud",
-            "value": "157 kilómetros",
-            "source": "Railin, 24-12-2026"
-        },
-        {
-            "label": "Cortes nocturnos Castellón–Vinaròs",
-            "value": "Hasta septiembre de 2027; antes, hasta abril",
-            "source": "Adif, catálogos de 26-11-2026 y 1-7-2026"
-        },
-        {
-            "label": "Locomotoras Euro6000 para el corredor",
-            "value": "12, con entrega en diciembre de 2027; antes, a finales de 2025",
-            "source": "Railin, 24-12-2026"
-        }
-    ],
-    "key_fact": "Cinco meses de corte total, de octubre de 2027 a febrero de 2028",
-    "reg_kind": null,
-    "subtitle": "Adif prevé cinco meses sin trenes en 157 kilómetros, y las locomotoras de Renfe para la vía nueva se retrasan a diciembre de ese año",
-    "timeline": [
-        {
-            "date": "2026-07-01",
-            "text": "El catálogo de Adif sitúa el corte entre abril y septiembre de 2027"
-        },
-        {
-            "date": "2026-11-26",
-            "text": "Nueva edición: de octubre de 2027 a febrero de 2028"
-        },
-        {
-            "date": "2027-09",
-            "text": "Fin de los cortes nocturnos Castellón–Vinaròs y corte de L'Aldea–Tortosa"
-        },
-        {
-            "date": "2027-10",
-            "text": "Empieza el corte total"
-        },
-        {
-            "date": "2027-12",
-            "text": "Entrega prevista de las doce locomotoras"
-        },
-        {
-            "date": "2028-02",
-            "text": "Fin previsto del corte"
-        }
-    ],
-    "authority": "Adif",
-    "relevance": "ALTA",
-    "seo_title": "Corredor Mediterráneo: corte total desde octubre de 2027",
-    "subsector": "ferrocarril",
-    "event_date": "2026-12-24",
-    "fiabilidad": "primaria",
-    "author_role": "Redactor responsable",
-    "importancia": 4,
-    "review_note": "Rutinaria: las fechas del corte, de los dos catálogos oficiales de Adif; el retraso de las locomotoras, de un solo medio especializado, y así se dice con su contradicción interna.",
-    "territorios": [
-        "comunidad-valenciana",
-        "cataluna"
-    ],
-    "published_at": "2026-12-25T07:43:26+01:00",
-    "relevance_for": "Operadores ferroviarios de viajeros y mercancías, cargadores, puertos y terminales del Mediterráneo, y administraciones que esperan el ancho internacional.",
-    "published_time": "07:43",
-    "tipo_contenido": "noticia",
-    "seo_description": "Adif retrasa a octubre de 2027 los cinco meses de corte entre Castellón y La Boella por el cambio de ancho. Trenes afectados, desvíos y locomotoras.",
-    "taxonomia_manual": true,
-    "importancia_agente": 4
+ "actors": "Adif, que ejecuta la obra y fija los cortes; Renfe Viajeros y Renfe Mercancías; Stadler, fabricante de las locomotoras; y los operadores de mercancías que usan la línea.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Adif",
+ "body_md": "Adif ha retrasado medio año el corte con el que pasará a ancho internacional la vía entre Castellón y el cambiador de La Boella, en Tarragona. Estaba previsto de abril a septiembre de 2027 y queda de octubre de 2027 a febrero de 2028. La fecha está en el [catálogo de restricciones de capacidad](https://www.adif.es/documents/d/adif/20261125_adif_2027_rtc) que Adif actualizó el 26 de noviembre; la dio a conocer [Railin](https://www.railin.net/es/noticias/adif-retrasa-la-migracion-a-ancho-internacional-del-tramo-castellon-la-boella/) el 24 de diciembre.\n\n## Qué se corta\n\nSon 157 kilómetros y cinco meses sin trenes a ninguna hora. El catálogo lo registra como corte total de la línea y avisa de que no hay desvío posible. Según Railin, es el único tramo del corredor donde el ancho ibérico desaparece sin dejar un tercer carril.\n\nOtras dos fechas cambian respecto a la [edición de julio](https://www.adif.es/documents/d/adif/20260701_07_dr_adif_2027_rtc-2):\n\n- **Castellón–Vinaròs.** Los cortes nocturnos de ocho horas siguen hasta septiembre de 2027. Iban a terminar en abril.\n- **L'Aldea–Tortosa.** Esta parte de la línea 620 se corta desde septiembre de 2027. Iba a cortarse desde marzo.\n\n## Los trenes\n\nSe quedan sin paso los Euromed, los Intercity, los regionales y las mercancías. Renfe preparará un plan alternativo para los viajeros. Las mercancías irán por Zaragoza y Teruel, y las que circulan en ancho ibérico seguirán por ahí para siempre. Ese rodeo necesita que la línea Sagunto–Teruel esté reabierta, según Railin.\n\n## Las locomotoras\n\nTambién se retrasan las máquinas pensadas para este corredor. Renfe Mercancías y Stadler han cambiado el contrato de doce locomotoras Euro6000, la serie 256. Tenían que estar entregadas a finales de 2025 y ahora la fecha es diciembre de 2027, según [Railin](https://www.railin.net/es/noticias/flash/12-256-renfe-retrasan-diciembre-2027/). El motivo es la homologación del ERTMS, el sistema europeo de control de trenes, que llevan a bordo. MOTICIAS no ha encontrado la modificación en una fuente oficial, y la entradilla de esa misma información da otra fecha, diciembre de 2026.\n\n## Lo que hay que vigilar\n\nEl catálogo es el aviso con el que las empresas programan sus trenes. Recoge los cortes de más de siete días que obligan a cancelar, desviar o sustituir más del 30 % del tráfico de una línea, según la Decisión Delegada (UE) 2017/2075. Adif lo revisa tras las sesiones de coordinación con las operadoras; esta edición recoge la de octubre y la próxima dirá si la fecha se mantiene. Dos obras la condicionan: la electrificación previa del tramo y la reapertura de Sagunto–Teruel.",
+ "campaign": null,
+ "date": "2026-12-25",
+ "deadline": null,
+ "doc_ref": null,
+ "event_date": "2026-12-24",
+ "featured": 0,
+ "fiabilidad": "primaria",
+ "geo": {
+  "lat": 40.4707,
+  "lon": 0.4755,
+  "place": "Vinaròs (Castellón)"
+ },
+ "id": "el-corte-castellon-tarragona-pasa-a-octubre-de-2027-t6wy",
+ "image": {
+  "alt": "Locomotora Euro6000 de la serie 256 de Renfe Mercancías en la rampa de Pajares, en abril de 2023 (imagen de archivo)",
+  "credit": "Danielwipf",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:256.1_Pajares.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/256.1_Pajares.jpg/1280px-256.1_Pajares.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Corte total Castellón–La Boella",
+   "source": "Adif, catálogos de 26-11-2026 y 1-7-2026",
+   "value": "De octubre de 2027 a febrero de 2028; antes, de abril a septiembre de 2027"
+  },
+  {
+   "label": "Longitud",
+   "source": "Railin, 24-12-2026",
+   "value": "157 kilómetros"
+  },
+  {
+   "label": "Cortes nocturnos Castellón–Vinaròs",
+   "source": "Adif, catálogos de 26-11-2026 y 1-7-2026",
+   "value": "Hasta septiembre de 2027; antes, hasta abril"
+  },
+  {
+   "label": "Locomotoras Euro6000 para el corredor",
+   "source": "Railin, 24-12-2026",
+   "value": "12, con entrega en diciembre de 2027; antes, a finales de 2025"
+  }
+ ],
+ "key_fact": "Cinco meses de corte total, de octubre de 2027 a febrero de 2028",
+ "kicker": "Infraestructura ferroviaria · Corredor Mediterráneo",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros",
+  "tren-mercancias"
+ ],
+ "next": "Cortes nocturnos entre Castellón y Vinaròs hasta septiembre de 2027 y corte total de octubre de 2027 a febrero de 2028. La próxima edición del catálogo confirmará o moverá las fechas.",
+ "published_at": "2026-12-25T07:43:26+01:00",
+ "published_time": "07:43",
+ "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "el-estado-compromete-18-739-millones-con-adif-y-adif-av-hast-j2fb",
+   "titulo": "El Estado compromete 18.739 millones con Adif y Adif AV hasta 2030, un 47 % más que en el convenio anterior"
+  },
+  {
+   "id": "euskadi-ejecutara-la-fase-1-de-la-variante-sur-ferroviaria-pr3j",
+   "titulo": "Euskadi ejecutará la fase 1 de la Variante Sur Ferroviaria de Bilbao: 438 millones a cuenta del cupo"
+  },
+  {
+   "id": "el-comite-ferroviario-pide-auditar-toda-la-red-y-un-contrato-k4rv",
+   "titulo": "El comité ferroviario pide auditar toda la red y firmar con Adif un contrato de al menos cinco años"
+  }
+ ],
+ "relevance": "ALTA",
+ "relevance_for": "Operadores ferroviarios de viajeros y mercancías, cargadores, puertos y terminales del Mediterráneo, y administraciones que esperan el ancho internacional.",
+ "review_note": "Rutinaria: las fechas del corte, de los dos catálogos oficiales de Adif; el retraso de las locomotoras, de un solo medio especializado, y así se dice con su contradicción interna.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Adif retrasa a octubre de 2027 los cinco meses de corte entre Castellón y La Boella por el cambio de ancho. Trenes afectados, desvíos y locomotoras.",
+ "seo_title": "Corredor Mediterráneo: corte total desde octubre de 2027",
+ "sources": [
+  {
+   "accessed": "2026-12-25",
+   "kind": "oficial",
+   "outlet": "Adif",
+   "published": "2026-11-26",
+   "title": "Declaración sobre la Red 2027: catálogo de restricciones de capacidad, edición de 26-11-2026",
+   "url": "https://www.adif.es/documents/d/adif/20261125_adif_2027_rtc"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "oficial",
+   "outlet": "Adif",
+   "published": "2026-07-01",
+   "title": "Declaración sobre la Red 2027: catálogo de restricciones de capacidad, edición de 1-7-2026",
+   "url": "https://www.adif.es/documents/d/adif/20260701_07_dr_adif_2027_rtc-2"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "medios",
+   "outlet": "Railin",
+   "published": "2026-12-24",
+   "title": "Adif retrasa la migración a ancho internacional del tramo Castellón-La Boella",
+   "url": "https://www.railin.net/es/noticias/adif-retrasa-la-migracion-a-ancho-internacional-del-tramo-castellon-la-boella/"
+  },
+  {
+   "accessed": "2026-12-25",
+   "kind": "medios",
+   "outlet": "Railin",
+   "published": "2026-12-24",
+   "title": "Las entregas de las 12 nuevas 256 de Renfe se retrasan hasta diciembre de 2027",
+   "url": "https://www.railin.net/es/noticias/flash/12-256-renfe-retrasan-diciembre-2027/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
+ "subsector": "ferrocarril",
+ "subtitle": "Adif prevé cinco meses sin trenes en 157 kilómetros, y las locomotoras de Renfe para la vía nueva se retrasan a diciembre de ese año",
+ "summary": "El cambio de ancho entre Castellón y La Boella (Tarragona), que dejará cinco meses sin trenes 157 kilómetros del Corredor Mediterráneo, pasa de abril a octubre de 2027 y terminará en febrero de 2028. Lo recoge el catálogo de restricciones de Adif del 26 de noviembre. Los viajeros tendrán un plan alternativo y las mercancías se desviarán por Zaragoza y Teruel. Las doce locomotoras que Renfe Mercancías compró para el corredor se retrasan a diciembre de 2027.",
+ "tags": [
+  "Adif",
+  "Corredor Mediterráneo",
+  "ancho internacional",
+  "Renfe Mercancías",
+  "Stadler",
+  "ERTMS",
+  "Castellón",
+  "Tarragona"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras",
+  "tecnologia"
+ ],
+ "territorios": [
+  "comunidad-valenciana",
+  "cataluna"
+ ],
+ "timeline": [
+  {
+   "date": "2026-07-01",
+   "text": "El catálogo de Adif sitúa el corte entre abril y septiembre de 2027"
+  },
+  {
+   "date": "2026-11-26",
+   "text": "Nueva edición: de octubre de 2027 a febrero de 2028"
+  },
+  {
+   "date": "2027-09",
+   "text": "Fin de los cortes nocturnos Castellón–Vinaròs y corte de L'Aldea–Tortosa"
+  },
+  {
+   "date": "2027-10",
+   "text": "Empieza el corte total"
+  },
+  {
+   "date": "2027-12",
+   "text": "Entrega prevista de las doce locomotoras"
+  },
+  {
+   "date": "2028-02",
+   "text": "Fin previsto del corte"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El corte total entre Castellón y Tarragona para cambiar el ancho de vía se retrasa a octubre de 2027",
+ "why": "Cinco meses sin trenes entre Castellón y Tarragona obligan a buscar otra ruta a viajeros y cargas, y la fecha decide cuándo llega el ancho internacional a ese tramo."
 }

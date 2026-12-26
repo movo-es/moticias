@@ -75,6 +75,20 @@
  "origen": "gestor",
  "published_at": "2026-12-19T11:27:06+01:00",
  "published_time": "11:27",
+ "relacionadas": [
+  {
+   "id": "alta-velocidad-madrid-andalucia-sin-fecha-de-reapertura-p9wn",
+   "titulo": "Alta velocidad Madrid–Andalucía sin fecha de reapertura: Ouigo cancela hasta el 15 de noviembre"
+  },
+  {
+   "id": "luis-pedro-marco-de-la-pena-deja-la-presidencia-de-adif-r7mz",
+   "titulo": "Luis Pedro Marco de la Peña deja la presidencia de Adif un día después de la dimisión de Puente"
+  },
+  {
+   "id": "andalucia-llega-al-puente-sin-alta-velocidad-a-madrid-renfe-h1ee",
+   "titulo": "Andalucía llega al puente sin alta velocidad a Madrid: Renfe apunta al día 13 y Ouigo cancela hasta el 12"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Operadores ferroviarios y de autobús, aerolíneas con rutas a Andalucía, administraciones autonómicas, empresas con viajes de trabajo en el corredor y sector turístico.",
  "review_note": "Crítica: recoge reproches de dos gobiernos autonómicos a Transportes y Adif, con nombres, sobre la seguridad de la línea, con la investigación del accidente abierta. Las posiciones de Adif, Renfe y el ministerio salen de sus comunicados y declaraciones recogidos por varios medios que coinciden (agencias, elDiario.es, CLM24); el aviso de Adif en su web no se pudo abrir hoy. La causa de la detención no tiene una versión única y así se dice.",

@@ -77,9 +77,30 @@
  "published_at": "2026-11-22T07:24:00+01:00",
  "published_time": "07:24",
  "reg_kind": "resolución",
+ "relacionadas": [
+  {
+   "id": "reportaje-dora-iii-aena-tarifas-2027-2031",
+   "titulo": "El DORA III deja la tarifa de Aena casi plana hasta 2031 y multiplica por cuatro la inversión regulada"
+  },
+  {
+   "id": "wizz-air-abre-su-base-de-madrid-y-entra-en-el-madrid-t3bx",
+   "titulo": "Wizz Air abre su base de Madrid y entra en el Madrid–Andalucía con un tope voluntario de 99,99 euros"
+  },
+  {
+   "id": "consulta-ce-evaluacion-reglamento-ruido-aeropuertos-598-2014",
+   "titulo": "Consulta europea sobre el reglamento de ruido en aeropuertos hasta el 19 de noviembre"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Aerolíneas que operan en Madrid-Barajas, Aena y sus contratistas, Ministerio de Transportes, CNMC, asociaciones de compañías aéreas, despachos de regulación y analistas de infraestructuras.",
  "review_note": "Crítica: informa de un litigio abierto (recurso contencioso-administrativo de Air Europa ante el Supremo) apoyado en una sola fuente secundaria, Aviación Digital (21-11-2026); no se localizó comunicado de la aerolínea ni anuncio oficial del recurso (decisión del 20-11-2026). Todas las cifras proceden del DORA publicado en el BOE. Por el tope de tokens lleva cuatro fuentes, dos menos que el estándar; se omiten los datos de flota que da el medio por no poder comprobarlos. Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original.",
+ "revisiones": [
+  {
+   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)",
+   "en": "2026-12-18T20:15:00+01:00",
+   "por": "redacción"
+  }
+ ],
  "risk": "critica",
  "section": "regulacion",
  "sources": [
@@ -170,12 +191,5 @@
  ],
  "tipo_contenido": "noticia",
  "title": "Air Europa lleva al Supremo el DORA 2027-2031 por el reparto de la inversión en Barajas",
- "why": "Es la primera impugnación conocida del DORA 2027-2031, el marco que fija hasta 2031 inversiones, calidad e ingresos por pasajero de toda la red de Aena, y ataca su pieza más cara: el reparto de la inversión en el primer aeropuerto de la red entre la T4 y las terminales 1, 2 y 3.",
- "revisiones": [
-  {
-   "en": "2026-12-18T20:15:00+01:00",
-   "por": "redacción",
-   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)"
-  }
- ]
+ "why": "Es la primera impugnación conocida del DORA 2027-2031, el marco que fija hasta 2031 inversiones, calidad e ingresos por pasajero de toda la red de Aena, y ataca su pieza más cara: el reparto de la inversión en el primer aeropuerto de la red entre la T4 y las terminales 1, 2 y 3."
 }
