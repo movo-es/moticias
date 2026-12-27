@@ -134,21 +134,25 @@
   },
   "reparto": {
    "arriba": {
-    "tipo": "apilada",
-    "titulo": "195 millones de toneladas",
+    "tipo": "barras",
+    "titulo": "Lo que paga y lo que no",
     "bajada": "CO₂ de los vuelos que salieron de Europa en 2025, en millones de toneladas.",
     "datos": [
      {
-      "valor": 74,
-      "etiqueta": "Dentro del mercado de carbono"
+      "valor": 195,
+      "etiqueta": "Emitido"
      },
      {
-      "valor": 121,
-      "etiqueta": "Fuera",
+      "valor": 74,
+      "etiqueta": "Con precio hoy",
       "marca": true
+     },
+     {
+      "valor": 107,
+      "etiqueta": "Sumaría la ampliación"
      }
     ],
-    "nota": "«Fuera» es la resta de las dos cifras publicadas.",
+    "nota": "Con precio: dentro del mercado de carbono. Las tres cifras son del informe.",
     "fuentes": [
      "te"
     ]
@@ -232,7 +236,7 @@
      }
     ],
     "dec": 1,
-    "nota": "IATA representa a las aerolíneas. No publica cifra para España.",
+    "nota": "IATA representa a las aerolíneas. No publica cifra para España. La del Reino Unido supone que amplía también su propio mercado.",
     "fuentes": [
      "iata"
     ]

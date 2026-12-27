@@ -194,25 +194,6 @@
    "porque": "Un oficio donde solo tres de cada cien tienen menos de 25 años ya se está jubilando solo."
   },
   "quien": {
-   "abajo": {
-    "tipo": "apilada",
-    "titulo": "Dos tercios largos, a sueldo",
-    "bajada": "Afiliados en transporte terrestre y por tubería, 2024.",
-    "datos": [
-     {
-      "valor": 479834,
-      "etiqueta": "Asalariados",
-      "marca": true
-     },
-     {
-      "valor": 185734,
-      "etiqueta": "Autónomos"
-     }
-    ],
-    "fuentes": [
-     "otle"
-    ]
-   },
    "porque": "Pregunte hoy quién conduce sus camiones. La respuesta vale más que cualquier previsión."
   },
   "precedente": {
@@ -280,7 +261,7 @@
    "abajo": {
     "tipo": "barras",
     "titulo": "Cuántas empresas hay detrás",
-    "bajada": "Empresas de transporte de mercancías activas en agosto de 2026.",
+    "bajada": "Empresas de transporte de mercancías activas a comienzos de 2026.",
     "margen": 190,
     "datos": [
      {

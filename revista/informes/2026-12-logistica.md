@@ -29,7 +29,7 @@ La convocatoria está pendiente de ratificación. La ley obliga a avisar con cin
 # peso | El peso | Casi todo viaja por carretera
 > No es una opción entre varias. Es la red que une a todas las demás.
 
-En 2024 la carretera movió 95,8 de cada 100 toneladas del transporte interior. El barco, 3,1. El tren, 1,1. El avión no llega a una centésima. No es nuevo: por tierra, su cuota no ha bajado del 93 % en más de una década. [[otle]]
+En 2024 la carretera movió 95,8 de cada 100 toneladas del transporte interior. El barco, 3,1. El tren, 1,1. El avión no llega a una centésima. No es nuevo: su cuota no ha bajado del 94 % desde 2007. [[otle]]
 
 Hagamos una cuenta. Para que el tren absorbiera solo una décima parte de lo que lleva el camión, tendría que multiplicar su carga casi por diez. No hay trenes, vías ni maquinistas para eso. [[-]]
 
@@ -71,7 +71,7 @@ Los sindicatos hablan de más de 180 muertes en 2026 en el transporte por carret
 
 ## Falta relevo
 
-La edad media ronda los 54 años. Los menores de 25 son el 3 % y las mujeres, el 2 %. Harían falta unos 24.000 conductores nuevos cada año. [[relevo]]
+La edad media ronda los 54 años. Los menores de 25 son el 3 % y las mujeres, el 2 %. Harían falta unos 24.000 conductores nuevos cada año solo para cubrir las jubilaciones. [[relevo]]
 
 La patronal estima 30.000 vacantes. El Gobierno, más de 20.000. [[relevo]]
 
@@ -82,7 +82,7 @@ Jubilar antes agrava la escasez a corto plazo. Pero un oficio del que se puede s
 # quien | Quién puede parar | La huelga se decide en las flotas grandes
 > Un autónomo no hace huelga: cierra. Esa diferencia dirá cuánto se nota.
 
-La huelga es un derecho de los asalariados. En el transporte terrestre son 480.000, frente a 186.000 autónomos. A estos la convocatoria no los obliga ni los protege. [[otle]]
+La huelga es un derecho de los asalariados. A los autónomos la convocatoria no los obliga ni los protege.
 
 ## Dónde se notará antes
 
@@ -94,7 +94,7 @@ El 87 % de las toneladas va en transporte contratado a terceros. Muchos cargador
 
 ## Menos empresas para repartir
 
-España tenía en verano 152.871 empresas de transporte de mercancías activas, un 2,3 % menos en un año. En vehículo pesado, 61.716: un 4,3 % menos. Hay menos puertas a las que llamar. [[empresas]]
+España empezó 2026 con 152.871 empresas de transporte de mercancías activas, un 2,3 % menos que un año antes. En vehículo pesado, 61.716: un 4,3 % menos. Hay menos puertas a las que llamar. [[empresas]]
 
 # precedente | El precedente | Lo que enseñaron veinte días de marzo
 > En 2022 pararon los pequeños empresarios. En 2027 lo harían los conductores. Se parecen menos de lo que suena.
@@ -105,7 +105,7 @@ El 14 de marzo de 2022 una plataforma de transportistas pequeños y autónomos p
 
 A los cinco días, las asociaciones de la cadena alimentaria cifraban las pérdidas en 600 millones de euros y los sobrecostes de la distribución en 130 millones diarios. Son cálculos de parte, hechos en plena protesta. [[cadena]]
 
-El Banco de España lo midió después. El comercio minorista cayó un 4,3 % en marzo, «muy afectado» por el paro, y subió un 5,3 % en abril. Lo llamó un factor transitorio, aunque mayor de lo que esperaba. [[bde]]
+El Banco de España lo valoró después: habló de alteraciones en la producción y en la distribución, y lo llamó un «factor transitorio cuya incidencia parece haber sido mayor de lo estimado». [[bde]]
 
 ## Qué lo resolvió
 
