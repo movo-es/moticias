@@ -61,6 +61,20 @@
  "published_at": "2026-12-23T09:19:00+01:00",
  "published_time": "09:19",
  "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "siete-sindicatos-convocan-huelga-indefinida-en-el-autobus-y-h8c2",
+   "titulo": "Siete sindicatos convocan huelga indefinida en el autobús y el camión desde el 15 de enero"
+  },
+  {
+   "id": "la-mediacion-acaba-sin-acuerdo-y-ccoo-mantiene-la-huelga-del-84y2",
+   "titulo": "La mediación acaba sin acuerdo y CCOO mantiene la huelga del 23 y 24 de diciembre en la carretera"
+  },
+  {
+   "id": "los-sindicatos-del-transporte-por-carretera-no-descartan-una-h7g4",
+   "titulo": "Los sindicatos del transporte por carretera no descartan una huelga indefinida por la jubilación anticipada"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Empresas de transporte y logística que compiten con Ontime o pueden ser objeto de compra, cargadores, entidades financieras e inversores en el sector.",
  "review_note": "El comunicado original de la ampliación no se ha encontrado en la web de Ontime ni en la de Banca March; los datos proceden de tres medios que coinciden. Son cifras de la propia compañía y no se ha comprobado su inscripción registral. Las de 2025 y la compra de Zeleris salen de notas oficiales. La valoración máxima es un cálculo de MOTICIAS.",

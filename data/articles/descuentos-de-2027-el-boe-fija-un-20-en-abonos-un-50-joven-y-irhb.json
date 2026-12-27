@@ -82,11 +82,27 @@
  "published_at": "2026-11-26T07:48:00+01:00",
  "published_time": "07:48",
  "reg_kind": "real decreto-ley",
+ "relacionadas": [
+  {
+   "id": "huelgas-en-el-transporte-en-enero-de-2027-fechas-y-servicios-minimos-c5rk",
+   "titulo": "Huelgas en el transporte en enero de 2027: fechas, servicios mínimos y en qué estado está cada una"
+  },
+  {
+   "id": "el-abono-se-cobra-en-diferido-6bku",
+   "titulo": "El abono se cobra en diferido"
+  },
+  {
+   "id": "el-segundo-semestre-lo-decide-otro-h3b0",
+   "titulo": "El segundo semestre lo decide otro"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Consorcios y autoridades de transporte, comunidades autónomas y ayuntamientos con redes propias; concesionarios estatales y autonómicos de autobús; Renfe y operadores ferroviarios; navieras y astilleros; aerolíneas y navieras con rutas de residentes; interventores y responsables de presupuestos públicos.",
  "review_note": "Rutinaria: se escribe desde el texto del BOE (BOE-A-2026-24703) y normas consolidadas; no atribuye conductas a personas ni empresas. Completa con el texto oficial la pieza del 25-11, apoyada entonces en medios.",
  "risk": "rutinaria",
  "section": "regulacion",
+ "seo_description": "El Real Decreto-ley 45/2026 fija un 20 % en abonos, un 50 % joven y 639 millones para comunidades y municipios, y permite recortar la ayuda estatal.",
+ "seo_title": "Descuentos del transporte 2027: 20 % en abonos y 50 % joven",
  "sources": [
   {
    "accessed": "2026-11-26",
@@ -224,17 +240,5 @@
  ],
  "tipo_contenido": "noticia",
  "title": "Descuentos de 2027: el BOE fija un 20 % en abonos, un 50 % joven y 639 millones para comunidades y municipios",
- "why": "Fija las reglas económicas del transporte público de 2027 y, por primera vez, prevé reducir la ayuda estatal a mitad de año y evaluarla. Las administraciones titulares deben presupuestar con un segundo semestre abierto, y la referencia tarifaria del 24 de noviembre deja fuera de la compensación cualquier subida posterior.",
- "seo_title": "Descuentos del transporte 2027: 20 % en abonos y 50 % joven",
- "seo_description": "El Real Decreto-ley 45/2026 fija un 20 % en abonos, un 50 % joven y 639 millones para comunidades y municipios, y permite recortar la ayuda estatal.",
- "relacionadas": [
-  {
-   "id": "el-abono-se-cobra-en-diferido-6bku",
-   "titulo": "El abono se cobra en diferido"
-  },
-  {
-   "id": "el-segundo-semestre-lo-decide-otro-h3b0",
-   "titulo": "El segundo semestre lo decide otro"
-  }
- ]
+ "why": "Fija las reglas económicas del transporte público de 2027 y, por primera vez, prevé reducir la ayuda estatal a mitad de año y evaluarla. Las administraciones titulares deben presupuestar con un segundo semestre abierto, y la referencia tarifaria del 24 de noviembre deja fuera de la compensación cualquier subida posterior."
 }

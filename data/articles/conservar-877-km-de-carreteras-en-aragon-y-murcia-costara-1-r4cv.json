@@ -66,6 +66,20 @@
  "published_at": "2026-12-23T10:23:00+01:00",
  "published_time": "10:23",
  "reg_kind": "licitación",
+ "relacionadas": [
+  {
+   "id": "fin-de-la-concesion-de-la-ap-68-el-estado-levanta-el-peaje-mjfw",
+   "titulo": "Fin de la concesión de la AP-68: el Estado levanta el peaje en 177 kilómetros de La Rioja y Aragón"
+  },
+  {
+   "id": "transportes-licita-por-611-9-millones-seis-concesiones-de-0bgh",
+   "titulo": "Transportes licita por 611,9 millones seis concesiones de áreas de servicio con recarga ultrarrápida"
+  },
+  {
+   "id": "transportes-contrata-con-avasa-por-1-39-millones-actuaciones-n8ap",
+   "titulo": "Transportes contrata con Avasa por 1,39 millones actuaciones en la AP-68 tras el fin de su concesión"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Empresas de conservación y obra pública, operadores de autobús y transportistas que usan estos corredores, y ayuntamientos y servicios de emergencia de Huesca, Teruel y Murcia.",
  "review_note": "Importes, lotes, kilómetros y plazo salen de la referencia oficial del Consejo de Ministros; las tareas del contrato, de la información de agencias. El reparto porcentual y el coste por kilómetro son cálculos de MOTICIAS. El hecho es del 15 de diciembre.",

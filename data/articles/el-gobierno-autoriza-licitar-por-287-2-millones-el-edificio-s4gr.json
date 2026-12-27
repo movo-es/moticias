@@ -66,12 +66,26 @@
  "published_at": "2026-12-22T12:31:50+01:00",
  "published_time": "12:31",
  "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "adif-licita-majadahonda-atocha-radiotelefonia-estaciones-cercanias",
+   "titulo": "Adif saca a concurso la remodelación de Majadahonda y la radiotelefonía de Atocha Cercanías"
+  },
+  {
+   "id": "fgc-igualada-adjudicacion-supresion-paso-nivel-estacion",
+   "titulo": "Acciona y Copcisa ejecutarán por 25,75 millones el soterramiento de FGC en Igualada"
+  },
+  {
+   "id": "adif-adjudica-a-copasa-cuatro-tuneles-de-la-c-5-m6pt",
+   "titulo": "Adif adjudica a Copasa por 89,75 millones la obra de cuatro túneles de la C-5: 40 meses con trenes"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Constructoras, ingenierías y empresas de instalaciones; operadores de alta velocidad, Rodalies y autobús; Generalitat, Ayuntamiento de Barcelona y autoridades de transporte del área metropolitana.",
  "review_note": "Rutinaria. La nota del Ministerio citada en el encargo no se ha podido abrir en esta sesión; los datos se han contrastado en Vía Libre, Ara y Metrópoli Abierta, que coinciden. La fecha de 2032 es un cálculo de Ara y así se dice.",
  "risk": "rutinaria",
  "section": "tierra",
- "seo_description": "Adif Alta Velocidad licitará por 287,2 millones, sin IVA, la arquitectura y las instalaciones de La Sagrera. Funcionan tres de sus ocho vías de alta velocidad.",
+ "seo_description": "El Consejo de Ministros autoriza a Adif Alta Velocidad a licitar por 287,2 millones el edificio de la estación ferroviaria de La Sagrera, en Barcelona",
  "seo_title": "La Sagrera: autorizada la licitación del edificio por 287,2 M€",
  "sources": [
   {

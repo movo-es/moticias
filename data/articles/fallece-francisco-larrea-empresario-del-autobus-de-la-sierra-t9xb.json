@@ -49,6 +49,20 @@
  "origen": "gestor",
  "published_at": "2026-12-19T17:40:00+01:00",
  "published_time": "17:40",
+ "relacionadas": [
+  {
+   "id": "opa-cosmen-asterion-mobico-alsa",
+   "titulo": "Los Cosmen y Asterion formalizan la opa sobre Mobico para recuperar el control de Alsa"
+  },
+  {
+   "id": "andalucia-llega-al-puente-sin-alta-velocidad-a-madrid-renfe-h1ee",
+   "titulo": "Andalucía llega al puente sin alta velocidad a Madrid: Renfe apunta al día 13 y Ouigo cancela hasta el 12"
+  },
+  {
+   "id": "la-comunidad-de-madrid-pagara-460-6-millones-a-la-emt-en-202-x3hd",
+   "titulo": "La Comunidad de Madrid pagará 460,6 millones a la EMT en 2027, un 4,3 % más, y 23,5 extra por la luz de Metro"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Empresas de autobús, administraciones y profesionales del transporte interurbano de la Comunidad de Madrid.",
  "review_note": "La fecha del fallecimiento y la trayectoria coinciden en la prensa local y sectorial consultada. Los datos de flota y plantilla son de 2017. La denominación de la estación es una propuesta pendiente del pleno municipal.",

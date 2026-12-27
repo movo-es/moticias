@@ -61,6 +61,20 @@
  "origen": "gestor",
  "published_at": "2026-12-19T15:07:00+01:00",
  "published_time": "15:07",
+ "relacionadas": [
+  {
+   "id": "aire-ryanair-semestre-fy27-combustible-espana",
+   "titulo": "Ryanair gana un 15 % menos, recorta su objetivo de tráfico y señala a España"
+  },
+  {
+   "id": "el-rescate-llega-al-vencimiento-rkoh",
+   "titulo": "El rescate llega al vencimiento"
+  },
+  {
+   "id": "plus-ultra-suspende-todos-sus-vuelos-hasta-nuevo-aviso-mient-w8el",
+   "titulo": "Plus Ultra suspende todos sus vuelos hasta nuevo aviso mientras negocia con sus acreedores en preconcurso"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Responsables de turismo y promoción de Galicia, aeropuertos regionales, aerolíneas competidoras y agencias con producto en Santiago.",
  "review_note": "Vuelos, rutas, plazas y previsión de pasajeros proceden del comunicado de Ryanair de 15-12-2026; son datos y previsiones de la compañía. El comunicado no da el periodo de comparación, la lista completa de rutas ni el dato de capacidad perdida. El cierre de la base en 2025 se apoya en prensa profesional.",

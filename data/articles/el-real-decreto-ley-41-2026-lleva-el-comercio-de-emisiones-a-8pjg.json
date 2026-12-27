@@ -78,11 +78,27 @@
  "published_at": "2026-11-21T07:35:00+01:00",
  "published_time": "07:35",
  "reg_kind": "real decreto-ley",
+ "relacionadas": [
+  {
+   "id": "huelgas-en-el-transporte-en-enero-de-2027-fechas-y-servicios-minimos-c5rk",
+   "titulo": "Huelgas en el transporte en enero de 2027: fechas, servicios mínimos y en qué estado está cada una"
+  },
+  {
+   "id": "convalidado-el-real-decreto-ley-41-2026-que-lleva-el-comerci-vdv9",
+   "titulo": "Convalidado el decreto-ley que lleva el comercio de emisiones a navieras, aerolíneas y combustibles"
+  },
+  {
+   "id": "real-decreto-ley-32-2026-el-tope-de-precios-vence-el-10-h2vd",
+   "titulo": "Real Decreto-ley 32/2026: el tope de precios vence el 10 de noviembre y deja fuera a las aerolíneas"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Navieras de pasaje y de carga con escala en España, autoridades portuarias y capitanías, aerolíneas y operadores aéreos, distribuidores de carburantes, operadores de autobús y de transporte de mercancías por carretera (por el precio del combustible) y administraciones que preparan el Plan Social por el Clima.",
  "review_note": "Rutinaria: se apoya en el Real Decreto-ley 41/2026 y en cinco normas leídas hoy en el BOE; explica una regla general sin atribuir conductas a nadie.",
  "risk": "rutinaria",
  "section": "regulacion",
+ "seo_description": "En vigor el 22 de noviembre, lleva el comercio de emisiones a navieras, aerolíneas y combustibles de carretera y permite expulsar buques de los puertos.",
+ "seo_title": "Real Decreto-ley 41/2026: emisiones a navieras y aerolíneas",
  "sources": [
   {
    "accessed": "2026-11-21",
@@ -203,21 +219,5 @@
  ],
  "tipo_contenido": "noticia",
  "title": "El Real Decreto-ley 41/2026 lleva el comercio de emisiones a navieras, aerolíneas y combustibles de carretera",
- "why": "Convierte en ley española la reforma europea de 2023 y le da dientes en el mar: un buque puede quedar fuera de los puertos españoles si su naviera no paga sus emisiones. Abre además el régimen de los combustibles de la carretera y condiciona el acceso al Fondo Social para el Clima.",
- "seo_title": "Real Decreto-ley 41/2026: emisiones a navieras y aerolíneas",
- "seo_description": "En vigor el 22 de noviembre, lleva el comercio de emisiones a navieras, aerolíneas y combustibles de carretera y permite expulsar buques de los puertos.",
- "relacionadas": [
-  {
-   "id": "convalidado-el-real-decreto-ley-41-2026-que-lleva-el-comerci-vdv9",
-   "titulo": "Convalidado el decreto-ley que lleva el comercio de emisiones a navieras, aerolíneas y combustibles"
-  },
-  {
-   "id": "real-decreto-ley-32-2026-el-tope-de-precios-vence-el-10-h2vd",
-   "titulo": "Real Decreto-ley 32/2026: el tope de precios vence el 10 de noviembre y deja fuera a las aerolíneas"
-  },
-  {
-   "id": "londres-aplaza-en-europa-se-paga-xfti",
-   "titulo": "Londres aplaza, en Europa se paga"
-  }
- ]
+ "why": "Convierte en ley española la reforma europea de 2023 y le da dientes en el mar: un buque puede quedar fuera de los puertos españoles si su naviera no paga sus emisiones. Abre además el régimen de los combustibles de la carretera y condiciona el acceso al Fondo Social para el Clima."
 }

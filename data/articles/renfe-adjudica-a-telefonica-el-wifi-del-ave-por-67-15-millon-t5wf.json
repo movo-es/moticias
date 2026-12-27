@@ -60,6 +60,20 @@
  "origen": "gestor",
  "published_at": "2026-12-22T14:30:48+01:00",
  "published_time": "14:30",
+ "relacionadas": [
+  {
+   "id": "adif-adjudica-a-copasa-cuatro-tuneles-de-la-c-5-m6pt",
+   "titulo": "Adif adjudica a Copasa por 89,75 millones la obra de cuatro túneles de la C-5: 40 meses con trenes"
+  },
+  {
+   "id": "adif-licita-electrificacion-teruel-sagunto-51-millones",
+   "titulo": "Adif licita por 51,5 millones la electrificación del tramo Teruel–Sagunto"
+  },
+  {
+   "id": "audiencia-publica-reglamento-sector-ferroviario-2026",
+   "titulo": "Audiencia pública del nuevo Reglamento del Sector Ferroviario hasta el 12 de noviembre"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Operadores ferroviarios y de autobús que contratan conectividad a bordo, empresas de telecomunicaciones e integradores, fabricantes de material rodante y responsables de compras públicas.",
  "review_note": "El proyecto y el número de trenes proceden de la nota de Renfe, que no muestra el día de publicación; el 14 de julio lo da Roams. La adjudicación se apoya en dos medios que coinciden en el adjudicatario, la duración de la explotación y la oferta única; el importe sin IVA y la fecha de adjudicación solo constan en Cinco Días, leído en la reproducción de Head Topics. El anuncio de adjudicación no se ha localizado en la Plataforma de Contratación.",
