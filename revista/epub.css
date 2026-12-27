@@ -41,3 +41,6 @@ ul,ol{margin:.4em 0 1em;padding:0 0 0 1.3em}li{margin:0 0 .35em}
 .creditos p{margin:0 0 .6em;font-size:.9em;text-align:left}
 
 .sumario .medio,.fila+.medio{margin:1.4em 0 .5em}
+sup{font-family:"Rotulo",sans-serif;font-size:.62em;line-height:0;vertical-align:super}sup a{text-decoration:none}
+.ficha{border-top:3px solid #0033a1;padding:.6em 0 .7em;margin:0 0 .5em;text-align:left}.ficha .ft{font-family:"Titular",serif;font-size:1.22em;line-height:1.15;margin-bottom:.3em;page-break-after:avoid;break-after:avoid}.ficha .fr{font-size:.9em;font-style:italic;margin:0}
+.tit{border-top:1px solid #c9d2e6;padding:.45em 0;text-align:left;font-size:.95em}.fu{font-size:.82em;text-align:left;margin:0 0 .6em}

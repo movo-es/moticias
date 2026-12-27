@@ -1,0 +1,475 @@
+{
+ "prueba": true,
+ "portada": {
+  "antetitulo": "Informe en profundidad",
+  "titular": [
+   "El carril",
+   "que nadie vio"
+  ],
+  "texto": "Adamuz y Urda: qué falló, qué ha cambiado ya y quién responderá de que el tren vuelva a ser seguro.",
+  "llamadas": [
+   {
+    "k": "El dinero",
+    "texto": "18.739 millones para Adif y un marcador que nadie tiene que enseñar"
+   },
+   {
+    "k": "2027",
+    "texto": "Tres caminos posibles y la señal que indicará cuál se impone"
+   },
+   {
+    "k": "Diciembre",
+    "texto": "Todas las noticias del mes en tierra"
+   }
+  ],
+  "credito": "Ilustración de portada: MOTICIAS, dibujo vectorial propio."
+ },
+ "cifras": [
+  {
+   "n": "115",
+   "t": "muertos en dos accidentes del mismo corredor en 2026 [[tras]]"
+  },
+  {
+   "n": "22 horas",
+   "t": "estuvo roto el carril de Adamuz sin que se detectara [[aitat]]"
+  },
+  {
+   "n": "170",
+   "t": "caídas del LZB en 2026, hasta el 30 de octubre [[tras]]"
+  },
+  {
+   "n": "26",
+   "t": "medidas propone el comité; ninguna es obligatoria [[comite]]"
+  }
+ ],
+ "metodo": "Cada número del texto remite a esta lista y cada título abre la fuente. Primero se ha buscado el documento original; cuando no estaba accesible, se cita el medio que lo reproduce. Los accidentes de Adamuz y Urda siguen en investigación.",
+ "graficos": {
+  "cronologia": {
+   "arriba": {
+    "tipo": "linea",
+    "titulo": "De Adamuz a la reapertura",
+    "bajada": "Las fechas de 2026, a escala.",
+    "datos": [
+     {
+      "fecha": "2026-01-18",
+      "rotulo": "18 ene",
+      "texto": "Adamuz: 46 muertos",
+      "marca": true,
+      "ancla": "start"
+     },
+     {
+      "fecha": "2026-02-17",
+      "rotulo": "17 feb",
+      "texto": "Reabre la línea",
+      "ancla": "start"
+     },
+     {
+      "fecha": "2026-10-28",
+      "rotulo": "28 oct",
+      "texto": "Urda: 69 muertos",
+      "marca": true,
+      "ancla": "end"
+     },
+     {
+      "fecha": "2026-12-17",
+      "rotulo": "17 dic",
+      "texto": "Vuelve al 60 %",
+      "ancla": "end"
+     }
+    ],
+    "fuentes": [
+     "tras",
+     "ave"
+    ]
+   },
+   "porque": "En Adamuz se mira a la vía; en Urda, a lo que ocurre cuando falla la tecnología y deciden las personas. Son dos problemas y piden dos soluciones."
+  },
+  "urda": {
+   "abajo": {
+    "tipo": "pasos",
+    "titulo": "Qué protege al tren en cada situación",
+    "bajada": "Cada escalón confía más en las personas que el anterior.",
+    "datos": [
+     {
+      "rotulo": "LZB",
+      "texto": "El sistema dicta la velocidad y frena el tren. Hasta 300 km/h."
+     },
+     {
+      "rotulo": "Señales",
+      "texto": "Si el LZB cae, el maquinista se guía por las señales de la vía."
+     },
+     {
+      "rotulo": "Teléfono",
+      "texto": "El centro de control dicta la orden y el maquinista la repite.",
+      "marca": true
+     },
+     {
+      "rotulo": "A la vista",
+      "texto": "Marcha lenta, listo para parar. Obligatoria desde el 9 de diciembre si se pierde la comunicación."
+     }
+    ],
+    "fuentes": [
+     "tras",
+     "reapertura"
+    ]
+   },
+   "porque": "El riesgo no estaba en el sistema que falla, sino en lo a menudo que se dependía del que lo sustituye."
+  },
+  "adamuz": {
+   "arriba": {
+    "tipo": "apilada",
+    "titulo": "Quién encontró los 44 carriles rotos",
+    "bajada": "Roturas completas en la alta velocidad desde 2017, según quién las detectó.",
+    "datos": [
+     {
+      "valor": 18,
+      "etiqueta": "Circuitos de vía"
+     },
+     {
+      "valor": 17,
+      "etiqueta": "Personal de mantenimiento"
+     },
+     {
+      "valor": 9,
+      "etiqueta": "Maquinistas en marcha",
+      "marca": true
+     }
+    ],
+    "fuentes": [
+     "aitat"
+    ]
+   },
+   "porque": "Nueve veces fue el maquinista quien encontró la rotura. Es decir: el tren ya estaba encima."
+  },
+  "plan": {
+   "abajo": {
+    "tipo": "barras",
+    "titulo": "Cuánto tarda cada respuesta",
+    "bajada": "Meses desde que se decide, según el plan del comité. La barra clara llega hasta el plazo máximo.",
+    "margen": 190,
+    "maximo": 36,
+    "datos": [
+     {
+      "valor": 3,
+      "etiqueta": "Empezar la auditoría"
+     },
+     {
+      "valor": 9,
+      "etiqueta": "Inventario y plan de la red"
+     },
+     {
+      "valor": 12,
+      "hasta": 18,
+      "etiqueta": "Sensores y fibra óptica",
+      "marca": true
+     },
+     {
+      "valor": 24,
+      "hasta": 36,
+      "etiqueta": "Gemelo digital"
+     }
+    ],
+    "fuentes": [
+     "comite"
+    ]
+   },
+   "porque": "Lo que respondería a Adamuz, detectar la rotura al momento, no llegaría antes de 2028."
+  },
+  "dinero": {
+   "arriba": {
+    "tipo": "columnas",
+    "titulo": "El dinero de los convenios, año a año",
+    "bajada": "Millones de euros del Estado para Adif y Adif Alta Velocidad.",
+    "datos": [
+     {
+      "valor": 3123,
+      "etiqueta": "2026"
+     },
+     {
+      "valor": 4281,
+      "etiqueta": "2027",
+      "marca": true
+     },
+     {
+      "valor": 4131,
+      "etiqueta": "2028"
+     },
+     {
+      "valor": 3668,
+      "etiqueta": "2029"
+     },
+     {
+      "valor": 3536,
+      "etiqueta": "2030"
+     }
+    ],
+    "fuentes": [
+     "adif",
+     "adifav"
+    ]
+   },
+   "porque": "El problema de 2026 no fue de kilómetros, sino de ojos. El dinero nuevo solo ayudará si compra vigilancia."
+  },
+  "europa": {
+   "abajo": {
+    "tipo": "barras",
+    "titulo": "Quién muere en el tren europeo",
+    "bajada": "Muertos en accidentes ferroviarios significativos en la Unión Europea, 2025.",
+    "margen": 190,
+    "datos": [
+     {
+      "valor": 434,
+      "etiqueta": "En la vía sin autorización"
+     },
+     {
+      "valor": 243,
+      "etiqueta": "En pasos a nivel"
+     },
+     {
+      "valor": 13,
+      "etiqueta": "Viajeros",
+      "marca": true
+     }
+    ],
+    "fuentes": [
+     "ue"
+    ]
+   },
+   "porque": "Los viajeros son la excepción en la estadística europea. Por eso dos accidentes en un año obligan a mirar el sistema entero, no solo la línea."
+  },
+  "mercado": {
+   "arriba": {
+    "tipo": "barras",
+    "titulo": "El avión ocupó el hueco del tren",
+    "bajada": "Aumento de plazas aéreas programadas del 3 de noviembre al 31 de diciembre respecto a antes del accidente.",
+    "dec": 1,
+    "sufijo": " %",
+    "margen": 130,
+    "datos": [
+     {
+      "valor": 136.2,
+      "etiqueta": "Madrid–Sevilla",
+      "marca": true
+     },
+     {
+      "valor": 103.5,
+      "etiqueta": "Madrid–Málaga"
+     }
+    ],
+    "fuentes": [
+     "planb"
+    ]
+   },
+   "porque": "El tren tiene dos meses para volver al 100 %. El avión ya tiene programada la primavera."
+  },
+  "escenarios": {
+   "porque": "La diferencia entre los tres caminos no es técnica. Es si alguien, con nombre y cargo, encarga la auditoría y publica los resultados."
+  },
+  "afectados": {
+   "porque": "Quien dependa de la línea Madrid–Andalucía debería planificar el primer trimestre como si la oferta completa no estuviera asegurada."
+  },
+  "nosabemos": {
+   "porque": "Un informe honesto también vale por lo que deja en blanco. Volveremos sobre estas seis preguntas cuando haya una fuente que las responda."
+  },
+  "mes": {
+   "rotulo": "El hilo del mes",
+   "porque": "Casi todo lo grande de diciembre se firmó para más de cinco años y lo tendrá que aplicar un Gobierno que todavía no existe."
+  },
+  "marcador": {
+   "arriba": {
+    "tipo": "columnas",
+    "titulo": "Retrasos que Adif Alta Velocidad promete reducir",
+    "bajada": "Porcentaje de trenes de larga distancia con más de cinco minutos de retraso atribuible a la vía. Objetivo de cada año.",
+    "dec": 2,
+    "sufijo": " %",
+    "datos": [
+     {
+      "valor": 16.94,
+      "etiqueta": "2026",
+      "marca": true
+     },
+     {
+      "valor": 9.01,
+      "etiqueta": "2027"
+     },
+     {
+      "valor": 3.74,
+      "etiqueta": "2028"
+     },
+     {
+      "valor": 3.0,
+      "etiqueta": "2029"
+     },
+     {
+      "valor": 2.5,
+      "etiqueta": "2030"
+     }
+    ],
+    "fuentes": [
+     "adifav"
+    ]
+   },
+   "porque": "Un objetivo que se publica en el BOE y cuyo resultado no hay que publicar es media promesa."
+  },
+  "calendario": {
+   "porque": "Dos fechas mandan sobre las demás: el 18 de enero, para saber qué dice la investigación, y el 19 de febrero, para saber qué piensa hacer el Estado."
+  }
+ },
+ "fuentes": {
+  "ave": {
+   "pieza": "el-ave-a-andalucia-vuelve"
+  },
+  "tras": {
+   "pieza": "plan-seguridad-alta-velocidad-recorte"
+  },
+  "comite": {
+   "pieza": "el-comite-ferroviario-pide"
+  },
+  "convenios": {
+   "pieza": "el-estado-compromete-18-739"
+  },
+  "csicpieza": {
+   "pieza": "el-csic-ensayara"
+  },
+  "relevoadif": {
+   "pieza": "luis-pedro-marco"
+  },
+  "nombres": {
+   "pieza": "inmaculada-gutierrez"
+  },
+  "ue": {
+   "pieza": "los-accidentes-ferroviarios-mataron"
+  },
+  "planb": {
+   "pieza": "la-alta-velocidad-necesita-un-plan-b"
+  },
+  "aereo": {
+   "pieza": "las-aerolineas-alargan-hasta-abril"
+  },
+  "cnmc": {
+   "pieza": "la-alta-velocidad-al-sur-iguala"
+  },
+  "corte": {
+   "pieza": "el-corte-castellon"
+  },
+  "angrois": {
+   "pieza": "el-gobierno-indulta"
+  },
+  "vagones": {
+   "pieza": "adif-comprara-348"
+  },
+  "c5": {
+   "pieza": "adif-adjudica-a-copasa"
+  },
+  "corredores": {
+   "pieza": "el-gobierno-aprueba-los-31"
+  },
+  "zaragoza": {
+   "pieza": "zaragoza-adjudica"
+  },
+  "malaga": {
+   "pieza": "andalucia-estrena"
+  },
+  "huelga": {
+   "pieza": "siete-sindicatos"
+  },
+  "ap9": {
+   "pieza": "bruselas-lleva"
+  },
+  "peajes": {
+   "pieza": "los-peajes-subiran"
+  },
+  "dgt": {
+   "pieza": "trafico-sigue-sin"
+  },
+  "tarifas": {
+   "pieza": "tarifas-2027"
+  },
+  "cat": {
+   "pieza": "la-generalitat-anuncia"
+  },
+  "adif": {
+   "titulo": "Convenio 2026-2030 entre la Administración General del Estado y Adif",
+   "quien": "BOE",
+   "fecha": "2026-12-18",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26555"
+  },
+  "adifav": {
+   "titulo": "Convenio 2026-2030 entre la Administración General del Estado y Adif Alta Velocidad",
+   "quien": "BOE",
+   "fecha": "2026-12-18",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26554"
+  },
+  "csic": {
+   "titulo": "Acuerdo de la AITAT con el CSIC para los ensayos de los carriles de Adamuz",
+   "quien": "BOE",
+   "fecha": "2026-12-23",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26991"
+  },
+  "rdl32": {
+   "titulo": "Real Decreto-ley 32/2026, de ayudas a las víctimas del accidente de Urda",
+   "quien": "BOE",
+   "fecha": "2026-11-04",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23104"
+  },
+  "rdl34": {
+   "titulo": "Real Decreto-ley 34/2026, sobre tiempos de conducción y cultura justa en el ferrocarril",
+   "quien": "BOE",
+   "fecha": "2026",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23603"
+  },
+  "orden": {
+   "titulo": "Orden TRM/1232/2026, por la que se crea el Comité de Asesoramiento Técnico del Sistema Ferroviario",
+   "quien": "BOE",
+   "fecha": "2026-11-17",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24108"
+  },
+  "elecciones": {
+   "titulo": "Real Decreto 806/2026, de disolución de las Cortes y convocatoria de elecciones",
+   "quien": "BOE",
+   "fecha": "2026",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742"
+  },
+  "leyaitat": {
+   "titulo": "Ley 2/2024, de creación de la Autoridad para la Investigación Técnica de Accidentes",
+   "quien": "BOE",
+   "fecha": "texto consolidado",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-15937"
+  },
+  "perfilado": {
+   "titulo": "Anuncio de licitación del perfilado de carril de la red de alta velocidad",
+   "quien": "BOE",
+   "fecha": "noviembre de 2026",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-38595"
+  },
+  "reapertura": {
+   "titulo": "Adif restablece el 17 de diciembre la circulación en la línea Madrid–Sevilla",
+   "quien": "Adif",
+   "fecha": "2026-12-18",
+   "url": "https://www.adif.es/w/adif_restablece_17_diciembre_circulacion_linea_alta_velocidad_madrid-sevilla"
+  },
+  "aitat": {
+   "titulo": "La AITAT reclama sistemas para detectar roturas de carril tras el siniestro de Adamuz (recomendación 08/2026-1)",
+   "quien": "Demócrata",
+   "fecha": "2026-11-05",
+   "url": "https://www.democrata.es/economia/la-aitat-reclama-sistemas-para-detectar-roturas-de-carril-tras-el-siniestro-de-adamuz/"
+  },
+  "cinco": {
+   "titulo": "Adamuz destapa cinco fallos de seguridad",
+   "quien": "Artículo 14",
+   "fecha": "2026-11-26",
+   "url": "https://www.articulo14.es/economia/adamuz-destapa-cinco-fallos-de-seguridad-desde-los-controles-de-calidad-de-las-obras-a-la-deteccion-de-roturas-de-carril-20261126.html"
+  },
+  "aesf": {
+   "titulo": "Informe anual de seguridad ferroviaria de España (datos de 2024)",
+   "quien": "Agencia Estatal de Seguridad Ferroviaria, en la web de la ERA",
+   "fecha": "2025",
+   "url": "https://www.era.europa.eu/sites/default/files/reports/ias%20nsa%20espa%C3%B1a%202025.pdf"
+  },
+  "era": {
+   "titulo": "Report on Railway Safety and Interoperability in the EU 2026",
+   "quien": "Agencia Ferroviaria de la Unión Europea (ERA)",
+   "fecha": "junio de 2026",
+   "url": "https://www.era.europa.eu/sites/default/files/2026-06/report%20on%20railway%20safety%20and%20interoperability%20in%20the%20eu%202026.pdf"
+  }
+ }
+}

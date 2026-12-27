@@ -89,12 +89,25 @@ class Revista(unittest.TestCase):
 
     def test_el_epub_sabe_redibujar_todos_los_graficos(self):
         import revista_epub as X
-        d = {"etiqueta": "a", "valor": 2, "meses": 3, "fecha": "2026-12-28", "texto": "t", "titulo": "T", "rotulo": "r"}
+        d = {"etiqueta": "a", "valor": 2, "meses": 3, "fecha": "2026-12-28", "texto": "t", "titulo": "T", "rotulo": "r", "lon": -3.7, "lat": 40.4}
         for t in R.GRAFICOS:
             g = {"tipo": t, "titulo": "G", "centro": "c", "centro_nota": "n", "datos": [d, d]}
             self.assertTrue(X.g_html(g) and X.alt_g(g), t)
         with self.assertRaises(SystemExit):
             X.g_html({"tipo": "otro", "titulo": "G", "datos": [d]})
+
+    def test_un_informe_no_deja_pasar_una_cifra_sin_fuente(self):
+        import informe as I
+        def inf(md, fuentes=None):
+            x = {"capitulos": I.capitulos("# uno | K | Título\n> Entradilla\n\n" + md), "graficos": {}, "fuentes": fuentes if fuentes is not None else {"boe": {"titulo": "t", "quien": "BOE", "fecha": "2026-12-01", "url": "https://www.boe.es/"}}}
+            I.numera(x)
+            return x, I.comprueba(x)
+        x, mal = inf("Son 12 trenes [[boe]].")
+        self.assertEqual(mal, [])
+        self.assertIn('<sup><a href="#boe">1</a></sup>', I.texto(x["capitulos"][0], x, lambda k: "#" + k))
+        self.assertTrue(any("Cifra sin fuente" in m for m in inf("Son 12 trenes. Y [[boe]] nada.\n\nSon 13.")[1]))
+        self.assertTrue(any("No está en las fuentes" in m for m in inf("Son 12 trenes [[otra]].")[1]))
+        self.assertTrue(any("nadie cita" in m for m in inf("Sin cifras.")[1]))
 
 
 if __name__ == "__main__":

@@ -2,12 +2,14 @@
 
   python3 -I src/revista_epub.py 2026-s53   → work/revista/revista-moticias-2026-s53.epub (antes, el PDF: de él sale la portada)
   python3 -I src/revista_epub.py 2026-12-28 → work/revista/diario-moticias-2026-12-28.epub
+  python3 -I src/revista_epub.py 2026-12-tierra → work/revista/informe-moticias-2026-12-tierra.epub (antes, su PDF)
 
 No envía ni publica nada. Mismos textos, titulares y cifras que el PDF; los gráficos se redibujan para una columna estrecha.
 Necesita Pillow, Playwright y pdftoppm. Sin los tres, falla y lo dice: nunca escribe un libro a medias.
 """
 import datetime, io, json, math, os, re, subprocess, sys, uuid, zipfile
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(REPO, "src"))
+import informe as I  # noqa: E402
 import revista as R  # noqa: E402
 from PIL import Image  # noqa: E402
 E = R.E; T = R.SALIDA + "/epub"; TOPE = 7000000   # por encima, el correo no lo admite
@@ -18,7 +20,7 @@ def alt_g(g):
     for x in g["datos"]:
         if g["tipo"] == "relojes": s.append("%d meses, %s: %s" % (x["meses"], x["fecha"], x["texto"]))
         elif g["tipo"] == "nodo": s.append("%s: %s" % (x["titulo"], x["texto"]))
-        elif g["tipo"] == "linea": s.append("%s: %s" % (x["rotulo"], x["texto"]))
+        elif g["tipo"] in ("linea", "pasos"): s.append("%s: %s" % (x["rotulo"], x["texto"]))
         else: s.append("%s: %s" % (x["etiqueta"], valor(g, x)))
     return g["titulo"] + ". " + "; ".join(s) + "."
 def valor(g, x):
@@ -38,7 +40,17 @@ def g_html(g):
             o += '<div class="r"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="42" fill="none" stroke="#c9d2e6" stroke-width="16"/><circle cx="60" cy="60" r="42" fill="none" stroke="#0033a1" stroke-width="16" stroke-dasharray="%.2f %.2f" transform="rotate(-90 60 60)"/>%s<text x="60" y="68" text-anchor="middle" font-size="30" font-family="NR" font-weight="700" fill="#0b1b3f">%d</text><text x="60" y="80" text-anchor="middle" font-size="9.5" font-family="JK" font-weight="700" fill="#0b1b3f">MESES</text></svg><div><b>%s</b><p>%s</p></div></div>' % (c * k, c, tk, x["meses"], E(x["fecha"]), E(x["texto"]))
     elif t == "nodo":
         o = '<div class="n0"><b>%s</b>%s</div><div class="n">%s</div>' % (E(g["centro"]), E(g["centro_nota"]), "".join('<div><b>%s</b>%s</div>' % (E(x["titulo"]), E(x["texto"])) for x in g["datos"]))
-    elif t == "linea":   # en una columna, los hitos van de arriba abajo
+    elif t == "apilada":   # cada tramo, con la parte que ocupa del total
+        tot = sum(x["valor"] for x in g["datos"]); y = 0
+        for x in g["datos"]:
+            p = x["valor"] / tot * 100
+            o += '<div class="b"><p><span>%s</span><b>%s</b></p><i><u class="%s" style="left:%.2f%%;width:%.2f%%"></u></i></div>' % (E(x["etiqueta"]), E(valor(g, x)), "m" if x.get("marca") else "", y, p); y += p
+    elif t == "puntos":   # el mapa con números y, debajo, cada lugar con su cifra
+        ds = sorted(g["datos"], key=lambda q: -q["valor"])
+        m = R.g_puntos(dict(g, datos=[dict(q, etiqueta=str(n), dx=0, dy=1, ancla="middle", solo=True) for n, q in enumerate(ds, 1)]))
+        o = '<div style="color:#0b1b3f">%s</div>' % m.replace("<svg ", '<svg style="width:100%;display:block" ')
+        o += "".join('<div class="b" style="margin:7px 0 0"><p><span>%d. %s</span><b>%s</b></p></div>' % (n, E(q.get("etiqueta") or q.get("nombre")), E(valor(g, q))) for n, q in enumerate(ds, 1))
+    elif t in ("linea", "pasos"):   # en una columna, los hitos van de arriba abajo
         o = '<div class="n l">%s</div>' % "".join('<div%s><b>%s</b>%s</div>' % (' class="m"' if x.get("marca") else "", E(x["rotulo"]), E(x["texto"])) for x in g["datos"])
     else: sys.exit("Gráfico sin versión EPUB: " + t)
     return o
@@ -54,7 +66,7 @@ def mapa_html(ms):
 
 
 def hacer(que):
-    DIA = "-s" not in que; os.makedirs(T, exist_ok=True)
+    INF = I.carga(que) if I.ID.match(que) else None; DIA = not INF and "-s" not in que; os.makedirs(T, exist_ok=True)
     v = R.GE_vertical(); F = {}; docs = []; creditos = []   # ficheros, documentos en orden, fotos
     gr = []
     def png(nom, h, alt):
@@ -164,9 +176,37 @@ def hacer(que):
             "".join('<i style="top:%dpx"></i>' % (q * 118 - 30) for q in range(11)), lg, ed["number"], E(R.larga(d1)), '<img class="f" src="file://%s">' % E(R.foto(l)) if R.foto(l) else "", E(l["kicker"]), E(l["title"]),
             '<div class="t">%s</div>' % "".join('<div><b>%s</b><span>%s</span></div>' % (E(q["texto"] if len(q["texto"]) <= 13 else q["numero"]), E(q["etiqueta"])) for q in cif) if len(cif) == 3 else "",
             "".join('<div style="--c:%s"><em>%s</em>%s</div>' % (R.MEDIOS[R.medio(a)][1], E(corto(a)), E(a["title"])) for a in seg), R.MAS_INFO)
-    (diario if DIA else semanal)()
-    c = '<h1>Créditos</h1><p>%s</p><p>%s</p><h2>Fotos</h2>%s<h2>MOTICIAS, con M de Movilidad</h2><p>Rainer Uphoff, editor jefe. G. Jordan, redactor responsable.</p><p>Edita Avionline S.L. © %d Avionline S.L. y moticias.com</p><p class="web"><a href="%s/">%s</a></p>' % (
-        E(num["nota"]), E(num["portada"]["credito"]), "".join("<p>%s. %s</p>" % (E(a["image"]["alt"].split(" (imagen")[0].rstrip(".")), E(R.credito(a)[6:])) for a in creditos), d1.year, R.WEB, R.MAS_INFO)
+    def informe():
+        nonlocal num, d1
+        d1 = max(R.fecha(a["date"][:10]) for a in INF["piezas"]); pt = INF["portada"]
+        num = dict(nota=I.HECHO + " " + I.AVISO, fecha=d1.isoformat(), portada=pt)
+        a_fuente = lambda k: "fuentes.xhtml#f%d" % INF["num"][k]
+        sep = lambda h: h.replace("</a> <a", "</a>, <a")   # sin la coma, en tinta electrónica «3 4» se lee «34»
+        refs = lambda *q: sep(I.refs(*q))
+        gi = {"id": INF["cls"], "nombre": "El informe"}
+        for n, c in enumerate(INF["capitulos"]):
+            g = INF["graficos"].get(c["id"]) or {}; i = "p%02d" % n
+            h = '<p class="sec %s">%s</p><h1>%s</h1>' % (INF["cls"], E(c["k"]), E(c["titulo"]))
+            if c["entradilla"]: h += '<p class="sub">%s</p>' % refs(R.linea(c["entradilla"]), INF, a_fuente)
+            if g.get("arriba"): h += grafico(I.con_fuente(g["arriba"], INF), i + "-g")
+            h += '<div class="texto">%s</div>' % sep(I.texto(c, INF, a_fuente)).replace("<h3>", "<h2>").replace("</h3>", "</h2>")
+            if not n: h += "".join('<div class="cifra"><p class="gran">%s</p><p>%s</p></div>' % (E(q["n"]), refs(R.linea(q["t"]), INF, a_fuente)) for q in INF["cifras"])
+            if g.get("abajo"): h += grafico(I.con_fuente(g["abajo"], INF), i + "-f")
+            if g.get("porque"): h += '<div class="porque"><p class="k">%s</p><p>%s</p></div>' % (E(g.get("rotulo", "Lo que hay que retener")), E(g["porque"]))
+            doc(i, c["titulo"], h, c["k"], I.REF.sub("", c["entradilla"]).replace(" .", ".") or "Lo esencial del informe y sus cifras.", grupo=gi)
+        (_, tn, kn), (_, tf, kf) = I.indice(INF)[-2:]
+        h = '<p class="sec %s">%s</p><h1>%s</h1><p class="sub">%s</p>' % (INF["cls"], E(kn), E(tn), E(I.ENTRADA_MES))
+        for nom, altas, bajas in I.otras(INF):
+            h += '<h2 class="medio %s">%s</h2>' % (INF["cls"], E(nom))
+            h += "".join('<h3><a href="%s">%s</a></h3><p>%s</p>' % (E(R.url(a)), E(a["title"]), E(R.frases(a["summary"], 240))) + comp(a, " peq") for a in altas)
+            h += "".join('<p class="tit"><a href="%s">%s</a></p>' % (E(R.url(a)), E(a["title"])) for a in bajas)
+        doc("noticias", tn, h, kn, "Las de más peso, con su resumen; las demás, con su enlace.")
+        h = '<p class="sec %s">%s</p><h1>%s</h1><p class="sub">%s</p>' % (INF["cls"], E(kf), E(tf), E(INF["metodo"]))
+        h += "".join('<p class="fu" id="f%d"><b>%d</b> <a href="%s">%s</a>. %s, %s.</p>' % (n, n, E(f["url"]), E(f["titulo"]), E(f["quien"]), E(I.cuando(f["fecha"]))) for n, f in I.lista_fuentes(INF))
+        doc("fuentes", tf, h, kf, "Cada número del texto lleva a su fuente, con su enlace y su fecha.")
+    (informe if INF else diario if DIA else semanal)()
+    c = '<h1>Créditos</h1><p>%s</p><p>%s</p>%s<h2>MOTICIAS, con M de Movilidad</h2><p>Rainer Uphoff, editor jefe. G. Jordan, redactor responsable.</p><p>Edita Avionline S.L. © %d Avionline S.L. y moticias.com</p><p class="web"><a href="%s/">%s</a></p>' % (
+        E(num["nota"]), E(num["portada"]["credito"]), "<h2>Fotos</h2>" * bool(creditos) + "".join("<p>%s. %s</p>" % (E(a["image"]["alt"].split(" (imagen")[0].rstrip(".")), E(R.credito(a)[6:])) for a in creditos), d1.year, R.WEB, R.MAS_INFO)
     doc("creditos", "Créditos", c, "", "", "creditos", "colophon")
     DEMAS = {"id": "varios", "nombre": "Además"}
     for q in docs[1:]:   # todo lo que no es una pieza va al final, junto
@@ -178,7 +218,7 @@ def hacer(que):
         filas += '<div class="fila">%s<h3><a href="%s.xhtml">%s</a></h3>%s</div>' % ('<p class="k">%s</p>' % E(q["k"]) if q["k"] else "", q["i"], E(q["t"]), '<p>%s</p>' % E(q["r"]) if not DIA or n < 1 or not q["i"].startswith("p") else "")
     logo = '<img class="logo" src="img/logo.png" alt="MOTICIAS, con M de Movilidad"/>'
     QUE = '<div class="que"><p class="k">Qué es MOTICIAS</p><p>El medio digital de la movilidad y los transportes en España, para quienes deciden: noticias, análisis y normas del transporte de personas y mercancías por tierra, mar y aire, con la fuente de cada dato. </p><p><a href="%s/">%s</a></p></div>' % (R.WEB, R.MAS_INFO)
-    arts_port = docs[0]["t"] if DIA else " ".join(num["portada"]["titular"]); CAB = "Hoy" if DIA else "En este número"; q = docs[:]; doc("sumario", CAB, '%s<p class="num">%s · %s</p>%s<h1 id="indice">%s</h1>%s' % (logo, "El diario de la mañana · edición n.º %s" % num["ed"].get("number") if DIA else "Revista · " + R.rotulo_semana(que), E(R.larga(R.fecha(num["fecha"]), False)), QUE, CAB, filas), tipo="toc"); docs = [docs[-1]] + q
+    arts_port = docs[0]["t"] if DIA else " ".join(num["portada"]["titular"]); CAB = "En este informe" if INF else "Hoy" if DIA else "En este número"; q = docs[:]; doc("sumario", CAB, '%s<p class="num">%s · %s</p>%s<h1 id="indice">%s</h1>%s' % (logo, "El diario de la mañana · edición n.º %s" % num["ed"].get("number") if DIA else "Informe %s%s" % (INF["nombre"], " · prueba" if INF.get("prueba") else "") if INF else "Revista · " + R.rotulo_semana(que), E(INF["fecha_mes"] if INF else R.larga(R.fecha(num["fecha"]), False)), QUE, CAB, filas), tipo="toc"); docs = [docs[-1]] + q
     doc("portada", "Portada", '<div class="port"><img src="img/cubierta.jpg" alt="%s"/></div>' % E("Portada de MOTICIAS: " + (arts_port or "")), tipo="frontmatter"); docs = [docs[-1]] + docs[:-1]
 
     # ---------- imágenes ----------
@@ -192,7 +232,7 @@ def hacer(que):
     for nom, _ in gr:
         if nom == "cub": continue
         b = io.BytesIO(); Image.open("%s/%s.png" % (T, nom)).convert("RGB").quantize(128).save(b, "PNG"); F["img/%s.png" % nom] = b.getvalue()
-    if not DIA: subprocess.run(["pdftoppm", "-f", "1", "-l", "1", "-scale-to-x", "1600", "-scale-to-y", "-1", "-png", "-singlefile", R.SALIDA + "/revista-moticias-%s.pdf" % que, T + "/cub"], check=True)
+    if not DIA: subprocess.run(["pdftoppm", "-f", "1", "-l", "1", "-scale-to-x", "1600", "-scale-to-y", "-1", "-png", "-singlefile", R.SALIDA + "/%s-moticias-%s.pdf" % ("informe" if INF else "revista", que), T + "/cub"], check=True)
     for nom, w in (("portada", 1600), ("cubierta", 1240)):   # la de la biblioteca y la primera página, en ficheros distintos: algunos lectores quitan la repetida
         im = Image.open(T + "/cub.png").convert("RGB"); im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
         b = io.BytesIO(); im.save(b, "JPEG", quality=88); F["img/%s.jpg" % nom] = b.getvalue()
@@ -202,7 +242,7 @@ def hacer(que):
     with open(REPO + "/revista/epub.css", "rb") as f: F["estilo.css"] = f.read()
 
     # ---------- paquete ----------
-    tit = "%s · %s" % (R.numero_diario(num["ed"]), E(R.larga(d1))) if DIA else "MOTICIAS · Revista · " + R.rotulo_semana(que); uid = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, R.WEB + "/epub/%s" % que))
+    tit = "%s · %s" % (R.numero_diario(num["ed"]), E(R.larga(d1))) if DIA else "MOTICIAS · " + E("Informe %s · %s" % (INF["nombre"], INF["fecha_mes"])) if INF else "MOTICIAS · Revista · " + R.rotulo_semana(que); uid = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, R.WEB + "/epub/%s" % que))
     indice, ult = "", None   # el índice del aparato, con un apartado por medio
     for q in docs:
         g = (q.get("g") or {}).get("nombre")
@@ -217,7 +257,7 @@ def hacer(que):
     opf = ('<?xml version="1.0" encoding="UTF-8"?>\n<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid" xml:lang="es"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="uid">%s</dc:identifier><dc:title>%s</dc:title><dc:language>es</dc:language><dc:creator>MOTICIAS</dc:creator><dc:publisher>Avionline S.L.</dc:publisher><dc:date>%s</dc:date><dc:rights>© %d Avionline S.L. y moticias.com</dc:rights><meta property="dcterms:modified">%s</meta><meta name="cover" content="cover-image"/>'
            '<meta property="schema:accessMode">textual</meta><meta property="schema:accessMode">visual</meta><meta property="schema:accessibilityFeature">alternativeText</meta><meta property="schema:accessibilityFeature">tableOfContents</meta><meta property="schema:accessibilityHazard">none</meta></metadata><manifest>%s</manifest><spine toc="toc-ncx">%s</spine><guide><reference type="text" title="Portada" href="portada.xhtml"/><reference type="toc" title="Sumario" href="sumario.xhtml"/></guide></package>') % (
         uid, E(tit), num["fecha"], d1.year, datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), man, "".join('<itemref idref="%s-xhtml"/>' % q["i"] for q in docs))
-    sal = R.SALIDA + ("/diario-moticias-%s.epub" % que if DIA else "/revista-moticias-%s.epub" % que)
+    sal = R.SALIDA + ("/diario-moticias-%s.epub" % que if DIA else "/%s-moticias-%s.epub" % ("informe" if INF else "revista", que))
     def paquete():
         with zipfile.ZipFile(sal, "w", zipfile.ZIP_DEFLATED) as z:
             z.writestr(zipfile.ZipInfo("mimetype"), "application/epub+zip", zipfile.ZIP_STORED)
