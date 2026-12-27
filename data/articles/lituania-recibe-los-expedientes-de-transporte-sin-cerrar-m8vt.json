@@ -1,0 +1,157 @@
+{
+    "id": "lituania-recibe-los-expedientes-de-transporte-sin-cerrar-m8vt",
+    "geo": {
+        "lat": 54.6872,
+        "lon": 25.2797,
+        "place": "Vilna"
+    },
+    "why": "Quien preside decide qué se discute y cuándo. Lo que Lituania no mueva antes de julio pasará a Grecia.",
+    "date": "2026-12-27",
+    "kind": "noticia",
+    "modo": "transversal",
+    "next": "La presidencia empieza el 1 de enero. Las instituciones se dieron el primer trimestre para pactar el mercado de carbono. El programa no fija fecha para el paquete de viajeros.",
+    "risk": "rutinaria",
+    "tags": [
+        "Consejo de la UE",
+        "Lituania",
+        "billete único",
+        "maquinistas",
+        "Mecanismo Conectar Europa",
+        "comercio de emisiones",
+        "movilidad militar"
+    ],
+    "image": {
+        "alt": "El edificio Europa de Bruselas, sede del Consejo de la Unión Europea, en agosto de 2024 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Europa_building_2024.jpg/1280px-Europa_building_2024.jpg",
+        "credit": "Cbliu",
+        "source": "https://commons.wikimedia.org/wiki/File:Europa_building_2024.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "varios",
+    "modos": [
+        "tren-viajeros",
+        "aerolineas",
+        "puertos"
+    ],
+    "temas": [
+        "regulacion"
+    ],
+    "title": "Lituania recibe el 1 de enero los expedientes de transporte que Irlanda no ha podido cerrar",
+    "actors": "La presidencia lituana, que fija la agenda del Consejo durante seis meses; Irlanda, que la deja; los ministros de Transportes y de Medio Ambiente de los Veintisiete; y el Parlamento Europeo, con el que se negocian los textos.",
+    "author": "G. Jordan",
+    "kicker": "Unión Europea · Transporte",
+    "status": "publicado",
+    "body_md": "Lituania asume el 1 de enero, por seis meses, la presidencia del Consejo de la Unión Europea. En transporte recibe más carpetas abiertas que acuerdos: la reserva multimodal y el billete de tren, el carbono de aviones y barcos y las emisiones de los coches. Su [programa](https://lithuanian-presidency.consilium.europa.eu/media/xxxhxoke/lt27eu-presidency-programme.pdf) dice qué quiere mover.\n\n## Lo que hereda\n\n- **Paquete de viajeros.** Son tres propuestas: reserva multimodal, billete ferroviario y derechos del viajero de tren. Irlanda informó a los ministros el 30 de noviembre sin llegar a una posición común, según [EU Perspectives](https://euperspectives.eu/2026/12/eu-budget-car-rules-and-farm-animals-what-ireland-leaves-on-lithuanias-to-do-list/). Vilna promete avanzar; no habla de cerrar.\n- **Mercado de carbono.** Concluir la negociación es la tarea principal de su Consejo de Medio Ambiente. Los ministros se quedaron sin mandato el 11 de diciembre.\n- **Coches y furgonetas.** Quiere terminar las normas de CO2. El Parlamento fijó su posición el 15 de diciembre; el Consejo no tiene la suya.\n\n## Lo que abre\n\n**El tren.** La presidencia empezará a debatir el nuevo mandato de la agencia ferroviaria europea y la puesta al día de la directiva de maquinistas. Además quiere empujar los tres textos del paquete ferroviario, según [Agence Europe](https://agenceurope.eu/en/bulletin/article/14008/6/railway-package-carbon-market-car-co2-emissions-files-awaiting-lithuanian-presidency-of-eu-council).\n\n**El aire.** Busca avances en el reglamento de servicios aéreos.\n\n**El mar.** Persigue un acuerdo sobre seguridad marítima, contaminación de los buques y operaciones en los puertos, y quiere dar continuidad a las estrategias europeas de puertos y de industria marítima.\n\n## El dinero\n\nLo primero de la lista de transportes es el Mecanismo «Conectar Europa», el fondo que cofinancia los corredores. Lituania pide el máximo avance en la negociación con el Parlamento. A su lado pone la aplicación del reglamento de movilidad militar, que armoniza el transporte de tropas y material entre países. Los corredores Mediterráneo y Atlántico se juegan ahí parte de sus ayudas para los próximos años.\n\n## Lo que toca a las islas y a los puertos\n\nEl último [texto irlandés](https://data.consilium.europa.eu/doc/document/ST-16578-2026-INIT/en/pdf) sobre el carbono, que Lituania recibe sin aprobar, lleva tres puntos que en España pesan mucho:\n\n- Alarga hasta finales de 2040 las excepciones marítimas de las regiones ultraperiféricas, los servicios públicos y las islas pequeñas. En la [ley española](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24438), la de las islas de menos de 200.000 habitantes acaba en 2030.\n- Prevé desde 2028 un mecanismo, con condiciones, para rebajar los derechos que entregan los viajes de portacontenedores. Interesa a los puertos de trasbordo, como Algeciras y València.\n- Mete desde 2031 los buques de entre 400 y 5.000 toneladas de arqueo.\n\n## Lo que hay que vigilar\n\nLa primera prueba será el carbono: las instituciones se dieron hasta marzo para pactarlo. La segunda, el paquete de viajeros. Si en junio sigue sin posición común, el billete único de tren pasará a la presidencia griega.",
+    "section": "regulacion",
+    "sources": [
+        {
+            "url": "https://lithuanian-presidency.consilium.europa.eu/media/xxxhxoke/lt27eu-presidency-programme.pdf",
+            "kind": "oficial",
+            "title": "Programa de la presidencia, del 1 de enero al 30 de junio de 2027, páginas 44 a 58 (en inglés)",
+            "outlet": "Presidencia lituana del Consejo",
+            "accessed": "2026-12-27",
+            "published": ""
+        },
+        {
+            "url": "https://data.consilium.europa.eu/doc/document/ST-16578-2026-INIT/en/pdf",
+            "kind": "oficial",
+            "title": "Documento 16578/26: texto transaccional sobre la reforma del comercio de emisiones (en inglés)",
+            "outlet": "Consejo de la UE",
+            "accessed": "2026-12-27",
+            "published": "2026-12-07"
+        },
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24438",
+            "kind": "oficial",
+            "title": "Real Decreto-ley 41/2026, de 20 de noviembre, que modifica la Ley 1/2005 (BOE-A-2026-24438)",
+            "outlet": "BOE",
+            "accessed": "2026-12-27",
+            "published": "2026-11-21"
+        },
+        {
+            "url": "https://agenceurope.eu/en/bulletin/article/14008/6/railway-package-carbon-market-car-co2-emissions-files-awaiting-lithuanian-presidency-of-eu-council",
+            "kind": "medios",
+            "title": "Railway package, carbon market, car CO2 emissions… files awaiting Lithuanian Presidency (en inglés)",
+            "outlet": "Agence Europe",
+            "accessed": "2026-12-27",
+            "published": "2026-12-21"
+        },
+        {
+            "url": "https://euperspectives.eu/2026/12/eu-budget-car-rules-and-farm-animals-what-ireland-leaves-on-lithuanias-to-do-list/",
+            "kind": "medios",
+            "title": "EU budget, car rules and farm animals: what Ireland leaves on Lithuania's to-do list (en inglés)",
+            "outlet": "EU Perspectives",
+            "accessed": "2026-12-27",
+            "published": "2026-12-22"
+        }
+    ],
+    "submodo": "transversal",
+    "summary": "Lituania preside el Consejo de la Unión Europea del 1 de enero al 30 de junio de 2027. Hereda sin acuerdo la reserva multimodal y el billete de tren, el mercado de carbono y las emisiones de los coches. Su programa quiere avanzar en el fondo que cofinancia los corredores, empezar a debatir dos normas ferroviarias y pactar reglas sobre seguridad marítima y puertos.",
+    "campaign": null,
+    "featured": 2,
+    "key_data": [
+        {
+            "label": "Duración de la presidencia",
+            "value": "Del 1 de enero al 30 de junio de 2027",
+            "source": "Programa de la presidencia lituana"
+        },
+        {
+            "label": "Propuestas del paquete de viajeros",
+            "value": "3",
+            "source": "EU Perspectives, 22-12-2026"
+        },
+        {
+            "label": "Excepciones marítimas de islas y ultraperiferia, en el texto irlandés",
+            "value": "Hasta finales de 2040",
+            "source": "Consejo de la UE, 16578/26, 7-12-2026"
+        },
+        {
+            "label": "Buques que entrarían en el mercado de carbono desde 2031",
+            "value": "De 400 a 5.000 GT",
+            "source": "Consejo de la UE, 16578/26, 7-12-2026"
+        }
+    ],
+    "key_fact": "Seis meses, del 1 de enero al 30 de junio de 2027",
+    "subtitle": "Su programa pone por delante el fondo europeo de infraestructuras y la movilidad militar, y abre la revisión de la agencia ferroviaria y de la directiva de maquinistas",
+    "timeline": [
+        {
+            "date": "2026-11-30",
+            "text": "Irlanda informa a los ministros del paquete de viajeros, sin posición común"
+        },
+        {
+            "date": "2026-12-11",
+            "text": "Los ministros de Medio Ambiente no pactan la reforma del mercado de carbono"
+        },
+        {
+            "date": "2026-12-15",
+            "text": "El Parlamento fija su posición sobre las emisiones de los coches"
+        },
+        {
+            "date": "2027-01-01",
+            "text": "Lituania asume la presidencia del Consejo"
+        },
+        {
+            "date": "2027-06-30",
+            "text": "Termina el semestre lituano; sigue Grecia"
+        }
+    ],
+    "relevance": "ALTA",
+    "seo_title": "Presidencia lituana de la UE: qué hereda en transporte",
+    "subsector": "transversal",
+    "event_date": "2027-01-01",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Rutinaria: se apoya en el programa oficial de la presidencia, en un documento del Consejo y en el BOE.",
+    "territorios": [
+        "ue"
+    ],
+    "fecha_limite": null,
+    "published_at": "2026-12-27T07:38:00+01:00",
+    "relevance_for": "Operadores ferroviarios, aerolíneas, navieras y puertos con intereses en Bruselas, administraciones que esperan fondos de los corredores y empresas de venta de billetes.",
+    "published_time": "07:38",
+    "tipo_contenido": "noticia",
+    "seo_description": "Billete único, carbono, maquinistas, puertos y fondos para los corredores: qué quiere mover Lituania en transporte entre enero y junio de 2027.",
+    "taxonomia_manual": true,
+    "importancia_agente": 4
+}

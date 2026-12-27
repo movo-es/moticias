@@ -1,0 +1,176 @@
+{
+    "id": "tarifas-2027-transporte-publico-barcelona-madrid-malaga-t7px",
+    "geo": {
+        "lat": 41.3874,
+        "lon": 2.1686,
+        "place": "Barcelona"
+    },
+    "why": "Es el precio con el que empieza un año en el que la ayuda del Estado solo está asegurada entera hasta junio.",
+    "date": "2026-12-27",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "Las tarifas de Barcelona y el sencillo de Madrid entran en vigor el 1 de enero. Los títulos de 2026 valen en Barcelona hasta el 28 de febrero. Desde julio, el Consejo de Ministros puede bajar la parte estatal.",
+    "risk": "rutinaria",
+    "tags": [
+        "tarifas del transporte",
+        "ATM",
+        "Consorcio Regional de Transportes de Madrid",
+        "Metro de Madrid",
+        "EMT Málaga",
+        "EMT València",
+        "descuentos del transporte público"
+    ],
+    "image": {
+        "alt": "Tarjeta de cartón recargable T-mobilitat del área de Barcelona",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/T-mobilitat.jpg/1280px-T-mobilitat.jpg",
+        "credit": "Vcohen",
+        "source": "https://commons.wikimedia.org/wiki/File:T-mobilitat.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "metro-tranvia",
+        "autobus"
+    ],
+    "temas": [
+        "regulacion"
+    ],
+    "title": "Tarifas 2027: Barcelona sube un 4,2 %, Madrid fija el sencillo en 1,50 euros y Málaga congela sus abonos",
+    "actors": "La Autoritat del Transport Metropolità de Barcelona, el Consorcio Regional de Transportes de Madrid, los ayuntamientos de Málaga y València con sus empresas de autobús, y el Ministerio de Transportes, que paga parte del descuento.",
+    "author": "G. Jordan",
+    "kicker": "Tarifas · Transporte urbano",
+    "status": "publicado",
+    "body_md": "El transporte público de varias ciudades estrena precios el 1 de enero. En el área de Barcelona suben una media del 4,2 %. En la zona A de Madrid, el billete sencillo de metro deja de depender de la distancia. Málaga mantiene sus bonos. Todos cuentan con la ayuda del Estado para 2027, que no cubre el billete suelto.\n\n## Barcelona\n\nLa [Autoritat del Transport Metropolità](https://www.atm.cat/w/ndp-tarifes-2027) (ATM) aprobó las tarifas el 15 de diciembre. La subida sigue a la inflación y es menor cuantas más zonas se cruzan. Así quedan en una zona, según la tabla que recoge [Catalunya Info](https://www.catalunyainfo.com/es/actualidad/tarifas-transporte-2027-barcelona-t-casual-t-usual/):\n\n- **Sencillo:** de 2,90 a 3 euros.\n- **T-casual, diez viajes:** de 13 a 13,60.\n- **T-usual, 30 días:** de 22,80 a 23,80, ya con la rebaja del 50 %.\n- **T-jove, 90 días en las siete zonas:** de 45,50 a 47,35, con la misma rebaja.\n\nMantener esa rebaja cuesta 335 millones de euros: 150 los ponen las administraciones que forman la ATM y 185, el Estado. Los títulos de 2026 valen hasta el 28 de febrero, y los trimestrales, hasta el 31 de marzo.\n\n## Madrid\n\nEl sencillo de metro en la zona A costará 1,50 euros para cualquier recorrido. Hasta ahora iba de 1,50 a 2 según las estaciones, dice la [Comunidad de Madrid](https://www.comunidad.madrid/noticias/2026/12/09/comunidad-madrid-fija-150-euros-billete-sencillo-metro-zona-mantiene-descuentos-transporte-publico-2027). El título de diez viajes sigue en 7,30 euros, el abono de 30 días de la zona A en 32,70 y el joven en 10.\n\n## Málaga y València\n\nLa EMT de Málaga congela bonos y abonos, sin cambios desde 2020: 8,40 euros los diez viajes y 39,95 el mes, según [El Español](https://www.elespanol.com/malaga/malaga-ciudad/20261215/costara-autobus-malaga-precios-emt/1003744495534_0.html). El sencillo sigue en 1,40 y pasará a 1,50 cuando entre en vigor una ordenanza que se tramita desde marzo de 2025.\n\nEl Ayuntamiento de València propuso en noviembre congelar los precios de su EMT: 2 euros el sencillo y 8,50 el bono de diez viajes, que con la bonificación se queda en 5,10, según [Valencia Noticias](https://valencianoticias.com/emt-valencia-en-2027-precios-descuentos-y-abonos-previstos/). En lo leído no consta la aprobación definitiva.\n\n## La letra pequeña\n\nEl [Real Decreto-ley 45/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24703) paga durante 2027 un descuento del 20 % en bonos y abonos, y del 50 % en los de jóvenes. Lo que falte hasta el precio final lo ponen comunidades y ayuntamientos. Hay tres límites:\n\n- **El billete suelto no entra.** Tampoco el de ida y vuelta ni los turísticos.\n- **Zona de bajas emisiones.** Los municipios de más de 50.000 habitantes deben acreditar que tienen una activa o que la pondrán en marcha en 2027.\n- **Julio.** En el segundo semestre, el Gobierno puede bajar hasta diez puntos ese 20 %. Cada administración decidirá entonces si pone la diferencia o sube el precio.\n\n## Lo que hay que vigilar\n\nEl recorte de julio. La ATM ya avisa de que tocaría la T-usual y no la T-jove. Quien fija precios para todo el año debería dejar escrito ahora qué hará si llega.",
+    "section": "tierra",
+    "sources": [
+        {
+            "url": "https://www.atm.cat/w/ndp-tarifes-2027",
+            "kind": "oficial",
+            "title": "Nota de prensa: tarifas de 2027 (en catalán)",
+            "outlet": "Autoritat del Transport Metropolità (ATM)",
+            "accessed": "2026-12-27",
+            "published": "2026-12-15"
+        },
+        {
+            "url": "https://www.comunidad.madrid/noticias/2026/12/09/comunidad-madrid-fija-150-euros-billete-sencillo-metro-zona-mantiene-descuentos-transporte-publico-2027",
+            "kind": "oficial",
+            "title": "La Comunidad de Madrid fija en 1,50 euros el billete sencillo de Metro en la zona A y mantiene los descuentos en 2027",
+            "outlet": "Comunidad de Madrid",
+            "accessed": "2026-12-27",
+            "published": "2026-12-09"
+        },
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24703",
+            "kind": "oficial",
+            "title": "Real Decreto-ley 45/2026, de 24 de noviembre, de bonificación de abonos y títulos multiviaje en 2027 (BOE-A-2026-24703)",
+            "outlet": "BOE",
+            "accessed": "2026-12-27",
+            "published": "2026-11-25"
+        },
+        {
+            "url": "https://www.catalunyainfo.com/es/actualidad/tarifas-transporte-2027-barcelona-t-casual-t-usual/",
+            "kind": "medios",
+            "title": "Tarifas del transporte 2027 en Barcelona",
+            "outlet": "Catalunya Info",
+            "accessed": "2026-12-27",
+            "published": ""
+        },
+        {
+            "url": "https://www.elespanol.com/malaga/malaga-ciudad/20261215/costara-autobus-malaga-precios-emt/1003744495534_0.html",
+            "kind": "medios",
+            "title": "Esto es lo que costará el autobús en Málaga en 2027",
+            "outlet": "El Español",
+            "accessed": "2026-12-27",
+            "published": "2026-12-15"
+        },
+        {
+            "url": "https://valencianoticias.com/emt-valencia-en-2027-precios-descuentos-y-abonos-previstos/",
+            "kind": "medios",
+            "title": "EMT Valencia en 2027: precios, descuentos y abonos previstos",
+            "outlet": "Valencia Noticias",
+            "accessed": "2026-12-27",
+            "published": ""
+        }
+    ],
+    "submodo": "urbano",
+    "summary": "El 1 de enero cambian los precios del transporte público en varias ciudades. En el área de Barcelona suben una media del 4,2 %. En la zona A de Madrid, el sencillo de metro cuesta 1,50 euros para cualquier recorrido. Málaga mantiene bonos y abonos. Todos se apoyan en la ayuda estatal de 2027, que excluye el billete suelto y puede bajar en el segundo semestre.",
+    "campaign": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Subida media en el área de Barcelona",
+            "value": "4,2 %",
+            "source": "ATM, 15-12-2026"
+        },
+        {
+            "label": "Billete sencillo de una zona en Barcelona",
+            "value": "3 € (antes, 2,90)",
+            "source": "Catalunya Info"
+        },
+        {
+            "label": "Sencillo de Metro de Madrid, zona A",
+            "value": "1,50 €",
+            "source": "Comunidad de Madrid, 9-12-2026"
+        },
+        {
+            "label": "Coste de la rebaja del 50 % en Barcelona",
+            "value": "335 millones de euros",
+            "source": "ATM, 15-12-2026"
+        },
+        {
+            "label": "Descuento estatal en bonos y abonos",
+            "value": "20 %, revisable desde julio",
+            "source": "Real Decreto-ley 45/2026, artículo 8.c"
+        }
+    ],
+    "key_fact": "4,2 % de subida media en el área de Barcelona desde el 1 de enero de 2027",
+    "subtitle": "La ayuda del Estado sigue en bonos y abonos, pero el Gobierno puede recortarla hasta diez puntos desde julio. El billete suelto queda fuera",
+    "timeline": [
+        {
+            "date": "2026-11-25",
+            "text": "El BOE publica la ayuda estatal de 2027"
+        },
+        {
+            "date": "2026-12-09",
+            "text": "Madrid anuncia el sencillo único de 1,50 euros"
+        },
+        {
+            "date": "2026-12-15",
+            "text": "La ATM aprueba las tarifas de Barcelona"
+        },
+        {
+            "date": "2027-01-01",
+            "text": "Entran en vigor los nuevos precios"
+        },
+        {
+            "date": "2027-02-28",
+            "text": "Último día de la mayoría de los títulos de 2026 en Barcelona"
+        },
+        {
+            "date": "2027-07-01",
+            "text": "Desde esta fecha el Estado puede recortar su parte"
+        }
+    ],
+    "relevance": "ALTA",
+    "seo_title": "Tarifas del transporte público 2027: Barcelona, Madrid y más",
+    "subsector": "urbano",
+    "event_date": "2027-01-01",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Rutinaria: notas de la ATM y de la Comunidad de Madrid y texto del BOE. La tabla de precios de Barcelona es una imagen en la nota de la ATM y se toma de un medio que la transcribe; Málaga y València, de medios citados.",
+    "territorios": [
+        "cataluna",
+        "madrid",
+        "andalucia",
+        "comunidad-valenciana"
+    ],
+    "fecha_limite": "2027-01-01",
+    "published_at": "2026-12-27T07:38:00+01:00",
+    "relevance_for": "Autoridades de transporte, empresas municipales y operadores que liquidan ingresos por viajero, empresas con ayudas al transporte de su plantilla y viajeros habituales.",
+    "published_time": "07:38",
+    "tipo_contenido": "noticia",
+    "seo_description": "Qué costará el metro y el autobús desde el 1 de enero de 2027 en Barcelona, Madrid, Málaga y València, y qué pasa con el descuento del Estado.",
+    "taxonomia_manual": true,
+    "importancia_agente": 4
+}

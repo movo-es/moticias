@@ -1,0 +1,146 @@
+{
+    "date": "2026-12-27",
+    "number": 51,
+    "ticker": [
+        {
+            "ref": "BOE-A-2026-24438",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24438",
+            "text": "La excepción de carbono de los vuelos a terceros países acaba el 31 de diciembre"
+        },
+        {
+            "ref": "BOE-A-2026-24703",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24703",
+            "text": "El descuento estatal en bonos y abonos sigue en 2027 y puede bajar desde julio"
+        },
+        {
+            "ref": "BOE-A-2025-25961",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25961",
+            "text": "Las autopistas de SEITT suben un 2 % cada enero hasta 2032"
+        },
+        {
+            "ref": "BOE-A-2026-27224",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27224",
+            "text": "La Audiencia Nacional anula seis puntos del convenio de Ryanair"
+        },
+        {
+            "ref": "BOE-A-2026-27223",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27223",
+            "text": "Enaire y sus controladores añaden medidas de igualdad a su convenio"
+        },
+        {
+            "ref": "BOE-A-2026-27044",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27044",
+            "text": "España crea la Tarjeta Europea de Discapacidad y la de estacionamiento"
+        },
+        {
+            "ref": "BOE-B-2026-42323",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42323",
+            "text": "Barcelona busca socio para electrificar los muelles del puerto"
+        },
+        {
+            "ref": "BOE-A-2026-27037",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27037",
+            "text": "Publicada la convalidación de los descuentos del transporte para 2027"
+        },
+        {
+            "ref": "BOE-B-2026-42317",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42317",
+            "text": "Cambia el pliego del Bus Nàutic de Eivissa"
+        },
+        {
+            "ref": "BOE-B-2026-42230",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42230",
+            "text": "Defensa contrata autocares discrecionales por un millón de euros"
+        }
+    ],
+    "lead_id": "la-exencion-de-carbono-de-los-vuelos-fuera-del-eee-caduca-z4kd",
+    "document": {
+        "ref": "Real Decreto-ley 41/2026 (BOE-A-2026-24438)",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24438",
+        "date": "2026-11-21",
+        "title": "La disposición que pone fecha a la excepción de los vuelos a terceros países",
+        "kicker": "Documento del día · Decreto-ley",
+        "source": "Boletín Oficial del Estado",
+        "summary": "Modifica la Ley 1/2005, del comercio de derechos de emisión.\nSuspende hasta el 31 de diciembre de 2026 las obligaciones por los vuelos con origen o destino fuera del EEE.\nDeja dentro los vuelos que van al Reino Unido y a Suiza.\nMantiene la entrega de derechos el 30 de septiembre de cada año.\nEn el mar, obliga a entregar el 100 % de las emisiones desde las de 2026."
+    },
+    "boe_range": [
+        "2026-12-27",
+        "2026-12-27"
+    ],
+    "closed_at": "07:38",
+    "boe_series": {
+        "2026-12-11": {
+            "lic": 5,
+            "disp": 2,
+            "total": 10
+        },
+        "2026-12-12": {
+            "lic": 0,
+            "disp": 3,
+            "total": 4
+        },
+        "2026-12-14": {
+            "lic": 18,
+            "disp": 1,
+            "total": 27
+        },
+        "2026-12-15": {
+            "lic": 11,
+            "disp": 4,
+            "total": 29
+        },
+        "2026-12-16": {
+            "lic": 5,
+            "disp": 0,
+            "total": 12
+        },
+        "2026-12-17": {
+            "lic": 21,
+            "disp": 2,
+            "total": 25
+        },
+        "2026-12-18": {
+            "lic": 7,
+            "disp": 2,
+            "total": 15
+        },
+        "2026-12-19": {
+            "lic": 0,
+            "disp": 4,
+            "total": 4
+        },
+        "2026-12-21": {
+            "lic": 21,
+            "disp": 8,
+            "total": 32
+        },
+        "2026-12-22": {
+            "lic": 17,
+            "disp": 4,
+            "total": 30
+        },
+        "2026-12-23": {
+            "lic": 9,
+            "disp": 8,
+            "total": 25
+        },
+        "2026-12-24": {
+            "lic": 13,
+            "disp": 5,
+            "total": 39
+        },
+        "2026-12-25": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-12-26": {
+            "lic": 0,
+            "disp": 0,
+            "total": 0
+        }
+    },
+    "analysis_id": "quien-paga-con-la-tarjeta-paga-el-doble-h2qs",
+    "ticker_label": "Boletines",
+    "note_metodologica": "Edición nº 51 de MOTICIAS, cerrada a las 07:38 (CET) del domingo 27 de diciembre de 2026. Seis piezas: cinco noticias y un análisis. Domingo: no hay BOE y el teletipo reúne boletines de días anteriores. Fuentes primarias abiertas en esta sesión: el decreto-ley que adaptó en noviembre la ley española de comercio de emisiones y el de los descuentos del transporte de 2027; dos documentos del Consejo de la Unión, sobre el mercado de carbono y sobre la ley industrial, y el programa de la presidencia lituana; el resumen legislativo de la propuesta europea de aceleración industrial; y las notas de la autoridad del transporte de Barcelona, de la Comunidad de Madrid, de su consorcio de transportes y del Ayuntamiento de València. Se han consultado por extracto, no en la página completa, la directiva europea de 2023 sobre aviación, la respuesta de la Comisión al Parlamento, los dos reglamentos europeos de pagos, y el anuncio europeo y la nota de Renfe sobre las locomotoras. Se apoyan en medios citados en el texto, a falta de la nota original, la segunda prórroga de las locomotoras de Renfe Mercancías, la falta de acuerdo de los Veintisiete sobre el origen europeo y los precios de Málaga y València. La tabla de tarifas de Barcelona es una imagen en la nota oficial y se toma de un medio que la transcribe. Son cálculos de la redacción, y así se dice, los precios por viaje y los viajes que igualan un abono. El desacuerdo de los Veintisiete es del 21 de diciembre y la prórroga de las locomotoras se conoció el 24; las dos piezas dicen su fecha. El análisis corresponde al ámbito Movilidad urbana y tecnología, según la rotación, y lleva la declaración de intereses. La búsqueda de noticias y los borradores se apoyan en inteligencia artificial bajo supervisión editorial."
+}

@@ -1,0 +1,166 @@
+{
+    "id": "renfe-mercancias-locomotoras-256-hasta-diciembre-de-2027-k9fw",
+    "geo": {
+        "lat": 39.546,
+        "lon": -0.323,
+        "place": "Albuixech (València)"
+    },
+    "why": "Son las locomotoras con las que el operador público quiere llevar trenes de mercancías hasta Francia sin cambiar de ancho.",
+    "date": "2026-12-27",
+    "kind": "noticia",
+    "modo": "logistica",
+    "next": "La entrega vence en diciembre de 2027. Adif prevé cambiar el ancho entre Castellón y La Boella de octubre de 2027 a febrero de 2028.",
+    "risk": "rutinaria",
+    "tags": [
+        "Renfe Mercancías",
+        "Stadler",
+        "Corredor Mediterráneo",
+        "ERTMS",
+        "ancho estándar",
+        "material rodante"
+    ],
+    "image": {
+        "alt": "Locomotora 256.1 de Renfe Mercancías, de la serie de ancho ibérico, con un tren de madera en el puerto de Pajares en abril de 2023 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/256.1_Pajares.jpg/1280px-256.1_Pajares.jpg",
+        "credit": "Danielwipf",
+        "source": "https://commons.wikimedia.org/wiki/File:256.1_Pajares.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "tren-mercancias"
+    ],
+    "temas": [
+        "empresas",
+        "tecnologia"
+    ],
+    "title": "Renfe Mercancías no tendrá hasta diciembre de 2027 sus doce locomotoras del Corredor Mediterráneo",
+    "actors": "Renfe Mercancías, que compra; Stadler Valencia, que fabrica en Albuixech y mantendrá las máquinas quince años; y Adif, que tiene pendiente el cambio de ancho.",
+    "author": "G. Jordan",
+    "kicker": "Material rodante · Ferrocarril de mercancías",
+    "status": "publicado",
+    "body_md": "Renfe Mercancías y Stadler han vuelto a cambiar el contrato de doce locomotoras de ancho estándar para el Corredor Mediterráneo. La entrega se va a diciembre de 2027, dos años más tarde de lo firmado, según publicó [Railin](https://www.railin.net/es/noticias/flash/12-256-renfe-retrasan-diciembre-2027/) el 24 de diciembre. MOTICIAS no ha localizado el anuncio oficial de este segundo cambio.\n\n## Por qué\n\nFalta homologar el ERTMS, el sistema europeo de señalización, que las máquinas llevan a bordo. No es nuevo. La primavera pasada, el diario oficial europeo recogió una [primera modificación](https://ted.europa.eu/en/notice/294792-2026/pdf) que llevó el plazo del 31 de diciembre de 2025 al 31 de diciembre de 2026. Entonces se alegaron los daños de la dana en la fábrica y en sus proveedores, la instalación del ERTMS de nivel 2 y el permiso para circular con varias locomotoras acopladas, según [Mobility Blog](https://www.mobilityblog.ch/renfe-mercancias-verlaengert-lieferfrist-fuer-stadler-lokomotiven-bis-ende-2026/).\n\n## El contrato\n\n- **Importe.** 112.988.234 euros: 69,54 millones por las locomotoras y 43,45 por quince años de mantenimiento, según [Renfe](https://www.renfe.com/es/es/grupo-renfe/comunicacion/renfe-al-dia/sala-de-prensa/presidente-renfe-raul-blanco-stadler-valencia-firman-contrato-compra-doce-locomotoras-mercancias).\n- **Ayuda europea.** 15 millones para la compra y 1,89 para el ERTMS, con cargo al plan de recuperación, según [Diario del Puerto](https://www.diariodelpuerto.com/ferroviario/stadler-y-renfe-firman-el-contrato-para-el-suministro-y-mantenimiento-de-12-locomotoras-de-mercancias-BK15972377). En lo leído no consta qué pasa con ella si la entrega llega en 2027.\n- **Las máquinas.** Eléctricas, de tres tensiones, preparadas para la señalización de España y de Francia.\n\n## La vía tampoco está\n\nEl retraso no deja trenes parados por sí solo. Adif cambiará el ancho entre Castellón y La Boella, en Tarragona, de octubre de 2027 a febrero de 2028, como contó MOTICIAS el 25 de diciembre. Hasta entonces no hay ancho estándar seguido por ese tramo.\n\nLas dos fechas se han ido juntando. Eso quita presión hoy, pero deja el arranque de 2028 sin margen: otro tropiezo en la homologación se notaría ya con la vía abierta.",
+    "section": "tierra",
+    "sources": [
+        {
+            "url": "https://ted.europa.eu/en/notice/294792-2026/pdf",
+            "kind": "oficial",
+            "title": "Anuncio 294792-2026: modificación del contrato de locomotoras de Renfe Mercancías (en inglés)",
+            "outlet": "Diario Oficial de la Unión Europea (TED)",
+            "accessed": "2026-12-27",
+            "published": ""
+        },
+        {
+            "url": "https://www.renfe.com/es/es/grupo-renfe/comunicacion/renfe-al-dia/sala-de-prensa/presidente-renfe-raul-blanco-stadler-valencia-firman-contrato-compra-doce-locomotoras-mercancias",
+            "kind": "oficial",
+            "title": "Renfe y Stadler firman el contrato de doce locomotoras de mercancías",
+            "outlet": "Renfe",
+            "accessed": "2026-12-27",
+            "published": ""
+        },
+        {
+            "url": "https://www.railin.net/es/noticias/flash/12-256-renfe-retrasan-diciembre-2027/",
+            "kind": "medios",
+            "title": "Las entregas de las 12 nuevas 256 de Renfe se retrasan hasta diciembre de 2027",
+            "outlet": "Railin",
+            "accessed": "2026-12-27",
+            "published": "2026-12-24"
+        },
+        {
+            "url": "https://www.mobilityblog.ch/renfe-mercancias-verlaengert-lieferfrist-fuer-stadler-lokomotiven-bis-ende-2026/",
+            "kind": "medios",
+            "title": "Renfe Mercancías amplía hasta finales de 2026 el plazo de las locomotoras de Stadler (en alemán)",
+            "outlet": "Mobility Blog",
+            "accessed": "2026-12-27",
+            "published": ""
+        },
+        {
+            "url": "https://www.diariodelpuerto.com/ferroviario/stadler-y-renfe-firman-el-contrato-para-el-suministro-y-mantenimiento-de-12-locomotoras-de-mercancias-BK15972377",
+            "kind": "medios",
+            "title": "Stadler y Renfe firman el contrato de doce locomotoras de mercancías",
+            "outlet": "Diario del Puerto",
+            "accessed": "2026-12-27",
+            "published": ""
+        }
+    ],
+    "submodo": "logistica-tierra",
+    "summary": "Renfe Mercancías y Stadler han vuelto a ampliar el plazo de entrega de doce locomotoras de ancho estándar para el Corredor Mediterráneo, que pasa a diciembre de 2027. El contrato se firmó con entrega a finales de 2025 y ya se había alargado un año. El motivo es la homologación del sistema europeo de señalización. El cambio de ancho entre Castellón y La Boella terminará, si no hay más retrasos, en febrero de 2028.",
+    "campaign": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Nuevo plazo de entrega",
+            "value": "Diciembre de 2027",
+            "source": "Railin, 24-12-2026"
+        },
+        {
+            "label": "Plazo firmado",
+            "value": "31 de diciembre de 2025",
+            "source": "Renfe"
+        },
+        {
+            "label": "Importe del contrato",
+            "value": "112.988.234 €",
+            "source": "Renfe"
+        },
+        {
+            "label": "Ayuda europea",
+            "value": "15 millones por la compra y 1,89 por el ERTMS",
+            "source": "Diario del Puerto"
+        },
+        {
+            "label": "Mantenimiento",
+            "value": "15 años",
+            "source": "Renfe"
+        }
+    ],
+    "key_fact": "Diciembre de 2027, dos años después del plazo firmado",
+    "subtitle": "Es la segunda prórroga del contrato con Stadler. Falta homologar la señalización de a bordo, y la vía tampoco estará lista antes de febrero de 2028",
+    "timeline": [
+        {
+            "date": "2023-03-07",
+            "text": "Renfe Mercancías elige la oferta de Stadler"
+        },
+        {
+            "date": "2025-12-31",
+            "text": "Vence el plazo firmado"
+        },
+        {
+            "date": "2026-12-24",
+            "text": "Se conoce la segunda prórroga"
+        },
+        {
+            "date": "2027-10",
+            "text": "Previsto el inicio del cambio de ancho entre Castellón y La Boella"
+        },
+        {
+            "date": "2027-12",
+            "text": "Nuevo plazo de entrega"
+        },
+        {
+            "date": "2028-02",
+            "text": "Previsto el final del cambio de ancho"
+        }
+    ],
+    "relevance": "MEDIA",
+    "seo_title": "Renfe Mercancías: las 12 locomotoras 256, a finales de 2027",
+    "subsector": "ferrocarril",
+    "event_date": "2026-12-24",
+    "fiabilidad": "secundaria",
+    "author_role": "Redactor responsable",
+    "importancia": 3,
+    "review_note": "Rutinaria: la segunda prórroga se apoya en un medio especializado citado en el texto; el contrato y la primera prórroga, en Renfe y en el diario oficial europeo, leídos en el extracto del buscador porque las páginas no se abrieron.",
+    "territorios": [
+        "estado",
+        "comunidad-valenciana",
+        "cataluna"
+    ],
+    "fecha_limite": null,
+    "published_at": "2026-12-27T07:38:00+01:00",
+    "relevance_for": "Operadores y cargadores del Corredor Mediterráneo, empresas de alquiler de locomotoras, puertos y terminales con tráfico hacia Francia.",
+    "published_time": "07:38",
+    "tipo_contenido": "noticia",
+    "seo_description": "Renfe Mercancías y Stadler amplían otra vez la entrega de doce locomotoras para el Corredor Mediterráneo. Motivo, contrato y estado de la vía.",
+    "taxonomia_manual": true,
+    "importancia_agente": 3
+}
