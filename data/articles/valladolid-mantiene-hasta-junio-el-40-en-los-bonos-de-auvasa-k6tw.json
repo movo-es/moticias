@@ -1,0 +1,134 @@
+{
+ "actors": "Ayuntamiento de Valladolid, Auvasa (la empresa municipal de autobuses) y la Administración del Estado, que cofinancia los descuentos.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Los bonos multiviaje de Auvasa, el autobús urbano de Valladolid, seguirán con un 40 % de descuento durante el primer semestre de 2027. Lo acordó el 21 de diciembre la Junta de Gobierno del Ayuntamiento, [según la nota de la empresa municipal](https://www.auvasa.es/las-personas-usuarias-de-los-autobuses-de-auvasa-se-ahorraran-en-sus-viajes-mas-de-3-millones-de-euros-en-el-primer-semestre-del-proximo-ano/). Es la misma rebaja que en 2026, y las tarifas no suben.\n\nEl Ayuntamiento aporta al menos 20 puntos de ese 40 %; el resto llega del Estado. Los bonos para jóvenes se quedan a mitad de precio con cargo a la bonificación estatal. Los menores de 15 años viajan gratis todo 2027, y eso lo paga el Ayuntamiento.\n\nLa aportación municipal es de 1.521.398 euros. Auvasa calcula que los viajeros se ahorrarán más de tres millones en esos seis meses.\n\n## Cuánto se paga\n\nLa nota no detalla los precios en su texto. [El Español los recoge](https://www.elespanol.com/castilla-y-leon/region/valladolid/20261221/bonificaciones-buses-publicos-valladolid-prorrogan-billete-ordinario-costara-eur/1003744502329_0.html): 0,45 euros por viaje el billete ordinario y 0,24 el joven; el bono de 30 días cuesta 22,80 euros, y 11 el joven.\n\n## Gratis desde el 1 de enero\n\nEl Pleno aprobó el 30 de noviembre [otra medida](https://www.auvasa.es/el-ayuntamiento-de-valladolid-incorpora-la-gratuidad-en-los-bonos-de-autobus-de-auvasa-para-familias-numerosas-de-regimen-especial-y-para-personas-con-discapacidad-igual-o-superior-al-65-por-cien/), que entra en vigor el 1 de enero. Las familias numerosas de régimen especial y las personas con una discapacidad del 65 % o más pasan del 50 % de descuento a no pagar en el bonobús y el bono de 30 días, también en sus versiones para jóvenes. El coste lo asume el Ayuntamiento.\n\nUnas 3.000 personas tienen ya la tarjeta bonificada, que sigue valiendo. Suman unos 284.000 viajes al año: 137.700 de familias numerosas y 146.500 de personas con discapacidad.\n\n## Lo que falta\n\nEl descuento general del segundo semestre no está decidido. El Ayuntamiento espera a que el Estado concrete cuánto aporta.\n",
+ "campaign": null,
+ "date": "2026-12-27",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 166,
+ "event_date": "2026-12-21",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 41.65,
+  "lon": -4.72,
+  "place": "Valladolid"
+ },
+ "id": "valladolid-mantiene-hasta-junio-el-40-en-los-bonos-de-auvasa-k6tw",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Rebaja en los bonos multiviaje",
+   "source": "Auvasa, 21-12-2026",
+   "value": "40 %, primer semestre de 2027"
+  },
+  {
+   "label": "Bonos para jóvenes",
+   "source": "Auvasa, 21-12-2026",
+   "value": "50 %, con cargo al Estado"
+  },
+  {
+   "label": "Aportación municipal",
+   "source": "Auvasa, 21-12-2026",
+   "value": "1.521.398 €"
+  },
+  {
+   "label": "Ahorro previsto para los viajeros",
+   "source": "Auvasa, 21-12-2026",
+   "value": "Más de 3 millones de euros en seis meses"
+  }
+ ],
+ "key_fact": "40 % de rebaja en los bonos multiviaje hasta junio de 2027, con 1.521.398 euros municipales",
+ "kicker": "Autobús urbano · Valladolid",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "El 1 de enero entra en vigor la gratuidad para familias numerosas de régimen especial y personas con discapacidad del 65 % o más. Antes de julio, el Ayuntamiento tendrá que decidir qué hace con los bonos.",
+ "origen": "gestor",
+ "published_at": "2026-12-27T09:22:00+01:00",
+ "published_time": "09:22",
+ "reg_kind": null,
+ "relevance": "BAJA",
+ "relevance_for": "Viajeros del autobús urbano de Valladolid, ayuntamientos y operadores que cierran sus tarifas de 2027.",
+ "review_note": "Los descuentos, la aportación y las fechas proceden de dos notas de Auvasa leídas en su web. Los precios por viaje los publica El Español; la nota de la empresa los da en una imagen que no hemos podido leer.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Qué rebajas mantiene el autobús urbano de Valladolid hasta junio de 2027, quién viaja gratis desde enero y qué queda por decidir.",
+ "seo_title": "Auvasa 2027: descuentos y precios del autobús en Valladolid",
+ "sources": [
+  {
+   "accessed": "2026-12-27",
+   "kind": "oficial",
+   "outlet": "Auvasa",
+   "published": "2026-12-21",
+   "title": "Las personas usuarias de los autobuses de AUVASA se ahorrarán en sus viajes más de 3 millones de euros en el primer semestre del próximo año",
+   "url": "https://www.auvasa.es/las-personas-usuarias-de-los-autobuses-de-auvasa-se-ahorraran-en-sus-viajes-mas-de-3-millones-de-euros-en-el-primer-semestre-del-proximo-ano/"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "oficial",
+   "outlet": "Auvasa",
+   "published": "2026-11-30",
+   "title": "El Ayuntamiento de Valladolid incorpora la gratuidad en los bonos de autobús de AUVASA para familias numerosas de régimen especial y para personas con discapacidad igual o superior al 65 por cien",
+   "url": "https://www.auvasa.es/el-ayuntamiento-de-valladolid-incorpora-la-gratuidad-en-los-bonos-de-autobus-de-auvasa-para-familias-numerosas-de-regimen-especial-y-para-personas-con-discapacidad-igual-o-superior-al-65-por-cien/"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "medio",
+   "outlet": "El Español",
+   "published": "2026-12-21",
+   "title": "Las bonificaciones en los buses públicos de Valladolid se prorrogan para 2027: el billete ordinario costará 0,45 €",
+   "url": "https://www.elespanol.com/castilla-y-leon/region/valladolid/20261221/bonificaciones-buses-publicos-valladolid-prorrogan-billete-ordinario-costara-eur/1003744502329_0.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "autobus",
+ "subsector": "autobús urbano",
+ "subtitle": "El Ayuntamiento pone 1,52 millones de euros; los bonos para jóvenes siguen a mitad de precio y las tarifas no suben en 2027",
+ "summary": "La Junta de Gobierno de Valladolid acordó el 21 de diciembre mantener durante el primer semestre de 2027 la rebaja del 40 % en los bonos multiviaje de Auvasa. El 50 % de los bonos para jóvenes lo cubre el Estado. El Ayuntamiento aporta 1.521.398 euros. El segundo semestre depende de la aportación estatal.",
+ "tags": [
+  "Auvasa",
+  "Valladolid",
+  "autobús urbano",
+  "bonificación del transporte",
+  "tarifas 2027",
+  "familias numerosas"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "castilla-y-leon"
+ ],
+ "timeline": [
+  {
+   "date": "2026-11-30",
+   "text": "El Pleno aprueba la gratuidad para familias numerosas de régimen especial y discapacidad del 65 % o más"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "La Junta de Gobierno prorroga las bonificaciones"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Entra en vigor la gratuidad"
+  },
+  {
+   "date": "2027-06-30",
+   "text": "Termina el primer semestre, el periodo cubierto por la rebaja del 40 %"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Valladolid mantiene hasta junio la rebaja del 40 % en los bonos de Auvasa y deja el segundo semestre a la espera del Estado",
+ "why": "El Ayuntamiento solo compromete seis meses de descuento general porque no conoce la aportación estatal del segundo semestre. El presupuesto del operador queda abierto a mitad de año."
+}

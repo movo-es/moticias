@@ -1,0 +1,134 @@
+{
+ "actors": "Universidad Técnica de Viena, Talgo y Trafikverket, la administración sueca de transportes, que ha encargado trenes nocturnos a Talgo.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Una tesis de la Universidad Técnica de Viena ha medido las vibraciones y el ruido a bordo de cuatro trenes de alta velocidad en servicio comercial entre Barcelona y Zaragoza. El Talgo 350 sale peor parado que el Velaro E de Siemens, el Avelia Euroduplex de Alstom y el ETR 1000. [El trabajo, de 130 páginas](https://repositum.tuwien.at/handle/20.500.12708/227533), se aceptó en abril de 2026. Se ha conocido en el sector este otoño, cuando lo recogió [la revista sueca Järnvägar.nu](https://jarnvagar.nu/risk-for-samre-komfort-i-nya-svenska-nattag/).\n\n## Qué se midió\n\nLa tesis usa el índice de confort de la norma DIN EN 12299: cuanto más bajo, más cómodo. Järnvägar.nu publica estos intervalos:\n\n- Avelia Euroduplex: de 1,4 a 1,8\n- Velaro E: de 1,7 a 2,1\n- ETR 1000: de 2,2 a 2,9\n- Talgo 350: de 3,1 a 5,4\n\nTambién cambia el mejor sitio para sentarse. En general es el centro del coche. En el Talgo 350, según la tesis, son mejores las zonas próximas a la rodadura. Sus coches son más cortos y no llevan bogies convencionales, sino ruedas independientes.\n\n## Qué no se puede deducir\n\nEl autor avisa de que las condiciones de medida limitan la precisión y de que los puntos de medición variaban algo entre trenes. En el Talgo hubo tres repeticiones por posición, y la propia tesis dice que faltan datos para juzgar con seguridad algunos resultados.\n\nTampoco evalúa el Talgo 230. La distinción importa en Suecia: su administración de transportes, Trafikverket, encargó en abril a Talgo [diez locomotoras, nueve composiciones diurnas y once nocturnas](https://www.elespanol.com/invertia/observatorios/movilidad/20260420/talgo-engorda-cartera-pedidos-contrato-millones-suministrar-trenes-suecia/1003744213462_0.html), y el pedido es de la plataforma Talgo 230. Dos especialistas suecos críticos con la compra creen probable que el 230 no sea mejor. Es su opinión, no un resultado de la tesis.\n\nSobre el uso nocturno, la tesis se limita a recomendar dónde poner las camas en un tren como el medido: cerca de la rodadura, pero no justo al lado.\n\n## Las respuestas\n\nTrafikverket no ha querido comentar las mediciones, según la revista sueca. Ninguna de las dos publicaciones que hemos leído recoge la versión de Talgo, y no hemos encontrado una respuesta pública de la empresa.\n",
+ "campaign": null,
+ "date": "2026-12-27",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 165,
+ "event_date": "2026-04-10",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 48.2,
+  "lon": 16.37,
+  "place": "Viena, Austria"
+ },
+ "id": "una-tesis-de-viena-mide-el-confort-del-talgo-350-d9xm",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Talgo 350, índice de confort",
+   "source": "Järnvägar.nu, 16-11-2026",
+   "value": "De 3,1 a 5,4 (más bajo es más cómodo)"
+  },
+  {
+   "label": "Los otros tres trenes",
+   "source": "Järnvägar.nu, 16-11-2026",
+   "value": "Avelia, 1,4–1,8; Velaro E, 1,7–2,1; ETR 1000, 2,2–2,9"
+  },
+  {
+   "label": "Repeticiones en el Talgo 350",
+   "source": "Tesis, TU Wien, 2026",
+   "value": "Tres en cada posición"
+  }
+ ],
+ "key_fact": "Cuatro trenes de alta velocidad medidos entre Barcelona y Zaragoza; el Talgo 350, con los valores menos favorables",
+ "kicker": "Material rodante · Confort",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
+ "next": "No consta ninguna medición equivalente del Talgo 230. Tampoco una respuesta publicada de Talgo; si llega, la incorporaremos.",
+ "origen": "gestor",
+ "published_at": "2026-12-27T09:22:00+01:00",
+ "published_time": "09:22",
+ "reg_kind": null,
+ "relevance": "BAJA",
+ "relevance_for": "Operadores y administraciones que compran trenes, fabricantes e ingenierías de material rodante.",
+ "review_note": "Hemos consultado la tesis en el repositorio de la universidad: de ella salen el método, el recorrido, las repeticiones y las limitaciones. Los intervalos del índice son los que publica Järnvägar.nu; en la tesis aparecen sobre todo en gráficos y no los hemos podido cotejar uno a uno. No hemos encontrado una respuesta pública de Talgo.",
+ "risk": "critica",
+ "section": "tierra",
+ "seo_description": "Qué trenes comparó la Universidad Técnica de Viena entre Barcelona y Zaragoza, qué resultado da el Talgo 350 y qué no permite concluir.",
+ "seo_title": "Confort del Talgo 350: qué mide la tesis de Viena",
+ "sources": [
+  {
+   "accessed": "2026-12-27",
+   "kind": "oficial",
+   "outlet": "Universidad Técnica de Viena (reposiTUm)",
+   "published": "2026-04-10",
+   "title": "Jakob Willam: Einfluss des Fahrwerkkonzeptes und der Position im Wagenkasten auf den Komfort und die Tauglichkeit als Nachtzug (en alemán)",
+   "url": "https://repositum.tuwien.at/handle/20.500.12708/227533"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "medio",
+   "outlet": "Järnvägar.nu",
+   "published": "2026-11-16",
+   "title": "Risk för sämre komfort i nya svenska nattåg (en sueco)",
+   "url": "https://jarnvagar.nu/risk-for-samre-komfort-i-nya-svenska-nattag/"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "medio",
+   "outlet": "Railin",
+   "published": "2026-12-23",
+   "title": "Un estudio de la Universidad Técnica de Viena cuestiona el confort de los trenes Talgo",
+   "url": "https://www.railin.net/es/noticias/universidad-tecnica-de-viena-confort-talgo/"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "medio",
+   "outlet": "El Español",
+   "published": "2026-04-20",
+   "title": "Talgo engorda su cartera de pedidos con un contrato de 756 millones para suministrar trenes a Suecia",
+   "url": "https://www.elespanol.com/invertia/observatorios/movilidad/20260420/talgo-engorda-cartera-pedidos-contrato-millones-suministrar-trenes-suecia/1003744213462_0.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
+ "subsector": "ferroviario",
+ "subtitle": "Se midió entre Barcelona y Zaragoza; no incluye el Talgo 230, y el autor reconoce que sus medidas tienen una precisión limitada",
+ "summary": "Una tesis de la Universidad Técnica de Viena midió vibraciones y ruido en cuatro trenes de alta velocidad entre Barcelona y Zaragoza. El Talgo 350 obtiene los peores valores de confort, según la revista sueca que la difundió. El estudio no midió el Talgo 230, y Talgo no figura con respuesta en lo publicado.",
+ "tags": [
+  "Talgo",
+  "Talgo 350",
+  "confort de marcha",
+  "trenes nocturnos",
+  "Trafikverket",
+  "material rodante"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "tecnologia"
+ ],
+ "territorios": [
+  "ue",
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-04-10",
+   "text": "La Universidad Técnica de Viena acepta la tesis"
+  },
+  {
+   "date": "2026-04-20",
+   "text": "Talgo firma el pedido sueco"
+  },
+  {
+   "date": "2026-11-16",
+   "text": "Järnvägar.nu publica los resultados"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Una tesis de Viena sitúa al Talgo 350 por detrás de otros tres trenes en confort de marcha",
+ "why": "El confort de marcha pesa en la compra de trenes nocturnos. La tesis aporta medidas en servicio real, pero con pocos viajes y sobre un modelo distinto del que ha comprado Suecia."
+}
