@@ -13,12 +13,12 @@ El orden no se elige: lo pone `src/orden.py` en el diario, la semanal y los dos 
 
 ## Semanal (`/revista semanal`)
 1. **Elegir.** Piezas de los siete días: la última columna de «La voz del editor», una para portada y seis u ocho más, con tierra, mar y aire representados. Nunca comunicados ni contenido patrocinado.
-2. **Portada.** Una idea, un titular de tres o cuatro palabras y una ilustración vectorial propia en `revista/portadas/NNN.svg` (190 × 297). El tercio de arriba queda libre para la cabecera y el de abajo para el texto. Sin rostros, marcas ni mapas inexactos. Colores: solo los de `revista/README.md`; un objeto naranja como mucho.
-3. **Plan.** `revista/numeros/NNN.json`, tomando el anterior como modelo: `sumario`, `voz`, `cifras`, `articulo`, `breves`, `agenda`, `contra`. El orden en que escribas los artículos y los breves no cuenta: el generador los coloca y pone los apartados del sumario. Gráficos: `columnas`, `barras`, `linea`, `relojes`, `nodo`; cada número tiene que estar escrito en la pieza y llevar su fuente. No repitas el mismo tipo de gráfico en páginas seguidas.
-4. **Hacer y mirar.** `python3 -I src/revista.py semanal --numero N`. Páginas en múltiplo de cuatro y cero avisos. Mira **todas** las páginas. Si una pieza no cabe, baja `alto` u omite un apartado con `omitir` (la página lo dice y remite a la web); si sobra media página, sube `alto` o añade `grafico_final`.
+2. **Portada.** Una idea, un titular de tres o cuatro palabras y una ilustración vectorial propia en `revista/portadas/AAAA-sNN.svg` (190 × 297). El tercio de arriba queda libre para la cabecera y el de abajo para el texto. Sin rostros, marcas ni mapas inexactos. Colores: solo los de `revista/README.md`; un objeto naranja como mucho.
+3. **Plan.** `revista/numeros/AAAA-sNN.json` (año y semana del año en que sale: el lunes 28-12-2026, `2026-s53`; es el número que se lee, «Semana 53 · 2026»), tomando el anterior como modelo: `sumario`, `voz`, `cifras`, `articulo`, `breves`, `agenda`, `contra`. El orden en que escribas los artículos y los breves no cuenta: el generador los coloca y pone los apartados del sumario. Gráficos: `columnas`, `barras`, `linea`, `relojes`, `nodo`; cada número tiene que estar escrito en la pieza y llevar su fuente. No repitas el mismo tipo de gráfico en páginas seguidas.
+4. **Hacer y mirar.** `python3 -I src/revista.py semanal --fecha AAAA-MM-DD` (el lunes en que sale). Páginas en múltiplo de cuatro y cero avisos. Mira **todas** las páginas. Si una pieza no cabe, baja `alto` u omite un apartado con `omitir` (la página lo dice y remite a la web); si sobra media página, sube `alto` o añade `grafico_final`.
 5. Guarda plan e ilustración en el repositorio.
 
 ## EPUB, para lectores de libros
-1. Después del PDF: `python3 -I src/revista_epub.py AAAA-MM-DD` (diario) o `python3 -I src/revista_epub.py N` (semanal; la portada sale de su PDF).
+1. Después del PDF: `python3 -I src/revista_epub.py AAAA-MM-DD` (diario) o `python3 -I src/revista_epub.py AAAA-sNN` (semanal; la portada sale de su PDF).
 2. Pásale EPUBCheck: tiene que dar cero errores y cero avisos. Con alguno, no se entrega.
 3. Mira la portada, el índice y dos o tres piezas a 620 px de ancho: nada cortado. Una página medio vacía no es un fallo: depende del tamaño de letra del lector.

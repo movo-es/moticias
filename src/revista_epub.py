@@ -1,6 +1,6 @@
 """La revista semanal y el diario de MOTICIAS en EPUB 3 de texto adaptable (cambio OpenSpec `revista-en-epub`), con la misma selección que sus PDF.
 
-  python3 -I src/revista_epub.py 2          → work/revista/revista-moticias-002.epub (antes, el PDF: de él sale la portada)
+  python3 -I src/revista_epub.py 2026-s53   → work/revista/revista-moticias-2026-s53.epub (antes, el PDF: de él sale la portada)
   python3 -I src/revista_epub.py 2026-12-28 → work/revista/diario-moticias-2026-12-28.epub
 
 No envía ni publica nada. Mismos textos, titulares y cifras que el PDF; los gráficos se redibujan para una columna estrecha.
@@ -54,7 +54,7 @@ def mapa_html(ms):
 
 
 def hacer(que):
-    DIA = "-" in que; N = 0 if DIA else int(que); os.makedirs(T, exist_ok=True)
+    DIA = "-s" not in que; os.makedirs(T, exist_ok=True)
     v = R.GE_vertical(); F = {}; docs = []; creditos = []   # ficheros, documentos en orden, fotos
     gr = []
     def png(nom, h, alt):
@@ -104,7 +104,7 @@ def hacer(que):
         doc(i, tit, c, sec, p.get("resumen") or R.frases(a["summary"], 150), "voz" if voz else "", art=a, grupo=p.get("grupo"))
     def semanal():
         nonlocal num, d1, arts
-        num = R._json("revista", "numeros", "%03d.json" % N); d0, d1 = R.fecha(num["desde"]), R.fecha(num["hasta"])
+        num = R.plan_semanal(que); d0, d1 = R.fecha(num["desde"]), R.fecha(num["hasta"])
         arts = {a["id"]: a for a in R.publicadas(v, datetime.datetime.combine(d0, datetime.time(), R.T_Z), datetime.datetime.combine(d1, datetime.time(23, 59, 59), R.T_Z))}
         for n, p in enumerate(R.en_orden(num, arts), 1):
             t, i = p["tipo"], "p%02d" % n
@@ -178,7 +178,7 @@ def hacer(que):
         filas += '<div class="fila">%s<h3><a href="%s.xhtml">%s</a></h3>%s</div>' % ('<p class="k">%s</p>' % E(q["k"]) if q["k"] else "", q["i"], E(q["t"]), '<p>%s</p>' % E(q["r"]) if not DIA or n < 1 or not q["i"].startswith("p") else "")
     logo = '<img class="logo" src="img/logo.png" alt="MOTICIAS, con M de Movilidad"/>'
     QUE = '<div class="que"><p class="k">Qué es MOTICIAS</p><p>El medio digital de la movilidad y los transportes en España, para quienes deciden: noticias, análisis y normas del transporte de personas y mercancías por tierra, mar y aire, con la fuente de cada dato. </p><p><a href="%s/">%s</a></p></div>' % (R.WEB, R.MAS_INFO)
-    arts_port = docs[0]["t"] if DIA else " ".join(num["portada"]["titular"]); CAB = "Hoy" if DIA else "En este número"; q = docs[:]; doc("sumario", CAB, '%s<p class="num">%s · %s</p>%s<h1 id="indice">%s</h1>%s' % (logo, "El diario de la mañana · edición n.º %s" % num["ed"].get("number") if DIA else "Revista semanal · n.º %d" % N, E(R.larga(R.fecha(num["fecha"]), False)), QUE, CAB, filas), tipo="toc"); docs = [docs[-1]] + q
+    arts_port = docs[0]["t"] if DIA else " ".join(num["portada"]["titular"]); CAB = "Hoy" if DIA else "En este número"; q = docs[:]; doc("sumario", CAB, '%s<p class="num">%s · %s</p>%s<h1 id="indice">%s</h1>%s' % (logo, "El diario de la mañana · edición n.º %s" % num["ed"].get("number") if DIA else "Revista · " + R.rotulo_semana(que), E(R.larga(R.fecha(num["fecha"]), False)), QUE, CAB, filas), tipo="toc"); docs = [docs[-1]] + q
     doc("portada", "Portada", '<div class="port"><img src="img/cubierta.jpg" alt="%s"/></div>' % E("Portada de MOTICIAS: " + (arts_port or "")), tipo="frontmatter"); docs = [docs[-1]] + docs[:-1]
 
     # ---------- imágenes ----------
@@ -192,7 +192,7 @@ def hacer(que):
     for nom, _ in gr:
         if nom == "cub": continue
         b = io.BytesIO(); Image.open("%s/%s.png" % (T, nom)).convert("RGB").quantize(128).save(b, "PNG"); F["img/%s.png" % nom] = b.getvalue()
-    if not DIA: subprocess.run(["pdftoppm", "-f", "1", "-l", "1", "-scale-to-x", "1600", "-scale-to-y", "-1", "-png", "-singlefile", R.SALIDA + "/revista-moticias-%03d.pdf" % N, T + "/cub"], check=True)
+    if not DIA: subprocess.run(["pdftoppm", "-f", "1", "-l", "1", "-scale-to-x", "1600", "-scale-to-y", "-1", "-png", "-singlefile", R.SALIDA + "/revista-moticias-%s.pdf" % que, T + "/cub"], check=True)
     for nom, w in (("portada", 1600), ("cubierta", 1240)):   # la de la biblioteca y la primera página, en ficheros distintos: algunos lectores quitan la repetida
         im = Image.open(T + "/cub.png").convert("RGB"); im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
         b = io.BytesIO(); im.save(b, "JPEG", quality=88); F["img/%s.jpg" % nom] = b.getvalue()
@@ -202,7 +202,7 @@ def hacer(que):
     with open(REPO + "/revista/epub.css", "rb") as f: F["estilo.css"] = f.read()
 
     # ---------- paquete ----------
-    tit = "%s · %s" % (R.numero_diario(num["ed"]), E(R.larga(d1))) if DIA else "MOTICIAS · Revista semanal n.º %d" % N; uid = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, R.WEB + "/epub/%s" % que))
+    tit = "%s · %s" % (R.numero_diario(num["ed"]), E(R.larga(d1))) if DIA else "MOTICIAS · Revista · " + R.rotulo_semana(que); uid = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, R.WEB + "/epub/%s" % que))
     indice, ult = "", None   # el índice del aparato, con un apartado por medio
     for q in docs:
         g = (q.get("g") or {}).get("nombre")
@@ -217,7 +217,7 @@ def hacer(que):
     opf = ('<?xml version="1.0" encoding="UTF-8"?>\n<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="uid" xml:lang="es"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="uid">%s</dc:identifier><dc:title>%s</dc:title><dc:language>es</dc:language><dc:creator>MOTICIAS</dc:creator><dc:publisher>Avionline S.L.</dc:publisher><dc:date>%s</dc:date><dc:rights>© %d Avionline S.L. y moticias.com</dc:rights><meta property="dcterms:modified">%s</meta><meta name="cover" content="cover-image"/>'
            '<meta property="schema:accessMode">textual</meta><meta property="schema:accessMode">visual</meta><meta property="schema:accessibilityFeature">alternativeText</meta><meta property="schema:accessibilityFeature">tableOfContents</meta><meta property="schema:accessibilityHazard">none</meta></metadata><manifest>%s</manifest><spine toc="toc-ncx">%s</spine><guide><reference type="text" title="Portada" href="portada.xhtml"/><reference type="toc" title="Sumario" href="sumario.xhtml"/></guide></package>') % (
         uid, E(tit), num["fecha"], d1.year, datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), man, "".join('<itemref idref="%s-xhtml"/>' % q["i"] for q in docs))
-    sal = R.SALIDA + ("/diario-moticias-%s.epub" % que if DIA else "/revista-moticias-%03d.epub" % N)
+    sal = R.SALIDA + ("/diario-moticias-%s.epub" % que if DIA else "/revista-moticias-%s.epub" % que)
     def paquete():
         with zipfile.ZipFile(sal, "w", zipfile.ZIP_DEFLATED) as z:
             z.writestr(zipfile.ZipInfo("mimetype"), "application/epub+zip", zipfile.ZIP_STORED)

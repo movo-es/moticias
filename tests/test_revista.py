@@ -60,6 +60,12 @@ class Revista(unittest.TestCase):
             R.numero_diario({})
         self.assertIn('<a href="https://www.moticias.com/">Más información en moticias.com</a>', R.pie("x"))
 
+    def test_la_semanal_lleva_la_semana_del_ano(self):
+        self.assertEqual([R.semana(D(*d)) for d in ((2026, 12, 28), (2027, 1, 3), (2027, 1, 4))], ["2026-s53", "2026-s53", "2027-s01"])
+        self.assertEqual(R.rotulo_semana("2027-s01"), "Semana 1 · 2027")
+        for f in glob.glob(os.path.join(ROOT, "revista", "numeros", "*.json")):
+            R.plan_semanal(os.path.basename(f)[:-5])
+
     def test_ninguna_direccion_de_correo_en_la_revista(self):
         fs = glob.glob(os.path.join(ROOT, "revista", "*.*")) + glob.glob(os.path.join(ROOT, "revista", "numeros", "*"))
         for f in fs + [os.path.join(ROOT, "src", "revista.py"), os.path.join(ROOT, ".claude", "commands", "revista.md")]:
