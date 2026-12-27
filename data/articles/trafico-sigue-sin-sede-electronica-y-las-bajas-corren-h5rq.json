@@ -1,0 +1,178 @@
+{
+ "actors": "La Dirección General de Tráfico; el Colegio de Gestores Administrativos de Madrid y CSIF, que describen de forma distinta lo que ocurre en las jefaturas; los concesionarios, los desguaces y los ayuntamientos, que cobran el impuesto de vehículos.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Dirección General de Tráfico",
+ "body_md": "La sede electrónica de la Dirección General de Tráfico (DGT) seguía sin cargar el sábado 26 de diciembre, cinco días después de que el organismo reconociera el ciberataque, según [OKDiario](https://okdiario.com/tecnologia/dgt-amplia-plazos-multas-tramites-ciberataque-esto-lo-que-ocurre-ahora-21470534). Tráfico no ha dado fecha de vuelta. Dirá cuándo recupera cada servicio una vez compruebe que es seguro, según la información de EFE que publica [Diario de León](https://www.diariodeleon.es/nacional/261224/2107129/trafico-amplia-plazos-todos-tramites-reciente-cibertaque-sufrio.html).\n\n## Qué no se puede hacer\n\n**Matricular.** El Colegio de Gestores Administrativos de Madrid sostiene que las matriculaciones están paradas por internet y también en persona, según [Xataka](https://www.xataka.com/movilidad/espana-se-queda-estrenar-coches-ciberataque-a-dgt-frena-matriculaciones). El sindicato CSIF da otra versión de las jefaturas: la tramitación se interrumpe con frecuencia y las matrículas no deberían retrasarse, recoge [The Objective](https://theobjective.com/espana/2026-12-26/caos-dgt-ciberataque-tramites-oficinas-paradas-radares/). Las dos no encajan y la DGT no lo ha aclarado en las fuentes consultadas.\n\n**Vender y comprar.** Los cambios de titular también están afectados. En Zaragoza, varios concesionarios no cuentan con entregar vehículos nuevos hasta enero, según [Diario de Zaragoza](https://diariodezaragoza.es/ciberataque-dgt-matriculaciones-concesionarios-zaragoza/).\n\n**Dar de baja.** Los desguaces de la red RO-DES no pueden registrar bajas definitivas desde el 21 de diciembre, según [Motor16](https://www.motor16.com/las-ultimas-noticias/baja-coche-dgt-ciberataque/).\n\n## El 1 de enero\n\nLa baja es la que tiene fecha. El impuesto municipal de vehículos se devenga el primer día del año, según el artículo 96 de la [Ley de Haciendas Locales](https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214). Una empresa que quería retirar un autobús o un camión antes del 31 de diciembre puede encontrarse con el recibo de 2027 por un trámite que no ha podido registrar.\n\nLa misma norma limita el daño: en las bajas definitivas la cuota se prorratea por trimestres naturales. Una baja registrada a principios de año no evita el impuesto, pero lo reduce.\n\nLa ampliación de plazos que Tráfico aplica desde el 22 de diciembre cubre sus propios procedimientos. El impuesto lo gestionan los ayuntamientos, y en las fuentes consultadas no consta que la ampliación les alcance.\n\n## Lo que hay que vigilar\n\nSi la sede vuelve antes del jueves 31. Y, si no vuelve, si Tráfico permite registrar las bajas con la fecha en que se entregó el vehículo.",
+ "campaign": null,
+ "date": "2026-12-27",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 163,
+ "event_date": "2026-12-26",
+ "featured": 0,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "place": "Madrid"
+ },
+ "id": "trafico-sigue-sin-sede-electronica-y-las-bajas-corren-h5rq",
+ "image": {
+  "alt": "Tres camiones aparcados en un área de servicio (imagen de archivo)",
+  "credit": "Xemenendura",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Camiones_en_Castilla_y_Le%C3%B3n.jpg",
+  "src": "img/camiones-area-a6-valladolid.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Última comprobación publicada de la sede",
+   "source": "OKDiario, 26-12-2026",
+   "value": "Sin servicio el 26 de diciembre"
+  },
+  {
+   "label": "Devengo del impuesto de vehículos",
+   "source": "Ley de Haciendas Locales, artículo 96",
+   "value": "1 de enero, con prorrateo por trimestres en las bajas definitivas"
+  }
+ ],
+ "key_fact": "Sin sede electrónica ni fecha de vuelta a 26 de diciembre",
+ "kicker": "Trámites · Transporte por carretera",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "carretera"
+ ],
+ "next": "Tráfico tiene que comunicar la vuelta de cada servicio. Falta saber si las bajas entregadas antes del 31 de diciembre contarán con esa fecha.",
+ "notes": "No se han podido abrir los comunicados de la DGT del 21 y del 24 de diciembre; su contenido se cita por EFE. Las fuentes discrepan sobre la matriculación en persona y se dice en el texto.",
+ "origen": "gestor",
+ "published_at": "2026-12-27T08:20:11+01:00",
+ "published_time": "08:20",
+ "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "trafico-amplia-todos-sus-plazos-desde-el-22-de-diciembre-b8kx",
+   "titulo": "Tráfico amplía los plazos de todos sus trámites desde el 22 de diciembre, sin fecha de fin"
+  },
+  {
+   "id": "el-ciberataque-a-la-dgt-frena-la-matriculacion-de-vehiculos-d3wn",
+   "titulo": "El ciberataque a la DGT frena la matriculación y la transferencia de cientos de vehículos de transporte"
+  },
+  {
+   "id": "cuando-trafico-se-apaga-x4jf",
+   "titulo": "Cuando Tráfico se apaga"
+  }
+ ],
+ "relevance": "ALTA",
+ "relevance_for": "Empresas de autobús, autocar y camión que iban a matricular, vender o dar de baja vehículos antes de fin de año; concesionarios, gestorías y desguaces.",
+ "review_note": "Rutinaria: seguimiento de las piezas del 23, 24 y 25 de diciembre. Medios que coinciden en que la sede sigue caída; el artículo 96, leído en el BOE.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "La sede de la DGT seguía caída el 26 de diciembre y no hay fecha de vuelta. Qué trámites están parados y qué pasa con las bajas y el impuesto de 2027.",
+ "seo_title": "La DGT sigue sin sede electrónica: matrículas y bajas",
+ "sources": [
+  {
+   "accessed": "2026-12-27",
+   "kind": "medios",
+   "outlet": "OKDiario",
+   "published": "2026-12-26",
+   "title": "La DGT amplía los plazos de multas y trámites tras el ciberataque, esto es lo que ocurre ahora",
+   "url": "https://okdiario.com/tecnologia/dgt-amplia-plazos-multas-tramites-ciberataque-esto-lo-que-ocurre-ahora-21470534"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "medios",
+   "outlet": "The Objective",
+   "published": "2026-12-26",
+   "title": "Caos en la DGT tras un ciberataque: retrasos en los trámites y dudas con los radares",
+   "url": "https://theobjective.com/espana/2026-12-26/caos-dgt-ciberataque-tramites-oficinas-paradas-radares/"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "medios",
+   "outlet": "Diario de León (EFE)",
+   "published": "2026-12-24",
+   "title": "La DGT amplía los plazos de todos los trámites de Tráfico tras el reciente cibertaque que sufrió",
+   "url": "https://www.diariodeleon.es/nacional/261224/2107129/trafico-amplia-plazos-todos-tramites-reciente-cibertaque-sufrio.html"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "medios",
+   "outlet": "Xataka",
+   "published": "2026-12-24",
+   "title": "España se queda sin estrenar coches: el ciberataque a la DGT frena las matriculaciones hasta nuevo aviso",
+   "url": "https://www.xataka.com/movilidad/espana-se-queda-estrenar-coches-ciberataque-a-dgt-frena-matriculaciones"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "medios",
+   "outlet": "Diario de Zaragoza",
+   "published": "2026-12-25",
+   "title": "El ciberataque a la DGT deja coches vendidos sin matrícula en concesionarios de Zaragoza hasta enero",
+   "url": "https://diariodezaragoza.es/ciberataque-dgt-matriculaciones-concesionarios-zaragoza/"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "medios",
+   "outlet": "Motor16",
+   "published": "2026-12-23",
+   "title": "La baja de coche en la DGT se bloquea por el ciberataque: hay hasta el 31 de diciembre para evitar el impuesto de 2027",
+   "url": "https://www.motor16.com/las-ultimas-noticias/baja-coche-dgt-ciberataque/"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2004-03-09",
+   "title": "Real Decreto Legislativo 2/2004, Ley Reguladora de las Haciendas Locales, artículo 96",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "carretera",
+ "subsector": "carretera",
+ "subtitle": "No hay fecha de vuelta; los desguaces no pueden registrar bajas y el impuesto municipal de 2027 se devenga el 1 de enero",
+ "summary": "La sede electrónica de Tráfico seguía sin funcionar el 26 de diciembre, cinco días después de reconocer el ciberataque, y no hay fecha de vuelta. Matriculaciones, cambios de titular y bajas están afectados. Quien no consiga registrar una baja antes de fin de año puede recibir el impuesto de 2027.",
+ "tags": [
+  "Dirección General de Tráfico",
+  "ciberataque",
+  "matriculaciones",
+  "baja de vehículos",
+  "impuesto de vehículos",
+  "gestorías"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "seguridad"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-21",
+   "text": "Tráfico reconoce el ciberataque"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Fecha desde la que se amplían los plazos de Tráfico"
+  },
+  {
+   "date": "2026-12-26",
+   "text": "La sede electrónica sigue sin cargar"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Se devenga el impuesto municipal de vehículos de 2027"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Tráfico sigue sin sede electrónica y las bajas de vehículos se acercan al 1 de enero sin poder registrarse",
+ "why": "Un vehículo que no se matricula no trabaja, y uno que no se da de baja sigue pagando. La ampliación de plazos de Tráfico no alcanza, que conste, a un impuesto que cobran los ayuntamientos."
+}
