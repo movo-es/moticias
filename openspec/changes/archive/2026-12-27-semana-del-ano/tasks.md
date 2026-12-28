@@ -1,0 +1,3 @@
+- [x] 1.1 Número de semana en `src/revista.py` y `src/revista_epub.py`; plan y portada renombrados. Verificado: 24 páginas, cero avisos; EPUBCheck, cero errores.
+- [x] 1.2 Prueba del cambio de año y de que cada plan es de su semana. Verificado: 12 pruebas en verde.
+- [x] 1.3 Spec, comando y README al día.

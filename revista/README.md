@@ -9,16 +9,16 @@ Parte de MOTICIAS que se gestiona sola: hace, con lo ya publicado en moticias.co
 | Reparto del texto en columnas y páginas | `revista/maqueta.js` |
 | La misma edición en EPUB | `src/revista_epub.py`, con `revista/epub.css` y `revista/fuentes/epub-*.ttf` |
 | De HTML a PDF | `revista/pdf.cjs` |
-| Plan de cada número semanal | `revista/numeros/NNN.json` |
-| Ilustración de cada portada | `revista/portadas/NNN.svg` |
+| Plan de cada número semanal | `revista/numeros/AAAA-sNN.json` |
+| Ilustración de cada portada | `revista/portadas/AAAA-sNN.svg` |
 | Logotipo oficial de moticias.com (positivo y negativo) | `revista/marca/` |
 | Letras de la web: Newsreader, Plus Jakarta Sans e IBM Plex Mono (licencia OFL) | `revista/fuentes/` |
 | Códigos QR: qrcode-generator (licencia MIT) | `revista/lib/` |
 
 ```
 cd /home/user/moticias && python3 -I src/revista.py diario
-cd /home/user/moticias && python3 -I src/revista.py semanal --numero 1
-cd /home/user/moticias && python3 -I src/revista_epub.py 1
+cd /home/user/moticias && python3 -I src/revista.py semanal --fecha 2026-12-23
+cd /home/user/moticias && python3 -I src/revista_epub.py 2026-s52
 ```
 
 El paso a paso para preparar un número, en `.claude/commands/revista.md`. Las reglas, en `openspec/specs/revista/spec.md`.
@@ -30,7 +30,7 @@ El paso a paso para preparar un número, en `.claude/commands/revista.md`. Las r
 - **Portada ilustrada**: un solo objeto de la movilidad convertido en la idea de la semana, dibujado en vectores. Nunca una foto de archivo.
 - **La voz del editor abre siempre**, sobre azul, en la página 3.
 
-El **número del diario** es el de la edición de la web de ese día; la semanal tiene su propia cuenta. Al pie va siempre «Más información en moticias.com».
+El **número del diario** es el de la edición de la web de ese día; el de la semanal, la semana del año en que sale («Semana 53 · 2026»). Al pie va siempre «Más información en moticias.com».
 
 Cada pieza lleva en su cabecera el icono de compartir con correo, LinkedIn, X, Facebook y WhatsApp (`compartir()` en `src/revista.py`); son enlaces a su página de moticias.com que se pulsan en el PDF.
 

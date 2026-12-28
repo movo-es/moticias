@@ -31,13 +31,21 @@ Diario y semanal, en PDF y en EPUB, siguen el orden de `src/orden.py`: tierra, m
 - ENTONCES la revista sale con el de tierra delante, también en el sumario.
 
 ## Requisito: el número del diario es el de la web
-El diario, en PDF y en EPUB, lleva el número de la edición de moticias.com de ese día (`number` en `data/editions/`): en la cabecera o la portada, en el título del documento y en el pie. La semanal tiene su propia cuenta (n.º 1, n.º 2…).
-#### Escenario: del viernes al lunes
+El diario, en PDF y en EPUB, lleva el número de la edición de moticias.com de ese día (`number` en `data/editions/`): en la cabecera o la portada, en el título del documento y en el pie. #### Escenario: del viernes al lunes
 - CUANDO entre dos diarios ha habido ediciones de la web sin diario (fines de semana y festivos)
 - ENTONCES el número salta, porque sigue al de la web.
 #### Escenario: edición sin número
 - CUANDO la edición del día no tiene número
 - ENTONCES no hay diario y lo dice.
+
+## Requisito: el número de la semanal es la semana del año
+La revista semanal, en PDF y en EPUB, lleva el número de la semana del año en que sale («Semana 53 · 2026»), con la cuenta oficial de semanas (ISO 8601, de lunes a domingo): en la cabecera, el pie, el título del documento y el nombre del fichero. No tiene otra cuenta. Decisión de Rainer, 27-12-2026.
+#### Escenario: cambio de año
+- CUANDO la revista sale el lunes 28-12-2026 y la siguiente, el lunes 4-1-2027
+- ENTONCES son «Semana 53 · 2026» y «Semana 1 · 2027».
+#### Escenario: el plan no es de esa semana
+- CUANDO la fecha de salida escrita en el plan no cae en la semana de su nombre
+- ENTONCES la revista no se genera y lo dice.
 
 ## Requisito: siempre «Más información en moticias.com»
 Va, con enlace, al pie de cada página del diario y de la semanal que lleva pie, y al final de cada capítulo del EPUB; en las piezas del EPUB lleva a la propia pieza.

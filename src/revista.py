@@ -2,7 +2,7 @@
 """Revista MOTICIAS en PDF: el diario de dos páginas y la revista semanal, hechos solo con lo ya publicado.
 
   python3 -I src/revista.py diario  [--fecha AAAA-MM-DD] [--hora 07:45]   # laborables; en festivo dice «festivo» y no hace nada
-  python3 -I src/revista.py semanal --numero 1                           # el plan está en revista/numeros/001.json
+  python3 -I src/revista.py semanal [--fecha AAAA-MM-DD]                 # la de esa semana; el plan está en revista/numeros/2026-s53.json
   python3 -I src/revista.py laborable [--fecha AAAA-MM-DD]               # ¿sale hoy el diario?
 
 Escribe en work/revista/ (HTML y PDF). No envía nada ni publica nada. Ninguna cifra se calcula ni se redacta aquí: todas salen
@@ -63,6 +63,18 @@ def fecha(iso):
 
 def larga(d, dia=True):
     return ("%s, " % DIAS[d.weekday()] if dia else "") + "%d de %s de %d" % (d.day, MESES[d.month - 1], d.year)
+
+
+def semana(d):
+    """La semana del año en que sale la revista, con la cuenta oficial (ISO 8601: de lunes a domingo). Es su número (Rainer, 27-12-2026)."""
+    a, n, _ = d.isocalendar()
+    return "%d-s%02d" % (a, n)
+
+
+def rotulo_semana(s):
+    """«2026-s53» → «Semana 53 · 2026»."""
+    a, n = s.split("-s")
+    return "Semana %d · %s" % (int(n), a)
 
 
 def pascua(a):  # algoritmo de Butcher
@@ -494,11 +506,18 @@ def rotulo(a, seccion=""):
     return " · ".join(x for x in (n, seccion if seccion in ("En portada", "Análisis") else "") if x) or seccion or MEDIOS[medio(a)][0]
 
 
-def semanal(n):
+def plan_semanal(s):
+    num = _json("revista", "numeros", s + ".json")
+    if semana(fecha(num["fecha"])) != s:
+        sys.exit("El plan %s dice que sale el %s, que es la %s" % (s, num["fecha"], semana(fecha(num["fecha"]))))
+    return num
+
+
+def semanal(sem):
     v = GE_vertical()
-    num = _json("revista", "numeros", "%03d.json" % n)
+    num = plan_semanal(sem)
     d0, d1 = fecha(num["desde"]), fecha(num["hasta"])
-    num["pie"] = "MOTICIAS · n.º %d · %s" % (n, larga(fecha(num["fecha"]), False))
+    num["pie"] = "MOTICIAS · %s · %s" % (rotulo_semana(sem).split(" · ")[0], larga(fecha(num["fecha"]), False))
     ini = datetime.datetime.combine(d0, datetime.time(), T_Z)
     fin = min(datetime.datetime.combine(d1, datetime.time(23, 59, 59), T_Z), datetime.datetime.now(T_Z))
     arts = {a["id"]: a for a in publicadas(v, ini, fin)}
@@ -532,7 +551,7 @@ def semanal(n):
         arte = f.read()
     out = ['<section class="pag portada">%s<div class="arte">%s</div>%s<div class="sobre"><span>%s</span></div>'
            '<div class="llamada"><span class="k">%s</span><h1>%s</h1><p>%s</p></div><div class="otras">%s</div></section>' % (
-               carril("Revista semanal · n.º %d%s" % (n, " · prueba" if num.get("prueba") else "")), arte, MARCA_NEG, E(larga(fecha(num["fecha"]), False)),
+               carril("Revista · %s%s" % (rotulo_semana(sem), " · prueba" if num.get("prueba") else "")), arte, MARCA_NEG, E(larga(fecha(num["fecha"]), False)),
                E(pt["antetitulo"]), "<br>".join(E(x) for x in pt["titular"]), E(pt["texto"]),
                "".join('<div><span class="k">%s</span>%s</div>' % (E(x["k"]), E(x["texto"])) for x in pt["llamadas"]))]
     for p in num["paginas"]:
@@ -605,7 +624,7 @@ def semanal(n):
         elif t == "contra":
             out.append('<section class="pag contra">%s%s<div><h1>%s</h1><p style="margin-top:7mm">%s</p></div><div class="qr"><span data-qr="%s/"></span><p style="font-size:12pt">%s</p></div></section>' % (
                 carril(""), MARCA_NEG, "<br>".join(E(x) for x in p["titular"]), E(p["texto"]), WEB, E(p["pie"])))
-    return a_pdf("revista-moticias-%03d" % n, "MOTICIAS · revista semanal n.º %d" % n, "".join(out))
+    return a_pdf("revista-moticias-" + sem, "MOTICIAS · Revista · " + rotulo_semana(sem), "".join(out))
 
 
 def GE_vertical():
@@ -614,7 +633,7 @@ def GE_vertical():
 
 # ---------- diario ----------
 def numero_diario(ed):
-    """El diario lleva el número de la edición de la web; la semanal tiene su propia cuenta."""
+    """El diario lleva el número de la edición de la web; la semanal, el de la semana del año."""
     if not ed.get("number"):
         sys.exit("La edición no tiene número: el diario no sale sin él")
     return "MOTICIAS · Diario n.º %d" % ed["number"]
@@ -710,14 +729,13 @@ def main():
     ap.add_argument("que", choices=["diario", "semanal", "laborable"])
     ap.add_argument("--fecha", default=datetime.datetime.now(T_Z).date().isoformat())
     ap.add_argument("--hora", default="07:45")
-    ap.add_argument("--numero", type=int, default=1)
     a = ap.parse_args()
     if a.que == "laborable":
         s = laborable(fecha(a.fecha))
         print("sí" if s else "no")
         return 0 if s else 3
     if a.que == "semanal":
-        return semanal(a.numero)
+        return semanal(semana(fecha(a.fecha)))
     return diario(fecha(a.fecha), datetime.time.fromisoformat(a.hora))
 
 

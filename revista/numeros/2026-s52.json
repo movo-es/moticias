@@ -1,12 +1,11 @@
 {
- "numero": 1,
  "prueba": true,
  "fecha": "2026-12-23",
  "desde": "2026-12-17",
  "hasta": "2026-12-23",
  "nota": "Todas las piezas se han publicado antes en moticias.com, con la fuente de cada dato enlazada y su fecha. La selección, los titulares cortos y los gráficos de este número son una prueba hecha con IA, sin revisión previa de una persona.",
  "portada": {
-  "ilustracion": "001.svg",
+  "ilustracion": "2026-s52.svg",
   "antetitulo": "En portada · El nuevo mapa del autobús",
   "titular": [
    "Tres relojes,",
