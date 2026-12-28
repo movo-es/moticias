@@ -10,7 +10,7 @@ import adjudicaciones as AD  # noqa: E402
 import ghost_adjudicaciones as GA  # noqa: E402
 
 HOY = datetime.date(2026, 12, 28)
-C = AD.config()
+C = dict(AD.config(), activa=False, valoracion=False)  # las pruebas parten de apagado; en producción, encendido el 28-12-2026
 ENCENDIDA = dict(C, activa=True, valoracion=False)
 ENTERA = dict(C, activa=True, valoracion=True)
 
@@ -43,9 +43,7 @@ class Base:
 
 
 class Reglas(unittest.TestCase):
-    def test_nace_apagado(self):
-        self.assertIs(C["activa"], False)
-        self.assertIs(C["valoracion"], False)
+    def test_apagado_no_ensena_nada(self):
         self.assertFalse(AD.activa(C))
         self.assertFalse(AD.con_valoracion(dict(C, valoracion=True)), "sin la página, la valoración no se enciende sola")
         self.assertFalse(AD.activa(dict(C, activa="si")), "solo true enciende")
@@ -182,7 +180,7 @@ class Pagina(unittest.TestCase):
     def test_respuesta_directa_y_cifras_sin_calcular_importes(self):
         r = GA.respuesta([AD.ficha(caso()), AD.ficha(caso(id="2026-11-02-recurso", clase="recurso", fecha="2026-11-02"))], HOY)
         self.assertTrue(40 <= len(r.split()) <= 70, len(r.split()))
-        self.assertIn("1 adjudicaciones y 1 recursos", r)
+        self.assertIn("1 adjudicación y 1 recurso o sentencia", r)
         self.assertNotIn("€", r)
         self.assertEqual(GA.euros(2100000), "2.100.000 €")
         self.assertEqual(GA.euros(1197.9), "1.197,90 €")

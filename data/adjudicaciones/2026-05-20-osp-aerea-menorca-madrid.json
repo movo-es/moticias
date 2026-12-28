@@ -1,0 +1,30 @@
+{
+ "id": "2026-05-20-osp-aerea-menorca-madrid",
+ "clase": "adjudicacion",
+ "fecha": "2026-05-20",
+ "titulo": "Aviación Civil adjudica la ruta aérea Menorca-Madrid de servicio público a la única oferta",
+ "organo": "Dirección General de Aviación Civil (Ministerio de Transportes y Movilidad Sostenible)",
+ "territorio": "Illes Balears",
+ "medio": "aire",
+ "modo": "aereo",
+ "objeto": "Servicios de transporte aéreo sometidos a obligaciones de servicio público en la ruta Menorca-Madrid (expediente 367A2025)",
+ "resultado": "Adjudicado el 20 de mayo de 2026 por 2.100.000 € a la única oferta presentada",
+ "adjudicatario": "UTE OSP MADMAH 2026-2028 (a constituir)",
+ "importe": 2100000,
+ "importe_nota": "Valor de la oferta seleccionada, según el anuncio",
+ "ofertas": 1,
+ "resumen": [
+  "La Dirección General de Aviación Civil ha formalizado el contrato de la ruta aérea Menorca-Madrid con obligaciones de servicio público. Se tramitó por procedimiento abierto acelerado, tras declararse la urgencia el 30 de enero de 2026.",
+  "Se recibió una sola oferta, de una unión temporal de empresas que figura en el anuncio como «a constituir». El concurso valoraba ocho criterios, entre ellos la compensación pedida, las frecuencias, las tarifas y la antigüedad de la flota. El anuncio se publicó en el Boletín Oficial del Estado el 15 de julio de 2026."
+ ],
+ "fuente": {
+  "url": "https://www.boe.es/boe/dias/2026/07/15/pdfs/BOE-B-2026-24198.pdf",
+  "nombre": "Boletín Oficial del Estado, anuncio BOE-B-2026-24198",
+  "leida": "2026-12-28"
+ },
+ "comprobado": {
+  "por": "opus",
+  "dia": "2026-12-28",
+  "resultado": "conforme"
+ }
+}

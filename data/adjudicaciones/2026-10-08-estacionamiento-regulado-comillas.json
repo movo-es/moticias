@@ -1,0 +1,32 @@
+{
+ "id": "2026-10-08-estacionamiento-regulado-comillas",
+ "clase": "recurso",
+ "fecha": "2026-10-08",
+ "titulo": "Anulada la adjudicación del estacionamiento regulado de Comillas por un plan económico con el IVA dentro",
+ "organo": "Ayuntamiento de Comillas",
+ "territorio": "Cantabria",
+ "medio": "tierra",
+ "modo": "aparcamiento",
+ "contrato": "concesión de servicios",
+ "tribunal": "Tribunal Administrativo Central de Recursos Contractuales",
+ "objeto": "Concesión del servicio de gestión de estacionamientos regulados (expediente 3/2026)",
+ "resultado": "El tribunal estima el recurso, anula la adjudicación y manda seguir el concurso sin la oferta que había ganado",
+ "importe": 4837050,
+ "importe_nota": "Valor estimado del contrato, según la resolución",
+ "ofertas": 6,
+ "resumen": [
+  "El Tribunal Administrativo Central de Recursos Contractuales ha anulado la adjudicación de la concesión del estacionamiento regulado de Comillas. Se presentaron seis ofertas y la mejor puntuada ofrecía un canon tan alto que la mesa le pidió que lo justificara.",
+  "El Ayuntamiento dio por buena la justificación. Otro licitador recurrió: sostuvo que el plan económico contaba los ingresos con el IVA dentro y que, descontándolo, la explotación daba pérdidas. El tribunal le da la razón, rechaza la justificación y ordena continuar el procedimiento con esa oferta excluida por baja anormal.",
+  "La resolución es definitiva en vía administrativa y puede recurrirse ante el Tribunal Superior de Justicia de Cantabria."
+ ],
+ "fuente": {
+  "url": "https://www.hacienda.gob.es/TACRC/Resoluciones/A%C3%B1o%202026/Recurso%200940-2026%20CAN%2036-2026%20%28Res%201573%29%2008-10-2026.pdf",
+  "nombre": "Resolución 1573/2026 del Tribunal Administrativo Central de Recursos Contractuales",
+  "leida": "2026-12-28"
+ },
+ "comprobado": {
+  "por": "opus",
+  "dia": "2026-12-28",
+  "resultado": "conforme"
+ }
+}
