@@ -136,9 +136,19 @@ def cargar(ejes=None):
     desde = (datetime.date.today() - datetime.timedelta(days=7)).isoformat()
     rec = {}
     for r in BD.leer("prensa_destinatarios", select="correo,prensa_envios!inner(tipo)", at="gte." + desde,
-                     **{"prensa_envios.tipo": "in.(%s)" % ",".join(NOTAS)}, limit="20000"):
+                     **{"prensa_envios.tipo": "in.(%s)" % ",".join(NOTAS)}, quitado_at="is.null", limit="20000"):
         c = (r.get("correo") or "").lower()
         rec[c] = rec.get(c, 0) + 1
+    # Lo apartado (devuelto, de baja o «No contactar») sale aquí, en la única puerta de los datos: ni se elige ni se cuenta.
+    import prensa as PR
+    no = PR.apartadas()
+    for p in per:
+        if (p.get("correo") or "").lower() in no:
+            p["correo"] = None
+    for m in medios:
+        for k in ("correo_notas", "correo_redaccion"):
+            if (m.get(k) or "").lower() in no:
+                m[k] = None
     return medios, per, rec
 
 

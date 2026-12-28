@@ -122,7 +122,7 @@ details summary{cursor:pointer;color:var(--mute);font-size:14px;padding:6px 0}
 .warn{background:#fff6e6;border:1px solid #e7c48d;border-radius:10px;padding:10px 12px;margin:10px 0;font-size:14px}
 .okbox{background:#eef6f1;border:1px solid #bcd9c8;border-radius:10px;padding:10px 12px;margin:10px 0;font-size:14px}
 .ojo{position:relative;display:block}.ojo input{padding-right:84px}.ojo button{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:0;background:none;color:#1a4c6e;font:inherit;font-size:14px;padding:6px 8px;cursor:pointer;text-decoration:underline}
-.chk{display:flex;gap:8px;align-items:flex-start;margin:6px 0;font-size:14px}.chk input{width:auto;margin-top:3px}
+.chk{display:flex;gap:8px;align-items:flex-start;margin:6px 0;font-size:14px}.chk input{width:auto;margin-top:3px}.dst{padding:6px 0;margin:0}.dst[hidden]{display:none}
 .ad-prev{border:1px solid var(--line);border-radius:10px;padding:12px;background:#fff}.ad-prev .l{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:#7a837e}
 .ad-prev b{display:block;margin:4px 0}.ad-prev u{color:var(--acc)}
 .t-med{width:100%;border-collapse:collapse;font-size:13.5px;margin:6px 0}.t-med th,.t-med td{text-align:left;padding:7px 6px;border-top:1px solid var(--line);vertical-align:top}
@@ -1598,6 +1598,12 @@ const estrellas = n => n ? "★".repeat(n) + "☆".repeat(5 - n) : "—";
 const pctPrensa = p => p == null ? "—" : Math.round(p * 100) + " %";
 const seguir = rs => (rs || []).map(r => `<a class="b2" style="text-decoration:none;padding:6px 10px;min-height:0;font-size:13px" href="${E(r.seguir || r.url)}" target="_blank" rel="noopener">Seguir · ${E(r.red)}${r.seguidores ? " · " + num(r.seguidores) : ""}</a>`).join(" ");
 const enlace = u => u ? `<a href="${E(u)}" target="_blank" rel="noopener">${E(u.replace(/^https?:\/\/(www\.)?/, "").slice(0, 60))}</a>` : "";
+const respuestaHtml = (x, vista) => `<div class="paso" style="align-items:flex-start"><div><b>${E((x.crm_cuentas || {}).nombre || x.nombre || x.correo)}</b>${x.automatica ? ` <span class="chip">Automática</span>` : ""}<br><span class="mute">${E(x.nombre ? x.nombre + " · " : "")}${E(x.correo)} · ${E(new Date(x.recibido_at).toLocaleString("es-ES", {timeZone: "Europe/Madrid", dateStyle: "short", timeStyle: "short"}))}<br>${E(x.asunto || "")}</span><div style="white-space:pre-wrap;overflow-wrap:anywhere;margin-top:4px">${E(x.extracto || "(sin texto)")}</div>
+  <div class="row" style="margin-top:6px"><a class="b2" style="text-decoration:none" href="mailto:${encodeURIComponent(x.correo)}?subject=${encodeURIComponent(/^re:/i.test(x.asunto || "") ? x.asunto : "Re: " + (x.asunto || ""))}">Contestar</a>${x.envio_id && vista ? `<button class="b2" data-env="${x.envio_id}">Ver el envío</button>` : ""}${vista ? `<button class="b2" data-vista="${x.id}">Vista</button>` : ""}</div></div></div>`;
+const devueltaHtml = x => `<div class="paso"><div style="overflow-wrap:anywhere">${E(x.correo)}<br><span class="mute">${x.motivo === "no_valida" ? "Dirección mal escrita" : "La dirección no existe"} · ${E((x.at || "").slice(0, 10))}</span></div>${jefe() ? `<button class="b2" data-dev="${E(x.correo)}">Recuperar</button>` : ""}</div>`;
+const atarDevueltas = luego => app.querySelectorAll("[data-dev]").forEach(b => b.onclick = async () => { if (!confirm("¿Volver a incluir " + b.dataset.dev + " en los envíos? Hazlo solo si sabes que la dirección ya funciona.")) return; b.disabled = true;
+  try { const r = await api("prensa", {accion: "devuelta_recuperar", correo: b.dataset.dev}); aviso(r.aviso || "Recuperada: volverá a entrar en los envíos", !!r.aviso); luego(); } catch (e) { aviso(e.message, true); b.disabled = false; } });
+const dichoSync = d => { const b = d.buzon || {}; return `${d.cambios} cambios de estado${d.devueltas ? ` · ${d.devueltas} direcciones apartadas porque no existen` : ""}${b.error ? ` · buzón: ${b.error}` : b.conectado ? ` · ${b.nuevas} respuestas nuevas` : ""}`; };
 async function verPrensa() {
   if (!window._est.bd) { app.innerHTML = `<div class="card"><h1>Prensa</h1><p>La base privada aún no está conectada.</p></div>`; return; }
   app.innerHTML = `<div class="vacio">Cargando la base de prensa…</div>`;
@@ -1607,8 +1613,11 @@ async function verPrensa() {
     <div class="kpi" style="margin:10px 0"><div><b>${num(r.medios)}</b><span class="mute">medios</span></div><div><b>${num(r.periodistas)}</b><span class="mute">periodistas</span></div><div><b>${num(r.con_correo)}</b><span class="mute">con correo</span></div><div><b>${num(r.suscriptores)}</b><span class="mute">suscriptores de MOTICIAS</span></div><div><b>${num(r.colaboradores)}</b><span class="mute">colaboradores</span></div><div><b>${num(r.coberturas)}</b><span class="mute">coberturas</span></div></div>
     ${r.brevo ? "" : `<div class="warn">Falta <b>BREVO_API_KEY</b> en Vercel: puedes preparar envíos, pero no mandarlos.</div>`}
     <div class="row"><button class="b" id="p-nuevo">Nuevo envío</button>${jefe() ? `<button class="b2" id="p-sus">Detectar suscriptores</button>` : ""}<button class="b2" id="p-sync">Actualizar estados</button><button class="b2" id="p-medio">Añadir medio</button></div></div>
+    ${r.buzon.conectado && !r.buzon.error ? "" : `<div class="card"><h2>Respuestas de los medios</h2><div class="warn">${r.buzon.conectado ? `No se puede leer el buzón ${E(r.buzon.buzon)}: ${E(r.buzon.error)}. Las respuestas siguen llegando allí.` : `El buzón ${E(r.buzon.buzon)} aún no está conectado. Las respuestas llegan allí, pero aquí no se ven.`}</div></div>`}
+    ${r.respuestas.length ? `<div class="card" id="p-resp"><h2>Respuestas sin ver (${r.respuestas.length})</h2><p class="mute">Lo que los medios contestan a los envíos, leído de ${E(r.buzon.buzon)}. Pulsa «Vista» para quitarla de aquí: sigue en la ficha del medio.</p>${r.respuestas.map(x => respuestaHtml(x, true)).join("")}</div>` : ""}
     ${r.envios.length ? `<div class="card"><h2>Últimos envíos</h2>${r.envios.map(e => `<div class="paso"><div><b>${E(e.asunto)}</b><br><span class="mute">${E(C.envios[e.tipo])} · ${E(e.estado)} · ${E((e.enviado_at || e.creado_at || "").slice(0, 10))}</span></div><button class="b2" data-env="${e.id}">Abrir</button></div>`).join("")}</div>` : ""}
     ${(r.ensayos || []).length ? `<div class="card"><h2>Notas de otros sistemas, en ensayo</h2><p class="mute">Llegan de Amarantia y de la agencia digital. El asesor las valora y se cuenta a quién llegarían. No se publican ni se envían: no tienes que hacer nada.</p>${r.ensayos.map(e => { const a = e.asesor || {}, n = (e.recomendacion || {}).destinatarios_posibles; return `<div class="paso"><div><b>${E(e.titulo)}</b><br><span class="mute">${e.origen === "agencia" ? "Agencia digital" : "Amarantia"} · ensayo${e.ficticio ? " · cliente ficticio" : ""}${e.estado === "retirada" ? " · retirada" : ""} · ${E(e.organizacion)} · ${E((e.recibido_at || "").slice(0, 10))}</span><br>${num(a.puntuacion || 0)} de 100 · ${E(a.veredicto || "")}${n ? ` · ${num((n.periodistas || 0) + (n.redacciones || 0))} destinatarios posibles` : ""}</div></div>`; }).join("")}</div>` : ""}
+    ${r.devueltas.length ? `<details class="card" id="p-dev"><summary>Direcciones que no existen (${r.devueltas.length})</summary><p class="mute">Los correos a estas direcciones volvieron. No entran en más envíos.</p>${r.devueltas.map(devueltaHtml).join("")}</details>` : ""}
     <div class="filtros" id="p-tipo"><button data-v="" class="${PRE.tipo===""?"on":""}">Todos</button>${Object.entries(C.tipos).map(([k, t]) => `<button data-v="${k}" class="${PRE.tipo===k?"on":""}">${E(t)} · ${r.tipos[k] || 0}</button>`).join("")}</div>
     <div class="filtros" id="p-colab">${[["", "Cualquier relación"], ["sin", "Sin contacto aún"], ["colaborador", "Colaboradores"], ["neutral", "En observación"], ["poco_colaborador", "Poco colaboradores"]].map(([k, t]) => `<button data-v="${k}" class="${PRE.colab===k?"on":""}">${t}</button>`).join("")}</div>
     <div class="row" style="margin-bottom:10px"><select id="p-amb" style="flex:1"><option value="">Toda la cobertura</option>${C.ambitos.map(a => `<option ${PRE.ambito===a?"selected":""}>${a}</option>`).join("")}</select>
@@ -1623,9 +1632,11 @@ async function verPrensa() {
   $("#p-q").oninput = () => { clearTimeout(verPrensa.t); verPrensa.t = setTimeout(() => { PRE.q = $("#p-q").value.trim(); listaPrensa(); }, 300); };
   $("#p-nuevo").onclick = () => nuevoEnvio();
   $("#p-medio").onclick = () => nuevoMedio();
+  atarDevueltas(verPrensa);
+  app.querySelectorAll("[data-vista]").forEach(b => b.onclick = async () => { b.disabled = true; try { await api("prensa", {accion: "respuesta_vista", id: Number(b.dataset.vista)}); b.closest(".paso").remove(); const q = app.querySelectorAll("[data-vista]").length; if (q) $("#p-resp h2").textContent = `Respuestas sin ver (${q})`; else $("#p-resp").remove(); } catch (e) { aviso(e.message, true); b.disabled = false; } });
   app.querySelectorAll("[data-env]").forEach(b => b.onclick = () => verEnvio(b.dataset.env));
   const sus = $("#p-sus"); if (sus) sus.onclick = async () => { sus.disabled = true; try { const d = await api("prensa", {accion: "suscriptores"}); aviso(`${d.miembros} miembros revisados · ${d.marcados} periodistas marcados · ${d.nuevos} nuevos por el dominio de su medio`); verPrensa(); } catch (e) { aviso(e.message, true); sus.disabled = false; } };
-  $("#p-sync").onclick = async ev => { ev.target.disabled = true; try { const d = await api("prensa", {accion: "sincronizar"}); aviso(d.cambios + " cambios de estado traídos de Brevo"); verPrensa(); } catch (e) { aviso(e.message, true); ev.target.disabled = false; } };
+  $("#p-sync").onclick = async ev => { ev.target.disabled = true; try { const d = await api("prensa", {accion: "sincronizar"}); aviso(dichoSync(d), !!(d.buzon || {}).error); verPrensa(); } catch (e) { aviso(e.message, true); ev.target.disabled = false; } };
   listaPrensa();
 }
 async function listaPrensa() {
@@ -1680,9 +1691,12 @@ async function fichaMedio(id) {
     ${f.coberturas.map(k => `<div class="paso"><div>${enlace(k.url)}<br><span class="mute">${E(k.titulo || "")} ${k.fecha ? "· " + E(k.fecha) : ""} ${k.alcance ? "· " + E(k.alcance) : ""} · ${E(k.detectada)}</span></div></div>`).join("") || `<p class="mute">Ninguna todavía.</p>`}
     <details><summary>Añadir cobertura</summary><label>Enlace</label><input id="k-url" placeholder="https://…"><label>Titular</label><input id="k-tit"><label>Fecha</label><input id="k-fec" type="date">
       <label>Alcance</label><select id="k-alc"><option value="integra">Íntegra</option><option value="parcial">Parcial</option><option value="mencion">Mención</option><option value="cita">Cita</option></select><p><button class="b" id="k-ok">Guardar</button></p></details></div>
+  ${f.devueltas.length ? `<div class="card"><h2>Direcciones que no existen</h2><p class="mute">No entran en más envíos. Si tienes la buena, corrígela arriba.</p>${f.devueltas.map(devueltaHtml).join("")}</div>` : ""}
+  ${f.respuestas.length ? `<div class="card"><h2>Lo que ha contestado (${f.respuestas.length})</h2>${f.respuestas.map(x => respuestaHtml(x)).join("")}</div>` : ""}
   <div class="card"><h2>Lo que ha recibido</h2>${f.recibidos.map(x => `<div class="paso"><div>${E((x.prensa_envios || {}).asunto || "")}<br><span class="mute">${E(x.correo)} · ${E(x.estado)} · ${E((x.at || "").slice(0, 10))}</span></div><button class="b2" data-env="${x.envio_id}">Abrir</button></div>`).join("") || `<p class="mute">Nada todavía.</p>`}</div>`;
   $("#volver").onclick = () => verPrensa();
   app.querySelectorAll("[data-env]").forEach(b => b.onclick = () => verEnvio(b.dataset.env));
+  atarDevueltas(() => fichaMedio(id));
   $("#e-ok").onclick = async ev => { ev.target.disabled = true;
     const c = {colaboracion: $("#e-col").value || null, importancia: $("#e-imp").value || null, prob_publicacion: $("#e-prob").value === "" ? null : Number($("#e-prob").value) / 100,
       correo_redaccion: $("#e-cr").value.trim() || null, correo_notas: $("#e-cn").value.trim() || null, telefono_corporativo: $("#e-tel").value.trim() || null, direccion: $("#e-dir").value.trim() || null,
@@ -1747,22 +1761,58 @@ function nuevoEnvio() {
     try { const r = await api("prensa", {accion: "envio_crear", tipo: $("#v-tipo").value, asunto: $("#v-asu").value.trim(), cuerpo: $("#v-cue").value, pieza_url: $("#v-url").value.trim() || null, filtro: filtro()}); aviso(`Borrador guardado con ${r.destinatarios} destinatario(s)`); verEnvio(r.id); }
     catch (e) { aviso(e.message, true); ev.target.disabled = false; } };
 }
+// La lista de un borrador: quitar, devolver y añadir (src/prensa.py quitar · buscar_destinatarios · anadir).
+function atarLista(id, d, pend) {
+  const casillas = () => [...app.querySelectorAll("[data-d]")], n = () => { $("#x-n").textContent = pend(); const b = $("#x-env"); if (b) b.textContent = "Aprobar y enviar a " + pend(); };
+  let cola = Promise.resolve();  // de uno en uno, para que dos toques seguidos no se crucen
+  const cambia = (cs, quitado) => { cs.forEach(c => { c.checked = !quitado; d.destinatarios.find(x => x.id === Number(c.dataset.d)).quitado_at = quitado ? "ahora" : null; }); n();
+    const env = $("#x-env"); if (env) env.disabled = true;
+    cola = cola.then(() => api("prensa", {accion: "envio_quitar", id: Number(id), ids: cs.map(c => Number(c.dataset.d)), quitado})).then(() => { if (env) env.disabled = false; }).catch(e => { aviso("No se ha guardado: " + e.message, true); verEnvio(id); }); };
+  casillas().forEach(c => c.onchange = () => cambia([c], !c.checked));
+  const fil = $("#x-fil"); if (fil) { fil.oninput = () => { const q = fil.value.trim().toLowerCase(); app.querySelectorAll(".dst").forEach(l => l.hidden = !l.textContent.toLowerCase().includes(q)); };
+    const vistas = v => casillas().filter(c => !c.disabled && !c.closest(".dst").hidden && c.checked !== v);
+    $("#x-todos").onclick = () => { const v = vistas(true); if (v.length) cambia(v, false); }; $("#x-nadie").onclick = () => { const v = vistas(false); if (v.length) cambia(v, true); }; }
+  const anade = async (b, cuerpo) => { b.disabled = true; try { await cola; await api("prensa", Object.assign({accion: "envio_anadir", id: Number(id)}, cuerpo)); aviso("Añadido a la lista"); verEnvio(id); } catch (e) { aviso(e.message, true); b.disabled = false; } };
+  const busca = (inp, pinta) => { let t, ult = 0; $(inp).oninput = () => { clearTimeout(t); t = setTimeout(async () => { const q = $(inp).value.trim(), yo = ++ult; if (q.length < 2) return pinta(null);
+    try { const r = await api("prensa_buscar", null, {q}); if (yo === ult && $(inp)) pinta(r); } catch (e) { aviso(e.message, true); } }, 300); }; };
+  busca("#y-q", r => { $("#y-res").innerHTML = !r ? "" : r.candidatos.map((c, i) => { const en = d.destinatarios.find(x => x.correo === c.correo && !x.quitado_at);
+      return `<div class="paso"><div style="overflow-wrap:anywhere">${E(c.nombre || "Buzón")} · ${E(c.medio || "")}<br><span class="mute">${E(c.correo)}${c.no ? " · " + E(c.no) : ""}</span></div>${en ? `<span class="chip pub">En la lista</span>` : c.no ? `<span class="chip ret">No puede recibir</span>` : `<button class="b2" data-y="${i}">Añadir</button>`}</div>`; }).join("") || `<p class="mute">Nadie con ese nombre tiene correo en la base. Puedes añadirlo aquí debajo.</p>`;
+    $("#y-res").querySelectorAll("[data-y]").forEach(b => b.onclick = () => anade(b, {correo: r.candidatos[b.dataset.y].correo})); });
+  let medio = null;
+  busca("#y-med", r => { medio = null; $("#y-meds").innerHTML = !r ? "" : r.medios.map(m => `<button class="b2" style="margin:6px 6px 0 0" data-m="${m.id}">${E(m.nombre)}</button>`).join("") || `<p class="mute">Ese medio no está. Añádelo antes en Prensa → «Añadir medio».</p>`;
+    $("#y-meds").querySelectorAll("[data-m]").forEach(b => b.onclick = () => { medio = b.dataset.m; $("#y-med").value = b.textContent; $("#y-meds").innerHTML = `<p class="mute">Elegido: ${E(b.textContent)}</p>`; }); });
+  $("#y-ok").onclick = ev => anade(ev.target, {correo: $("#y-cor").value.trim(), nombre: $("#y-nom").value.trim(), cuenta_id: medio, fuente: $("#y-fue").value.trim()});
+  $("#y-pok").onclick = ev => anade(ev.target, {correo: $("#y-pru").value.trim(), prueba: true});
+}
 async function verEnvio(id) {
   app.innerHTML = `<div class="vacio">Cargando el envío…</div>`;
   let d; try { d = await api("prensa_envio", null, {id}); } catch (e) { app.innerHTML = `<div class="card">${E(e.message)}</div>`; return; }
-  const e = d.envio, C = PRE.cfg || {envios: {}};
+  const e = d.envio, C = PRE.cfg || {envios: {}}, abierto = ["borrador", "aprobado"].includes(e.estado);
+  const pend = () => d.destinatarios.filter(x => x.estado === "pendiente" && !x.quitado_at).length;
+  const quien = x => `${E((x.crm_personas || {}).nombre || (x.persona_id ? "Contacto" : x.cuenta_id ? "Buzón" : "Prueba"))}${x.crm_cuentas ? " · " + E(x.crm_cuentas.nombre) : ""}`;
   app.innerHTML = `<p><button class="b2" id="volver">← Prensa</button></p><div class="card"><span class="mute">${E(C.envios[e.tipo] || e.tipo)} · ${E(e.estado)}${e.enviado_at ? " · enviado el " + E(e.enviado_at.slice(0, 16).replace("T", " ")) : ""}</span><h1>${E(e.asunto)}</h1>
     <div class="prev">${md(e.cuerpo || "")}${e.pieza_url ? `<p>${enlace(e.pieza_url)}</p>` : ""}</div>
     <div class="kpi" style="margin:10px 0">${Object.entries(d.estados).map(([k, n]) => `<div><b>${n}</b><span class="mute">${E(k)}</span></div>`).join("")}</div>
-    <div class="row">${["borrador", "aprobado"].includes(e.estado) && (jefe() || (puede("notas_clientes") && e.tipo === "nota_de_prensa" && e.por_cuenta_de)) ? `<button class="b" id="x-env">Aprobar y enviar a ${d.destinatarios.filter(x => x.estado === "pendiente").length}</button>` : ""}
+    <div class="row">${["borrador", "aprobado"].includes(e.estado) && (jefe() || (puede("notas_clientes") && e.tipo === "nota_de_prensa" && e.por_cuenta_de)) ? `<button class="b" id="x-env">Aprobar y enviar a ${pend()}</button>` : ""}
     ${["borrador", "aprobado"].includes(e.estado) ? `<button class="b2 bad" id="x-anu">Anular</button>` : ""}${e.estado === "enviado" ? `<button class="b2" id="x-sync">Actualizar estados</button>` : ""}</div>
     ${["borrador", "aprobado"].includes(e.estado) && !jefe() ? `<p class="mute">Lo aprueba y lo envía el editor jefe.</p>` : ""}</div>
-    <div class="card"><h2>Destinatarios (${d.destinatarios.length})</h2>${d.destinatarios.map(x => `<div class="paso"><div>${E((x.crm_personas || {}).nombre || "Buzón")} · ${E((x.crm_cuentas || {}).nombre || "")}<br><span class="mute">${E(x.correo)} · ${E(x.estado)}</span></div>${e.estado === "enviado" && x.estado !== "respondido" ? `<button class="b2" data-r="${x.id}" data-c="${x.cuenta_id || ""}" data-p="${x.persona_id || ""}">Respondió</button>` : ""}</div>`).join("")}</div>`;
+    ${d.respuestas.length ? `<div class="card"><h2>Respuestas (${d.respuestas.length})</h2>${d.respuestas.map(x => respuestaHtml(x)).join("")}</div>` : ""}
+    ${abierto ? `<div class="card"><h2>Destinatarios (<span id="x-n">${pend()}</span> de ${d.destinatarios.length})</h2><p class="mute">Desmarca a quien no deba recibirlo. Se guarda al momento y puedes volver a marcarlo.</p>
+      ${d.destinatarios.length > 8 ? `<input id="x-fil" placeholder="Buscar en la lista"><div class="row" style="margin:8px 0"><button class="b2" id="x-todos">Marcar los que se ven</button><button class="b2" id="x-nadie">Desmarcar los que se ven</button></div>` : ""}
+      <div id="x-lista">${d.destinatarios.map(x => `<label class="chk dst" style="overflow-wrap:anywhere"><input type="checkbox" data-d="${x.id}" ${x.quitado_at || x.estado !== "pendiente" ? "" : "checked"} ${x.estado !== "pendiente" ? "disabled" : ""}> <span>${quien(x)}<br><span class="mute">${E(x.correo)}${x.estado !== "pendiente" ? " · " + E(x.estado) : ""}${x.anadido_por ? " · añadido a mano" : ""}</span></span></label>`).join("")}</div></div>
+    <div class="card"><h2>Añadir destinatarios</h2><label for="y-q">Busca un medio o una persona de la base</label><input id="y-q" placeholder="Nombre, web o correo"><div id="y-res"></div>
+      <details id="y-nuevo"><summary>Añadir un correo que no está en la base</summary><p class="mute">Solo correos que el medio o la persona publica. Quedará guardado en la base de prensa con su fuente.</p>
+        <label for="y-cor">Correo</label><input id="y-cor" type="email" inputmode="email" autocapitalize="none"><label for="y-nom">Nombre (opcional)</label><input id="y-nom">
+        <label for="y-med">Medio</label><input id="y-med" placeholder="Escribe y elige de la lista"><div id="y-meds"></div><label for="y-fue">Página donde aparece el correo</label><input id="y-fue" type="url" placeholder="https://…">
+        <p><button class="b2" id="y-ok">Añadir a este envío</button></p></details>
+      <details><summary>Añadir una dirección mía, para ver cómo llega</summary><p class="mute">Solo para este envío: no se guarda en la base de prensa.</p><label for="y-pru">Tu correo</label><input id="y-pru" type="email" inputmode="email" autocapitalize="none"><p><button class="b2" id="y-pok">Añadir a este envío</button></p></details></div>`
+    : `<div class="card"><h2>Destinatarios (${d.destinatarios.filter(x => !x.quitado_at).length})</h2>${d.destinatarios.filter(x => !x.quitado_at).map(x => `<div class="paso"><div style="overflow-wrap:anywhere">${quien(x)}<br><span class="mute">${E(x.correo)} · ${E(x.estado)}</span></div>${e.estado === "enviado" && x.estado !== "respondido" ? `<button class="b2" data-r="${x.id}" data-c="${x.cuenta_id || ""}" data-p="${x.persona_id || ""}">Respondió</button>` : ""}</div>`).join("")}</div>`}`;
+  if (abierto) atarLista(id, d, pend);
   $("#volver").onclick = () => verPrensa();
-  const env = $("#x-env"); if (env) env.onclick = async () => { if (!confirm("Se envía ahora, uno a uno, por Brevo. ¿Adelante?")) return; env.disabled = true;
-    try { const r = await api("prensa", {accion: "envio_enviar", id: Number(id)}); aviso(`Enviados: ${r.enviados}${r.errores ? " · errores: " + r.errores : ""}`); verEnvio(id); } catch (er) { aviso(er.message, true); env.disabled = false; } };
+  const env = $("#x-env"); if (env) env.onclick = async () => { if (!pend()) return aviso("No queda nadie marcado en la lista", true); if (!confirm(`Se envía ahora a ${pend()} destinatario(s), uno a uno. ¿Adelante?`)) return; env.disabled = true;
+    try { const r = await api("prensa", {accion: "envio_enviar", id: Number(id), n: pend()}); aviso(`Enviados: ${r.enviados}${r.errores ? " · errores: " + r.errores : ""}`); verEnvio(id); } catch (er) { aviso(er.message, true); env.disabled = false; } };
   const anu = $("#x-anu"); if (anu) anu.onclick = async () => { if (!confirm("¿Anular este envío?")) return; try { await api("prensa", {accion: "envio_anular", id: Number(id)}); verEnvio(id); } catch (er) { aviso(er.message, true); } };
-  const sy = $("#x-sync"); if (sy) sy.onclick = async () => { sy.disabled = true; try { const r = await api("prensa", {accion: "sincronizar", id: Number(id)}); aviso(r.cambios + " cambios"); verEnvio(id); } catch (er) { aviso(er.message, true); sy.disabled = false; } };
+  const sy = $("#x-sync"); if (sy) sy.onclick = async () => { sy.disabled = true; try { const r = await api("prensa", {accion: "sincronizar", id: Number(id)}); aviso(dichoSync(r), !!(r.buzon || {}).error); verEnvio(id); } catch (er) { aviso(er.message, true); sy.disabled = false; } };
   app.querySelectorAll("[data-r]").forEach(b => b.onclick = async () => { try { await api("prensa", {accion: "respuesta", destinatario_id: Number(b.dataset.r), cuenta_id: b.dataset.c || null, persona_id: b.dataset.p || null}); aviso("Anotado"); verEnvio(id); } catch (er) { aviso(er.message, true); } });
 }
 

@@ -129,7 +129,7 @@
     },
     {
      "titulo": "Prensa: medios, periodistas y envíos",
-     "texto": "La base de medios y periodistas, las notas de los clientes, los envíos y el informe de repercusión con impactos comprobados.",
+     "texto": "La base de medios y periodistas, las notas de los clientes, los envíos, lo que contestan los medios y el informe de repercusión con impactos comprobados.",
      "ir": "/gestor/?vista=prensa",
      "papeles": [
       "superadmin",
@@ -251,7 +251,13 @@
      "ir": "/gestor/?vista=prensa"
     },
     {
+     "texto": "Repasa la lista: desmarca a quien no deba recibirlo y añade a quien falte. Con «Añadir una dirección mía» ves cómo llega."
+    },
+    {
      "texto": "Apruébalo y envía. Solo el editor jefe, o la oficina en las notas pagadas."
+    },
+    {
+     "texto": "Lo que contesten los medios sale en **Prensa**, en «Respuestas sin ver»."
     },
     {
      "texto": "Después, en **Prensa**, mira las coberturas: el informe de repercusión solo cuenta impactos comprobados.",

@@ -9,13 +9,15 @@ Solo biblioteca estándar. Lo usan el gestor (`api/gestor.py`, pestaña «Prensa
 Nada de lo que maneja este módulo va al repositorio, que es público: los datos viven en la base privada.
 
 Variables de entorno (Vercel): las de `src/bd.py`; BREVO_API_KEY para enviar; PRENSA_REMITENTE («Nombre <correo>»,
-por defecto «MOTICIAS · Redacción <redaccion@moticias.com>»); PRENSA_RESPONDER_A (opcional); GHOST_URL y GHOST_ADMIN_KEY
+por defecto «MOTICIAS · Redacción <redaccion@moticias.com>»); PRENSA_RESPONDER_A (opcional); PRENSA_BUZON_LLAVE (respuestas,
+`src/prensa_buzon.py`); GHOST_URL y GHOST_ADMIN_KEY
 para detectar suscriptores.
 """
 import datetime, hashlib, hmac, html, json, os, re, sys, urllib.error, urllib.parse, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bd as BD  # noqa: E402
+import prensa_buzon as PB  # noqa: E402
 
 TIPOS_MEDIO = {
     "generalista": "Generalista", "economico": "Económico", "b2b_sector": "B2B del sector", "b2b_otro_sector": "B2B de otro sector",
@@ -107,6 +109,7 @@ def resumen():
             "suscriptores": sum(1 for x in per if x.get("suscriptor_moticias")),
             "colaboradores": sum(1 for f in filas if f.get("colaboracion") == "colaborador"),
             "coberturas": sum(f.get("coberturas") or 0 for f in filas), "tipos": tipos,
+            "respuestas": respuestas_sin_ver(), "devueltas": devueltas(), "buzon": PB.estado(),
             "envios": BD.leer("prensa_envios", select="id,tipo,asunto,estado,creado_at,enviado_at,creado_por", order="id.desc", limit="15"),
             "ensayos": ensayos(),
             "cfg": {"tipos": TIPOS_MEDIO, "ambitos": AMBITOS, "roles": ROLES, "envios": TIPOS_ENVIO, "colaboracion": COLABORACION}}
@@ -135,7 +138,10 @@ def ficha(cid):
     return {"medio": m, "periodistas": pers,
             "coberturas": BD.leer("prensa_coberturas", select="*", cuenta_id="eq." + cid, order="fecha.desc.nullslast", limit="50"),
             "recibidos": BD.leer("prensa_destinatarios", select="id,envio_id,correo,estado,at,prensa_envios(tipo,asunto,enviado_at)",
-                                 cuenta_id="eq." + cid, order="id.desc", limit="40")}
+                                 cuenta_id="eq." + cid, quitado_at="is.null", order="id.desc", limit="40"),
+            "respuestas": BD.leer("prensa_respuestas", select=PB.CAMPOS, cuenta_id="eq." + cid, order="recibido_at.desc", limit="40"),
+            "devueltas": [x for x in devueltas() if x["correo"] in {(c or "").lower() for c in
+                          [m.get("correo_notas"), m.get("correo_redaccion")] + [p.get("correo") for p in pers]}]}
 
 
 # ---------- escritura ----------
@@ -262,6 +268,69 @@ def dominio(web):
     return h if re.fullmatch(r"[a-z0-9.-]+\.[a-z]{2,}", h) else None
 
 
+# ---------- direcciones apartadas ----------
+def devueltas():
+    """Direcciones que no existen, según Brevo, y que nadie ha recuperado."""
+    return BD.leer("prensa_devueltas", select="correo,motivo,detalle,envio_id,at", recuperada_at="is.null", order="at.desc", limit="5000")
+
+
+def apartadas():
+    """{correo: motivo} de todo lo que no puede recibir un envío: «No contactar», bajas (también de buzones) y devueltas."""
+    out = {x["correo"].lower(): "la dirección no existe (devuelta)" for x in devueltas()}
+    for x in BD.leer("prensa_destinatarios", select="correo", estado="eq.baja", limit="10000"):
+        out[x["correo"].lower()] = "se dio de baja"
+    for x in BD.leer("crm_personas", select="correo", no_contactar_at="not.is.null", limit="10000"):
+        if x.get("correo"):
+            out[x["correo"].lower()] = "está en «No contactar»"
+    return out
+
+
+def _momento(t):
+    try:
+        d = datetime.datetime.fromisoformat(str(t).replace("Z", "+00:00"))
+        return d if d.tzinfo else d.replace(tzinfo=datetime.timezone.utc)
+    except ValueError:
+        return None
+
+
+def _apartar(correo, motivo, detalle, eid, cuando):
+    """Aparta una dirección devuelta. Si alguien la recuperó, solo una devolución posterior la vuelve a apartar."""
+    ya = BD.leer("prensa_devueltas", select="correo,recuperada_at", correo="eq." + correo)
+    fila = {"motivo": motivo, "detalle": (detalle or "")[:300] or None, "envio_id": eid, "at": cuando or ahora(), "recuperada_at": None, "recuperada_por": None}
+    if not ya:
+        BD.insertar("prensa_devueltas", dict(fila, correo=correo))
+        return True
+    rec, ev = _momento(ya[0].get("recuperada_at")), _momento(cuando)
+    if rec and ev and ev > rec:
+        BD.actualizar("prensa_devueltas", {"correo": "eq." + correo}, fila)
+        return True
+    return False
+
+
+def recuperar_devuelta(quien, correo):
+    correo = (correo or "").strip().lower()
+    if not BD.actualizar("prensa_devueltas", {"correo": "eq." + correo, "recuperada_at": "is.null"}, {"recuperada_at": ahora(), "recuperada_por": quien}):
+        raise ValueError("esa dirección no estaba apartada")
+    BD.registrar(quien, "prensa_devuelta_recuperada", None, {})
+    if os.environ.get("BREVO_API_KEY"):
+        try:  # Brevo también la bloquea por su cuenta tras una devolución
+            _brevo("DELETE", "/smtp/blockedContacts/" + urllib.parse.quote(correo, safe=""))
+        except BD.ErrorBD as e:
+            if "respondió 404" not in str(e):
+                return "Recuperada aquí, pero Brevo no ha confirmado que la desbloquee"
+    return None
+
+
+# ---------- respuestas ----------
+def respuestas_sin_ver():
+    return BD.leer("prensa_respuestas", select=PB.CAMPOS + ",crm_cuentas(nombre),prensa_envios(asunto)", atendida_at="is.null",
+                   order="recibido_at.desc", limit="50")
+
+
+def respuesta_vista(quien, rid):
+    BD.actualizar("prensa_respuestas", {"id": "eq.%d" % int(rid), "atendida_at": "is.null"}, {"atendida_at": ahora(), "atendida_por": quien})
+
+
 # ---------- envíos ----------
 def destinatarios(filtro, tipo):
     """Lista de destinatarios según el filtro. Nunca: «No contactar», archivados, sin correo, ni duplicados."""
@@ -276,7 +345,7 @@ def destinatarios(filtro, tipo):
     if filtro.get("excluir_poco_colaboradores"):
         lista_medios = [m for m in lista_medios if m.get("colaboracion") != "poco_colaborador"]
     ids = {m["id"]: m for m in lista_medios}
-    out, vistos = [], set()
+    out, vistos = [], set(apartadas())
     if ids:
         pers = BD.leer("periodistas_hoy", select="id,cuenta_id,nombre,correo,suscriptor_moticias,no_contactar_at,archivada_at,colaboracion,importancia",
                        cuenta_id="in.(%s)" % ",".join(ids), limit="10000")
@@ -284,7 +353,7 @@ def destinatarios(filtro, tipo):
         if tipo == "invitacion_suscripcion":
             desde = (datetime.date.today() - datetime.timedelta(days=DIAS_ENTRE_INVITACIONES)).isoformat()
             for r in BD.leer("prensa_destinatarios", select="correo,prensa_envios!inner(tipo)", at="gte." + desde,
-                             **{"prensa_envios.tipo": "eq.invitacion_suscripcion"}, limit="10000"):
+                             **{"prensa_envios.tipo": "eq.invitacion_suscripcion"}, quitado_at="is.null", limit="10000"):
                 recientes.add(r["correo"].lower())
         for p in pers:
             c = (p.get("correo") or "").lower()
@@ -326,16 +395,111 @@ def crear_envio(quien, d):
     return e["id"], len(lista)
 
 
+def _borrador(eid):
+    e = BD.leer("prensa_envios", select="id,estado,tipo", id="eq.%d" % int(eid or 0))
+    if not e:
+        raise ValueError("envío no encontrado")
+    if e[0]["estado"] not in ("borrador", "aprobado"):
+        raise ValueError("este envío ya está %s: la lista no se puede cambiar" % e[0]["estado"])
+    return e[0]
+
+
+def quitar(quien, eid, ids, quitado=True):
+    """Quita destinatarios de un borrador, o los devuelve. No borra: la fila sigue, con quién la quitó."""
+    e = _borrador(eid)
+    ids = [int(i) for i in ids or []][:5000]
+    n = 0
+    for i in range(0, len(ids), 200):
+        n += len(BD.actualizar("prensa_destinatarios", {"id": "in.(%s)" % ",".join(map(str, ids[i:i + 200])), "envio_id": "eq.%d" % e["id"], "estado": "eq.pendiente"},
+                               {"quitado_at": ahora() if quitado else None, "quitado_por": quien if quitado else None}))
+    BD.registrar(quien, "prensa_envio_quitar" if quitado else "prensa_envio_devolver", str(e["id"]), {"destinatarios": n})
+    return n
+
+
+def buscar_destinatarios(q):
+    """Periodistas y buzones de la base que casan con lo escrito, con el motivo si alguno no puede recibir."""
+    t = re.sub(r"[^\wáéíóúñü@ .-]", "", q or "", flags=re.I).strip()[:60]
+    if len(t) < 2:
+        return {"candidatos": [], "medios": []}
+    ms = medios({"q": t, "limit": 20})
+    ids = {m["id"]: m for m in ms}
+    campos = "id,cuenta_id,nombre,correo,no_contactar_at"
+    pers = BD.leer("periodistas_hoy", select=campos, archivada_at="is.null", limit="30", **{"or": "(nombre.ilike.%s,correo.ilike.%s)" % ((_entre_comillas("*%s*" % t),) * 2)})
+    if ids:
+        pers += BD.leer("periodistas_hoy", select=campos, archivada_at="is.null", cuenta_id="in.(%s)" % ",".join(ids), limit="100")
+    faltan = {p["cuenta_id"] for p in pers if p.get("cuenta_id")} - set(ids)
+    nombres = {k: m["nombre"] for k, m in ids.items()}
+    if faltan:
+        nombres.update({m["id"]: m["nombre"] for m in BD.leer("medios_hoy", select="id,nombre", id="in.(%s)" % ",".join(sorted(faltan)))})
+    no, out, vistos = apartadas(), [], set()
+    filas = [(p["id"], p.get("cuenta_id"), p.get("nombre"), p.get("correo")) for p in pers] + \
+            [(None, m["id"], None, c) for m in ms for c in (m.get("correo_notas"), m.get("correo_redaccion"))]
+    for pid, cid, nombre, c in filas:
+        c = (c or "").lower()
+        if c and c not in vistos:
+            vistos.add(c)
+            out.append({"persona_id": pid, "cuenta_id": cid, "correo": c, "nombre": nombre, "medio": nombres.get(cid), "no": no.get(c)})
+    return {"candidatos": out[:40], "medios": [{"id": m["id"], "nombre": m["nombre"]} for m in ms]}
+
+
+def anadir(quien, eid, d):
+    """Añade un destinatario a un borrador: uno de la base, uno nuevo (con su medio y la página que publica el correo) o una prueba."""
+    e = _borrador(eid)
+    correo = (d.get("correo") or "").strip().lower()
+    if len(correo) > 200 or not re.fullmatch(r"[^@\s<>,;\"']+@[^@\s<>,;\"']+\.[^@\s<>,;\"']+", correo):
+        raise ValueError("ese correo no parece válido")
+    motivo = apartadas().get(correo)
+    if motivo:
+        raise ValueError("no se puede añadir: %s" % motivo)
+    ya = BD.leer("prensa_destinatarios", select="id,quitado_at", envio_id="eq.%d" % e["id"], correo="eq." + correo)
+    if ya:
+        if not ya[0].get("quitado_at"):
+            raise ValueError("ya está en la lista")
+        quitar(quien, e["id"], [ya[0]["id"]], False)
+        return ya[0]["id"]
+    pers = BD.leer("periodistas_hoy", select="id,cuenta_id,archivada_at", correo="eq." + correo, limit="5")
+    pid = cid = None
+    if d.get("prueba"):
+        pass  # una dirección propia, para ver cómo llega: no entra en la base de prensa
+    elif pers:
+        viva = [p for p in pers if not p.get("archivada_at")]
+        if not viva:
+            raise ValueError("esa persona está archivada en la base")
+        pid, cid = viva[0]["id"], viva[0].get("cuenta_id")
+    else:
+        buzon = [m for m in BD.leer("medios_hoy", select="id", archivada_at="is.null", limit="5",
+                                    **{"or": "(correo_notas.eq.%s,correo_redaccion.eq.%s)" % (_entre_comillas(correo), _entre_comillas(correo))})]
+        if buzon:
+            cid = buzon[0]["id"]
+        else:
+            if not d.get("cuenta_id"):
+                raise ValueError("elige el medio al que pertenece")
+            if not _url_ok(d.get("fuente")):
+                raise ValueError("falta el enlace a la página donde el medio o la persona publica ese correo")
+            cid = d["cuenta_id"]
+            pid = guardar_periodista(quien, {"cuenta_id": cid, "correo": correo, "nombre": (d.get("nombre") or "").strip()[:120] or None,
+                                             "fuentes": [d["fuente"]], "verificado_at": hoy()})
+    x = BD.insertar("prensa_destinatarios", {"envio_id": e["id"], "persona_id": pid, "cuenta_id": cid, "correo": correo, "anadido_por": quien})[0]
+    BD.registrar(quien, "prensa_envio_anadir", str(e["id"]), {"destinatario": x["id"], "prueba": bool(d.get("prueba"))})
+    return x["id"]
+
+
+def _entre_comillas(v):
+    return '"%s"' % v.replace("\\", "").replace('"', "")
+
+
 def envio(eid):
     e = BD.leer("prensa_envios", select="*", id="eq.%d" % int(eid))
     if not e:
         return None
-    dest = BD.leer("prensa_destinatarios", select="id,correo,estado,at,persona_id,cuenta_id,crm_cuentas(nombre),crm_personas(nombre)",
+    dest = BD.leer("prensa_destinatarios", select="id,correo,estado,at,persona_id,cuenta_id,quitado_at,anadido_por,crm_cuentas(nombre),crm_personas(nombre)",
                    envio_id="eq.%d" % int(eid), order="id.asc", limit="5000")
     est = {}
     for x in dest:
-        est[x["estado"]] = est.get(x["estado"], 0) + 1
-    return {"envio": e[0], "destinatarios": dest, "estados": est}
+        k = "quitado" if x.get("quitado_at") else x["estado"]
+        est[k] = est.get(k, 0) + 1
+    return {"envio": e[0], "destinatarios": dest, "estados": est,
+            "respuestas": BD.leer("prensa_respuestas", select=PB.CAMPOS + ",crm_cuentas(nombre)", envio_id="eq.%d" % int(eid), order="recibido_at.desc", limit="200")}
 
 
 def _firma_baja(pid):
@@ -406,7 +570,7 @@ def _remitente():
     return {"name": m.group(1), "email": m.group(2)} if m else {"email": r.strip()}
 
 
-def enviar(quien, eid, base):
+def enviar(quien, eid, base, visto=None):
     """Aprueba y envía por Brevo (correo transaccional, uno por destinatario, con su enlace de baja). Solo el editor jefe."""
     datos = envio(eid)
     if not datos:
@@ -414,15 +578,25 @@ def enviar(quien, eid, base):
     e = datos["envio"]
     if e["estado"] not in ("borrador", "aprobado"):
         raise ValueError("este envío ya está %s" % e["estado"])
+    pend = [x for x in datos["destinatarios"] if x["estado"] == "pendiente" and not x.get("quitado_at")]
+    if not pend:
+        raise ValueError("no queda nadie en la lista")
+    if visto is not None and int(visto) != len(pend):
+        raise ValueError("la lista ha cambiado: ahora son %d destinatarios. Vuelve a abrir el envío y repásala" % len(pend))
     BD.actualizar("prensa_envios", {"id": "eq.%d" % e["id"]}, {"estado": "aprobado", "aprobado_por": quien, "aprobado_at": ahora()})
     nombres = {x["id"]: ((x.get("crm_personas") or {}).get("nombre")) for x in datos["destinatarios"]}
     # «No contactar» puede haberse puesto después del borrador: se vuelve a comprobar.
     bloqueados = {x["id"] for x in BD.leer("crm_personas", select="id", no_contactar_at="not.is.null", limit="10000")}
-    pend = [x for x in datos["destinatarios"] if x["estado"] == "pendiente"]
+    dev, no = {x["correo"] for x in devueltas()}, apartadas()
     ok = err = 0
+    con_envio = set()
     remitente, tag = _remitente(), "prensa-%d" % e["id"]
     for x in pend:
-        if x.get("persona_id") in bloqueados:
+        c = x["correo"].lower()
+        if c in dev:  # se supo después de preparar el borrador
+            BD.actualizar("prensa_destinatarios", {"id": "eq.%d" % x["id"]}, {"quitado_at": ahora(), "quitado_por": "sistema", "detalle": "dirección devuelta"})
+            continue
+        if x.get("persona_id") in bloqueados or c in no:
             BD.actualizar("prensa_destinatarios", {"id": "eq.%d" % x["id"]}, {"estado": "baja", "detalle": "No contactar"})
             continue
         cuerpo = {"sender": remitente, "to": [{"email": x["correo"]}], "subject": e["asunto"], "tags": [tag, "prensa", e["tipo"]],
@@ -434,12 +608,13 @@ def enviar(quien, eid, base):
             r = _brevo("POST", "/smtp/email", cuerpo)
             BD.actualizar("prensa_destinatarios", {"id": "eq.%d" % x["id"]}, {"estado": "enviado", "at": ahora(), "detalle": (r.get("messageId") or "")[:300] or None})
             ok += 1
+            con_envio.add(x.get("cuenta_id"))
         except BD.ErrorBD as ex:
             BD.actualizar("prensa_destinatarios", {"id": "eq.%d" % x["id"]}, {"estado": "error", "detalle": str(ex)[:300]})
             err += 1
     BD.actualizar("prensa_envios", {"id": "eq.%d" % e["id"]}, {"estado": "enviado", "enviado_at": ahora(), "brevo_ref": tag})
     tipo_act = "nota_de_prensa" if e["tipo"] in ("nota_de_prensa", "comunicado", "noticia") else "correo_saliente"
-    cuentas = sorted({x["cuenta_id"] for x in pend if x.get("cuenta_id")})
+    cuentas = sorted(c for c in con_envio if c)
     for i in range(0, len(cuentas), 200):
         BD.insertar("crm_actividades", [{"cuenta_id": c, "tipo": tipo_act, "notas": ("Envío %d · %s · %s" % (e["id"], TIPOS_ENVIO[e["tipo"]], e["asunto"]))[:2000],
                                          "quien": quien} for c in cuentas[i:i + 200]])
@@ -448,14 +623,16 @@ def enviar(quien, eid, base):
     return {"enviados": ok, "errores": err}
 
 
-def sincronizar(eid=None):
-    """Trae de Brevo aperturas, clics, rebotes y bajas de los envíos de los últimos 30 días."""
-    envs = BD.leer("prensa_envios", select="id,brevo_ref,enviado_at", estado="eq.enviado", order="id.desc", limit="30") if not eid else \
+def sincronizar(eid=None, dias=30):
+    """Trae de Brevo aperturas, clics, rebotes y bajas de los envíos de los últimos `dias`. Las direcciones que no existen
+    (hardBounces, invalid) quedan apartadas de los envíos siguientes; un buzón lleno o un fallo pasajero, no."""
+    desde = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=dias)).isoformat(timespec="seconds")
+    envs = BD.leer("prensa_envios", select="id,brevo_ref,enviado_at", estado="eq.enviado", enviado_at="gte." + desde, order="id.desc", limit="30") if not eid else \
         BD.leer("prensa_envios", select="id,brevo_ref,enviado_at", id="eq.%d" % int(eid))
     orden = {"pendiente": 0, "error": 0, "enviado": 1, "abierto": 2, "clic": 3, "respondido": 4, "rebotado": 5, "baja": 6}
     mapa = {"opened": "abierto", "uniqueOpened": "abierto", "clicks": "clic", "hardBounces": "rebotado", "softBounces": "rebotado",
             "blocked": "rebotado", "invalid": "rebotado", "unsubscribed": "baja"}
-    n = 0
+    n = nuevas = 0
     for e in envs:
         if not e.get("brevo_ref"):
             continue
@@ -463,6 +640,8 @@ def sincronizar(eid=None):
         actual = {x["correo"]: x for x in BD.leer("prensa_destinatarios", select="id,correo,estado,persona_id", envio_id="eq.%d" % e["id"], limit="5000")}
         for ev in r.get("events") or []:
             nuevo, x = mapa.get(ev.get("event")), actual.get((ev.get("email") or "").lower())
+            if x and ev.get("event") in ("hardBounces", "invalid"):
+                nuevas += _apartar(x["correo"].lower(), "no_existe" if ev["event"] == "hardBounces" else "no_valida", ev.get("reason"), e["id"], ev.get("date"))
             if nuevo and x and orden.get(nuevo, 0) > orden.get(x["estado"], 0):
                 BD.actualizar("prensa_destinatarios", {"id": "eq.%d" % x["id"]}, {"estado": nuevo, "at": ahora()})
                 x["estado"] = nuevo
@@ -470,7 +649,7 @@ def sincronizar(eid=None):
                 if nuevo == "baja" and x.get("persona_id"):
                     _poner_no_contactar(x["persona_id"])
     recalcular()
-    return {"cambios": n}
+    return {"cambios": n, "devueltas": nuevas}
 
 
 # ---------- suscriptores de MOTICIAS entre los periodistas ----------

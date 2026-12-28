@@ -147,6 +147,10 @@
    "schedule": "45 14 * * 3"
   },
   {
+   "path": "/api/gestor?a=prensa_buzon",
+   "schedule": "12 5-20 * * *"
+  },
+  {
    "path": "/api/gestor?a=ghost_al_dia",
    "schedule": "*/15 6-19 * * *"
   },

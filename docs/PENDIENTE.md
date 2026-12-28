@@ -14,8 +14,9 @@ Lista de pendientes del proyecto (norma del centro, 07-12-2026): al fusionar un 
 - Revista en PDF (de `revista-en-pdf`): que Rainer dé por bueno el diseño y decida si sale para alguien más. La semanal sale los lunes por la mañana (decisión suya, 24-12-2026).
 - **Transport IQ by movo, sección «Suscriptores»** (de `transport-iq-suscriptores`): encendida el 23-12-2026 con el sí de Rainer y probada de principio a fin. Falta que el abogado revise el texto de datos de personas (`docs/legal/privacidad.md`, apartado «Si te suscribes a Transport IQ»), ya publicado y con altas abiertas, y mirar la entrega de la primera mañana (24-12-2026).
 - Páginas legales: publicadas con el sí de Rainer (22-12-2026); falta que las revise un abogado (`docs/legal/README.md`).
-- Comprobar que reciben correo redaccion@moticias.com y prensa@moticias.com (de `publicar-en-ghost-v1`); privacidad@avionline.es ya recibe (comprobado el 22-12-2026).
-- Primer envío de prueba de la base de prensa a una dirección propia (de `prensa-y-medios`).
+- Buzones (28-12-2026): redaccion@moticias.com existe; prensa@moticias.com, no, y Rainer decide si se crea (de `publicar-en-ghost-v1`); privacidad@avionline.es ya recibe (comprobado el 22-12-2026).
+- Primer envío de prueba de la base de prensa a una dirección propia (de `prensa-y-medios`): en el borrador, «Añadir una dirección mía».
+- Respuestas de los medios (de `envios-de-prensa-a-mano`): falta la llave del buzón redaccion@moticias.com en Vercel (`PRENSA_BUZON_LLAVE`) y volver a publicar; después, contestar al envío de prueba y ver que llega a https://app.moticias.com/gestor/?vista=prensa. La lectura del buzón de verdad está sin probar.
 - Copia de seguridad en el Mac: no consta ninguna (tabla `copias_registro` vacía el 22-12-2026).
 - Conectar Google Search Console con el panel (de `rendimiento-diario`): cuenta de servicio que crea Rainer; hasta entonces no hay clics ni búsquedas de Google.
 - Primera pasada del repaso diario y primer informe por correo, mirados en la web (de `rendimiento-diario`).
