@@ -6,6 +6,7 @@ en `Authorization`, solo desde www.moticias.com.
   POST /api/temas?a=proponer  {texto}       la valoración y, si procede, el encargo a la redacción
   POST /api/temas?a=generar   {id}          ha visto lo que ya hay y quiere su pieza
   POST /api/temas?a=vale      {id}          lo que ya hay le vale
+  GET  /api/temas?a=avisos                  el cron de cada hora: correo a quien propuso un tema que ya está publicado
   GET  /api/temas?a=resumen                 el cron diario: qué han propuesto los lectores, al editor jefe
 
 Variables de entorno: las de src/bd.py, GHOST_URL, GHOST_ADMIN_KEY, BREVO_API_KEY, CRON_SECRET y la IA (AI_GATEWAY_API_KEY o el token de Vercel).
@@ -15,7 +16,9 @@ import hmac
 import json
 import os
 import sys
+import urllib.error
 import urllib.parse
+import urllib.request
 from http.server import BaseHTTPRequestHandler
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -33,6 +36,29 @@ ORIGENES = ("https://www.moticias.com", "https://moticias.com")
 def al_editor(asunto, cuerpo):
     v = T.vertical()
     return M.enviar_correo(asunto, cuerpo, v["productos"]["email"], M.remitentes_avisos(v))
+
+
+def al_lector(correo, asunto, cuerpo):
+    return M.enviar_correo(asunto, cuerpo, [correo], [x for x in M.remitentes_avisos(T.vertical()) if x[0].endswith("@moticias.com")])
+
+
+def ghost():
+    url, llave = os.environ.get("GHOST_URL"), os.environ.get("GHOST_ADMIN_KEY")
+    if not url or not llave:
+        raise RuntimeError("faltan GHOST_URL o GHOST_ADMIN_KEY")
+    return G.admin_base(url.rstrip("/")), lambda: G.ghost_token(llave)
+
+
+def correos_por_huella():
+    return {T.huella(uuid): correo for uuid, correo in MG.todos(*ghost())}
+
+
+def se_puede_leer(url):
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, method="HEAD", headers={"User-Agent": G.UA}), timeout=10) as r:
+            return r.status == 200
+    except (urllib.error.URLError, OSError):
+        return False
 
 
 class handler(BaseHTTPRequestHandler):
@@ -72,11 +98,14 @@ class handler(BaseHTTPRequestHandler):
         self._atender(self._post)
 
     def _get(self, a):
-        if a != "resumen":
+        if a not in ("resumen", "avisos"):
             raise T.Error(404, "Eso no existe.")
         sec = os.environ.get("CRON_SECRET")
         if not sec or not hmac.compare_digest(self.headers.get("Authorization") or "", "Bearer " + sec):
             raise T.Error(401, "Solo el cron.")
+        if a == "avisos":
+            r = T.avisar(correos_por_huella, al_lector, se_puede_leer, datetime.datetime.now(datetime.timezone.utc).isoformat())
+            return self._enviar(502 if r["fallidos"] else 200, dict(r, ok=not r["fallidos"]))
         r = T.resumen()
         if not r:
             return self._enviar(200, {"ok": True, "nota": "nadie ha propuesto nada"})
@@ -91,10 +120,8 @@ class handler(BaseHTTPRequestHandler):
         except MG.NoValido as e:
             print("temas · sesión no válida:", e)
             raise T.Error(401, "Entra con tu cuenta de MOTICIAS.", "sesion")
-        url, llave = os.environ.get("GHOST_URL"), os.environ.get("GHOST_ADMIN_KEY")
-        if not url or not llave:
-            raise RuntimeError("faltan GHOST_URL o GHOST_ADMIN_KEY")
-        m = MG.ficha(correo, G.admin_base(url.rstrip("/")), G.ghost_token(llave))
+        base, token = ghost()
+        m = MG.ficha(correo, base, token())
         if not m:
             raise T.Error(401, "Entra con tu cuenta de MOTICIAS.", "sesion")
         return {"lector": T.huella(m["uuid"]), "plan": m["plan"]}

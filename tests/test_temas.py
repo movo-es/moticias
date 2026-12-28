@@ -21,10 +21,21 @@ class Base:
 
     def leer(self, _tabla, **p):
         def vale(f):
+            e = next((e for e in self.e if e["id"] == f.get("encargo")), {})
+            if "encargos_gestor.estado" in p and not (e.get("estado") == "publicada" and e.get("pieza")):
+                return False
             for k, v in p.items():
-                if k in ("select", "order", "limit"):
+                if k in ("select", "order", "limit") or k.startswith("encargos_gestor."):
                     continue
                 op, x = v.split(".", 1)
+                if v == "not.is.null":
+                    if f.get(k) is None:
+                        return False
+                    continue
+                if op == "in":
+                    if str(f.get(k)) not in x.strip("()").split(","):
+                        return False
+                    continue
                 if op == "eq" and str(f.get(k)) != x or op == "is" and f.get(k) is not None or op == "not" and f[k] in x[4:-1].split(","):
                     return False
             return True
@@ -37,9 +48,14 @@ class Base:
         return out
 
     def actualizar(self, _tabla, filtro, cambios):
+        tocadas = []
         for f in self.t:
+            if "avisado_at" in filtro and f.get("avisado_at") is not None:
+                continue
             if str(f["id"]) in filtro["id"].split(".", 1)[1].strip("()").split(",") and ("estado" not in filtro or filtro["estado"] == "eq." + f["estado"]):
                 f.update(cambios)
+                tocadas.append(f)
+        return tocadas
 
     def peticion(self, _m, ruta, cuerpo):
         mios = [f for f in self.t if f["lector"] == cuerpo.get("p_lector")]
@@ -147,6 +163,23 @@ class Temas(unittest.TestCase):
         m = T.mis_temas(GRATIS, C, self.b)
         self.assertEqual((m["quedan"], m["temas"][0]["estado"], m["temas"][0]["url"]), (0, "Publicado", "https://www.moticias.com/una-pieza/"))
 
+    def test_aviso_al_lector_cuando_se_publica(self):
+        self.propon(); self.propon(PAGO, en_marcha=1)
+        enviados, viva, ok = [], [False], [False]
+        def pasa():
+            return T.avisar(lambda: {"a" * 64: "a@ejemplo.es"}, lambda *x: (enviados.append(x), (ok[0], "x"))[1], lambda _u: viva[0], "ahora", self.b)
+        self.assertEqual(sum(pasa().values()), 0)                       # sin publicar no se escribe a nadie
+        self.b.e[0].update(estado="publicada", pieza="una-pieza")
+        self.assertEqual((pasa()["aun_no"], enviados), (2, []))          # publicada, pero aún no se puede leer
+        viva[0] = True
+        r = pasa()
+        self.assertEqual((r["fallidos"], r["sin_cuenta"]), (1, 1))       # el correo falla: se repite; quien se dio de baja, no
+        ok[0], enviados[:] = True, []
+        self.assertEqual(pasa()["avisados"], 1)
+        self.assertEqual(sum(pasa().values()), 0)                       # una sola vez
+        self.assertEqual((len(enviados), enviados[0][0]), (1, "a@ejemplo.es"))
+        self.assertIn("https://www.moticias.com/una-pieza/", enviados[0][2])
+
     def test_configuracion(self):
         v = T.vertical()
         self.assertEqual(v["temas_lectores"]["temas_dia"], {"gratuito": 1, "pago": 10})
@@ -157,7 +190,10 @@ class Temas(unittest.TestCase):
         with open(os.path.join(ROOT, "vercel.json"), encoding="utf-8") as f:
             ver = json.load(f)
         self.assertIn("api/temas.py", ver["functions"])
-        self.assertIn("/api/temas?a=resumen", [c["path"] for c in ver["crons"]])
+        self.assertLessEqual({"/api/temas?a=resumen", "/api/temas?a=avisos"}, {c["path"] for c in ver["crons"]})
+        with open(os.path.join(ROOT, "app", "public", "sitio", "buscador.js"), encoding="utf-8") as f:
+            self.assertIn("La redacción lo investigará y te avisará por correo cuando hayamos publicado algo sobre el tema. No podemos garantizar que efectivamente "
+                          "se termine publicando ni un plazo. Gracias por aportar esta idea y tu interés.", f.read())
 
 
 b64 = lambda b: base64.urlsafe_b64encode(b).rstrip(b"=").decode()
@@ -194,6 +230,12 @@ class Miembro(unittest.TestCase):
                      self.token(iss="https://otra.example/members/api"), self.token(sub="sin-arroba")):
             with self.assertRaises(MG.NoValido, msg=str(malo)[:40]):
                 self.correo(malo)
+
+    def test_todos_por_paginas(self):
+        def api(_m, url, _t):
+            uno = "page=1" in url
+            return 200, {"members": [{"uuid": "u1" if uno else "u2", "email": "x@ejemplo.es"}], "meta": {"pagination": {"next": 2 if uno else None}}}
+        self.assertEqual([u for u, _c in MG.todos("", lambda: "t", api)], ["u1", "u2"])
 
     def test_plan(self):
         def api(estado):
