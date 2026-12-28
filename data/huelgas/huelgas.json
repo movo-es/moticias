@@ -1,8 +1,8 @@
 {
- "revisada_el": "2026-12-27",
+ "revisada_el": "2026-12-28",
  "notas": {
   "tierra": "En los trenes de España no nos consta ninguna huelga convocada para lo que queda de diciembre ni para enero.",
-  "fuentes": "El 28 de diciembre no hemos podido abrir las listas de servicios mínimos del Ministerio ni la del Gobierno Vasco: hemos comprobado las huelgas con paros en los próximos días en la prensa o en la web de la empresa, menos la de las pasarelas de Bilbao, que no hemos podido comprobar hoy."
+  "fuentes": "El 28 de diciembre no hemos podido abrir las listas de servicios mínimos del Ministerio ni la del Gobierno Vasco: hemos comprobado las huelgas con paros en los próximos días en la prensa o en la web de la empresa. La de las pasarelas de Bilbao constaba como activa el 18 de diciembre y no hemos encontrado que se haya desconvocado."
  },
  "huelgas": [
   {
@@ -341,7 +341,7 @@
     }
    ],
    "pieza": null,
-   "comprobada_el": "2026-12-27"
+   "comprobada_el": "2026-12-28"
   },
   {
    "id": "equipajes-outsmart-barajas",
@@ -415,7 +415,7 @@
     }
    ],
    "pieza": null,
-   "comprobada_el": "2026-12-27",
+   "comprobada_el": "2026-12-28",
    "lugar_corto": "Bilbao"
   },
   {
