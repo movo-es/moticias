@@ -116,13 +116,14 @@ Forma: 900–1.300 palabras; entrada que fija el hecho en dos frases; después s
 
 ## 6. Rutina diaria automática (tarea programada «MOTICIAS · edición diaria»)
 
-Corre cada día a las 07:05 (hora de Madrid) en una sesión nueva. El texto completo está en `docs/tarea-edicion-diaria.md`; en Claude Code es el comando `/edicion-diaria`. Pasos:
+Corre cada día a las 06:05 (desde el 29-12-2026) (hora de Madrid) en una sesión nueva. El texto completo está en `docs/tarea-edicion-diaria.md`; en Claude Code es el comando `/edicion-diaria`. Pasos:
 
 1. Lee este manual, `docs/estandar-profundidad.md` y `docs/ediciones.md`; lee en la base `settings/site`, la última `editions/*` y los `articles` de la última semana.
 2. Barrido de noticias (WebSearch y RSS de `portal/data/sources.json`): tierra, mar, aire, regulación, licitaciones (TED y PLACSP), nombramientos. Selección de 5 a 8 piezas nuevas con fuente primaria, cada una con cifras clave y cronología; las noticias cotidianas, tan cortas como pidan los hechos, y las mil palabras solo en las piezas de fondo.
 3. Barrido del BOE con la API de datos abiertos (`src/boe_sweep.py`): el BOE del día (sale hacia las 07:00–07:30; se espera hasta las 07:50) y los días no barridos desde el último `boe_range`. Filtro por departamento (Transportes) y palabras clave de transporte de viajeros; clasificación por modos; de 5 a 15 referencias curadas con nota; plazos a `agenda`; serie diaria para el gráfico. Boletines y plazos nuevos llevan `edicion` con la fecha del día.
 4. Análisis del día según el apartado 5.
 5. Fotos: Openverse (`license_type=commercial`, preferencia por Flickr), comprobación visual, `upload_asset` al artefacto y crédito en `image`.
+   Antes de escribir nada en la base, doble comprobación de lo importante con otro modelo (`docs/doble-comprobacion.md`).
 6. Escritura en la base con `db_write` (artículos, boletines, agenda, `editions/{fecha}`, `settings/site.recent_scopes`), con `ifVersion` en todo documento que ya exista.
 7. Verificación: lectura de la portada, comprobación de enlaces de las fuentes primarias, y una línea en `docs/ediciones.md`. Después, actualización de la hemeroteca (apartado 8) y del repositorio (`data/`, `docs/ediciones.md`, `docs/fuentes.md` si alguna fuente cambió), con `git push`.
 8. Aviso a Rainer solo con la edición cerrada o si algo impidió cerrarla.
