@@ -19,11 +19,11 @@ El orden no se elige: lo pone `src/orden.py` en el diario, la semanal y los dos 
 5. Guarda plan e ilustración en el repositorio.
 
 ## Informe en profundidad (`/revista informe`)
-En prueba (petición de Rainer, 27-12-2026). Uno por medio (`tierra`, `mar`, `aire`) y uno de `logistica` con todos los modos juntos. Sin máximo de páginas.
+Petición de Rainer, 27-12-2026. Uno por medio (`tierra`, `mar`, `aire`) y uno de `logistica` con todos los modos juntos. Sin máximo de páginas. Cadencia (Rainer, tarjeta, 28-12-2026): uno cada semana, los miércoles por la tarde, por turno Tierra, Mar, Aire y Logística; el `.json` lleva `"hasta"` con el día de salida y recoge las noticias de las cuatro semanas anteriores. Solo para él; antes de entregar, la segunda comprobación de hechos de los datos del informe.
 1. **Tema.** El del mes con más consecuencias para quien decide. Se investiga en fuente primaria, abierta en la sesión.
 2. **Texto y datos.** `revista/informes/AAAA-MM-<edición>.md` y `.json` (formato en `revista/README.md`). Cada línea con cifras lleva su fuente; lo que no consta se dice.
 3. **Portada** propia en `revista/portadas/AAAA-MM-<edición>.svg`.
-4. **Hacer y mirar.** `python3 -I src/informe.py AAAA-MM-<edición>` y después `python3 -I src/revista_epub.py AAAA-MM-<edición>`. Cero avisos, todas las páginas miradas y EPUBCheck sin errores. Las noticias del mes entran solas.
+4. **Hacer y mirar.** `python3 -I src/informe.py AAAA-MM-<edición>` y después `python3 -I src/revista_epub.py AAAA-MM-<edición>`. Cero avisos, todas las páginas miradas y EPUBCheck sin errores. Las noticias del periodo entran solas.
 
 ## EPUB, para lectores de libros
 1. Después del PDF: `python3 -I src/revista_epub.py AAAA-MM-DD` (diario) o `python3 -I src/revista_epub.py AAAA-sNN` (semanal; la portada sale de su PDF).

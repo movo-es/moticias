@@ -109,6 +109,13 @@ class Revista(unittest.TestCase):
         self.assertTrue(any("No está en las fuentes" in m for m in inf("Son 12 trenes [[otra]].")[1]))
         self.assertTrue(any("nadie cita" in m for m in inf("Sin cifras.")[1]))
 
+    def test_el_informe_semanal_recoge_cuatro_semanas(self):
+        import informe as I
+        d0, d1 = I.periodo(2027, 1, "2027-01-06")
+        self.assertEqual((d0.date().isoformat(), d1.date().isoformat()), ("2026-12-10", "2027-01-06"))
+        d0, d1 = I.periodo(2026, 12)
+        self.assertEqual((d0.date().isoformat(), d1.date().isoformat()), ("2026-12-01", "2026-12-31"))
+
 
 if __name__ == "__main__":
     unittest.main()

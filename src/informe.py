@@ -51,11 +51,22 @@ def es_logistica(a):
     return modo_logistico(a) is not None
 
 
-def del_mes(anio, mes, ed):
-    """Todo lo publicado ese mes en la edición, en el orden de MOTICIAS."""
-    d0 = datetime.datetime(anio, mes, 1, tzinfo=R.T_Z)
+SEMANAS = 4  # con `hasta` en el plan, el informe recoge las cuatro semanas anteriores a ese día (Rainer, 28-12-2026: uno cada semana, por turno)
+
+
+def periodo(anio, mes, hasta=None):
+    """De cuándo a cuándo son las noticias: el mes natural o, si el plan dice `hasta`, las cuatro semanas que acaban ese día."""
+    if hasta:
+        d1 = datetime.datetime.combine(R.fecha(hasta), datetime.time(23, 59, 59), R.T_Z)
+        return d1 - datetime.timedelta(weeks=SEMANAS) + datetime.timedelta(seconds=1), d1
     d1 = datetime.datetime(anio + mes // 12, mes % 12 + 1, 1, tzinfo=R.T_Z)
-    hasta = min(d1 - datetime.timedelta(seconds=1), datetime.datetime.now(R.T_Z))
+    return datetime.datetime(anio, mes, 1, tzinfo=R.T_Z), d1 - datetime.timedelta(seconds=1)
+
+
+def del_mes(anio, mes, ed, hasta=None):
+    """Todo lo publicado en el periodo en la edición, en el orden de MOTICIAS."""
+    d0, d1 = periodo(anio, mes, hasta)
+    hasta = min(d1, datetime.datetime.now(R.T_Z))
     r = R.ordenar([a for a in R.publicadas(R.GE_vertical(), d0, hasta) if EDICIONES[ed][2](a)])
     return sorted(r, key=lambda a: LOGISTICA.index(modo_logistico(a))) if ed == "logistica" else r
 
@@ -78,8 +89,9 @@ def carga(i):
     inf.update(id=i, anio=int(m[1]), mes=int(m[2]), ed=m[3], nombre=EDICIONES[m[3]][0], cls=EDICIONES[m[3]][1])
     inf["fecha_mes"] = "%s de %d" % (R.MESES[inf["mes"] - 1], inf["anio"])
     inf["pie"] = "MOTICIAS · Informe %s · %s" % (inf["nombre"], inf["fecha_mes"])
-    inf["piezas"] = del_mes(inf["anio"], inf["mes"], inf["ed"])
-    inf["comunes"] = del_mes(inf["anio"], inf["mes"], "comunes")
+    inf["piezas"] = del_mes(inf["anio"], inf["mes"], inf["ed"], inf.get("hasta"))
+    inf["comunes"] = del_mes(inf["anio"], inf["mes"], "comunes", inf.get("hasta"))
+    inf["rot"] = ("las últimas cuatro semanas", "Cuatro semanas, pieza a pieza", "Las noticias de cuatro semanas") if inf.get("hasta") else (R.MESES[inf["mes"] - 1], "El mes, pieza a pieza", "Las noticias del mes")
     todas = {a["id"]: a for a in R.publicadas(R.GE_vertical(), datetime.datetime(2026, 11, 1, tzinfo=R.T_Z), datetime.datetime.now(R.T_Z))}
     for k, f in inf["fuentes"].items():
         if "pieza" in f:  # una pieza nuestra: título, fecha y dirección salen de ella
@@ -218,8 +230,8 @@ def pdf(i):
         h += "<h3>%s</h3>" % E(n)
         h += "".join('<div class="bv"><a href="%s"><b>%s</b></a><p>%s</p>%s</div>' % (E(R.url(a)), E(a["title"]), E(R.frases(a["summary"], 240)), R.compartir(a)) for a in altas)
         h += "".join('<p class="tit"><a href="%s">%s</a></p>' % (E(R.url(a)), E(a["title"])) for a in bajas)
-    out.append(articulo(inf, "noticias", "%s · Las noticias del mes" % inf["nombre"],
-                        '<header class="cab"><span class="k">El mes, pieza a pieza</span><h1>Las %d noticias de %s</h1><p class="sub">%s</p></header>' % (len(inf["piezas"]), R.MESES[inf["mes"] - 1], ENTRADA_MES),
+    out.append(articulo(inf, "noticias", "%s · %s" % (inf["nombre"], inf["rot"][2]),
+                        '<header class="cab"><span class="k">%s</span><h1>Las %d noticias de %s</h1><p class="sub">%s</p></header>' % (inf["rot"][1], len(inf["piezas"]), inf["rot"][0], ENTRADA_MES),
                         h, leer("%s/" % R.WEB, "Todas, enteras y con sus fuentes, en<br><a href=\"%s/\">moticias.com</a>" % R.WEB), "noticias"))
     fs = "".join('<p class="fu"><b>%d</b> <a href="%s">%s</a>. %s, %s.</p>' % (n, E(f["url"]), E(f["titulo"]), E(f["quien"]), E(cuando(f["fecha"]))) for n, f in lista_fuentes(inf))
     out.append(articulo(inf, "fuentes", "%s · Fuentes" % inf["nombre"],
@@ -234,7 +246,7 @@ ENTRADA_MES = "Primero, dentro de cada modo, las de más peso, con su resumen; d
 
 def indice(inf):
     return [(c["id"], c["titulo"], c["k"]) for c in inf["capitulos"][1:]] + [
-        ("noticias", "Las %d noticias de %s" % (len(inf["piezas"]), R.MESES[inf["mes"] - 1]), "El mes, pieza a pieza"), ("fuentes", "De dónde sale cada dato", "Fuentes y método")]
+        ("noticias", "Las %d noticias de %s" % (len(inf["piezas"]), inf["rot"][0]), inf["rot"][1]), ("fuentes", "De dónde sale cada dato", "Fuentes y método")]
 
 
 def lista_fuentes(inf):
