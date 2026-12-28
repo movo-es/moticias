@@ -17,7 +17,7 @@ Todo medio es una cuenta `medio` del CRM con ficha en `medios`; todo periodista,
 - CUANDO un perfil que no es superadministrador pide enviar
 - ENTONCES el servidor contesta 403; solo puede crear borradores.
 - CUANDO se envía
-- ENTONCES cada destinatario recibe un correo propio con enlace de baja firmado; quien tiene «No contactar» no recibe nada, aunque estuviera en el borrador.
+- ENTONCES cada destinatario recibe un correo propio con enlace de baja firmado; quien tiene «No contactar» no recibe nada, aunque estuviera en el borrador. El correo va en letra Arial o similar, sin serifas (petición de Rainer, 28-12-2026).
 
 ## Requisito: invitaciones
 - CUANDO el envío es una invitación a suscribirse
