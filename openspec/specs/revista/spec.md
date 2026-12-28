@@ -54,13 +54,17 @@ Va, con enlace, al pie de cada página del diario y de la semanal que lleva pie,
 Tras portada y sumario va la columna del editor jefe. Cada artículo lleva un QR a su pieza.
 
 ## Requisito: portada con una gran imagen a sangre
-La portada de la revista semanal y la de los informes es una foto que llena la página de borde a borde, con licencia libre, autor y licencia en el crédito. Decisión de Rainer, 28-12-2026. El estilo anterior («ilustrada»: dibujo vectorial propio y carril macizo) se conserva y se recupera cambiando `verticals → revista.portada`.
+La portada de la revista semanal y la de los informes es una foto que llena la página de borde a borde, propia o con licencia libre, con su autor (y su licencia, si es ajena) en el crédito. Decisión de Rainer, 28-12-2026. El estilo anterior («ilustrada»: dibujo vectorial propio y carril macizo) se conserva y se recupera cambiando `verticals → revista.portada`.
 #### Escenario: vuelta al estilo antiguo
 - CUANDO `revista.portada` vale `ilustrada`
 - ENTONCES las portadas nuevas salen con dibujo y carril, como hasta el 28-12-2026, sin tocar el código.
 #### Escenario: un número ya entregado
 - CUANDO se vuelve a hacer un número anterior al cambio
 - ENTONCES sale con la portada ilustrada con la que se entregó.
+La foto se busca primero en el archivo de Rainer Uphoff, con las condiciones de su índice, y después en bancos con licencia libre. Se publica recortada y sin ubicación ni datos ocultos.
+#### Escenario: una foto del archivo marcada «Dudosa» o «No usar en MOTICIAS»
+- CUANDO el índice del archivo la marca así
+- ENTONCES no se usa.
 #### Escenario: foto pequeña o sin crédito
 - CUANDO la foto mide menos de 1654 × 2339 px o le falta el crédito, la descripción o la página de origen
 - ENTONCES no se hace el PDF y se dice qué falta.

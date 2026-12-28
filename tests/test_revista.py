@@ -58,6 +58,17 @@ class Revista(unittest.TestCase):
         finally:
             R.FOTO_MIN = minimo
 
+    def test_recorte_vertical_y_portadas_sin_datos_ocultos(self):
+        import portada_foto as P
+        self.assertEqual(P.caja(4032, 3024, 0), (0, 0, 2138, 3024))
+        self.assertEqual(P.caja(4032, 3024, 1), (1894, 0, 4032, 3024))
+        i, j, k, l = P.caja(3024, 4032)
+        self.assertAlmostEqual((l - j) / (k - i), 297 / 210, 2)
+        for f in glob.glob(os.path.join(ROOT, "revista", "portadas", "*.jpg")):
+            b = open(f, "rb").read()
+            self.assertNotIn(b"Exif\x00", b[:70000], f)  # la ubicación de la foto no se publica
+            self.assertGreaterEqual(R.medidas_jpeg(f), R.FOTO_MIN, f)
+
     def test_la_marca_es_la_de_la_web(self):
         self.assertIn("#0033A1", R.MARCA)
         self.assertIn("#8FD0FF", R.MARCA_NEG)

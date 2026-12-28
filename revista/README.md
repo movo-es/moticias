@@ -49,7 +49,7 @@ Decisión de Rainer, 28-12-2026: la revista semanal y los informes, semanales o 
 - Los números entregados hasta el 28-12-2026 llevan escrito `"estilo": "ilustrada"` y salen siempre como salieron.
 - El diario no tiene portada y no cambia.
 
-La foto va en `portada.foto`: `src` (JPEG en `revista/portadas/`), `alt`, `credito` (qué se ve, cuándo, «imagen de archivo» si no es del hecho, autor y licencia), `source` (la página de donde sale) y, si hace falta, `foco` (qué parte se conserva al encajar, `50% 50%`). Mínimo 1654 × 2339 px; lo normal, recortarla a 1860 × 2631.
+La foto va en `portada.foto`: `src` (JPEG en `revista/portadas/`), `alt`, `credito` (qué se ve, cuándo, «imagen de archivo» si no es del hecho, autor y licencia), `source` (la página de donde sale) y, si hace falta, `foco` (qué parte se conserva al encajar, `50% 50%`). Mínimo 1654 × 2339 px. `src/portada_foto.py` la recorta a 1860 × 2631 y le quita la ubicación. Primero se busca en el archivo de fotos de Rainer (Google Drive) y después en los bancos con licencia libre; el paso a paso, en `.claude/commands/revista.md`.
 
 ## Orden
 Lo pone `src/orden.py`, no el plan. Para ver cómo queda un día: `python3 -I src/orden.py AAAA-MM-DD`.
