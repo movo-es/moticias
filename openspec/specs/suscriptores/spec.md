@@ -66,7 +66,7 @@ Con la sección encendida, la lectura semanal de tendencias mira la última lect
 ## Requisito: las pruebas del equipo no cuentan
 Un alta hecha desde `app.moticias.com/suscriptores/?de=prueba` funciona como cualquier otra, pero ni ella, ni su uso, ni lo que pida entran en el informe semanal.
 
-## Requisito: Para ti (perfilador de oportunidades; apagado hasta el sí de Rainer)
+## Requisito: Para ti (perfilador de oportunidades; encendido el 28-12-2026)
 Con `transport_iq.para_ti` encendido, el sistema DEBE enseñar a cada operador o consultora los concursos y ayudas abiertos que encajan con su empresa, con el porqué y lo que tiene que mirar, por reglas fijas y sin IA (`src/perfilador.py`). Lo lejano solo sale si suele presentarse una sola empresa y el lote es grande; lo que no cabe en su flota, solo si ha dicho que va en UTE. NO DEBE decir con quién ir ni si otra empresa mira lo mismo. Lo que el anuncio no dice sale como duda, nunca como cero.
 
 #### Escenario: No tiene vehículos suficientes
@@ -80,6 +80,10 @@ Con `transport_iq.para_ti` encendido, el sistema DEBE enseñar a cada operador o
 #### Escenario: Avisos por correo
 - CUANDO `para_ti_correo` está encendido y la persona tiene dada su casilla de novedades
 - ENTONCES recibe como mucho un correo al día, de lunes a viernes, solo con lo nuevo y con cinco días o más de plazo, y con un enlace que quita los avisos sin entrar; lo avisado no se repite
+
+#### Escenario: Correo en pruebas
+- CUANDO `para_ti_correo` vale «prueba»
+- ENTONCES solo reciben avisos las altas hechas con origen «prueba»
 
 #### Escenario: Apagado
 - CUANDO `para_ti` está apagado

@@ -22,6 +22,7 @@ Lista de pendientes del proyecto (norma del centro, 07-12-2026): al fusionar un 
 - Anuncio de MOVO en `/licitaciones-abiertas/` (de `licitaciones-abiertas`): aprobado por Rainer el 26-12-2026. Se enciende con `"status": "activo"` en `data/ads/grupo-movo-ofertas.json` cuando https://movo.es/ofertas/licitacion esté publicada y probada.
 
 ## Mejoras para más adelante
+- Formulario público de pieza bajo demanda («Pídela»): decidir quién puede pedir y qué se promete. Hasta entonces el buscador ofrece «Proponer este tema», por correo a redaccion@moticias.com (de `lupa-en-la-cabecera`).
 - Medir si los arreglos del repaso funcionan, comparando 14 días antes y 14 después de cada uno, desde mediados de enero de 2027 (de `rendimiento-diario`).
 - Alta gratuita con consentimientos separados (de `publicar-en-ghost-v1`).
 - A mediados de enero de 2027, comparar lecturas, compartidos y altas con las 19 lecturas del 24-12-2026 (de `mas-visitas`).
@@ -40,6 +41,8 @@ Lista de pendientes del proyecto (norma del centro, 07-12-2026): al fusionar un 
 - Hemeroteca (artefacto privado) parada en la edición del 7-12-2026: cada día hay que volver a publicar el fichero del mes entero y la tarea no publica un fichero que no ha leído completo. Arreglo propuesto: un fichero por día en vez de por mes (`src/hemeroteca_build.py` y `hemeroteca/app.js`), con lo que cada sesión publica solo lo que ha escrito. No falta contenido: todas las ediciones están en `data/` y en moticias.com.
 
 ## Perfilador de oportunidades (28-12-2026)
+- **Avisos por correo:** en pruebas, solo para las altas del equipo (`para_ti_correo: "prueba"`). Cuando uno llegue bien al buzón, poner `true` (sí de Rainer, 28-12-2026). La pantalla «Para ti» está encendida.
+
 - **Rainer:** encender «Para ti» y los avisos por correo. Se mira antes en https://app.moticias.com/suscriptores/?previa=1#parati, con su sesión del gestor. Al encenderlo se añade a la privacidad el texto de `openspec/changes/archive/2026-12-28-perfilador-de-oportunidades/proposal.md`.
 
 ## Adjudicaciones valoradas (28-12-2026)
