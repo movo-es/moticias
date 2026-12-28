@@ -14,6 +14,7 @@ Variables de entorno (en Vercel, nunca en el repositorio):
   GHOST_URL, GHOST_ADMIN_KEY  para publicar al momento
   SUPABASE_URL, SUPABASE_ANON_KEY, MOTICIAS_BD_CLAVE  base privada del equipo y del CRM (src/bd.py)
   BREVO_API_KEY, PRENSA_REMITENTE, PRENSA_RESPONDER_A  envíos de prensa (src/prensa.py)
+  PRENSA_BUZON_LLAVE, PRENSA_BUZON  respuestas de los medios: llave de solo lectura del buzón (src/prensa_buzon.py)
   BING_WEBMASTER_KEY        clave de la API de Bing Webmaster: avisa a Bing de lo recién publicado (src/buscadores.py)
   CRON_SECRET               lo manda Vercel en sus crons (comprobar, prensa_cron y ghost_al_dia: moticias.com al día)
   AI_GATEWAY_API_KEY        opcional: sin ella la IA usa el token OIDC de Vercel; MODELO_IA (por defecto anthropic/claude-opus-5.5)
@@ -43,6 +44,7 @@ import bd as BD  # noqa: E402
 import redaccion as R  # noqa: E402
 import firma as F  # noqa: E402
 import seguimiento as S  # noqa: E402
+import prensa_buzon as PB  # noqa: E402  (respuestas de los medios: solo lee el buzón de la redacción)
 import prensa as PR  # noqa: E402  (prensa: medios, periodistas, envíos y coberturas; openspec/changes/archive/2026-12-22-prensa-y-medios/)
 import tipos as T  # noqa: E402
 import agenda_gestor as AG  # noqa: E402  (agenda de eventos: openspec agenda-de-eventos)
@@ -1804,6 +1806,16 @@ def accion_prensa(ses, d, base):
         elif acc == "envio_crear":
             eid, n = PR.crear_envio(quien, d)
             return 200, {"ok": True, "id": eid, "destinatarios": n}
+        elif acc == "envio_quitar":
+            return 200, {"ok": True, "n": PR.quitar(quien, d.get("id"), d.get("ids"), d.get("quitado") is not False)}
+        elif acc == "envio_anadir":
+            return 200, {"ok": True, "id": PR.anadir(quien, d.get("id"), d)}
+        elif acc == "devuelta_recuperar":
+            if not jefe:
+                return 403, {"error": "solo el editor jefe recupera una dirección devuelta"}
+            return 200, {"ok": True, "aviso": PR.recuperar_devuelta(quien, d.get("correo"))}
+        elif acc == "respuesta_vista":
+            PR.respuesta_vista(quien, d.get("id") or 0)
         elif acc == "envio_enviar":
             # La oficina aprueba y envía las notas de prensa pagadas de clientes (sala de prensa; decisión de Rainer,
             # 9-11-2026); los envíos en nombre de MOTICIAS siguen siendo solo del editor jefe.
@@ -1811,12 +1823,12 @@ def accion_prensa(ses, d, base):
             de_cliente = e.get("tipo") == "nota_de_prensa" and e.get("por_cuenta_de")
             if not (jefe or ("notas_clientes" in per and de_cliente)):
                 return 403, {"error": "solo el editor jefe aprueba y envía" + ("" if de_cliente else " los envíos de MOTICIAS")}
-            return 200, dict(PR.enviar(quien, int(d.get("id") or 0), base), ok=True)
+            return 200, dict(PR.enviar(quien, int(d.get("id") or 0), base, d.get("n")), ok=True)
         elif acc == "envio_anular":
             BD.actualizar("prensa_envios", {"id": "eq.%d" % int(d.get("id") or 0), "estado": "in.(borrador,aprobado)"}, {"estado": "anulado"})
             BD.registrar(quien, "prensa_envio_anulado", str(d.get("id")))
         elif acc == "sincronizar":
-            return 200, dict(PR.sincronizar(d.get("id")), ok=True)
+            return 200, dict(PR.sincronizar(d.get("id")), ok=True, buzon=PB.pasar())
         elif acc == "suscriptores":
             if not jefe:
                 return 403, {"error": "solo el editor jefe lanza la detección"}
@@ -1851,6 +1863,19 @@ def prensa_cron():
         r["brevo"] = str(e)
     r["recalculo"] = PR.recalcular()
     BD.registrar("cron", "prensa_cron", None, {k: v for k, v in r.items() if k != "at"})
+    return r
+
+
+def prensa_buzon_cron():
+    """Cada hora (Vercel Cron): respuestas del buzón de la redacción y, si hubo envíos en la última semana, estados de Brevo."""
+    if not BD.configurada():
+        return {"error": "base sin configurar"}
+    r = {}
+    try:
+        r["brevo"] = PR.sincronizar(dias=7) if os.environ.get("BREVO_API_KEY") else "sin BREVO_API_KEY"
+    except BD.ErrorBD as e:
+        r["brevo"] = str(e)[:200]
+    r["buzon"] = PB.pasar()
     return r
 
 
@@ -3548,6 +3573,11 @@ class handler(BaseHTTPRequestHandler):
             self.end_headers()
             self.wfile.write(b)
             return
+        if a == "prensa_buzon":  # Vercel Cron (cada hora de día): respuestas de los medios y estados de Brevo
+            sec = os.environ.get("CRON_SECRET")
+            if not sec or not hmac.compare_digest(self.headers.get("Authorization", ""), "Bearer " + sec):
+                return self._enviar(401, {"error": "solo el cron"})
+            return self._enviar(200, prensa_buzon_cron())
         if a == "prensa_cron":  # Vercel Cron (miércoles): suscriptores en Ghost, estados de Brevo y recálculo
             sec = os.environ.get("CRON_SECRET")
             if not sec or not hmac.compare_digest(self.headers.get("Authorization", ""), "Bearer " + sec):
@@ -3735,7 +3765,7 @@ class handler(BaseHTTPRequestHandler):
                     return self._enviar(200, {"cuentas": crm_cuentas(q)})
                 r = crm_ficha(q.get("id"), per)
                 return self._enviar(200 if r else 404, r or {"error": "cuenta no encontrada"})
-            if a in ("prensa_resumen", "prensa_medios", "prensa_medio", "prensa_envio", "prensa_destinatarios"):
+            if a in ("prensa_resumen", "prensa_medios", "prensa_medio", "prensa_envio", "prensa_destinatarios", "prensa_buscar"):
                 if "crm" not in per:
                     return self._enviar(403, {"error": "tu rol no entra en prensa"})
                 if not BD.configurada():
@@ -3747,6 +3777,8 @@ class handler(BaseHTTPRequestHandler):
                 if a == "prensa_medio":
                     r = PR.ficha(q.get("id", ""))
                     return self._enviar(200 if r else 404, r or {"error": "medio no encontrado"})
+                if a == "prensa_buscar":
+                    return self._enviar(200, PR.buscar_destinatarios(q.get("q")))
                 if a == "prensa_envio":
                     r = PR.envio(int(q.get("id") or 0))
                     return self._enviar(200 if r else 404, r or {"error": "envío no encontrado"})
