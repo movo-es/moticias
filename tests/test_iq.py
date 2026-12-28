@@ -17,7 +17,7 @@ class Base:
     """Una base en memoria con lo justo de PostgREST que usa src/iq.py."""
 
     def __init__(self):
-        self.t = {k: [] for k in ("iq_paquete", "iq_suscriptores", "iq_permisos", "iq_eventos", "iq_deseos")}
+        self.t = {k: [] for k in ("iq_paquete", "iq_suscriptores", "iq_permisos", "iq_eventos", "iq_deseos", "iq_avisos")}
 
     def configurada(self):
         return True
@@ -284,6 +284,66 @@ class Entrega(unittest.TestCase):
         self.assertEqual(IQ.para_suscriptor(p, conf(para_quien=False))["concursos"], [{"titulo": "Ruta escolar"}])
         self.assertEqual(IQ.para_suscriptor(p, conf(para_quien=True))["concursos"], p["concursos"])
         self.assertIs(IQ.config()["para_quien"], True)  # sí de Rainer, 24-12-2026
+
+
+OFERTA = {"titulo": "Rutas escolares <de prueba>", "organo": "Consejería", "segmento": "escolar", "comunidad": "Andalucía", "cierre": "2099-01-15", "url": "https://ejemplo.es/1", "importe": 90000,
+          "necesita": {"sector": "autobus", "actividad": "escolar", "capacidad": {"min": 2, "max": 4, "de": "anuncio"}, "provincias": ["Granada"], "provincia_segura": True, "toda_espana": False, "vecinas": ["Almería"], "lotes": 1, "marco": False}}
+
+
+class ParaTi(unittest.TestCase):
+    def setUp(self):
+        IQ._ORIGEN.clear()
+        self.bd, self.buzon, self.c = Base(), Buzon(), conf(para_ti=True, para_ti_correo=True)
+        self.bd.t["iq_paquete"] = [{"id": 1, "datos": {"dia": "2026-12-28", "concursos": [OFERTA], "modelos": []}}]
+        self.paquete, IQ.paquete = IQ.paquete, lambda bd=None: self.bd.t["iq_paquete"][0]["datos"]
+        self.s = self.entra()
+
+    def tearDown(self):
+        IQ.paquete = self.paquete
+
+    def entra(self, **cambios):
+        IQ.alta(formulario(**dict({"novedades": True}, **cambios)), "10.0.0.1", self.c, self.bd, self.buzon)
+        s = IQ.usar_enlace(self.buzon.enlace(), "una frase bien larga", self.bd)[0]
+        self.buzon.cartas.clear()
+        return s
+
+    def test_apagado_no_viaja(self):
+        q = IQ.para_suscriptor(IQ.paquete(), conf(para_ti=False), self.s)
+        self.assertNotIn("para_ti", q)
+        self.assertNotIn("necesita", json.dumps(q))
+        self.assertEqual(IQ.avisar(conf(para_ti=True), self.bd, self.buzon)["nota"], "apagado")
+        self.assertEqual(self.buzon.cartas, [])
+
+    def test_encendido_lo_suyo_y_solo_a_quien_se_presenta(self):
+        q = IQ.para_suscriptor(IQ.paquete(), self.c, self.s)
+        self.assertEqual([o["encaje"]["veredicto"] for o in q["para_ti"]], ["para_ti"])
+        self.assertNotIn("necesita", json.dumps(q))
+        self.assertNotIn("para_ti", IQ.para_suscriptor(IQ.paquete(), self.c, dict(self.s, tipo_empresa="administracion")))
+
+    def test_perfil(self):
+        d = {"segmentos": ["escolar"], "flota": "1-5", "trabaja_en": ["Almería", "Granada", "Marte"], "adaptados": "", "ute": "si", "novedades": False}
+        IQ.guardar_perfil(self.s, d, self.c, self.bd)
+        s = self.bd.t["iq_suscriptores"][0]
+        self.assertEqual((s["segmentos"], s["flota"], s["trabaja_en"], s["adaptados"], s["ute"]), (["escolar"], "1-5", ["Almería"], None, True))
+        self.assertFalse(IQ.mis_datos(s, self.bd)["novedades"])
+        with self.assertRaises(IQ.Error):
+            IQ.guardar_perfil(self.s, dict(d, segmentos=[]), self.c, self.bd)
+
+    def test_avisa_una_vez_y_se_quita_desde_el_correo(self):
+        self.assertEqual(IQ.avisar(self.c, self.bd, self.buzon)["correos"], 1)
+        asunto, cuerpo, para = self.buzon.cartas[0]
+        self.assertEqual((asunto, para), ("Una oportunidad nueva para tu empresa", ["persona@example.com"]))
+        self.assertIn("&lt;de prueba&gt;", cuerpo)
+        self.assertEqual(IQ.avisar(self.c, self.bd, self.buzon)["correos"], 0)
+        IQ.sin_avisos(re.search(r'#sinavisos=([^"]+)"', cuerpo).group(1), self.c, self.bd)
+        self.bd.t["iq_avisos"].clear()
+        self.assertEqual(IQ.avisar(self.c, self.bd, self.buzon)["correos"], 0)
+
+    def test_sin_permiso_o_con_el_correo_caido(self):
+        self.assertEqual(IQ.avisar(self.c, self.bd, lambda *a: (False, "caído")), {"ok": True, "correos": 0, "fallos": 1})
+        self.assertEqual(self.bd.t["iq_avisos"], [])
+        IQ._apunta_avisos(self.s["id"], False, self.c, self.bd)
+        self.assertEqual(IQ.avisar(self.c, self.bd, self.buzon)["correos"], 0)
 
 
 class LecturaDelDia(unittest.TestCase):

@@ -34,7 +34,7 @@
   const ROL_DE = { administracion: 'administracion', comprador: 'administracion', proveedor: 'proveedor', fabricante: 'proveedor' };
   const SEGMENTOS = [['discrecional', 'Discrecional'], ['laboral', 'Especial laboral'], ['escolar', 'Especial escolar'], ['transfer', 'Traslados y aeropuertos'], ['publico', 'Transporte público']];
   const TIPO_CONCURSO = { escolar: 'Escolar', adaptado: 'Adaptado', publico: 'Transporte público', discrecional: 'Discrecional', laboral: 'Laboral', demanda: 'A demanda', consultoria: 'Consultoría', otros: 'Otros' };
-  const VISTAS = [['hoy', 'Hoy'], ['indicadores', 'Indicadores'], ['concursos', 'Concursos'], ['normas', 'Normas'], ['costes', 'Costes'], ['modelos', 'Modelos'], ['informes', 'Informes'], ['metodo', 'Método']];
+  const VISTAS = [['hoy', 'Hoy'], ['parati', 'Para ti'], ['indicadores', 'Indicadores'], ['concursos', 'Concursos'], ['normas', 'Normas'], ['costes', 'Costes'], ['modelos', 'Modelos'], ['informes', 'Informes'], ['metodo', 'Método']];
   const LEGAL = 'https://www.moticias.com/privacidad/';
 
   const E = { modo: 'puerta', yo: null, datos: null, formulario: null, muestra: null, aviso: '', rol: 'operador', segmentos: SEGMENTOS.map((s) => s[0]), visto: new Set(), f: {} };
@@ -207,6 +207,27 @@
       ${lista.length ? H`<ul class="filas">${lista.slice(0, f.ver).map(filaConcurso)}</ul>${lista.length > f.ver && H`<p><button type="button" data-hace="mas">Ver ${Math.min(20, lista.length - f.ver)} más</button></p>`}` : H`<p>No hay ninguno con esos filtros. Quita alguno para ver más.</p>`}`;
   };
 
+  // Solo llega con `transport_iq.para_ti` encendido y a quien puede presentarse. El encaje lo calcula el servidor (src/perfilador.py), sin IA.
+  const CLASE = { para_ti: ['Para ti', 'Trabajas en eso, por la zona y con vehículos suficientes.'], ute: ['Con otra empresa', 'Solo no llegas en vehículos, pero has dicho que vas en UTE.'], lejos: ['Lejos, pero podría compensar', 'Suele presentarse una sola empresa y el lote es grande.'] };
+  P.parati = () => {
+    const l = E.datos.para_ti, y = E.yo || E.ejemplo, f = E.formulario;
+    const tres = (n, t) => H`<label>${t}<select name="${n}">${opciones([['', 'No lo he dicho'], ['si', 'Sí'], ['no', 'No']], y[n] == null ? '' : y[n] ? 'si' : 'no')}</select></label>`;
+    const marca = (n, lista, van) => H`<div class="fichas">${lista.map((x) => H`<label><input type="checkbox" name="${n}" value="${x.id ?? x}" ${van.includes(x.id ?? x) && crudo('checked')}><span>${x.nombre ?? x}</span></label>`)}</div>`;
+    const op = y.tipo_empresa === 'operador';
+    return H`<h1>Para tu empresa</h1><p class="ent">Los concursos y las ayudas abiertos que encajan con lo que haces, dónde trabajas y los vehículos que tienes.</p>
+      ${op && H`<details class="mas" ${!y.trabaja_en?.length && y.ute == null && crudo('open')}><summary>Tu empresa: ${[f.flota.find((x) => x.id === y.flota)?.nombre.toLowerCase(), [y.provincia, ...(y.trabaja_en || [])].join(', ')].filter(Boolean).join(' · ')}</summary>
+        <form data-form="perfil"><div class="campos">${H`<label>Cuántos vehículos tenéis<select name="flota">${opciones(f.flota.map((x) => [x.id, x.nombre]), y.flota)}</select></label>`}${tres('adaptados', '¿Tenéis vehículos adaptados?')}${tres('ute', '¿Vais con otras empresas, en UTE?')}
+          <fieldset class="ancho"><legend>Qué hacéis</legend>${marca('segmentos', f.segmentos, y.segmentos)}</fieldset>
+          <details class="ancho"><summary>Otras provincias donde trabajáis</summary>${marca('trabaja_en', f.provincias.filter((x) => x !== y.provincia && x !== 'Fuera de España'), y.trabaja_en || [])}</details>
+          <label class="casilla ancho"><input type="checkbox" name="novedades" ${y.novedades && crudo('checked')}><span>${f.permisos.novedades}</span></label></div>
+          <div class="pasa"><button class="si">Guardar</button></div>${dice}</form></details>`}
+      ${l.length === 0 && H`<p>Hoy no hay nada abierto que encaje. Lo miramos cada mañana. Mientras, tienes <a href="#concursos">todos los concursos</a>.</p>`}
+      ${Object.entries(CLASE).map(([v, [t, q]]) => { const van = l.filter((o) => o.encaje.veredicto === v); return van.length > 0 && H`<h2>${t} (${van.length})</h2>${(op || v !== 'para_ti') && H`<p class="peq">${q}</p>`}<ul class="filas">${van.map((o) => H`<li><div><h3>${fuera(o.url, o.titulo, `concurso:${o.cierre || 'ayuda'}`)}</h3><p class="peq">${o.organo}</p>
+        <ul class="peq">${o.encaje.motivos.map((m) => H`<li>${m}</li>`)}${o.encaje.dudas.map((m) => H`<li><b>Míralo:</b> ${m[0].toLowerCase()}${m.slice(1)}</li>`)}</ul></div>
+        <p class="dato">${o.importe ? eur(o.importe) : 'Sin importe'}${o.cierre ? H`<small class="${faltan(o.cierre) <= 7 ? 'urge' : ''}">${plazo(o)}, ${dia(o.cierre)}</small>` : H`<small>${o.plazo || 'plazo en el anuncio'}</small>`}</p></li>`)}</ul>`; })}
+      <p class="peq">Lo decide una regla fija con lo que dice el anuncio y lo que nos cuentas; ninguna inteligencia artificial. Los vehículos calculados por el importe son una estimación nuestra. Comprueba siempre el pliego.</p>`;
+  };
+
   P.normas = () => {
     const f = E.f.normas ||= { texto: '' }, busca = (n) => plano(n.titulo + (n.rango || '')).includes(plano(f.texto));
     const orden = ['critica', 'alta', 'media', 'baja'], nombre = { critica: 'Las que mandan', alta: 'Las que conviene tener a mano' };
@@ -350,12 +371,12 @@
     $('#cabecera').innerHTML = pon(H`<div class="an cab"><a class="marca" href="#hoy"><img src="${window.IQ_LOGO || '/suscriptores/movo.png'}" alt=""><span><b>Transport IQ <i>by movo</i></b><small>${E.modo === 'laboratorio' ? 'Laboratorio' : 'Suscriptores de MOTICIAS'}</small></span></a>
       ${dentro && H`<button type="button" id="abremenu" aria-expanded="false" aria-controls="menu">Menú</button>`}
       ${dentro && y?.correo && H`<details class="cuenta"><summary aria-label="Tu cuenta"><i>${(y.nombre || '?')[0].toUpperCase()}</i><span>${y.nombre} · Suscriptor</span></summary><div><p>${y.nombre} · Suscriptor</p><a href="#cuenta">Tus datos</a><button type="button" data-hace="clave">Contraseña</button><button type="button" data-hace="salir">Salir</button></div></details>`}</div>
-      ${dentro && H`<nav class="an" id="menu" aria-label="Secciones">${VISTAS.map(([v, t]) => H`<a href="#${v}" ${v === vista && crudo('aria-current="page"')}>${t}</a>`)}</nav>`}
+      ${dentro && H`<nav class="an" id="menu" aria-label="Secciones">${VISTAS.filter(([v]) => v !== 'parati' || E.datos.para_ti).map(([v, t]) => H`<a href="#${v}" ${v === vista && crudo('aria-current="page"')}>${t}</a>`)}</nav>`}
       ${E.aviso && H`<div class="aviso"><div class="an"><p>${E.modo === 'previa' && H`<b>Vista previa: solo la ves tú.</b> ${vista === 'puerta' ? H`<a href="#hoy">Ver el panel</a>` : H`<a href="#puerta">Ver la entrada</a>`} · `}${E.modo === 'laboratorio' && H`<b>Prototipo con datos reales del ${diaLargo(E.datos.dia)}.</b> `}${E.aviso}</p></div></div>`}`);
   }
   function pinta(foco = true) {
     const [vista, sub] = decodeURIComponent(location.hash.slice(1)).split('/');
-    const v = E.modo === 'puerta' ? 'puerta' : P[vista] && (vista !== 'puerta' || E.modo === 'previa') && (vista !== 'cuenta' || E.yo?.correo) ? vista : 'hoy';
+    const v = E.modo === 'puerta' ? 'puerta' : P[vista] && (vista !== 'puerta' || E.modo === 'previa') && (vista !== 'cuenta' || E.yo?.correo) && (vista !== 'parati' || E.datos.para_ti) ? vista : 'hoy';
     cabecera(v);
     $('#contenido').innerHTML = pon(H`${P[v](v === 'puerta' && vista !== 'puerta' ? '' : sub)}${!['puerta', 'cuenta'].includes(v) && deseo()}`);
     $$('[data-graf]').forEach(dibuja);
@@ -381,6 +402,8 @@
     avisa(form, '');
     try { await hacer(); } catch (e) { avisa(form, e.message, true); } finally { if (b) b.disabled = false; }
   }
+  const sinAvisos = () => H`<div class="puerta"><section><h1>Dejar de recibir avisos</h1><p class="ent">No te mandaremos más correos con oportunidades ni novedades. Tu cuenta sigue igual.</p></section>
+    <section class="panel"><form data-form="sinavisos"><div class="pasa"><button class="si">No quiero más avisos</button></div>${dice}</form></section></div>`;
   const enPrueba = () => { if (E.modo !== 'puerta' && E.modo !== 'dentro') throw new Error('Aquí no se envía nada: es una vista previa.'); };
 
   // ---------------------------------------------------------------- acciones
@@ -393,6 +416,13 @@
       apunta('informe', segmentos.join(','));
       pinta(false); $('.informe').scrollIntoView({ behavior: 'smooth' });
     },
+    perfil: async (f) => {
+      enPrueba();
+      const s = new FormData(f);
+      const r = await pide('perfil', { ...Object.fromEntries(s), segmentos: s.getAll('segmentos'), trabaja_en: s.getAll('trabaja_en'), novedades: s.has('novedades') });
+      await abre(); const nuevo = $('[data-form=perfil]'); nuevo.closest('details').open = true; avisa(nuevo, r.mensaje);
+    },
+    sinavisos: async (f) => { const r = await pide('sinavisos', { enlace: E.enlace }); f.outerHTML = pon(H`<p role="status">${r.mensaje}</p>`); },
     entrar: async (f) => { enPrueba(); await pide('entrar', { correo: f.correo.value, clave: f.clave.value }); await abre(); },
     usar: async (f) => {
       const r = await pide('usar', { enlace: E.enlace, ...(f.clave && { clave: f.clave.value }) });
@@ -454,7 +484,7 @@
     if (c.name === 'tipo_empresa') { const l = $('[data-flota]'); l.hidden = c.value !== 'operador'; }
   });
   window.addEventListener('hashchange', () => {
-    if (location.hash.startsWith('#enlace=')) return arranca();
+    if (/^#(enlace|sinavisos)=/.test(location.hash)) return arranca();
     if (!E.enlace) pinta();
   });
   let giro;
@@ -467,15 +497,15 @@
     pinta();
   }
   async function abre() {
-    const { yo, aviso_prueba: aviso } = await pide('yo');
-    E.aviso = aviso;
+    const { yo, formulario, aviso_prueba: aviso } = await pide('yo');
+    Object.assign(E, { aviso, formulario });
     entra('dentro', yo, await pide('paquete'));
   }
-  async function previa() {        // con todo apagado, el superadministrador lo ve con su sesión del gestor
+  async function previa() {        // apagado o con ?previa=1, el superadministrador lo ve todo con su sesión del gestor
     const r = await fetch('/api/gestor?a=iq_previa').catch(() => null);
     if (!r?.ok) return false;
     const d = await r.json();
-    Object.assign(E, { formulario: d.formulario, muestra: d.muestra, aviso: d.formulario.aviso_prueba });
+    Object.assign(E, { formulario: d.formulario, muestra: d.muestra, ejemplo: d.ejemplo, aviso: d.formulario.aviso_prueba });
     entra('previa', null, d.paquete);
     return true;
   }
@@ -487,6 +517,13 @@
       cabecera('puerta'); $('#contenido').innerHTML = pon(conEnlace());
       return;
     }
+    if (location.hash.startsWith('#sinavisos=')) {
+      E.enlace = location.hash.slice(11);
+      history.replaceState(null, '', location.pathname);
+      cabecera('puerta'); $('#contenido').innerHTML = pon(sinAvisos());
+      return;
+    }
+    if (new URLSearchParams(location.search).has('previa') && await previa()) return;
     try { await abre(); } catch (e) {
       try {
         if (e.estado === 503 && await previa()) return;

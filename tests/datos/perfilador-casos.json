@@ -1,0 +1,1543 @@
+[
+ {
+  "caso": "Rainer: 20 autobuses en Barcelona, para uno de Barcelona que los tiene",
+  "perfil": {
+   "actividades": [
+    "escolar",
+    "discrecional"
+   ],
+   "provincias": [
+    "Barcelona"
+   ],
+   "comunidades": [],
+   "vehiculos": {
+    "min": 30,
+    "max": 30
+   },
+   "adaptados": null,
+   "ute": null
+  },
+  "oportunidad": {
+   "comunidad": "Cataluña",
+   "parecidos": null,
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "escolar",
+    "capacidad": {
+     "min": 20,
+     "max": 25,
+     "de": "anuncio"
+    },
+    "provincias": [
+     "Barcelona"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Girona",
+     "Lleida",
+     "Tarragona"
+    ],
+    "lotes": 1,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "para_ti",
+   "por": null,
+   "cerca": 3,
+   "faltan": 0,
+   "motivos": [
+    "Es de transporte escolar, lo tuyo",
+    "Es en Barcelona, tu provincia",
+    "Las rutas del anuncio piden entre 20 y 25 vehículos"
+   ],
+   "dudas": []
+  }
+ },
+ {
+  "caso": "Rainer: ese mismo no sale a uno de Málaga",
+  "perfil": {
+   "actividades": [
+    "escolar",
+    "discrecional"
+   ],
+   "provincias": [
+    "Málaga"
+   ],
+   "comunidades": [],
+   "vehiculos": {
+    "min": 30,
+    "max": 30
+   },
+   "adaptados": null,
+   "ute": null
+  },
+  "oportunidad": {
+   "comunidad": "Cataluña",
+   "parecidos": null,
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "escolar",
+    "capacidad": {
+     "min": 20,
+     "max": 25,
+     "de": "anuncio"
+    },
+    "provincias": [
+     "Barcelona"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Girona",
+     "Lleida",
+     "Tarragona"
+    ],
+    "lotes": 1,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "no",
+   "por": "lejos",
+   "cerca": 0,
+   "faltan": 0,
+   "motivos": [
+    "Es de transporte escolar, lo tuyo",
+    "Es en Barcelona, lejos de donde trabajas",
+    "Las rutas del anuncio piden entre 20 y 25 vehículos"
+   ],
+   "dudas": []
+  }
+ },
+ {
+  "caso": "Rainer: a uno de Málaga sí, si es muy rentable",
+  "perfil": {
+   "actividades": [
+    "escolar",
+    "discrecional"
+   ],
+   "provincias": [
+    "Málaga"
+   ],
+   "comunidades": [],
+   "vehiculos": {
+    "min": 30,
+    "max": 30
+   },
+   "adaptados": null,
+   "ute": null
+  },
+  "oportunidad": {
+   "comunidad": "Cataluña",
+   "parecidos": {
+    "lotes": 10,
+    "una_oferta": 8
+   },
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "escolar",
+    "capacidad": {
+     "min": 20,
+     "max": 25,
+     "de": "anuncio"
+    },
+    "provincias": [
+     "Barcelona"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Girona",
+     "Lleida",
+     "Tarragona"
+    ],
+    "lotes": 1,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "lejos",
+   "por": null,
+   "cerca": 0,
+   "faltan": 0,
+   "motivos": [
+    "Es de transporte escolar, lo tuyo",
+    "Es en Barcelona, lejos de donde trabajas",
+    "Las rutas del anuncio piden entre 20 y 25 vehículos",
+    "Podría compensar: en los parecidos suele presentarse una sola empresa y el lote es grande"
+   ],
+   "dudas": []
+  }
+ },
+ {
+  "caso": "Rainer: ni a uno de Barcelona con menos",
+  "perfil": {
+   "actividades": [
+    "escolar",
+    "discrecional"
+   ],
+   "provincias": [
+    "Barcelona"
+   ],
+   "comunidades": [],
+   "vehiculos": {
+    "min": 8,
+    "max": 8
+   },
+   "adaptados": null,
+   "ute": null
+  },
+  "oportunidad": {
+   "comunidad": "Cataluña",
+   "parecidos": null,
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "escolar",
+    "capacidad": {
+     "min": 20,
+     "max": 25,
+     "de": "anuncio"
+    },
+    "provincias": [
+     "Barcelona"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Girona",
+     "Lleida",
+     "Tarragona"
+    ],
+    "lotes": 1,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "no",
+   "por": "capacidad",
+   "cerca": 3,
+   "faltan": 12,
+   "motivos": [
+    "Es de transporte escolar, lo tuyo",
+    "Es en Barcelona, tu provincia",
+    "Las rutas del anuncio piden entre 20 y 25 vehículos",
+    "Te faltan al menos 12 vehículos"
+   ],
+   "dudas": []
+  }
+ },
+ {
+  "caso": "Rainer: salvo que vaya en UTE",
+  "perfil": {
+   "actividades": [
+    "escolar",
+    "discrecional"
+   ],
+   "provincias": [
+    "Barcelona"
+   ],
+   "comunidades": [],
+   "vehiculos": {
+    "min": 8,
+    "max": 8
+   },
+   "adaptados": null,
+   "ute": true
+  },
+  "oportunidad": {
+   "comunidad": "Cataluña",
+   "parecidos": null,
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "escolar",
+    "capacidad": {
+     "min": 20,
+     "max": 25,
+     "de": "anuncio"
+    },
+    "provincias": [
+     "Barcelona"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Girona",
+     "Lleida",
+     "Tarragona"
+    ],
+    "lotes": 1,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "ute",
+   "por": null,
+   "cerca": 3,
+   "faltan": 12,
+   "motivos": [
+    "Es de transporte escolar, lo tuyo",
+    "Es en Barcelona, tu provincia",
+    "Las rutas del anuncio piden entre 20 y 25 vehículos",
+    "Te faltan al menos 12 vehículos",
+    "Con otra empresa, en UTE, podrías llegar"
+   ],
+   "dudas": []
+  }
+ },
+ {
+  "caso": "Lejos y sin capacidad: no, aunque compense y vaya en UTE",
+  "perfil": {
+   "actividades": [
+    "escolar",
+    "discrecional"
+   ],
+   "provincias": [
+    "Málaga"
+   ],
+   "comunidades": [],
+   "vehiculos": {
+    "min": 8,
+    "max": 8
+   },
+   "adaptados": null,
+   "ute": true
+  },
+  "oportunidad": {
+   "comunidad": "Cataluña",
+   "parecidos": {
+    "lotes": 10,
+    "una_oferta": 8
+   },
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "escolar",
+    "capacidad": {
+     "min": 20,
+     "max": 25,
+     "de": "anuncio"
+    },
+    "provincias": [
+     "Barcelona"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Girona",
+     "Lleida",
+     "Tarragona"
+    ],
+    "lotes": 1,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "no",
+   "por": "lejos",
+   "cerca": 0,
+   "faltan": 12,
+   "motivos": [
+    "Es de transporte escolar, lo tuyo",
+    "Es en Barcelona, lejos de donde trabajas",
+    "Las rutas del anuncio piden entre 20 y 25 vehículos",
+    "Te faltan al menos 12 vehículos"
+   ],
+   "dudas": []
+  }
+ },
+ {
+  "caso": "Lejos: el lote pequeño no compensa",
+  "perfil": {
+   "actividades": [
+    "escolar",
+    "discrecional"
+   ],
+   "provincias": [
+    "Málaga"
+   ],
+   "comunidades": [],
+   "vehiculos": {
+    "min": 30,
+    "max": 30
+   },
+   "adaptados": null,
+   "ute": null
+  },
+  "oportunidad": {
+   "comunidad": "Cataluña",
+   "parecidos": {
+    "lotes": 10,
+    "una_oferta": 8
+   },
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "escolar",
+    "capacidad": {
+     "min": 20,
+     "max": 25,
+     "de": "anuncio"
+    },
+    "provincias": [
+     "Barcelona"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Girona",
+     "Lleida",
+     "Tarragona"
+    ],
+    "lotes": 1,
+    "importe_lote": 200000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "no",
+   "por": "lejos",
+   "cerca": 0,
+   "faltan": 0,
+   "motivos": [
+    "Es de transporte escolar, lo tuyo",
+    "Es en Barcelona, lejos de donde trabajas",
+    "Las rutas del anuncio piden entre 20 y 25 vehículos"
+   ],
+   "dudas": []
+  }
+ },
+ {
+  "caso": "Provincia vecina",
+  "perfil": {
+   "actividades": [
+    "escolar",
+    "discrecional"
+   ],
+   "provincias": [
+    "Girona"
+   ],
+   "comunidades": [],
+   "vehiculos": {
+    "min": 30,
+    "max": 30
+   },
+   "adaptados": null,
+   "ute": null
+  },
+  "oportunidad": {
+   "comunidad": "Cataluña",
+   "parecidos": null,
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "escolar",
+    "capacidad": {
+     "min": 20,
+     "max": 25,
+     "de": "anuncio"
+    },
+    "provincias": [
+     "Barcelona"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Girona",
+     "Lleida",
+     "Tarragona"
+    ],
+    "lotes": 1,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "para_ti",
+   "por": null,
+   "cerca": 2,
+   "faltan": 0,
+   "motivos": [
+    "Es de transporte escolar, lo tuyo",
+    "Es en Barcelona, al lado de tu provincia",
+    "Las rutas del anuncio piden entre 20 y 25 vehículos"
+   ],
+   "dudas": []
+  }
+ },
+ {
+  "caso": "Misma comunidad, sin ser vecina",
+  "perfil": {
+   "actividades": [
+    "escolar",
+    "discrecional"
+   ],
+   "provincias": [
+    "Huelva"
+   ],
+   "comunidades": [],
+   "vehiculos": {
+    "min": 30,
+    "max": 30
+   },
+   "adaptados": null,
+   "ute": null
+  },
+  "oportunidad": {
+   "comunidad": "Andalucía",
+   "parecidos": null,
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "escolar",
+    "capacidad": {
+     "min": 20,
+     "max": 25,
+     "de": "anuncio"
+    },
+    "provincias": [
+     "Almería"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Granada",
+     "Murcia"
+    ],
+    "lotes": 1,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "para_ti",
+   "por": null,
+   "cerca": 1,
+   "faltan": 0,
+   "motivos": [
+    "Es de transporte escolar, lo tuyo",
+    "Es en Almería, en tu comunidad",
+    "Las rutas del anuncio piden entre 20 y 25 vehículos"
+   ],
+   "dudas": []
+  }
+ },
+ {
+  "caso": "Trabaja en toda la comunidad",
+  "perfil": {
+   "actividades": [
+    "escolar",
+    "discrecional"
+   ],
+   "provincias": [],
+   "comunidades": [
+    "Cataluña"
+   ],
+   "vehiculos": {
+    "min": 30,
+    "max": 30
+   },
+   "adaptados": null,
+   "ute": null
+  },
+  "oportunidad": {
+   "comunidad": "Cataluña",
+   "parecidos": null,
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "escolar",
+    "capacidad": {
+     "min": 20,
+     "max": 25,
+     "de": "anuncio"
+    },
+    "provincias": [
+     "Barcelona"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Girona",
+     "Lleida",
+     "Tarragona"
+    ],
+    "lotes": 1,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "para_ti",
+   "por": null,
+   "cerca": 1,
+   "faltan": 0,
+   "motivos": [
+    "Es de transporte escolar, lo tuyo",
+    "Es en Barcelona, en tu comunidad",
+    "Las rutas del anuncio piden entre 20 y 25 vehículos"
+   ],
+   "dudas": []
+  }
+ },
+ {
+  "caso": "El anuncio no dice la provincia",
+  "perfil": {
+   "actividades": [
+    "escolar",
+    "discrecional"
+   ],
+   "provincias": [
+    "Barcelona"
+   ],
+   "comunidades": [],
+   "vehiculos": {
+    "min": 30,
+    "max": 30
+   },
+   "adaptados": null,
+   "ute": null
+  },
+  "oportunidad": {
+   "comunidad": "Cataluña",
+   "parecidos": null,
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "escolar",
+    "capacidad": {
+     "min": 20,
+     "max": 25,
+     "de": "anuncio"
+    },
+    "provincias": null,
+    "provincia_segura": false,
+    "toda_espana": false,
+    "vecinas": [],
+    "lotes": 1,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "para_ti",
+   "por": null,
+   "cerca": 1,
+   "faltan": 0,
+   "motivos": [
+    "Es de transporte escolar, lo tuyo",
+    "Es en Cataluña, tu comunidad",
+    "Las rutas del anuncio piden entre 20 y 25 vehículos"
+   ],
+   "dudas": [
+    "El anuncio no dice la provincia"
+   ]
+  }
+ },
+ {
+  "caso": "El anuncio no dice dónde",
+  "perfil": {
+   "actividades": [
+    "escolar",
+    "discrecional"
+   ],
+   "provincias": [
+    "Barcelona"
+   ],
+   "comunidades": [],
+   "vehiculos": {
+    "min": 30,
+    "max": 30
+   },
+   "adaptados": null,
+   "ute": null
+  },
+  "oportunidad": {
+   "comunidad": null,
+   "parecidos": null,
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "escolar",
+    "capacidad": {
+     "min": 20,
+     "max": 25,
+     "de": "anuncio"
+    },
+    "provincias": null,
+    "provincia_segura": false,
+    "toda_espana": false,
+    "vecinas": [],
+    "lotes": 1,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "para_ti",
+   "por": null,
+   "cerca": 1,
+   "faltan": 0,
+   "motivos": [
+    "Es de transporte escolar, lo tuyo",
+    "Las rutas del anuncio piden entre 20 y 25 vehículos"
+   ],
+   "dudas": [
+    "El anuncio no dice dónde se trabaja"
+   ]
+  }
+ },
+ {
+  "caso": "Toda España",
+  "perfil": {
+   "actividades": [
+    "escolar",
+    "discrecional"
+   ],
+   "provincias": [
+    "Málaga"
+   ],
+   "comunidades": [],
+   "vehiculos": {
+    "min": 30,
+    "max": 30
+   },
+   "adaptados": null,
+   "ute": null
+  },
+  "oportunidad": {
+   "comunidad": null,
+   "parecidos": null,
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "escolar",
+    "capacidad": {
+     "min": 20,
+     "max": 25,
+     "de": "anuncio"
+    },
+    "provincias": null,
+    "provincia_segura": false,
+    "toda_espana": true,
+    "vecinas": [],
+    "lotes": 1,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "para_ti",
+   "por": null,
+   "cerca": 1,
+   "faltan": 0,
+   "motivos": [
+    "Es de transporte escolar, lo tuyo",
+    "Es para toda España",
+    "Las rutas del anuncio piden entre 20 y 25 vehículos"
+   ],
+   "dudas": [
+    "Mira en el pliego en qué zonas se trabaja"
+   ]
+  }
+ },
+ {
+  "caso": "Siete lotes: a uno pequeño le caben cuatro",
+  "perfil": {
+   "actividades": [
+    "escolar",
+    "discrecional"
+   ],
+   "provincias": [
+    "Barcelona"
+   ],
+   "comunidades": [],
+   "vehiculos": {
+    "min": 1,
+    "max": 5
+   },
+   "adaptados": null,
+   "ute": null
+  },
+  "oportunidad": {
+   "comunidad": "Cataluña",
+   "parecidos": null,
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "escolar",
+    "capacidad": {
+     "min": 1,
+     "max": 17,
+     "de": "estimado",
+     "lotes": [
+      {
+       "min": 1,
+       "max": 2
+      },
+      {
+       "min": 2,
+       "max": 3
+      },
+      {
+       "min": 3,
+       "max": 4
+      },
+      {
+       "min": 5,
+       "max": 6
+      },
+      {
+       "min": 6,
+       "max": 7
+      },
+      {
+       "min": 9,
+       "max": 10
+      },
+      {
+       "min": 16,
+       "max": 17
+      }
+     ]
+    },
+    "provincias": [
+     "Barcelona"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Girona",
+     "Lleida",
+     "Tarragona"
+    ],
+    "lotes": 7,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "para_ti",
+   "por": null,
+   "cerca": 3,
+   "faltan": 0,
+   "motivos": [
+    "Es de transporte escolar, lo tuyo",
+    "Es en Barcelona, tu provincia",
+    "Son 7 lotes y con tu flota te caben 4"
+   ],
+   "dudas": [
+    "Puedes ir justo: cuenta solo los vehículos que tengas libres a esas horas"
+   ]
+  }
+ },
+ {
+  "caso": "Varios lotes y ninguno le cabe",
+  "perfil": {
+   "actividades": [
+    "escolar",
+    "discrecional"
+   ],
+   "provincias": [
+    "Barcelona"
+   ],
+   "comunidades": [],
+   "vehiculos": {
+    "min": 1,
+    "max": 5
+   },
+   "adaptados": null,
+   "ute": null
+  },
+  "oportunidad": {
+   "comunidad": "Cataluña",
+   "parecidos": null,
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "escolar",
+    "capacidad": {
+     "min": 8,
+     "max": 15,
+     "de": "anuncio",
+     "lotes": [
+      {
+       "min": 8,
+       "max": 9
+      },
+      {
+       "min": 14,
+       "max": 15
+      }
+     ]
+    },
+    "provincias": [
+     "Barcelona"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Girona",
+     "Lleida",
+     "Tarragona"
+    ],
+    "lotes": 2,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "no",
+   "por": "capacidad",
+   "cerca": 3,
+   "faltan": 3,
+   "motivos": [
+    "Es de transporte escolar, lo tuyo",
+    "Es en Barcelona, tu provincia",
+    "Las rutas del anuncio piden entre 8 y 9 vehículos en su lote más pequeño",
+    "Te faltan al menos 3 vehículos"
+   ],
+   "dudas": []
+  }
+ },
+ {
+  "caso": "Más de 150, sin tope",
+  "perfil": {
+   "actividades": [
+    "escolar",
+    "discrecional"
+   ],
+   "provincias": [
+    "Barcelona"
+   ],
+   "comunidades": [],
+   "vehiculos": {
+    "min": 151,
+    "max": null
+   },
+   "adaptados": null,
+   "ute": null
+  },
+  "oportunidad": {
+   "comunidad": "Cataluña",
+   "parecidos": null,
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "escolar",
+    "capacidad": {
+     "min": 200,
+     "max": 240,
+     "de": "estimado"
+    },
+    "provincias": [
+     "Barcelona"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Girona",
+     "Lleida",
+     "Tarragona"
+    ],
+    "lotes": 1,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "para_ti",
+   "por": null,
+   "cerca": 3,
+   "faltan": 0,
+   "motivos": [
+    "Es de transporte escolar, lo tuyo",
+    "Es en Barcelona, tu provincia",
+    "Por su importe, calculamos que pide entre 200 y 240 vehículos"
+   ],
+   "dudas": [
+    "Puedes ir justo: cuenta solo los vehículos que tengas libres a esas horas"
+   ]
+  }
+ },
+ {
+  "caso": "Sin decir la flota",
+  "perfil": {
+   "actividades": [
+    "escolar",
+    "discrecional"
+   ],
+   "provincias": [
+    "Barcelona"
+   ],
+   "comunidades": [],
+   "vehiculos": null,
+   "adaptados": null,
+   "ute": null
+  },
+  "oportunidad": {
+   "comunidad": "Cataluña",
+   "parecidos": null,
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "escolar",
+    "capacidad": {
+     "min": 20,
+     "max": 25,
+     "de": "anuncio"
+    },
+    "provincias": [
+     "Barcelona"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Girona",
+     "Lleida",
+     "Tarragona"
+    ],
+    "lotes": 1,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "para_ti",
+   "por": null,
+   "cerca": 3,
+   "faltan": 0,
+   "motivos": [
+    "Es de transporte escolar, lo tuyo",
+    "Es en Barcelona, tu provincia"
+   ],
+   "dudas": [
+    "Dinos cuántos vehículos tienes y te diremos si te cabe"
+   ]
+  }
+ },
+ {
+  "caso": "Sin capacidad en el anuncio",
+  "perfil": {
+   "actividades": [
+    "escolar",
+    "discrecional"
+   ],
+   "provincias": [
+    "Barcelona"
+   ],
+   "comunidades": [],
+   "vehiculos": {
+    "min": 5,
+    "max": 5
+   },
+   "adaptados": null,
+   "ute": null
+  },
+  "oportunidad": {
+   "comunidad": "Cataluña",
+   "parecidos": null,
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "escolar",
+    "capacidad": null,
+    "provincias": [
+     "Barcelona"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Girona",
+     "Lleida",
+     "Tarragona"
+    ],
+    "lotes": 1,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "para_ti",
+   "por": null,
+   "cerca": 3,
+   "faltan": 0,
+   "motivos": [
+    "Es de transporte escolar, lo tuyo",
+    "Es en Barcelona, tu provincia"
+   ],
+   "dudas": [
+    "El anuncio no permite saber cuántos vehículos hacen falta"
+   ]
+  }
+ },
+ {
+  "caso": "Otra actividad",
+  "perfil": {
+   "actividades": [
+    "publico"
+   ],
+   "provincias": [
+    "Barcelona"
+   ],
+   "comunidades": [],
+   "vehiculos": {
+    "min": 30,
+    "max": 30
+   },
+   "adaptados": null,
+   "ute": null
+  },
+  "oportunidad": {
+   "comunidad": "Cataluña",
+   "parecidos": null,
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "escolar",
+    "capacidad": {
+     "min": 20,
+     "max": 25,
+     "de": "anuncio"
+    },
+    "provincias": [
+     "Barcelona"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Girona",
+     "Lleida",
+     "Tarragona"
+    ],
+    "lotes": 1,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "no",
+   "por": "actividad",
+   "cerca": 0,
+   "faltan": 0,
+   "motivos": [],
+   "dudas": []
+  }
+ },
+ {
+  "caso": "A demanda es transporte público",
+  "perfil": {
+   "actividades": [
+    "publico"
+   ],
+   "provincias": [
+    "Barcelona"
+   ],
+   "comunidades": [],
+   "vehiculos": {
+    "min": 30,
+    "max": 30
+   },
+   "adaptados": null,
+   "ute": null
+  },
+  "oportunidad": {
+   "comunidad": "Cataluña",
+   "parecidos": null,
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "demanda",
+    "capacidad": {
+     "min": 20,
+     "max": 25,
+     "de": "anuncio"
+    },
+    "provincias": [
+     "Barcelona"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Girona",
+     "Lleida",
+     "Tarragona"
+    ],
+    "lotes": 1,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "para_ti",
+   "por": null,
+   "cerca": 3,
+   "faltan": 0,
+   "motivos": [
+    "Es de transporte a demanda, lo tuyo",
+    "Es en Barcelona, tu provincia",
+    "Las rutas del anuncio piden entre 20 y 25 vehículos"
+   ],
+   "dudas": []
+  }
+ },
+ {
+  "caso": "Adaptado sin saber si los tiene",
+  "perfil": {
+   "actividades": [
+    "escolar",
+    "discrecional"
+   ],
+   "provincias": [
+    "Barcelona"
+   ],
+   "comunidades": [],
+   "vehiculos": {
+    "min": 30,
+    "max": 30
+   },
+   "adaptados": null,
+   "ute": null
+  },
+  "oportunidad": {
+   "comunidad": "Cataluña",
+   "parecidos": null,
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "adaptado",
+    "capacidad": {
+     "min": 20,
+     "max": 25,
+     "de": "anuncio"
+    },
+    "provincias": [
+     "Barcelona"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Girona",
+     "Lleida",
+     "Tarragona"
+    ],
+    "lotes": 1,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "para_ti",
+   "por": null,
+   "cerca": 3,
+   "faltan": 0,
+   "motivos": [
+    "Es de transporte adaptado",
+    "Es en Barcelona, tu provincia",
+    "Las rutas del anuncio piden entre 20 y 25 vehículos"
+   ],
+   "dudas": [
+    "Pide vehículos adaptados: comprueba que tienes los que hacen falta"
+   ]
+  }
+ },
+ {
+  "caso": "Adaptado y no los tiene",
+  "perfil": {
+   "actividades": [
+    "escolar",
+    "discrecional"
+   ],
+   "provincias": [
+    "Barcelona"
+   ],
+   "comunidades": [],
+   "vehiculos": {
+    "min": 30,
+    "max": 30
+   },
+   "adaptados": false,
+   "ute": null
+  },
+  "oportunidad": {
+   "comunidad": "Cataluña",
+   "parecidos": null,
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "adaptado",
+    "capacidad": {
+     "min": 20,
+     "max": 25,
+     "de": "anuncio"
+    },
+    "provincias": [
+     "Barcelona"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Girona",
+     "Lleida",
+     "Tarragona"
+    ],
+    "lotes": 1,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "no",
+   "por": "actividad",
+   "cerca": 0,
+   "faltan": 0,
+   "motivos": [],
+   "dudas": []
+  }
+ },
+ {
+  "caso": "Taxi no es autobús",
+  "perfil": {
+   "actividades": [
+    "escolar",
+    "discrecional"
+   ],
+   "provincias": [
+    "Barcelona"
+   ],
+   "comunidades": [],
+   "vehiculos": {
+    "min": 30,
+    "max": 30
+   },
+   "adaptados": null,
+   "ute": null
+  },
+  "oportunidad": {
+   "comunidad": "Cataluña",
+   "parecidos": null,
+   "necesita": {
+    "sector": "taxi",
+    "actividad": "taxi",
+    "capacidad": null,
+    "provincias": [
+     "Barcelona"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Girona",
+     "Lleida",
+     "Tarragona"
+    ],
+    "lotes": 1,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "no",
+   "por": "actividad",
+   "cerca": 0,
+   "faltan": 0,
+   "motivos": [],
+   "dudas": []
+  }
+ },
+ {
+  "caso": "Consultoría",
+  "perfil": {
+   "actividades": [
+    "consultoria"
+   ],
+   "provincias": [
+    "Barcelona"
+   ]
+  },
+  "oportunidad": {
+   "comunidad": "Cataluña",
+   "parecidos": null,
+   "necesita": {
+    "sector": "consultoria",
+    "actividad": "consultoria",
+    "capacidad": null,
+    "provincias": [
+     "Barcelona"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Girona",
+     "Lleida",
+     "Tarragona"
+    ],
+    "lotes": 1,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "para_ti",
+   "por": null,
+   "cerca": 3,
+   "faltan": 0,
+   "motivos": [
+    "Es de consultoría, lo tuyo",
+    "Es en Barcelona, tu provincia"
+   ],
+   "dudas": []
+  }
+ },
+ {
+  "caso": "Ayuda para autobús, en su comunidad",
+  "perfil": {
+   "actividades": [
+    "escolar",
+    "discrecional"
+   ],
+   "provincias": [
+    "Barcelona"
+   ],
+   "comunidades": [],
+   "vehiculos": {
+    "min": 5,
+    "max": 5
+   },
+   "adaptados": null,
+   "ute": null
+  },
+  "oportunidad": {
+   "comunidad": "Cataluña",
+   "parecidos": null,
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "ayuda",
+    "capacidad": null,
+    "provincias": null,
+    "provincia_segura": false,
+    "toda_espana": false,
+    "vecinas": [],
+    "lotes": 1,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "para_ti",
+   "por": null,
+   "cerca": 1,
+   "faltan": 0,
+   "motivos": [
+    "Es una ayuda para empresas de autobús",
+    "Es en Cataluña, tu comunidad"
+   ],
+   "dudas": [
+    "El anuncio no dice la provincia"
+   ]
+  }
+ },
+ {
+  "caso": "Ayuda lejos: nunca",
+  "perfil": {
+   "actividades": [
+    "escolar",
+    "discrecional"
+   ],
+   "provincias": [
+    "Málaga"
+   ],
+   "comunidades": [],
+   "vehiculos": {
+    "min": 30,
+    "max": 30
+   },
+   "adaptados": null,
+   "ute": null
+  },
+  "oportunidad": {
+   "comunidad": "Cataluña",
+   "parecidos": {
+    "lotes": 10,
+    "una_oferta": 10
+   },
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "ayuda",
+    "capacidad": null,
+    "provincias": [
+     "Barcelona"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Girona",
+     "Lleida",
+     "Tarragona"
+    ],
+    "lotes": 1,
+    "importe_lote": 3000000,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "no",
+   "por": "lejos",
+   "cerca": 0,
+   "faltan": 0,
+   "motivos": [
+    "Es una ayuda para empresas de autobús",
+    "Es en Barcelona, lejos de donde trabajas"
+   ],
+   "dudas": []
+  }
+ },
+ {
+  "caso": "Acuerdo marco",
+  "perfil": {
+   "actividades": [
+    "escolar",
+    "discrecional"
+   ],
+   "provincias": [
+    "Barcelona"
+   ],
+   "comunidades": [],
+   "vehiculos": {
+    "min": 30,
+    "max": 30
+   },
+   "adaptados": null,
+   "ute": null
+  },
+  "oportunidad": {
+   "comunidad": "Cataluña",
+   "parecidos": null,
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "escolar",
+    "capacidad": {
+     "min": 20,
+     "max": 25,
+     "de": "anuncio"
+    },
+    "provincias": [
+     "Barcelona"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Girona",
+     "Lleida",
+     "Tarragona"
+    ],
+    "lotes": 1,
+    "importe_lote": 3000000,
+    "marco": true
+   }
+  },
+  "encaje": {
+   "veredicto": "para_ti",
+   "por": null,
+   "cerca": 3,
+   "faltan": 0,
+   "motivos": [
+    "Es de transporte escolar, lo tuyo",
+    "Es en Barcelona, tu provincia",
+    "Las rutas del anuncio piden entre 20 y 25 vehículos"
+   ],
+   "dudas": [
+    "Es un acuerdo marco: entrar no garantiza trabajo"
+   ]
+  }
+ }
+]

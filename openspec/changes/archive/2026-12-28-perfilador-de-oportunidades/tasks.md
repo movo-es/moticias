@@ -1,0 +1,5 @@
+- [x] El encaje y sus casos comunes (`python3 -I tests/test_perfilador.py`)
+- [x] «Para ti», perfil, avisos y enlace para dejarlos (`python3 -I tests/test_iq.py`)
+- [x] Recorrido en un navegador a 390 y 1.280 px con los 59 concursos del día, encendido, apagado y en vista previa
+- [x] Migración 025, aplicada por el robot al fusionar
+- [x] Spec viva, CLAUDE.md y PENDIENTE

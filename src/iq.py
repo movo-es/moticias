@@ -107,13 +107,26 @@ def atrasada(momento, bd=None, desde=17):
     return None if dia >= momento.date().isoformat() else "la lectura de hoy no ha llegado; la última es del %s (GitHub, movo-es/conocimiento, «Transport IQ · lectura diaria»)" % dia
 
 
-def para_suscriptor(p, c=None):
+def para_suscriptor(p, c=None, s=None):
     """Lo que ve quien se suscribe: todo menos los modelos que aún están en el laboratorio de MOVO.
-    «Para quién es» cada concurso solo sale con `transport_iq.para_quien` encendido."""
-    q, ve = dict(p), (c or config()).get("para_quien") is True
-    q["concursos"] = [k if ve else {a: b for a, b in k.items() if a not in ("para_quien", "parecidos")} for k in p.get("concursos") or []]
+    «Para quién es» cada concurso solo sale con `transport_iq.para_quien` encendido; «Para ti», con `para_ti` y solo a quien puede presentarse."""
+    c = c or config()
+    q, fuera = dict(p), {"necesita"} | (set() if c.get("para_quien") is True else {"para_quien", "parecidos"})
+    q["concursos"] = [{a: b for a, b in k.items() if a not in fuera} for k in p.get("concursos") or []]
+    q.pop("ayudas", None)
+    if c.get("para_ti") is True and s:
+        suyas = para_ti(p, s)
+        if suyas is not None:
+            q["para_ti"] = [{a: b for a, b in k.items() if a not in fuera} for k in suyas]
     q["modelos"] = [m for m in p.get("modelos") or [] if m.get("fase") == "suscriptor"]
     return q
+
+
+def para_ti(p, s, desde=None):
+    """Los concursos y las ayudas que encajan con esta empresa y siguen abiertos. `None` si no es de las que se presentan (src/perfilador.py)."""
+    import perfilador
+    perfil, desde = perfilador.de_suscriptor(s), desde or ahora().date().isoformat()
+    return None if perfil is None else perfilador.para(perfil, [o for k in ("concursos", "ayudas") for o in p.get(k) or [] if (o.get("cierre") or "9") >= desde])
 
 
 def formulario(c):
@@ -125,7 +138,8 @@ def formulario(c):
 def previa(c=None, bd=None):
     """Todo, también los modelos del laboratorio y aunque esté apagado. Solo la pide el gestor, con la sesión del superadministrador."""
     p = paquete(bd)
-    return {"paquete": p, "muestra": muestra(p), "formulario": formulario(c or config())}
+    ejemplo = (c or config())["para_ti_ejemplo"]      # una empresa inventada, para ver «Para ti» antes de encenderlo
+    return {"paquete": dict(p, para_ti=para_ti(p, ejemplo)), "ejemplo": ejemplo, "muestra": muestra(p), "formulario": formulario(c or config())}
 
 
 def para_la_web(c=None, ver=False):
@@ -201,7 +215,7 @@ def _de_enlace(valor, tipos, bd):
 
 
 # ---------- correos ----------
-def _correo(para, asunto, parrafos, boton=None, enviar=None):
+def _correo(para, asunto, parrafos, boton=None, enviar=None, pie="Si no has sido tú, no hagas nada."):
     E = html.escape
     cuerpo = "".join("<p>%s</p>" % p for p in parrafos)
     if boton:
@@ -210,7 +224,7 @@ def _correo(para, asunto, parrafos, boton=None, enviar=None):
     cuerpo = ('<div style="font-family:Arial,sans-serif;font-size:16px;line-height:1.5;color:#14202e;max-width:560px">'
               '<p style="font-size:13px;color:#5b6675;margin:0 0 18px"><b style="color:#12329b">Transport IQ</b> <i>by movo</i> · en MOTICIAS</p>'
               + cuerpo + '<p style="font-size:12px;color:#5b6675;border-top:1px solid #d9dfe8;padding-top:12px;margin-top:26px">Avionline S.L. · MOTICIAS · '
-              '<a href="https://www.moticias.com/privacidad/" style="color:#5b6675">Privacidad</a>. Si no has sido tú, no hagas nada.</p></div>')
+              '<a href="https://www.moticias.com/privacidad/" style="color:#5b6675">Privacidad</a>. ' + pie + '</p></div>')
     if enviar:
         return enviar(asunto, cuerpo, [para])
     import menciones as M
@@ -369,11 +383,82 @@ def usar_enlace(valor, clave=None, bd=None):
 
 
 # ---------- dentro ----------
-VISIBLE = ("nombre", "correo", "telefono", "cargo", "funcion", "empresa", "nif", "web", "tipo_empresa", "plantilla", "flota", "provincia", "segmentos", "intereses", "creado_at")
+VISIBLE = ("nombre", "correo", "telefono", "cargo", "funcion", "empresa", "nif", "web", "tipo_empresa", "plantilla", "flota", "provincia", "segmentos", "intereses", "creado_at",
+           "trabaja_en", "adaptados", "ute")
 
 
-def mis_datos(s):
-    return {k: s.get(k) for k in VISIBLE}
+def mis_datos(s, bd=None):
+    return dict({k: s.get(k) for k in VISIBLE}, novedades=bool(s and _quiere_avisos(s["id"], _bd(bd))))
+
+
+# ---------- «Para ti»: el perfil y los avisos (cambio perfilador-de-oportunidades) ----------
+def _quiere_avisos(quien, bd):
+    """El permiso es de solo añadir: vale el último que dio o quitó."""
+    dichos = sorted(bd.leer("iq_permisos", suscriptor="eq." + str(quien), permiso="eq.novedades", select="*"), key=lambda x: x["creado_at"])
+    return bool(dichos and dichos[-1]["dado"])
+
+
+def _apunta_avisos(quien, dado, c, bd):
+    if _quiere_avisos(quien, bd) != dado:
+        bd.insertar("iq_permisos", [{"suscriptor": quien, "permiso": "novedades", "dado": dado, "texto": c["formulario"]["permisos"]["novedades"], "version": c["version"]}])
+
+
+def guardar_perfil(s, d, c=None, bd=None):
+    """Lo que la empresa corrige de sí misma en «Para ti»: qué hace, cuántos vehículos, dónde trabaja, adaptados y UTE."""
+    c, bd = c or config(), _bd(bd)
+    if c.get("para_ti") is not True:
+        raise Error(503, "Esto todavía no está abierto.")
+    f, tres = c["formulario"], {"si": True, "no": False}
+    lista = lambda k: d.get(k) if isinstance(d.get(k), list) else []
+    cambios = {"segmentos": [x["id"] for x in f["segmentos"] if x["id"] in lista("segmentos")], "flota": _del_catalogo(d.get("flota"), f["flota"]) or s.get("flota"),
+               "trabaja_en": [x for x in f["provincias"] if x in lista("trabaja_en") and x != s.get("provincia")],
+               "adaptados": tres.get(d.get("adaptados")), "ute": tres.get(d.get("ute"))}
+    if not cambios["segmentos"]:
+        raise Error(400, "Elige al menos un tipo de transporte.")
+    s = bd.actualizar("iq_suscriptores", {"id": "eq." + s["id"]}, cambios)[0]
+    _apunta_avisos(s["id"], _si(d.get("novedades")), c, bd)
+    return {"ok": True, "mensaje": "Guardado. La lista de abajo ya es la de tu empresa."}
+
+
+def sin_avisos(valor, c=None, bd=None):
+    """El enlace «Dejar de recibir estos avisos» de cada correo: sin contraseña y sin caducidad."""
+    d = _abrir(valor)
+    if not d or d.get("t") != "sinavisos":
+        raise Error(400, "Este enlace no vale. Entra en tu cuenta y quita los avisos en «Para ti».")
+    _apunta_avisos(d["id"], False, c or config(), _bd(bd))
+    return {"ok": True, "mensaje": "Hecho: no te mandaremos más avisos. Tu cuenta sigue igual."}
+
+
+AVISOS_POR_CORREO, DIAS_PARA_PREPARAR = 5, 5
+
+
+def avisar(c=None, bd=None, enviar=None, hoy=None):
+    """La pasada de los avisos: a cada suscriptor que los pidió, un correo como mucho con lo nuevo que es para su empresa. Lo avisado no se repite."""
+    c, bd, hoy = c or config(), _bd(bd), hoy or ahora().date()
+    if not (activo(c) and c.get("para_ti") is True and c.get("para_ti_correo") is True):
+        return {"ok": True, "nota": "apagado"}
+    p, r, E = paquete(bd), {"ok": True, "correos": 0, "fallos": 0}, html.escape
+    for s in bd.leer("iq_suscriptores", estado="eq.activo", select="*", limit="5000"):
+        suyas = para_ti(p, s, (hoy + datetime.timedelta(days=DIAS_PARA_PREPARAR)).isoformat())
+        if not suyas or not _quiere_avisos(s["id"], bd):
+            continue
+        ya = {x["url"] for x in bd.leer("iq_avisos", suscriptor="eq." + str(s["id"]), select="url", limit="5000")}
+        nuevas = [o for o in suyas if o["url"] not in ya]
+        if not nuevas:
+            continue
+        van = ["<b>%s</b><br>%s%s<br><span style=\"color:#5b6675\">%s</span>" % (
+            E(o["titulo"]), E(o.get("organo") or ""), " · cierra el %s" % "-".join(reversed(o["cierre"].split("-"))) if o.get("cierre") else "", E(". ".join(o["encaje"]["motivos"]) + "."))
+            for o in nuevas[:AVISOS_POR_CORREO]]
+        mas = len(nuevas) - len(van)
+        n = "Una oportunidad nueva" if len(nuevas) == 1 else "%d oportunidades nuevas" % len(nuevas)
+        ok, _ = _correo(s["correo"], n + " para tu empresa", ["Hola, %s:" % E(s["nombre"].split()[0]), "Esto ha salido y encaja con lo que nos has contado de tu empresa."] + van
+                        + (["Y %d más en tu panel." % mas] if mas else []) + ["Comprueba siempre el plazo y las condiciones en el anuncio oficial. Es información, no asesoría legal ni fiscal."],
+                        ("Ver lo que es para ti", c["aplicacion"] + "/suscriptores/#parati"), enviar,
+                        '<a href="%s/suscriptores/#sinavisos=%s" style="color:#5b6675">Dejar de recibir estos avisos</a>.' % (c["aplicacion"], _firmar({"t": "sinavisos", "id": s["id"]})))
+        if ok:      # solo lo que de verdad salió: lo demás se intenta en la pasada siguiente
+            bd.insertar("iq_avisos", [{"suscriptor": s["id"], "url": u} for u in dict.fromkeys(o["url"] for o in nuevas)])
+        r["correos" if ok else "fallos"] += 1
+    return r
 
 
 def _evento(bd, quien, tipo, objeto=None):
