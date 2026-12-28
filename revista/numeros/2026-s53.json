@@ -1,0 +1,382 @@
+{
+  "prueba": true,
+  "fecha": "2026-12-28",
+  "desde": "2026-12-21",
+  "hasta": "2026-12-28",
+  "nota": "Todas las piezas se han publicado antes en moticias.com, con la fuente de cada dato enlazada y su fecha. La selección, los titulares cortos y los gráficos de este número son una prueba hecha con IA, sin revisión previa de una persona.",
+  "portada": {
+    "ilustracion": "2026-s53.svg",
+    "antetitulo": "En portada · El carbono de los vuelos largos",
+    "titular": [
+      "Lo que caduca",
+      "el 31"
+    ],
+    "texto": "Termina la excepción que deja fuera del mercado de carbono los vuelos a terceros países. La reforma que debía sustituirla sigue sin aprobar.",
+    "llamadas": [
+      {
+        "k": "La voz del editor",
+        "texto": "La AP-9 necesita una cuenta de salida antes que una sentencia"
+      },
+      {
+        "k": "Tierra",
+        "texto": "Zaragoza: 1.160 millones y una sola oferta"
+      },
+      {
+        "k": "Mar",
+        "texto": "El aeropuerto pide antecedentes; el puerto, un plan"
+      }
+    ],
+    "credito": "Portada: ilustración vectorial propia. El 31 de diciembre termina la excepción de carbono de los vuelos entre el Espacio Económico Europeo y terceros países."
+  },
+  "paginas": [
+    {
+      "tipo": "sumario"
+    },
+    {
+      "tipo": "voz",
+      "pieza": "la-ap-9-necesita-una-cuenta-de-salida-antes-que-una-sentencia-v4kc",
+      "resumen": "Antes de que haya sentencia europea, el Estado debe publicar cuánto cuesta seguir, rescatar o anular la prórroga de la AP-9 y la AP-66."
+    },
+    {
+      "tipo": "cifras",
+      "seccion": "La semana",
+      "titulo": "La semana en seis cifras",
+      "entradilla": "Un contrato de autobús con una sola oferta, una terminal que se encarece antes de empezar y los precios de 2027. Del 21 al 27 de diciembre.",
+      "cifras": [
+        {
+          "pieza": "zaragoza-adjudica-a-avanza-el-autobus-por-1160-millones-n7cv",
+          "numero": "1.160",
+          "unidad": "M€",
+          "texto": "por diez años de autobús urbano en Zaragoza, con una sola oferta",
+          "fuente": "Ayuntamiento de Zaragoza, 23-12-2026"
+        },
+        {
+          "pieza": "aena-vuelve-a-licitar-tenerife-sur-por-580-millones-q8wz",
+          "numero": "580",
+          "unidad": "M€",
+          "texto": "para la terminal de Tenerife Sur, un 25 % más que en el concurso desierto",
+          "fuente": "Consejo de Aena, 22-12-2026"
+        },
+        {
+          "pieza": "adif-adjudica-a-copasa-cuatro-tuneles-de-la-c-5-m6pt",
+          "numero": "89,75",
+          "unidad": "M€",
+          "texto": "por reformar cuatro túneles de la C-5 de Madrid con los trenes circulando",
+          "fuente": "Adjudicación de Adif, conocida el 23-12-2026"
+        },
+        {
+          "pieza": "el-corte-castellon-tarragona-pasa-a-octubre-de-2027-t6wy",
+          "numero": "157",
+          "unidad": "km",
+          "texto": "del Corredor Mediterráneo se cortarán desde octubre de 2027, no desde abril",
+          "fuente": "Catálogos de Adif"
+        },
+        {
+          "pieza": "tarifas-2027-transporte-publico-barcelona-madrid-malaga-t7px",
+          "numero": "4,2",
+          "unidad": "%",
+          "texto": "sube de media el transporte público del área de Barcelona en 2027",
+          "fuente": "ATM, 15-12-2026"
+        },
+        {
+          "pieza": "barcelona-busca-socio-para-electrificar-los-muelles-c4zn",
+          "numero": "30",
+          "unidad": "años",
+          "texto": "durará la concesión para dar electricidad a los buques en el puerto de Barcelona",
+          "fuente": "BOE, 24-12-2026"
+        }
+      ],
+      "mapa": [
+        "zaragoza-adjudica-a-avanza-el-autobus-por-1160-millones-n7cv",
+        "aena-vuelve-a-licitar-tenerife-sur-por-580-millones-q8wz",
+        "adif-adjudica-a-copasa-cuatro-tuneles-de-la-c-5-m6pt",
+        "el-corte-castellon-tarragona-pasa-a-octubre-de-2027-t6wy",
+        "barcelona-busca-socio-para-electrificar-los-muelles-c4zn",
+        "flixbus-completa-su-primer-sevilla-amsterdam-con-cabotaje-h5jt",
+        "cantabria-aprueba-su-mapa-de-autobus-seis-contratos-en-marzo-q7cb"
+      ],
+      "rotulos": [
+        "Zaragoza adjudica su autobús urbano",
+        "Tenerife Sur vuelve a concurso",
+        "Túneles de la C-5, en Madrid",
+        "El corte Castellón–Tarragona se retrasa",
+        "Barcelona busca socio para sus muelles",
+        "Primer Sevilla–Ámsterdam de FlixBus",
+        "Cantabria aprueba su mapa de autobús"
+      ]
+    },
+    {
+      "tipo": "articulo",
+      "pieza": "la-exencion-de-carbono-de-los-vuelos-fuera-del-eee-caduca-z4kd",
+      "fondo": "panel",
+      "seccion": "En portada",
+      "titular": "Lo que caduca el 31",
+      "resumen": "Los vuelos a terceros países vuelven a contar para el mercado de carbono. Nadie paga en enero; medir, sí."
+    },
+    {
+      "tipo": "articulo",
+      "pieza": "zaragoza-adjudica-a-avanza-el-autobus-por-1160-millones-n7cv",
+      "fondo": "claro",
+      "seccion": "Autobús",
+      "titular": "1.160 millones, una oferta",
+      "resumen": "Zaragoza adjudica su autobús urbano por diez años a quien ya lo lleva. Nadie más se presentó.",
+      "alto": 34
+    },
+    {
+      "tipo": "articulo",
+      "pieza": "cerrar-la-linea-o-trabajar-de-noche-y4fm",
+      "seccion": "Ferrocarril",
+      "resumen": "Madrid ensaya a la vez las dos formas de renovar un túnel con viajeros dentro. Falta publicar cuánto cuesta cada una.",
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "Cerrar va once veces más rápido",
+        "bajada": "Obra ejecutada al mes, en millones de euros.",
+        "margen": 150,
+        "datos": [
+          {
+            "etiqueta": "Línea 6 de Metro, cerrada",
+            "valor": 25,
+            "marca": true
+          },
+          {
+            "etiqueta": "Túneles de la C-5, de noche",
+            "valor": 2.2,
+            "marca": false
+          }
+        ],
+        "fuente": "Cálculo de MOTICIAS con el presupuesto y el plazo de cada obra."
+      }
+    },
+    {
+      "tipo": "articulo",
+      "pieza": "quien-paga-con-la-tarjeta-paga-el-doble-h2qs",
+      "seccion": "Análisis",
+      "resumen": "El pago con tarjeta bancaria llega a más autobuses y tornos, pero cobra el billete más caro.",
+      "grafico": {
+        "tipo": "barras",
+        "titulo": "El mismo viaje, dos precios",
+        "bajada": "Precio de un viaje de una zona en Barcelona en 2027, en euros, según cómo se pague.",
+        "sufijo": " €",
+        "margen": 150,
+        "datos": [
+          {
+            "etiqueta": "Billete sencillo",
+            "valor": 3,
+            "marca": true
+          },
+          {
+            "etiqueta": "Con T-casual",
+            "valor": 1.36,
+            "marca": false
+          }
+        ],
+        "fuente": "Fuente: tarifas de la ATM para 2027; el precio por viaje de la T-casual es una división de MOTICIAS."
+      }
+    },
+    {
+      "tipo": "articulo",
+      "pieza": "ets2-que-es-desde-cuando-se-paga-y-cuanto-encarece-el-gasoleo-n8tv",
+      "seccion": "Carretera",
+      "resumen": "El ETS2 pone precio al CO2 del gasóleo desde 2028. Paga el suministrador, que lo trasladará al litro.",
+      "grafico": {
+        "tipo": "relojes",
+        "titulo": "Tres fechas del ETS2",
+        "bajada": "Meses que faltan, contados desde el 1 de enero de 2027.",
+        "datos": [
+          {
+            "meses": 12,
+            "fecha": "1 ene 2028",
+            "texto": "Empieza la obligación por el combustible despachado"
+          },
+          {
+            "meses": 16,
+            "fecha": "30 abr 2028",
+            "texto": "Primera declaración del coste repercutido a los consumidores"
+          },
+          {
+            "meses": 29,
+            "fecha": "31 may 2029",
+            "texto": "Límite para la primera entrega de derechos"
+          }
+        ],
+        "fuente": "Fuente: Comisión Europea y Real Decreto-ley 41/2026, citados en la pieza."
+      }
+    },
+    {
+      "tipo": "articulo",
+      "pieza": "el-aeropuerto-pide-antecedentes-el-puerto-un-plan-v6qd",
+      "seccion": "Mar",
+      "resumen": "La norma dice qué comprobar antes de dar un pase de aeropuerto. En los muelles lo deja a un plan confidencial de cada puerto."
+    },
+    {
+      "tipo": "articulo",
+      "pieza": "el-sobrecoste-no-cabe-en-la-tarifa-m4zd",
+      "seccion": "Aire",
+      "resumen": "Tenerife Sur sube 116 millones antes de empezar. La norma impide cargarlo al pasajero, pero deja quitárselo a otras obras.",
+      "grafico": {
+        "tipo": "columnas",
+        "titulo": "De julio a diciembre, 116 millones más",
+        "bajada": "Presupuesto de licitación de la terminal de Tenerife Sur, en millones de euros.",
+        "datos": [
+          {
+            "etiqueta": "Julio de 2026",
+            "valor": 464,
+            "marca": false
+          },
+          {
+            "etiqueta": "Diciembre de 2026",
+            "valor": 580,
+            "marca": true
+          }
+        ],
+        "fuente": "Fuente: Aena, 30-7-2026 y 22-12-2026."
+      }
+    },
+    {
+      "tipo": "articulo",
+      "pieza": "que-cambia-en-el-transporte-el-1-de-enero-de-2027-r6vt",
+      "seccion": "Además",
+      "resumen": "Peajes, tarifas, ayudas y obligaciones que empiezan con el año, en un solo repaso."
+    },
+    {
+      "tipo": "breves",
+      "seccion": "La semana",
+      "titulo": "Y además",
+      "entradilla": "Lo demás que ha movido la semana, en dos frases. Cada titular lleva a su pieza.",
+      "piezas": [
+        {
+          "pieza": "adif-adjudica-a-copasa-cuatro-tuneles-de-la-c-5-m6pt",
+          "orden": 0
+        },
+        {
+          "pieza": "el-corte-castellon-tarragona-pasa-a-octubre-de-2027-t6wy",
+          "orden": 1
+        },
+        {
+          "pieza": "tarifas-2027-transporte-publico-barcelona-madrid-malaga-t7px",
+          "orden": 2
+        },
+        {
+          "pieza": "flixbus-completa-su-primer-sevilla-amsterdam-con-cabotaje-h5jt",
+          "orden": 3
+        },
+        {
+          "pieza": "el-autocar-internacional-pagaria-el-iva-solo-en-destino-p3dm",
+          "orden": 4
+        },
+        {
+          "pieza": "los-peajes-subiran-el-1-de-enero-2-radiales-4-5-concesiones-k3tb",
+          "orden": 5
+        },
+        {
+          "pieza": "trafico-sigue-sin-sede-electronica-y-las-bajas-corren-h5rq",
+          "orden": 6
+        },
+        {
+          "pieza": "luz-cara-autobus-electrico-contratos-operadores-ayuntamientos-w5tn",
+          "orden": 7
+        },
+        {
+          "pieza": "barcelona-busca-socio-para-electrificar-los-muelles-c4zn",
+          "orden": 8
+        },
+        {
+          "pieza": "acceso-ferroviario-al-puerto-de-barcelona-a-exposicion-r2kx",
+          "orden": 9
+        },
+        {
+          "pieza": "seguro-de-guerra-en-el-mar-que-excluye-la-poliza-y-quien-paga-w7rm",
+          "orden": 10
+        },
+        {
+          "pieza": "aena-vuelve-a-licitar-tenerife-sur-por-580-millones-q8wz",
+          "orden": 11
+        },
+        {
+          "pieza": "la-audiencia-nacional-anula-parte-del-convenio-de-ryanair-w8tb",
+          "orden": 12
+        },
+        {
+          "pieza": "airlander-en-administracion-que-vale-la-reserva-air-nostrum-h3kd",
+          "orden": 13
+        },
+        {
+          "pieza": "tarjeta-europea-de-discapacidad-y-operadores-transporte-g7ub",
+          "orden": 14
+        },
+        {
+          "pieza": "lituania-recibe-los-expedientes-de-transporte-sin-cerrar-m8vt",
+          "orden": 15
+        }
+      ]
+    },
+    {
+      "tipo": "agenda",
+      "seccion": "Lo que viene",
+      "titulo": "Lo que viene",
+      "entradilla": "Diez fechas para apuntar, de aquí al 1 de febrero.",
+      "citas": [
+        {
+          "id": "2026-12-30-derechos-de-los-viajeros-reglamento-2026-2704",
+          "titulo": "Nuevos derechos de los viajeros",
+          "texto": "Entra en vigor el Reglamento (UE) 2026/2704; se aplica desde el 23 de octubre de 2027."
+        },
+        {
+          "id": "2026-12-31-aviacion-fin-de-la-excepcion-de-carbono",
+          "titulo": "Caduca la excepción de carbono",
+          "texto": "La de los vuelos con terceros países."
+        },
+        {
+          "id": "2026-12-31-fin-de-la-ayuda-extraordinaria-al-gasoleo-profesi",
+          "titulo": "Fin de la ayuda extraordinaria al gasóleo",
+          "texto": "La del Real Decreto-ley 25/2026 para el gasóleo profesional."
+        },
+        {
+          "id": "2027-01-01-peajes-suben-un-2-por-ciento-las-autopistas-de-seitt",
+          "titulo": "Suben los peajes",
+          "texto": "Un 2 % en las autopistas de SEITT."
+        },
+        {
+          "id": "2027-01-01-carburantes-recorte-de-emisiones-rd-611-2026",
+          "titulo": "Carburantes con menos emisiones",
+          "texto": "Recorte del 8,5 % en la carretera en 2027 (Real Decreto 611/2026)."
+        },
+        {
+          "id": "2027-01-05-metro-de-madrid-vuelve-la-linea-6-completa",
+          "titulo": "Vuelve la línea 6 entera",
+          "texto": "Vuelta prevista en Metro de Madrid tras el corte de Navidad."
+        },
+        {
+          "id": "2027-01-07-plan-de-ensayos-de-los-carriles-de-adamuz",
+          "titulo": "El plan de ensayos de Adamuz",
+          "texto": "El CSIC lo presenta a la autoridad que investiga el accidente."
+        },
+        {
+          "id": "2027-01-15-huelga-indefinida-autobus-y-mercancias-por-carretera",
+          "titulo": "Huelga indefinida en la carretera",
+          "texto": "Autobús y mercancías. Siete sindicatos; pendiente de ratificación."
+        },
+        {
+          "id": "2027-01-18-plazo-legal-del-informe-de-adamuz",
+          "titulo": "Un año de Adamuz",
+          "texto": "Se cumplen los doce meses que la ley da para el informe."
+        },
+        {
+          "id": "2027-02-01-zaragoza-primeras-lineas-del-nuevo-contrato",
+          "titulo": "Zaragoza estrena contrato",
+          "texto": "Cambian las líneas 41, 59 y Ci4 del autobús urbano."
+        }
+      ]
+    },
+    {
+      "tipo": "contra",
+      "titular": [
+        "Tierra,",
+        "mar y aire.",
+        "Cada semana."
+      ],
+      "texto": "Las mejores piezas de MOTICIAS, con tiempo para leerlas.",
+      "pie": "Todas las noticias, cada día, en www.moticias.com"
+    }
+  ]
+}
