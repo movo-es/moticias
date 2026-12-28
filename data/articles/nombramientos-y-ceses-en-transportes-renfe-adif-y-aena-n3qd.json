@@ -21,7 +21,13 @@
   "place": "Madrid (Ministerio de Transportes y Movilidad Sostenible)"
  },
  "id": "nombramientos-y-ceses-en-transportes-renfe-adif-y-aena-n3qd",
- "image": null,
+ "image": {
+  "alt": "Fachada norte de los Nuevos Ministerios, en Madrid, el complejo donde tiene su sede el Ministerio de Transportes, en abril de 2009 (imagen de archivo)",
+  "credit": "Luis García (Zaqarbal)",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Nuevos_Ministerios_(Madrid)_04.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Nuevos_Ministerios_%28Madrid%29_04.jpg/1280px-Nuevos_Ministerios_%28Madrid%29_04.jpg"
+ },
  "importancia": 4,
  "importancia_agente": 4,
  "key_data": [
