@@ -130,7 +130,10 @@ def enviar(d):
         return 400, {"error": "Debe aceptar las condiciones de publicación."}
     if not BD.configurada():
         return 503, {"error": "La sala de prensa no está disponible ahora mismo. Escríbanos a redaccion@moticias.com."}
-    planes = {p["id"] for p in V["prensa"]["planes"]} | {p["id"] for p in V["prensa"]["visibilidad"]}
+    contestar = P.norm_email(cli.get("responder_a")) if cli.get("responder_a") else ""
+    if cli.get("responder_a") and not contestar:
+        return 400, {"error": "El correo para las respuestas de los medios no parece válido."}
+    planes = {p["id"]: p["nombre"] for p in V["prensa"]["visibilidad"] + V["prensa"]["planes"]}
     plan = d.get("plan") if d.get("plan") in planes else "publicacion"
     web = str(cli.get("web") or "")[:200]
     dom_web = urllib.parse.urlparse(web if "://" in web else "https://" + web).netloc.replace("www.", "") if web else ""
@@ -149,7 +152,7 @@ def enviar(d):
                                         "notas": ("Nota de prensa recibida (%s, plan %s, asesor %d/100): %s" % (nid, plan, an["puntuacion"], nota["titulo"]))[:2000],
                                         "quien": "sala de prensa"})
         BD.insertar("prensa_notas", {"id": nid, "cuenta_id": cuenta_id, "persona_id": persona_id, "titulo": nota["titulo"],
-                                     "nota": {"subtitulo": nota["subtitulo"], "cuerpo": nota["cuerpo"], "organizacion": nota["organizacion"], "web": web},
+                                     "nota": {"subtitulo": nota["subtitulo"], "cuerpo": nota["cuerpo"], "organizacion": nota["organizacion"], "web": web, "responder_a": contestar or None},
                                      "plan": plan, "objetivo": d.get("objetivo") or "noticia",
                                      "asesor": {"puntuacion": an["puntuacion"], "veredicto": an["veredicto"], "tipo": an["tipo"], "ejes": an["ejes"], "fecha": P.ahora()},
                                      "verificacion": {"dominio_corporativo": corporativo, "correo_confirmado": False},
@@ -161,8 +164,8 @@ def enviar(d):
         enlace = "%s/api/prensa?a=confirmar&t=%s" % (P.base_app(), P.firmar("confirmar", nid))
         correo([email], "Confirme el envío de su nota a MOTICIAS",
                "<p>Hemos recibido «%s».</p><p>Para que podamos publicarla, confirme que la envía usted: <a href=\"%s\">confirmar el envío</a>.</p>"
-               "<p>Plan elegido: %s. Le escribiremos en cuanto esté publicada.</p><p>MOTICIAS · Sala de prensa</p>" % (html.escape(nota["titulo"]), enlace, html.escape(plan)))
-    correo([V["prensa"]["aviso_editor_jefe"]], "Sala de prensa: nueva nota (%s, %d/100)" % (plan, an["puntuacion"]),
+               "<p>Plan elegido: %s. Le escribiremos en cuanto esté publicada.</p><p>MOTICIAS · Sala de prensa</p>" % (html.escape(nota["titulo"]), enlace, html.escape(planes[plan])))
+    correo([V["prensa"]["aviso_editor_jefe"]], "Sala de prensa: nueva nota (%s, %d/100)" % (planes[plan], an["puntuacion"]),
            "<p>%s · %s</p><p>%s</p><p>Emisor %s (%s). Ficha en el CRM del gestor.</p>" % (html.escape(nota["organizacion"]), html.escape(nota["titulo"]), html.escape(an["veredicto"]),
                                                                "con dominio corporativo" if corporativo else "SIN dominio corporativo: espera confirmación", html.escape(email)))
     return 200, {"ok": True, "id": nid, "verificacion": "dominio" if corporativo else "correo",

@@ -1,6 +1,6 @@
 """Envíos de prensa a mano, direcciones devueltas y respuestas del buzón (cambio `envios-de-prensa-a-mano`). Sin red y con datos
 inventados: ni Brevo ni el buzón se tocan.  python3 -I tests/test_envios_prensa.py"""
-import copy, os, sys, unittest
+import copy, json, os, sys, unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path[:0] = [os.path.join(ROOT, "src")]
@@ -302,8 +302,40 @@ class NotaDeCliente(Caso):
                                                "cuerpo": "La empresa abre una línea con 6 salidas diarias.\n\nLa inversión es de 1,2 millones de euros."},
                                       "plan": "difusion", "asesor": {"puntuacion": 81}, "estado": "recibida", "recibida_at": "2026-12-28T20:00:00", "envio_id": None, "grupo": False}]
 
-    def preparar(self, correo="yo@casa.example", direccion="prensa.autocaresprueba@amarantia.net"):
-        return PC.preparar_prueba("jefe", "2026-12-28-prueba", correo, "Autocares Prueba", direccion)
+    def preparar(self, correo="yo@casa.example", direccion="prensa.autocaresprueba@amarantia.net", **d):
+        return PC.preparar_prueba("jefe", "2026-12-28-prueba", dict({"canal": "amarantia", "correo": correo, "nombre": "Autocares Prueba", "direccion": direccion}, **d))
+
+    def encargo(self, **d):
+        return PC.preparar_prueba("jefe", "2026-12-28-prueba", dict({"canal": "moticias", "correo": "yo@casa.example", "nombre": "Autocares Prueba", "datos": "autocaresprueba.example · 600 000 000"}, **d))
+
+    def test_encargo_de_moticias(self):
+        eid = self.encargo()
+        self.assertTrue(PR.envio(eid)["en_pruebas"])
+        PR.enviar("jefe", eid, "https://x.example", 1)
+        c = self.ultimo
+        self.assertEqual(c["sender"], {"name": "MOTICIAS · Agencia de noticias de movilidad y transporte", "email": "redaccion@moticias.com"})
+        self.assertEqual(c["replyTo"], {"email": "redaccion@moticias.com", "name": "MOTICIAS · envío %s" % eid})
+        for t in ("por encargo de Autocares Prueba", "responsable de la información", "autocaresprueba.example · 600 000 000", "Referencia: envío %s" % eid, "dese de baja"):
+            self.assertIn(t, c["htmlContent"])
+        self.assertNotIn("amarantia", json.dumps(c).lower())
+
+    def test_respuestas_donde_diga_el_cliente(self):
+        for f in (self.encargo, self.preparar):
+            PR.enviar("jefe", f(responder_a="Prensa@Cliente.example"), "https://x.example", 1)
+            self.assertEqual(self.ultimo["replyTo"], {"email": "prensa@cliente.example", "name": "Autocares Prueba"})
+        with self.assertRaisesRegex(ValueError, "correo"):
+            self.encargo(responder_a="no es un correo")
+
+    def test_encargo_sin_datos_o_a_un_medio_no_sale(self):
+        with self.assertRaisesRegex(ValueError, "datos del cliente"):
+            self.encargo(datos=" ")
+        eid = self.encargo()
+        with self.assertRaisesRegex(ValueError, "en pruebas"):
+            PR.anadir("jefe", eid, {"correo": "ana@uno.example"})
+        self.bd.insertar("prensa_destinatarios", {"persona_id": "p1", "cuenta_id": "m1", "correo": "ana@uno.example", "envio_id": eid})
+        with self.assertRaisesRegex(ValueError, "No se ha enviado nada"):
+            PR.enviar("jefe", eid, "https://x.example")
+        self.assertEqual(self.enviados, [])
 
     def test_direccion_propuesta(self):
         for org, esperado in (("Autocares Prueba, S.L.", "prensa.autocaresprueba@amarantia.net"), ("Ñandú Movilidad SAU", "prensa.nandumovilidad@amarantia.net"),
@@ -321,7 +353,7 @@ class NotaDeCliente(Caso):
         self.assertEqual(self.enviados, ["yo@casa.example"])
         c = self.ultimo
         self.assertEqual(c["sender"], {"name": "Autocares Prueba", "email": "prensa.autocaresprueba@amarantia.net"})
-        self.assertEqual(c["replyTo"], {"email": "redaccion@moticias.com"})
+        self.assertEqual(c["replyTo"], {"email": "redaccion@moticias.com", "name": "Autocares Prueba · envío %s" % eid})
         self.assertNotIn("MOTICIAS", c["htmlContent"] + c["subject"])
         self.assertIn("1,2 millones", c["htmlContent"])
         self.assertIn("dese de baja", c["htmlContent"])

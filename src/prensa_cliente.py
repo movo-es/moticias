@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
-"""MOTICIAS · Notas de prensa de clientes: cada una sale de la dirección de su cliente (cambio remitente-por-cliente).
+"""MOTICIAS · Notas de prensa de clientes, por dos puertas (cambios remitente-por-cliente y encargos-de-moticias).
 
-Decisión de Rainer, 28-12-2026: moticias.com recibe; las notas de clientes salen de prensa.<cliente>@amarantia.net o de un
-dominio propio del cliente autenticado en Brevo. Mientras `verticals → prensa.remite_cliente.real` sea false, un envío con
-remitente de cliente solo sale a direcciones de prueba: nunca a un medio ni a un periodista."""
+Decisión de Rainer, 28-12-2026:
+· MOTICIAS, «Agencia de noticias de movilidad y transporte»: envíos por encargo. Salen de redaccion@moticias.com y el pie dice
+  por encargo de quién, que ese cliente responde de la información y sus datos (columna `encargo`).
+· Amarantia: sala de prensa de los clientes de gestión reputacional. Salen de prensa.<cliente>@amarantia.net o de un dominio
+  del cliente autenticado en Brevo (columnas `remite_*`).
+Mientras `verticals → prensa.remite_cliente.real` sea false, cualquiera de los dos solo sale a direcciones de prueba."""
 import json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -12,7 +15,9 @@ import bd as BD  # noqa: E402
 import prensa_buzon as PB  # noqa: E402
 import prensa_comun as P  # noqa: E402
 
-CFG = json.load(open(os.path.join(ROOT, "verticals", "movilidad.json"), encoding="utf-8"))["prensa"]["remite_cliente"]
+_V = json.load(open(os.path.join(ROOT, "verticals", "movilidad.json"), encoding="utf-8"))["prensa"]
+CFG, AGENCIA = _V["remite_cliente"], _V["encargo"]
+CORREO = re.compile(r"[^@\s<>,;\"']+@[^@\s<>,;\"']+\.[^@\s<>,;\"']+")
 FORMAS = {"sl", "slu", "sa", "sau", "sll", "scoop", "coop", "sociedad", "limitada", "anonima"}
 
 
@@ -46,9 +51,45 @@ def validar(cuenta_id, nombre, correo):
     return nombre, correo
 
 
-def responder_a():
-    """Donde se leen las respuestas a los envíos de clientes. Hasta que haya buzón propio, el que ya lee el gestor."""
+def de_cliente(e):
+    return bool(e.get("remite_correo") or e.get("encargo"))
+
+
+def nombre_cliente(e):
+    return e.get("remite_nombre") or (e.get("encargo") or {}).get("nombre") or ""
+
+
+def correo_valido(c):
+    c = (c or "").strip().lower()
+    if len(c) > 200 or not CORREO.fullmatch(c):
+        raise ValueError("ese correo no parece válido")
+    return c
+
+
+def validar_encargo(nombre, datos):
+    """Quién encarga el envío y sus datos, que salen en el pie."""
+    nombre, datos = " ".join((nombre or "").split())[:120], " ".join((datos or "").split())[:300]
+    if len(nombre) < 2:
+        raise ValueError("falta el nombre del cliente")
+    if len(datos) < 5:
+        raise ValueError("faltan los datos del cliente que salen en el pie: su web, su correo o su teléfono")
+    return {"nombre": nombre, "datos": datos}
+
+
+def datos_de(nota):
+    return " · ".join(x for x in ((nota.get("web") or "").strip(), (nota.get("responder_a") or "").strip()) if x)
+
+
+def buzon():
+    """Donde se leen las respuestas cuando el cliente no indica un correo suyo: el buzón que ya lee el gestor."""
     return (os.environ.get("PRENSA_RESPONDER_CLIENTES") or PB.buzon()).strip()
+
+
+def respuestas(e):
+    """El «responder a» de un envío de cliente: el correo que indique o el buzón general, con la etiqueta del envío."""
+    if e.get("responder_a"):
+        return {"email": e["responder_a"], "name": nombre_cliente(e)}
+    return {"email": buzon(), "name": "%s · envío %s" % (nombre_cliente(e) if e.get("remite_correo") else "MOTICIAS", e["id"])}
 
 
 def es_prueba(x):
@@ -90,12 +131,13 @@ def nota(nid):
     return {"id": n["id"], "titulo": n["titulo"], "subtitulo": x.get("subtitulo"), "cuerpo": x.get("cuerpo"), "organizacion": x.get("organizacion"), "web": x.get("web"),
             "plan": n["plan"], "estado": n["estado"], "recibida_at": n["recibida_at"], "grupo": bool(n.get("grupo")), "asesor": n.get("asesor") or {},
             "verificada": bool((n.get("verificacion") or {}).get("dominio_corporativo") or (n.get("verificacion") or {}).get("correo_confirmado")),
-            "remite": propuesta(n.get("cuenta_id"), x.get("organizacion")), "responder_a": responder_a(), "dominios": CFG["dominios"], "real": CFG["real"],
-            "envios": BD.leer("prensa_envios", select="id,estado,remite_correo,creado_at", nota_id="eq." + n["id"], order="id.desc", limit="10")}
+            "remite": propuesta(n.get("cuenta_id"), x.get("organizacion")), "agencia": AGENCIA["nombre"], "datos": datos_de(x), "responder_a": x.get("responder_a") or "", "buzon": buzon(), "dominios": CFG["dominios"], "real": CFG["real"],
+            "envios": BD.leer("prensa_envios", select="id,estado,remite_correo,encargo,creado_at", nota_id="eq." + n["id"], order="id.desc", limit="10")}
 
 
-def preparar_prueba(quien, nid, correo, remite_nombre, remite_correo):
-    """Borrador con la nota tal como la recibiría un medio y una sola dirección de prueba. No publica ni cambia la nota."""
+def preparar_prueba(quien, nid, d):
+    """Borrador con la nota tal como la recibiría un medio y una sola dirección de prueba. No publica ni cambia la nota.
+    `d`: correo, canal (moticias · amarantia), nombre, datos o direccion, y responder_a."""
     import prensa_asesor as A
     import prensa_difusion as D
     import prensa_publicar as PP
@@ -103,19 +145,21 @@ def preparar_prueba(quien, nid, correo, remite_nombre, remite_correo):
     ped = P.leer_pedido(nid)
     if not ped:
         raise ValueError("nota no encontrada")
-    correo = (correo or "").strip().lower()
-    if len(correo) > 200 or not re.fullmatch(r"[^@\s<>,;\"']+@[^@\s<>,;\"']+\.[^@\s<>,;\"']+", correo):
-        raise ValueError("ese correo no parece válido")
+    correo = correo_valido(d.get("correo"))
     if en_la_base(correo):
         raise ValueError("%s es de la base de prensa: pon una dirección tuya" % correo)
-    nombre, direccion = validar(ped.get("cuenta_id"), remite_nombre, remite_correo)
+    if d.get("canal") == "amarantia":
+        sale = dict(zip(("remite_nombre", "remite_correo"), validar(ped.get("cuenta_id"), d.get("nombre"), d.get("direccion"))))
+    else:
+        sale = {"encargo": validar_encargo(d.get("nombre"), d.get("datos"))}
+    sale["responder_a"] = correo_valido(d["responder_a"]) if (d.get("responder_a") or "").strip() else None
     x = ped.get("nota") or {}
-    n = PP.montar(PP.texto_de(ped), x.get("organizacion") or nombre, x.get("web") or "", ped.get("grupo"), ped.get("embargo_hasta"), nid)
+    n = PP.montar(PP.texto_de(ped), x.get("organizacion") or nombre_cliente(sale), x.get("web") or "", ped.get("grupo"), ped.get("embargo_hasta"), nid)
     an = A.analizar({"titulo": n["titulo"], "subtitulo": n.get("subtitulo"), "organizacion": n["organizacion"]["nombre"], "cuerpo": x.get("cuerpo") or ""})
     tx = Taxonomia()
     e = BD.insertar("prensa_envios", {"tipo": "nota_de_prensa", "por_cuenta_de": ped.get("cuenta_id"), "nota_id": nid, "asunto": D.asunto(n, tx),
                                       "cuerpo": D.cuerpo_cliente(n, ped.get("por_que") or D.por_que(n, an, tx)), "filtro": {"prueba_de_nota": nid},
-                                      "remite_nombre": nombre, "remite_correo": direccion, "creado_por": quien})[0]
+                                      "creado_por": quien, **sale})[0]
     BD.insertar("prensa_destinatarios", {"envio_id": e["id"], "persona_id": None, "cuenta_id": None, "correo": correo, "anadido_por": quien})
     BD.registrar(quien, "prensa_envio_prueba", str(e["id"]), {"nota": nid})
     return e["id"]

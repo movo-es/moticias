@@ -414,11 +414,14 @@ def ia(nota, an, clave=None, pide=None):
     import seo
     texto = "# %s\n## %s\n\n%s" % (nota.get("titulo", ""), nota.get("subtitulo", ""), (nota.get("cuerpo") or "")[:12000])
     av = "; ".join(a["que"] for a in an["avisos"][:10])
+    como = ""
     try:
         if not clave:
             raise RuntimeError("sin acceso a la pasarela de IA")
-        txt = (pide or seo.ia)([{"role": "user", "content": PROMPT % (av, texto)}],
-                               os.environ.get("MODELO_IA") or "anthropic/claude-opus-5.5", clave, 3500, 0.2, 100)[0]
+        # Esfuerzo bajo y margen de sobra: con 3.500 el modelo se los gastaba pensando y no llegaba a contestar (28-12-2026).
+        txt, j = (pide or seo.ia)([{"role": "user", "content": PROMPT % (av, texto)}],
+                                  os.environ.get("MODELO_IA") or "anthropic/claude-opus-5.5", clave, 9000, 0.2, 100, "low")
+        como = " · fin: %s · %d caracteres · uso: %s" % (((j.get("choices") or [{}])[0]).get("finish_reason"), len(txt or ""), json.dumps(j.get("usage") or {})[:400])
         d = RD._json_de(txt)
         lista = lambda k: [str(x).strip() for x in d.get(k) or [] if str(x).strip()][:5] if isinstance(d.get(k), list) else []
         r = {"titulares": lista("titulares"), "entradilla": str(d.get("entradilla") or ""), "recortada": str(d.get("recortada") or ""),
@@ -426,7 +429,7 @@ def ia(nota, an, clave=None, pide=None):
         if not r["recortada"] or not r["titulares"]:
             raise ValueError("respuesta incompleta")
     except Exception as e:  # cualquier fallo de la IA deja la página en pie
-        print("prensa · revisión con IA: %s: %s" % (type(e).__name__, e), file=sys.stderr)
+        print("prensa · revisión con IA: %s: %s%s" % (type(e).__name__, e, como), file=sys.stderr)
         return {"error": CAIDA}
     propuesto = "\n".join(r["titulares"] + [r["entradilla"], r["recortada"]])
     r["cifras_nuevas"] = sorted(RD.cifras(propuesto) - RD.cifras(texto), key=lambda x: (len(x), x))

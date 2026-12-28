@@ -115,12 +115,15 @@ def _clave(cab=None):
     return os.environ.get("AI_GATEWAY_API_KEY") or (cab or {}).get("x-vercel-oidc-token") or os.environ.get("VERCEL_OIDC_TOKEN")
 
 
-def ia(mensajes, modelo, clave, max_tokens=900, temperatura=0.3, timeout=90):
-    """Una llamada a la pasarela de IA de Vercel (compatible con OpenAI). Devuelve (texto, json completo)."""
+def ia(mensajes, modelo, clave, max_tokens=900, temperatura=0.3, timeout=90, esfuerzo=None):
+    """Una llamada a la pasarela de IA de Vercel (compatible con OpenAI). Devuelve (texto, json completo).
+    `esfuerzo` (low…high): cuánto piensa el modelo; lo que piensa gasta de `max_tokens` y no se ve."""
     cuerpo = {"model": modelo, "max_tokens": max_tokens, "temperature": temperatura, "messages": mensajes}
     if re.match(r"openai/(gpt-5|o\d)", modelo or ""):  # razonadores de OpenAI: no admiten temperatura y gastan tokens en pensar
         cuerpo.pop("temperature")
         cuerpo["max_tokens"] = max(max_tokens, 4000)
+    if esfuerzo:
+        cuerpo["reasoning"] = {"effort": esfuerzo}
     req = urllib.request.Request("https://ai-gateway.vercel.sh/v1/chat/completions", method="POST", data=json.dumps(cuerpo).encode("utf-8"),
                                  headers={"Authorization": "Bearer " + clave, "Content-Type": "application/json",
                                           "User-Agent": "moticias-gestor/1.0"})
