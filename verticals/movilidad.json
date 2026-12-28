@@ -3944,6 +3944,10 @@
    "filtro.primero": "Lista de territorios: la edición abre con la pieza más reciente de esos territorios de los últimos 10 días, aunque no tenga foto. Sin ninguna, abre como siempre."
   }
  },
+ "revista": {
+  "_nota": "Portada de la revista semanal y de los informes (Rainer, 28-12-2026). «sangre»: una gran foto que llena la página. «ilustrada»: el estilo anterior, dibujo vectorial y carril azul. Para volver al estilo antiguo basta con cambiar esta palabra. Ver revista/README.md.",
+  "portada": "sangre"
+ },
  "paginas_legales": {
   "nota": "Páginas legales de moticias.com desde docs/legal/ (src/ghost_legales.py, cron ghost_al_dia). Encendidas con el sí de Rainer del 22-12-2026; el pie de la web las enlaza.",
   "activo": true,

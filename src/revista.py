@@ -3,6 +3,7 @@
 
   python3 -I src/revista.py diario  [--fecha AAAA-MM-DD] [--hora 07:45]   # laborables; en festivo dice «festivo» y no hace nada
   python3 -I src/revista.py semanal [--fecha AAAA-MM-DD]                 # la de esa semana; el plan está en revista/numeros/2026-s53.json
+  python3 -I src/revista.py semanal --fecha … --portada ilustrada        # la portada de antes (por defecto, la de verticals → revista.portada)
   python3 -I src/revista.py laborable [--fecha AAAA-MM-DD]               # ¿sale hoy el diario?
 
 Escribe en work/revista/ (HTML y PDF). No envía nada ni publica nada. Ninguna cifra se calcula ni se redacta aquí: todas salen
@@ -551,8 +552,59 @@ def rotulo(a, seccion=""):
     return " · ".join(x for x in (n, seccion if seccion in ("En portada", "Análisis") else "") if x) or seccion or MEDIOS[medio(a)][0]
 
 
+# ---------- portada ----------
+ESTILOS = ("sangre", "ilustrada")  # «sangre»: una gran foto llena la página (Rainer, 28-12-2026); «ilustrada»: la de antes, dibujo propio y carril azul
+ESTILO = None  # lo que diga --portada; si no, lo del plan y, si tampoco, verticals → revista.portada
+FOTO_MIN = (1654, 2339)  # un A4 a 200 puntos por pulgada: con menos, la foto sale borrosa
+
+
+def medidas_jpeg(ruta):
+    """(ancho, alto) de un JPEG, sin librerías."""
+    with open(ruta, "rb") as f:
+        b = f.read()
+    i = 2
+    while b[:2] == b"\xff\xd8" and i + 9 < len(b) and b[i] == 0xFF:
+        if 0xC0 <= b[i + 1] <= 0xCF and b[i + 1] not in (0xC4, 0xC8, 0xCC):
+            return int.from_bytes(b[i + 7:i + 9], "big"), int.from_bytes(b[i + 5:i + 7], "big")
+        i += 2 + int.from_bytes(b[i + 2:i + 4], "big")
+    sys.exit("No es un JPEG que se pueda leer: " + ruta)
+
+
+def elige_portada(pt):
+    """El plan de la portada con su estilo ya decidido y el crédito que le toca."""
+    e = ESTILO or pt.get("estilo") or GE_vertical()["revista"]["portada"]
+    if e not in ESTILOS:
+        sys.exit("Estilo de portada desconocido: %s (hay %s)" % (e, " y ".join(ESTILOS)))
+    if e == "ilustrada":
+        return dict(pt, estilo=e)
+    f = pt.get("foto") or {}
+    falta = [k for k in ("src", "alt", "credito", "source") if not f.get(k)]
+    if falta:
+        sys.exit("La portada es a sangre y al plan le falta en portada.foto: %s. Si no hay foto que valga, pon \"estilo\": \"ilustrada\" con su dibujo y dilo al entregar." % ", ".join(falta))
+    m = medidas_jpeg(os.path.join(REV, "portadas", f["src"]))
+    if m[0] < FOTO_MIN[0] or m[1] < FOTO_MIN[1]:
+        sys.exit("La foto de portada mide %d × %d y hacen falta al menos %d × %d" % (m + FOTO_MIN))
+    return dict(pt, estilo=e, credito=f["credito"])
+
+
+def portada(pt, lomo, sobre, dibujo, cls=""):
+    """La primera página, igual para la semanal y los informes. `dibujo` es el SVG del estilo «ilustrada»."""
+    if pt["estilo"] == "sangre":
+        f = pt["foto"]
+        arte = '<img src="portadas/%s" alt="%s" style="object-position:%s">' % (E(f["src"]), E(f["alt"]), E(f.get("foco", "50% 50%")))
+        cls = (cls + " gran-foto").strip()
+    else:
+        with open(os.path.join(REV, "portadas", dibujo), encoding="utf-8") as x:
+            arte = x.read()
+    return ('<section class="pag portada%s">%s<div class="arte">%s</div>%s<div class="sobre"><span>%s</span></div>'
+            '<div class="llamada"><span class="k">%s</span><h1>%s</h1><p>%s</p></div><div class="otras">%s</div></section>') % (
+        " " + cls if cls else "", carril(lomo), arte, MARCA_NEG, E(sobre), E(pt["antetitulo"]), "<br>".join(E(x) for x in pt["titular"]), E(pt["texto"]),
+        "".join('<div><span class="k">%s</span>%s</div>' % (E(x["k"]), E(x["texto"])) for x in pt["llamadas"]))
+
+
 def plan_semanal(s):
     num = _json("revista", "numeros", s + ".json")
+    num["portada"] = elige_portada(num["portada"])
     if semana(fecha(num["fecha"])) != s:
         sys.exit("El plan %s dice que sale el %s, que es la %s" % (s, num["fecha"], semana(fecha(num["fecha"]))))
     return num
@@ -592,13 +644,7 @@ def semanal(sem):
         sys.exit("\n".join(errores))
     num["paginas"] = en_orden(num, arts)
     pt = num["portada"]
-    with open(os.path.join(REV, "portadas", pt["ilustracion"]), encoding="utf-8") as f:
-        arte = f.read()
-    out = ['<section class="pag portada">%s<div class="arte">%s</div>%s<div class="sobre"><span>%s</span></div>'
-           '<div class="llamada"><span class="k">%s</span><h1>%s</h1><p>%s</p></div><div class="otras">%s</div></section>' % (
-               carril("Revista · %s%s" % (rotulo_semana(sem), " · prueba" if num.get("prueba") else "")), arte, MARCA_NEG, E(larga(fecha(num["fecha"]), False)),
-               E(pt["antetitulo"]), "<br>".join(E(x) for x in pt["titular"]), E(pt["texto"]),
-               "".join('<div><span class="k">%s</span>%s</div>' % (E(x["k"]), E(x["texto"])) for x in pt["llamadas"]))]
+    out = [portada(pt, "Revista · %s%s" % (rotulo_semana(sem), " · prueba" if num.get("prueba") else ""), larga(fecha(num["fecha"]), False), pt.get("ilustracion"))]
     for p in num["paginas"]:
         t = p["tipo"]
         if t == "sumario":
@@ -774,7 +820,10 @@ def main():
     ap.add_argument("que", choices=["diario", "semanal", "laborable"])
     ap.add_argument("--fecha", default=datetime.datetime.now(T_Z).date().isoformat())
     ap.add_argument("--hora", default="07:45")
+    ap.add_argument("--portada", choices=ESTILOS, help="solo la semanal: para probar o rehacer un número con el otro estilo")
     a = ap.parse_args()
+    global ESTILO
+    ESTILO = a.portada
     if a.que == "laborable":
         s = laborable(fecha(a.fecha))
         print("sí" if s else "no")

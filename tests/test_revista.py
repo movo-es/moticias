@@ -32,8 +32,31 @@ class Revista(unittest.TestCase):
     def test_cada_numero_tiene_su_portada_y_abre_con_la_voz(self):
         for f in glob.glob(os.path.join(ROOT, "revista", "numeros", "*.json")):
             n = json.load(open(f, encoding="utf-8"))
-            self.assertTrue(os.path.exists(os.path.join(ROOT, "revista", "portadas", n["portada"]["ilustracion"])))
+            pt = n["portada"] = R.elige_portada(n["portada"])
+            self.assertTrue(os.path.exists(os.path.join(ROOT, "revista", "portadas", pt["foto"]["src"] if pt["estilo"] == "sangre" else pt["ilustracion"])))
             self.assertEqual([p["tipo"] for p in n["paginas"]][:2], ["sumario", "voz"], f)
+
+    def test_portada_a_sangre_y_vuelta_al_estilo_antiguo(self):
+        self.assertIn(R.GE_vertical()["revista"]["portada"], R.ESTILOS)
+        n = json.load(open(os.path.join(ROOT, "revista", "numeros", "2026-s53.json"), encoding="utf-8"))["portada"]
+        self.assertEqual(R.elige_portada(n)["estilo"], "ilustrada")  # lo entregado sale como salió
+        antigua = R.portada(R.elige_portada(n), "x", "y", n["ilustracion"])
+        self.assertIn("<svg", antigua)
+        self.assertNotIn("gran-foto", antigua)
+        nueva = R.elige_portada(dict(n, estilo="sangre"))
+        self.assertEqual(nueva["credito"], n["foto"]["credito"])
+        h = R.portada(nueva, "x", "y", None)
+        self.assertIn('class="pag portada gran-foto"', h)
+        self.assertIn("portadas/2026-s53.jpg", h)
+        for mala in ({}, dict(n["foto"], credito="")):  # sin foto o sin crédito no hay portada
+            with self.assertRaises(SystemExit):
+                R.elige_portada(dict(n, estilo="sangre", foto=mala))
+        minimo, R.FOTO_MIN = R.FOTO_MIN, (9000, 9000)
+        try:
+            with self.assertRaises(SystemExit):
+                R.elige_portada(dict(n, estilo="sangre"))
+        finally:
+            R.FOTO_MIN = minimo
 
     def test_la_marca_es_la_de_la_web(self):
         self.assertIn("#0033A1", R.MARCA)

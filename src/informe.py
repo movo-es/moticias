@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Informe en profundidad de MOTICIAS: un tema por edición (tierra, mar, aire o logística) y las noticias del mes.
 
-    python3 -I src/informe.py 2026-12-tierra      → work/revista/informe-moticias-2026-12-tierra.pdf
+    python3 -I src/informe.py 2026-12-tierra [--portada sangre|ilustrada]
+                                                  → work/revista/informe-moticias-2026-12-tierra.pdf
     python  -I src/revista_epub.py 2026-12-tierra → el mismo informe en EPUB (después del PDF: de él sale la portada)
 
 El texto está en revista/informes/<id>.md y lo demás (portada, gráficos, fuentes) en <id>.json.
@@ -28,8 +29,13 @@ ID = re.compile(r"^(\d{4})-(\d\d)-(%s)(?:-\d)?$" % "|".join(x for x in EDICIONES
 REF = re.compile(r"\[\[([^\]]+)\]\]")
 AVISO = ("Este informe es información periodística, no asesoría legal ni fiscal. Antes de decidir con lo que dice de una norma o de un contrato, "
          "conviene consultarlo con un profesional.")
-HECHO = ("La investigación, el texto, los gráficos y la ilustración se han hecho con IA, con cada cifra leída en la fuente que se cita. "
+HECHO = ("La investigación, el texto%s se han hecho con IA, con cada cifra leída en la fuente que se cita. "
          "Una persona no los ha revisado todavía.")
+
+
+def hecho(inf):
+    """Con foto en portada no se dice que la ilustración la ha hecho la IA."""
+    return HECHO % (" y los gráficos" if inf["portada"]["estilo"] == "sangre" else ", los gráficos y la ilustración")
 
 
 LOGISTICA = ("tren-mercancias", "mercancias-carretera", "puertos", "carga-maritima", "carga-aerea")
@@ -99,6 +105,7 @@ def carga(i):
             if len(c) != 1:
                 sys.exit("La pieza %s de la fuente «%s» da %d resultados" % (f["pieza"], k, len(c)))
             f.update(titulo=c[0]["title"], quien="MOTICIAS", fecha=c[0]["date"], url=R.url(c[0]))
+    inf["portada"] = R.elige_portada(inf["portada"])
     numera(inf)
     fallos = comprueba(inf)
     if fallos:
@@ -212,12 +219,8 @@ def articulo(inf, i, sec, cab, cuerpo, fin, mas=""):
 def pdf(i):
     inf = carga(i)
     pt = inf["portada"]
-    with open(os.path.join(R.REV, "portadas", i + ".svg"), encoding="utf-8") as f:
-        arte = f.read()
-    out = ['<section class="pag portada %s">%s<div class="arte">%s</div>%s<div class="sobre"><span>%s</span></div><div class="llamada"><span class="k">%s</span><h1>%s</h1><p>%s</p></div><div class="otras">%s</div></section>' % (
-        inf["cls"], R.carril("Informe · %s · %s%s" % (inf["nombre"], inf["fecha_mes"], " · prueba" if inf.get("prueba") else "")), arte, R.MARCA_NEG,
-        E("Informe %s · %s" % (inf["nombre"], inf["fecha_mes"])), E(pt["antetitulo"]), "<br>".join(E(x) for x in pt["titular"]), E(pt["texto"]),
-        "".join('<div><span class="k">%s</span>%s</div>' % (E(x["k"]), E(x["texto"])) for x in pt["llamadas"]))]
+    out = [R.portada(pt, "Informe · %s · %s%s" % (inf["nombre"], inf["fecha_mes"], " · prueba" if inf.get("prueba") else ""),
+                     "Informe %s · %s" % (inf["nombre"], inf["fecha_mes"]), i + ".svg", inf["cls"])]
     filas = "".join('<a href="#%s"><span class="n" data-pag="%s"></span><b>%s</b></a>' % (E(x), E(x), E(t)) for x, t, k in indice(inf))
     minuto = inf["capitulos"][0]
     out.append('<section class="pag informe minuto %s" data-id="%s">%s<header class="cab"><span class="k">%s</span><h1>%s</h1></header><div class="dos"><div class="texto final">%s</div><div class="ind"><span class="k">En este informe</span>%s</div></div><div class="grandes">%s</div>%s</section>' % (
@@ -236,7 +239,7 @@ def pdf(i):
     fs = "".join('<p class="fu"><b>%d</b> <a href="%s">%s</a>. %s, %s.</p>' % (n, E(f["url"]), E(f["titulo"]), E(f["quien"]), E(cuando(f["fecha"]))) for n, f in lista_fuentes(inf))
     out.append(articulo(inf, "fuentes", "%s · Fuentes" % inf["nombre"],
                         '<header class="cab"><span class="k">Fuentes y método</span><h1>De dónde sale cada dato</h1><p class="sub">%s</p></header>' % E(inf["metodo"]), fs,
-                        '<div class="creditos"><p>%s</p><p>%s</p><p>%s</p><p>Rainer Uphoff, editor jefe. G. Jordan, redactor responsable. Edita Avionline S.L. © %d Avionline S.L. y moticias.com</p></div>' % (E(HECHO), E(AVISO), E(pt["credito"]), inf["anio"])
+                        '<div class="creditos"><p>%s</p><p>%s</p><p>%s</p><p>Rainer Uphoff, editor jefe. G. Jordan, redactor responsable. Edita Avionline S.L. © %d Avionline S.L. y moticias.com</p></div>' % (E(hecho(inf)), E(AVISO), E(pt["credito"]), inf["anio"])
                         + leer(R.WEB + "/", "MOTICIAS, con M de Movilidad: el medio digital de la movilidad y los transportes en España.<br><a href=\"%s/\">moticias.com</a>" % R.WEB), "lfuentes"))
     return R.a_pdf("informe-moticias-" + i, "MOTICIAS · Informe %s · %s" % (inf["nombre"], inf["fecha_mes"]), "".join(out))
 
@@ -262,6 +265,8 @@ def leer(u, t):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
+    if len(sys.argv) == 4 and sys.argv[2] == "--portada":
+        R.ESTILO = sys.argv[3]
+    elif len(sys.argv) != 2:
         sys.exit(__doc__)
     sys.exit(pdf(sys.argv[1]))

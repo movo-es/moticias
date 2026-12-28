@@ -179,7 +179,7 @@ def hacer(que):
     def informe():
         nonlocal num, d1
         d1 = max(R.fecha(a["date"][:10]) for a in INF["piezas"]); pt = INF["portada"]
-        num = dict(nota=I.HECHO + " " + I.AVISO, fecha=d1.isoformat(), portada=pt)
+        num = dict(nota=I.hecho(INF) + " " + I.AVISO, fecha=d1.isoformat(), portada=pt)
         a_fuente = lambda k: "fuentes.xhtml#f%d" % INF["num"][k]
         sep = lambda h: h.replace("</a> <a", "</a>, <a")   # sin la coma, en tinta electrónica «3 4» se lee «34»
         refs = lambda *q: sep(I.refs(*q))

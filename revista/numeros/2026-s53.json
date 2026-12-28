@@ -5,6 +5,14 @@
   "hasta": "2026-12-28",
   "nota": "Todas las piezas se han publicado antes en moticias.com, con la fuente de cada dato enlazada y su fecha. La selección, los titulares cortos y los gráficos de este número son una prueba hecha con IA, sin revisión previa de una persona.",
   "portada": {
+    "estilo": "ilustrada",
+    "foto": {
+      "src": "2026-s53.jpg",
+      "foco": "50% 50%",
+      "alt": "Dos motores de un avión en vuelo sobre un mar de nubes, bajo un cielo azul oscuro (imagen de archivo)",
+      "credito": "Portada: dos motores del DC-8 con el que la NASA estudia la atmósfera, en vuelo el 6 de agosto de 2021 (imagen de archivo). Foto: NASA/Carla Thomas · Dominio público.",
+      "source": "https://images.nasa.gov/details/AFRC2021-0103-34"
+    },
     "ilustracion": "2026-s53.svg",
     "antetitulo": "En portada · El carbono de los vuelos largos",
     "titular": [
