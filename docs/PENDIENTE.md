@@ -40,4 +40,4 @@ Lista de pendientes del proyecto (norma del centro, 07-12-2026): al fusionar un 
 - Hemeroteca (artefacto privado) parada en la edición del 7-12-2026: cada día hay que volver a publicar el fichero del mes entero y la tarea no publica un fichero que no ha leído completo. Arreglo propuesto: un fichero por día en vez de por mes (`src/hemeroteca_build.py` y `hemeroteca/app.js`), con lo que cada sesión publica solo lo que ha escrito. No falta contenido: todas las ediciones están en `data/` y en moticias.com.
 
 ## Perfilador de oportunidades (28-12-2026)
-- **Rainer:** encender «Para ti» y los avisos por correo. Se mira antes en https://app.moticias.com/suscriptores/?previa=1#parati, con su sesión del gestor. Al encenderlo se añade a la privacidad el texto de `openspec/changes/archive/2026-12-28-perfilador-de-oportunidades/proposal.md`.
+- **Avisos por correo:** en pruebas, solo para las altas del equipo (`para_ti_correo: "prueba"`). Cuando uno llegue bien al buzón, poner `true` (sí de Rainer, 28-12-2026). La pantalla «Para ti» está encendida.

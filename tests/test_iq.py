@@ -311,7 +311,7 @@ class ParaTi(unittest.TestCase):
         q = IQ.para_suscriptor(IQ.paquete(), conf(para_ti=False), self.s)
         self.assertNotIn("para_ti", q)
         self.assertNotIn("necesita", json.dumps(q))
-        self.assertEqual(IQ.avisar(conf(para_ti=True), self.bd, self.buzon)["nota"], "apagado")
+        self.assertEqual(IQ.avisar(conf(para_ti=True, para_ti_correo=False), self.bd, self.buzon)["nota"], "apagado")
         self.assertEqual(self.buzon.cartas, [])
 
     def test_encendido_lo_suyo_y_solo_a_quien_se_presenta(self):
@@ -338,6 +338,12 @@ class ParaTi(unittest.TestCase):
         IQ.sin_avisos(re.search(r'#sinavisos=([^"]+)"', cuerpo).group(1), self.c, self.bd)
         self.bd.t["iq_avisos"].clear()
         self.assertEqual(IQ.avisar(self.c, self.bd, self.buzon)["correos"], 0)
+
+    def test_correo_en_pruebas_solo_al_equipo(self):
+        c = conf(para_ti=True, para_ti_correo="prueba")
+        self.assertEqual(IQ.avisar(c, self.bd, self.buzon)["correos"], 0)
+        self.bd.t["iq_suscriptores"][0]["origen"] = "prueba"
+        self.assertEqual(IQ.avisar(c, self.bd, self.buzon)["correos"], 1)
 
     def test_sin_permiso_o_con_el_correo_caido(self):
         self.assertEqual(IQ.avisar(self.c, self.bd, lambda *a: (False, "caído")), {"ok": True, "correos": 0, "fallos": 1})
