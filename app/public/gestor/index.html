@@ -1504,7 +1504,7 @@ async function verCrm() {
     <div class="filtros" id="tipos"><button data-t="" class="${CRM.tipo===""?"on":""}">Todas</button>${Object.entries(T).map(([k, t]) => `<button data-t="${k}" class="${CRM.tipo===k?"on":""}">${E(t.nombre)} · ${(r.tipos[k]||{}).total || 0}</button>`).join("")}</div>
     <input id="bus" placeholder="Buscar por nombre o dominio" value="${E(CRM.q)}"><div id="lista" style="margin-top:10px"></div><div id="nueva"></div>`;
   $("#tipos").onclick = ev => { const b = ev.target.closest("button"); if (!b) return; CRM.tipo = b.dataset.t; $("#tipos").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); listaCrm(); };
-  $("#bus").oninput = () => { clearTimeout(verCrm.t); verCrm.t = setTimeout(() => { CRM.q = $("#bus").value.trim(); listaCrm(); }, 300); };
+  $("#bus").oninput = () => { clearTimeout(verCrm.t); verCrm.t = setTimeout(() => { const c = $("#bus"); if (!c) return; CRM.q = c.value.trim(); listaCrm(); }, 300); };
   app.querySelectorAll("[data-ver]").forEach(b => b.onclick = () => fichaCrm(b.dataset.ver));
   app.querySelectorAll("[data-hecho]").forEach(b => b.onclick = async () => { b.disabled = true; try { await api("crm", {accion: "paso_hecho", paso_id: b.dataset.hecho}); verCrm(); } catch (e) { aviso(e.message, true); b.disabled = false; } });
   $("#nc").onclick = () => nuevaCuenta();
@@ -1633,7 +1633,7 @@ async function verPrensa() {
   $("#p-amb").onchange = () => { PRE.ambito = $("#p-amb").value; listaPrensa(); };
   $("#p-imp").onchange = () => { PRE.imp = $("#p-imp").value; listaPrensa(); };
   $("#p-sub").onchange = () => { PRE.suscriptores = $("#p-sub").checked ? "1" : ""; listaPrensa(); };
-  $("#p-q").oninput = () => { clearTimeout(verPrensa.t); verPrensa.t = setTimeout(() => { PRE.q = $("#p-q").value.trim(); listaPrensa(); }, 300); };
+  $("#p-q").oninput = () => { clearTimeout(verPrensa.t); verPrensa.t = setTimeout(() => { const c = $("#p-q"); if (!c) return; PRE.q = c.value.trim(); listaPrensa(); }, 300); };
   $("#p-nuevo").onclick = () => nuevoEnvio();
   $("#p-medio").onclick = () => nuevoMedio();
   atarDevueltas(verPrensa);
@@ -1778,7 +1778,7 @@ function atarLista(id, d, pend) {
     const vistas = v => casillas().filter(c => !c.disabled && !c.closest(".dst").hidden && c.checked !== v);
     $("#x-todos").onclick = () => { const v = vistas(true); if (v.length) cambia(v, false); }; $("#x-nadie").onclick = () => { const v = vistas(false); if (v.length) cambia(v, true); }; }
   const anade = async (b, cuerpo) => { b.disabled = true; try { await cola; await api("prensa", Object.assign({accion: "envio_anadir", id: Number(id)}, cuerpo)); aviso("Añadido a la lista"); verEnvio(id); } catch (e) { aviso(e.message, true); b.disabled = false; } };
-  const busca = (inp, pinta) => { let t, ult = 0; $(inp).oninput = () => { clearTimeout(t); t = setTimeout(async () => { const q = $(inp).value.trim(), yo = ++ult; if (q.length < 2) return pinta(null);
+  const busca = (inp, pinta) => { let t, ult = 0; $(inp).oninput = () => { clearTimeout(t); t = setTimeout(async () => { if (!$(inp)) return; const q = $(inp).value.trim(), yo = ++ult; if (q.length < 2) return pinta(null);
     try { const r = await api("prensa_buscar", null, {q}); if (yo === ult && $(inp)) pinta(r); } catch (e) { aviso(e.message, true); } }, 300); }; };
   busca("#y-q", r => { $("#y-res").innerHTML = !r ? "" : r.candidatos.map((c, i) => { const en = d.destinatarios.find(x => x.correo === c.correo && !x.quitado_at);
       return `<div class="paso"><div style="overflow-wrap:anywhere">${E(c.nombre || "Buzón")} · ${E(c.medio || "")}<br><span class="mute">${E(c.correo)}${c.no ? " · " + E(c.no) : ""}</span></div>${en ? `<span class="chip pub">En la lista</span>` : c.no ? `<span class="chip ret">No puede recibir</span>` : `<button class="b2" data-y="${i}">Añadir</button>`}</div>`; }).join("") || `<p class="mute">Nadie con ese nombre tiene correo en la base. Puedes añadirlo aquí debajo.</p>`;
@@ -1899,7 +1899,7 @@ async function verRestaurar() {
 async function restContenido(q) {
   const box = $("#rbody");
   box.innerHTML = `<label>Busca por título o fecha</label><input id="rq" value="${E(q || "")}" placeholder="Ej.: Renfe, 2026-11-12, Movenbus" inputmode="search"><div id="rl" class="vacio">Cargando…</div>`;
-  let t; $("#rq").oninput = () => { clearTimeout(t); t = setTimeout(() => lista($("#rq").value), 300); };
+  let t; $("#rq").oninput = () => { clearTimeout(t); t = setTimeout(() => { if ($("#rq")) lista($("#rq").value); }, 300); };
   async function lista(qq) {
     let d; try { d = await api("restaurables", null, {q: qq || ""}); } catch (e) { $("#rl").textContent = e.message; return; }
     $("#rl").className = ""; $("#rl").innerHTML = d.documentos.length ? d.documentos.map(x => `<button class="item" data-r="${E(x.ruta)}"><span class="mute">${E(x.clase)} · ${E(x.fecha || "")}${x.autor ? " · " + E(x.autor) : ""}</span><div class="t">${E(x.titulo)}</div></button>`).join("") : `<p class="vacio">Nada con ese texto.</p>`;
