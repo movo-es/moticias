@@ -37,6 +37,8 @@ class Comprobado(unittest.TestCase):
         self.assertTrue(C.fallos(doc(resultado="ok")))
         self.assertTrue(C.fallos(doc(datos=[])))
         self.assertTrue(C.fallos(doc(datos=[{"dato": "x", "resultado": "conforme"}])))
+        self.assertTrue(C.fallos(doc(datos=BUENA["datos"] + [{"dato": "x", "resultado": "no coincide"}])))
+        self.assertEqual(C.fallos(doc(datos=BUENA["datos"] + [{"dato": "secundario", "resultado": "sin comprobar"}])), [])
         self.assertTrue(C.fallos(doc(titular="escribe a x@y.es")))
 
     def test_lo_que_no_coincide_no_sale_igual(self):

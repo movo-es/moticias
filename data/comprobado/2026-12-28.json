@@ -1,0 +1,125 @@
+{
+ "fecha": "2026-12-28",
+ "piezas": [
+  {
+   "modelo": "fable",
+   "consultado": "2026-12-28T14:00",
+   "id": "que-cambia-en-el-transporte-el-1-de-enero-de-2027-r6vt",
+   "titular": "Qué cambia en el transporte el 1 de enero de 2027: carburantes, carga aérea, peajes, carbono y ayudas",
+   "tipo": "norma",
+   "resultado": "conforme",
+   "decision": "corregida",
+   "motivo": "Las obligaciones del Real Decreto 611/2026 producen efectos desde el 31-12-2026, no desde el 1-1-2027; corregido. La subida de peajes de SEITT estaba bien: el cuadro del acuerdo fija el 2,0 % en 2027.",
+   "datos": [
+    {
+     "dato": "Las obligaciones del Real Decreto 611/2026 producen efectos a partir del 31 de diciembre de 2026",
+     "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20265",
+     "leido": "El Real Decreto-ley 25/2026 redacta de nuevo su disposición final séptima con esa fecha.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Recorte de emisiones en 2027 y 2030: carretera 8,5 % y 17,6 %; cabotaje 6,5 % y 9 %; ferrocarril sin electrificar 6 % y 10 %",
+     "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-16011",
+     "leido": "Artículos 9, 6 y 8. Falta leer la corrección de errores BOE-A-2026-19051.",
+     "resultado": "sin comprobar"
+    },
+    {
+     "dato": "Descuento general del 20 % en abonos durante 2027, con rebaja posible de hasta 10 puntos en el segundo semestre",
+     "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24703",
+     "leido": "Artículo 8.c) y disposición adicional sexta del Real Decreto-ley 45/2026.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Peajes de SEITT: 2 % en 2027",
+     "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25961",
+     "leido": "El segundo modelo leyó «incremento máximo»; la sesión que revisa leyó el cuadro: 2,0 % en 2027.",
+     "resultado": "sin comprobar"
+    },
+    {
+     "dato": "Ayuda al gasóleo profesional, excepción de carbono y tarifas de ruta",
+     "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26787",
+     "leido": "boe.es cortó la conexión.",
+     "resultado": "sin comprobar"
+    }
+   ]
+  },
+  {
+   "modelo": "fable",
+   "consultado": "2026-12-28T14:00",
+   "id": "las-empresas-de-autobus-acusaran-recibo-en-siete-dias-k2hx",
+   "titular": "Las empresas de autobús deberán acusar recibo de cada reclamación en siete días desde octubre de 2027",
+   "tipo": "norma europea",
+   "resultado": "conforme",
+   "decision": "publicada",
+   "motivo": "",
+   "datos": [
+    {
+     "dato": "Acuse de recibo en 7 días laborables y respuesta motivada en 1 mes, con tope de 3 si se justifica",
+     "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81928",
+     "leido": "Nuevo artículo 26.3 del Reglamento (UE) 181/2011.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "El viajero tiene 3 meses para reclamar y la carga de la prueba es de la empresa",
+     "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81928",
+     "leido": "Artículos 26.2 y 26.5.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "En vigor desde el 30-12-2026 y aplicable desde el 23-10-2027",
+     "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81928",
+     "leido": "Artículo 6 y ficha del BOE.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Las reglas de reclamaciones valen también para servicios de menos de 250 km",
+     "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81928",
+     "leido": "Nuevo artículo 2.2.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Los servicios discrecionales quedan fuera",
+     "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81928",
+     "leido": "No se leyó ese apartado del artículo 2.",
+     "resultado": "sin comprobar"
+    }
+   ]
+  },
+  {
+   "modelo": "fable",
+   "consultado": "2026-12-28T14:00",
+   "id": "visto-bueno-ambiental-para-electrificar-pulpi-aguilas-h9ks",
+   "titular": "Visto bueno ambiental para electrificar y pasar a ancho estándar los 17 kilómetros de Pulpí a Águilas",
+   "tipo": "gran noticia",
+   "resultado": "conforme",
+   "decision": "publicada",
+   "motivo": "",
+   "datos": [
+    {
+     "dato": "Resolución de 3-12-2026 que formula la declaración de impacto ambiental, con condiciones",
+     "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27405",
+     "leido": "Resolución de la Dirección General de Calidad y Evaluación Ambiental.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Cambio a ancho estándar y electrificación de casi 17 km de la línea 322",
+     "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27405",
+     "leido": "Entre los puntos kilométricos 11+008 y 27+460.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Cinco túneles que se amplían, unos 439 m, y diez viaductos y estructuras principales",
+     "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27405",
+     "leido": "Descripción del proyecto en la resolución.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Plazo de obra previsto de quince meses",
+     "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27405",
+     "leido": "«La duración de las obras se prevé de quince meses».",
+     "resultado": "conforme"
+    }
+   ]
+  }
+ ]
+}

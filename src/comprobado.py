@@ -4,8 +4,8 @@
 Lo escribe un modelo (Opus) y lo comprueba otro (Fable), que abre las fuentes por su cuenta buscando el error.
 Este guion no llama a ninguna IA: dice qué piezas pasan, valida el resultado y lo resume para el aviso.
 
-  python3 -I src/comprobado.py lista [--fecha AAAA-MM-DD] [--dir data/articles] [--lead <id>] [--todas]
-  python3 -I src/comprobado.py validar [--fecha AAAA-MM-DD] [--dir data/articles]
+  python3 -I src/comprobado.py lista [--fecha AAAA-MM-DD] [--dir data/articles] [--lead <id>] [--solo id,id] [--todas]
+  python3 -I src/comprobado.py validar [--fecha AAAA-MM-DD] [--dir data/articles] [--solo id,id]
   python3 -I src/comprobado.py resumen [--fecha AAAA-MM-DD]
 
 El resultado, uno por día, en data/comprobado/AAAA-MM-DD.json. Lo leen también la revista y Conocimiento.
@@ -93,8 +93,8 @@ def fallos(doc, fecha=None):
                 e.append("%s: un dato sin texto o sin resultado" % i)
             elif d["resultado"] == "conforme" and not str(d.get("fuente") or "").startswith("https://") and not str(d.get("fuente") or "").startswith("http://"):
                 e.append("%s: «%s» conforme sin enlace a su fuente" % (i, d["dato"][:60]))
-        if p.get("resultado") == "conforme" and (not datos or any(d.get("resultado") != "conforme" for d in datos)):
-            e.append("%s: conforme con datos que no lo están, o sin datos" % i)
+        if p.get("resultado") == "conforme" and (not any(d.get("resultado") == "conforme" for d in datos) or any(d.get("resultado") == "no coincide" for d in datos)):
+            e.append("%s: conforme con un dato que no coincide, o sin ningún dato conforme" % i)
         if p.get("resultado") == "no coincide" and p.get("decision") == "publicada":
             e.append("%s: no coincide y se publica igual" % i)
         if p.get("resultado") != "conforme" and not p.get("motivo"):
@@ -112,7 +112,7 @@ def resumen(doc):
     t = "Doble comprobación: %d %s, %d %s" % (len(ps), "pieza" if len(ps) == 1 else "piezas", len(n["conforme"]), "conforme" if len(n["conforme"]) == 1 else "conformes")
     corregidas = [p for p in ps if p.get("decision") == "corregida"]
     if corregidas:
-        t += ", %d %s antes de salir" % (len(corregidas), "corregida" if len(corregidas) == 1 else "corregidas")
+        t += ", %d %s" % (len(corregidas), "corregida" if len(corregidas) == 1 else "corregidas")
     for r in ("no coincide", "sin comprobar"):
         for p in n[r]:
             t += "; %s: «%s» (%s; %s)" % (r, p.get("titular"), p.get("motivo"), p.get("decision"))
@@ -125,6 +125,7 @@ def main(argv=None):
     ap.add_argument("--fecha", default=None)
     ap.add_argument("--dir", default=os.path.join(RAIZ, "data", "articles"), help="dónde están los borradores")
     ap.add_argument("--lead", help="id de la apertura")
+    ap.add_argument("--solo", help="solo estas piezas, separadas por comas (redacción horaria)")
     ap.add_argument("--todas", action="store_true", help="también las ya comprobadas")
     a = ap.parse_args(argv)
     fecha = a.fecha or hoy()
@@ -135,6 +136,8 @@ def main(argv=None):
         print(resumen(doc))
         return 0
     faltan = lista(piezas(fecha, a.dir), {} if a.todas else doc, a.lead)
+    if a.solo:
+        faltan = [p for p in faltan if p["id"] in a.solo.split(",")]
     if a.orden == "lista":
         for p in faltan:
             print("%s\t%d\t%s\t%s" % (p["id"], importancia(p), p.get("section"), p.get("title")))
