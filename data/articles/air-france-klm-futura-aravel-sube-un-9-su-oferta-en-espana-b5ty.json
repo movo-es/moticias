@@ -1,0 +1,127 @@
+{
+    "id": "air-france-klm-futura-aravel-sube-un-9-su-oferta-en-espana-b5ty",
+    "geo": {
+        "lat": 40.4722,
+        "lon": -3.5609,
+        "place": "Madrid-Barajas"
+    },
+    "why": "Seis de cada diez viajes del grupo desde España enlazan en París o en Ámsterdam. Lo que añade en un aeropuerto español es una alternativa a hacer escala en Madrid.",
+    "date": "2026-12-28",
+    "kind": "noticia",
+    "modo": "aire",
+    "next": "El nuevo logotipo aparecerá desde enero en los aviones que se entreguen. La junta de accionistas vota el nombre el 14 de abril de 2027. Falta confirmar las rutas de verano a Asturias y Santiago.",
+    "risk": "rutinaria",
+    "tags": [
+        "Air France-KLM",
+        "Aravel Group",
+        "aerolíneas",
+        "SAS",
+        "Transavia",
+        "aeropuerto de Asturias",
+        "aeropuerto de Santiago"
+    ],
+    "image": {
+        "alt": "Airbus A320 de Air France rodando en Madrid-Barajas, con la terminal T4 al fondo, en marzo de 2015 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/F-HEPA_MAD_%2823498365871%29.jpg/1280px-F-HEPA_MAD_%2823498365871%29.jpg",
+        "credit": "ERIC SALARD",
+        "source": "https://commons.wikimedia.org/wiki/File:F-HEPA_MAD_(23498365871).jpg",
+        "license": "CC BY-SA 2.0"
+    },
+    "medio": "aire",
+    "modos": [
+        "aerolineas"
+    ],
+    "temas": [
+        "empresas"
+    ],
+    "title": "Air France-KLM, que quiere llamarse Aravel desde abril, sube un 9 % su oferta en España este invierno",
+    "actors": "El grupo Air France-KLM, con Air France, KLM y Transavia; Manuel Flahault, su director general para España y Portugal; y SAS, que se incorporará en 2027 si lo autorizan las autoridades de competencia.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Empresas · Aerolíneas",
+    "status": "publicado",
+    "body_md": "Air France-KLM ofrece este invierno un 9 % más de capacidad en España, mientras el conjunto de su red crece entre un 2 % y un 3 %. Lo afirma Manuel Flahault, director general del grupo para España y Portugal desde septiembre, en una entrevista que publica hoy [Hosteltur](https://www.hosteltur.com/180736_air-france-klm-creemos-en-el-potencial-del-mercado-espanol-y-crecemos-mas-aqui-que-en-el-resto-del-mundo.html).\n\n## España\n\n**Conexiones.** Alrededor del 60 % de los viajes que vende desde España son para enlazar con otro vuelo en París-Charles de Gaulle o en Ámsterdam-Schiphol.\n\n**Rutas.** El grupo abrió este verano vuelos a Asturias y a Santiago de Compostela, con una ocupación superior al 90 %. Quiere retomarlos en el verano de 2027. Las reservas van por encima de las del año pasado, aunque la compañía se declara prudente.\n\n## El nombre\n\nEl grupo anunció el 3 de diciembre que pasa a presentarse como Aravel Group. El [comunicado](https://menafn.com/1112062149/Air-France-KLM-Opens-A-New-Era-And-Becomes-Aravel-Group) precisa los pasos:\n\n- Los accionistas votarán el cambio de denominación legal el 14 de abril de 2027.\n- Air France, KLM y Transavia conservan su marca.\n- El logotipo aparecerá desde enero en los aviones nuevos y después en los demás, a medida que se pinten.\n- El código de cotización en París no cambia.\n\nLa escandinava SAS se sumará como marca del grupo en 2027 si lo autorizan las autoridades de competencia. Su base de Copenhague sería el tercer centro de conexiones. El grupo transportó a 103 millones de pasajeros en 2025 con unos 600 aviones.",
+    "doc_ref": null,
+    "section": "aire",
+    "sources": [
+        {
+            "url": "https://www.hosteltur.com/180736_air-france-klm-creemos-en-el-potencial-del-mercado-espanol-y-crecemos-mas-aqui-que-en-el-resto-del-mundo.html",
+            "kind": "medios",
+            "title": "Entrevista a Manuel Flahault, director general de Air France-KLM para España y Portugal",
+            "outlet": "Hosteltur",
+            "accessed": "2026-12-28",
+            "published": "2026-12-28"
+        },
+        {
+            "url": "https://menafn.com/1112062149/Air-France-KLM-Opens-A-New-Era-And-Becomes-Aravel-Group",
+            "kind": "oficial",
+            "title": "Air France-KLM opens a new era and becomes Aravel Group (en inglés)",
+            "outlet": "Air France-KLM (GlobeNewswire)",
+            "accessed": "2026-12-28",
+            "published": "2026-12-03"
+        }
+    ],
+    "submodo": "aerolineas",
+    "summary": "Air France-KLM ofrece este invierno un 9 % más de capacidad en España, frente a un aumento de entre el 2 % y el 3 % en el conjunto de su red. Lo dice su director para España y Portugal, que quiere retomar en verano los vuelos a Asturias y Santiago. El grupo se presenta desde diciembre como Aravel Group. El cambio de nombre legal se vota el 14 de abril y las aerolíneas conservan sus marcas.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Oferta en España este invierno",
+            "value": "+9 %",
+            "source": "Manuel Flahault, en Hosteltur, 28-12-2026"
+        },
+        {
+            "label": "Oferta del conjunto del grupo",
+            "value": "+2 % a +3 %",
+            "source": "Manuel Flahault, en Hosteltur, 28-12-2026"
+        },
+        {
+            "label": "Viajes desde España que son de conexión",
+            "value": "60 %, aproximadamente",
+            "source": "Manuel Flahault, en Hosteltur, 28-12-2026"
+        },
+        {
+            "label": "Pasajeros del grupo en 2025",
+            "value": "103 millones",
+            "source": "Air France-KLM, 3-12-2026"
+        }
+    ],
+    "key_fact": "9 % más de oferta en España este invierno, frente al 2-3 % del conjunto del grupo",
+    "reg_kind": null,
+    "subtitle": "El grupo crece aquí más que en el resto del mundo y quiere recuperar en verano Asturias y Santiago. Los accionistas votan el nombre el 14 de abril",
+    "timeline": [
+        {
+            "date": "2026-12-03",
+            "text": "El grupo anuncia que se presentará como Aravel Group"
+        },
+        {
+            "date": "2027-04-14",
+            "text": "La junta de accionistas vota el cambio de nombre legal"
+        }
+    ],
+    "authority": null,
+    "relevance": "MEDIA",
+    "seo_title": "Air France-KLM (Aravel) crece un 9 % en España",
+    "subsector": "aéreo",
+    "event_date": "2026-12-28",
+    "fiabilidad": "secundaria",
+    "author_role": "Redactor responsable",
+    "importancia": 3,
+    "review_note": "Rutinaria: entrevista de un medio profesional con el directivo identificado y comunicado del grupo del 3 de diciembre. Sin atribuciones de conducta.",
+    "territorios": [
+        "estado",
+        "ue"
+    ],
+    "fecha_limite": null,
+    "published_at": "2026-12-28T07:44:00+01:00",
+    "relacionadas": [
+    ],
+    "relevance_for": "Aeropuertos regionales que buscan conexiones con un gran centro europeo, aerolíneas que compiten por el viajero de conexión, agencias y destinos turísticos.",
+    "published_time": "07:44",
+    "tipo_contenido": "noticia",
+    "seo_description": "El grupo que pasará a llamarse Aravel ofrece este invierno un 9 % más de capacidad en España y quiere volver en verano a Asturias y Santiago.",
+    "taxonomia_manual": true,
+    "importancia_agente": 3
+}

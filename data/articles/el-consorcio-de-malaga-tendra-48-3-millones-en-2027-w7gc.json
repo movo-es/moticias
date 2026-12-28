@@ -1,0 +1,130 @@
+{
+    "id": "el-consorcio-de-malaga-tendra-48-3-millones-en-2027-w7gc",
+    "geo": {
+        "lat": 36.7213,
+        "lon": -4.4214,
+        "place": "Málaga"
+    },
+    "why": "El presupuesto crece mucho más que los viajeros. Coincide con la entrada en servicio de concesiones nuevas, que cambian lo que paga la administración por cada línea.",
+    "date": "2026-12-28",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "Las mejoras se irán aplicando durante 2027. Falta conocer el reparto por líneas y cuánto irá a los operadores.",
+    "risk": "critica",
+    "tags": [
+        "Consorcio de Transporte Metropolitano del Área de Málaga",
+        "Junta de Andalucía",
+        "autobús metropolitano",
+        "Málaga",
+        "concesiones de autobús"
+    ],
+    "image": {
+        "alt": "Autobús del Consorcio de Transporte de Málaga en una parada de Benalmádena, en febrero de 2009 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Bus_Consorcio_M%C3%A1laga_en_parada.jpg/1280px-Bus_Consorcio_M%C3%A1laga_en_parada.jpg",
+        "credit": "Miwipedia",
+        "source": "https://commons.wikimedia.org/wiki/File:Bus_Consorcio_M%C3%A1laga_en_parada.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "autobus"
+    ],
+    "temas": [
+        "concesiones",
+        "empresas"
+    ],
+    "title": "El Consorcio de Málaga tendrá 48,3 millones en 2027, un 48,9 % más, y mejorará 28 líneas de autobús",
+    "actors": "El Consorcio de Transporte Metropolitano del Área de Málaga; la Junta de Andalucía; los operadores de los nuevos contratos de concesión; y los 19 municipios con mejoras.",
+    "amount": "48.305.662 €",
+    "author": "G. Jordan",
+    "kicker": "Financiación · Autobús metropolitano",
+    "status": "pendiente",
+    "body_md": "El Consorcio de Transporte Metropolitano del Área de Málaga tendrá en 2027 un presupuesto de 48.305.662 euros, un 48,91 % más que este año. Su consejo de administración lo aprobó por unanimidad el 21 de diciembre, según la nota de la Junta de Andalucía que publicó el 27 [Diario Alhaurín](https://www.alhaurindelatorre.com/el-consorcio-de-transportes-de-malaga-aprueba-su-presupuesto-para-2027-dotado-con-mas-de-483-millones-de-euros/). Por el porcentaje, las cuentas de 2026 rondaron los 32,4 millones; el cálculo es de la redacción.\n\n## A qué se destina\n\nEl Consorcio prevé mejorar 28 líneas que pasan por 19 municipios, entre ellos Málaga, Torremolinos, Benalmádena, Fuengirola, Mijas, Cártama, Coín y Rincón de la Victoria. La nota no reparte el aumento por líneas ni dice cuánto irá a los operadores.\n\nEl consejo aprobó también el marco que regulará la relación con las empresas de los nuevos contratos de concesión. La Junta cifra en más de 1,5 millones de euros el ahorro por renovar concesiones que estaban caducadas desde 2011.\n\n## Los viajeros\n\nLa previsión es cerrar 2026 con 36 millones de viajeros, un 12,5 % más que en 2025 y el máximo de su historia.\n\n## El antecedente\n\nEl 14 de diciembre entró en servicio la concesión entre Málaga y Algeciras (VJA-092), la de mayor facturación de Andalucía. El [Consorcio](https://ctmam.es/la-junta-refuerza-con-mas-autobuses-y-frecuencias-el-transporte-metropolitano-de-malaga/) detalló entonces 42 autobuses híbridos nuevos y una inversión de 14,7 millones a cargo de la operadora. Parte de los refuerzos que antes pagaba directamente la administración pasaron a ese contrato.",
+    "doc_ref": null,
+    "section": "tierra",
+    "sources": [
+        {
+            "url": "https://www.alhaurindelatorre.com/el-consorcio-de-transportes-de-malaga-aprueba-su-presupuesto-para-2027-dotado-con-mas-de-483-millones-de-euros/",
+            "kind": "medios",
+            "title": "El Consorcio de Transportes de Málaga aprueba su presupuesto para 2027 dotado con más de 48,3 millones de euros",
+            "outlet": "Diario Alhaurín",
+            "accessed": "2026-12-28",
+            "published": "2026-12-27"
+        },
+        {
+            "url": "https://ctmam.es/la-junta-refuerza-con-mas-autobuses-y-frecuencias-el-transporte-metropolitano-de-malaga/",
+            "kind": "oficial",
+            "title": "La Junta refuerza con más autobuses y frecuencias el transporte metropolitano de Málaga",
+            "outlet": "Consorcio de Transporte Metropolitano del Área de Málaga",
+            "accessed": "2026-12-28",
+            "published": "2026-12-13"
+        }
+    ],
+    "submodo": "autobus",
+    "summary": "El Consorcio de Transporte Metropolitano del Área de Málaga contará en 2027 con 48.305.662 euros, un 48,91 % más que este año. El dinero servirá para mejorar 28 líneas de autobús que dan servicio a 19 municipios. La Junta de Andalucía prevé que 2026 termine con 36 millones de viajeros, un máximo. La nota no desglosa el aumento por partidas.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Presupuesto de 2027",
+            "value": "48.305.662 € (+48,91 %)",
+            "source": "Junta de Andalucía, en Diario Alhaurín, 27-12-2026"
+        },
+        {
+            "label": "Líneas con mejoras",
+            "value": "28, en 19 municipios",
+            "source": "Junta de Andalucía, en Diario Alhaurín, 27-12-2026"
+        },
+        {
+            "label": "Viajeros previstos en 2026",
+            "value": "36 millones (+12,5 %)",
+            "source": "Junta de Andalucía, en Diario Alhaurín, 27-12-2026"
+        },
+        {
+            "label": "Autobuses nuevos de la concesión Málaga–Algeciras",
+            "value": "42 híbridos, 14,7 M€",
+            "source": "Consorcio de Transporte del Área de Málaga, 13-12-2026"
+        }
+    ],
+    "key_fact": "48.305.662 euros para 2027, un 48,91 % más que en 2026",
+    "reg_kind": null,
+    "subtitle": "El consejo aprobó las cuentas por unanimidad el 21 de diciembre. Espera cerrar 2026 con 36 millones de viajeros, un 12,5 % más que en 2025",
+    "timeline": [
+        {
+            "date": "2026-12-14",
+            "text": "Entra en servicio la concesión Málaga–Algeciras (VJA-092)"
+        },
+        {
+            "date": "2026-12-21",
+            "text": "El consejo del Consorcio aprueba el presupuesto de 2027"
+        }
+    ],
+    "authority": "Consorcio de Transporte Metropolitano del Área de Málaga",
+    "relevance": "MEDIA",
+    "seo_title": "Consorcio de Transporte de Málaga: presupuesto de 2027",
+    "subsector": "autobús",
+    "event_date": "2026-12-21",
+    "fiabilidad": "secundaria",
+    "author_note": "El editor jefe de MOTICIAS es cofundador de Movenbus, operador de transporte de viajeros. MOTICIAS no cubre operaciones propias de Movenbus y declara esta relación en toda pieza que toque su mercado.",
+    "author_role": "Redactor responsable",
+    "importancia": 3,
+    "review_note": "Crítica: trata de una administración que puede ser cliente de una empresa del grupo. Pendiente de la aprobación del editor jefe; no se publica sin ella. Datos de la Junta de Andalucía, publicados por un medio local, y del propio Consorcio.",
+    "territorios": [
+        "andalucia"
+    ],
+    "fecha_limite": null,
+    "published_at": "2026-12-28T07:44:00+01:00",
+    "relacionadas": [
+        {
+            "id": "fuengirola-estrena-autobus-al-hospital-costa-del-sol-w5jc",
+            "titulo": "Fuengirola estrena autobús directo al Hospital Costa del Sol y Torremolinos cambia su línea urbana"
+        }
+    ],
+    "relevance_for": "Operadores de autobús metropolitano, ayuntamientos del área de Málaga y otros consorcios andaluces que preparan sus cuentas.",
+    "published_time": "07:44",
+    "tipo_contenido": "noticia",
+    "seo_description": "El Consorcio de Málaga aprueba 48,3 millones para 2027, un 48,9 % más. Mejorará 28 líneas de autobús en 19 municipios. Qué se sabe del reparto.",
+    "taxonomia_manual": true,
+    "importancia_agente": 3
+}

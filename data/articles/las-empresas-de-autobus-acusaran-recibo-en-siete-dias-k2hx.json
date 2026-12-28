@@ -1,0 +1,147 @@
+{
+    "id": "las-empresas-de-autobus-acusaran-recibo-en-siete-dias-k2hx",
+    "geo": {
+        "lat": 48.5973,
+        "lon": 7.7704,
+        "place": "Estrasburgo"
+    },
+    "why": "Pone plazos y carga de la prueba en un trámite que hoy cada empresa resuelve a su manera. El operador que no pueda demostrar cuándo recibió una queja y qué contestó quedará en mala posición.",
+    "date": "2026-12-28",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "La Comisión debe aprobar el formulario común para reembolsos e indemnizaciones. Cada Estado designará al organismo de reclamaciones y fijará las sanciones. Todo se aplica desde el 23 de octubre de 2027.",
+    "risk": "rutinaria",
+    "tags": [
+        "Reglamento (UE) 2026/2704",
+        "derechos de los viajeros",
+        "autobús",
+        "estaciones de autobuses",
+        "reclamaciones",
+        "Confebus",
+        "Comisión Europea"
+    ],
+    "image": {
+        "alt": "Dársenas de la estación de autobuses de Santander, con un autocar junto a los andenes (imagen de archivo)",
+        "src": "img/b-9b2576a2f665ecc17ae92badf99e40d8.jpg",
+        "credit": "andynash",
+        "source": "https://www.flickr.com/photos/94611718@N00/15105736842",
+        "license": "CC BY-SA 2.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "autobus"
+    ],
+    "temas": [
+        "regulacion"
+    ],
+    "title": "Las empresas de autobús deberán acusar recibo de cada reclamación en siete días desde octubre de 2027",
+    "actors": "El Parlamento Europeo y el Consejo, que lo aprobaron; la Comisión, que hará el formulario común; las empresas de autobús, las estaciones y quienes venden billetes; y los organismos que cada país designe para vigilarlo.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Derechos de los viajeros · Autobús",
+    "status": "publicado",
+    "body_md": "El miércoles 30 de diciembre entra en vigor el [Reglamento (UE) 2026/2704](https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81928), que cambia cómo responden a sus viajeros las empresas de autobús y las estaciones. Se aplicará desde el 23 de octubre de 2027. Desde ese día habrá que confirmar cada reclamación en siete días laborables y contestarla, con motivos, en un mes.\n\n## Reclamaciones\n\nEl nuevo artículo 26 del Reglamento (UE) 181/2011 obliga a todos los transportistas y gestores de estaciones a tener un mecanismo para tramitarlas. El viajero dispondrá de tres meses para reclamar. La empresa puede avisar de que necesita más tiempo si lo justifica, pero la respuesta definitiva no podrá pasar de tres meses. Esa respuesta dirá a qué organismo puede acudir el viajero.\n\n**La prueba es de la empresa.** El transportista o la estación tendrán que demostrar que dieron la información obligatoria. Si la envían por medios electrónicos, el viajero debe poder conservar los mensajes, con su fecha y su hora.\n\n## A quién alcanza\n\n**Las líneas cortas entran.** Las reglas de reclamaciones e información valen también para los servicios regulares de menos de 250 kilómetros, como los urbanos y los metropolitanos.\n\n**El formulario europeo, desde 250 kilómetros.** La Comisión aprobará un modelo común para pedir reembolsos e indemnizaciones. La empresa que tenga un canal propio con las mismas opciones podrá seguir usándolo. No podrá rechazar una solicitud porque el viajero no haya usado el formulario.\n\n**Los discrecionales quedan fuera**, según el análisis de la patronal Confebus que recoge [Nexotrans](https://nexotrans.com/ue-derechos-viajeros-autobus-reglamento-2027/).\n\n## Accesibilidad\n\nLas empresas que no sean pymes y, en su caso, las estaciones designadas deberán publicar normas de calidad de la asistencia a personas con discapacidad o con movilidad reducida, y medir si las cumplen. Esta obligación tampoco depende de la distancia.\n\n## Qué preparar\n\nQuedan casi diez meses. Hace falta un registro que guarde la fecha de entrada de cada reclamación, una respuesta tipo que cite al organismo competente y textos en formato accesible. En las líneas con contrato público conviene dejar escrito quién contesta: el operador, la estación o la administración. Cada Estado fijará sus sanciones.\n\nEl mismo reglamento cambia las normas del avión, el tren y el barco. La parte de los billetes de avión comprados en agencia la contó MOTICIAS el 12 de diciembre («La aerolínea tendrá que devolver el billete comprado en agencia si el intermediario no lo hace en 14 días»).",
+    "doc_ref": "DOUE-L-2026-81928",
+    "section": "regulacion",
+    "sources": [
+        {
+            "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81928",
+            "kind": "oficial",
+            "title": "Reglamento (UE) 2026/2704, de 25 de noviembre de 2026, sobre la garantía del cumplimiento de los derechos de los viajeros (DOUE-L-2026-81928)",
+            "outlet": "DOUE",
+            "accessed": "2026-12-28",
+            "published": "2026-12-10"
+        },
+        {
+            "url": "https://nexotrans.com/ue-derechos-viajeros-autobus-reglamento-2027/",
+            "kind": "medios",
+            "title": "La UE introduce nuevos plazos para las reclamaciones de viajeros de autobús",
+            "outlet": "Nexotrans",
+            "accessed": "2026-12-28",
+            "published": "2026-12-28"
+        }
+    ],
+    "submodo": "autobus",
+    "summary": "El miércoles entra en vigor el reglamento europeo que refuerza los derechos de los viajeros. En el autobús, empresas y estaciones tendrán que confirmar cada reclamación en siete días laborables y contestarla con motivos en un mes, con un tope de tres meses si lo justifican. Vale también para las líneas urbanas y metropolitanas. Se aplicará desde el 23 de octubre de 2027.",
+    "campaign": null,
+    "deadline": "2027-10-23",
+    "featured": 2,
+    "key_data": [
+        {
+            "label": "Plazo para confirmar una reclamación",
+            "value": "7 días laborables",
+            "source": "Reglamento (UE) 2026/2704, artículo 26 nuevo del 181/2011"
+        },
+        {
+            "label": "Plazo para contestarla con motivos",
+            "value": "1 mes (3 como máximo, si se justifica)",
+            "source": "Reglamento (UE) 2026/2704, artículo 26 nuevo del 181/2011"
+        },
+        {
+            "label": "Plazo del viajero para reclamar",
+            "value": "3 meses",
+            "source": "Reglamento (UE) 2026/2704, artículo 26 nuevo del 181/2011"
+        },
+        {
+            "label": "Fecha de aplicación",
+            "value": "23 de octubre de 2027",
+            "source": "Reglamento (UE) 2026/2704, artículo 6"
+        }
+    ],
+    "key_fact": "Siete días laborables para confirmar una reclamación y un mes para contestarla",
+    "reg_kind": "reglamento de la UE",
+    "subtitle": "El Reglamento (UE) 2026/2704 entra en vigor este miércoles, 30 de diciembre. Alcanza a las estaciones y también a las líneas de menos de 250 kilómetros",
+    "timeline": [
+        {
+            "date": "2026-11-25",
+            "text": "El Parlamento Europeo y el Consejo firman el reglamento en Estrasburgo"
+        },
+        {
+            "date": "2026-12-10",
+            "text": "Se publica en el Diario Oficial de la Unión Europea"
+        },
+        {
+            "date": "2026-12-30",
+            "text": "Entra en vigor"
+        },
+        {
+            "date": "2027-10-23",
+            "text": "Empieza a aplicarse"
+        },
+        {
+            "date": "2030-06-30",
+            "text": "Primer informe de los organismos nacionales sobre su actividad y sus sanciones"
+        }
+    ],
+    "authority": "Parlamento Europeo y Consejo de la UE",
+    "relevance": "ALTA",
+    "seo_title": "Reclamaciones en el autobús: qué cambia en octubre de 2027",
+    "subsector": "autobús",
+    "event_date": "2026-12-30",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Rutinaria: texto del DOUE leído artículo por artículo. Que los discrecionales queden fuera se atribuye a la patronal, a través del medio que lo publica.",
+    "territorios": [
+        "ue",
+        "estado"
+    ],
+    "fecha_limite": "2027-10-23",
+    "published_at": "2026-12-28T07:44:00+01:00",
+    "relacionadas": [
+        {
+            "id": "la-aerolinea-tendra-que-devolver-el-billete-comprado-en-k3dw",
+            "titulo": "La aerolínea tendrá que devolver el billete comprado en agencia si el intermediario no lo hace en 14 días"
+        },
+        {
+            "id": "reglamento-2026-2202-que-cambia-en-los-derechos-aereos-g7wd",
+            "titulo": "Reglamento (UE) 2026/2202: qué cambia en los derechos de los pasajeros aéreos y desde cuándo"
+        }
+    ],
+    "relevance_for": "Operadores de líneas regulares, gestores de estaciones, ayuntamientos y comunidades con contratos de autobús, agencias que venden billetes y organismos de consumo.",
+    "published_time": "07:44",
+    "tipo_contenido": "noticia",
+    "seo_description": "Siete días para acusar recibo y un mes para contestar: qué exige el Reglamento (UE) 2026/2704 a empresas de autobús y estaciones, y desde cuándo.",
+    "taxonomia_manual": true,
+    "importancia_agente": 4
+}

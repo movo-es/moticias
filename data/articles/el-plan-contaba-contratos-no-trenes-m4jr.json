@@ -1,0 +1,245 @@
+{
+    "id": "el-plan-contaba-contratos-no-trenes-m4jr",
+    "geo": {
+        "lat": 50.8427,
+        "lon": 4.3805,
+        "place": "Bruselas"
+    },
+    "why": "El dinero europeo de Adif acaba el 31 de diciembre y el próximo presupuesto de la Unión quiere repetir el método. Sin datos de servicio, no se sabrá si la obra ha servido.",
+    "date": "2026-12-28",
+    "kind": "analisis",
+    "modo": "tierra",
+    "next": "España puede alegar hasta mediados de febrero por los 1.555 millones suspendidos. Desde enero, Adif invierte sin el Mecanismo europeo. La propuesta de presupuesto para 2028-2034 sigue en negociación.",
+    "risk": "rutinaria",
+    "tags": [
+        "fondos europeos",
+        "Mecanismo de Recuperación y Resiliencia",
+        "Comisión Europea",
+        "Adif",
+        "Ministerio de Transportes",
+        "Tribunal de Cuentas Europeo",
+        "Corredor Mediterráneo",
+        "Cercanías"
+    ],
+    "image": {
+        "alt": "Vía de la línea Salamanca–Vilar Formoso, sin trenes, con los postes de la electrificación a medio montar, en octubre de 2023 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Vilar_Formoso_-_Salamanca_line%2C_electrification_almost_done_%2853660209656%29.jpg/1280px-Vilar_Formoso_-_Salamanca_line%2C_electrification_almost_done_%2853660209656%29.jpg",
+        "credit": "Jon Worth",
+        "source": "https://commons.wikimedia.org/wiki/File:Vilar_Formoso_-_Salamanca_line,_electrification_almost_done_(53660209656).jpg",
+        "license": "CC BY 2.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "tren-viajeros",
+        "carretera",
+        "puertos"
+    ],
+    "scope": "Infraestructuras, financiación y Europa",
+    "temas": [
+        "analisis",
+        "infraestructuras"
+    ],
+    "title": "El plan contaba contratos, no trenes",
+    "actors": "La Comisión Europea, que evalúa y paga; el Ministerio de Transportes y Adif, que han ejecutado las obras; el Tribunal de Cuentas Europeo, que critica cómo se mide el fondo; y los viajeros, que no salen en la evaluación.",
+    "author": "G. Jordan",
+    "kicker": "Análisis · Fondos europeos",
+    "status": "publicado",
+    "body_md": "El jueves se cierra el Mecanismo de Recuperación y Resiliencia, el fondo europeo del que el Ministerio de Transportes ha gestionado [11.292 millones de euros](https://www.congreso.es/entradap/l15p/e10/e_0106891_n_000.pdf). La Comisión Europea pagó a España el último tramo el 22 de diciembre y retuvo 1.555 millones por siete compromisos sin cumplir. Ninguno está en los dos capítulos de movilidad. La nota del transporte es buena. El examen, no tanto.\n\n## Las cifras\n\n**Todo superado.** La [evaluación de la Comisión](https://reforms-investments.ec.europa.eu/document/download/67c25484-6513-4a42-88f3-bfa7ce510f16_en?filename=C_2026_8873_1_EN_annexe_acte_autonome_nlw_part1_v1.pdf) repasa uno a uno los objetivos del último pago. En movilidad los da todos por cumplidos:\n\n- Corredores Atlántico y Mediterráneo: 1.433,64 kilómetros comprobados, sobre 1.400 exigidos.\n- Resto de la red ferroviaria europea: 915,82 sobre 900.\n- Cercanías: 822,55 kilómetros de línea mejorada, sobre 700.\n- Estaciones digitalizadas: 862 declaradas, sobre 850.\n- Túneles de carretera: 73 sobre 70.\n- Terminales intermodales y puertos: contratos por 1.024,6 millones de euros, sobre 877,1.\n\n**El método.** Para los corredores, Bruselas revisó las actas de recepción de 14 de los 55 contratos. Con esas 14 ya salían los kilómetros. El acta certifica que la obra contratada está hecha. No dice si pasan más trenes ni si llegan antes, porque el plan no lo preguntaba.\n\n## La regla\n\n**Producto, no resultado.** El fondo paga cuando se cumple un hito, no cuando mejora el servicio. El Tribunal de Cuentas Europeo lo [advirtió en 2023](https://www.eca.europa.eu/ECAPublications/SR-2023-26/SR-2023-26_EN.pdf): los hitos miden sobre todo lo que se entrega y no lo que se consigue, y ningún indicador común recoge lo invertido en infraestructura y transporte público. No es una trampa española. Es el diseño que la Unión aprobó en 2021, y España ha cumplido con él.\n\n>> Un contrato recibido no es un servicio mejor. Es la mitad del camino, y la única mitad que Bruselas ha comprobado.\n\n**El caso del sur.** La nueva señalización de la línea Madrid–Sevilla entró en el plan por dos objetivos, según explicó la Comisión a [Brussels Signal](https://brusselssignal.eu/2026/10/eu-funding-for-spanish-rail-safety-under-scrutiny-after-latest-high-speed-crash/) en octubre. El primero se cobró al adjudicar los contratos, antes de que el sistema entrara en servicio. El segundo pedía 1.400 kilómetros ejecutados en cualquier corredor, no necesariamente en ese. La investigación del accidente de Urda sigue abierta y nada de esto apunta a su causa. Sí enseña qué compraba el dinero europeo: obra certificada, no servicio en marcha.\n\n**Las ciudades.** Con la movilidad urbana pasa lo mismo. El plan reservó 1.500 millones de euros para ayuntamientos, 900 para comunidades y ciudades autónomas y 400 para flotas de empresas privadas. El objetivo pedía 587 proyectos terminados y España presentó 1.012. Se cuentan proyectos, no viajeros. En esa suma, un carril bici y una flota de autobuses valen lo mismo: uno.\n\n## El dinero\n\n**El escalón.** Desde el 1 de enero, la casilla europea de Adif queda a cero. Lo pone por años el [convenio con el Estado](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26555) publicado el 18 de diciembre. Adif prevé invertir 2.035 millones de euros en 2026, de los que 504 pueden cargarse al Mecanismo. En 2027 serán 1.728, en 2028 bajará a 1.533 y en 2030, a 1.357, siempre sin IVA. Adif Alta Velocidad tiene su propio convenio. Sumados los dos, la inversión baja un 15,5 % frente al quinquenio anterior, como contó MOTICIAS ese día («El Estado compromete 18.739 millones con Adif y Adif AV hasta 2030, un 47 % más que en el convenio anterior»).\n\n**La factura.** El mismo cuadro calcula que administrar la red dejará un déficit de 512 millones en 2026 y de 947 en 2030. Europa ha pagado parte de la obra. Mantenerla en uso corre por cuenta del Estado y cuesta cada año más: ese déficit casi se dobla en cuatro años.\n\n## Lo retenido\n\n**Dos relojes.** La [decisión de la Comisión](https://reforms-investments.ec.europa.eu/document/download/0a0286df-6c83-49f1-8b62-9df28929aeb5_en?filename=C_2026_9555_1_EN_ACT_part1_v4.pdf) del 16 de diciembre suspende 1.554,8 millones. Los siete compromisos son de otras materias, como el [registro de grupos de interés](https://www.eldiario.es/economia/bruselas-autoriza-pago-21-322-millones-fondos-europeos-espana-congela-1-555-millones_1_13743928.html), los centros de datos o los servicios sociales. España fue avisada el día 11 y tiene dos meses para alegar, hasta mediados de febrero. El Gobierno había escrito otra cosa en el [BOE del 21 de noviembre](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24438): que el Mecanismo «no permite pagos después de esa fecha», en referencia al 31 de diciembre. La decisión no aclara cómo pagaría en febrero un fondo que cierra en diciembre. El transporte lo mira desde fuera, pero conviene que tome nota: lo que no se acredita a tiempo puede perderse.\n\n## Lo que toca\n\n**El próximo presupuesto repite la fórmula.** La Comisión propone que buena parte del gasto europeo de 2028 a 2034 se pague también por hitos. El Tribunal de Cuentas Europeo [avisó en febrero](https://www.eca.europa.eu/ECAPublications/OP-2026-10/OP-2026-10_EN.pdf) de que «el rendimiento en términos de resultados no será una condición para el pago» (traducción de la redacción) y pidió reservar el modelo para los casos en que el dinero se vincule con claridad a lo que se consigue. El mismo Tribunal ha concluido este año que la [red básica europea de transporte](https://www.eca.europa.eu/ECAFactsAndFindings/SR-2026-02/FactsAndFindings-SR-2026-02_EN.pdf) no estará terminada en 2030.\n\n**La vara de medir ya existe.** El convenio de Adif sí mira el servicio: los trenes de larga distancia que lleguen con más de diez minutos de retraso por causa de Adif no deben pasar del 11,58 % en 2026 ni del 3,50 % en 2030. Falta unir las dos listas. De cada tramo pagado con fondos europeos, el Ministerio debería publicar tres datos junto al contrato: cuándo entró en servicio, cuántos trenes lo usan, y cuánto se tarda ahora y cuánto se tardaba antes.\n\n**La fecha.** El plazo para alegar vence hacia el 11 de febrero. Es un buen día para enseñar ese balance. Las obras están recién recibidas, los expedientes siguen abiertos y quienes firmaron las actas todavía pueden explicarlas.",
+    "section": "analisis",
+    "sources": [
+        {
+            "url": "https://reforms-investments.ec.europa.eu/document/download/67c25484-6513-4a42-88f3-bfa7ce510f16_en?filename=C_2026_8873_1_EN_annexe_acte_autonome_nlw_part1_v1.pdf",
+            "kind": "oficial",
+            "title": "Evaluación preliminar de la séptima solicitud de pago de España, C(2026) 8873, anexo (en inglés)",
+            "outlet": "Comisión Europea",
+            "accessed": "2026-12-28",
+            "published": ""
+        },
+        {
+            "url": "https://reforms-investments.ec.europa.eu/document/download/0a0286df-6c83-49f1-8b62-9df28929aeb5_en?filename=C_2026_9555_1_EN_ACT_part1_v4.pdf",
+            "kind": "oficial",
+            "title": "Decisión de ejecución C(2026) 9555, sobre el séptimo desembolso a España (en inglés)",
+            "outlet": "Comisión Europea",
+            "accessed": "2026-12-28",
+            "published": "2026-12-16"
+        },
+        {
+            "url": "https://www.congreso.es/entradap/l15p/e10/e_0106891_n_000.pdf",
+            "kind": "oficial",
+            "title": "Respuesta del Gobierno a la pregunta 184/34226, sobre la ejecución del plan en Transportes",
+            "outlet": "Congreso de los Diputados",
+            "accessed": "2026-12-28",
+            "published": "2026-03-18"
+        },
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26555",
+            "kind": "oficial",
+            "title": "Convenio con Adif para la sostenibilidad económica de las infraestructuras 2026-2030 (BOE-A-2026-26555)",
+            "outlet": "BOE",
+            "accessed": "2026-12-28",
+            "published": "2026-12-18"
+        },
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24438",
+            "kind": "oficial",
+            "title": "Real Decreto-ley 41/2026, exposición de motivos (BOE-A-2026-24438)",
+            "outlet": "BOE",
+            "accessed": "2026-12-28",
+            "published": "2026-11-21"
+        },
+        {
+            "url": "https://www.eca.europa.eu/ECAPublications/SR-2023-26/SR-2023-26_EN.pdf",
+            "kind": "oficial",
+            "title": "Informe especial 26/2023, sobre cómo se mide el Mecanismo de Recuperación (en inglés)",
+            "outlet": "Tribunal de Cuentas Europeo",
+            "accessed": "2026-12-28",
+            "published": ""
+        },
+        {
+            "url": "https://www.eca.europa.eu/ECAPublications/OP-2026-10/OP-2026-10_EN.pdf",
+            "kind": "oficial",
+            "title": "Dictamen 10/2026, sobre el seguimiento del presupuesto 2028-2034 (en inglés)",
+            "outlet": "Tribunal de Cuentas Europeo",
+            "accessed": "2026-12-28",
+            "published": "2026-02-12"
+        },
+        {
+            "url": "https://www.eca.europa.eu/ECAFactsAndFindings/SR-2026-02/FactsAndFindings-SR-2026-02_EN.pdf",
+            "kind": "oficial",
+            "title": "Informe especial 02/2026, sobre los grandes proyectos de transporte: datos principales (en inglés)",
+            "outlet": "Tribunal de Cuentas Europeo",
+            "accessed": "2026-12-28",
+            "published": ""
+        },
+        {
+            "url": "https://brusselssignal.eu/2026/10/eu-funding-for-spanish-rail-safety-under-scrutiny-after-latest-high-speed-crash/",
+            "kind": "medios",
+            "title": "EU funding for Spanish rail safety under scrutiny (en inglés)",
+            "outlet": "Brussels Signal",
+            "accessed": "2026-12-28",
+            "published": "2026-10-30"
+        },
+        {
+            "url": "https://www.brusselstimes.com/eu-affairs/2462198/eu-pays-spain-e21-3b-but-withholds-some-recovery-funds-citing-missed-milestones",
+            "kind": "medios",
+            "title": "EU pays Spain €21.3b, but withholds some recovery funds (en inglés)",
+            "outlet": "The Brussels Times",
+            "accessed": "2026-12-28",
+            "published": "2026-12-23"
+        },
+        {
+            "url": "https://www.eldiario.es/economia/bruselas-autoriza-pago-21-322-millones-fondos-europeos-espana-congela-1-555-millones_1_13743928.html",
+            "kind": "medios",
+            "title": "Bruselas autoriza el pago de 21.322 millones de fondos europeos a España, pero congela 1.555 millones",
+            "outlet": "elDiario.es",
+            "accessed": "2026-12-28",
+            "published": "2026-12-17"
+        }
+    ],
+    "submodo": "ferrocarril",
+    "summary": "El fondo europeo de recuperación se cierra el 31 de diciembre. El transporte español ha cumplido todos sus objetivos del último pago, medidos en kilómetros, estaciones y contratos. Ninguno exigía más trenes ni menos retrasos. Con la inversión de Adif a la baja desde 2027, toca publicar qué ha cambiado en el servicio.",
+    "campaign": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Presupuesto del plan gestionado por Transportes",
+            "value": "11.292 M€",
+            "source": "Respuesta del Gobierno al Congreso, 18-3-2026"
+        },
+        {
+            "label": "Corredores europeos certificados",
+            "value": "1.433,64 km, sobre 1.400",
+            "source": "Comisión Europea, evaluación C(2026) 8873"
+        },
+        {
+            "label": "Líneas de Cercanías mejoradas",
+            "value": "822,55 km, sobre 700",
+            "source": "Comisión Europea, evaluación C(2026) 8873"
+        },
+        {
+            "label": "Importe suspendido a España",
+            "value": "1.554,8 M€, por siete compromisos",
+            "source": "Decisión C(2026) 9555, 16-12-2026"
+        },
+        {
+            "label": "Inversión de Adif, sin IVA",
+            "value": "2.035 M€ en 2026 y 1.357 M€ en 2030",
+            "source": "BOE-A-2026-26555, cuadro 2.1"
+        },
+        {
+            "label": "Parte de esa inversión con cargo al Mecanismo",
+            "value": "504 M€ en 2026; cero desde 2027",
+            "source": "BOE-A-2026-26555, cuadro 2.1"
+        },
+        {
+            "label": "Déficit de administrar la red de Adif",
+            "value": "512 M€ en 2026 y 947 M€ en 2030",
+            "source": "BOE-A-2026-26555, cuadro 2.1"
+        }
+    ],
+    "key_fact": "1.433,64 kilómetros de corredores certificados, sobre 1.400 exigidos; ningún objetivo mide el servicio",
+    "subtitle": "El jueves se cierra el fondo europeo de recuperación. El transporte español cumple en kilómetros, estaciones y túneles; nadie le ha pedido que demuestre si los trenes van mejor",
+    "timeline": [
+        {
+            "date": "2026-08-31",
+            "text": "Fecha límite para cumplir los objetivos del plan"
+        },
+        {
+            "date": "2026-09-30",
+            "text": "España presenta la séptima y última solicitud de pago"
+        },
+        {
+            "date": "2026-12-11",
+            "text": "La Comisión comunica a España los compromisos que no da por cumplidos"
+        },
+        {
+            "date": "2026-12-16",
+            "text": "Decisión que autoriza el pago y suspende 1.554,8 millones"
+        },
+        {
+            "date": "2026-12-18",
+            "text": "El BOE publica los convenios del Estado con Adif y Adif Alta Velocidad"
+        },
+        {
+            "date": "2026-12-22",
+            "text": "La Comisión desembolsa el último tramo"
+        },
+        {
+            "date": "2026-12-31",
+            "text": "Se cierra el Mecanismo de Recuperación y Resiliencia"
+        },
+        {
+            "date": "2027-02-11",
+            "text": "Fecha aproximada en que vence el plazo de España para alegar"
+        }
+    ],
+    "relevance": "ALTA",
+    "seo_title": "Fondos europeos y transporte: qué deja el plan que se cierra",
+    "subsector": "ferrocarril",
+    "event_date": "2026-12-31",
+    "fiabilidad": "primaria",
+    "author_note": "El editor jefe de MOTICIAS es cofundador de Movenbus, operador de transporte de viajeros. MOTICIAS no cubre operaciones propias de Movenbus y declara esta relación en toda pieza que toque su mercado.",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Rutinaria: documentos de la Comisión, del Tribunal de Cuentas Europeo, del Congreso y del BOE. Critica el diseño del fondo, no a personas ni a empresas. La investigación del accidente de Urda se cita como abierta.",
+    "territorios": [
+        "estado",
+        "ue"
+    ],
+    "fecha_limite": null,
+    "firma_motivo": "sin motivo de importancia (`motivo_importante`)",
+    "published_at": "2026-12-28T07:44:00+01:00",
+    "relacionadas": [
+        {
+            "id": "el-estado-compromete-18-739-millones-con-adif-y-adif-av-hast-j2fb",
+            "titulo": "El Estado compromete 18.739 millones con Adif y Adif AV hasta 2030, un 47 % más que en el convenio anterior"
+        }
+    ],
+    "relevance_for": "Administraciones que preparan el presupuesto europeo de 2028 a 2034, gestores de infraestructura, constructoras e ingenierías, operadores ferroviarios y consultoras de fondos europeos.",
+    "published_time": "07:44",
+    "tipo_contenido": "editorial",
+    "seo_description": "El fondo de recuperación acaba el 31 de diciembre. El transporte cumple en kilómetros y estaciones, pero nadie ha medido si los trenes van mejor.",
+    "taxonomia_manual": true,
+    "motivo_importante": "",
+    "importancia_agente": 4
+}

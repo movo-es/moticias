@@ -1,0 +1,133 @@
+{
+    "id": "el-tramo-gratis-de-la-r-2-en-guadalajara-hasta-2028-c8vf",
+    "geo": {
+        "lat": 40.6333,
+        "lon": -3.1667,
+        "place": "Guadalajara"
+    },
+    "why": "La gratuidad acaba el jueves si no hay firma. Es además un caso con datos: quitar el peaje ha multiplicado por más de siete el uso del tramo por vehículos ligeros.",
+    "date": "2026-12-28",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "SEITT y la Junta deben firmar la prórroga del convenio. Si lo hacen, la rebaja vale del 1 de enero de 2027 al 31 de diciembre de 2028.",
+    "risk": "rutinaria",
+    "tags": [
+        "R-2",
+        "peajes",
+        "SEITT",
+        "Castilla-La Mancha",
+        "Guadalajara",
+        "Ministerio de Transportes"
+    ],
+    "image": {
+        "alt": "Autopista de dos calzadas en un paisaje de campo (imagen de archivo; no es la R-2)",
+        "src": "img/peaje-autopista.jpg",
+        "credit": "MAMM Miguel Angel",
+        "source": "https://www.flickr.com/photos/160707757@N08/48717955963",
+        "license": "CC BY 2.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "carretera",
+        "mercancias-carretera"
+    ],
+    "temas": [
+        "regulacion",
+        "infraestructuras"
+    ],
+    "title": "El tramo gratis de la R-2 en Guadalajara seguirá hasta 2028 si se firma con Castilla-La Mancha",
+    "actors": "La Secretaría General de Transporte Terrestre, que autoriza; SEITT, la sociedad estatal que gestiona la autopista; y la Junta de Castilla-La Mancha, que paga la compensación.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Peajes · Carretera",
+    "status": "publicado",
+    "body_md": "El tramo de la autopista R-2 entre el enlace con la A-2 y el peaje de Guadalajara Norte podrá seguir siendo gratis dos años más, del 1 de enero de 2027 al 31 de diciembre de 2028. Lo autoriza una [resolución de la Secretaría General de Transporte Terrestre](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27400) que publica hoy el BOE. Falta un paso: la sociedad estatal SEITT y la Junta de Castilla-La Mancha tienen que firmar antes la prórroga de su convenio.\n\n## Quién paga\n\nLa Junta compensa a SEITT por el peaje que deja de cobrar. La nueva firma debe fijar el importe máximo, puesto al día. La resolución dice que las dos partes trabajan en ello, pero la bonificación vigente termina el jueves. Sin convenio, la prórroga no se puede aplicar.\n\n## Para qué sirve\n\nLa rebaja empezó el 30 de enero de 2023, para todos los vehículos. Busca sacar tráfico de la CM-101 y de la CM-10, la ronda norte de la ciudad, que dan acceso a los polígonos industriales.\n\n**El efecto.** Los coches y furgonetas que usan el tramo pasaron de menos de 2.000 al mes en 2022 a cerca de 10.000 en 2023 y a unos 15.000 en 2026. Los camiones crecen más despacio. La propia resolución reconoce que son cifras modestas para el tráfico de la zona.\n\nEl resto de la R-2 sube un 2 % el 1 de enero, como las demás autopistas de SEITT.",
+    "doc_ref": "BOE-A-2026-27400",
+    "section": "tierra",
+    "sources": [
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27400",
+            "kind": "oficial",
+            "title": "Resolución de 21 de diciembre de 2026, sobre las bonificaciones de la autopista R-2 (BOE-A-2026-27400)",
+            "outlet": "BOE",
+            "accessed": "2026-12-28",
+            "published": "2026-12-28"
+        },
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25961",
+            "kind": "oficial",
+            "title": "Acuerdo del Consejo de Ministros sobre los peajes de SEITT (BOE-A-2025-25961)",
+            "outlet": "BOE",
+            "accessed": "2026-12-28",
+            "published": "2025-12-18"
+        }
+    ],
+    "submodo": "carretera",
+    "summary": "Transportes ha autorizado que el tramo de la autopista R-2 entre el enlace con la A-2 y Guadalajara Norte siga sin peaje hasta el 31 de diciembre de 2028. La resolución, que publica hoy el BOE, pone una condición: la sociedad estatal SEITT y la Junta de Castilla-La Mancha tienen que prorrogar antes su convenio, porque la Junta compensa los ingresos que se pierden.",
+    "campaign": null,
+    "deadline": "2026-12-31",
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Bonificación del peaje",
+            "value": "100 %, hasta el 31-12-2028",
+            "source": "BOE-A-2026-27400, 28-12-2026"
+        },
+        {
+            "label": "Vehículos ligeros al mes en el tramo",
+            "value": "De menos de 2.000 (2022) a unos 15.000 (2026)",
+            "source": "BOE-A-2026-27400, 28-12-2026"
+        }
+    ],
+    "key_fact": "100 % de bonificación hasta el 31 de diciembre de 2028, pendiente de un convenio",
+    "reg_kind": "resolución",
+    "subtitle": "Transportes autoriza dos años más de bonificación del 100 % desde el 1 de enero. Falta prorrogar el convenio que paga la rebaja",
+    "timeline": [
+        {
+            "date": "2023-01-30",
+            "text": "Empieza la gratuidad del tramo"
+        },
+        {
+            "date": "2024-12-19",
+            "text": "Primera prórroga, por dos años"
+        },
+        {
+            "date": "2026-12-28",
+            "text": "El BOE publica la autorización de la segunda"
+        },
+        {
+            "date": "2026-12-31",
+            "text": "Termina la bonificación vigente"
+        },
+        {
+            "date": "2028-12-31",
+            "text": "Fin de la nueva prórroga, si se firma el convenio"
+        }
+    ],
+    "authority": "Secretaría General de Transporte Terrestre",
+    "relevance": "MEDIA",
+    "seo_title": "R-2 en Guadalajara: el tramo sin peaje, hasta 2028",
+    "subsector": "carretera",
+    "event_date": "2026-12-28",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 3,
+    "review_note": "Rutinaria: resolución leída en el BOE de hoy.",
+    "territorios": [
+        "castilla-la-mancha"
+    ],
+    "fecha_limite": "2027-01-01",
+    "published_at": "2026-12-28T07:44:00+01:00",
+    "relacionadas": [
+        {
+            "id": "los-peajes-subiran-el-1-de-enero-2-radiales-4-5-concesiones-k3tb",
+            "titulo": "Los peajes subirán el 1 de enero un 2 % en las radiales; para las concesiones se prevé cerca de un 4,5 %"
+        }
+    ],
+    "relevance_for": "Transportistas y empresas de la Ciudad del Transporte de Guadalajara, operadores de autobús que usan la zona y administraciones que estudian bonificar peajes.",
+    "published_time": "07:44",
+    "tipo_contenido": "noticia",
+    "seo_description": "Transportes prorroga dos años la gratuidad del tramo de la R-2 entre la A-2 y Guadalajara Norte. Falta el convenio con Castilla-La Mancha.",
+    "taxonomia_manual": true,
+    "importancia_agente": 3
+}

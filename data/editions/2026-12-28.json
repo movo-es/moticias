@@ -1,0 +1,146 @@
+{
+    "date": "2026-12-28",
+    "number": 52,
+    "ticker": [
+        {
+            "ref": "BOE-A-2026-27400",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27400",
+            "text": "El tramo gratis de la R-2 en Guadalajara, prorrogado hasta 2028 a falta de un convenio"
+        },
+        {
+            "ref": "BOE-A-2026-27405",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27405",
+            "text": "Visto bueno ambiental a la vía electrificada entre Pulpí y Águilas"
+        },
+        {
+            "ref": "BOE-A-2026-27318",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27318",
+            "text": "La agencia de seguridad ferroviaria incorpora a dos especialistas de Renfe"
+        },
+        {
+            "ref": "BOE-A-2026-16011",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-16011",
+            "text": "El carburante de carretera deberá rebajar un 8,5 % sus emisiones en 2027"
+        },
+        {
+            "ref": "DOUE-L-2026-81928",
+            "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81928",
+            "text": "El reglamento de derechos de los viajeros entra en vigor el 30 de diciembre"
+        },
+        {
+            "ref": "BOE-B-2026-42713",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42713",
+            "text": "Adif AV compra placas de asiento por 2,6 millones: ofertas hasta el 25 de enero"
+        },
+        {
+            "ref": "BOE-B-2026-42714",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42714",
+            "text": "Adif busca quien vigile las obras de la estación intermodal de Gijón"
+        },
+        {
+            "ref": "BOE-B-2026-42716",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42716",
+            "text": "Adif retrasa al 12 de enero la apertura de ofertas del gasóleo para trenes"
+        },
+        {
+            "ref": "BOE-B-2026-42708",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42708",
+            "text": "Contratado el mantenimiento del tramo 4 de la A-2 en Aragón por 2,6 millones"
+        },
+        {
+            "ref": "BOE-B-2026-42748",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42748",
+            "text": "Las Palmas prorroga un año la licencia del servicio al pasaje en Arrecife"
+        }
+    ],
+    "lead_id": "que-cambia-en-el-transporte-el-1-de-enero-de-2027-r6vt",
+    "document": {
+        "ref": "Real Decreto 611/2026 (BOE-A-2026-16011)",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-16011",
+        "date": "2026-07-23",
+        "title": "La norma que obliga a recortar las emisiones del carburante desde el 1 de enero",
+        "kicker": "Documento del día · Real decreto",
+        "source": "Boletín Oficial del Estado",
+        "summary": "Fija un recorte del 8,5 % en el carburante de carretera en 2027 y del 17,6 % en 2030.\nPide un 6,5 % en la navegación de cabotaje y un 6 % en el tren sin electrificar.\nLa obligación recae en quien vende el carburante.\nCrea los créditos por recargar vehículos con electricidad renovable.\nDeja la recarga privada para una orden posterior."
+    },
+    "boe_range": [
+        "2026-12-28",
+        "2026-12-28"
+    ],
+    "closed_at": "07:48",
+    "boe_series": {
+        "2026-12-12": {
+            "lic": 0,
+            "disp": 3,
+            "total": 4
+        },
+        "2026-12-14": {
+            "lic": 18,
+            "disp": 1,
+            "total": 27
+        },
+        "2026-12-15": {
+            "lic": 11,
+            "disp": 4,
+            "total": 29
+        },
+        "2026-12-16": {
+            "lic": 5,
+            "disp": 0,
+            "total": 12
+        },
+        "2026-12-17": {
+            "lic": 21,
+            "disp": 2,
+            "total": 25
+        },
+        "2026-12-18": {
+            "lic": 7,
+            "disp": 2,
+            "total": 15
+        },
+        "2026-12-19": {
+            "lic": 0,
+            "disp": 4,
+            "total": 4
+        },
+        "2026-12-21": {
+            "lic": 21,
+            "disp": 8,
+            "total": 32
+        },
+        "2026-12-22": {
+            "lic": 17,
+            "disp": 4,
+            "total": 30
+        },
+        "2026-12-23": {
+            "lic": 9,
+            "disp": 8,
+            "total": 25
+        },
+        "2026-12-24": {
+            "lic": 13,
+            "disp": 5,
+            "total": 39
+        },
+        "2026-12-25": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-12-26": {
+            "lic": 0,
+            "disp": 0,
+            "total": 0
+        },
+        "2026-12-28": {
+            "lic": 12,
+            "disp": 6,
+            "total": 31
+        }
+    },
+    "analysis_id": "el-plan-contaba-contratos-no-trenes-m4jr",
+    "ticker_label": "Boletines",
+    "note_metodologica": "Edición nº 52 de MOTICIAS, cerrada a las 07:48 (CET) del lunes 28 de diciembre de 2026. Ocho piezas: siete noticias y un análisis. Se ha barrido el BOE del 28 de diciembre; el 27 fue domingo y no hubo. Fuentes primarias abiertas en esta sesión: el reglamento europeo de derechos de los viajeros; los reales decretos sobre carburantes y sobre vehículos personales ligeros; los decretos-leyes de ayudas al gasóleo, de descuentos del transporte y de comercio de emisiones; el acuerdo de los peajes estatales, las tarifas de ruta y el convenio del Estado con Adif; la prórroga de la R-2 y la declaración ambiental de Pulpí–Águilas, publicadas hoy; el borrador de la orden de créditos de electricidad y el informe del regulador; la página de la agencia de seguridad aérea; la evaluación y la decisión de la Comisión sobre el último pago a España, y la respuesta del Gobierno al Congreso; tres documentos del Tribunal de Cuentas Europeo y un boletín de la organización mundial de aviación civil. De la evaluación de la Comisión, un documento muy extenso, se han leído los apartados de movilidad y la lista de incumplimientos, no el texto completo. Se apoyan en medios citados en el texto, a falta de la nota original accesible, la oferta de Air France-KLM en España, el calendario de la nueva edición del acuerdo de mercancías peligrosas, el estado de la sede de Tráfico, el origen de los pagos de la señalización Madrid–Sevilla y la exclusión de los autobuses discrecionales. El reglamento europeo de carga aérea se cita a través de la agencia y de una asociación de transitarios. La fecha en que vence el plazo de España para alegar ante Bruselas es aproximada y la calcula la redacción. El análisis corresponde al ámbito Infraestructuras, financiación y Europa, según la rotación, y lleva la declaración de intereses. La búsqueda de noticias y los borradores se apoyan en inteligencia artificial bajo supervisión editorial."
+}

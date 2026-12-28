@@ -1,0 +1,153 @@
+{
+    "id": "creditos-por-recargar-con-luz-renovable-sin-las-cocheras-p8dm",
+    "geo": {
+        "lat": 40.446,
+        "lon": -3.692,
+        "place": "Madrid"
+    },
+    "why": "Es un ingreso nuevo ligado a cada megavatio hora renovable. Quien recarga en su propia cochera soporta el coste de la electrificación y, tal como está la norma, se queda sin él.",
+    "date": "2026-12-28",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "Falta el texto definitivo de la orden. Dirá si entra la recarga privada, si se admiten agregadores y si se mantiene el horario de 10:00 a 18:00.",
+    "risk": "rutinaria",
+    "tags": [
+        "autobús eléctrico",
+        "créditos de electricidad renovable",
+        "Real Decreto 611/2026",
+        "CNMC",
+        "puntos de recarga",
+        "cocheras",
+        "Ministerio para la Transición Ecológica"
+    ],
+    "image": {
+        "alt": "Autobús eléctrico articulado de Vitoria-Gasteiz detenido bajo un punto de carga (imagen de archivo)",
+        "src": "img/bei-vitoria-irizar-ie-tram.jpg",
+        "credit": "Euskalkoli",
+        "source": "https://commons.wikimedia.org/wiki/File:Autobus_BEi_Irizar_ieTram.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "autobus",
+        "mercancias-carretera"
+    ],
+    "temas": [
+        "regulacion",
+        "tecnologia"
+    ],
+    "title": "Los créditos por recargar con electricidad renovable nacen el 1 de enero sin las cocheras de autobús",
+    "actors": "El Ministerio para la Transición Ecológica, que prepara la orden y expedirá los créditos; la CNMC, que ha informado el borrador; los operadores de puntos de recarga; las petroleras, que los comprarán; y las empresas de autobús con flota eléctrica.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Energía · Autobús eléctrico",
+    "status": "publicado",
+    "body_md": "Desde el 1 de enero, la electricidad renovable que recarga vehículos podrá convertirse en créditos que compran los vendedores de carburante. Las cocheras de autobús, de momento, no entran. El [Real Decreto 611/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-16011) reserva esos créditos a los cargadores de acceso público y deja los privados para una orden ministerial que, a 28 de diciembre, no consta publicada.\n\n## Cómo funcionan\n\nUn crédito equivale a un megavatio hora de electricidad renovable suministrada al transporte por carretera. Lo compran las empresas que venden carburante, que desde enero deben rebajar un 8,5 % las emisiones de lo que venden para la carretera y pueden usar los créditos para llegar. Caducan a los 24 meses. El [borrador de la orden](https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/es-ES/Participacion/Documents/anexos/aeip-om-siccre/20260722_Borrador%20Orden%20SICCRE_audiencia.pdf) no les pone precio.\n\n## Por qué la cochera queda fuera\n\nEl artículo 25 separa dos casos. Los operadores de cargadores públicos pueden pedir créditos desde el primer día. Los de cargadores privados, directamente o a través de un agregador que sume consumos, tendrán que esperar a que una orden fije los requisitos técnicos. El propio real decreto dice en su preámbulo que habrá que incluir la recarga privada para dar valor al esfuerzo de las flotas de empresa. El borrador que el Ministerio para la Transición Ecológica sacó a audiencia en verano solo habla de los públicos.\n\n**La CNMC pide abrirlo.** En su [informe del 3 de noviembre](https://www.cnmc.es/sites/default/files/6977238.pdf) recomienda valorar la entrada de las flotas profesionales y del transporte público, porque buena parte de los autobuses se recarga en cocheras o recintos privados. También propone admitir agregadores, con requisitos de medida y control.\n\n## El horario\n\nEl borrador solo reconoce la energía suministrada entre las 10:00 y las 18:00. Si se mantiene, la recarga nocturna no generará créditos aunque la cochera entre. La CNMC considera que el real decreto no prevé límites de hora y sugiere otra vía: premiar la recarga de día con un coeficiente, sin excluir el resto.\n\n## Qué puede hacer un operador\n\n- **Con cargadores abiertos al público:** abrir una cuenta en el sistema de certificación que prevé el borrador y tener al día los datos que ya comunica al Ministerio.\n- **Solo con cochera:** nada que solicitar todavía. Conviene medir aparte la electricidad que va a los vehículos, porque la norma exigirá demostrar que la renovable se destina solo a ellos.\n- **Con contrato público:** aclarar de quién sería el ingreso, del operador o de la administración que paga la energía.\n\n## Lo que hay que vigilar\n\nEl texto final de la orden. El borrador da a los créditos 18 meses de validez, frente a los 24 del real decreto, y la CNMC ha pedido revisarlo. Mientras no se publique, el mecanismo existe en el BOE, pero le falta el manual de uso.",
+    "doc_ref": "BOE-A-2026-16011",
+    "section": "regulacion",
+    "sources": [
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-16011",
+            "kind": "oficial",
+            "title": "Real Decreto 611/2026, de 22 de julio, artículos 24 a 26 (BOE-A-2026-16011)",
+            "outlet": "BOE",
+            "accessed": "2026-12-28",
+            "published": "2026-07-23"
+        },
+        {
+            "url": "https://www.cnmc.es/sites/default/files/6977238.pdf",
+            "kind": "oficial",
+            "title": "Informe IPN/CNMC/034/26 sobre la propuesta de orden del SICCRE y los créditos de electricidad renovable",
+            "outlet": "CNMC",
+            "accessed": "2026-12-28",
+            "published": "2026-11-03"
+        },
+        {
+            "url": "https://www.miteco.gob.es/content/dam/miteco/es/energia/files-1/es-ES/Participacion/Documents/anexos/aeip-om-siccre/20260722_Borrador%20Orden%20SICCRE_audiencia.pdf",
+            "kind": "oficial",
+            "title": "Borrador de la orden del SICCRE, versión de audiencia pública",
+            "outlet": "Ministerio para la Transición Ecológica",
+            "accessed": "2026-12-28",
+            "published": ""
+        }
+    ],
+    "submodo": "autobus",
+    "summary": "Desde el 1 de enero, la electricidad renovable que recarga vehículos podrá convertirse en créditos que compran los vendedores de carburante. El Real Decreto 611/2026 los reserva a los cargadores de acceso público y deja los privados, como las cocheras de autobús, para una orden que no consta publicada. El borrador no los incluye. La CNMC recomienda que entren las flotas y el transporte público, y rechaza el límite horario que propone el Ministerio.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Un crédito equivale a",
+            "value": "1 MWh de electricidad renovable",
+            "source": "Real Decreto 611/2026, artículo 26"
+        },
+        {
+            "label": "Quién puede pedirlos ya",
+            "value": "Solo cargadores de acceso público",
+            "source": "Real Decreto 611/2026, artículo 25"
+        },
+        {
+            "label": "Horario que reconoce el borrador",
+            "value": "De 10:00 a 18:00",
+            "source": "Borrador de la orden, artículo 15"
+        },
+        {
+            "label": "Validez",
+            "value": "24 meses (18 en el borrador)",
+            "source": "Real Decreto 611/2026, artículo 26, y borrador, artículo 14"
+        },
+        {
+            "label": "Recorte de emisiones que deben lograr los vendedores de carburante en 2027",
+            "value": "8,5 % en carretera",
+            "source": "Real Decreto 611/2026, artículo 9"
+        }
+    ],
+    "key_fact": "Un crédito equivale a un megavatio hora de electricidad renovable suministrada al transporte por carretera",
+    "reg_kind": "real decreto",
+    "subtitle": "Solo podrán pedirlos los cargadores abiertos al público. La orden que debe regularlos no consta publicada y la CNMC recomienda incluir a las flotas y al transporte público",
+    "timeline": [
+        {
+            "date": "2026-07-23",
+            "text": "El BOE publica el Real Decreto 611/2026"
+        },
+        {
+            "date": "2026-11-03",
+            "text": "La CNMC informa el borrador de la orden y recomienda incluir flotas y transporte público"
+        },
+        {
+            "date": "2027-01-01",
+            "text": "Empiezan a expedirse los créditos, según el real decreto"
+        }
+    ],
+    "authority": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+    "relevance": "ALTA",
+    "seo_title": "Créditos de electricidad renovable y autobuses eléctricos",
+    "subsector": "autobús",
+    "event_date": "2027-01-01",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Rutinaria: real decreto leído en el BOE, borrador de orden del Ministerio e informe de la CNMC. Que la orden no conste publicada es una comprobación a 28 de diciembre.",
+    "territorios": [
+        "estado"
+    ],
+    "fecha_limite": "2027-01-01",
+    "published_at": "2026-12-28T07:44:00+01:00",
+    "relacionadas": [
+        {
+            "id": "autobuses-y-camiones-electricos-como-bateria-de-la-red-v2gk",
+            "titulo": "Autobuses y camiones eléctricos como batería de la red: qué permite ya la norma española y qué falta"
+        },
+        {
+            "id": "luz-cara-autobus-electrico-contratos-operadores-ayuntamientos-w5tn",
+            "titulo": "La luz se encarece justo cuando el autobús eléctrico se generaliza: qué revisar en los contratos"
+        }
+    ],
+    "relevance_for": "Operadores y empresas municipales de autobús con vehículos eléctricos, ayuntamientos que pagan la energía en sus contratos, flotas de reparto y proveedores de recarga.",
+    "published_time": "07:44",
+    "tipo_contenido": "noticia",
+    "seo_description": "Quién podrá pedir créditos por recargar con electricidad renovable desde el 1 de enero y por qué las cocheras de autobús se quedan fuera por ahora.",
+    "taxonomia_manual": true,
+    "importancia_agente": 4
+}
