@@ -175,8 +175,12 @@ def enviar(d):
 
 def pagina(titulo, texto):
     return ("<!DOCTYPE html><html lang=es><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><meta name=robots content=noindex>"
-            "<title>%s · MOTICIAS</title><body style='font:16px/1.6 system-ui,sans-serif;max-width:560px;margin:15vh auto;padding:0 20px;color:#111827'>"
-            "<div style='font:600 12px system-ui;letter-spacing:.06em;text-transform:uppercase;color:#6b7280'>MOTICIAS · Sala de prensa</div><h1 style='font-size:22px'>%s</h1><p>%s</p></body></html>"
+            "<title>%s · MOTICIAS</title><link rel=icon href=/prensa/favicon.svg type=image/svg+xml>"
+            "<link rel=stylesheet href='https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap'>"
+            "<link rel=stylesheet href=/prensa/prensa.css><body>"
+            "<div class=franja><div class=w><span><i></i><b>Sala de prensa</b></span><a href='https://www.moticias.com/'>Ir a moticias.com</a></div></div>"
+            "<header class=cab><div class=w><div class=marca><a href='https://www.moticias.com/'><img src=/prensa/logo.svg alt='MOTICIAS · Noticias con M de Movilidad y Transportes'></a></div></div></header>"
+            "<main class=w><section class='card aviso'><div class=paso>Sala de prensa</div><h1>%s</h1><p>%s</p><a class=b2 href=/prensa/>Volver a la sala de prensa</a></section></main></body></html>"
             % (html.escape(titulo), html.escape(titulo), texto))
 
 

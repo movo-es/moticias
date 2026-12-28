@@ -1,0 +1,3 @@
+- [x] 1. Hoja de estilo, cabecera, portada, pasos y lateral. Verificado: 390 y 1280 px sin desbordar, recorrido con datos inventados hasta la revisión con IA.
+- [x] 2. Páginas de confirmación y aviso con la misma imagen. Verificado en local a 390 y 1280 px.
+- [ ] 3. Sí de Rainer a las capturas, publicar y comprobar en la web.
