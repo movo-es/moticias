@@ -43,8 +43,6 @@ Lista de pendientes del proyecto (norma del centro, 07-12-2026): al fusionar un 
 ## Perfilador de oportunidades (28-12-2026)
 - **Avisos por correo:** en pruebas, solo para las altas del equipo (`para_ti_correo: "prueba"`). Cuando uno llegue bien al buzón, poner `true` (sí de Rainer, 28-12-2026). La pantalla «Para ti» está encendida.
 
-- **Rainer:** encender «Para ti» y los avisos por correo. Se mira antes en https://app.moticias.com/suscriptores/?previa=1#parati, con su sesión del gestor. Al encenderlo se añade a la privacidad el texto de `openspec/changes/archive/2026-12-28-perfilador-de-oportunidades/proposal.md`.
-
 ## Adjudicaciones valoradas (28-12-2026)
 - **Rainer:** encender tras ver los tres ejemplos (muestra en `/mnt/project-files/moticias-adjudicaciones/`). Son dos interruptores en `verticals/movilidad.json → adjudicaciones`: `activa` (página y pestaña) y `valoracion` (lo de suscriptores).
 - Al encender: crear la tarea diaria con Opus (`/adjudicaciones`) y pasar los tres ejemplos por la segunda comprobación antes de publicarlos; hoy están fuera del repositorio porque solo los ha leído quien los escribió.
