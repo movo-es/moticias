@@ -1807,7 +1807,7 @@ def accion_prensa(ses, d, base):
             eid, n = PR.crear_envio(quien, d)
             return 200, {"ok": True, "id": eid, "destinatarios": n}
         elif acc == "nota_prueba":  # borrador con la nota de un cliente y una sola dirección de prueba; no envía
-            return 200, {"ok": True, "id": PR.PC.preparar_prueba(quien, str(d.get("nota") or ""), d.get("correo"), d.get("nombre"), d.get("direccion"))}
+            return 200, {"ok": True, "id": PR.PC.preparar_prueba(quien, str(d.get("nota") or ""), d)}
         elif acc == "envio_quitar":
             return 200, {"ok": True, "n": PR.quitar(quien, d.get("id"), d.get("ids"), d.get("quitado") is not False)}
         elif acc == "envio_anadir":

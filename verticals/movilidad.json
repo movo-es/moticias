@@ -2368,8 +2368,12 @@
   "remitente": {
    "nota": "El remitente real es el de src/prensa.py (PRENSA_REMITENTE en Vercel). Las notas se reciben por el formulario y en redaccion@moticias.com."
   },
+  "encargo": {
+   "nota": "Decisión de Rainer, 28-12-2026: lo que entra por la sala de prensa de MOTICIAS sale de redaccion@moticias.com con este nombre, por encargo del cliente, que responde de la información; sus datos van en el pie. Mismo freno que `remite_cliente.real`.",
+   "nombre": "MOTICIAS · Agencia de noticias de movilidad y transporte"
+  },
   "remite_cliente": {
-   "nota": "Decisión de Rainer, 28-12-2026: las notas de clientes salen de prensa.<cliente>@amarantia.net o de su dominio propio. `dominios` = los autenticados en Brevo. `real: false` = solo a direcciones de prueba; pasa a true con la decisión escrita de Rainer y la revisión jurídica.",
+   "nota": "Decisión de Rainer, 28-12-2026: solo para clientes de gestión reputacional (Amarantia). Sus notas salen de prensa.<cliente>@amarantia.net o de su dominio propio. `dominios` = los autenticados en Brevo. `real: false` = solo a direcciones de prueba; pasa a true con la decisión escrita de Rainer y la revisión jurídica.",
    "dominio": "amarantia.net",
    "prefijo": "prensa.",
    "dominios": ["amarantia.net"],

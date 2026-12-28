@@ -58,6 +58,12 @@ class RevisionConIA(unittest.TestCase):
             self.assertNotRegex(r["error"], r"[A-Z]{3,}|_|\d")
             self.assertIn("revisión con IA", self.registro)
 
+    def test_piensa_poco_y_el_registro_dice_por_que_fallo(self):
+        visto = []
+        self.pasa(pide=lambda *a: (visto.append(a), ("", {"choices": [{"finish_reason": "length"}], "usage": {"completion_tokens": 9000}}))[1])
+        self.assertEqual(visto[0][-1], "low")
+        self.assertIn("length", self.registro)
+
     def test_avisa_de_las_cifras_que_no_estaban(self):
         sale = {"titulares": ["Autocares Prueba une Granada y Guadix con 6 salidas"], "entradilla": "Desde el 12 de enero.", "recortada": "Llevará a 900 viajeros.",
                 "preguntas_periodista": ["¿Cuánto cuesta?"], "riesgos": []}

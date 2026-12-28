@@ -46,7 +46,7 @@ def asunto(n, tx):
 
 
 def cuerpo_cliente(n, lineas):
-    """La nota de un cliente, que sale de su dirección: su texto y nada de MOTICIAS."""
+    """La nota de un cliente: su texto y nada de la redacción de MOTICIAS. Quién la encarga y la envía va en el pie."""
     partes = ["POR QUÉ LE LLEGA\n" + "\n".join(lineas), n["titulo"].upper() + ("\n" + n["subtitulo"] if n.get("subtitulo") else "")]
     if n.get("embargo_hasta"):
         partes.append("Embargo hasta " + n["embargo_hasta"])
@@ -106,9 +106,12 @@ def planificar(nid, plan=None, aviso=True):
         return None
     lineas = ped.get("por_que") or por_que(n, an, tx)
     remite = {}
-    if not ped.get("grupo"):  # la nota de un cliente sale de su dirección, no de MOTICIAS
-        r = PC.propuesta(ped.get("cuenta_id"), n["organizacion"]["nombre"])
-        remite = dict(zip(("remite_nombre", "remite_correo"), PC.validar(ped.get("cuenta_id"), r["nombre"], r["correo"])))
+    if not ped.get("grupo"):  # lo que entra por la sala de prensa de MOTICIAS sale por encargo del cliente, no como noticia de la redacción
+        x = ped.get("nota") or {}
+        try:
+            remite = {"encargo": PC.validar_encargo(n["organizacion"]["nombre"], PC.datos_de(x)), "responder_a": x.get("responder_a") or None}
+        except ValueError as e:
+            raise SystemExit("No se prepara la difusión: %s. Complétalo en la nota (web o correo para las respuestas)." % e)
     e = BD.insertar("prensa_envios", {
         **remite, "nota_id": nid, "tipo": "nota_de_prensa", "por_cuenta_de": None if ped.get("grupo") else ped.get("cuenta_id"),
         "asunto": asunto(n, tx),

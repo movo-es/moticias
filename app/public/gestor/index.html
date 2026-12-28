@@ -1795,17 +1795,21 @@ async function verNota(id) {
     <div class="card"><span class="mute">${E(n.organizacion || "")} · ${E(PLAN_NOTA[n.plan] || n.plan)} · ${E(n.estado)}${n.verificada ? "" : " · emisor sin confirmar"}</span><h1>${E(n.titulo)}</h1>
       <p class="mute">Asesor: ${a.puntuacion ?? "—"}/100${a.veredicto ? " · " + E(a.veredicto) : ""}</p>
       <details><summary>Leer la nota</summary><div class="prev" style="white-space:pre-wrap;overflow-wrap:anywhere">${n.subtitulo ? `<b>${E(n.subtitulo)}</b>\n\n` : ""}${E(n.cuerpo || "")}</div></details></div>
-    ${n.grupo ? "" : `<div class="card"><h2>Mandarte una prueba</h2><p class="mute">Prepara el correo tal como lo recibiría un medio, con la dirección de este cliente. No se publica nada y no sale hasta que pulses «Aprobar y enviar».</p>
+    ${n.grupo ? "" : `<div class="card"><h2>Mandarte una prueba</h2><p class="mute">Prepara el correo tal como lo recibiría un medio. No se publica nada y no sale hasta que pulses «Aprobar y enviar».</p>
       <label for="n-cor">Tu correo, donde quieres recibirla</label><input id="n-cor" type="email" inputmode="email" autocapitalize="none">
-      <label for="n-nom">Nombre del remitente</label><input id="n-nom" maxlength="120" value="${E(n.remite.nombre)}">
-      <label for="n-dir">Dirección del remitente</label><input id="n-dir" type="email" inputmode="email" autocapitalize="none" value="${E(n.remite.correo)}">
-      <p class="mute">Se puede enviar desde ${n.dominios.map(x => "@" + E(x)).join(", ")}. Las respuestas llegan a ${E(n.responder_a)}.</p>
+      <label for="n-can">Quién lo envía</label><select id="n-can"><option value="moticias">MOTICIAS, por encargo del cliente</option><option value="amarantia">Amarantia, cliente de gestión reputacional</option></select>
+      <label for="n-nom">Nombre del cliente</label><input id="n-nom" maxlength="120" value="${E(n.remite.nombre)}">
+      <div id="n-mot"><label for="n-dat">Datos del cliente, para el pie</label><input id="n-dat" maxlength="300" value="${E(n.datos)}" placeholder="Web, correo o teléfono"><p class="mute">Sale como «${E(n.agencia)}». El pie dice que lo encarga el cliente y que responde de la información.</p></div>
+      <div id="n-ama" hidden><label for="n-dir">Dirección del remitente</label><input id="n-dir" type="email" inputmode="email" autocapitalize="none" value="${E(n.remite.correo)}"><p class="mute">Se puede enviar desde ${n.dominios.map(x => "@" + E(x)).join(", ")}. El correo no nombra a MOTICIAS.</p></div>
+      <label for="n-res">Correo del cliente para las respuestas (opcional)</label><input id="n-res" type="email" inputmode="email" autocapitalize="none" value="${E(n.responder_a)}">
+      <p class="mute">Vacío: llegan a ${E(n.buzon)} con la etiqueta del envío y se ven aquí. Con un correo del cliente le llegan a él y aquí no se ven.</p>
       <p><button class="b" id="n-ok">Preparar la prueba</button></p></div>`}
-    ${n.envios.length ? `<div class="card"><h2>Envíos de esta nota</h2>${n.envios.map(e => `<div class="paso"><div style="overflow-wrap:anywhere">Envío ${e.id} · ${E(e.estado)}<br><span class="mute">${E(e.remite_correo || "MOTICIAS")} · ${E((e.creado_at || "").slice(0, 10))}</span></div><button class="b2" data-env="${e.id}">Abrir</button></div>`).join("")}</div>` : ""}`;
+    ${n.envios.length ? `<div class="card"><h2>Envíos de esta nota</h2>${n.envios.map(e => `<div class="paso"><div style="overflow-wrap:anywhere">Envío ${e.id} · ${E(e.estado)}<br><span class="mute">${E(e.remite_correo || (e.encargo ? "MOTICIAS, por encargo" : "MOTICIAS"))} · ${E((e.creado_at || "").slice(0, 10))}</span></div><button class="b2" data-env="${e.id}">Abrir</button></div>`).join("")}</div>` : ""}`;
   $("#volver").onclick = () => verPrensa();
   app.querySelectorAll("[data-env]").forEach(b => b.onclick = () => verEnvio(b.dataset.env));
+  const can = $("#n-can"); if (can) can.onchange = () => { $("#n-mot").hidden = can.value !== "moticias"; $("#n-ama").hidden = can.value === "moticias"; };
   const ok = $("#n-ok"); if (ok) ok.onclick = async () => { ok.disabled = true;
-    try { const r = await api("prensa", {accion: "nota_prueba", nota: id, correo: $("#n-cor").value, nombre: $("#n-nom").value, direccion: $("#n-dir").value}); aviso("Prueba preparada. Repásala y pulsa «Aprobar y enviar»"); verEnvio(r.id); }
+    try { const r = await api("prensa", {accion: "nota_prueba", nota: id, correo: $("#n-cor").value, canal: can.value, nombre: $("#n-nom").value, datos: $("#n-dat").value, direccion: $("#n-dir").value, responder_a: $("#n-res").value}); aviso("Prueba preparada. Repásala y pulsa «Aprobar y enviar»"); verEnvio(r.id); }
     catch (e) { aviso(e.message, true); ok.disabled = false; } };
 }
 async function verEnvio(id) {

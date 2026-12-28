@@ -99,6 +99,7 @@ footer{max-width:760px;margin:0 auto;padding:0 12px 32px;font-size:12px;color:va
   <div><label for="mail">Correo profesional</label><input id="mail" type="email" autocomplete="email"></div>
   <div><label for="tel">Teléfono (opcional)</label><input id="tel" type="tel" autocomplete="tel"></div>
   <div><label for="web">Web de la organización</label><input id="web" placeholder="https://"></div>
+  <div><label for="res">Correo para las respuestas de los medios (opcional)</label><input id="res" type="email" placeholder="Vacío: llegan a nuestro buzón"></div>
   <div><label for="emb">Embargo hasta (opcional)</label><input id="emb" type="datetime-local"></div>
  </div>
  <label style="display:flex;gap:8px;align-items:flex-start;color:var(--ink);font-size:14px"><input type="checkbox" id="cond" style="width:auto;margin-top:3px"> Acepto que MOTICIAS publique el texto marcado como «Nota de prensa · Comunicado de empresa», y que la redacción decida con independencia si lo trata como noticia. Declaro tener derecho a publicar el texto y las imágenes.</label>
@@ -147,7 +148,7 @@ $("#iabtn").onclick=async()=>{const b=$("#iabtn");b.disabled=true;b.textContent=
  catch(e){$("#iares").innerHTML='<p class="err">'+E(e.message)+"</p>"}finally{b.disabled=false;b.textContent="Revisar con IA"}};
 $("#enviar").onclick=async()=>{$("#e4").textContent="";const b=$("#enviar");b.disabled=true;
  try{const d=datos();const r=await post("enviar",Object.assign(d,{plan:planSel,embargo_hasta:$("#emb").value||null,acepta_condiciones:$("#cond").checked,acepta_comunicaciones:$("#com").checked,
-  cliente:{nombre:$("#nom").value.trim(),cargo:$("#car").value.trim(),email:$("#mail").value.trim(),telefono:$("#tel").value.trim(),web:$("#web").value.trim()}}));
+  cliente:{nombre:$("#nom").value.trim(),cargo:$("#car").value.trim(),email:$("#mail").value.trim(),telefono:$("#tel").value.trim(),web:$("#web").value.trim(),responder_a:$("#res").value.trim()}}));
   $("#hecho").innerHTML='<div class="ok"><b>Nota recibida.</b> '+E(r.mensaje)+"</div>";b.textContent="Enviada"}
  catch(e){$("#e4").textContent=e.message;b.disabled=false}};
 </script>
