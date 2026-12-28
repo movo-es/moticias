@@ -2103,6 +2103,8 @@ def indice_al_dia():
         return {"ok": False, "error": "falta GITHUB_TOKEN"}
     out = X.construir(os.path.join(ROOT, "data"))
     st, r = gh("GET", "contents/app/public/buscador/index.json?ref=%s" % BRANCH)
+    if st == 200 and not r.get("content") and r.get("sha"):  # por encima de 1 MB GitHub no manda el texto: se pide aparte
+        st, r = gh("GET", "git/blobs/%s" % r["sha"])
     actual = {}
     if st == 200 and r.get("content"):
         try:
