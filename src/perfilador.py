@@ -81,7 +81,7 @@ def _capacidad(p, n):
         menor = min(cada, key=lambda x: x["min"])
         return menor["min"] - tope, 0, (como + (" en su lote más pequeño" if len(cada) > 1 else "")) % entre(menor), None
     if len(cada) > 1:
-        motivo = "Son %d lotes y con tu flota te caben todos" % len(cada) if len(caben) == len(cada) else "Son %d lotes y con tu flota %s" % (len(cada), "te cabe 1" if len(caben) == 1 else "te caben %d" % len(caben))
+        motivo = "Son %d lotes y tu flota alcanza para cualquiera, de uno en uno" % len(cada) if len(caben) == len(cada) else "Son %d lotes y tu flota alcanza para %s" % (len(cada), "uno" if len(caben) == 1 else "%d, de uno en uno" % len(caben))
     else:
         motivo = (como + (" por lote" if n.get("lotes", 1) > 1 else "")) % entre(pide)
     justo = all(x["max"] > (tiene.get("min") or 0) for x in caben)
