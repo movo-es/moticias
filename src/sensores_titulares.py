@@ -128,6 +128,12 @@ def es_grande(titulo, reglas):
     return False
 
 
+def cabe(f):
+    """¿Lo admite la base (migración 017: titular de 8 a 400 letras, dirección de hasta 600)? La base rechaza el lote entero
+    por una sola fila, y un «Test» de un medio dejó los sensores parados desde el 25-12-2026."""
+    return 8 <= len(f["titulo"]) <= 400 and len(f["url"]) <= 600
+
+
 def recoger_medio(m, ahora):
     """Titulares de un medio por su mejor vía: RSS, archivo por día (hoy y ayer) o portada. Devuelve (titulares, error)."""
     errores, out = [], []
@@ -157,7 +163,7 @@ def recoger_medio(m, ahora):
         out = [f for f in out if re.search(filtro, plano(f["titulo"]))]
     vistos, unicos = set(), []
     for f in out:
-        if f["url"] not in vistos:
+        if f["url"] not in vistos and cabe(f):
             vistos.add(f["url"])
             unicos.append(dict(f, medio=m["id"]))
     return unicos, ("; ".join(errores) if errores and not unicos else None)
