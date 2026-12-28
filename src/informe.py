@@ -24,7 +24,7 @@ EDICIONES = {
     "comunes": ("Comunes", "", lambda a: R.medio(a) not in ("tierra", "mar", "aire")),
     "logistica": ("Logística", "logistica", lambda a: es_logistica(a)),
 }
-ID = re.compile(r"^(\d{4})-(\d\d)-(%s)$" % "|".join(x for x in EDICIONES if x != "comunes"))
+ID = re.compile(r"^(\d{4})-(\d\d)-(%s)(?:-\d)?$" % "|".join(x for x in EDICIONES if x != "comunes"))
 REF = re.compile(r"\[\[([^\]]+)\]\]")
 AVISO = ("Este informe es información periodística, no asesoría legal ni fiscal. Antes de decidir con lo que dice de una norma o de un contrato, "
          "conviene consultarlo con un profesional.")

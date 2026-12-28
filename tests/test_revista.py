@@ -113,6 +113,7 @@ class Revista(unittest.TestCase):
         import informe as I
         d0, d1 = I.periodo(2027, 1, "2027-01-06")
         self.assertEqual((d0.date().isoformat(), d1.date().isoformat()), ("2026-12-10", "2027-01-06"))
+        self.assertTrue(I.ID.match("2027-03-tierra-2") and I.ID.match("2027-03-tierra") and not I.ID.match("2027-03-tierra-x"))
         d0, d1 = I.periodo(2026, 12)
         self.assertEqual((d0.date().isoformat(), d1.date().isoformat()), ("2026-12-01", "2026-12-31"))
 
