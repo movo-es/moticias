@@ -435,10 +435,12 @@ AVISOS_POR_CORREO, DIAS_PARA_PREPARAR = 5, 5
 def avisar(c=None, bd=None, enviar=None, hoy=None):
     """La pasada de los avisos: a cada suscriptor que los pidió, un correo como mucho con lo nuevo que es para su empresa. Lo avisado no se repite."""
     c, bd, hoy = c or config(), _bd(bd), hoy or ahora().date()
-    if not (activo(c) and c.get("para_ti") is True and c.get("para_ti_correo") is True):
+    if not (activo(c) and c.get("para_ti") is True and c.get("para_ti_correo") in (True, "prueba")):
         return {"ok": True, "nota": "apagado"}
     p, r, E = paquete(bd), {"ok": True, "correos": 0, "fallos": 0}, html.escape
     for s in bd.leer("iq_suscriptores", estado="eq.activo", select="*", limit="5000"):
+        if c["para_ti_correo"] == "prueba" and s.get("origen") != "prueba":      # en pruebas, solo las altas del equipo
+            continue
         suyas = para_ti(p, s, (hoy + datetime.timedelta(days=DIAS_PARA_PREPARAR)).isoformat())
         if not suyas or not _quiere_avisos(s["id"], bd):
             continue

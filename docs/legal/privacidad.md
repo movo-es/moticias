@@ -15,9 +15,9 @@
 <!-- si transport_iq -->
 ### Si te suscribes a Transport IQ
 - **Datos de la persona:** nombre, correo y teléfono profesionales, cargo y área de trabajo.
-- **Datos de la empresa:** nombre, NIF, tipo de empresa, tamaño, número de autobuses si eres operador, provincia y web si la das.
+- **Datos de la empresa:** nombre, NIF, tipo de empresa, tamaño, número de autobuses si eres operador, provincia y web si la das. Si nos lo cuentas, también a qué te dedicas, dónde trabajas, si tienes vehículos adaptados y si vas con otras empresas.
 - **Lo que te interesa y lo que usas:** los servicios y temas que marcas, lo que nos cuentas que te gustaría encontrar y qué indicadores, concursos, normas e informes abres dentro, con su fecha.
-- **Para qué:** abrir tu cuenta, comprobar que la suscripción es para profesionales, enseñarte primero lo que te toca y decidir qué mejoramos. Solo si marcas su casilla, también para escribirte con novedades de Transport IQ, de MOTICIAS y de MOVO.
+- **Para qué:** abrir tu cuenta, comprobar que la suscripción es para profesionales, enseñarte primero lo que te toca, señalar los concursos y ayudas que encajan con tu empresa y decidir qué mejoramos. Ese encaje lo decide una regla fija, puedes corregir tus datos cuando quieras y no tiene ninguna consecuencia para ti. Solo si marcas su casilla, también para escribirte con novedades de Transport IQ, de MOTICIAS y de MOVO, y para avisarte de los concursos y ayudas nuevos que encajan contigo.
 - **Por qué podemos hacerlo:** porque nos pides la suscripción (art. 6.1.b del RGPD), por nuestro interés legítimo en saber qué se usa para mejorarlo (art. 6.1.f) y, para las novedades, por tu consentimiento (art. 6.1.a), que puedes retirar cuando quieras.
 - **Quién los ve:** el equipo de MOTICIAS y de MOVO, que son dos marcas de la misma empresa, Avionline S.L. Nadie más.
 - **Cuánto tiempo:** mientras tengas la cuenta. Si te das de baja, tus datos y los de tu empresa se borran en 30 días, y también si no confirmas el correo en ese plazo. Los recuentos de uso y las propuestas de mejora se quedan sin tu nombre.
