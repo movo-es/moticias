@@ -31,10 +31,10 @@ Un término de cinco letras o más que no aparece en ninguna pieza se sustituye 
 - ENTONCES el cuadro dice que solo funciona la búsqueda sencilla y ofrece abrir la nativa de Ghost; si no se puede cargar el propio buscador, la lupa abre directamente la de Ghost.
 
 ## Requisito: sin resultado, propuesta
-Cuando una búsqueda devuelve cero piezas, o solo piezas de fuera del territorio pedido, el cuadro ofrece «Proponer este tema», que abre un correo a la redacción con la consulta ya escrita. No promete que se escriba.
+El cuadro ofrece siempre «Proponer este tema», destacado cuando no hay resultados o son de fuera del territorio pedido (ver `temas-de-lectores`). Con la función apagada, lleva a un correo a la redacción.
 
 ## Requisito: la lupa, a la vista
-Toda página de www.moticias.com con la cabecera del tema lleva un botón «Buscar en MOTICIAS»: junto al logotipo si la ventana pasa de 860 px y junto a «Suscríbete» si no. Abre un cuadro con el foco en el campo, que se cierra con Escape, con la × o pulsando fuera y devuelve el foco a la lupa. `sitio/buscador.js` y el índice no se descargan hasta pulsarla. Lo que escribe el lector no se envía a ningún servidor ni se guarda.
+Toda página de www.moticias.com con la cabecera del tema lleva un botón «Buscar en MOTICIAS»: junto al logotipo si la ventana pasa de 860 px y junto a «Suscríbete» si no. Abre un cuadro con el foco en el campo, que se cierra con Escape, con la × o pulsando fuera y devuelve el foco a la lupa. `sitio/buscador.js` y el índice no se descargan hasta pulsarla. Lo que se busca no se envía a ningún servidor ni se guarda; solo viaja lo que un suscriptor propone como tema al pulsar «Enviar».
 
 #### Escenario: móvil
 - CUANDO se abre la portada a 390 px
