@@ -1,0 +1,46 @@
+{
+ "ciudad": "Madrid",
+ "comprobado_at": "2026-12-28",
+ "estado": "propuesto",
+ "fin": "2027-01-19",
+ "formato": "Foro",
+ "fuentes": [
+  {
+   "fecha": "2026-12-28",
+   "nota": "web del foro: «19 de enero de 2027, en IFEMA con la colaboración de Fitur»; la cabecera de inscripción aún dice 20 de enero de 2026 (edición suspendida)",
+   "url": "https://14foro.exceltur.org/"
+  },
+  {
+   "fecha": "2026-12-28",
+   "nota": "programa del foro (PDF fechado el 19 de enero de 2027)",
+   "url": "https://14foro.exceltur.org/programa/"
+  },
+  {
+   "fecha": "2026-12-28",
+   "nota": "Hosteltur, 26-11-2026: lema y Centro de Convenciones Ifema Norte",
+   "url": "https://www.hosteltur.com/180233_el-foro-exceltur-se-celebrara-el-19-de-enero-bajo-el-lema-turismo-de-valor-en-el-nuevo-contexto-global.html"
+  }
+ ],
+ "geo": {
+  "lat": 40.42,
+  "lon": -3.7
+ },
+ "id": "2027-01-19-14-foro-exceltur",
+ "inicio": "2027-01-19",
+ "modalidad": "presencial",
+ "nota": "Con la colaboración de FITUR. Precio sin publicar.",
+ "organizadores": [
+  "Exceltur"
+ ],
+ "origen": "barrido",
+ "precio": null,
+ "publico": "profesional",
+ "resumen": "Foro de empresas turísticas y administraciones, la víspera de FITUR, con el lema «Turismo de valor en el nuevo contexto global». Trata la gestión de la incertidumbre, la inteligencia artificial, la gobernanza de los destinos y el equilibrio entre turismo y vida local.",
+ "sede": "IFEMA MADRID, Centro de Convenciones Norte",
+ "tema": "turismo",
+ "territorio": "madrid",
+ "titulo": "14.º Foro de Liderazgo Turístico de Exceltur",
+ "titulo_corto": "14.º Foro Exceltur",
+ "url_inscripcion": "https://14foro.exceltur.org/inscripcion/",
+ "url_oficial": "https://14foro.exceltur.org/"
+}

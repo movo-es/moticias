@@ -1,0 +1,52 @@
+{
+ "ciudad": "Madrid",
+ "comprobado_at": "2026-12-28",
+ "estado": "propuesto",
+ "fin": "2027-02-17",
+ "formato": "Congreso",
+ "fuentes": [
+  {
+   "fecha": "2026-12-28",
+   "nota": "web del congreso: 16 y 17 de febrero de 2027, Madrid; inscripción hasta el 30 de enero",
+   "url": "https://www.realliganaval.com/congresomaritimo/"
+  },
+  {
+   "fecha": "2026-12-28",
+   "nota": "sede: Universidad Camilo José Cela, Campus Castellana",
+   "url": "https://www.realliganaval.com/congresomaritimo/sede/"
+  },
+  {
+   "fecha": "2026-12-28",
+   "nota": "inscripción: «¡Aforo completo!»",
+   "url": "https://www.realliganaval.com/congresomaritimo/inscripcion/"
+  },
+  {
+   "fecha": "2026-12-28",
+   "nota": "programa provisional",
+   "url": "https://www.realliganaval.com/congresomaritimo/programa/"
+  }
+ ],
+ "geo": {
+  "lat": 40.42,
+  "lon": -3.7
+ },
+ "id": "2027-02-16-vii-congreso-maritimo-nacional",
+ "inicio": "2027-02-16",
+ "modalidad": "presencial",
+ "nota": "La página de inscripción avisa de aforo completo. Programa provisional; precio sin publicar.",
+ "organizadores": [
+  "Real Liga Naval Española",
+  "Clúster Marítimo Español"
+ ],
+ "origen": "barrido",
+ "precio": null,
+ "publico": "profesional",
+ "resumen": "Congreso del sector marítimo español con el lema «Claves de futuro de una nueva economía azul». El programa provisional incluye la competitividad de los puertos, la descarbonización del transporte marítimo, la marina mercante, los astilleros y la financiación azul.",
+ "sede": "Universidad Camilo José Cela, Campus Castellana",
+ "tema": "maritimo",
+ "territorio": "madrid",
+ "titulo": "VII Congreso Marítimo Nacional",
+ "titulo_corto": "Congreso Marítimo Nacional",
+ "url_inscripcion": "https://www.realliganaval.com/congresomaritimo/inscripcion/",
+ "url_oficial": "https://www.realliganaval.com/congresomaritimo/"
+}

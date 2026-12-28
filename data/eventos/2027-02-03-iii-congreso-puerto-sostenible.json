@@ -1,0 +1,41 @@
+{
+ "ciudad": "Bilbao",
+ "comprobado_at": "2026-12-28",
+ "estado": "propuesto",
+ "fin": "2027-02-04",
+ "formato": "Congreso",
+ "fuentes": [
+  {
+   "fecha": "2026-12-28",
+   "nota": "web del congreso: 3 y 4 de febrero de 2027, Palacio Euskalduna, Bilbao; el enlace de inscripción da 404",
+   "url": "https://puertosostenible.bilbaoport.eus/"
+  },
+  {
+   "fecha": "2026-12-28",
+   "nota": "El Canal: mismas fechas y sede; más de 300 profesionales previstos",
+   "url": "https://www.diarioelcanal.com/el-congreso-puerto-sostenible-de-bilbao-analizara-cinco-ejes-para-transformar-el-sector/"
+  }
+ ],
+ "geo": {
+  "lat": 43.26,
+  "lon": -2.93
+ },
+ "id": "2027-02-03-iii-congreso-puerto-sostenible",
+ "inicio": "2027-02-03",
+ "modalidad": "presencial",
+ "nota": "Inscripción aún no disponible en la web del congreso. Precio sin publicar.",
+ "organizadores": [
+  "Autoridad Portuaria de Bilbao"
+ ],
+ "origen": "barrido",
+ "precio": null,
+ "publico": "profesional",
+ "resumen": "Tercera edición del congreso de la Autoridad Portuaria de Bilbao sobre sostenibilidad portuaria. Cinco ejes: visión estratégica y resiliencia, relación entre puerto y ciudad, competitividad en la cadena de valor, innovación, y medición de la huella y el desempeño ambiental.",
+ "sede": "Palacio Euskalduna",
+ "tema": "maritimo",
+ "territorio": "pais-vasco",
+ "titulo": "III Congreso Puerto Sostenible",
+ "titulo_corto": "Congreso Puerto Sostenible",
+ "url_inscripcion": null,
+ "url_oficial": "https://puertosostenible.bilbaoport.eus/"
+}

@@ -1,0 +1,36 @@
+{
+ "ciudad": "Madrid",
+ "comprobado_at": "2026-12-28",
+ "estado": "propuesto",
+ "fin": "2027-03-11",
+ "formato": "Encuentro",
+ "fuentes": [
+  {
+   "fecha": "2026-12-28",
+   "nota": "web del organizador: 11 de marzo de 2027, Madrid; formulario de participación",
+   "url": "https://www.movilidadsostenible.com.es/summit-2027-mucho-mas-que-un-evento-una-oportunidad-para-conectar-influir-y-liderar-la-movilidad-sostenible/"
+  }
+ ],
+ "geo": {
+  "lat": 40.42,
+  "lon": -3.7
+ },
+ "id": "2027-03-11-summit-movilidad-sostenible-empresas-2027",
+ "inicio": "2027-03-11",
+ "modalidad": "presencial",
+ "nota": "Recinto y precio sin publicar.",
+ "organizadores": [
+  "Empresas por la Movilidad Sostenible"
+ ],
+ "origen": "barrido",
+ "precio": null,
+ "publico": "profesional",
+ "resumen": "Undécima edición del encuentro de Empresas por la Movilidad Sostenible. Mesas redondas y entrevistas sobre competitividad, talento, descarbonización, movilidad en las ciudades, logística, energía, tecnología y financiación, con espacios de contacto entre empresas.",
+ "sede": "recinto sin publicar",
+ "tema": "movilidad",
+ "territorio": "madrid",
+ "titulo": "SUMMIT 2027: Impulsando la Movilidad Sostenible desde las Empresas",
+ "titulo_corto": "SUMMIT Movilidad Sostenible 2027",
+ "url_inscripcion": "https://forms.gle/scN1nRCDYPqz62z96",
+ "url_oficial": "https://www.movilidadsostenible.com.es/summit-2027-mucho-mas-que-un-evento-una-oportunidad-para-conectar-influir-y-liderar-la-movilidad-sostenible/"
+}

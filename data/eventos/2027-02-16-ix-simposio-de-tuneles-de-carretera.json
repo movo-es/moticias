@@ -1,0 +1,41 @@
+{
+ "ciudad": "Madrid",
+ "comprobado_at": "2026-12-28",
+ "estado": "propuesto",
+ "fin": "2027-02-18",
+ "formato": "Congreso",
+ "fuentes": [
+  {
+   "fecha": "2026-12-28",
+   "nota": "web del simposio: 16, 17 y 18 de febrero de 2027, Madrid",
+   "url": "https://congresosatcpiarc.es/"
+  },
+  {
+   "fecha": "2026-12-28",
+   "nota": "programa del organizador: sede y cuotas de inscripción",
+   "url": "https://atc-piarc.com/media/eventos/files/241_1.pdf"
+  }
+ ],
+ "geo": {
+  "lat": 40.42,
+  "lon": -3.7
+ },
+ "id": "2027-02-16-ix-simposio-de-tuneles-de-carretera",
+ "inicio": "2027-02-16",
+ "modalidad": "presencial",
+ "nota": null,
+ "organizadores": [
+  "Asociación Técnica de Carreteras (ATC)"
+ ],
+ "origen": "barrido",
+ "precio": "Socios de la ATC, 650 €; no socios, 900 € (más IVA)",
+ "publico": "profesional",
+ "resumen": "Simposio del Comité de Túneles de la Asociación Técnica de Carreteras, con el lema «Los túneles en la nueva movilidad: digitales, conectados y sostenibles». Trata diseño, explotación, ciclo de vida, seguimiento en tiempo real, conectividad e inteligencia artificial, con exposición técnica paralela.",
+ "sede": "Escuela de Ingenieros de Caminos, Canales y Puertos (Universidad Politécnica de Madrid)",
+ "tema": "carreteras",
+ "territorio": "madrid",
+ "titulo": "IX Simposio de Túneles de Carretera",
+ "titulo_corto": "IX Simposio de Túneles",
+ "url_inscripcion": "https://congresosatcpiarc.es/",
+ "url_oficial": "https://congresosatcpiarc.es/"
+}

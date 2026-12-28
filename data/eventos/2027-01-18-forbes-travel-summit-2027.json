@@ -1,0 +1,36 @@
+{
+ "ciudad": "Madrid",
+ "comprobado_at": "2026-12-28",
+ "estado": "propuesto",
+ "fin": "2027-01-18",
+ "formato": "Encuentro",
+ "fuentes": [
+  {
+   "fecha": "2026-12-28",
+   "nota": "web del organizador: lunes 18 de enero de 2027, 16:00 a 20:00, Forbes House, Madrid",
+   "url": "https://forbes.es/forbes-travel-summit-2027/"
+  }
+ ],
+ "geo": {
+  "lat": 40.42,
+  "lon": -3.7
+ },
+ "id": "2027-01-18-forbes-travel-summit-2027",
+ "inicio": "2027-01-18",
+ "modalidad": "presencial",
+ "nota": "Precio y condiciones de acceso sin publicar.",
+ "organizadores": [
+  "Forbes España"
+ ],
+ "origen": "barrido",
+ "precio": null,
+ "publico": "profesional",
+ "resumen": "Encuentro de tarde (16:00 a 20:00) sobre la economía de los viajes, dos días antes de FITUR. El programa reúne liderazgo empresarial, estrategia de destinos y una mesa sobre movilidad y conectividad aérea, marítima y terrestre.",
+ "sede": "Forbes House (C/ Amador de los Ríos, 5)",
+ "tema": "turismo",
+ "territorio": "madrid",
+ "titulo": "Forbes Travel Summit 2027",
+ "titulo_corto": "Forbes Travel Summit 2027",
+ "url_inscripcion": "https://forbes.es/forbes-travel-summit-2027/",
+ "url_oficial": "https://forbes.es/forbes-travel-summit-2027/"
+}

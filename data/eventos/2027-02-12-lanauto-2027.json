@@ -1,0 +1,46 @@
+{
+ "ciudad": "Irun",
+ "comprobado_at": "2026-12-28",
+ "estado": "propuesto",
+ "fin": "2027-02-13",
+ "formato": "Feria profesional",
+ "fuentes": [
+  {
+   "fecha": "2026-12-28",
+   "nota": "web del organizador: 12 y 13 de febrero de 2027, Ficoba, Irun; primera edición",
+   "url": "https://www.ficoba.org/evento/lanauto-2027/"
+  },
+  {
+   "fecha": "2026-12-28",
+   "nota": "web de la feria: 12 y 13 de febrero, de 10:00 a 20:00; registro de visitantes",
+   "url": "https://www.lanauto.eus/"
+  },
+  {
+   "fecha": "2026-12-28",
+   "nota": "calendario AFE: 12 y 13 de febrero de 2027, perfil profesional",
+   "url": "https://www.afe.es/es/evento/7381-lanauto-feria-del-vehiculo-profesional"
+  }
+ ],
+ "geo": {
+  "lat": 43.32,
+  "lon": -1.98
+ },
+ "id": "2027-02-12-lanauto-2027",
+ "inicio": "2027-02-12",
+ "modalidad": "presencial",
+ "nota": "Con El Diario Vasco como socio comercial. Precio sin publicar.",
+ "organizadores": [
+  "Ficoba"
+ ],
+ "origen": "barrido",
+ "precio": null,
+ "publico": "profesional",
+ "resumen": "Primera edición de una feria dedicada al vehículo profesional, dirigida a empresas y autónomos que trabajan con él: logística, distribución y servicios técnicos, entre otros. Reúne durante dos días a empresas del sector e instituciones.",
+ "sede": "Ficoba, Recinto Ferial de Gipuzkoa",
+ "tema": "logistica",
+ "territorio": "pais-vasco",
+ "titulo": "LANAUTO, feria del vehículo profesional",
+ "titulo_corto": "LANAUTO 2027",
+ "url_inscripcion": "https://www.lanauto.eus/",
+ "url_oficial": "https://www.ficoba.org/evento/lanauto-2027/"
+}
