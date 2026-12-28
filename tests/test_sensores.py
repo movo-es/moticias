@@ -28,8 +28,10 @@ assert (RAIZ / ".claude/commands/tendencias-semana.md").exists()
 RSS = b"""<?xml version="1.0"?><rss><channel>
 <item><title>Huelga convocada en el aeropuerto de Barajas por el control aereo</title><link>https://x.test/1</link></item>
 <item><title>High-speed rail line opens in Malaysia</title><link>https://x.test/2</link></item>
+<item><title>Test</title><link>https://x.test/4</link></item>
+<item><title>Titular con una direccion que no cabe</title><link>https://x.test/LARGA</link></item>
 <item><title>Businesses worry about geopolitics in 2027</title><link>https://x.test/3</link></item>
-</channel></rss>"""
+</channel></rss>""".replace(b"LARGA", b"a" * 600)
 S.bajar = lambda url, tope=0: (RSS, "utf-8")
 ahora = datetime.datetime.now(datetime.timezone.utc)
 filtro = next(m["filtro"] for m in medios if m.get("filtro"))
@@ -37,6 +39,11 @@ filas, err = S.recoger_medio({"id": "int-prueba", "rss": "https://x.test/feed", 
 titulos = [f["titulo"] for f in filas]
 assert err is None and "High-speed rail line opens in Malaysia" in titulos, titulos
 assert not any("Businesses" in t for t in titulos), "«businesses» no es «bus»"
+
+# Lo que la base no admite no llega al lote: una sola fila mala lo tumbaba entero (28-12-2026).
+todas, err = S.recoger_medio({"id": "sin-filtro", "rss": "https://x.test/feed"}, ahora)
+assert err is None and len(todas) == 3, [f["titulo"] for f in todas]
+assert all(8 <= len(f["titulo"]) <= 400 and len(f["url"]) <= 600 for f in todas)
 
 v2 = {"sensores": {"grandes": v["sensores"]["grandes"], "medios": [
     {"id": "nacional", "rss": "https://x.test/a"}, {"id": "int-fuera", "rss": "https://x.test/b", "uso": "tendencias"}]}}
