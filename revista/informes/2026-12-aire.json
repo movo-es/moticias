@@ -1,0 +1,420 @@
+{
+ "prueba": true,
+ "portada": {
+  "antetitulo": "Informe en profundidad",
+  "titular": [
+   "El cielo",
+   "sin precio"
+  ],
+  "texto": "El 31 de diciembre caduca la excepción que libraba del carbono a los vuelos con el resto del mundo. No hay prórroga aprobada.",
+  "llamadas": [
+   {
+    "k": "Vuelo a vuelo",
+    "texto": "Qué pagaría cada ruta desde enero"
+   },
+   {
+    "k": "Canarias",
+    "texto": "Entre Turquía y Marruecos"
+   },
+   {
+    "k": "Diciembre",
+    "texto": "Todas las noticias del mes en el aire"
+   }
+  ],
+  "credito": "Ilustración de portada: MOTICIAS, dibujo vectorial propio."
+ },
+ "cifras": [
+  {
+   "n": "31-12",
+   "t": "acaba la excepción de los vuelos extracomunitarios [[directiva]]"
+  },
+  {
+   "n": "195 Mt",
+   "t": "de CO₂ emitieron los vuelos de salida en 2025; pagaron 74 [[te]]"
+  },
+  {
+   "n": "21 €",
+   "t": "por pasajero costaría la propuesta, según las aerolíneas [[iata]]"
+  },
+  {
+   "n": "5.000 km",
+   "t": "es el radio que propone la Comisión desde Fráncfort [[greenair]]"
+  }
+ ],
+ "metodo": "Cada número del texto remite a esta lista y cada título abre la fuente. Primero se ha buscado el documento original; cuando no estaba accesible, se cita el medio que lo reproduce. Los costes son estimaciones de organizaciones con posición en el debate, y se dice cuál.",
+ "graficos": {
+  "norma": {
+   "arriba": {
+    "tipo": "linea",
+    "titulo": "El reloj parado del carbono",
+    "bajada": "De la suspensión de los vuelos con terceros países a la entrega de los derechos de 2027.",
+    "datos": [
+     {
+      "fecha": "2023-05-10",
+      "rotulo": "2023",
+      "texto": "Se fija la caducidad",
+      "ancla": "start"
+     },
+     {
+      "fecha": "2026-07-17",
+      "rotulo": "Julio de 2026",
+      "texto": "Propuesta de la Comisión",
+      "ancla": "end"
+     },
+     {
+      "fecha": "2026-12-31",
+      "rotulo": "31 de diciembre",
+      "texto": "Acaba la excepción",
+      "marca": true,
+      "ancla": "start"
+     },
+     {
+      "fecha": "2028-09-30",
+      "rotulo": "Septiembre de 2028",
+      "texto": "Se pagaría lo de 2027",
+      "ancla": "end"
+     }
+    ],
+    "fuentes": [
+     "directiva",
+     "greenair",
+     "hoekstra"
+    ]
+   },
+   "porque": "Una suspensión que se prorroga siempre deja de parecer una suspensión. Hasta el día en que no se prorroga."
+  },
+  "vuelo": {
+   "abajo": {
+    "tipo": "barras",
+    "titulo": "Una misma ruta, dos facturas",
+    "bajada": "Fráncfort–Dubái, 100.000 toneladas al año, en millones de euros.",
+    "margen": 210,
+    "dec": 2,
+    "datos": [
+     {
+      "valor": 8,
+      "etiqueta": "Mercado europeo, a 80 €/t",
+      "marca": true
+     },
+     {
+      "valor": 0.17,
+      "etiqueta": "CORSIA"
+     }
+    ],
+    "nota": "Ejemplo ilustrativo de la fuente, no una tarifa.",
+    "fuentes": [
+     "climate"
+    ]
+   },
+   "porque": "Entre no pagar nada y pagarlo todo hay un acuerdo que nadie ha firmado."
+  },
+  "dinero": {
+   "abajo": {
+    "tipo": "barras",
+    "titulo": "Lo que las aerolíneas pagaron y lo que habrían pagado",
+    "bajada": "Miles de millones de euros en 2025.",
+    "margen": 210,
+    "dec": 1,
+    "datos": [
+     {
+      "valor": 4.1,
+      "etiqueta": "Con el alcance actual"
+     },
+     {
+      "valor": 12.7,
+      "etiqueta": "Con todos los vuelos de salida",
+      "marca": true
+     }
+    ],
+    "fuentes": [
+     "te"
+    ]
+   },
+   "porque": "El precio medio del carbono que vuela es menos de un tercio del que marca el mercado."
+  },
+  "reparto": {
+   "arriba": {
+    "tipo": "barras",
+    "titulo": "Lo que paga y lo que no",
+    "bajada": "CO₂ de los vuelos que salieron de Europa en 2025, en millones de toneladas.",
+    "datos": [
+     {
+      "valor": 195,
+      "etiqueta": "Emitido"
+     },
+     {
+      "valor": 74,
+      "etiqueta": "Con precio hoy",
+      "marca": true
+     },
+     {
+      "valor": 107,
+      "etiqueta": "Sumaría la ampliación"
+     }
+    ],
+    "nota": "Con precio: dentro del mercado de carbono. Las tres cifras son del informe.",
+    "fuentes": [
+     "te"
+    ]
+   },
+   "porque": "La diferencia entre los dos sistemas es tan grande que explica por sí sola toda la pelea."
+  },
+  "politica": {
+   "abajo": {
+    "tipo": "pasos",
+    "titulo": "Dónde está atascada la ley",
+    "datos": [
+     {
+      "rotulo": "Comisión",
+      "texto": "Propuesta de julio: 5.000 kilómetros desde 2029"
+     },
+     {
+      "rotulo": "Consejo",
+      "texto": "7 de diciembre: fuera los vuelos a terceros países"
+     },
+     {
+      "rotulo": "Parlamento",
+      "texto": "Pleno aplazado, sin fecha",
+      "marca": true
+     },
+     {
+      "rotulo": "Negociación",
+      "texto": "Objetivo: primer trimestre"
+     }
+    ],
+    "fuentes": [
+     "greenair",
+     "consejo",
+     "exencion",
+     "agence"
+    ]
+   },
+   "porque": "Quien quiera saber el final debe mirar el orden del día del pleno, no las notas de prensa."
+  },
+  "canarias": {
+   "abajo": {
+    "tipo": "barras",
+    "titulo": "Dos aeropuertos, el mismo viajero",
+    "bajada": "Millones de pasajeros en octubre de 2026.",
+    "margen": 150,
+    "dec": 1,
+    "datos": [
+     {
+      "valor": 7.52,
+      "etiqueta": "Estambul"
+     },
+     {
+      "valor": 6.42,
+      "etiqueta": "Madrid",
+      "marca": true
+     }
+    ],
+    "fuentes": [
+     "acitraf"
+    ]
+   },
+   "porque": "El turismo canario pide una excepción para sus vuelos. Quizá ganaría más pidiendo que paguen los de enfrente."
+  },
+  "coste": {
+   "abajo": {
+    "tipo": "columnas",
+    "titulo": "Lo que añadiría al billete la propuesta, según IATA",
+    "bajada": "Euros por pasajero si se traslada todo el coste.",
+    "datos": [
+     {
+      "valor": 21,
+      "etiqueta": "Media",
+      "marca": true
+     },
+     {
+      "valor": 18.8,
+      "etiqueta": "Alemania"
+     },
+     {
+      "valor": 32.3,
+      "etiqueta": "Reino Unido"
+     }
+    ],
+    "dec": 1,
+    "nota": "IATA representa a las aerolíneas. No publica cifra para España. La del Reino Unido supone que amplía también su propio mercado.",
+    "fuentes": [
+     "iata"
+    ]
+   },
+   "porque": "Con un margen del 1,5 %, cualquier coste nuevo acaba en el billete, en la ruta o en la cuenta de resultados."
+  },
+  "escenarios": {
+   "porque": "El arreglo llegará casi seguro. Lo que no está asegurado es que llegue antes que la primera factura."
+  },
+  "afectados": {
+   "porque": "Medir no compromete a pagar. No medir compromete a creerse lo que calcule otro."
+  },
+  "calendario": {
+   "porque": "Entre el primer vuelo obligado y el primer pago hay 21 meses. Ese es el margen real para negociar."
+  },
+  "nosabemos": {
+   "porque": "Una autoridad que calla en enero está tomando una decisión. Convendría que la escribiera."
+  },
+  "mes": {
+   "abajo": {
+    "tipo": "barras",
+    "titulo": "Las tres obras que Aena saca a concurso",
+    "bajada": "Millones de euros, aprobados el 22 de diciembre.",
+    "margen": 170,
+    "dec": 1,
+    "datos": [
+     {
+      "valor": 1008,
+      "etiqueta": "Madrid-Barajas",
+      "marca": true
+     },
+     {
+      "valor": 580,
+      "etiqueta": "Tenerife Sur"
+     },
+     {
+      "valor": 248.5,
+      "etiqueta": "Lanzarote"
+     }
+    ],
+    "fuentes": [
+     "barajas",
+     "tfs"
+    ]
+   },
+   "rotulo": "El hilo del mes",
+   "porque": "España construye aeropuertos para un crecimiento que ya se está frenando. Una de las obras durará ocho años; la curva puede cambiar antes."
+  }
+ },
+ "fuentes": {
+  "directiva": {
+   "titulo": "Directiva (UE) 2023/958, sobre la contribución de la aviación al mercado de carbono",
+   "quien": "Unión Europea",
+   "fecha": "2023-05-10",
+   "url": "https://eur-lex.europa.eu/legal-content/en/TXT/?uri=CELEX%3A32023L0958"
+  },
+  "rdl": {
+   "titulo": "Real Decreto-ley 41/2026, que modifica la Ley 1/2005 de comercio de derechos de emisión",
+   "quien": "BOE",
+   "fecha": "2026-11-20",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24438"
+  },
+  "argus": {
+   "titulo": "EU’s Corsia legal gap may harm industry",
+   "quien": "Argus Media",
+   "fecha": "diciembre de 2026",
+   "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2901883-carbon-in-focus-eu-s-corsia-legal-gap-may-harm-industry"
+  },
+  "hoekstra": {
+   "titulo": "Respuesta del comisario Hoekstra a la pregunta E-002500/2026",
+   "quien": "Parlamento Europeo",
+   "fecha": "2026-08-14",
+   "url": "https://www.europarl.europa.eu/doceo/document/E-10-2026-002500-ASW_EN.html"
+  },
+  "eprs": {
+   "titulo": "Aviation in the EU emissions trading system (briefing)",
+   "quien": "Servicio de Estudios del Parlamento Europeo",
+   "fecha": "2026",
+   "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/782615/EPRS_BRI(2026)782615_EN.pdf"
+  },
+  "greenair": {
+   "titulo": "La propuesta COM(2026) 616 de la Comisión sobre la aviación en el ETS",
+   "quien": "GreenAir News",
+   "fecha": "julio de 2026",
+   "url": "https://www.greenairnews.com/?p=9345"
+  },
+  "climate": {
+   "titulo": "EU ETS aviation, CORSIA and the 5,000 km rule",
+   "quien": "Climate Decode",
+   "fecha": "2026",
+   "url": "https://climate-decode.com/insights/eu-ets-series/eu-ets-aviation-corsia-5000km.html"
+  },
+  "consejo": {
+   "titulo": "Documento 16578/26 sobre la reforma del comercio de emisiones",
+   "quien": "Consejo de la Unión Europea",
+   "fecha": "2026-12-07",
+   "url": "https://data.consilium.europa.eu/doc/document/ST-16578-2026-INIT/en/pdf"
+  },
+  "agence": {
+   "titulo": "Revision of ETS: Member States abandon extension of scope to non-European flights",
+   "quien": "Agence Europe",
+   "fecha": "diciembre de 2026",
+   "url": "https://agenceurope.eu/en/bulletin/article/14002/4/revision-of-ets-member-states-abandon-extension-of-scope-to-non-european-flights"
+  },
+  "lituania": {
+   "titulo": "Programa de la presidencia lituana del Consejo",
+   "quien": "Presidencia de Lituania",
+   "fecha": "2026",
+   "url": "https://lithuanian-presidency.consilium.europa.eu/media/xxxhxoke/lt27eu-presidency-programme.pdf"
+  },
+  "iata": {
+   "titulo": "IATA: EU ETS expansion, airline costs and CORSIA",
+   "quien": "Aerospace Global News, con datos de IATA",
+   "fecha": "2026-12-08",
+   "url": "https://aerospaceglobalnews.com/news/iata-eu-ets-expansion-airline-costs-corsia/"
+  },
+  "aci": {
+   "titulo": "EU ETS extension: Europe risks leaving its own regions behind",
+   "quien": "ACI Europe",
+   "fecha": "2026-12-03",
+   "url": "https://www.aci-europe.org/press-release/629-eu-ets-extension-europe-risks-leaving-its-own-regions-behind.html"
+  },
+  "te": {
+   "titulo": "Flying blind: informe sobre el mercado de carbono de la aviación",
+   "quien": "Transport & Environment",
+   "fecha": "mayo de 2026",
+   "url": "https://uploads.transportenvironment.org/production/files/EU-ETS-Report-final_05_2026.pdf?dm=1784023334"
+  },
+  "acitraf": {
+   "titulo": "European air passenger traffic grows by 1.9% in October",
+   "quien": "ACI Europe",
+   "fecha": "diciembre de 2026",
+   "url": "https://www.aci-europe.org/press-release/630-european-air-passenger-traffic-grows-by-1-9-in-october.html"
+  },
+  "canarias": {
+   "titulo": "Subida del precio de los vuelos a Canarias en 2027",
+   "quien": "Atlántico Hoy",
+   "fecha": "2026-12-27",
+   "url": "https://www.atlanticohoy.com/economia/subida-precio-vuelos-canarias-2027-queroseno-turismo_1571997_102.html"
+  },
+  "exencion": {
+   "pieza": "la-exencion-de-carbono"
+  },
+  "iataprev": {
+   "pieza": "iata-preve"
+  },
+  "saf": {
+   "pieza": "queroseno-sost"
+  },
+  "aena": {
+   "pieza": "los-aeropuertos-de-aena"
+  },
+  "barajas": {
+   "pieza": "aena-licita-cinco"
+  },
+  "tfs": {
+   "pieza": "aena-vuelve-a"
+  },
+  "aireuropa": {
+   "pieza": "air-europa-conv"
+  },
+  "plusultra": {
+   "pieza": "plus-ultra-empieza"
+  },
+  "tap": {
+   "pieza": "portugal-abre"
+  },
+  "torres": {
+   "pieza": "ocho-torres"
+  },
+  "ryanconv": {
+   "pieza": "la-audiencia-nac"
+  },
+  "enaire": {
+   "pieza": "enaire-rebaja"
+  },
+  "derechos": {
+   "pieza": "reglamento-2026-2202-que"
+  }
+ }
+}

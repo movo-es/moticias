@@ -27,7 +27,7 @@
       if (resto) cuerpo.unshift(resto); else { x.remove(); cuerpo.unshift(x); }
       while (caja.lastElementChild && caja.lastElementChild.tagName === "H3") { cuerpo.unshift(caja.lastElementChild); caja.lastElementChild.remove(); }
       const nueva = document.importNode(modelo.content, true).firstElementChild; art.append(nueva); caja = nueva.querySelector(".texto");
-      if (++n > 9) { avisos.push("Bucle en " + art.dataset.id); return; }
+      if (++n > Number(art.dataset.hojas || 9)) { avisos.push("Bucle en " + art.dataset.id); return; }
     }
     caja.classList.add("final");
     const pag = caja.closest(".pag"), c = document.importNode(fin.content, true).firstElementChild; pag.append(c);

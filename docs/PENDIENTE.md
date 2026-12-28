@@ -3,6 +3,7 @@
 Lista de pendientes del proyecto (norma del centro, 07-12-2026): al fusionar un cambio de OpenSpec con todas sus tareas hechas se archiva en el mismo paso, y lo que quede por mirar con una persona en el sitio real, o mejoras para más adelante, se apunta aquí en vez de dejar el cambio abierto. Solo se deja un cambio abierto si falta un sí legal o si es un mapa con hijos abiertos. Quien resuelva una línea la quita en el mismo cambio.
 
 ## Para mirar en el sitio real (Rainer o el equipo)
+- Doble comprobación con Fable: mirar el 29 y el 30-12-2026 cuánto tarda, cuántos tokens gasta y qué corrige; si deja a Rainer sin tokens, se quita (de `doble-comprobacion`).
 - Categoría común de cada rol en «Equipo»: https://app.moticias.com/gestor/?vista=equipo (de `categorias-de-roles`).
 - Icono de la cuenta arriba a la derecha y «Contraseña»: https://app.moticias.com/gestor/ (de `cuenta-siempre-visible`).
 - «¿Has olvidado tu contraseña?»: pedir el enlace una vez y comprobar que llega el correo (de `recuperar-contrasena`).

@@ -243,3 +243,40 @@ h1,h2,h3.t,.cifra{font-family:Newsreader,serif;font-weight:600;letter-spacing:-.
 .sum a.corta p{display:none}.sum .trio{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:8mm}.sum .trio a{border-top:0;padding-top:0}
 .sumario h1{font-size:36pt;margin-bottom:4mm}.sumario .sum{margin-bottom:4mm}.sum a{padding-top:2mm}.sum h2{margin:.6mm 0 .8mm}
 .sum>a.voz,.sum .med+a.sola,.sum>a.sola{grid-column:1/-1}.sum>a.voz{border-top-width:.7mm}.sum>a.voz h2{font-size:17pt}
+/* informes en profundidad (src/informe.py): dos columnas y letra mayor que en la revista, porque se leen con calma */
+.logistica{--tono:var(--azul)}
+.logistica .carril{background:linear-gradient(180deg,var(--tinta) 0 33.3%,var(--azul) 33.3% 66.6%,var(--cielo) 66.6%)}
+.logistica .carril b{color:var(--tinta)}
+.informe .texto{columns:2;column-gap:8mm;font-size:9.5pt;line-height:1.5}
+.informe .texto h3{font-size:11pt;margin-top:4mm}
+.informe .texto sup,.informe .cab sup,.grandes sup{font:600 6pt/0 Jakarta;vertical-align:super;margin-left:.3mm;white-space:nowrap}
+.informe .texto sup a,.informe .cab sup a,.grandes sup a{text-decoration:none;color:var(--azul)}
+.informe .cab h1{text-wrap:balance}
+.ficha{break-inside:avoid;border-top:.7mm solid var(--tono);padding:2.4mm 0 1mm;margin:0 0 4mm}
+.texto .ficha p{text-indent:0}
+.texto .ficha .ft{font:700 12.5pt/1.14 Newsreader;margin-bottom:1.2mm}
+.texto .ficha .fr{margin-top:1.4mm;padding-left:3mm;border-left:.7mm solid var(--senal);font-size:8.8pt;color:var(--texto2)}
+.minuto .dos{grid-template-columns:1fr 60mm;gap:9mm;margin-top:0;flex:1}
+.minuto .texto.final{columns:1;font:400 13.4pt/1.4 Newsreader;overflow:visible}
+.minuto .texto .capital::first-letter{font-size:52pt}
+.minuto .texto li{margin-bottom:3mm;padding-left:5mm}.minuto .texto li::before{top:2.1mm;width:2mm;height:2mm}
+.ind a{display:grid;grid-template-columns:9mm 1fr;border-top:.2mm solid var(--linea);padding:1.7mm 0;align-items:baseline}
+.ind .k{display:block;margin-bottom:2mm}
+.ind .n{font:700 13pt/1 Newsreader;color:var(--azul)}
+.ind b{font:600 10pt/1.13 Newsreader}
+.grandes{flex:none;display:grid;grid-template-columns:repeat(4,1fr);gap:6mm;background:var(--azul);color:#fff;margin:6mm -14mm 6mm -12mm;padding:7mm 14mm 7mm 12mm}
+.informe.tierra .grandes,.informe.tierra .panel{background:var(--tinta)}
+.grandes b{display:block;font:700 25pt/1 Newsreader;color:var(--claro);margin-bottom:2mm;white-space:nowrap}
+.grandes span{font-size:8pt;line-height:1.35;display:block}.grandes sup a{color:var(--claro)!important}
+.noticias .texto{columns:3;column-gap:6mm;font-size:8pt;line-height:1.38}
+.noticias .texto h3{font:700 17pt/1.02 Newsreader;border-top:1.2mm solid var(--tono);padding-top:2mm;margin:5mm 0 3mm;hyphens:none}
+.noticias .texto h3::before{display:none}.noticias .texto>h3:first-child{margin-top:0}
+.noticias .bv{break-inside:avoid;padding-bottom:2.6mm;margin-bottom:2.6mm;border-bottom:.2mm solid var(--linea)}
+.noticias .bv b{display:block;font:600 11pt/1.13 Newsreader;margin-bottom:1mm}.noticias .bv a{text-decoration:none}.noticias .bv p{color:var(--texto2)}
+.noticias .texto .tit{text-indent:0;break-inside:avoid;padding:0 0 1.7mm 3mm;position:relative;line-height:1.3}
+.noticias .texto .tit::before{content:"";position:absolute;left:0;top:1.3mm;width:1.4mm;height:1.4mm;border-radius:50%;background:var(--tono)}
+.noticias .texto .tit a{text-decoration:none}
+.informe .texto .fu{text-indent:0;font-size:7.1pt;line-height:1.24;margin-bottom:.7mm;break-inside:avoid;hyphens:none}
+.informe .texto h3+.capital::first-letter{font:inherit;float:none;padding:0;color:inherit}
+.lfuentes .texto{columns:3;column-gap:6mm}
+.informe .texto .fu b{color:var(--azul)}

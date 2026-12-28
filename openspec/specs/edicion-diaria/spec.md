@@ -1,7 +1,7 @@
 # Capacidad: edición diaria
 
 ## Requisito: calendario
-La rutina produce una edición todos los días, también sábados, domingos y festivos (decisión de Rainer, 20-11-2026), a las 07:05 (Europe/Madrid) y cierra antes de las 08:30.
+La rutina produce una edición todos los días, también sábados, domingos y festivos (decisión de Rainer, 20-11-2026), a las 06:05 (Europe/Madrid; desde el 29-12-2026) y cierra antes de las 08:30.
 
 #### Escenario: fin de semana o festivo
 - CUANDO la rutina arranca en sábado, domingo o festivo nacional
@@ -29,3 +29,18 @@ La rutina comprueba al empezar que puede subir a `main` y qué claves tiene, y a
 
 ## Requisito: barrido a demanda
 El editor jefe y los editores piden «Iniciar barrido de noticias ahora» desde el gestor o el menú de moticias.com. El pedido queda en la base privada (`barridos_pedidos`) y lo atiende la siguiente pasada de la redacción horaria, que avisa siempre del resultado. No hay batidas aparte de fin de semana desde el 22-11-2026: la edición y la redacción trabajan todos los días.
+
+## Requisito: doble comprobación antes de publicar (cambio `doble-comprobacion`, decisión de Rainer, 28-12-2026)
+Antes de publicar, un modelo distinto del que escribe abre las fuentes primarias de las licitaciones, las leyes y la regulación (también la europea), las noticias de importancia 4 o 5, el análisis y la apertura. Vale para la edición de la mañana, la redacción horaria y las ediciones extra. El resultado queda en `data/comprobado/AAAA-MM-DD.json` y se cuenta en el aviso al editor jefe, nunca en texto público.
+
+#### Escenario: un dato no coincide con su fuente
+- CUANDO el segundo modelo lee en la fuente primaria algo distinto de lo que dice la pieza
+- ENTONCES la pieza se corrige, pierde ese dato o no sale; nunca se publica como estaba.
+
+#### Escenario: no hay segundo modelo
+- CUANDO el comprobador no arranca, se corta o faltan tokens
+- ENTONCES la edición sale con las reglas de siempre, nada se anota como conforme y el aviso empieza por «SIN DOBLE COMPROBACIÓN».
+
+#### Escenario: pieza menor
+- CUANDO una noticia tiene importancia 3 o menos y no es licitación ni regulación ni abre la edición
+- ENTONCES se publica sin este paso.

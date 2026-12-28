@@ -408,7 +408,52 @@ def g_nodo(g):
     return '<svg viewBox="0 0 %d 198">%s</svg>' % (w, "".join(o))
 
 
-GRAFICOS = {"columnas": g_columnas, "barras": g_barras, "linea": g_linea, "relojes": g_relojes, "nodo": g_nodo}
+def g_apilada(g):
+    """Una barra que suma el todo: cada tramo, con su nombre debajo y su cifra dentro."""
+    d, w, y = g["datos"], 520, 8
+    tot, x, o = sum(q["valor"] for q in d), 0, []
+    op = [.95, .7, .5, .34, .2, .12]
+    for i, q in enumerate(d):
+        an = w * q["valor"] / tot
+        o.append('<rect x="%.1f" y="%d" width="%.1f" height="44" fill="%s"%s/>' % (x, y, max(1, an - 1.5), "#f26a1b" if q.get("marca") else "currentColor", "" if q.get("marca") else ' opacity="%s"' % op[i % 6]))
+        x += an
+    for i, q in enumerate(d):  # la leyenda, en dos columnas: con tramos estrechos el rótulo no cabe encima
+        X, Y = (i % 2) * 265, y + 66 + (i // 2) * 25
+        o.append('<rect x="%d" y="%d" width="12" height="12" fill="%s"%s/>' % (X, Y - 10, "#f26a1b" if q.get("marca") else "currentColor", "" if q.get("marca") else ' opacity="%s"' % op[i % 6]))
+        v = _n(q["valor"], g.get("dec")) + g.get("sufijo", "")
+        o.append(_txt(X + 18, Y + 1, v, 16, "s") + _txt(X + 24 + 8.4 * len(v), Y, q["etiqueta"], 9.6))
+    return '<svg viewBox="0 0 %d %d">%s</svg>' % (w, y + 62 + (len(d) + 1) // 2 * 25, "".join(o))
+
+
+def g_pasos(g):
+    """Una cadena: cada paso lleva al siguiente."""
+    d, w, h = g["datos"], 520, g.get("alto_paso", 112)
+    paso, o = w / len(d), []
+    for i, q in enumerate(d):
+        X = i * paso
+        o.append('<path d="M%.1f 4h%.1fl9 16-9 16h-%.1f%s" fill="%s"%s/>' % (X, paso - 12, paso - 12, "l9-16z" if i else "z", "#f26a1b" if q.get("marca") else "currentColor", "" if q.get("marca") else ' opacity=".28"'))
+        o.append(_txt(X + (15 if i else 8), 26, q["rotulo"], 14.5, "s", color="#fff" if q.get("marca") else ""))
+        o.append(_txt(X + 2, 52, q["texto"], 9, n=int((paso - 10) / 4.7)))
+    return '<svg viewBox="0 0 %d %d">%s</svg>' % (w, h, "".join(o))
+
+
+def g_puntos(g):
+    """El mapa de España con un círculo por lugar, de superficie proporcional a su valor."""
+    sp = GA._spain()
+    x0, y0, x1, y1 = sp["bbox"]
+    mx = max(q["valor"] for q in g["datos"])
+    o = ['<g fill="currentColor" opacity=".2" stroke="#fff" stroke-width=".8">%s</g>' % "".join('<path d="%s"/>' % p["d"] for p in sp["provinces"])]
+    for q in sorted(g["datos"], key=lambda z: -z["valor"]):
+        x, y = GA.proyectar(sp, q["lon"], q["lat"])
+        r = max(4, 40 * math.sqrt(q["valor"] / mx))
+        o.append('<circle cx="%.1f" cy="%.1f" r="%.1f" fill="%s" fill-opacity=".82" stroke="#fff" stroke-width="1.5"/>' % (x, y, r, "#f26a1b" if q.get("marca") else "#2e9be6"))
+        if q.get("etiqueta"):
+            dx, dy = q.get("dx", 0), q.get("dy", 0)
+            o.append(_txt(x + dx, y + dy + 5, q["etiqueta"] if q.get("solo") else "%s %s" % (q["etiqueta"], _n(q["valor"], g.get("dec"))), 17, "", q.get("ancla", "middle"), peso_="700"))
+    return '<svg viewBox="%.0f %.0f %.0f %.0f">%s</svg>' % (x0 - 40, y0 - 30, x1 - x0 + 90, y1 - y0 + 60, "".join(o))
+
+
+GRAFICOS = {"columnas": g_columnas, "barras": g_barras, "linea": g_linea, "relojes": g_relojes, "nodo": g_nodo, "apilada": g_apilada, "pasos": g_pasos, "puntos": g_puntos}
 
 
 def grafico(g):

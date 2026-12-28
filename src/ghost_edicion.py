@@ -313,7 +313,7 @@ def huella_nota(ed):
     `ghost_al_dia` lo ve y rehace la portada (22-11-2026). Lleva también la versión del formato de la portada: al cambiarla
     (5-12-2026: infografía del día), el cron rehace sola la portada que ya estaba publicada."""
     import hashlib
-    return hashlib.sha1((FORMATO_PORTADA + (ed.get("note_metodologica") or "")).encode("utf-8")).hexdigest()[:10]
+    return hashlib.sha1((FORMATO_PORTADA + (ed.get("note_metodologica") or "") + ((ed.get("document") or {}).get("title") or "")).encode("utf-8")).hexdigest()[:10]
 
 
 def main():
