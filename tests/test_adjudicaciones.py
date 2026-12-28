@@ -180,7 +180,7 @@ class Pagina(unittest.TestCase):
     def test_respuesta_directa_y_cifras_sin_calcular_importes(self):
         r = GA.respuesta([AD.ficha(caso()), AD.ficha(caso(id="2026-11-02-recurso", clase="recurso", fecha="2026-11-02"))], HOY)
         self.assertTrue(40 <= len(r.split()) <= 70, len(r.split()))
-        self.assertIn("1 adjudicaciones y 1 recursos", r)
+        self.assertIn("1 adjudicación y 1 recurso o sentencia", r)
         self.assertNotIn("€", r)
         self.assertEqual(GA.euros(2100000), "2.100.000 €")
         self.assertEqual(GA.euros(1197.9), "1.197,90 €")
