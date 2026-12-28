@@ -177,7 +177,7 @@ def estado_de(t):
             return "No hemos encontrado fuentes fiables, así que no se publica", None
         if e.get("estado") == "descartado":
             return "La redacción no lo ha publicado", None
-        return "La redacción lo está preparando", None
+        return "La redacción lo está investigando", None
     return {"le_vale": "Te valió lo que ya había", "cubierto": "Ya había noticias sobre esto", "no_encaja": "No encajaba en MOTICIAS"}.get(t["estado"], "Sin valorar"), None
 
 
@@ -253,9 +253,54 @@ def le_vale(l, tid, bd=BD):
     return {"estado": "le_vale"}
 
 
-# ---------- lo que ve el editor jefe ----------
 def _e(s):
     return html.escape(str(s or ""))
+
+
+# ---------- el aviso a quien lo propuso ----------
+def correo_publicado(t, pieza, url):
+    return "Hemos publicado algo sobre el tema que propusiste", (
+        "<p>Hola:</p><p>Propusiste a MOTICIAS este tema: <b>%s</b>.</p><p>Ya hemos publicado algo sobre él:</p>"
+        '<p><a href="%s"><b>%s</b></a></p>%s<p>Gracias por aportar la idea y por tu interés.</p><p>La redacción de MOTICIAS</p>'
+        '<p style="font-size:13px;color:#555">Te escribimos solo porque propusiste este tema en www.moticias.com. No hay más avisos sobre él.</p>') % (
+        _e(t["titulo"]), _e(url), _e(pieza.get("title") or "Leer la noticia"), "<p>%s</p>" % _e(pieza["summary"]) if pieza.get("summary") else "")
+
+
+def avisar(correos, enviar, viva, ahora, bd=BD, tope=40):
+    """Escribe una vez a quien propuso un tema que ya está en la web. `correos()` da {huella: correo} de los suscriptores de hoy: así no
+    se guarda ninguno. `viva(url)` dice si la pieza se puede leer. Se apunta antes de enviar y, si el correo falla, se desapunta."""
+    filas = bd.leer("temas_lectores", select="id,lector,titulo,encargos_gestor!inner(estado,pieza)", avisado_at="is.null", lector="not.is.null",
+                    estado="in.(encargado,en_marcha)", order="id", limit=str(tope), **{"encargos_gestor.estado": "eq.publicada", "encargos_gestor.pieza": "not.is.null"})
+    r, quien, vivas = {"avisados": 0, "sin_cuenta": 0, "aun_no": 0, "fallidos": 0}, None, {}
+    for t in filas:
+        pid = os.path.basename(t["encargos_gestor"]["pieza"])
+        url = "https://www.moticias.com/%s/" % pid
+        if url not in vivas:
+            vivas[url] = viva(url)
+        if not vivas[url]:
+            r["aun_no"] += 1
+            continue
+        quien = correos() if quien is None else quien
+        if not bd.actualizar("temas_lectores", {"id": "eq.%d" % t["id"], "avisado_at": "is.null"}, {"avisado_at": ahora}):
+            continue  # lo está enviando otra pasada
+        correo = quien.get(t["lector"])
+        if not correo:
+            r["sin_cuenta"] += 1
+            continue
+        try:
+            with open(os.path.join(ROOT, "data", "articles", pid + ".json"), encoding="utf-8") as f:
+                pieza = json.load(f)
+        except (OSError, ValueError):
+            pieza = {}
+        ok, detalle = enviar(correo, *correo_publicado(t, pieza, url))
+        if not ok:
+            print("temas · aviso al lector no enviado, tema", t["id"], detalle[:20])
+            bd.actualizar("temas_lectores", {"id": "eq.%d" % t["id"]}, {"avisado_at": None})
+        r["avisados" if ok else "fallidos"] += 1
+    return r
+
+
+# ---------- lo que ve el editor jefe ----------
 
 
 def correo_encargo(tid, bd=BD):

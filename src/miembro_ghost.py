@@ -76,3 +76,15 @@ def ficha(correo, base, token, api=G.api):
         raise RuntimeError("Ghost respondió %s" % st)
     m = next((x for x in r.get("members") or [] if (x.get("email") or "").lower() == correo.lower()), None)
     return {"uuid": m["uuid"], "plan": "pago" if m.get("status") in ("paid", "comped") else "gratuito"} if m else None
+
+
+def todos(base, token, api=G.api):
+    """[(uuid, correo)] de todos los suscriptores. `token` es una función: el de Ghost caduca en minutos."""
+    out, pagina = [], 1
+    while pagina:
+        st, r = api("GET", base + "/ghost/api/admin/members/?" + urllib.parse.urlencode({"limit": "100", "page": str(pagina), "order": "id asc"}), token())
+        if st != 200:
+            raise RuntimeError("Ghost respondió %s" % st)
+        out += [(m["uuid"], m["email"]) for m in r.get("members") or [] if m.get("uuid") and m.get("email")]
+        pagina = ((r.get("meta") or {}).get("pagination") or {}).get("next")
+    return out

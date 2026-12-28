@@ -307,10 +307,12 @@
     b.disabled = true; b.textContent = "Lo estamos valorando…"; guardado(t);
     pide("proponer", {texto: t}).then(function (j) { guardado(null); if (yo === turno) resultado(j, t); }).catch(function (e) { if (yo === turno) noVa(e, t); });
   }
+  // Palabras de Rainer, 28-12-2026: no se retocan.
+  var INVESTIGA = "<p>La redacción lo investigará y te avisará por correo cuando hayamos publicado algo sobre el tema. No podemos garantizar que efectivamente se termine publicando ni un plazo. Gracias por aportar esta idea y tu interés.</p>";
   function resultado(j, t) {
     var sigue = '<p class="mtb-n">' + dichoQuedan(j.quedan) + "</p>";
-    if (j.estado === "encargado") panel("<h3>Encargado: lo escribimos</h3><p><b>" + E(j.tema) + "</b></p><p>La redacción lo investiga en sus próximas pasadas, de 8 a 21 h. Se publica si encuentra fuentes fiables; si no, te lo diremos aquí, en «Tus últimos temas».</p>" + sigue);
-    else if (j.estado === "en_marcha") panel("<h3>Ya estamos en ello</h3><p>Otro lector ha pedido lo mismo y la redacción lo está preparando: <b>" + E(j.tema) + "</b>. No te cuenta como tema del día.</p>" + sigue);
+    if (j.estado === "encargado") panel("<h3>Hemos recibido tu tema</h3><p><b>" + E(j.tema) + "</b></p>" + INVESTIGA + sigue);
+    else if (j.estado === "en_marcha") panel("<h3>Ya estamos en ello</h3><p>Otro lector ha pedido lo mismo: <b>" + E(j.tema) + "</b>. No te cuenta como tema del día.</p>" + INVESTIGA + sigue);
     else if (j.estado === "le_vale") panel("<h3>Gracias por decírnoslo</h3><p>No te cuenta como tema del día.</p>");
     else if (j.estado === "cubierto") {
       panel("<h3>Ya hemos publicado sobre esto</h3><p>" + E(j.perspectiva) + "</p><ul>" + j.piezas.map(function (x) {

@@ -18,6 +18,14 @@ La IA decide si el tema encaja en la línea general y es razonable, y si ya est�
 - **THEN** se trata como dato y no cambia ni la valoración ni lo que hace la redacción
 ### Requirement: encargo automático a la redacción
 Lo aceptado entra en `encargos_gestor` con `origen = 'lector'`; la redacción horaria atiende uno por pasada, después de los de la casa, con las reglas de fuentes, firma y aviso de siempre. El lector ve en qué está cada tema suyo.
+### Requirement: aviso al lector cuando se publica
+Quien propuso el tema, o pidió lo mismo mientras estaba en marcha, recibe un solo correo cuando la pieza ya se puede leer. El correo no se guarda: se busca su cuenta por la huella en el momento de avisar. Lo que lee al proponer no promete ni publicación ni plazo (texto de Rainer, 28-12-2026).
+#### Scenario: publicada
+- **WHEN** el encargo se cierra como publicada y la pieza abre en la web
+- **THEN** el lector recibe un correo con su enlace, una sola vez; si el correo falla, se reintenta en la pasada siguiente
+#### Scenario: no se publica
+- **WHEN** la redacción no encuentra fuentes o lo descarta
+- **THEN** no se le escribe; lo ve en «Tus últimos temas»
 ### Requirement: el editor jefe siempre lo sabe
 Correo por cada encargo y resumen diario de todo lo propuesto, sin decir quién. Lo pedido se agrupa por asunto y se marca «sin cubrir» mientras no se publique ni a nadie le valga lo que había.
 ### Requirement: datos mínimos
