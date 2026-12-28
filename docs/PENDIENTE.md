@@ -23,8 +23,8 @@ Lista de pendientes del proyecto (norma del centro, 07-12-2026): al fusionar un 
 - Anuncio de MOVO en `/licitaciones-abiertas/` (de `licitaciones-abiertas`): aprobado por Rainer el 26-12-2026. Se enciende con `"status": "activo"` en `data/ads/grupo-movo-ofertas.json` cuando https://movo.es/ofertas/licitacion esté publicada y probada.
 
 ## Mejoras para más adelante
-- Buscador de la web (28-12-2026): probarlo con el dedo en un iPhone y un Android de verdad, y comprobar que un correo de «Proponer este tema» llega a redaccion@moticias.com.
-- Formulario público de pieza bajo demanda («Pídela»): decidir quién puede pedir y qué se promete. Hasta entonces el buscador ofrece «Proponer este tema», por correo a redaccion@moticias.com (de `lupa-en-la-cabecera`).
+- Buscador de la web (28-12-2026): probarlo con el dedo en un iPhone y un Android de verdad.
+- Temas propuestos por lectores (28-12-2026, de `proponer-tema`): a finales de enero de 2027, mirar cuántos se piden, cuántos salen y qué gastan, y ajustar los topes de `verticals → temas_lectores`.
 - Medir si los arreglos del repaso funcionan, comparando 14 días antes y 14 después de cada uno, desde mediados de enero de 2027 (de `rendimiento-diario`).
 - Alta gratuita con consentimientos separados (de `publicar-en-ghost-v1`).
 - A mediados de enero de 2027, comparar lecturas, compartidos y altas con las 19 lecturas del 24-12-2026 (de `mas-visitas`).
