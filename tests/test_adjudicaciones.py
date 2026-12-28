@@ -10,7 +10,7 @@ import adjudicaciones as AD  # noqa: E402
 import ghost_adjudicaciones as GA  # noqa: E402
 
 HOY = datetime.date(2026, 12, 28)
-C = AD.config()
+C = dict(AD.config(), activa=False, valoracion=False)  # las pruebas parten de apagado; en producción, encendido el 28-12-2026
 ENCENDIDA = dict(C, activa=True, valoracion=False)
 ENTERA = dict(C, activa=True, valoracion=True)
 
@@ -43,9 +43,7 @@ class Base:
 
 
 class Reglas(unittest.TestCase):
-    def test_nace_apagado(self):
-        self.assertIs(C["activa"], False)
-        self.assertIs(C["valoracion"], False)
+    def test_apagado_no_ensena_nada(self):
         self.assertFalse(AD.activa(C))
         self.assertFalse(AD.con_valoracion(dict(C, valoracion=True)), "sin la página, la valoración no se enciende sola")
         self.assertFalse(AD.activa(dict(C, activa="si")), "solo true enciende")

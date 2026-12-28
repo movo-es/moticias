@@ -2,7 +2,7 @@
 
 Decisiones de Rainer (28-12-2026): MOTICIAS no solo da las licitaciones que se abren, también las que se resuelven, resumidas y valoradas. La noticia, con el nombre del ganador (dato oficial), es abierta. La valoración «Qué enseña este concurso» es solo para suscriptores con sesión, no nombra a ninguna empresa y va marcada «Contenido de pago, incluido durante la prueba». Lo conforme pasa a la biblioteca de Conocimiento para que el motor de ofertas aprenda. Modelo: Opus para esta tarea; Fable para la segunda comprobación.
 
-Interruptores, en `verticals/movilidad.json → adjudicaciones`: `activa` (página y pestaña) y `valoracion` (la parte de suscriptores). Los enciende Rainer. Apagados, la tarea trabaja igual y nada se ve.
+Interruptores, en `verticals/movilidad.json → adjudicaciones`: `activa` (página y pestaña) y `valoracion` (la parte de suscriptores). Encendidos el 28-12-2026 con su sí. Apagados, la tarea trabaja igual y nada se ve.
 
 ## 1. Buscar (solo fuentes oficiales, sin rastrear la Plataforma de Contratación)
 
@@ -30,7 +30,7 @@ En `work/adjudicaciones/valoraciones.json` (nunca en el repositorio, que es púb
 cd /home/user/moticias && python3 -I src/adjudicaciones.py validar && python3 -I src/adjudicaciones.py valorar work/adjudicaciones/valoraciones.json
 ```
 
-`valorar` comprueba cada valoración y la guarda en la base privada (`iq_valoraciones`). La que no pasa, no se guarda y se dice por qué.
+`valorar` comprueba cada valoración y la guarda en la base privada (`iq_valoraciones`). Si la sesión no tiene las claves de `src/bd.py`, se valida igual (`validar_valoracion`) y se guarda con el conector de Supabase, con un `insert … on conflict (caso) do update … where`, solo en esa tabla. La que no pasa, no se guarda y se dice por qué.
 
 ## 5. Publicar y pasar a Conocimiento
 

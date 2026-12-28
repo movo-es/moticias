@@ -73,9 +73,11 @@ def respuesta(casos, hoy):
     if not casos:
         return "Todavía no hay adjudicaciones publicadas. Aquí saldrán los concursos de transporte ya resueltos, con el enlace a su documento oficial."
     adj, rec = sum(1 for k in casos if k["clase"] == "adjudicacion"), sum(1 for k in casos if k["clase"] in ("recurso", "sentencia"))
-    return ("Aquí están los concursos de transporte y movilidad ya resueltos en España que seguimos: %d adjudicaciones y %d recursos o sentencias que cambian o confirman un resultado. "
+    return ("Aquí están los concursos de transporte y movilidad ya resueltos en España que seguimos: %s y %s. "
             "De cada uno decimos quién lo convocó, cómo acabó, a quién se adjudicó y por cuánto, con el enlace a su documento oficial. El más reciente es del %s."
-            % (adj, rec, fecha_larga(casos[0]["fecha"])))
+            % ("1 adjudicación" if adj == 1 else "%d adjudicaciones" % adj,
+               "1 recurso o sentencia que cambia o confirma un resultado" if rec == 1 else "%d recursos o sentencias que cambian o confirman un resultado" % rec,
+               fecha_larga(casos[0]["fecha"])))
 
 
 def _dato(nombre, valor):

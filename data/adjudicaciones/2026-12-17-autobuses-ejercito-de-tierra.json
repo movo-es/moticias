@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-17-autobuses-ejercito-de-tierra",
+ "clase": "adjudicacion",
+ "fecha": "2026-12-17",
+ "titulo": "Defensa adjudica a una sola oferta un acuerdo marco de transporte en autobús para el Ejército de Tierra",
+ "organo": "Jefatura de Asuntos Económicos del Mando de Apoyo Logístico (Ministerio de Defensa)",
+ "territorio": "Estatal",
+ "medio": "tierra",
+ "modo": "autobus",
+ "objeto": "Servicios de transporte público discrecional, nacional e internacional, de viajeros por carretera en autobús o autocar para las actividades del Ejército de Tierra (expediente 2026/ETSAE0906/00004634E)",
+ "resultado": "Adjudicado el 17 de diciembre de 2026 por 1.000.000 € a la única oferta presentada",
+ "adjudicatario": "UTE DITRA 2025",
+ "importe": 1000000,
+ "importe_nota": "Valor de la oferta seleccionada, según el anuncio",
+ "ofertas": 1,
+ "resumen": [
+  "El Ministerio de Defensa ha formalizado un acuerdo marco de servicios de autobús y autocar, nacionales e internacionales, para las actividades del Ejército de Tierra. Se tramitó por procedimiento abierto.",
+  "Se presentó una sola oferta, de una unión temporal de empresas, que no es una pyme. El anuncio se publicó en el Boletín Oficial del Estado el 24 de diciembre de 2026."
+ ],
+ "fuente": {
+  "url": "https://www.boe.es/boe/dias/2026/12/24/pdfs/BOE-B-2026-42230.pdf",
+  "nombre": "Boletín Oficial del Estado, anuncio BOE-B-2026-42230",
+  "leida": "2026-12-28"
+ },
+ "comprobado": {
+  "por": "opus",
+  "dia": "2026-12-28",
+  "resultado": "conforme"
+ }
+}

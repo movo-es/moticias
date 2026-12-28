@@ -4303,9 +4303,9 @@
   }
  },
  "adjudicaciones": {
-  "nota": "Adjudicaciones valoradas (Rainer, 28-12-2026; cambio adjudicaciones-valoradas). Con «activa» en false no se publica la página moticias.com/adjudicaciones/ ni la enlaza nada. Con «valoracion» en false, «Qué enseña este concurso» no sale en la zona de suscriptores. Las dos las enciende Rainer después de ver tres ejemplos reales.",
-  "activa": false,
-  "valoracion": false,
+  "nota": "Adjudicaciones valoradas (Rainer, 28-12-2026; cambio adjudicaciones-valoradas). Con «activa» en false no se publica la página moticias.com/adjudicaciones/ ni la enlaza nada. Con «valoracion» en false, «Qué enseña este concurso» no sale en la zona de suscriptores. Encendidas las dos el 28-12-2026 con el sí de Rainer (tarjeta «Encender todo»); se apagan aquí.",
+  "activa": true,
+  "valoracion": true,
   "max_dia": 3,
   "importancia_minima": 3,
   "dominios_oficiales": [
