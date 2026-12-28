@@ -1082,5 +1082,19 @@
   "height": 651,
   "openverse_id": "",
   "modificada": "matrículas y rótulos de empresa difuminados"
+ },
+ "marquesina-autobus-villabaruz-de-campos": {
+  "query": "",
+  "title": "20170424 Parada del autocar (Villabaruz de Campos, Valladolid)",
+  "creator": "Rondador",
+  "creator_url": "",
+  "license": "CC BY-SA 4.0",
+  "license_version": "",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:20170424_Parada_del_autocar_(Villabaruz_de_Campos,_Valladolid).jpg",
+  "provider": "wikimedia",
+  "width": 4160,
+  "height": 3120,
+  "openverse_id": ""
  }
 }
