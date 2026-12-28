@@ -19,6 +19,7 @@ Lista de pendientes del proyecto (norma del centro, 07-12-2026): al fusionar un 
 - Notas de clientes a medios de verdad (de `remitente-por-cliente` y `encargos-de-moticias`): hoy solo salen a direcciones de prueba. Para abrirlo hacen falta la decisión escrita de Rainer y la revisión jurídica; entonces, `verticals → prensa.remite_cliente.real: true`. Los clientes ficticios («Autocares Prueba») no se publican ni se difunden nunca.
 - Respuestas (de `envios-de-prensa-a-mano` y `remitente-por-cliente`): el buzón de redaccion@moticias.com se lee desde el 28-12-2026; falta ver en el gestor la primera respuesta a un envío. Cada envío de cliente lleva su etiqueta («… · envío N»); reenviarle solas las respuestas al cliente está sin construir.
 - Publicar la nota que llega por la sala de prensa sigue siendo a mano (`/prensa-buzon` y `/prensa-difusion` no tienen tarea programada), aunque la página promete el mismo día laborable.
+- Sala de prensa con la imagen de moticias.com (de `sala-de-prensa-con-marca`): verla en un iPhone de verdad.
 - Copia de seguridad en el Mac: no consta ninguna (tabla `copias_registro` vacía el 22-12-2026).
 - Conectar Google Search Console con el panel (de `rendimiento-diario`): cuenta de servicio que crea Rainer; hasta entonces no hay clics ni búsquedas de Google.
 - Primera pasada del repaso diario y primer informe por correo, mirados en la web (de `rendimiento-diario`).
