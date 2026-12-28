@@ -1,0 +1,164 @@
+{
+ "actors": "Adif, que gestiona la línea; Renfe, Iryo y Ouigo, que operan en ella; y la Agencia de Emergencias de Andalucía, que recibió el aviso.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Los trenes de alta velocidad entre Madrid y Sevilla se detuvieron en la mañana de este lunes, 28 de diciembre. Adif avisó de retrasos en los dos sentidos a las 10:45 y Renfe comunicó cuatro minutos después que se suspendía la circulación, [según Cordópolis](https://cordopolis.eldiario.es/cordoba-hoy/sociedad/incidencia-via-corta-alta-velocidad-madrid-sevilla_1_13761428.html). La parada alcanzó a todas las compañías.\n\nAdif dio el problema por resuelto [hacia las 11:04](https://www.elmira.es/articulo/andalucia/nueva-incidencia-ave-madrid-andalucia-retrasos-trenes-detenidos-once-dias-reabrir-accidente-urda/20261228120129637834.html). El gestor calcula que duró unos quince minutos; [otros medios](https://www.infobae.com/espana/2026/12/28/una-averia-en-la-linea-madrid-sevilla-detiene-a-todos-los-trenes-durante-20-minutos/) hablan de veinte.\n\n## Qué falló\n\nEn los mensajes que citan los medios, Adif solo habla de «una incidencia en la infraestructura». El aviso a emergencias fue más concreto: el centro de seguridad de Adif comunicó a la Agencia de Emergencias de Andalucía una avería general entre Madrid y Sevilla, con pérdida de la visualización de los trenes, [según Libertad Digital](https://www.libertaddigital.com/espana/2026-12-28/una-averia-en-la-linea-entre-madrid-y-sevilla-deja-a-todos-los-trenes-detenidos-7510223/). El mismo medio dice que Adif descartó un accidente.\n\nNo hemos encontrado una explicación técnica de Adif sobre el origen del fallo.\n\n## Los retrasos\n\nLa normalidad volvió poco a poco. A las 11:48, el panel de Madrid-Puerta de Atocha marcaba hasta 1 hora y 54 minutos de demora en un tren procedente de Cádiz, [según Vozpópuli](https://www.vozpopuli.com/economia/una-nueva-averia-deja-trenes-parados-y-retrasos-en-la-alta-velocidad-entre-madrid-y-andalucia.html). No consta cuántos trenes ni cuántos viajeros se vieron afectados.\n\nRenfe permitió [cambiar o anular el billete sin coste](https://www.cordobabn.com/andalucia/economia-retrasos-ave-entre-madrid-andalucia-incidencia-infraestructura-solucionada/20261228121945278551.html) en los dos sentidos.\n\n## Once días después de reabrir\n\nLa línea volvió a funcionar el 17 de diciembre, tras cincuenta días cerrada por el accidente de Urda (Toledo). Lo hizo con cerca del 60 % de sus trenes. Adif prevé recuperar toda la oferta en unos dos meses.\n",
+ "campaign": null,
+ "date": "2026-12-28",
+ "deadline": null,
+ "doc_ref": null,
+ "event_date": "2026-12-28",
+ "extra": true,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 37.392,
+  "lon": -5.975,
+  "place": "Línea de alta velocidad Madrid–Sevilla (Sevilla-Santa Justa)"
+ },
+ "id": "la-alta-velocidad-madrid-sevilla-se-detiene-quince-minutos-k3sp",
+ "image": {
+  "alt": "Dos trenes AVE serie 100 de Renfe en vías de la estación de Sevilla-Santa Justa (imagen de archivo)",
+  "credit": "Savh",
+  "license": "CC BY-SA 3.0",
+  "orig_src": "img/ave-s100-santa-justa.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Renfe_AVE_S-100_Sevilla_Santa_Justa.JPG",
+  "src": "img/ave-s100-santa-justa.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Primer aviso de Adif",
+   "source": "Cordópolis, 28-12-2026",
+   "value": "10:45 del 28-12-2026"
+  },
+  {
+   "label": "Incidencia resuelta",
+   "source": "Adif, citado por El MIRA y Vozpópuli, 28-12-2026",
+   "value": "hacia las 11:04"
+  },
+  {
+   "label": "Mayor retraso visto en el panel de Atocha",
+   "source": "Vozpópuli, 28-12-2026",
+   "value": "1 h 54 min, a las 11:48"
+  },
+  {
+   "label": "Oferta en la reapertura",
+   "source": "Cordópolis y El MIRA, 28-12-2026",
+   "value": "en torno al 60 %"
+  }
+ ],
+ "key_fact": "Unos quince minutos sin circulación, según Adif",
+ "kicker": "Alta velocidad · Incidencia",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
+ "next": "Falta que Adif explique qué falló y si puede repetirse. La oferta completa de la línea se espera en unos dos meses desde la reapertura.",
+ "published_at": "2026-12-28T17:24:13+01:00",
+ "published_time": "17:24",
+ "reg_kind": null,
+ "relevance": "ALTA",
+ "relevance_for": "Operadores de alta velocidad, agencias y empresas que organizan viajes entre Madrid y Andalucía, y las comunidades que siguen la reapertura de la línea.",
+ "review_note": "No hemos abierto los mensajes originales de Adif y Renfe: los tomamos de los medios que los citan. La pérdida de visualización de los trenes la publican varios medios a partir del aviso a emergencias; Adif no la ha detallado en público. La duración varía entre quince y veinte minutos según la fuente.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Qué pasó en la línea Madrid–Sevilla el 28 de diciembre de 2026: horas, causa conocida, retrasos y cambios de billete.",
+ "seo_title": "Avería en la alta velocidad Madrid–Sevilla del 28 de diciembre",
+ "sources": [
+  {
+   "accessed": "2026-12-28",
+   "kind": "medios",
+   "outlet": "Cordópolis (elDiario.es)",
+   "published": "2026-12-28",
+   "title": "Una incidencia en la vía corta la alta velocidad entre Madrid y Sevilla",
+   "url": "https://cordopolis.eldiario.es/cordoba-hoy/sociedad/incidencia-via-corta-alta-velocidad-madrid-sevilla_1_13761428.html"
+  },
+  {
+   "accessed": "2026-12-28",
+   "kind": "medios",
+   "outlet": "El MIRA",
+   "published": "2026-12-28",
+   "title": "Nueva incidencia en el AVE Madrid-Andalucía: retrasos y trenes detenidos a los once días de reabrir tras el accidente de Urda",
+   "url": "https://www.elmira.es/articulo/andalucia/nueva-incidencia-ave-madrid-andalucia-retrasos-trenes-detenidos-once-dias-reabrir-accidente-urda/20261228120129637834.html"
+  },
+  {
+   "accessed": "2026-12-28",
+   "kind": "medios",
+   "outlet": "Libertad Digital",
+   "published": "2026-12-28",
+   "title": "Una avería en la línea entre Madrid y Sevilla deja a todos los trenes detenidos",
+   "url": "https://www.libertaddigital.com/espana/2026-12-28/una-averia-en-la-linea-entre-madrid-y-sevilla-deja-a-todos-los-trenes-detenidos-7510223/"
+  },
+  {
+   "accessed": "2026-12-28",
+   "kind": "medios",
+   "outlet": "Infobae",
+   "published": "2026-12-28",
+   "title": "Una avería en la línea de alta velocidad Madrid-Sevilla detiene a todos los trenes durante 20 minutos",
+   "url": "https://www.infobae.com/espana/2026/12/28/una-averia-en-la-linea-madrid-sevilla-detiene-a-todos-los-trenes-durante-20-minutos/"
+  },
+  {
+   "accessed": "2026-12-28",
+   "kind": "medios",
+   "outlet": "Vozpópuli",
+   "published": "2026-12-28",
+   "title": "Una nueva avería deja trenes parados y retrasos en la alta velocidad entre Madrid y Andalucía",
+   "url": "https://www.vozpopuli.com/economia/una-nueva-averia-deja-trenes-parados-y-retrasos-en-la-alta-velocidad-entre-madrid-y-andalucia.html"
+  },
+  {
+   "accessed": "2026-12-28",
+   "kind": "medios",
+   "outlet": "Córdoba Buenas Noticias",
+   "published": "2026-12-28",
+   "title": "Retrasos en el AVE Madrid-Andalucía por una \"incidencia en la infraestructura\" ya resuelta",
+   "url": "https://www.cordobabn.com/andalucia/economia-retrasos-ave-entre-madrid-andalucia-incidencia-infraestructura-solucionada/20261228121945278551.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
+ "subsector": "ferrocarril",
+ "subtitle": "Adif habla de «una incidencia en la infraestructura», resuelta hacia las 11:04 de este lunes; el aviso a emergencias citaba la pérdida de visualización de los trenes",
+ "summary": "Los trenes de alta velocidad entre Madrid y Sevilla se detuvieron la mañana del 28 de diciembre. Adif habla de una incidencia en la infraestructura, que dio por resuelta hacia las 11:04. El aviso a emergencias, según varios medios, citaba la pérdida de visualización de los convoyes. La línea había reabierto once días antes.",
+ "tags": [
+  "Adif",
+  "Renfe",
+  "alta velocidad",
+  "Madrid–Sevilla",
+  "incidencias ferroviarias",
+  "Iryo",
+  "Ouigo"
+ ],
+ "temas": [
+  "seguridad",
+  "infraestructuras"
+ ],
+ "territorios": [
+  "andalucia",
+  "madrid",
+  "castilla-la-mancha",
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-10-28",
+   "text": "Accidente de Urda y cierre de la línea"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "La línea reabre con cerca del 60 % de la oferta"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "Se detienen los trenes entre Madrid y Sevilla; Adif lo da por resuelto hacia las 11:04"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Los trenes de alta velocidad Madrid–Sevilla se detienen unos quince minutos, once días después de reabrir la línea",
+ "why": "Se paró todo el tráfico de alta velocidad entre Madrid y Sevilla, en plena Navidad y con la oferta todavía recortada."
+}

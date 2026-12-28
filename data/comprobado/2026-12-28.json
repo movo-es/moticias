@@ -156,6 +156,42 @@
      "resultado": "sin comprobar"
     }
    ]
+  },
+  {
+   "modelo": "fable",
+   "consultado": "2026-12-28T17:24",
+   "id": "la-alta-velocidad-madrid-sevilla-se-detiene-quince-minutos-k3sp",
+   "titular": "Los trenes de alta velocidad Madrid–Sevilla se detienen unos quince minutos, once días después de reabrir la línea",
+   "tipo": "gran noticia",
+   "resultado": "sin comprobar",
+   "decision": "publicada",
+   "motivo": "El titular daba por hecha la causa (un fallo que impedía ver los trenes), que Adif no ha confirmado en público: se quitó del titular y queda atribuida al aviso a emergencias. No se pudieron abrir los mensajes originales de Adif ni de Renfe; las horas y la duración coinciden en varios medios y se publican atribuidas.",
+   "datos": [
+    {
+     "dato": "La pérdida de visualización de los trenes consta en el aviso a emergencias, no en los mensajes públicos de Adif",
+     "fuente": "https://www.libertaddigital.com/espana/2026-12-28/una-averia-en-la-linea-entre-madrid-y-sevilla-deja-a-todos-los-trenes-detenidos-7510223/",
+     "leido": "El centro de seguridad de Adif informó a la Agencia de Emergencias de Andalucía de una avería general con pérdida de visualización de los convoyes; se descarta accidente.",
+     "resultado": "sin comprobar"
+    },
+    {
+     "dato": "Unos quince minutos de duración; resuelto hacia las 11:04",
+     "fuente": "https://www.elmira.es/articulo/andalucia/nueva-incidencia-ave-madrid-andalucia-retrasos-trenes-detenidos-once-dias-reabrir-accidente-urda/20261228120129637834.html",
+     "leido": "Según Adif, se resolvió en unos quince minutos, hacia las 11:04; otro medio habla de veinte.",
+     "resultado": "sin comprobar"
+    },
+    {
+     "dato": "Adif avisó a las 10:45 y Renfe, a las 10:49",
+     "fuente": "https://cordopolis.eldiario.es/cordoba-hoy/sociedad/incidencia-via-corta-alta-velocidad-madrid-sevilla_1_13761428.html",
+     "leido": "Así lo publica el medio, con efecto en los trenes de todas las compañías.",
+     "resultado": "sin comprobar"
+    },
+    {
+     "dato": "Reapertura el 17 de diciembre y retraso de hasta 1 h 54 min en Atocha a las 11:48",
+     "fuente": "https://www.vozpopuli.com/economia/una-nueva-averia-deja-trenes-parados-y-retrasos-en-la-alta-velocidad-entre-madrid-y-andalucia.html",
+     "leido": "El panel marcaba esa demora en un tren de Cádiz, once días después de la reapertura.",
+     "resultado": "sin comprobar"
+    }
+   ]
   }
  ]
 }

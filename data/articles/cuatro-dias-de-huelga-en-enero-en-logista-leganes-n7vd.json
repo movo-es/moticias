@@ -1,0 +1,123 @@
+{
+ "actors": "CCOO, que convoca; el comité de empresa de Logista Leganés; y Logista, que distribuye tabaco desde ese centro. La Fundación IRMA, donde se intentó la mediación.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "CCOO ha convocado cuatro jornadas de huelga en Logista Leganés: el 4, el 7, el 12 y el 14 de enero de 2027. Se añaden a las del 21, el 23, el 28 y el 30 de diciembre, convocadas por el mismo conflicto, según [Noticias para Municipios](https://noticiasparamunicipios.com/municipios-madrid/noticias-leganes/huelga-logista-leganes-enero-2027/) y [Diario de Transporte](https://www.diariodetransporte.com/empresas-auxiliares/logistica/ccoo-convoca-4-dias-de-huelga-en-logista-leganes-en-enero/).\n\nEl motivo es el convenio colectivo. El sindicato dice que la negociación no avanza y que la empresa rechaza sus principales peticiones.\n\nEl centro está en el polígono industrial Polvoranca y es la sede y un almacén regional de la división que distribuye el tabaco del grupo. Allí trabaja cerca del 70 % de la plantilla de esa actividad en España, según Diario de Transporte.\n\n## Qué piden\n\nDe las ocho reivindicaciones, el sindicato da prioridad a cuatro:\n\n- Igualar el salario base de las categorías 01 y A1 con el de los niveles 2.\n- Subir los salarios un 5 % en 2026 y otro 5 % en 2027. En 2028 y 2029, el IPC, si es positivo, más un punto.\n- Recuperar los trienios sin límite y eliminar los quinquenios.\n- Suprimir la flexibilidad y las horas extraordinarias obligatorias.\n\n## La mediación\n\nEl conflicto pasó por la Fundación IRMA con el expediente PCM 766/26. El acto terminó «intentado sin efecto» porque la empresa no acudió, según el acta que citan los dos medios.\n\nNo hemos encontrado la versión de Logista ni datos de seguimiento de los paros de diciembre.\n",
+ "campaign": null,
+ "date": "2026-12-28",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 174,
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 40.328,
+  "lon": -3.764,
+  "place": "Leganés (Madrid)"
+ },
+ "id": "cuatro-dias-de-huelga-en-enero-en-logista-leganes-n7vd",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Paros de enero",
+   "source": "Noticias para Municipios y Diario de Transporte, 28-12-2026",
+   "value": "4, 7, 12 y 14 de enero de 2027"
+  },
+  {
+   "label": "Paros de diciembre",
+   "source": "Noticias para Municipios y Diario de Transporte, 28-12-2026",
+   "value": "21, 23, 28 y 30 de diciembre de 2026"
+  },
+  {
+   "label": "Subida que pide el sindicato",
+   "source": "Noticias para Municipios y Diario de Transporte, 28-12-2026",
+   "value": "5 % en 2026 y 5 % en 2027"
+  },
+  {
+   "label": "Parte de la plantilla que trabaja en Leganés",
+   "source": "Diario de Transporte, 28-12-2026",
+   "value": "cerca del 70 %"
+  }
+ ],
+ "key_fact": "Huelga el 4, el 7, el 12 y el 14 de enero de 2027",
+ "kicker": "Conflicto laboral · Logística",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "logistica",
+ "next": "El primer paro de enero es el lunes 4. Hasta entonces queda convocado el del 30 de diciembre. No nos consta una nueva reunión.",
+ "origen": "gestor",
+ "published_at": "2026-12-28T17:20:19+01:00",
+ "published_time": "17:20",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Transportistas que cargan o descargan en el centro de Leganés, estancos y otros clientes de la distribución de tabaco, y responsables de relaciones laborales de la logística.",
+ "review_note": "Crítica por precaución: es un conflicto laboral con una empresa identificada y las quejas son de una de las partes. No hemos encontrado el comunicado original del sindicato; los hechos proceden de dos medios profesionales que coinciden. El porcentaje de plantilla lo da solo uno de ellos.",
+ "risk": "critica",
+ "section": "logistica",
+ "seo_description": "Fechas de los paros convocados por CCOO en el centro de distribución de tabaco de Logista en Leganés, motivos y peticiones.",
+ "seo_title": "Huelga en Logista Leganés: 4, 7, 12 y 14 de enero de 2027",
+ "sources": [
+  {
+   "accessed": "2026-12-28",
+   "kind": "medios",
+   "outlet": "Noticias para Municipios",
+   "published": "2026-12-28",
+   "title": "Huelga en Logista Leganés: cuatro días de paros en enero de 2027",
+   "url": "https://noticiasparamunicipios.com/municipios-madrid/noticias-leganes/huelga-logista-leganes-enero-2027/"
+  },
+  {
+   "accessed": "2026-12-28",
+   "kind": "medios",
+   "outlet": "Diario de Transporte",
+   "published": "2026-12-28",
+   "title": "CCOO convoca 4 días de huelga en Logista Leganés en enero",
+   "url": "https://www.diariodetransporte.com/empresas-auxiliares/logistica/ccoo-convoca-4-dias-de-huelga-en-logista-leganes-en-enero/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": null,
+ "subsector": "logística",
+ "subtitle": "Los paros son el 4, el 7, el 12 y el 14 de enero y se suman a los cuatro convocados en diciembre por el convenio",
+ "summary": "CCOO ha convocado huelga en Logista Leganés (Madrid) los días 4, 7, 12 y 14 de enero de 2027. El sindicato lo atribuye a la falta de avances en el convenio colectivo. Ya había convocado paros para el 21, el 23, el 28 y el 30 de diciembre. El centro distribuye tabaco.",
+ "tags": [
+  "Logista",
+  "CCOO",
+  "huelga",
+  "Leganés",
+  "distribución de tabaco",
+  "convenio colectivo"
+ ],
+ "temas": [
+  "seguridad",
+  "empresas"
+ ],
+ "territorios": [
+  "madrid"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-21",
+   "text": "Primer paro convocado"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "Cuarto y último paro convocado en diciembre"
+  },
+  {
+   "date": "2027-01-04",
+   "text": "Primer paro convocado en enero"
+  },
+  {
+   "date": "2027-01-14",
+   "text": "Último paro convocado"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "CCOO convoca cuatro días de huelga en enero en el almacén de tabaco de Logista en Leganés",
+ "why": "Son ocho días de paro convocados en menos de un mes en un centro que reúne a la mayor parte de la plantilla de esta actividad."
+}
