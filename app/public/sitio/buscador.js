@@ -1,7 +1,7 @@
 /* MOTICIAS · buscador de www.moticias.com (cambio lupa-en-la-cabecera, 28-12-2026).
    Lo carga m.js (apartado 14) la primera vez que alguien pulsa la lupa; hasta entonces no se descarga nada.
    Busca dentro del navegador, sobre app.moticias.com/buscador/index.json (lo genera src/export_search_index.py): lo que
-   escribe el lector no se envía a ningún sitio. Mismas reglas que src/buscador.py (spec openspec/specs/buscador-web/spec.md):
+   se busca no se envía a ningún sitio. Solo viaja lo que un suscriptor propone como tema al pulsar «Enviar» (api/temas.py). Mismas reglas que src/buscador.py (spec openspec/specs/buscador-web/spec.md):
    sinónimos del sector, topónimo como filtro, comunidades vecinas y erratas. Si cambia una, cambia la otra: las compara
    tests/test_buscador_web.py. */
 (function (raiz_) {
@@ -181,8 +181,13 @@
     ".mtb ul{list-style:none;margin:0;padding:0}.mtb li{margin:0;border-top:1px solid #e6eaf3}.mtb li a{display:grid;grid-template-columns:112px 1fr;gap:16px;padding:14px 0;color:inherit;text-decoration:none;align-items:start}" +
     ".mtb li img,.mtb li .sf{display:block;width:112px;height:76px;object-fit:cover;border-radius:8px;background:#0B1B3F}.mtb li .sf{display:flex;align-items:center;justify-content:center;color:#fff;font-size:11px;font-weight:700;letter-spacing:.08em}" +
     ".mtb li .k{display:block;font-size:13px;line-height:1.3;color:#5a6785;margin:0 0 4px}.mtb li .k b{color:#0033A1}" +
-    ".mtb li .t{display:block;font:600 18px/1.28 var(--font-display,Newsreader),Georgia,serif;color:#0B1B3F}.mtb li a:hover .t{text-decoration:underline}" +
-    ".mtb-pide{margin-top:16px;border:1px solid #c5cde0;border-radius:12px;padding:14px 16px}.mtb-pide p{margin:0 0 10px}.mtb-pide a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:12px;background:#0033A1;color:#fff;font-weight:700;font-size:15px;text-decoration:none}" +
+    ".mtb li .t{display:block;font:600 18px/1.28 var(--font-display,Newsreader),Georgia,serif;color:#0B1B3F}.mtb li a:hover .t{text-decoration:underline}.mtb li a.mtb-sf{grid-template-columns:1fr}" +
+    ".mtb-n a{color:inherit;text-decoration:underline}.mtb-pide{margin-top:16px;border:1px solid #c5cde0;border-radius:12px;padding:14px 16px}.mtb-pide p{margin:0 0 10px}.mtb-lite{border-style:dashed}" +
+    ".mtb-b,.mtb-b2{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 18px;border-radius:12px;border:2px solid #0033A1;background:#0033A1;color:#fff;font-weight:700;font-size:15px;line-height:1.2;font-family:inherit;text-decoration:none;cursor:pointer}.mtb-b:hover{background:#0a40bd}.mtb-b2{background:#fff;color:#0033A1}.mtb-b2:hover{background:#eef3ff}.mtb-b[disabled]{opacity:.6;cursor:default}" +
+    ".mtb-bs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}.mtb-vol{border:0;background:none;color:#0033A1;font-weight:700;font-size:15px;line-height:1.2;font-family:inherit;padding:0;min-height:44px;margin:-8px 0 4px;cursor:pointer}" +
+    ".mtb h3{margin:0 0 8px;font-weight:800;font-size:21px;line-height:1.25;font-family:inherit;color:#0B1B3F}.mtb h4{margin:22px 0 4px;font-weight:800;font-size:15px;line-height:1.3;font-family:inherit;color:#0B1B3F}" +
+    ".mtb textarea{display:block;width:100%;min-height:104px;border:2px solid #0033A1;border-radius:12px;padding:12px 14px;margin:0 0 12px;font-weight:500;font-size:17px;line-height:1.4;font-family:inherit;color:#0B1B3F;background:#fff;resize:vertical}.mtb label{display:block;font-weight:700;font-size:15px;line-height:1.4;margin:0 0 6px}" +
+    ".mtb-mis li{padding:10px 0;font-size:15px;line-height:1.4}.mtb-mis li a{display:inline;padding:0;color:#0033A1;text-decoration:underline}.mtb-mis span{display:block;color:#5a6785;font-size:14px}.mtb .mtb-err{background:#fdeeee;border-left:4px solid #b3261e;border-radius:6px;padding:10px 12px;color:#0B1B3F}" +
     ".mtb-mas{display:block;margin:14px auto 0}" +
     "@media(max-width:640px){dialog.mtb{height:100vh;height:100dvh;max-width:none;border-radius:0}.mtb-top{padding:12px 16px}.mtb-res{padding:12px 16px 28px;flex:1}.mtb form button{padding:0 15px}.mtb form button span{display:none}" +
     ".mtb li a{grid-template-columns:92px 1fr;gap:12px}.mtb li img,.mtb li .sf{width:92px;height:68px}.mtb li .t{font-size:17px}}";
@@ -200,7 +205,9 @@
       .catch(function (e) { motor = null; throw e; }));
   }
   function inicio() {
-    caja.innerHTML = '<p class="mtb-n">Prueba, por ejemplo:</p><div class="mtb-ej">' + EJEMPLOS.map(function (x) { return '<button type="button" data-q="' + E(x) + '">' + E(x) + "</button>"; }).join("") + "</div>";
+    caja.innerHTML = '<p class="mtb-n">Prueba, por ejemplo:</p><div class="mtb-ej">' + EJEMPLOS.map(function (x) { return '<button type="button" data-q="' + E(x) + '">' + E(x) + "</button>"; }).join("") + "</div>" +
+      (guardado() ? '<div class="mtb-pide"><p><b>Dejaste un tema a medias:</b> ' + E(guardado()) + '</p><button type="button" class="mtb-b" data-tema="' + E(guardado()) + '">Seguir con él</button></div>'
+        : '<div class="mtb-pide mtb-lite"><p><b>¿Hay algo que te gustaría leer?</b> Los suscriptores pueden proponer temas.</p><button type="button" class="mtb-b2" data-tema="">Proponer un tema</button></div>');
   }
   function ficha(r) {
     var p = r.p;
@@ -217,8 +224,8 @@
     if (c.territorio) h += '<p class="mtb-n">Buscas ' + (c.terminos.length ? "<b>" + E((dicho.length ? dicho : c.terminos).join(" ")) + "</b>" : "todo") + " en <b>" + E(c.territorioNombre) + "</b></p>";
     if (c.aviso) h += '<p class="mtb-av">' + E(c.aviso) + "</p>";
     h += n ? '<p class="mtb-n">' + (n === 1 ? "1 resultado" : n + " resultados") + "</p><ul></ul>" : "<p>No hemos publicado nada sobre «" + E(q) + "».</p>";
-    if (c.pedir) h += '<div class="mtb-pide"><p><b>¿Echas en falta este tema?</b> Díselo a la redacción.</p><a href="mailto:redaccion@moticias.com?subject=' + encodeURIComponent("Propongo un tema: " + q) + "&body=" +
-      encodeURIComponent("He buscado «" + q + "» en moticias.com y no lo he encontrado.\n\nMe interesa porque: ") + '">Proponer este tema</a></div>';
+    h += '<div class="mtb-pide' + (c.pedir ? "" : " mtb-lite") + '"><p><b>' + (c.pedir ? "¿Echas en falta este tema?" : "¿No es lo que buscabas?") + "</b> Propónselo a la redacción.</p>" +
+      '<button type="button" class="mtb-b" data-tema="' + E(q) + '">Proponer este tema</button></div>';
     caja.innerHTML = h; caja.scrollTop = 0;
     var ul = caja.querySelector("ul"), v = 0;
     if (!ul) return;
@@ -240,6 +247,83 @@
       caja.querySelector(".mtb-gh").onclick = function () { cierra(); location.hash = "#/search"; };
     });
   }
+
+  // ---------- Proponer un tema (cambio proponer-tema, 28-12-2026) ----------
+  // Es de suscriptores, también del nivel gratuito. Quién es lo dice Ghost con un documento firmado que caduca en minutos.
+  var GUARDA = "mtb-tema";
+  var guardado = function (t) {  // lo escrito aguarda mientras el lector se suscribe o entra: el enlace del correo abre otra pestaña
+    try {
+      if (t === null) return localStorage.removeItem(GUARDA);
+      if (t) return localStorage.setItem(GUARDA, JSON.stringify({t: t, en: Date.now()}));
+      var g = JSON.parse(localStorage.getItem(GUARDA) || "null");
+      return g && Date.now() - g.en < 864e5 ? String(g.t) : "";
+    } catch (e) { return ""; }
+  };
+  var CORREO = function (t) { return "mailto:redaccion@moticias.com?subject=" + encodeURIComponent("Propongo un tema: " + t.slice(0, 120)) + "&body=" + encodeURIComponent(t + "\n\nMe interesa porque: "); };
+  function sesion() {
+    return fetch("/members/api/session/", {credentials: "same-origin"}).then(function (r) { return r.status === 200 ? r.text() : ""; }).then(function (t) {
+      t = t.trim().replace(/^"|"$/g, ""); return t.split(".").length === 3 ? t : "";
+    });
+  }
+  function pide(a, datos) {
+    return sesion().then(function (t) {
+      if (!t) throw {codigo: "sesion"};
+      return fetch(API + "/api/temas?a=" + a, {method: "POST", headers: {"Content-Type": "application/json", Authorization: "Bearer " + t}, body: JSON.stringify(datos || {})});
+    }).then(function (r) { return r.json().then(function (j) { if (!r.ok) throw j; return j; }); });
+  }
+  var volver = '<button type="button" class="mtb-vol">← Volver a buscar</button>';
+  function panel(h) { caja.innerHTML = volver + h; caja.scrollTop = 0; var t = caja.querySelector("h3"); if (t) { t.tabIndex = -1; t.style.outline = "none"; t.focus({preventScroll: true}); } }
+  function soloSuscriptores(t) {
+    guardado(t);
+    panel("<h3>Proponer temas es para suscriptores</h3><p>También con la suscripción gratuita: basta con tu correo. Con ella puedes proponer un tema al día, y la redacción lo escribe si encaja en MOTICIAS y encuentra fuentes fiables.</p>" +
+      '<div class="mtb-bs"><a class="mtb-b mtb-ir" href="#/portal/signup">Suscribirme gratis</a><a class="mtb-b2 mtb-ir" href="#/portal/signin">Ya soy suscriptor</a></div>' +
+      (t ? '<p class="mtb-n">Guardamos tu tema en este navegador: cuando entres con tu cuenta, abre otra vez el buscador y lo tendrás escrito.</p>' : ""));
+  }
+  function noVa(e, t) {
+    if (e && e.codigo === "sesion") return soloSuscriptores(t);
+    panel("<h3>No hemos podido hacerlo</h3><p class=\"mtb-err\">" + E(e && e.error || "No hay conexión con la redacción ahora mismo.") + "</p>" +
+      (e && /^(temas|valoraciones|dia)$/.test(e.codigo) ? "" : '<div class="mtb-bs"><button type="button" class="mtb-b" data-tema="' + E(t) + '">Probar otra vez</button><a class="mtb-b2" href="' + E(CORREO(t)) + '">Escribir a la redacción</a></div>'));
+    if (e && e.codigo) misTemas();
+  }
+  var dichoQuedan = function (n) { return n > 0 ? "Hoy puedes proponer " + (n === 1 ? "un tema más." : n + " temas más.") : "Mañana puedes proponer otro."; };
+  function lista(j) {
+    return j.temas && j.temas.length ? '<h4>Tus últimos temas</h4><ul class="mtb-mis">' + j.temas.map(function (x) {
+      return "<li>" + (x.url ? '<a href="' + E(x.url) + '">' + E(x.tema) + "</a>" : E(x.tema)) + "<span>" + E(fecha(x.dia)) + " · " + E(x.estado) + "</span></li>"; }).join("") + "</ul>" : "";
+  }
+  function misTemas() { var yo = turno; pide("yo").then(function (j) { if (yo === turno) caja.insertAdjacentHTML("beforeend", lista(j)); }).catch(function () {}); }
+  function propon(t) {
+    var yo = ++turno;
+    t = String(t || "").slice(0, 600);
+    panel('<p class="mtb-n">Un momento…</p>');
+    pide("yo").then(function (j) {
+      if (yo !== turno) return;
+      if (!j.quedan) { panel("<h3>Por hoy ya está</h3><p>" + (j.tope === 1 ? "Hoy ya has propuesto tu tema. Mañana puedes proponer otro." : "Hoy ya has propuesto tus " + j.tope + " temas. Mañana puedes proponer más.") + "</p>" + lista(j)); guardado(t || null); return; }
+      panel('<h3>Propón un tema</h3><label for="mtb-t">Qué te gustaría leer</label><textarea id="mtb-t" maxlength="600" placeholder="Por ejemplo: qué ayudas hay para renovar autobuses en 2027">' + E(t) + "</textarea>" +
+        '<div class="mtb-bs"><button type="button" class="mtb-b mtb-env">Enviar</button></div><p class="mtb-n">Lo valoramos al momento con inteligencia artificial. ' + dichoQuedan(j.quedan) + ' No pongas datos de personas. <a href="/privacidad/">Qué hacemos con lo que escribes</a></p>' + lista(j));
+    }).catch(function (e) { if (yo === turno) noVa(e, t); });
+  }
+  function envia(t) {
+    var yo = ++turno, b = caja.querySelector(".mtb-env");
+    b.disabled = true; b.textContent = "Lo estamos valorando…"; guardado(t);
+    pide("proponer", {texto: t}).then(function (j) { guardado(null); if (yo === turno) resultado(j, t); }).catch(function (e) { if (yo === turno) noVa(e, t); });
+  }
+  function resultado(j, t) {
+    var sigue = '<p class="mtb-n">' + dichoQuedan(j.quedan) + "</p>";
+    if (j.estado === "encargado") panel("<h3>Encargado: lo escribimos</h3><p><b>" + E(j.tema) + "</b></p><p>La redacción lo investiga en sus próximas pasadas, de 8 a 21 h. Se publica si encuentra fuentes fiables; si no, te lo diremos aquí, en «Tus últimos temas».</p>" + sigue);
+    else if (j.estado === "en_marcha") panel("<h3>Ya estamos en ello</h3><p>Otro lector ha pedido lo mismo y la redacción lo está preparando: <b>" + E(j.tema) + "</b>. No te cuenta como tema del día.</p>" + sigue);
+    else if (j.estado === "le_vale") panel("<h3>Gracias por decírnoslo</h3><p>No te cuenta como tema del día.</p>");
+    else if (j.estado === "cubierto") {
+      panel("<h3>Ya hemos publicado sobre esto</h3><p>" + E(j.perspectiva) + "</p><ul>" + j.piezas.map(function (x) {
+        return '<li><a class="mtb-sf" href="' + E(x.url) + '"><span><span class="k">' + E(fecha(x.fecha)) + '</span><span class="t">' + E(x.titulo) + "</span></span></a></li>"; }).join("") + "</ul>" +
+        '<h4>¿Te sirve?</h4><div class="mtb-bs"><button type="button" class="mtb-b" data-vale="' + (+j.id) + '">Con esto me vale</button><button type="button" class="mtb-b2" data-gen="' + (+j.id) + '">Quiero que lo escribáis</button></div>' +
+        '<p class="mtb-n">Si lo pides, escribiríamos: ' + E(j.tema) + "</p>");
+    } else panel("<h3>Este tema no encaja en MOTICIAS</h3><p>" + E(j.mensaje) + '</p><div class="mtb-bs"><button type="button" class="mtb-b" data-tema="">Proponer otro</button></div>' + sigue);
+    if (j.estado === "encargado") misTemas();
+  }
+  function decide(b, a, id) {
+    var yo = ++turno; [].forEach.call(caja.querySelectorAll(".mtb-bs button"), function (x) { x.disabled = true; }); b.textContent = "Un momento…";
+    pide(a, {id: id}).then(function (j) { if (yo === turno) resultado(j); }).catch(function (e) { if (yo === turno) noVa(e, ""); });
+  }
   function cierra() { if (dlg.open) dlg.close(); }
   function abre() {
     if (dlg.open) return;
@@ -251,7 +335,18 @@
   dlg.addEventListener("close", function () { d.documentElement.classList.remove("mtb-si"); });  // Escape y foco de vuelta: los da <dialog>
   dlg.addEventListener("click", function (e) {
     if (e.target === dlg || e.target.closest(".mtb-x")) { cierra(); return; }
-    var b = e.target.closest("[data-q]"); if (b) { campo.value = b.getAttribute("data-q"); lanza(); }
+    var b = e.target.closest("[data-q],[data-tema],[data-gen],[data-vale],.mtb-env,.mtb-vol,.mtb-ir"); if (!b) return;
+    if (b.dataset.q) { campo.value = b.dataset.q; lanza(); }
+    else if (b.dataset.tema !== undefined) propon(b.dataset.tema);
+    else if (b.dataset.gen) decide(b, "generar", +b.dataset.gen);
+    else if (b.dataset.vale) decide(b, "vale", +b.dataset.vale);
+    else if (b.matches(".mtb-vol")) { turno++; lanza(); }
+    else if (b.matches(".mtb-ir")) cierra();  // el cuadro taparía la ventana de Ghost
+    else {
+      var t = caja.querySelector("textarea"), v = t.value.trim();
+      if (v.length < 8) { t.focus(); t.setCustomValidity("Cuéntanos el tema en una frase."); t.reportValidity(); t.oninput = function () { t.setCustomValidity(""); }; return; }
+      envia(v);
+    }
   });
   caja.addEventListener("error", function (e) { var i = e.target; if (i.tagName === "IMG" && i.dataset.o) { i.src = i.dataset.o; delete i.dataset.o; } }, true);
   dlg.querySelector("form").addEventListener("submit", function (e) { e.preventDefault(); lanza(); if (matchMedia("(hover:none)").matches) campo.blur(); });

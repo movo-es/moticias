@@ -4381,5 +4381,20 @@
    "otros": ""
   },
   "anuncio": "grupo-movo-ofertas"
+ },
+ "temas_lectores": {
+  "version": "2026-12-28",
+  "nota": "«Proponer este tema» del buscador (src/temas.py, api/temas.py; cambio proponer-tema, 28-12-2026). Topes por día decididos por Rainer ese día: uno el suscriptor gratuito y diez el de pago; cuentan los temas encargados, no los que ya estaban cubiertos ni los que no encajan. Lo demás son frenos de gasto: valoraciones por persona, valoraciones y encargos de todos. `activo` en false lo apaga y el buscador vuelve a ofrecer el correo.",
+  "activo": true,
+  "temas_dia": {
+   "gratuito": 1,
+   "pago": 10
+  },
+  "valoraciones_dia": {
+   "gratuito": 5,
+   "pago": 30
+  },
+  "valoraciones_dia_total": 150,
+  "encargos_dia_total": 14
  }
 }

@@ -47,6 +47,14 @@
 - **Por qué podemos hacerlo:** interés legítimo (art. 6.1.f del RGPD y art. 19 de la LOPDGDD).
 - **Cuánto tiempo:** mientras el dato siga siendo actual. Si pides que no te escribamos, conservamos solo lo justo para cumplirlo.
 
+<!-- si temas_lectores -->
+### Si propones un tema
+- **Datos:** lo que escribes en «Propón un tema» y si tu suscripción es gratuita o de pago. No guardamos tu nombre ni tu correo junto a la propuesta: solo un código que nos sirve para contar cuántos temas propones al día y enseñarte en qué están.
+- **Para qué:** valorar el tema con ayuda de inteligencia artificial, encargarlo a la redacción si encaja y saber qué información echan en falta los lectores.
+- **Por qué podemos hacerlo:** porque nos lo pides (art. 6.1.b) y por nuestro interés legítimo en mejorar lo que publicamos (art. 6.1.f).
+- **Cuánto tiempo:** a los 90 días borramos el texto y el código. El tema propuesto y los recuentos se quedan sin nada que lleve a ti.
+
+<!-- fin -->
 ### Si nos escribes
 - **Datos:** tu correo y lo que cuentes. **Para qué:** contestarte. **Por qué podemos hacerlo:** interés legítimo (art. 6.1.f). **Cuánto tiempo:** lo necesario para atenderte.
 
