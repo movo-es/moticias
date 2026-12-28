@@ -426,9 +426,12 @@ function ir(v) { vista = v; app.className = ""; const qb = $("#q-bloque"); if (q
 
 function avisoConfig() {
   const e = window._est || {}; const f = [];
-  if (!e.escritura) f.push("GITHUB_TOKEN (sin él, el gestor solo puede mirar)");
-  if (!e.ghost) f.push("GHOST_ADMIN_KEY y GHOST_URL (sin ellas, los cambios se ven en la web en la próxima publicación)");
-  return f.length ? `<div class="card" style="border-color:#e7c48d"><b>Configuración pendiente en Vercel</b><p class="mute">Falta: ${f.map(E).join("; ")}.</p></div>` : "";
+  // Quien no es el editor jefe no puede arreglarlo: se le dice qué nota, sin nombres de variables (28-12-2026).
+  const jefe = yo === "superadmin";
+  if (!e.escritura) f.push(jefe ? "GITHUB_TOKEN (sin él, el gestor solo puede mirar)" : "ahora mismo el gestor solo deja mirar: no se guardan cambios");
+  if (!e.ghost) f.push(jefe ? "GHOST_ADMIN_KEY y GHOST_URL (sin ellas, los cambios se ven en la web en la próxima publicación)" : "los cambios no se ven al momento en la web, sino en la próxima publicación");
+  if (!f.length) return "";
+  return `<div class="card" style="border-color:#e7c48d"><b>${jefe ? "Configuración pendiente en Vercel" : "Falta una conexión"}</b><p class="mute">${jefe ? "Falta: " : "De momento, "}${f.map(E).join("; ")}.${jefe ? "" : " Avisa al editor jefe."}</p></div>`;
 }
 
 
