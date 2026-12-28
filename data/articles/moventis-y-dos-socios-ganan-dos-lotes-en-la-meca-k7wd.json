@@ -18,11 +18,11 @@
  },
  "id": "moventis-y-dos-socios-ganan-dos-lotes-en-la-meca-k7wd",
  "image": {
-  "src": "img/autobus-la-meca-parada.jpg",
   "alt": "Poste de información de una parada de autobús en La Meca",
   "credit": "HolyArtThou",
   "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Makkah_Bus_route_%E2%80%93_Bus_Stop_Jabal_Omar_8.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Makkah_Bus_route_%E2%80%93_Bus_Stop_Jabal_Omar_8.jpg",
+  "src": "img/autobus-la-meca-parada.jpg"
  },
  "importancia": 3,
  "importancia_agente": 3,
@@ -95,6 +95,20 @@
  "origen": "gestor",
  "published_at": "2026-12-22T10:16:00+01:00",
  "published_time": "15:07",
+ "relacionadas": [
+  {
+   "id": "siete-sindicatos-convocan-huelga-indefinida-en-el-autobus-y-h8c2",
+   "titulo": "Siete sindicatos convocan huelga indefinida en el autobús y el camión desde el 15 de enero"
+  },
+  {
+   "id": "zaragoza-adjudica-a-avanza-el-autobus-por-1160-millones-n7cv",
+   "titulo": "Zaragoza adjudica a Avanza el autobús urbano por 1.160 millones y diez años: era la única oferta"
+  },
+  {
+   "id": "opa-cosmen-asterion-mobico-alsa",
+   "titulo": "Los Cosmen y Asterion formalizan la opa sobre Mobico para recuperar el control de Alsa"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Operadores españoles de autobús con negocio exterior, ingenierías y fabricantes de vehículos, entidades que financian concesiones y empresas de gestión de aparcamientos.",
  "review_note": "Adjudicatarios, lotes, importe en riales, estaciones y flota: agencia oficial saudí, 9-11-2026. La equivalencia en dólares y los viajeros previstos: prensa económica del Golfo que cita a esa agencia. Los 1.000 millones de euros, las 12 instalaciones, los 2.000 autobuses y el fin de obras proceden de prensa española y no tienen confirmación oficial localizada. No constan el valor de cada lote ni la participación de Moventis en el consorcio.",

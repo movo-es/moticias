@@ -79,6 +79,20 @@
  "published_at": "2026-12-19T07:20:34+01:00",
  "published_time": "07:20",
  "reg_kind": "formalización",
+ "relacionadas": [
+  {
+   "id": "reportaje-dora-iii-aena-tarifas-2027-2031",
+   "titulo": "El DORA III deja la tarifa de Aena casi plana hasta 2031 y multiplica por cuatro la inversión regulada"
+  },
+  {
+   "id": "air-europa-lleva-al-supremo-el-dora-2027-2031-por-el-reparto-rd0b",
+   "titulo": "Air Europa lleva al Supremo el DORA 2027-2031 por el reparto de la inversión en Barajas"
+  },
+  {
+   "id": "el-carbono-se-mide-en-kilometros-ed2j",
+   "titulo": "El carbono se mide en kilómetros"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Comunidades autónomas con rutas aéreas subvencionadas, aerolíneas regionales, aeropuertos de baja densidad, cámaras de comercio y empresas extremeñas, y especialistas en ayudas públicas al transporte aéreo.",
  "review_note": "Rutinaria: cuatro documentos del BOE y la estadística provisional de Aena; los porcentajes y el coste por asiento son cálculo de la redacción sobre esas cifras.",

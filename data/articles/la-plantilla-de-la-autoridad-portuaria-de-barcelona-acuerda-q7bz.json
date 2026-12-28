@@ -65,6 +65,20 @@
  "published_at": "2026-12-23T15:21:25+01:00",
  "published_time": "15:21",
  "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "el-aeropuerto-pide-antecedentes-el-puerto-un-plan-v6qd",
+   "titulo": "El aeropuerto pide antecedentes; el puerto, un plan"
+  },
+  {
+   "id": "una-comisaria-de-los-mossos-dirigira-la-seguridad-del-puerto-t5xk",
+   "titulo": "Una comisaria de los Mossos dirigirá la seguridad del puerto de Barcelona desde el 1 de febrero"
+  },
+  {
+   "id": "el-puerto-de-barcelona-busca-un-socio-privado-para-invertir-qbjq",
+   "titulo": "El puerto de Barcelona busca un socio privado para invertir 150 millones en la conexión eléctrica de buques"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Navieras de cruceros y de ferris, terminales, consignatarios, transitarios y transportistas que operan en el puerto de Barcelona, y las demás autoridades portuarias.",
  "review_note": "Crítica por precaución: es un conflicto laboral con una entidad identificada y las quejas proceden de una de las partes. Los hechos se toman del comunicado del comité de empresa y la posición de la Autoridad Portuaria, de un medio profesional. Los porcentajes los publica un solo medio. No consta la fecha de la asamblea.",

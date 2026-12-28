@@ -7,6 +7,8 @@
  "date": "2026-11-06",
  "event_date": "2026-11-04",
  "featured": 0,
+ "fecha_limite": "2026-11-19",
+ "fiabilidad": "primaria",
  "id": "el-autobus-vive-de-prorroga-ezu2",
  "image": {
   "alt": "Dársenas de la Estación Sur de Madrid con decenas de autocares aparcados en batería",
@@ -16,6 +18,8 @@
   "source": "https://commons.wikimedia.org/w/index.php?curid=37644949",
   "src": "img/estacion-sur-autobuses-madrid.jpg"
  },
+ "importancia": 4,
+ "importancia_agente": 4,
  "key_data": [
   {
    "label": "Déficit de 2025 que cubre Cantabria",
@@ -51,14 +55,33 @@
  "key_fact": "5 de diciembre de 2026: plazo legal para aprobar un mapa estatal de 34 corredores con dos licitados",
  "kicker": "Análisis · Autobús y carretera",
  "kind": "analisis",
+ "medio": "tierra",
  "modo": "tierra",
+ "modos": [
+  "autobus",
+  "carretera"
+ ],
  "next": "El plazo legal para aprobar el mapa concesional estatal vence el 5 de diciembre de 2026. Antes hay Consejo de Ministros los días 10, 17 y 24 de noviembre y el 1 de diciembre. En Cantabria, el plazo de solicitud de las ayudas termina quince días después de la publicación del decreto y el nuevo mapa de seis corredores sigue pendiente de aprobación.",
  "published_at": "2026-11-06T07:28:10+01:00",
  "published_time": "07:28",
  "relevance": "ALTA",
  "relevance_for": "Operadores de transporte regular de viajeros, con o sin concesión; direcciones generales de transporte estatales y autonómicas; interventores y asesores jurídicos; inversores y financiadores de flota.",
+ "review_note": "Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original.",
+ "revisiones": [
+  {
+   "accion": "sin estado y en borrador en Ghost desde su edición: pasa a la cola de aprobación del editor jefe",
+   "en": "2026-11-15T21:30+01:00",
+   "por": "sistema"
+  },
+  {
+   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)",
+   "en": "2026-12-18T20:15:00+01:00",
+   "por": "redacción"
+  }
+ ],
  "scope": "Autobús y carretera",
  "section": "analisis",
+ "seo_description": "Autobús en Cantabria: tercer pago del déficit de 27 líneas con contrato vencido. El Estado debe aprobar el mapa de 34 corredores antes del 5 de diciembre",
  "sources": [
   {
    "accessed": "2026-11-06",
@@ -149,6 +172,7 @@
    "url": "https://www.autobusesyautocares.com/texto-diario/mostrar/6080167/cantabria-destina-36-millones-ayudas-compensar-lineas-deficitarias"
   }
  ],
+ "status": "publicado",
  "submodo": "autobus",
  "subsector": "autobús",
  "subtitle": "Cantabria paga por tercera vez el déficit de 27 líneas con el contrato vencido; el Estado tiene hasta el 5 de diciembre para aprobar un mapa de 34 corredores del que ha licitado dos",
@@ -203,30 +227,7 @@
    "text": "Vence el plazo legal para aprobar el mapa concesional estatal"
   }
  ],
- "title": "El autobús vive de prórroga",
- "why": "La prórroga de las concesiones vencidas se ha convertido en el régimen ordinario del autobús interurbano. El Reglamento (CE) 1370/2007 limita a dos años las medidas de emergencia y la Ley 9/2025 fija un máximo de dieciocho meses para las concesiones caducadas, pero ese plazo solo empieza a contar cuando se aprueba el mapa o se licita.",
  "tipo_contenido": "editorial",
- "status": "publicado",
- "revisiones": [
-  {
-   "en": "2026-11-15T21:30+01:00",
-   "por": "sistema",
-   "accion": "sin estado y en borrador en Ghost desde su edición: pasa a la cola de aprobación del editor jefe"
-  },
-  {
-   "en": "2026-12-18T20:15:00+01:00",
-   "por": "redacción",
-   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)"
-  }
- ],
- "medio": "tierra",
- "modos": [
-  "autobus",
-  "carretera"
- ],
- "importancia_agente": 4,
- "fiabilidad": "primaria",
- "fecha_limite": "2026-11-19",
- "importancia": 4,
- "review_note": "Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original."
+ "title": "El autobús vive de prórroga",
+ "why": "La prórroga de las concesiones vencidas se ha convertido en el régimen ordinario del autobús interurbano. El Reglamento (CE) 1370/2007 limita a dos años las medidas de emergencia y la Ley 9/2025 fija un máximo de dieciocho meses para las concesiones caducadas, pero ese plazo solo empieza a contar cuando se aprueba el mapa o se licita."
 }

@@ -1,234 +1,248 @@
 {
-    "id": "quien-paga-con-la-tarjeta-paga-el-doble-h2qs",
-    "geo": {
-        "lat": 39.4699,
-        "lon": -0.3763,
-        "place": "València"
-    },
-    "why": "La tecnología se paga con dinero público y hoy beneficia sobre todo a quien viaja poco. Quien viaja mucho sigue obligado a elegir bono.",
-    "date": "2026-12-27",
-    "kind": "analisis",
-    "modo": "tierra",
-    "next": "El 1 de enero, Metrobús activa el pago en toda la red. En julio, el Gobierno puede revisar el descuento estatal. Madrid prevé su sistema de mejor tarifa para el último trimestre de 2027.",
-    "risk": "rutinaria",
-    "tags": [
-        "billetaje",
-        "tarjeta bancaria",
-        "tarifas del transporte",
-        "Metrobús",
-        "Metro de Madrid",
-        "EMT València",
-        "Consorcio Regional de Transportes de Madrid",
-        "descuentos del transporte público"
-    ],
-    "image": {
-        "alt": "Validadora de títulos en el interior de un tranvía de Barcelona, en febrero de 2026",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Validadora_T-Mobilitat_TRAM.jpg/1280px-Validadora_T-Mobilitat_TRAM.jpg",
-        "credit": "ItsAstrid",
-        "source": "https://commons.wikimedia.org/wiki/File:Validadora_T-Mobilitat_TRAM.jpg",
-        "license": "CC0"
-    },
-    "medio": "tierra",
-    "modos": [
-        "metro-tranvia",
-        "autobus"
-    ],
-    "scope": "Movilidad urbana y tecnología",
-    "temas": [
-        "analisis",
-        "tecnologia"
-    ],
-    "title": "Quien paga con la tarjeta paga el doble",
-    "actors": "Las autoridades de transporte de València, Madrid y Barcelona, que fijan la tarifa; el Ministerio de Transportes, que paga parte del descuento; los operadores, que instalan el lector; y los bancos.",
-    "author": "G. Jordan",
-    "kicker": "Análisis · Pago del transporte urbano",
-    "status": "publicado",
-    "body_md": "El 1 de enero, las más de 500 validadoras de Metrobús, la red de autobuses del área de València, empezarán a leer tarjetas bancarias. Ese mismo día, el billete sencillo de Metro de Madrid costará 1,50 euros para cualquier recorrido de la zona A. Las dos medidas son una comodidad. También dejan a la vista que el viajero que paga con el banco es el que más paga.\n\n## La cuenta\n\n**El doble.** En el metro de Madrid, un viaje suelto valdrá [1,50 euros](https://www.comunidad.madrid/noticias/2026/12/09/comunidad-madrid-fija-150-euros-billete-sencillo-metro-zona-mantiene-descuentos-transporte-publico-2027); con el título de diez viajes sale a 73 céntimos. En Barcelona serán 3 euros frente a 1,36 con la T-casual, según las tarifas que la [ATM](https://www.atm.cat/w/ndp-tarifes-2027) aprobó el 15 de diciembre. Las divisiones son de la redacción.\n\n**El mes.** La distancia crece con el uso. En Barcelona, ocho billetes sueltos cuestan 24 euros, más que la T-usual de una zona, que da un mes de viajes por [23,80](https://www.catalunyainfo.com/es/actualidad/tarifas-transporte-2027-barcelona-t-casual-t-usual/). En Madrid, el abono de 30 días de la zona A vale 32,70 euros: lo supera quien hace 22 viajes sueltos. Quien va y vuelve del trabajo pagando con la tarjeta llega a esa cifra en once días.\n\nEn las dos ciudades, la tarjeta bancaria cobra el primero de esos precios. Metro de Madrid abrió sus tornos a la tarjeta el 1 de junio, solo para el sencillo. En Barcelona pasa lo mismo, y sin tope de gasto, según el repaso que publicó [WWWhat's New](https://wwwhatsnew.com/2026/11/16/pagar-transporte-publico-movil-tarjeta-contactless-metro-autobus/) en noviembre. Lo [anunciado para Metrobús](https://www.elperiodic.com/generalitat-incorpora-pago-directo-tarjeta-bancaria-dispositivos-moviles-toda-metrobus-partir-enero_1106629) no aclara qué tarifa se aplicará.\n\n## La regla\n\n**La ayuda mira al bono.** El [Real Decreto-ley 45/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24703) paga durante 2027 un 20 % de los bonos y abonos generales. Su artículo 6 dice a qué títulos llega, y el billete suelto no está. Además, para cobrarla, la administración tiene que tener tarifas de bono y de abono. La norma piensa en una tarjeta con viajes dentro, no en un sistema que apunta viajes y los suma después.\n\n>> La ayuda es para «títulos multiviaje y abonos» (Real Decreto-ley 45/2026, artículo 6)\n\n**El banco no estorba.** El [reglamento europeo de autenticación](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32018R0389) permite no pedir el código en las máquinas sin personal que cobran transporte. Y el de [tasas de intercambio](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32015R0751) limita al 0,2 % lo que un banco cobra a otro por una operación con débito: tres décimas de céntimo en un billete de 1,50 euros. Es solo una parte de la comisión que soporta el operador. Basta para ver que la distancia entre 1,50 y 0,73 no la pone el banco. La pone la tarifa.\n\n## El orden\n\n**Primero, la tarifa.** Un torno que solo lee a la entrada no sabe dónde se baja el viajero. Con un precio por distancia hay que leer también a la salida. Con un precio único, no. Metro de Madrid ya cobraba 1,50 euros a quien pagaba con tarjeta, como promoción, y desde enero los cobra a todos. La nota oficial no menciona la tarjeta. Debería: la tarifa plana es lo que permite que el torno funcione con ella.\n\n**Después, la cuenta.** El paso siguiente es que el sistema sume los viajes y cobre lo que habría costado el mejor título. El [consorcio madrileño](https://crtm.es/comunicacion/sala-de-prensa/noticias/noticias/31052026-la-comunidad-de-madrid-implantara-un-sistema-de-pago-inteligente-que-calculara-automaticamente-la-tarifa-mas-ventajosa-para-el-usuario-en-el-transporte-publico/) lo anunció en mayo para Metro, autobuses y Cercanías. Son 42,7 millones de euros y la puesta en marcha está prevista para el último trimestre de 2027.\n\n## La excepción\n\nLa EMT de València no ha esperado. Desde el 1 de octubre de 2025, quien [registra su tarjeta bancaria](https://www.valencia.es/cas/actualidad/-/content/nuevo-sistema-pago-movimemt-emt-val%C3%A8ncia) paga cada viaje a precio de bono y, a partir de 41 en un mes, viaja gratis. El sistema descuenta los transbordos al final del día.\n\nEl [presupuesto de 2025](https://www.valencia.es/es/-/presupuesto-emt-2025-val%C3%A8ncia) de la empresa da una pista: el 93 % de sus viajeros usa bonos o abonos. Un lector que solo cobrara el billete suelto serviría al 7 % restante.\n\nEl autobús urbano y el metropolitano de la misma ciudad llegan así a enero con dos ideas distintas. En el urbano, la tarjeta registrada da el mejor precio. En el metropolitano, la ventaja que se anuncia es que no hace falta registrarse.\n\n**Ahí está la elección.** Sin registro se gana al turista. Con registro se gana al vecino, porque el sistema puede reconocerlo, aplicarle su descuento y justificar la ayuda. Una red con dinero público debería empezar por el segundo.\n\n## El operador\n\n**El pliego.** El lector entra ya en los contratos. El del autobús de Zaragoza, adjudicado el 23 de diciembre por diez años, [prevé el pago con tarjeta](https://www.hoyaragon.es/zaragoza/ayuntamiento-zaragoza-adjudica-avanza-nuevo-contrato-autobus-urbano-1160-millones-euros-diez-ano/20261223132129156574.html). Más que el aparato importan tres cláusulas: quién paga la comisión, quién fija la regla del mejor precio y quién asume el menor ingreso cuando esa regla se aplica. Si el riesgo de demanda es del operador y la tarifa la decide la administración, un tope de gasto aprobado a mitad de contrato acaba en una petición de reequilibrio.\n\n**La ayuda.** El Estado tiene el mismo hueco. En el segundo semestre, el Gobierno puede bajar hasta diez puntos ese 20 %. Si abre la norma para recortar, puede abrirla también para aclarar que un viaje cobrado a precio de bono es un viaje de bono, lo pague una tarjeta de transporte o una del banco. Es una frase, y decide si la tecnología llega a quien más viaja.\n\n## Lo que toca\n\nEl 1 de enero se sabrá qué cobra Metrobús a quien acerque la tarjeta. En julio, qué hace el Gobierno con su parte. Y a finales de 2027, si Madrid calcula el mejor precio también para quien no se registra. Hasta entonces, a quien viaja a diario le sigue saliendo a cuenta el bono.",
-    "section": "analisis",
-    "sources": [
-        {
-            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24703",
-            "kind": "oficial",
-            "title": "Real Decreto-ley 45/2026, de 24 de noviembre (BOE-A-2026-24703)",
-            "outlet": "BOE",
-            "accessed": "2026-12-27",
-            "published": "2026-11-25"
-        },
-        {
-            "url": "https://www.comunidad.madrid/noticias/2026/12/09/comunidad-madrid-fija-150-euros-billete-sencillo-metro-zona-mantiene-descuentos-transporte-publico-2027",
-            "kind": "oficial",
-            "title": "La Comunidad de Madrid fija en 1,50 euros el billete sencillo de Metro en la zona A",
-            "outlet": "Comunidad de Madrid",
-            "accessed": "2026-12-27",
-            "published": "2026-12-09"
-        },
-        {
-            "url": "https://crtm.es/comunicacion/sala-de-prensa/noticias/noticias/31052026-la-comunidad-de-madrid-implantara-un-sistema-de-pago-inteligente-que-calculara-automaticamente-la-tarifa-mas-ventajosa-para-el-usuario-en-el-transporte-publico/",
-            "kind": "oficial",
-            "title": "La Comunidad de Madrid implantará un sistema de pago que calculará la tarifa más ventajosa",
-            "outlet": "Consorcio Regional de Transportes de Madrid",
-            "accessed": "2026-12-27",
-            "published": "2026-05-31"
-        },
-        {
-            "url": "https://www.valencia.es/cas/actualidad/-/content/nuevo-sistema-pago-movimemt-emt-val%C3%A8ncia",
-            "kind": "oficial",
-            "title": "El nuevo sistema de pago MovimEMT mediante tarjeta bancaria",
-            "outlet": "Ayuntamiento de València",
-            "accessed": "2026-12-27",
-            "published": "2025-09-16"
-        },
-        {
-            "url": "https://www.atm.cat/w/ndp-tarifes-2027",
-            "kind": "oficial",
-            "title": "Nota de prensa: tarifas de 2027 (en catalán)",
-            "outlet": "Autoritat del Transport Metropolità (ATM)",
-            "accessed": "2026-12-27",
-            "published": "2026-12-15"
-        },
-        {
-            "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32018R0389",
-            "kind": "oficial",
-            "title": "Reglamento Delegado (UE) 2018/389, artículo 12: terminales no atendidas para tarifas de transporte",
-            "outlet": "EUR-Lex",
-            "accessed": "2026-12-27",
-            "published": "2018-03-13"
-        },
-        {
-            "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32015R0751",
-            "kind": "oficial",
-            "title": "Reglamento (UE) 2015/751, sobre las tasas de intercambio, artículo 3",
-            "outlet": "EUR-Lex",
-            "accessed": "2026-12-27",
-            "published": "2015-05-19"
-        },
-        {
-            "url": "https://www.elperiodic.com/generalitat-incorpora-pago-directo-tarjeta-bancaria-dispositivos-moviles-toda-metrobus-partir-enero_1106629",
-            "kind": "medios",
-            "title": "La Generalitat incorpora el pago directo con tarjeta bancaria en toda la red de Metrobús",
-            "outlet": "elperiodic.com",
-            "accessed": "2026-12-27",
-            "published": "2026-12-09"
-        },
-        {
-            "url": "https://wwwhatsnew.com/2026/11/16/pagar-transporte-publico-movil-tarjeta-contactless-metro-autobus/",
-            "kind": "medios",
-            "title": "Pagar el metro o el autobús con el móvil o la tarjeta: cuándo te sale más caro",
-            "outlet": "WWWhat's New",
-            "accessed": "2026-12-27",
-            "published": "2026-11-16"
-        },
-        {
-            "url": "https://www.hoyaragon.es/zaragoza/ayuntamiento-zaragoza-adjudica-avanza-nuevo-contrato-autobus-urbano-1160-millones-euros-diez-ano/20261223132129156574.html",
-            "kind": "medios",
-            "title": "Zaragoza adjudica a Avanza el nuevo contrato del autobús urbano",
-            "outlet": "Hoy Aragón",
-            "accessed": "2026-12-27",
-            "published": "2026-12-23"
-        },
-        {
-            "url": "https://www.valencia.es/es/-/presupuesto-emt-2025-val%C3%A8ncia",
-            "kind": "oficial",
-            "title": "Presupuesto de la EMT para 2025",
-            "outlet": "Ayuntamiento de València",
-            "accessed": "2026-12-27",
-            "published": "2024-10-16"
-        },
-        {
-            "url": "https://www.catalunyainfo.com/es/actualidad/tarifas-transporte-2027-barcelona-t-casual-t-usual/",
-            "kind": "medios",
-            "title": "Tarifas del transporte 2027 en Barcelona",
-            "outlet": "Catalunya Info",
-            "accessed": "2026-12-27",
-            "published": ""
-        }
-    ],
-    "submodo": "urbano",
-    "summary": "El pago con tarjeta bancaria llega a más autobuses y tornos el 1 de enero, pero cobra el billete más caro. En Madrid y Barcelona, un viaje suelto cuesta más del doble que uno de bono. La ayuda del Estado excluye el billete suelto. València ya ha enseñado otra forma de hacerlo.",
-    "campaign": null,
-    "featured": 0,
-    "key_data": [
-        {
-            "label": "Metro de Madrid: sencillo y viaje con el título de diez",
-            "value": "1,50 € y 0,73 €",
-            "source": "Comunidad de Madrid, 9-12-2026; división de la redacción"
-        },
-        {
-            "label": "Barcelona, una zona: sencillo y viaje con T-casual",
-            "value": "3 € y 1,36 €",
-            "source": "Tarifas de la ATM para 2027; división de la redacción"
-        },
-        {
-            "label": "Descuento estatal en bonos y abonos en 2027",
-            "value": "20 %; el billete suelto, excluido",
-            "source": "Real Decreto-ley 45/2026, artículos 6 y 8"
-        },
-        {
-            "label": "Tope de la tasa entre bancos con tarjeta de débito",
-            "value": "0,2 % de la operación",
-            "source": "Reglamento (UE) 2015/751, artículo 3"
-        },
-        {
-            "label": "Viajes al mes tras los que la EMT de València deja de cobrar",
-            "value": "41",
-            "source": "Ayuntamiento de València, 16-9-2025"
-        },
-        {
-            "label": "Inversión del sistema de mejor tarifa de Madrid",
-            "value": "42,7 millones de euros",
-            "source": "Consorcio Regional de Transportes de Madrid, 31-5-2026"
-        }
-    ],
-    "key_fact": "1,50 euros el viaje suelto en el metro de Madrid; 73 céntimos con el título de diez",
-    "subtitle": "Metrobús admite tarjeta bancaria en toda su red de València desde el 1 de enero y Metro de Madrid deja el sencillo en 1,50 euros. El lector moderniza el cobro, no la tarifa: la ayuda pública sigue siendo para quien compra un bono",
-    "timeline": [
-        {
-            "date": "2025-10-01",
-            "text": "La EMT de València cobra a precio de bono a quien registra su tarjeta bancaria"
-        },
-        {
-            "date": "2026-06-01",
-            "text": "Los tornos de Metro de Madrid admiten tarjeta, solo para el sencillo"
-        },
-        {
-            "date": "2026-11-25",
-            "text": "El BOE publica la ayuda estatal de 2027"
-        },
-        {
-            "date": "2027-01-01",
-            "text": "Metrobús admite tarjeta en toda la red y Madrid estrena el sencillo único"
-        },
-        {
-            "date": "2027-07-01",
-            "text": "Desde esta fecha el Gobierno puede revisar el descuento estatal"
-        },
-        {
-            "date": "2027-10",
-            "text": "Empieza el trimestre en el que Madrid prevé cobrar la mejor tarifa"
-        }
-    ],
-    "relevance": "ALTA",
-    "seo_title": "Pagar el metro o el bus con tarjeta bancaria sale más caro",
-    "subsector": "urbano",
-    "event_date": "2027-01-01",
-    "fiabilidad": "primaria",
-    "author_note": "El editor jefe de MOTICIAS es cofundador de Movenbus, operador de transporte de viajeros. MOTICIAS no cubre operaciones propias de Movenbus y declara esta relación en toda pieza que toque su mercado.",
-    "author_role": "Redactor responsable",
-    "importancia": 4,
-    "review_note": "Rutinaria: tarifas y sistemas tomados de notas oficiales y del BOE. Los precios por viaje son divisiones de la redacción. No trata de empresas del grupo; toca el mercado del autobús y lleva la nota de intereses.",
-    "territorios": [
-        "estado",
-        "comunidad-valenciana",
-        "madrid",
-        "cataluna"
-    ],
-    "fecha_limite": null,
-    "published_at": "2026-12-27T07:38:00+01:00",
-    "relevance_for": "Autoridades de transporte, empresas municipales, operadores que preparan ofertas con billetaje incluido y proveedores de sistemas de pago.",
-    "published_time": "07:38",
-    "tipo_contenido": "editorial",
-    "seo_description": "El pago con tarjeta llega a más autobuses y tornos en enero, pero cobra el billete suelto. Cuánto se paga de más, por qué y quién lo hace distinto.",
-    "taxonomia_manual": true,
-    "motivo_importante": null,
-    "importancia_agente": 4
+ "actors": "Las autoridades de transporte de València, Madrid y Barcelona, que fijan la tarifa; el Ministerio de Transportes, que paga parte del descuento; los operadores, que instalan el lector; y los bancos.",
+ "author": "G. Jordan",
+ "author_note": "El editor jefe de MOTICIAS es cofundador de Movenbus, operador de transporte de viajeros. MOTICIAS no cubre operaciones propias de Movenbus y declara esta relación en toda pieza que toque su mercado.",
+ "author_role": "Redactor responsable",
+ "body_md": "El 1 de enero, las más de 500 validadoras de Metrobús, la red de autobuses del área de València, empezarán a leer tarjetas bancarias. Ese mismo día, el billete sencillo de Metro de Madrid costará 1,50 euros para cualquier recorrido de la zona A. Las dos medidas son una comodidad. También dejan a la vista que el viajero que paga con el banco es el que más paga.\n\n## La cuenta\n\n**El doble.** En el metro de Madrid, un viaje suelto valdrá [1,50 euros](https://www.comunidad.madrid/noticias/2026/12/09/comunidad-madrid-fija-150-euros-billete-sencillo-metro-zona-mantiene-descuentos-transporte-publico-2027); con el título de diez viajes sale a 73 céntimos. En Barcelona serán 3 euros frente a 1,36 con la T-casual, según las tarifas que la [ATM](https://www.atm.cat/w/ndp-tarifes-2027) aprobó el 15 de diciembre. Las divisiones son de la redacción.\n\n**El mes.** La distancia crece con el uso. En Barcelona, ocho billetes sueltos cuestan 24 euros, más que la T-usual de una zona, que da un mes de viajes por [23,80](https://www.catalunyainfo.com/es/actualidad/tarifas-transporte-2027-barcelona-t-casual-t-usual/). En Madrid, el abono de 30 días de la zona A vale 32,70 euros: lo supera quien hace 22 viajes sueltos. Quien va y vuelve del trabajo pagando con la tarjeta llega a esa cifra en once días.\n\nEn las dos ciudades, la tarjeta bancaria cobra el primero de esos precios. Metro de Madrid abrió sus tornos a la tarjeta el 1 de junio, solo para el sencillo. En Barcelona pasa lo mismo, y sin tope de gasto, según el repaso que publicó [WWWhat's New](https://wwwhatsnew.com/2026/11/16/pagar-transporte-publico-movil-tarjeta-contactless-metro-autobus/) en noviembre. Lo [anunciado para Metrobús](https://www.elperiodic.com/generalitat-incorpora-pago-directo-tarjeta-bancaria-dispositivos-moviles-toda-metrobus-partir-enero_1106629) no aclara qué tarifa se aplicará.\n\n## La regla\n\n**La ayuda mira al bono.** El [Real Decreto-ley 45/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24703) paga durante 2027 un 20 % de los bonos y abonos generales. Su artículo 6 dice a qué títulos llega, y el billete suelto no está. Además, para cobrarla, la administración tiene que tener tarifas de bono y de abono. La norma piensa en una tarjeta con viajes dentro, no en un sistema que apunta viajes y los suma después.\n\n>> La ayuda es para «títulos multiviaje y abonos» (Real Decreto-ley 45/2026, artículo 6)\n\n**El banco no estorba.** El [reglamento europeo de autenticación](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32018R0389) permite no pedir el código en las máquinas sin personal que cobran transporte. Y el de [tasas de intercambio](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32015R0751) limita al 0,2 % lo que un banco cobra a otro por una operación con débito: tres décimas de céntimo en un billete de 1,50 euros. Es solo una parte de la comisión que soporta el operador. Basta para ver que la distancia entre 1,50 y 0,73 no la pone el banco. La pone la tarifa.\n\n## El orden\n\n**Primero, la tarifa.** Un torno que solo lee a la entrada no sabe dónde se baja el viajero. Con un precio por distancia hay que leer también a la salida. Con un precio único, no. Metro de Madrid ya cobraba 1,50 euros a quien pagaba con tarjeta, como promoción, y desde enero los cobra a todos. La nota oficial no menciona la tarjeta. Debería: la tarifa plana es lo que permite que el torno funcione con ella.\n\n**Después, la cuenta.** El paso siguiente es que el sistema sume los viajes y cobre lo que habría costado el mejor título. El [consorcio madrileño](https://crtm.es/comunicacion/sala-de-prensa/noticias/noticias/31052026-la-comunidad-de-madrid-implantara-un-sistema-de-pago-inteligente-que-calculara-automaticamente-la-tarifa-mas-ventajosa-para-el-usuario-en-el-transporte-publico/) lo anunció en mayo para Metro, autobuses y Cercanías. Son 42,7 millones de euros y la puesta en marcha está prevista para el último trimestre de 2027.\n\n## La excepción\n\nLa EMT de València no ha esperado. Desde el 1 de octubre de 2025, quien [registra su tarjeta bancaria](https://www.valencia.es/cas/actualidad/-/content/nuevo-sistema-pago-movimemt-emt-val%C3%A8ncia) paga cada viaje a precio de bono y, a partir de 41 en un mes, viaja gratis. El sistema descuenta los transbordos al final del día.\n\nEl [presupuesto de 2025](https://www.valencia.es/es/-/presupuesto-emt-2025-val%C3%A8ncia) de la empresa da una pista: el 93 % de sus viajeros usa bonos o abonos. Un lector que solo cobrara el billete suelto serviría al 7 % restante.\n\nEl autobús urbano y el metropolitano de la misma ciudad llegan así a enero con dos ideas distintas. En el urbano, la tarjeta registrada da el mejor precio. En el metropolitano, la ventaja que se anuncia es que no hace falta registrarse.\n\n**Ahí está la elección.** Sin registro se gana al turista. Con registro se gana al vecino, porque el sistema puede reconocerlo, aplicarle su descuento y justificar la ayuda. Una red con dinero público debería empezar por el segundo.\n\n## El operador\n\n**El pliego.** El lector entra ya en los contratos. El del autobús de Zaragoza, adjudicado el 23 de diciembre por diez años, [prevé el pago con tarjeta](https://www.hoyaragon.es/zaragoza/ayuntamiento-zaragoza-adjudica-avanza-nuevo-contrato-autobus-urbano-1160-millones-euros-diez-ano/20261223132129156574.html). Más que el aparato importan tres cláusulas: quién paga la comisión, quién fija la regla del mejor precio y quién asume el menor ingreso cuando esa regla se aplica. Si el riesgo de demanda es del operador y la tarifa la decide la administración, un tope de gasto aprobado a mitad de contrato acaba en una petición de reequilibrio.\n\n**La ayuda.** El Estado tiene el mismo hueco. En el segundo semestre, el Gobierno puede bajar hasta diez puntos ese 20 %. Si abre la norma para recortar, puede abrirla también para aclarar que un viaje cobrado a precio de bono es un viaje de bono, lo pague una tarjeta de transporte o una del banco. Es una frase, y decide si la tecnología llega a quien más viaja.\n\n## Lo que toca\n\nEl 1 de enero se sabrá qué cobra Metrobús a quien acerque la tarjeta. En julio, qué hace el Gobierno con su parte. Y a finales de 2027, si Madrid calcula el mejor precio también para quien no se registra. Hasta entonces, a quien viaja a diario le sigue saliendo a cuenta el bono.",
+ "campaign": null,
+ "date": "2026-12-27",
+ "event_date": "2027-01-01",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "geo": {
+  "lat": 39.4699,
+  "lon": -0.3763,
+  "place": "València"
+ },
+ "id": "quien-paga-con-la-tarjeta-paga-el-doble-h2qs",
+ "image": {
+  "alt": "Validadora de títulos en el interior de un tranvía de Barcelona, en febrero de 2026",
+  "credit": "ItsAstrid",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Validadora_T-Mobilitat_TRAM.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Validadora_T-Mobilitat_TRAM.jpg/1280px-Validadora_T-Mobilitat_TRAM.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Metro de Madrid: sencillo y viaje con el título de diez",
+   "source": "Comunidad de Madrid, 9-12-2026; división de la redacción",
+   "value": "1,50 € y 0,73 €"
+  },
+  {
+   "label": "Barcelona, una zona: sencillo y viaje con T-casual",
+   "source": "Tarifas de la ATM para 2027; división de la redacción",
+   "value": "3 € y 1,36 €"
+  },
+  {
+   "label": "Descuento estatal en bonos y abonos en 2027",
+   "source": "Real Decreto-ley 45/2026, artículos 6 y 8",
+   "value": "20 %; el billete suelto, excluido"
+  },
+  {
+   "label": "Tope de la tasa entre bancos con tarjeta de débito",
+   "source": "Reglamento (UE) 2015/751, artículo 3",
+   "value": "0,2 % de la operación"
+  },
+  {
+   "label": "Viajes al mes tras los que la EMT de València deja de cobrar",
+   "source": "Ayuntamiento de València, 16-9-2025",
+   "value": "41"
+  },
+  {
+   "label": "Inversión del sistema de mejor tarifa de Madrid",
+   "source": "Consorcio Regional de Transportes de Madrid, 31-5-2026",
+   "value": "42,7 millones de euros"
+  }
+ ],
+ "key_fact": "1,50 euros el viaje suelto en el metro de Madrid; 73 céntimos con el título de diez",
+ "kicker": "Análisis · Pago del transporte urbano",
+ "kind": "analisis",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "metro-tranvia",
+  "autobus"
+ ],
+ "motivo_importante": null,
+ "next": "El 1 de enero, Metrobús activa el pago en toda la red. En julio, el Gobierno puede revisar el descuento estatal. Madrid prevé su sistema de mejor tarifa para el último trimestre de 2027.",
+ "published_at": "2026-12-27T07:38:00+01:00",
+ "published_time": "07:38",
+ "relacionadas": [
+  {
+   "id": "tarifas-2027-transporte-publico-barcelona-madrid-malaga-t7px",
+   "titulo": "Tarifas 2027: Barcelona sube un 4,2 %, Madrid fija el sencillo en 1,50 euros y Málaga congela sus abonos"
+  },
+  {
+   "id": "la-linea-6-de-metro-de-madrid-sin-diez-estaciones-hasta-el-4-c2rf",
+   "titulo": "La línea 6 de Metro de Madrid deja sin servicio diez estaciones hasta el 4 de enero, con 37 autobuses gratis"
+  },
+  {
+   "id": "el-metro-se-planifica-a-veinte-anos-y-se-paga-convenio-a-con-pv7v",
+   "titulo": "El metro se planifica a veinte años y se paga convenio a convenio"
+  }
+ ],
+ "relevance": "ALTA",
+ "relevance_for": "Autoridades de transporte, empresas municipales, operadores que preparan ofertas con billetaje incluido y proveedores de sistemas de pago.",
+ "review_note": "Rutinaria: tarifas y sistemas tomados de notas oficiales y del BOE. Los precios por viaje son divisiones de la redacción. No trata de empresas del grupo; toca el mercado del autobús y lleva la nota de intereses.",
+ "risk": "rutinaria",
+ "scope": "Movilidad urbana y tecnología",
+ "section": "analisis",
+ "seo_description": "El pago con tarjeta llega a más autobuses y tornos en enero, pero cobra el billete suelto. Cuánto se paga de más, por qué y quién lo hace distinto.",
+ "seo_title": "Pagar el metro o el bus con tarjeta bancaria sale más caro",
+ "sources": [
+  {
+   "accessed": "2026-12-27",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-11-25",
+   "title": "Real Decreto-ley 45/2026, de 24 de noviembre (BOE-A-2026-24703)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24703"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "oficial",
+   "outlet": "Comunidad de Madrid",
+   "published": "2026-12-09",
+   "title": "La Comunidad de Madrid fija en 1,50 euros el billete sencillo de Metro en la zona A",
+   "url": "https://www.comunidad.madrid/noticias/2026/12/09/comunidad-madrid-fija-150-euros-billete-sencillo-metro-zona-mantiene-descuentos-transporte-publico-2027"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "oficial",
+   "outlet": "Consorcio Regional de Transportes de Madrid",
+   "published": "2026-05-31",
+   "title": "La Comunidad de Madrid implantará un sistema de pago que calculará la tarifa más ventajosa",
+   "url": "https://crtm.es/comunicacion/sala-de-prensa/noticias/noticias/31052026-la-comunidad-de-madrid-implantara-un-sistema-de-pago-inteligente-que-calculara-automaticamente-la-tarifa-mas-ventajosa-para-el-usuario-en-el-transporte-publico/"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "oficial",
+   "outlet": "Ayuntamiento de València",
+   "published": "2025-09-16",
+   "title": "El nuevo sistema de pago MovimEMT mediante tarjeta bancaria",
+   "url": "https://www.valencia.es/cas/actualidad/-/content/nuevo-sistema-pago-movimemt-emt-val%C3%A8ncia"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "oficial",
+   "outlet": "Autoritat del Transport Metropolità (ATM)",
+   "published": "2026-12-15",
+   "title": "Nota de prensa: tarifas de 2027 (en catalán)",
+   "url": "https://www.atm.cat/w/ndp-tarifes-2027"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "oficial",
+   "outlet": "EUR-Lex",
+   "published": "2018-03-13",
+   "title": "Reglamento Delegado (UE) 2018/389, artículo 12: terminales no atendidas para tarifas de transporte",
+   "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32018R0389"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "oficial",
+   "outlet": "EUR-Lex",
+   "published": "2015-05-19",
+   "title": "Reglamento (UE) 2015/751, sobre las tasas de intercambio, artículo 3",
+   "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A32015R0751"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "medios",
+   "outlet": "elperiodic.com",
+   "published": "2026-12-09",
+   "title": "La Generalitat incorpora el pago directo con tarjeta bancaria en toda la red de Metrobús",
+   "url": "https://www.elperiodic.com/generalitat-incorpora-pago-directo-tarjeta-bancaria-dispositivos-moviles-toda-metrobus-partir-enero_1106629"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "medios",
+   "outlet": "WWWhat's New",
+   "published": "2026-11-16",
+   "title": "Pagar el metro o el autobús con el móvil o la tarjeta: cuándo te sale más caro",
+   "url": "https://wwwhatsnew.com/2026/11/16/pagar-transporte-publico-movil-tarjeta-contactless-metro-autobus/"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "medios",
+   "outlet": "Hoy Aragón",
+   "published": "2026-12-23",
+   "title": "Zaragoza adjudica a Avanza el nuevo contrato del autobús urbano",
+   "url": "https://www.hoyaragon.es/zaragoza/ayuntamiento-zaragoza-adjudica-avanza-nuevo-contrato-autobus-urbano-1160-millones-euros-diez-ano/20261223132129156574.html"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "oficial",
+   "outlet": "Ayuntamiento de València",
+   "published": "2024-10-16",
+   "title": "Presupuesto de la EMT para 2025",
+   "url": "https://www.valencia.es/es/-/presupuesto-emt-2025-val%C3%A8ncia"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "medios",
+   "outlet": "Catalunya Info",
+   "published": "",
+   "title": "Tarifas del transporte 2027 en Barcelona",
+   "url": "https://www.catalunyainfo.com/es/actualidad/tarifas-transporte-2027-barcelona-t-casual-t-usual/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "urbano",
+ "subsector": "urbano",
+ "subtitle": "Metrobús admite tarjeta bancaria en toda su red de València desde el 1 de enero y Metro de Madrid deja el sencillo en 1,50 euros. El lector moderniza el cobro, no la tarifa: la ayuda pública sigue siendo para quien compra un bono",
+ "summary": "El pago con tarjeta bancaria llega a más autobuses y tornos el 1 de enero, pero cobra el billete más caro. En Madrid y Barcelona, un viaje suelto cuesta más del doble que uno de bono. La ayuda del Estado excluye el billete suelto. València ya ha enseñado otra forma de hacerlo.",
+ "tags": [
+  "billetaje",
+  "tarjeta bancaria",
+  "tarifas del transporte",
+  "Metrobús",
+  "Metro de Madrid",
+  "EMT València",
+  "Consorcio Regional de Transportes de Madrid",
+  "descuentos del transporte público"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "analisis",
+  "tecnologia"
+ ],
+ "territorios": [
+  "estado",
+  "comunidad-valenciana",
+  "madrid",
+  "cataluna"
+ ],
+ "timeline": [
+  {
+   "date": "2025-10-01",
+   "text": "La EMT de València cobra a precio de bono a quien registra su tarjeta bancaria"
+  },
+  {
+   "date": "2026-06-01",
+   "text": "Los tornos de Metro de Madrid admiten tarjeta, solo para el sencillo"
+  },
+  {
+   "date": "2026-11-25",
+   "text": "El BOE publica la ayuda estatal de 2027"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Metrobús admite tarjeta en toda la red y Madrid estrena el sencillo único"
+  },
+  {
+   "date": "2027-07-01",
+   "text": "Desde esta fecha el Gobierno puede revisar el descuento estatal"
+  },
+  {
+   "date": "2027-10",
+   "text": "Empieza el trimestre en el que Madrid prevé cobrar la mejor tarifa"
+  }
+ ],
+ "tipo_contenido": "editorial",
+ "title": "Quien paga con la tarjeta paga el doble",
+ "why": "La tecnología se paga con dinero público y hoy beneficia sobre todo a quien viaja poco. Quien viaja mucho sigue obligado a elegir bono."
 }

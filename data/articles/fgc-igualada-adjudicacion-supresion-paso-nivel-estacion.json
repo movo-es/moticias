@@ -8,6 +8,7 @@
  "doc_ref": "Clave PC-FIB-22012.F1; anuncio TED 764613-2026 (licitación previa 700046-2026)",
  "event_date": "2026-11-04",
  "featured": 0,
+ "fiabilidad": "primaria",
  "geo": {
   "lat": 41.5791,
   "lon": 1.6174,
@@ -22,6 +23,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3_d%27autobusos_i_ferrocarril_d%27Igualada.jpg",
   "src": "img/estacion-igualada-fgc.jpg"
  },
+ "importancia": 3,
+ "importancia_agente": 3,
  "key_data": [
   {
    "label": "Importe de adjudicación (lote 1)",
@@ -67,6 +70,12 @@
  "key_fact": "25.754.036,30 € (baja del 9,99% entre 12 ofertas) para soterrar 410 metros de vía y ampliar la estación de Igualada",
  "kicker": "Integración urbana · Ferrocarril",
  "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros",
+  "metro-tranvia"
+ ],
  "next": "El contrato ya está formalizado (16 de septiembre de 2026); falta la comprobación del replanteo y el inicio efectivo, sin fecha publicada. Con 28 meses de plazo, la obra civil acabaría a comienzos de 2029, no en 2028. Falta licitar y adjudicar la fase 2 de arquitectura e instalaciones, de unos 8 millones, y no consta la adjudicación del lote 2 de catenaria (326.730,43 euros). FGC deberá organizar las afectaciones al servicio en el tramo final hacia Igualada.",
  "published_at": "2026-11-04T07:30:00+01:00",
  "published_time": "07:30",
@@ -75,6 +84,7 @@
  "relevance_for": "Constructoras de obra ferroviaria urbana; FGC y usuarios de la línea R6 Llobregat-Anoia; ayuntamientos con pasos a nivel pendientes de suprimir; proveedores de vía, catenaria e instalaciones de estaciones; estudios de arquitectura ferroviaria.",
  "revised_at": "2026-11-04T16:25:00+01:00",
  "section": "licitaciones",
+ "seo_title": "Soterramiento de FGC en Igualada: Acciona-Copcisa, 25,75 M€",
  "sources": [
   {
    "accessed": "2026-11-04",
@@ -165,12 +175,21 @@
    "url": "https://en.ara.cat/economy/fgc-will-invest-290-987-euros-in-car-park-and-bus-station-in-igualada_25_5821213.html"
   }
  ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
  "subsector": "ferrocarril",
  "subtitle": "Infraestructures.cat formalizó el 16 de septiembre el lote de obra civil, vía e integración urbana de la supresión del paso a nivel PN08 y la ampliación de la estación (FGC), con una baja del 9,99% entre doce ofertas; TED publicó la adjudicación el 9 de octubre y una modificación el 4 de noviembre",
  "summary": "Infraestructures de la Generalitat de Catalunya adjudicó a la UTE Acciona Construcción y Copcisa, por 25.754.036,30 euros sin IVA, el lote 1 (obra civil, vía e integración urbana) de la supresión del paso a nivel PN08 y la ampliación de la estación de Igualada, en la línea Llobregat-Anoia de FGC (clave PC-FIB-22012.F1). Hubo doce ofertas y el contrato se formalizó el 16 de septiembre de 2026. La licitación, de julio de 2025, tenía un valor estimado de 28.939.147,15 euros en dos lotes; la catenaria va aparte. El precio pesó 30 puntos y la memoria, 37. La obra soterra 410 metros de vía hasta la estación.",
  "tags": [
   "ferrocarril",
   "adjudicación"
+ ],
+ "temas": [
+  "concesiones",
+  "infraestructuras"
+ ],
+ "territorios": [
+  "cataluna"
  ],
  "timeline": [
   {
@@ -210,25 +229,7 @@
    "text": "Fin de la obra civil si los 28 meses de plazo corren desde la formalización"
   }
  ],
- "title": "Acciona y Copcisa ejecutarán por 25,75 millones el soterramiento de FGC en Igualada",
- "why": "Es la actuación central de un programa de 37 millones que convierte la llegada del tren a Igualada en una estación soterrada con acceso directo desde la calle, ascensor y 7.500 m² de espacio público recuperado. La formalización llega en septiembre de 2026, unos ocho meses después del inicio de obras anunciado para principios de año. Con el precio en 30 puntos y 13 puntos para compromisos ambientales, el pliego anticipa el patrón de las próximas licitaciones ferroviarias de la Generalitat.",
- "modo": "tierra",
- "submodo": "ferrocarril",
- "temas": [
-  "concesiones",
-  "infraestructuras"
- ],
- "territorios": [
-  "cataluna"
- ],
  "tipo_contenido": "noticia",
- "status": "publicado",
- "medio": "tierra",
- "modos": [
-  "tren-viajeros",
-  "metro-tranvia"
- ],
- "importancia_agente": 3,
- "fiabilidad": "primaria",
- "importancia": 3
+ "title": "Acciona y Copcisa ejecutarán por 25,75 millones el soterramiento de FGC en Igualada",
+ "why": "Es la actuación central de un programa de 37 millones que convierte la llegada del tren a Igualada en una estación soterrada con acceso directo desde la calle, ascensor y 7.500 m² de espacio público recuperado. La formalización llega en septiembre de 2026, unos ocho meses después del inicio de obras anunciado para principios de año. Con el precio en 30 puntos y 13 puntos para compromisos ambientales, el pliego anticipa el patrón de las próximas licitaciones ferroviarias de la Generalitat."
 }

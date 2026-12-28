@@ -1,145 +1,159 @@
 {
-    "id": "hecho-en-europa-sin-acuerdo-el-autobus-electrico-a-lituania-r3bn",
-    "geo": {
-        "lat": 50.8427,
-        "lon": 4.3805,
-        "place": "Bruselas"
-    },
-    "why": "La regla decidiría qué autobuses pueden presentarse a un concurso público. Mientras no salga, cada comprador licita con las normas de hoy y con la duda de mañana.",
-    "date": "2026-12-27",
-    "kind": "noticia",
-    "modo": "tierra",
-    "next": "Lituania preside el Consejo desde el 1 de enero y retomará el texto. Las fuentes leídas no dan fecha para el próximo intento.",
-    "risk": "rutinaria",
-    "tags": [
-        "autobús eléctrico",
-        "contratación pública",
-        "Ley de Aceleración Industrial",
-        "Consejo de la UE",
-        "Lituania"
-    ],
-    "image": {
-        "alt": "Autobús eléctrico del BEI de Vitoria-Gasteiz en un punto de carga, en enero de 2022 (imagen de archivo)",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Autobus_BEi_Irizar_ieTram.jpg/1280px-Autobus_BEi_Irizar_ieTram.jpg",
-        "credit": "Euskalkoli",
-        "source": "https://commons.wikimedia.org/wiki/File:Autobus_BEi_Irizar_ieTram.jpg",
-        "license": "CC BY-SA 4.0"
-    },
-    "medio": "tierra",
-    "modos": [
-        "autobus"
-    ],
-    "temas": [
-        "regulacion"
-    ],
-    "title": "Los Veintisiete no pactan la regla «hecho en Europa» que alcanzaría al autobús eléctrico",
-    "actors": "Los embajadores de los Veintisiete, la presidencia irlandesa, que ofreció el último texto, y la lituana, que lo recibe. Al otro lado, el Parlamento Europeo, que ya tiene posición.",
-    "author": "G. Jordan",
-    "kicker": "Compra pública · Autobús eléctrico",
-    "status": "publicado",
-    "body_md": "Los embajadores de los Veintisiete no se pusieron de acuerdo el 21 de diciembre sobre la Ley de Aceleración Industrial, el reglamento que pediría origen europeo en parte de la [contratación pública](https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1890760), autobuses eléctricos incluidos. El expediente pasa a la presidencia lituana, que empieza el 1 de enero, según [Eunews](https://www.eunews.it/en/2026/12/21/eu-27-fail-to-reach-deal-on-the-automotive-sector-and-made-in-europe-files-pass-to-lithuanian-presidency/).\n\n## Por qué se rompió\n\nIrlanda presentó su último texto el 17 de diciembre. Admitía componentes de automoción de Japón y Corea del Sur hasta 2030 y una [revisión de los países admitidos](https://www.sustainabletruckvan.com/eu-fails-to-reach-deal-co2-targets-made-in-europe/) a los tres años. No bastó. Se discute qué socios de fuera de la Unión cuentan como europeos, y Francia quiere una lista más corta, según [EU Perspectives](https://euperspectives.eu/2026/12/eu-budget-car-rules-and-farm-animals-what-ireland-leaves-on-lithuanias-to-do-list/).\n\nLos autobuses están dentro. El [texto que Irlanda llevó a los embajadores](https://aeur.eu/f/p1e), del 16 de diciembre, los cita por su categoría, M2 y M3, y les da seis años para parte de los requisitos de la batería.\n\nEl mismo día tampoco salió la revisión de las emisiones de coches y furgonetas.\n\n## Qué cambia para quien compra\n\n**Nada obliga todavía.** Sin posición del Consejo no hay negociación con el Parlamento, que fijó la suya el 17 de diciembre. Un ayuntamiento que licite autobuses en los próximos meses lo hará con las reglas de hoy.\n\n**El calendario se corre.** En la propuesta, los requisitos cuentan desde la entrada en vigor. Cada mes de retraso los aleja de las compras de 2027 y los acerca a las de 2028 y 2029.\n\n**Conviene preguntar ya.** Un acuerdo marco de varios años firmado en 2027 puede acabar conviviendo con la norma. Pedir al fabricante, a título informativo, dónde monta el vehículo y de dónde vienen las celdas de la batería evita sorpresas.\n\nMOTICIAS explicó los porcentajes y los plazos de cada texto en el reportaje sobre el autobús eléctrico «hecho en Europa» del 19 de diciembre.\n\n## Lo que hay que vigilar\n\nEl día en que Lituania vuelva a reunir a los embajadores, y la lista de países. De ella depende, entre otras cosas, el sitio de los autobuses que se montan en Turquía.",
-    "section": "regulacion",
-    "sources": [
-        {
-            "url": "https://aeur.eu/f/p1e",
-            "kind": "oficial",
-            "title": "Documento 17079/26: mandato de negociación de la Ley de Aceleración Industrial (en inglés)",
-            "outlet": "Consejo de la UE (copia de Agence Europe)",
-            "accessed": "2026-12-27",
-            "published": "2026-12-16"
-        },
-        {
-            "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1890760",
-            "kind": "oficial",
-            "title": "Industrial Accelerator Act, 2026/0068(COD): resumen de la propuesta (en inglés)",
-            "outlet": "Parlamento Europeo (Observatorio Legislativo)",
-            "accessed": "2026-12-27",
-            "published": "2026-03-04"
-        },
-        {
-            "url": "https://www.eunews.it/en/2026/12/21/eu-27-fail-to-reach-deal-on-the-automotive-sector-and-made-in-europe-files-pass-to-lithuanian-presidency/",
-            "kind": "medios",
-            "title": "EU-27 fail to reach deal on the automotive sector and 'Made in Europe' (en inglés)",
-            "outlet": "Eunews",
-            "accessed": "2026-12-27",
-            "published": "2026-12-21"
-        },
-        {
-            "url": "https://www.sustainabletruckvan.com/eu-fails-to-reach-deal-co2-targets-made-in-europe/",
-            "kind": "medios",
-            "title": "EU fails to reach agreement on CO2 targets and Made in Europe rules (en inglés)",
-            "outlet": "Sustainable Truck & Van",
-            "accessed": "2026-12-27",
-            "published": "2026-12-22"
-        },
-        {
-            "url": "https://euperspectives.eu/2026/12/eu-budget-car-rules-and-farm-animals-what-ireland-leaves-on-lithuanias-to-do-list/",
-            "kind": "medios",
-            "title": "EU budget, car rules and farm animals: what Ireland leaves on Lithuania's to-do list (en inglés)",
-            "outlet": "EU Perspectives",
-            "accessed": "2026-12-27",
-            "published": "2026-12-22"
-        }
-    ],
-    "submodo": "autobus",
-    "summary": "Los embajadores de la UE no se pusieron de acuerdo el 21 de diciembre sobre la Ley de Aceleración Industrial, que pediría montaje y componentes europeos en parte de la contratación pública, autobuses eléctricos incluidos. El expediente pasa a Lituania. El desacuerdo está en qué países de fuera de la Unión cuentan como europeos.",
-    "campaign": null,
-    "featured": 0,
-    "key_data": [
-        {
-            "label": "Último intento de acuerdo",
-            "value": "21 de diciembre de 2026",
-            "source": "Eunews, 21-12-2026"
-        },
-        {
-            "label": "Componentes de Japón y Corea del Sur, en el texto irlandés",
-            "value": "Admitidos hasta 2030",
-            "source": "Eunews, 21-12-2026"
-        },
-        {
-            "label": "Revisión de los países admitidos, en el texto irlandés",
-            "value": "A los tres años",
-            "source": "Sustainable Truck & Van, 22-12-2026"
-        }
-    ],
-    "key_fact": "21 de diciembre de 2026: último intento fallido de acuerdo entre los Veintisiete",
-    "subtitle": "El último intento de la presidencia irlandesa fracasó el 21 de diciembre. Los porcentajes europeos de la propuesta siguen sin obligar a ninguna licitación",
-    "timeline": [
-        {
-            "date": "2026-03-04",
-            "text": "La Comisión presenta la Ley de Aceleración Industrial"
-        },
-        {
-            "date": "2026-12-17",
-            "text": "Irlanda reparte su último texto"
-        },
-        {
-            "date": "2026-12-21",
-            "text": "Los embajadores no llegan a un acuerdo"
-        },
-        {
-            "date": "2027-01-01",
-            "text": "El expediente pasa a la presidencia lituana"
-        }
-    ],
-    "relevance": "MEDIA",
-    "seo_title": "«Hecho en Europa» y autobús eléctrico: sin acuerdo en la UE",
-    "subsector": "autobús",
-    "event_date": "2026-12-21",
-    "fiabilidad": "secundaria",
-    "author_role": "Redactor responsable",
-    "importancia": 3,
-    "review_note": "Rutinaria: tres medios coinciden en la falta de acuerdo del 21-12 y el resumen de la propuesta es del Observatorio Legislativo del Parlamento Europeo.",
-    "territorios": [
-        "ue",
-        "estado"
-    ],
-    "fecha_limite": null,
-    "published_at": "2026-12-27T07:38:00+01:00",
-    "relevance_for": "Ayuntamientos, empresas municipales y operadores que comprarán autobuses eléctricos entre 2027 y 2029, y fabricantes y carroceros.",
-    "published_time": "07:38",
-    "tipo_contenido": "noticia",
-    "seo_description": "Los Veintisiete no pactaron el 21 de diciembre la Ley de Aceleración Industrial. Qué significa para quien va a licitar autobuses eléctricos en 2027.",
-    "taxonomia_manual": true,
-    "importancia_agente": 3
+ "actors": "Los embajadores de los Veintisiete, la presidencia irlandesa, que ofreció el último texto, y la lituana, que lo recibe. Al otro lado, el Parlamento Europeo, que ya tiene posición.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Los embajadores de los Veintisiete no se pusieron de acuerdo el 21 de diciembre sobre la Ley de Aceleración Industrial, el reglamento que pediría origen europeo en parte de la [contratación pública](https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1890760), autobuses eléctricos incluidos. El expediente pasa a la presidencia lituana, que empieza el 1 de enero, según [Eunews](https://www.eunews.it/en/2026/12/21/eu-27-fail-to-reach-deal-on-the-automotive-sector-and-made-in-europe-files-pass-to-lithuanian-presidency/).\n\n## Por qué se rompió\n\nIrlanda presentó su último texto el 17 de diciembre. Admitía componentes de automoción de Japón y Corea del Sur hasta 2030 y una [revisión de los países admitidos](https://www.sustainabletruckvan.com/eu-fails-to-reach-deal-co2-targets-made-in-europe/) a los tres años. No bastó. Se discute qué socios de fuera de la Unión cuentan como europeos, y Francia quiere una lista más corta, según [EU Perspectives](https://euperspectives.eu/2026/12/eu-budget-car-rules-and-farm-animals-what-ireland-leaves-on-lithuanias-to-do-list/).\n\nLos autobuses están dentro. El [texto que Irlanda llevó a los embajadores](https://aeur.eu/f/p1e), del 16 de diciembre, los cita por su categoría, M2 y M3, y les da seis años para parte de los requisitos de la batería.\n\nEl mismo día tampoco salió la revisión de las emisiones de coches y furgonetas.\n\n## Qué cambia para quien compra\n\n**Nada obliga todavía.** Sin posición del Consejo no hay negociación con el Parlamento, que fijó la suya el 17 de diciembre. Un ayuntamiento que licite autobuses en los próximos meses lo hará con las reglas de hoy.\n\n**El calendario se corre.** En la propuesta, los requisitos cuentan desde la entrada en vigor. Cada mes de retraso los aleja de las compras de 2027 y los acerca a las de 2028 y 2029.\n\n**Conviene preguntar ya.** Un acuerdo marco de varios años firmado en 2027 puede acabar conviviendo con la norma. Pedir al fabricante, a título informativo, dónde monta el vehículo y de dónde vienen las celdas de la batería evita sorpresas.\n\nMOTICIAS explicó los porcentajes y los plazos de cada texto en el reportaje sobre el autobús eléctrico «hecho en Europa» del 19 de diciembre.\n\n## Lo que hay que vigilar\n\nEl día en que Lituania vuelva a reunir a los embajadores, y la lista de países. De ella depende, entre otras cosas, el sitio de los autobuses que se montan en Turquía.",
+ "campaign": null,
+ "date": "2026-12-27",
+ "event_date": "2026-12-21",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "geo": {
+  "lat": 50.8427,
+  "lon": 4.3805,
+  "place": "Bruselas"
+ },
+ "id": "hecho-en-europa-sin-acuerdo-el-autobus-electrico-a-lituania-r3bn",
+ "image": {
+  "alt": "Autobús eléctrico del BEI de Vitoria-Gasteiz en un punto de carga, en enero de 2022 (imagen de archivo)",
+  "credit": "Euskalkoli",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Autobus_BEi_Irizar_ieTram.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Autobus_BEi_Irizar_ieTram.jpg/1280px-Autobus_BEi_Irizar_ieTram.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Último intento de acuerdo",
+   "source": "Eunews, 21-12-2026",
+   "value": "21 de diciembre de 2026"
+  },
+  {
+   "label": "Componentes de Japón y Corea del Sur, en el texto irlandés",
+   "source": "Eunews, 21-12-2026",
+   "value": "Admitidos hasta 2030"
+  },
+  {
+   "label": "Revisión de los países admitidos, en el texto irlandés",
+   "source": "Sustainable Truck & Van, 22-12-2026",
+   "value": "A los tres años"
+  }
+ ],
+ "key_fact": "21 de diciembre de 2026: último intento fallido de acuerdo entre los Veintisiete",
+ "kicker": "Compra pública · Autobús eléctrico",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "Lituania preside el Consejo desde el 1 de enero y retomará el texto. Las fuentes leídas no dan fecha para el próximo intento.",
+ "published_at": "2026-12-27T07:38:00+01:00",
+ "published_time": "07:38",
+ "relacionadas": [
+  {
+   "id": "consulta-ce-simplificacion-transporte-carretera-omnibus",
+   "titulo": "Bruselas abre consulta sobre el ómnibus de simplificación del transporte por carretera"
+  },
+  {
+   "id": "flixbus-vendera-viajes-entre-ciudades-espanolas-en-su-linea-q3fx",
+   "titulo": "FlixBus venderá viajes entre ciudades españolas en su línea Ámsterdam–Sevilla tras el aval de Bruselas"
+  },
+  {
+   "id": "la-concesion-no-se-defiende-en-abstracto-k8vb",
+   "titulo": "La concesión no se defiende en abstracto"
+  }
+ ],
+ "relevance": "MEDIA",
+ "relevance_for": "Ayuntamientos, empresas municipales y operadores que comprarán autobuses eléctricos entre 2027 y 2029, y fabricantes y carroceros.",
+ "review_note": "Rutinaria: tres medios coinciden en la falta de acuerdo del 21-12 y el resumen de la propuesta es del Observatorio Legislativo del Parlamento Europeo.",
+ "risk": "rutinaria",
+ "section": "regulacion",
+ "seo_description": "Los Veintisiete no pactaron el 21 de diciembre la Ley de Aceleración Industrial. Qué significa para quien va a licitar autobuses eléctricos en 2027.",
+ "seo_title": "«Hecho en Europa» y autobús eléctrico: sin acuerdo en la UE",
+ "sources": [
+  {
+   "accessed": "2026-12-27",
+   "kind": "oficial",
+   "outlet": "Consejo de la UE (copia de Agence Europe)",
+   "published": "2026-12-16",
+   "title": "Documento 17079/26: mandato de negociación de la Ley de Aceleración Industrial (en inglés)",
+   "url": "https://aeur.eu/f/p1e"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "oficial",
+   "outlet": "Parlamento Europeo (Observatorio Legislativo)",
+   "published": "2026-03-04",
+   "title": "Industrial Accelerator Act, 2026/0068(COD): resumen de la propuesta (en inglés)",
+   "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1890760"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "medios",
+   "outlet": "Eunews",
+   "published": "2026-12-21",
+   "title": "EU-27 fail to reach deal on the automotive sector and 'Made in Europe' (en inglés)",
+   "url": "https://www.eunews.it/en/2026/12/21/eu-27-fail-to-reach-deal-on-the-automotive-sector-and-made-in-europe-files-pass-to-lithuanian-presidency/"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "medios",
+   "outlet": "Sustainable Truck & Van",
+   "published": "2026-12-22",
+   "title": "EU fails to reach agreement on CO2 targets and Made in Europe rules (en inglés)",
+   "url": "https://www.sustainabletruckvan.com/eu-fails-to-reach-deal-co2-targets-made-in-europe/"
+  },
+  {
+   "accessed": "2026-12-27",
+   "kind": "medios",
+   "outlet": "EU Perspectives",
+   "published": "2026-12-22",
+   "title": "EU budget, car rules and farm animals: what Ireland leaves on Lithuania's to-do list (en inglés)",
+   "url": "https://euperspectives.eu/2026/12/eu-budget-car-rules-and-farm-animals-what-ireland-leaves-on-lithuanias-to-do-list/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "autobus",
+ "subsector": "autobús",
+ "subtitle": "El último intento de la presidencia irlandesa fracasó el 21 de diciembre. Los porcentajes europeos de la propuesta siguen sin obligar a ninguna licitación",
+ "summary": "Los embajadores de la UE no se pusieron de acuerdo el 21 de diciembre sobre la Ley de Aceleración Industrial, que pediría montaje y componentes europeos en parte de la contratación pública, autobuses eléctricos incluidos. El expediente pasa a Lituania. El desacuerdo está en qué países de fuera de la Unión cuentan como europeos.",
+ "tags": [
+  "autobús eléctrico",
+  "contratación pública",
+  "Ley de Aceleración Industrial",
+  "Consejo de la UE",
+  "Lituania"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion"
+ ],
+ "territorios": [
+  "ue",
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-03-04",
+   "text": "La Comisión presenta la Ley de Aceleración Industrial"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "Irlanda reparte su último texto"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Los embajadores no llegan a un acuerdo"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "El expediente pasa a la presidencia lituana"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Los Veintisiete no pactan la regla «hecho en Europa» que alcanzaría al autobús eléctrico",
+ "why": "La regla decidiría qué autobuses pueden presentarse a un concurso público. Mientras no salga, cada comprador licita con las normas de hoy y con la duda de mañana."
 }

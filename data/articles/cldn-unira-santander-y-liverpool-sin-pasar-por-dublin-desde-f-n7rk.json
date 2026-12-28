@@ -77,12 +77,26 @@
  "origen": "gestor",
  "published_at": "2026-12-19T12:31:28+01:00",
  "published_time": "12:31",
+ "relacionadas": [
+  {
+   "id": "un-incendio-en-una-tuberia-de-hidrogeno-paraliza-durante-hor-elcf",
+   "titulo": "Un incendio en una tubería de hidrógeno paraliza durante horas las terminales de contenedores de la Maasvlakte"
+  },
+  {
+   "id": "el-bei-financia-a-iberdrola-para-enchufar-buques-en-puerto-v2hq",
+   "titulo": "El BEI financia con hasta 310 millones un plan de Iberdrola que incluye enchufar buques en puerto"
+  },
+  {
+   "id": "puerto-malaga-licita-muelle-8-graneles-agroalimentarios",
+   "titulo": "Málaga licitará por 48,4 millones un nuevo muelle para graneles agroalimentarios"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Transportistas internacionales, exportadores de producto fresco, transitarios, operadores de terminales de carga rodada y responsables de puertos del Cantábrico.",
  "review_note": "Fuente primaria: nota de CLdN de 17-12-2026 en su web; los días, la frecuencia y el dato de emisiones son de la compañía y se atribuyen. Lo independiente: anuncio del BOE de 5-11-2026, Ley de Puertos y archivo de la Autoridad Portuaria. No consta nota de la Autoridad Portuaria sobre el servicio de 2027, ni buques, capacidad, día exacto o inversión.",
  "risk": "rutinaria",
  "section": "logistica",
- "seo_description": "CLdN abre en febrero de 2027 un servicio directo de semirremolques Santander–Liverpool: días de salida, escalas, ampliación en Raos y lo que aún no se sabe.",
+ "seo_description": "La naviera CLdN abrirá en febrero de 2027 una línea directa Santander-Liverpool para semirremolques sin conductor y pide un 55 % más de suelo en el puerto",
  "seo_title": "CLdN: línea directa Santander–Liverpool desde febrero de 2027",
  "sources": [
   {
