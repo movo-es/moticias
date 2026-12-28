@@ -1,0 +1,4 @@
+- [x] 1.1 `src/comprobado.py` y `tests/test_comprobado.py`.
+- [x] 1.2 Paso 5 bis de la edición, 4 bis de la redacción horaria y paso 3 de la batida.
+- [x] 1.3 Horas al día en la documentación, la spec y `CLAUDE.md`.
+- [x] 1.4 Lo que queda por mirar (consumo y duración de las primeras ediciones), en `docs/PENDIENTE.md`.
