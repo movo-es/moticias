@@ -82,3 +82,22 @@ En la cabecera de cada pieza, en el diario y en la semanal, va el icono de compa
 #### Escenario: demasiadas fotos
 - CUANDO el fichero pasa de 7 MB, que el correo no admite
 - ENTONCES las fotos se encogen por igual y, si aun así no cabe, no se genera y lo dice.
+
+## Requisito: Informe en profundidad por edición
+El sistema MUST componer un informe por edición (Tierra, Mar, Aire y Logística con todos los modos juntos), en PDF y en EPUB, sin máximo de páginas, con el tema investigado y las noticias publicadas del mes o, si el plan lo dice, de las cuatro semanas anteriores a su salida.
+
+### Escenario: Una cifra sin fuente
+- **WHEN** una línea del informe lleva una cifra y ninguna fuente
+- **THEN** el programa se detiene, dice qué línea es y no hace el PDF
+
+### Escenario: Informe semanal por turno
+- **WHEN** el plan del informe lleva `hasta`
+- **THEN** las noticias son las de las cuatro semanas que acaban ese día y el informe lo dice así, no como «del mes»
+
+### Escenario: Noticias de logística
+- **WHEN** se compone el informe de Tierra, Mar o Aire
+- **THEN** las noticias de mercancías no salen en él, sino en el de Logística
+
+### Escenario: Entrega
+- **WHEN** el informe está hecho
+- **THEN** se entrega solo a quien lo ha pedido y no se publica en la web
