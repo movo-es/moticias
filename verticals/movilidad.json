@@ -4302,6 +4302,30 @@
    }
   }
  },
+ "adjudicaciones": {
+  "nota": "Adjudicaciones valoradas (Rainer, 28-12-2026; cambio adjudicaciones-valoradas). Con «activa» en false no se publica la página moticias.com/adjudicaciones/ ni la enlaza nada. Con «valoracion» en false, «Qué enseña este concurso» no sale en la zona de suscriptores. Las dos las enciende Rainer después de ver tres ejemplos reales.",
+  "activa": false,
+  "valoracion": false,
+  "max_dia": 3,
+  "importancia_minima": 3,
+  "dominios_oficiales": [
+   "boe.es",
+   "ted.europa.eu",
+   "contrataciondelestado.es",
+   "hacienda.gob.es",
+   "contractaciopublica.cat",
+   "contratosdegalicia.gal",
+   "juntadeandalucia.es",
+   "transportes.gob.es",
+   "euskadi.eus",
+   "navarra.es",
+   "madrid.org",
+   "comunidad.madrid",
+   "poderjudicial.es"
+  ],
+  "aviso_pago": "Contenido de pago, incluido durante la prueba.",
+  "aviso_legal": "Esto es una lectura periodística de documentos oficiales. No somos asesoría legal ni fiscal: antes de presentar una oferta o un recurso, consúltalo con un profesional."
+ },
  "licitaciones_abiertas": {
   "nota": "Página moticias.com/licitaciones-abiertas/ (Rainer, 26-12-2026; cambio licitaciones-abiertas). Con «activa» en false no se publica ni la enlaza nada. Los patrones son expresiones regulares sobre el titular del plazo.",
   "activa": true,

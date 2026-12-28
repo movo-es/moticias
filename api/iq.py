@@ -5,7 +5,7 @@ Cambio OpenSpec `transport-iq-suscriptores` (22-12-2026). La lógica está en sr
   GET  /api/iq?a=muestra     tres cifras y los recuentos, sin cuenta (página pública y recuadro de la portada)
   GET  /api/iq?a=formulario  opciones del alta y textos de los permisos
   POST /api/iq?a=alta · entrar · enlace · usar
-  GET  /api/iq?a=yo · paquete                       con sesión
+  GET  /api/iq?a=yo · paquete                       con sesión (el paquete lleva las adjudicaciones valoradas si están encendidas)
   POST /api/iq?a=evento · deseo · perfil · salir · baja      con sesión
   POST /api/iq?a=sinavisos   quitar los avisos desde el enlace del correo, sin sesión
   GET  /api/iq?a=avisos      el cron de los avisos de oportunidades (apagado: `transport_iq.para_ti_correo`)
@@ -114,7 +114,13 @@ class handler(BaseHTTPRequestHandler):
         if a == "yo":
             return self._enviar(200, {"yo": IQ.mis_datos(self._sesion()), "formulario": IQ.formulario(c), "aviso_prueba": c["aviso_prueba"]})
         if a == "paquete":
-            return self._enviar(200, IQ.para_suscriptor(IQ.paquete(), c, self._sesion()))
+            s = self._sesion()      # primero la sesión: sin ella no se lee nada, tampoco la valoración
+            q = IQ.para_suscriptor(IQ.paquete(), c, s)
+            import adjudicaciones as AD
+            ad = AD.para_suscriptor()
+            if ad:
+                q["adjudicaciones"] = ad
+            return self._enviar(200, q)
         raise IQ.Error(404, "Eso no existe.")
 
     def _post(self):

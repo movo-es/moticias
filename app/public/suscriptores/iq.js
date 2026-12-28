@@ -34,7 +34,7 @@
   const ROL_DE = { administracion: 'administracion', comprador: 'administracion', proveedor: 'proveedor', fabricante: 'proveedor' };
   const SEGMENTOS = [['discrecional', 'Discrecional'], ['laboral', 'Especial laboral'], ['escolar', 'Especial escolar'], ['transfer', 'Traslados y aeropuertos'], ['publico', 'Transporte público']];
   const TIPO_CONCURSO = { escolar: 'Escolar', adaptado: 'Adaptado', publico: 'Transporte público', discrecional: 'Discrecional', laboral: 'Laboral', demanda: 'A demanda', consultoria: 'Consultoría', otros: 'Otros' };
-  const VISTAS = [['hoy', 'Hoy'], ['parati', 'Para ti'], ['indicadores', 'Indicadores'], ['concursos', 'Concursos'], ['normas', 'Normas'], ['costes', 'Costes'], ['modelos', 'Modelos'], ['informes', 'Informes'], ['metodo', 'Método']];
+  const VISTAS = [['hoy', 'Hoy'], ['parati', 'Para ti'], ['indicadores', 'Indicadores'], ['concursos', 'Concursos'], ['adjudicaciones', 'Adjudicaciones'], ['normas', 'Normas'], ['costes', 'Costes'], ['modelos', 'Modelos'], ['informes', 'Informes'], ['metodo', 'Método']];
   const LEGAL = 'https://www.moticias.com/privacidad/';
 
   const E = { modo: 'puerta', yo: null, datos: null, formulario: null, muestra: null, aviso: '', rol: 'operador', segmentos: SEGMENTOS.map((s) => s[0]), visto: new Set(), f: {} };
@@ -207,6 +207,30 @@
       ${lista.length ? H`<ul class="filas">${lista.slice(0, f.ver).map(filaConcurso)}</ul>${lista.length > f.ver && H`<p><button type="button" data-hace="mas">Ver ${Math.min(20, lista.length - f.ver)} más</button></p>`}` : H`<p>No hay ninguno con esos filtros. Quita alguno para ver más.</p>`}`;
   };
 
+  // Solo llega con `adjudicaciones.activa` encendido; la valoración, además, con `adjudicaciones.valoracion`. Sin nombres de empresas: lo comprueba el servidor.
+  const TIPO_ERROR = { formal: 'De forma', funcional: 'De planteamiento', tecnico: 'Técnico' };
+  const USO = { recomendar: 'Antes de decidir si te presentas', valorar: 'Al valorar tus opciones', preparar: 'Al preparar la oferta', impugnar: 'Si te planteas recurrir' };
+  const valoracion = (k, a) => k.valoracion && H`<details class="ensena" data-ev="valoracion:${k.id}"><summary>Qué enseña este concurso <span class="pago">${a.aviso_pago}</span></summary>
+      <ul>${k.valoracion.ensena.map((f) => H`<li>${f}</li>`)}</ul>
+      ${k.valoracion.errores?.length > 0 && H`<h4>Errores que se vieron</h4><ul>${k.valoracion.errores.map((e) => H`<li><b>${TIPO_ERROR[e.tipo] || e.tipo}.</b> ${e.que}</li>`)}</ul>`}
+      ${k.valoracion.mejor?.length > 0 && H`<h4>Qué habría sido mejor hacer</h4><ul>${k.valoracion.mejor.map((f) => H`<li>${f}</li>`)}</ul>`}
+      <h4>Para tu próxima oferta</h4><ul>${Object.keys(USO).filter((u) => k.valoracion.lecciones?.[u]).map((u) => H`<li><b>${USO[u]}.</b> ${k.valoracion.lecciones[u]}</li>`)}</ul>
+      <p class="peq">${a.aviso_legal}</p></details>`;
+  const filaAdjudicacion = (a) => (k) => H`<li class="apila"><div><p class="peq">${[k.clase_nombre, dia(k.fecha), k.territorio].join(' · ')}</p><h3>${fuera(k.fuente.url, k.titulo, `adjudicacion:${k.id}`)}</h3>
+      <p><b>${k.resultado}</b></p><p class="peq">${[k.organo, k.adjudicatario && `Adjudicatario: ${k.adjudicatario}`, k.importe && eur(k.importe, Number.isInteger(k.importe) ? 0 : 2), k.ofertas != null && (k.ofertas === 1 ? 'Una sola oferta' : `${k.ofertas} ofertas`)].filter(Boolean).join(' · ')}</p>
+      ${k.resumen.map((t) => H`<p>${t}</p>`)}${valoracion(k, a)}</div></li>`;
+  P.adjudicaciones = () => {
+    const a = E.datos.adjudicaciones;
+    if (!a) return H`<h1>Adjudicaciones</h1><p>Esta sección todavía no está abierta.</p>`;
+    const f = E.f.adjudicaciones ||= { clase: '', texto: '' };
+    const lista = a.casos.filter((k) => (!f.clase || k.clase === f.clase) && plano(k.titulo + k.organo + k.territorio).includes(plano(f.texto)));
+    const clases = [...new Map(a.casos.map((k) => [k.clase, k.clase_nombre]))];
+    return H`<h1>Adjudicaciones</h1><p class="ent">Concursos de transporte ya resueltos, con el enlace a su documento oficial${a.valoracion && ' y, en cada uno, qué enseña: qué funcionó, qué errores hubo y qué habría sido mejor hacer, sin señalar a ninguna empresa'}.</p>
+      <div class="filtros"><label>Qué<select data-f="clase">${opciones([['', 'Todo'], ...clases], f.clase)}</select></label><label>Buscar<input type="search" data-f="texto" value="${f.texto}"></label></div>
+      <p><b>${lista.length === 1 ? '1 caso' : `${lista.length} casos`}</b></p>
+      ${lista.length ? H`<ul class="filas">${lista.map(filaAdjudicacion(a))}</ul>` : H`<p>No hay ninguno con esos filtros. Quita alguno para ver más.</p>`}`;
+  };
+
   // Solo llega con `transport_iq.para_ti` encendido y a quien puede presentarse. El encaje lo calcula el servidor (src/perfilador.py), sin IA.
   const CLASE = { para_ti: ['Para ti', 'Trabajas en eso, por la zona y con vehículos suficientes.'], ute: ['Con otra empresa', 'Solo no llegas en vehículos, pero has dicho que vas en UTE.'], lejos: ['Lejos, pero podría compensar', 'Suele presentarse una sola empresa y el lote es grande.'] };
   P.parati = () => {
@@ -371,7 +395,7 @@
     $('#cabecera').innerHTML = pon(H`<div class="an cab"><a class="marca" href="#hoy"><img src="${window.IQ_LOGO || '/suscriptores/movo.png'}" alt=""><span><b>Transport IQ <i>by movo</i></b><small>${E.modo === 'laboratorio' ? 'Laboratorio' : 'Suscriptores de MOTICIAS'}</small></span></a>
       ${dentro && H`<button type="button" id="abremenu" aria-expanded="false" aria-controls="menu">Menú</button>`}
       ${dentro && y?.correo && H`<details class="cuenta"><summary aria-label="Tu cuenta"><i>${(y.nombre || '?')[0].toUpperCase()}</i><span>${y.nombre} · Suscriptor</span></summary><div><p>${y.nombre} · Suscriptor</p><a href="#cuenta">Tus datos</a><button type="button" data-hace="clave">Contraseña</button><button type="button" data-hace="salir">Salir</button></div></details>`}</div>
-      ${dentro && H`<nav class="an" id="menu" aria-label="Secciones">${VISTAS.filter(([v]) => v !== 'parati' || E.datos.para_ti).map(([v, t]) => H`<a href="#${v}" ${v === vista && crudo('aria-current="page"')}>${t}</a>`)}</nav>`}
+      ${dentro && H`<nav class="an" id="menu" aria-label="Secciones">${VISTAS.filter(([v]) => (v !== 'parati' || E.datos.para_ti) && (v !== 'adjudicaciones' || E.datos.adjudicaciones)).map(([v, t]) => H`<a href="#${v}" ${v === vista && crudo('aria-current="page"')}>${t}</a>`)}</nav>`}
       ${E.aviso && H`<div class="aviso"><div class="an"><p>${E.modo === 'previa' && H`<b>Vista previa: solo la ves tú.</b> ${vista === 'puerta' ? H`<a href="#hoy">Ver el panel</a>` : H`<a href="#puerta">Ver la entrada</a>`} · `}${E.modo === 'laboratorio' && H`<b>Prototipo con datos reales del ${diaLargo(E.datos.dia)}.</b> `}${E.aviso}</p></div></div>`}`);
   }
   function pinta(foco = true) {

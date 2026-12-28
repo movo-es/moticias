@@ -152,6 +152,12 @@ th, td { padding: 9px 16px 9px 0; border-bottom: 1px solid var(--raya); vertical
 .n { text-align: end; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .n small { display: block; color: var(--sua); font-size: 13px; }
 .rueda { max-height: 420px; overflow: auto; }
+details.ensena { margin: 12px 0 0; padding: 4px 16px; border: 1px solid var(--raya); border-inline-start: 4px solid var(--azul); border-radius: 10px; }
+details.ensena > summary { cursor: pointer; font-weight: 650; color: var(--azul); padding: 10px 0; }
+details.ensena h4 { margin: 14px 0 4px; font-size: 15px; }
+details.ensena ul { margin: 6px 0 10px; padding-inline-start: 1.1em; }
+details.ensena li { margin: 6px 0; }
+.pago { display: inline-block; margin-inline-start: 8px; padding: 2px 10px; border-radius: 999px; background: color-mix(in srgb, var(--azul) 12%, transparent); font-size: 12.5px; font-weight: 600; }
 details.mas > summary { cursor: pointer; font-weight: 650; color: var(--azul); padding: 12px 0; }
 .deseo { margin-top: 64px; background: var(--sup); border-radius: 14px; padding: 24px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 16px 40px; }
 .deseo h2 { margin: 0 0 6px; }
