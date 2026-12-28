@@ -1,0 +1,537 @@
+{
+ "prueba": true,
+ "portada": {
+  "antetitulo": "Informe en profundidad",
+  "titular": [
+   "Un enchufe",
+   "para cada barco"
+  ],
+  "texto": "En 2030 los grandes puertos europeos deberán dar electricidad a los barcos atracados. España tenía 5 muelles listos de 97.",
+  "llamadas": [
+   {
+    "k": "El mapa",
+    "texto": "Mil millones, puerto a puerto"
+   },
+   {
+    "k": "La red",
+    "texto": "Por qué el problema está al otro lado de la valla"
+   },
+   {
+    "k": "Diciembre",
+    "texto": "Todas las noticias del mes en el mar"
+   }
+  ],
+  "credito": "Ilustración de portada: MOTICIAS, dibujo vectorial propio."
+ },
+ "cifras": [
+  {
+   "n": "5 de 97",
+   "t": "muelles obligados estaban en servicio en diciembre de 2025 [[ghenova]]"
+  },
+  {
+   "n": "1.018 M€",
+   "t": "costaría electrificar los muelles previstos [[ghenova]]"
+  },
+  {
+   "n": "4 a 10 años",
+   "t": "tarda en reforzarse la red eléctrica [[espo]]"
+  },
+  {
+   "n": "2030",
+   "t": "año en que portacontenedores y pasaje deben conectarse [[fueleu]]"
+  }
+ ],
+ "metodo": "Cada número del texto remite a esta lista y cada título abre la fuente. Primero se ha buscado el documento original; cuando no estaba accesible, se cita el medio que lo reproduce. El recuento de muelles es de un estudio privado: no hay uno oficial con el mismo detalle.",
+ "graficos": {
+  "norma": {
+   "arriba": {
+    "tipo": "linea",
+    "titulo": "El calendario que comparten el puerto y el barco",
+    "bajada": "Las fechas de los dos reglamentos europeos.",
+    "datos": [
+     {
+      "fecha": "2023-09-22",
+      "rotulo": "2023",
+      "texto": "Se publican AFIR y FuelEU",
+      "ancla": "start"
+     },
+     {
+      "fecha": "2026-12-27",
+      "rotulo": "Hoy",
+      "texto": "Faltan tres años",
+      "ancla": "middle"
+     },
+     {
+      "fecha": "2029-12-31",
+      "rotulo": "Fin de 2029",
+      "texto": "Enchufe obligatorio",
+      "marca": true,
+      "ancla": "end"
+     },
+     {
+      "fecha": "2035-01-01",
+      "rotulo": "2035",
+      "texto": "Se amplía a otros puertos",
+      "ancla": "end"
+     }
+    ],
+    "fuentes": [
+     "afir",
+     "fueleu"
+    ]
+   },
+   "porque": "Para el puerto es una obligación sin atenuantes. Para el barco, una obligación con excepciones."
+  },
+  "espana": {
+   "arriba": {
+    "tipo": "apilada",
+    "titulo": "Los 97 muelles que obliga Europa",
+    "bajada": "En qué fase estaba cada uno en España en diciembre de 2025.",
+    "datos": [
+     {
+      "valor": 5,
+      "etiqueta": "En servicio",
+      "marca": true
+     },
+     {
+      "valor": 13,
+      "etiqueta": "En obras"
+     },
+     {
+      "valor": 11,
+      "etiqueta": "Proyecto en redacción"
+     },
+     {
+      "valor": 22,
+      "etiqueta": "Anteproyecto"
+     },
+     {
+      "valor": 46,
+      "etiqueta": "Solo previsto"
+     }
+    ],
+    "nota": "El estudio suma 97 en unas tablas y 98 en otras: la diferencia es un muelle descartado.",
+    "fuentes": [
+     "ghenova"
+    ]
+   },
+   "porque": "No falta voluntad: faltan proyectos firmados. Y un proyecto que no existe no puede llegar tarde, solo puede no llegar."
+  },
+  "mapa": {
+   "arriba": {
+    "tipo": "puntos",
+    "titulo": "La inversión que necesita cada puerto",
+    "bajada": "Diez primeras autoridades portuarias de la Península y Baleares, en millones de euros estimados.",
+    "datos": [
+     {
+      "lon": -0.32,
+      "lat": 39.45,
+      "valor": 174,
+      "etiqueta": "Valencia",
+      "dx": -36,
+      "dy": 4,
+      "ancla": "end",
+      "marca": true
+     },
+     {
+      "lon": 2.63,
+      "lat": 39.55,
+      "valor": 123,
+      "etiqueta": "Baleares",
+      "dx": 32,
+      "dy": 4,
+      "ancla": "start",
+      "marca": true
+     },
+     {
+      "lon": 2.17,
+      "lat": 41.35,
+      "valor": 108,
+      "etiqueta": "Barcelona",
+      "dx": 30,
+      "dy": 4,
+      "ancla": "start",
+      "marca": true
+     },
+     {
+      "lon": -5.43,
+      "lat": 36.13,
+      "valor": 81,
+      "etiqueta": "Algeciras",
+      "dx": -27,
+      "dy": 6,
+      "ancla": "end",
+      "marca": true
+     },
+     {
+      "lon": -3.05,
+      "lat": 43.35,
+      "valor": 61,
+      "etiqueta": "Bilbao",
+      "dx": 23,
+      "dy": -4,
+      "ancla": "start"
+     },
+     {
+      "lon": -4.42,
+      "lat": 36.71,
+      "valor": 59,
+      "etiqueta": "Málaga",
+      "dx": 23,
+      "dy": 5,
+      "ancla": "start"
+     },
+     {
+      "lon": -3.8,
+      "lat": 43.45,
+      "valor": 42,
+      "etiqueta": "Santander",
+      "dx": -19,
+      "dy": -4,
+      "ancla": "end"
+     },
+     {
+      "lon": -8.73,
+      "lat": 42.24,
+      "valor": 41,
+      "etiqueta": "Vigo",
+      "dx": 19,
+      "dy": 5,
+      "ancla": "start"
+     },
+     {
+      "lon": -6.29,
+      "lat": 36.53,
+      "valor": 36,
+      "etiqueta": "Cádiz",
+      "dx": -18,
+      "dy": -2,
+      "ancla": "end"
+     },
+     {
+      "lon": 1.23,
+      "lat": 41.1,
+      "valor": 32,
+      "etiqueta": "Tarragona",
+      "dx": -17,
+      "dy": 10,
+      "ancla": "end"
+     }
+    ],
+    "nota": "Santa Cruz de Tenerife y Las Palmas, más adelante.",
+    "fuentes": [
+     "ghenova"
+    ]
+   },
+   "porque": "El Mediterráneo y el Estrecho concentran el gasto. También concentran la competencia con puertos que no tienen que cumplir la norma.",
+   "abajo": {
+    "tipo": "barras",
+    "titulo": "El resto del sistema, puerto a puerto",
+    "bajada": "Inversión estimada en millones de euros. En Canarias, dos de las diez mayores.",
+    "margen": 170,
+    "dec": 1,
+    "datos": [
+     {
+      "valor": 43.3,
+      "etiqueta": "Santa Cruz de Tenerife"
+     },
+     {
+      "valor": 38.7,
+      "etiqueta": "Las Palmas"
+     },
+     {
+      "valor": 23.8,
+      "etiqueta": "Gijón"
+     },
+     {
+      "valor": 20.7,
+      "etiqueta": "Almería"
+     },
+     {
+      "valor": 20.4,
+      "etiqueta": "Pasajes"
+     },
+     {
+      "valor": 19.7,
+      "etiqueta": "Huelva"
+     },
+     {
+      "valor": 18.5,
+      "etiqueta": "Alicante"
+     },
+     {
+      "valor": 13.9,
+      "etiqueta": "Sevilla"
+     },
+     {
+      "valor": 13.0,
+      "etiqueta": "A Coruña"
+     },
+     {
+      "valor": 12.9,
+      "etiqueta": "Cartagena"
+     },
+     {
+      "valor": 12.2,
+      "etiqueta": "Ferrol"
+     },
+     {
+      "valor": 9.1,
+      "etiqueta": "Motril"
+     },
+     {
+      "valor": 7.5,
+      "etiqueta": "Castellón"
+     },
+     {
+      "valor": 5.3,
+      "etiqueta": "Ceuta"
+     },
+     {
+      "valor": 2.5,
+      "etiqueta": "Vilagarcía"
+     }
+    ],
+    "nota": "Marín figura en el estudio con 2.000 kVA y sin cifra de inversión.",
+    "fuentes": [
+     "ghenova"
+    ]
+   }
+  },
+  "diciembre": {
+   "porque": "España va a probar cinco modelos a la vez. En 2030 sabremos cuál salía más barato; ahora convendría publicar las cuentas de cada uno.",
+   "abajo": {
+    "tipo": "barras",
+    "titulo": "Lo que se ha puesto en marcha",
+    "bajada": "Millones de euros de cada actuación. No son comparables entre sí: cambian la potencia y el número de tomas.",
+    "margen": 190,
+    "dec": 1,
+    "datos": [
+     {
+      "valor": 70.6,
+      "etiqueta": "Algeciras, licitación autorizada",
+      "marca": true
+     },
+     {
+      "valor": 12.7,
+      "etiqueta": "Tarragona, adjudicación"
+     },
+     {
+      "valor": 11.1,
+      "etiqueta": "Santander, inversión aprobada"
+     },
+     {
+      "valor": 8.3,
+      "etiqueta": "Cádiz, en servicio"
+     }
+    ],
+    "fuentes": [
+     "algeciras",
+     "tarragona",
+     "santander",
+     "endesa"
+    ]
+   }
+  },
+  "red": {
+   "abajo": {
+    "tipo": "barras",
+    "titulo": "Lo que tarda cada parte",
+    "bajada": "Años, según la organización europea de puertos. La barra clara llega hasta el plazo máximo.",
+    "margen": 170,
+    "maximo": 10,
+    "datos": [
+     {
+      "valor": 2,
+      "hasta": 3,
+      "etiqueta": "La obra en el muelle"
+     },
+     {
+      "valor": 4,
+      "hasta": 10,
+      "etiqueta": "El refuerzo de la red",
+      "marca": true
+     }
+    ],
+    "fuentes": [
+     "espo"
+    ]
+   },
+   "porque": "Quien no haya pedido la potencia ya va tarde, aunque el muelle esté presupuestado."
+  },
+  "otras": {
+   "porque": "Quemar combustible en el muelle será cada año un poco más caro. El enchufe solo tiene que dejar de serlo.",
+   "abajo": {
+    "tipo": "pasos",
+    "titulo": "Cómo se encarece un motor encendido",
+    "datos": [
+     {
+      "rotulo": "Hoy",
+      "texto": "Combustible con un 0,10 % de azufre como máximo"
+     },
+     {
+      "rotulo": "Julio de 2027",
+      "texto": "No se puede verter el agua de lavado"
+     },
+     {
+      "rotulo": "Enero de 2030",
+      "texto": "Conexión obligatoria para pasaje y contenedores",
+      "marca": true
+     }
+    ],
+    "fuentes": [
+     "azufre",
+     "fueleu"
+    ]
+   }
+  },
+  "escenarios": {
+   "porque": "La señal que hay que mirar no es la primera piedra del muelle, sino la fecha de la subestación."
+  },
+  "afectados": {
+   "porque": "La potencia eléctrica será el nuevo calado: se tiene o no se tiene, y no se improvisa."
+  },
+  "calendario": {
+   "porque": "El concurso de Barcelona es la primera prueba de si hay inversores dispuestos a apostar treinta años por el enchufe."
+  },
+  "nosabemos": {
+   "porque": "El Estado responde del cumplimiento. Lo lógico sería que publicara, puerto a puerto y cada año, la tabla que hoy solo tiene un estudio privado."
+  },
+  "mes": {
+   "rotulo": "El hilo del mes",
+   "porque": "Los puertos españoles crecen poco y se comprometen mucho. Apuestan a que, cuando la carga elija, pesará más cómo se trata al barco que lo cerca que esté.",
+   "abajo": {
+    "tipo": "barras",
+    "titulo": "Los puertos hasta noviembre",
+    "bajada": "Variación respecto al mismo periodo de 2025, en porcentaje.",
+    "margen": 170,
+    "dec": 1,
+    "sufijo": " %",
+    "datos": [
+     {
+      "valor": 2.9,
+      "etiqueta": "Graneles líquidos"
+     },
+     {
+      "valor": 1.4,
+      "etiqueta": "Contenedores"
+     },
+     {
+      "valor": 1.2,
+      "etiqueta": "Cruceristas"
+     },
+     {
+      "valor": 1.0,
+      "etiqueta": "Carga total",
+      "marca": true
+     }
+    ],
+    "nota": "Bajan los pasajeros de línea regular (−1,9 %) y las escalas (−1,6 %).",
+    "fuentes": [
+     "trafico"
+    ]
+   }
+  }
+ },
+ "fuentes": {
+  "afir": {
+   "titulo": "Reglamento (UE) 2023/1804, sobre infraestructura para combustibles alternativos (artículo 9)",
+   "quien": "Diario Oficial de la Unión Europea, en el BOE",
+   "fecha": "2023-09-22",
+   "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-81310"
+  },
+  "fueleu": {
+   "titulo": "Reglamento (UE) 2023/1805, FuelEU Maritime (artículo 6)",
+   "quien": "Diario Oficial de la Unión Europea, en el BOE",
+   "fecha": "2023-09-22",
+   "url": "https://www.boe.es/doue/2023/234/L00048-00100.pdf"
+  },
+  "ghenova": {
+   "titulo": "Análisis de instalaciones OPS en el sistema portuario español 2025",
+   "quien": "Ghenova para la Alianza Net-Zero Mar",
+   "fecha": "2026-02-20",
+   "url": "https://netzeromar.org/wp-content/uploads/2026/02/Analisis-de-instalaciones-OPS-en-el-Sistema-Portuario-Espanol-2025-Alianza-Net-Zero-Mar-3.pdf"
+  },
+  "espo": {
+   "titulo": "Europe’s shore power deadline is racing ahead of the grid",
+   "quien": "Splash247, con datos de ESPO, DNV y Hapag-Lloyd",
+   "fecha": "2026-10-13",
+   "url": "https://splash247.com/europes-shore-power-deadline-is-racing-ahead-of-the-grid/"
+  },
+  "dnv": {
+   "titulo": "Onshore power supply: informe sobre 31 puertos de la UE",
+   "quien": "Transport & Environment, con datos de DNV",
+   "fecha": "julio de 2025",
+   "url": "https://uploads.transportenvironment.org/production/files/20250711_OPS_-Briefing_Final.pdf"
+  },
+  "cadiz": {
+   "titulo": "The Government allocates 950 million euros to electrify the port docks",
+   "quien": "El Estrecho Digital, con datos del Ministerio de Transportes",
+   "fecha": "2026-03-18",
+   "url": "https://www.elestrechodigital.com/en/imprimir/the-government-allocates-950-million-euros-to-electrify-the-port-docks-with-algeciras-as-the-largest-ops-deployment-of-the-state-system"
+  },
+  "azufre": {
+   "pieza": "sin-agua-de-lavado"
+  },
+  "algeciras": {
+   "pieza": "algeciras-sacara"
+  },
+  "barcelona": {
+   "pieza": "barcelona-busca-socio"
+  },
+  "santander": {
+   "pieza": "santander-aprueba-11"
+  },
+  "tarragona": {
+   "pieza": "tarragona-adjudica"
+  },
+  "transbordo": {
+   "pieza": "alianzas-navieras"
+  },
+  "bei": {
+   "pieza": "el-bei-financia"
+  },
+  "fondo": {
+   "pieza": "bruselas-abre-200"
+  },
+  "trafico": {
+   "pieza": "los-puertos-del-estado-crecen"
+  },
+  "valenciaport": {
+   "pieza": "valenciaport-preve"
+  },
+  "tarraplan": {
+   "pieza": "tarragona-400"
+  },
+  "ceuta": {
+   "pieza": "liberty-lines"
+  },
+  "musel": {
+   "pieza": "el-mar-arranca"
+  },
+  "medemre": {
+   "pieza": "el-med-emre-empieza"
+  },
+  "huelgaval": {
+   "pieza": "ccoo-y-ugt-preparan"
+  },
+  "ugt": {
+   "pieza": "ugt-avisa-de-paros"
+  },
+  "huelgabcn": {
+   "pieza": "la-plantilla-de-la-autoridad"
+  },
+  "flota": {
+   "pieza": "la-ue-veta-ya"
+  },
+  "guerra": {
+   "pieza": "seguro-de-guerra"
+  },
+  "endesa": {
+   "titulo": "Cádiz inaugura el primer sistema de suministro eléctrico a cruceros de España",
+   "quien": "Endesa",
+   "fecha": "2026-03-18",
+   "url": "https://www.endesa.com/es/prensa/sala-de-prensa/noticias/transicion-energetica/cadiz-inaugura-primer-sistema-suministro-electrico-cruceros-espana"
+  }
+ }
+}

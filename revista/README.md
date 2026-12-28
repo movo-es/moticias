@@ -36,3 +36,11 @@ Cada pieza lleva en su cabecera el icono de compartir con correo, LinkedIn, X, F
 
 ## Orden
 Lo pone `src/orden.py`, no el plan. Para ver cómo queda un día: `python3 -I src/orden.py AAAA-MM-DD`.
+
+## Informes en profundidad (`informes/`)
+
+`python3 -I src/informe.py 2026-12-tierra` → `work/revista/informe-moticias-2026-12-tierra.pdf`; con `src/revista_epub.py`, el EPUB. Ediciones: `tierra`, `mar`, `aire` y `logistica`.
+
+- **`AAAA-MM-<edición>.md`**, el texto. Cada capítulo empieza por `# id | Antetítulo | Título` y `> entradilla`. `+ Título | texto | remate` es una ficha. `[[clave]]` es la fuente de lo que precede; `[[-]]`, un cálculo propio que el texto explica. Una línea con cifras y sin fuente detiene el programa. El primer capítulo es «En un minuto».
+- **`AAAA-MM-<edición>.json`**: portada, cuatro cifras, gráficos por capítulo (`arriba`, `abajo`, `porque`) y fuentes (título, quién, fecha y dirección; o `pieza`, si es una de MOTICIAS).
+- Las noticias salen solas de lo publicado, en el orden de `src/orden.py`: las del mes natural o, si el `.json` lleva `"hasta": "AAAA-MM-DD"`, las de las cuatro semanas que acaban ese día (así van los informes semanales por turno). Si en un mes cae dos veces la misma edición, el segundo se llama `AAAA-MM-<edición>-2`.

@@ -1,0 +1,488 @@
+{
+ "prueba": true,
+ "portada": {
+  "antetitulo": "Informe en profundidad",
+  "titular": [
+   "Sin camión",
+   "no hay plan B"
+  ],
+  "texto": "Huelga indefinida de conductores acordada para el 15 de enero. El 96 % de la carga interior va por carretera, y ninguna alternativa llega preparada.",
+  "llamadas": [
+   {
+    "k": "El plan B",
+    "texto": "Tren, puerto y avión, a examen"
+   },
+   {
+    "k": "Qué hacer",
+    "texto": "Medidas para antes del día 15"
+   },
+   {
+    "k": "Diciembre",
+    "texto": "Las noticias del mes, en todos los modos"
+   }
+  ],
+  "credito": "Ilustración de portada: MOTICIAS, dibujo vectorial propio."
+ },
+ "cifras": [
+  {
+   "n": "15-1",
+   "t": "empieza la huelga indefinida, si se ratifica [[siete]]"
+  },
+  {
+   "n": "95,8 %",
+   "t": "de las toneladas interiores van en camión [[otle]]"
+  },
+  {
+   "n": "14 meses",
+   "t": "lleva abierto el expediente; el plazo era de seis [[fenadismer]]"
+  },
+  {
+   "n": "54 años",
+   "t": "es la edad media de los conductores [[relevo]]"
+  }
+ ],
+ "metodo": "Cada número del texto remite a esta lista y cada título abre la fuente. Primero se ha buscado el documento original; cuando no estaba accesible, se cita el medio que lo reproduce. Las cifras de sindicatos y patronales son de parte, y se dice.",
+ "graficos": {
+  "huelga": {
+   "arriba": {
+    "tipo": "linea",
+    "titulo": "Del registro a la huelga",
+    "bajada": "El recorrido de la jubilación anticipada de los conductores de camión.",
+    "datos": [
+     {
+      "fecha": "2025-05-28",
+      "rotulo": "Mayo de 2025",
+      "texto": "Nuevo procedimiento",
+      "ancla": "start"
+     },
+     {
+      "fecha": "2025-10-15",
+      "rotulo": "Octubre de 2025",
+      "texto": "Solicitud registrada"
+     },
+     {
+      "fecha": "2026-04-15",
+      "rotulo": "Abril de 2026",
+      "texto": "Vencen los seis meses"
+     },
+     {
+      "fecha": "2027-01-15",
+      "rotulo": "15 de enero de 2027",
+      "texto": "Huelga indefinida",
+      "marca": true,
+      "ancla": "end"
+     }
+    ],
+    "nota": "Abril de 2026: seis meses desde octubre de 2025, cálculo propio.",
+    "fuentes": [
+     "rd402",
+     "fenadismer",
+     "siete"
+    ]
+   },
+   "porque": "La paran quienes conducen, la sufren quienes cargan y la resuelve un Gobierno en funciones."
+  },
+  "peso": {
+   "arriba": {
+    "tipo": "apilada",
+    "titulo": "De cada cien toneladas, noventa y seis van en camión",
+    "bajada": "Transporte interior de mercancías en España, 2024, en porcentaje de toneladas.",
+    "datos": [
+     {
+      "valor": 95.8,
+      "etiqueta": "Carretera",
+      "marca": true
+     },
+     {
+      "valor": 3.1,
+      "etiqueta": "Barco"
+     },
+     {
+      "valor": 1.1,
+      "etiqueta": "Tren"
+     }
+    ],
+    "dec": 1,
+    "nota": "El avión, con el 0,004 %, no se ve en el gráfico.",
+    "fuentes": [
+     "otle"
+    ]
+   },
+   "abajo": {
+    "tipo": "barras",
+    "titulo": "Hasta dónde llega la carga",
+    "bajada": "Porcentaje de las toneladas por carretera, tercer trimestre de 2026.",
+    "margen": 190,
+    "datos": [
+     {
+      "valor": 18.2,
+      "etiqueta": "Dentro del municipio"
+     },
+     {
+      "valor": 53.9,
+      "etiqueta": "Dentro de la comunidad",
+      "marca": true
+     },
+     {
+      "valor": 23.5,
+      "etiqueta": "Entre comunidades"
+     },
+     {
+      "valor": 4.4,
+      "etiqueta": "Al extranjero"
+     }
+    ],
+    "fuentes": [
+     "eptmc"
+    ],
+    "dec": 1
+   },
+   "porque": "No se puede sustituir una red. Solo se puede decidir qué viaja primero."
+  },
+  "expediente": {
+   "abajo": {
+    "tipo": "pasos",
+    "titulo": "Dónde está parado el expediente",
+    "datos": [
+     {
+      "rotulo": "Solicitud",
+      "texto": "Octubre de 2025"
+     },
+     {
+      "rotulo": "Informes",
+      "texto": "Se piden más el 15 de diciembre",
+      "marca": true
+     },
+     {
+      "rotulo": "Dictamen",
+      "texto": "Un mes desde el último informe"
+     },
+     {
+      "rotulo": "Decreto",
+      "texto": "Consejo de Ministros"
+     }
+    ],
+    "fuentes": [
+     "rd402",
+     "fenadismer"
+    ]
+   },
+   "porque": "Seis meses de plazo, catorce de espera. La huelga empieza donde termina la paciencia administrativa."
+  },
+  "oficio": {
+   "abajo": {
+    "tipo": "barras",
+    "titulo": "El riesgo, comparado",
+    "bajada": "Accidentes con baja al mes por cada 100.000 trabajadores, enero-octubre de 2026.",
+    "margen": 200,
+    "datos": [
+     {
+      "valor": 294.9,
+      "etiqueta": "Transporte y almacenamiento",
+      "marca": true
+     },
+     {
+      "valor": 213.9,
+      "etiqueta": "Todos los sectores"
+     }
+    ],
+    "fuentes": [
+     "mites"
+    ],
+    "dec": 1
+   },
+   "porque": "Un oficio donde solo tres de cada cien tienen menos de 25 años ya se está jubilando solo."
+  },
+  "quien": {
+   "porque": "Pregunte hoy quién conduce sus camiones. La respuesta vale más que cualquier previsión."
+  },
+  "precedente": {
+   "abajo": {
+    "tipo": "pasos",
+    "titulo": "Veinte días de 2022",
+    "datos": [
+     {
+      "rotulo": "14 de marzo",
+      "texto": "Empieza el paro"
+     },
+     {
+      "rotulo": "18 de marzo",
+      "texto": "La cadena alimentaria calcula 600 millones de pérdidas",
+      "marca": true
+     },
+     {
+      "rotulo": "2 de abril",
+      "texto": "Se suspende «temporalmente»"
+     }
+    ],
+    "fuentes": [
+     "paro22",
+     "cadena"
+    ]
+   },
+   "porque": "En 2022 el consumo se recuperó en un mes. La carga perdida, sobre todo la fresca, no vuelve."
+  },
+  "planb": {
+   "arriba": {
+    "tipo": "nodo",
+    "titulo": "Todo pasa por el camión",
+    "bajada": "Las alternativas y lo que les falta en enero de 2027.",
+    "centro": "El camión",
+    "centro_nota": "95,8 % de la carga interior",
+    "datos": [
+     {
+      "titulo": "Tren",
+      "texto": "Sin las doce locomotoras hasta diciembre"
+     },
+     {
+      "titulo": "Puerto",
+      "texto": "Avisos de paros en Valencia y Barcelona"
+     },
+     {
+      "titulo": "Avión",
+      "texto": "Solo para lo urgente y caro"
+     },
+     {
+      "titulo": "Otro camión",
+      "texto": "Menos empresas y más precio"
+     }
+    ],
+    "fuentes": [
+     "otle",
+     "loco",
+     "huelgaval",
+     "huelgabcn",
+     "empresas"
+    ]
+   },
+   "porque": "Un plan B que también necesita un camión no es un plan B."
+  },
+  "factura": {
+   "abajo": {
+    "tipo": "barras",
+    "titulo": "Cuántas empresas hay detrás",
+    "bajada": "Empresas de transporte de mercancías activas a comienzos de 2026.",
+    "margen": 190,
+    "datos": [
+     {
+      "valor": 152871,
+      "etiqueta": "Todas"
+     },
+     {
+      "valor": 61716,
+      "etiqueta": "Con vehículo pesado",
+      "marca": true
+     }
+    ],
+    "fuentes": [
+     "empresas"
+    ]
+   },
+   "porque": "La huelga tiene fecha. La subida del gasóleo, también: el 31 de enero."
+  },
+  "escenarios": {
+   "porque": "La señal que hay que mirar no es la calle. Es si la comisión convoca una reunión."
+  },
+  "afectados": {
+   "porque": "Prepararse para una huelga que no llega cuesta poco. Lo contrario, no."
+  },
+  "calendario": {
+   "porque": "Entre el 15 y el 31 de enero caben una huelga, un puerto parado y una subida del gasóleo."
+  },
+  "nosabemos": {
+   "porque": "Se negocia la jubilación de miles de personas sin que conste una cifra pública de lo que cuesta."
+  },
+  "mes": {
+   "rotulo": "El hilo del mes",
+   "abajo": {
+    "tipo": "barras",
+    "titulo": "La carga aérea de noviembre",
+    "bajada": "Caída respecto a noviembre de 2025, en porcentaje.",
+    "margen": 150,
+    "datos": [
+     {
+      "valor": 18,
+      "etiqueta": "Madrid-Barajas"
+     },
+     {
+      "valor": 29.8,
+      "etiqueta": "Zaragoza",
+      "marca": true
+     }
+    ],
+    "fuentes": [
+     "arancel"
+    ],
+    "dec": 1
+   },
+   "porque": "La logística española va sobrada de proyectos para 2030 y justa de margen para enero."
+  }
+ },
+ "fuentes": {
+  "ccoo": {
+   "titulo": "Convocada huelga indefinida a partir del 15 de enero en el transporte por carretera",
+   "quien": "CCOO",
+   "fecha": "2026-12-16",
+   "url": "https://carreteraylogistica.fsc.ccoo.es/noticia:775090--Convocada_huelga_indefinida_a_partir_del_15_de_enero_en_el_transporte_por_carretera"
+  },
+  "ugt": {
+   "titulo": "UGT y el resto de sindicatos acuerdan convocar una huelga indefinida en el transporte por carretera",
+   "quien": "UGT",
+   "fecha": "2026-12-16",
+   "url": "https://www.fesmcugt.org/sectores/carreteras-urbanos-y-logistica/noticias/actualidad/ugt-resto-sindicatos-acuerdan-convocar-huelga-indefinida-transporte-carretera"
+  },
+  "cetm": {
+   "titulo": "La huelga del transporte se aplaza al 15 de enero y la CETM considera injustificada la nueva convocatoria",
+   "quien": "CETM",
+   "fecha": "2026-12-16",
+   "url": "https://www.cetm.es/la-huelga-del-transporte-se-aplaza-al-15-de-enero-y-la-cetm-considera-injustificada-la-nueva-convocatoria/"
+  },
+  "fenadismer": {
+   "titulo": "Retrasada la huelga general de transporte al 15 de enero",
+   "quien": "Fenadismer",
+   "fecha": "diciembre de 2026",
+   "url": "https://www.fenadismerencarretera.com/retrasada-la-huelga-general-de-transporte-al-15-de-enero/"
+  },
+  "rd402": {
+   "titulo": "Real Decreto 402/2025, sobre los coeficientes reductores de la edad de jubilación",
+   "quien": "BOE",
+   "fecha": "2025-05-28",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-10488"
+  },
+  "rdl77": {
+   "titulo": "Real Decreto-ley 17/1977, sobre relaciones de trabajo",
+   "quien": "BOE",
+   "fecha": "1977-03-09",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1977-6061"
+  },
+  "eldiario": {
+   "titulo": "Transportistas anuncian huelga el 15 de enero por el retraso del dictamen",
+   "quien": "elDiario.es",
+   "fecha": "2026-12-16",
+   "url": "https://www.eldiario.es/economia/transportistas-anuncian-huelga-15-enero-retraso-dictamen-jubilacion-anticipada_1_13740789.html"
+  },
+  "infolog": {
+   "titulo": "La huelga de conductores salta al 15 de enero y se vuelve indefinida",
+   "quien": "Información Logística",
+   "fecha": "diciembre de 2026",
+   "url": "https://informacionlogistica.com/la-huelga-de-conductores-salta-al-15-de-enero-y-se-vuelve-indefinida/"
+  },
+  "otle": {
+   "titulo": "Informe anual 2025 del Observatorio del Transporte y la Logística en España",
+   "quien": "Ministerio de Transportes",
+   "fecha": "2026",
+   "url": "https://cdnfomento.blob.core.windows.net/portal-web-otle/media/document/INFORME_OTLE_2025.pdf"
+  },
+  "obsint": {
+   "titulo": "Observatorio del transporte internacional de mercancías por carretera, resumen",
+   "quien": "Ministerio de Transportes",
+   "fecha": "enero de 2026",
+   "url": "https://cdn.transportes.gob.es/portal-web-transportes/transporte-terrestre/servicios_transportista/observatorio-mercacnias-carretera/obs-tte-intnal-2026_resumen-ejec.pdf"
+  },
+  "eptmc": {
+   "titulo": "El transporte de corta distancia tira de la carretera en verano (datos de la encuesta del Ministerio)",
+   "quien": "Información Logística",
+   "fecha": "noviembre de 2026",
+   "url": "https://informacionlogistica.com/el-transporte-de-corta-distancia-tira-de-la-carretera-en-verano-y-encarece-mas-que-nadie-sus-tarifas/"
+  },
+  "mites": {
+   "titulo": "Estadística de accidentes de trabajo, enero-octubre de 2026",
+   "quien": "Ministerio de Trabajo",
+   "fecha": "diciembre de 2026",
+   "url": "https://www.mites.gob.es/estadisticas/eat/eat26_10/ATR_10_2026_Resumen.pdf"
+  },
+  "relevo": {
+   "titulo": "Faltan conductores de camión en España",
+   "quien": "Camión Actualidad, con datos del Gobierno y la CETM",
+   "fecha": "mayo de 2026",
+   "url": "https://www.camionactualidad.es/noticias-transporte-carretera/legislacion-normativa-transporte/item/11563-falta-conductores-camion-espana"
+  },
+  "empresas": {
+   "titulo": "España pierde miles de transportistas (datos del Ministerio)",
+   "quien": "trans.info",
+   "fecha": "2026-08-24",
+   "url": "https://trans.info/es/espana-pierde-miles-de-transportistas-498338"
+  },
+  "paro22": {
+   "titulo": "La plataforma de transportistas suspende el paro después de 20 días",
+   "quien": "elDiario.es",
+   "fecha": "2022-04-02",
+   "url": "https://www.eldiario.es/economia/plataforma-transportistas-suspende-paro-despues-20-dias_1_8883980.html"
+  },
+  "maldita": {
+   "titulo": "Paro de transportes del 14 de marzo: por qué no es una huelga",
+   "quien": "Maldita.es",
+   "fecha": "2022-03-14",
+   "url": "https://maldita.es/malditateexplica/20220314/paro-transportes-14-marzo-huelga/"
+  },
+  "cadena": {
+   "titulo": "Pérdidas del paro en el sector primario, la industria y la distribución",
+   "quien": "The Objective",
+   "fecha": "2022-03-18",
+   "url": "https://theobjective.com/economia/2022-03-18/paro-transporte-perdidas-sector-primario-industria-distribucion/"
+  },
+  "bde": {
+   "titulo": "Boletín Económico 2/2022",
+   "quien": "Banco de España",
+   "fecha": "junio de 2022",
+   "url": "https://www.bde.es/f/webbde/SES/Secciones/Publicaciones/InformesBoletinesRevistas/BoletinEconomico/22/T2/Fich/be2202.pdf"
+  },
+  "siete": {
+   "pieza": "siete-sindicatos-convocan-huelga-i"
+  },
+  "huelgas": {
+   "pieza": "huelgas-en-el-transporte-en-enero-"
+  },
+  "gasoleo": {
+   "pieza": "el-gasoleo-profesional-sigue-con-5"
+  },
+  "piden": {
+   "pieza": "los-transportistas-piden-que-las-a"
+  },
+  "directa": {
+   "pieza": "si-quiebra-el-intermediario-quien-"
+  },
+  "belate": {
+   "pieza": "navarra-veta-de-dia-a-los-camiones-en-transito-por-la-n-121-w8bz"
+  },
+  "deca": {
+   "pieza": "transportes-aclara-el-deca-cargado"
+  },
+  "inspeccion": {
+   "pieza": "transportes-controlara-3-46-millones-de-jornadas-de-conducto-h3vq"
+  },
+  "loco": {
+   "pieza": "renfe-mercancias-locomotoras-256-hasta-diciembre-de-2027-k9fw"
+  },
+  "corte": {
+   "pieza": "el-corte-castellon"
+  },
+  "accesobcn": {
+   "pieza": "acceso-ferroviario-al-puerto-de-ba"
+  },
+  "huelgaval": {
+   "pieza": "ccoo-y-ugt-preparan-huelga-en-ener"
+  },
+  "huelgabcn": {
+   "pieza": "la-plantilla-de-la-autoridad-portu"
+  },
+  "ugtpuertos": {
+   "pieza": "ugt-avisa-de-paros-en-las-autorida"
+  },
+  "arancel": {
+   "pieza": "arancel-de-3-euros-y-carga-aerea-e"
+  },
+  "gemini": {
+   "pieza": "alianzas-navieras-2027-escalas-alg"
+  },
+  "t44": {
+   "pieza": "la-ue-acuerda-que-los-camiones-de-"
+  },
+  "robos": {
+   "pieza": "aparcamientos-seguros-de-camiones-y-robos-de-carga-en-espana-q3hv"
+  },
+  "canarias": {
+   "pieza": "transportes-fija-los-costes-tipo-d"
+  }
+ }
+}
