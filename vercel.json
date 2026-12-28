@@ -34,7 +34,7 @@
    "maxDuration": 90
   },
   "api/iq.py": {
-   "includeFiles": "{src,verticals}/**",
+   "includeFiles": "{src,verticals,data/adjudicaciones}/**",
    "maxDuration": 60
   },
   "api/socios.py": {

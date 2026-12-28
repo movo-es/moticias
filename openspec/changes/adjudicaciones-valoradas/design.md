@@ -22,3 +22,7 @@ La valoración no va en la pieza de Ghost: la sirve `api/iq.py` a quien tiene se
 - Publicar la valoración en abierto: es el producto del suscriptor.
 - Nombrar a quien perdió o fue excluido: no aporta y expone a empresas pequeñas.
 - Puntuar a las empresas o hacer un ranking: no hay datos para sostenerlo.
+
+## Corrección al construir (28-12-2026)
+
+`movo-es/moticias` es un repositorio público. Por eso la valoración, que es de pago, no va en `data/adjudicaciones/`: va en la base privada (`iq_valoraciones`, migración 026) y solo sale por `api/iq.py`, que pide la sesión antes de leerla. En `data/adjudicaciones/` queda solo la parte pública de cada caso, y `validar` rechaza un fichero que lleve `valoracion`, `errores` o `lecciones`. La exportación a Conocimiento se deja en `work/` y se sube como propuesta en su repositorio (privado), no por el buzón de este.
