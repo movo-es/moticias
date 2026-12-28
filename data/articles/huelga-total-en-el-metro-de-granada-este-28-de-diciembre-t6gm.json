@@ -1,0 +1,154 @@
+{
+ "actors": "El comité de empresa, formado por CSIF, CCOO y UGT; Avanza, que explota el metro a través de la UTE Avanza Metro Granada 2023; y la Junta de Andalucía, que fija los servicios mínimos.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "El Metro de Granada está hoy, lunes 28 de diciembre, en huelga durante todo el día. Circulan trenes, pero menos: la Junta de Andalucía obliga a mantener el 60 % de los conductores, de los técnicos de operaciones, del personal de estaciones y del puesto de control, según la [resolución del 28 de octubre](https://www.juntadeandalucia.es/boja/2026/221001/BOJA26-221001-00005-14379-01_00345609.pdf) publicada en el BOJA.\n\nCon estos mínimos, los trenes pasan hoy cada 10 minutos de 6.30 a 10.00 y de 13.30 a 20.30, y cada 17 minutos de 10.00 a 13.30 y de 21.30 a 23.00. Son los horarios que [publica Qué!](https://www.que.es/2026/12/27/huelga-metro-granada-horarios/), que no da el dato de 20.30 a 21.30. La última salida desde las cabeceras es a las 23.00.\n\n## Los próximos paros\n\nEl BOJA recoge las fechas que quedan:\n\n- Lunes 4 de enero: de 6.30 a 9.00, de 12.30 a 14.30 y de 18.15 a 20.45.\n- Martes 5 de enero: huelga de día completo.\n- Jueves 7 de enero: de 7.00 a 9.30, de 13.00 a 15.30 y de 19.00 a 21.30.\n- Viernes 8 de enero: de 3.30 a 6.00.\n\n## Un convenio rechazado por dos votos\n\nEl comité de empresa convocó los paros por el convenio colectivo. El 14 de diciembre la plantilla votó un preacuerdo con Avanza y lo rechazó por 53 votos a 51, con una participación del 81,25 %, [según Granada Digital](https://www.granadadigital.es/metro-granada-mantiene-huelga-avanza/).\n\nEl texto subía los sueldos un 5,75 % en 2026 y lo mismo que los precios en 2027. En 2028 sumaba medio punto al IPC, y en 2029 y 2030, ocho puntos. El comité objeta que la subida depende de la inflación y que faltan una jornada máxima de ocho horas por turno y diez días de descanso al año.\n\nAvanza calcula que su última oferta mejoraba las condiciones más de un 41 % entre 2026 y 2030. Tras la votación dio por cerrada la negociación y retiró sus ofertas, aunque no descarta volver a hablar en enero, [según Andalucía Información](https://www.andaluciainformacion.es/granada/andalucia-granada-trabajadores-metro-rechazan-preacuerdo-entre-comite-empresa-avanza-seguiran-paros/202612151337373565695.html).\n\n## Cuánto servicio es bastante\n\nEmpresa y comité pidieron a la Junta mínimos muy distintos. Avanza proponía mantener al 80 % de los conductores; el comité, al 20,1 % por turno. La Junta fijó el 60 %. En los paros de julio había puesto el 50 %, según [su resolución de junio](https://www.juntadeandalucia.es/boja/2026/123/40.html).\n",
+ "campaign": null,
+ "date": "2026-12-28",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 167,
+ "event_date": "2026-12-28",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 37.18,
+  "lon": -3.6,
+  "place": "Granada"
+ },
+ "id": "huelga-total-en-el-metro-de-granada-este-28-de-diciembre-t6gm",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Servicios mínimos",
+   "source": "BOJA núm. 210, 29-10-2026",
+   "value": "60 % de conductores, estaciones, técnicos y puesto de control"
+  },
+  {
+   "label": "Votación del preacuerdo",
+   "source": "Granada Digital, 14-12-2026",
+   "value": "53 votos en contra y 51 a favor"
+  },
+  {
+   "label": "Huelgas de día completo que quedan",
+   "source": "BOJA núm. 210, 29-10-2026",
+   "value": "28 de diciembre y 5 de enero"
+  }
+ ],
+ "key_fact": "Servicios mínimos del 60 % en las dos huelgas de día completo: hoy y el 5 de enero",
+ "kicker": "Metro y tranvía · Granada",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "metro-tranvia"
+ ],
+ "next": "El 5 de enero, víspera de Reyes, hay otra huelga de día completo. El calendario convocado termina el 8 de enero. Avanza deja abierta la posibilidad de volver a hablar ese mes.",
+ "origen": "gestor",
+ "published_at": "2026-12-28T08:26:53+01:00",
+ "published_time": "08:26",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Viajeros del metro de Granada y su área metropolitana, operadores de metro y tranvía y administraciones que negocian o vigilan estos contratos.",
+ "review_note": "Las fechas, los horarios de los paros y los servicios mínimos proceden de la resolución publicada en el BOJA. La votación, el contenido del preacuerdo y la postura de la empresa, de prensa granadina y andaluza. Las frecuencias de hoy las publica un solo medio y no las hemos podido comprobar en la web del metro.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Servicios mínimos del 60 % en la huelga del Metro de Granada de hoy, fechas y horas de los paros de enero y por qué no hay convenio.",
+ "seo_title": "Huelga del Metro de Granada: hoy y próximos paros de enero",
+ "sources": [
+  {
+   "accessed": "2026-12-28",
+   "kind": "oficial",
+   "outlet": "BOJA",
+   "published": "2026-10-29",
+   "title": "Resolución de 28 de octubre de 2026, de la Dirección General de Trabajo, Seguridad y Salud Laboral, por la que se garantiza el servicio que presta la UTE Avanza Metro Granada 2023 mediante servicios mínimos",
+   "url": "https://www.juntadeandalucia.es/boja/2026/221001/BOJA26-221001-00005-14379-01_00345609.pdf"
+  },
+  {
+   "accessed": "2026-12-28",
+   "kind": "oficial",
+   "outlet": "BOJA",
+   "published": "2026-06-29",
+   "title": "Resolución de 24 de junio de 2026, de la Dirección General de Trabajo, Seguridad y Salud Laboral, sobre servicios mínimos en la UTE Avanza Metro Granada 2023",
+   "url": "https://www.juntadeandalucia.es/boja/2026/123/40.html"
+  },
+  {
+   "accessed": "2026-12-28",
+   "kind": "medio",
+   "outlet": "Granada Digital",
+   "published": "2026-12-14",
+   "title": "El Metro de Granada mantiene la huelga tras rechazar Avanza",
+   "url": "https://www.granadadigital.es/metro-granada-mantiene-huelga-avanza/"
+  },
+  {
+   "accessed": "2026-12-28",
+   "kind": "medio",
+   "outlet": "Andalucía Información",
+   "published": "2026-12-15",
+   "title": "Trabajadores del metro en Granada rechazan preacuerdo y mantienen los paros",
+   "url": "https://www.andaluciainformacion.es/granada/andalucia-granada-trabajadores-metro-rechazan-preacuerdo-entre-comite-empresa-avanza-seguiran-paros/202612151337373565695.html"
+  },
+  {
+   "accessed": "2026-12-28",
+   "kind": "medio",
+   "outlet": "Qué!",
+   "published": "2026-12-27",
+   "title": "La huelga del Metro de Granada reduce horarios y frecuencias este lunes 28 de diciembre",
+   "url": "https://www.que.es/2026/12/27/huelga-metro-granada-horarios/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "urbano",
+ "subsector": "urbano",
+ "subtitle": "La plantilla de Avanza rechazó el preacuerdo del convenio por 53 votos a 51; hay otro paro de día completo el 5 de enero",
+ "summary": "El Metro de Granada tiene hoy, 28 de diciembre, huelga de día completo. La Junta de Andalucía fija como servicio mínimo el 60 % de los conductores, del personal de estaciones y del puesto de control. El comité de empresa la convocó por el convenio y la plantilla rechazó el 14 de diciembre un preacuerdo con Avanza por dos votos. Quedan tres jornadas de paros parciales y otra huelga total el 5 de enero.",
+ "tags": [
+  "Metro de Granada",
+  "Avanza",
+  "huelga de metro",
+  "servicios mínimos",
+  "convenio colectivo",
+  "Junta de Andalucía",
+  "Granada"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "seguridad"
+ ],
+ "territorios": [
+  "andalucia"
+ ],
+ "timeline": [
+  {
+   "date": "2026-10-16",
+   "text": "CSIF presenta la convocatoria en nombre del comité de empresa"
+  },
+  {
+   "date": "2026-10-30",
+   "text": "Empiezan los paros"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "La plantilla rechaza el preacuerdo con Avanza"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "Huelga de día completo"
+  },
+  {
+   "date": "2027-01-05",
+   "text": "Última huelga de día completo del calendario"
+  },
+  {
+   "date": "2027-01-08",
+   "text": "Termina el calendario de paros"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Huelga total en el Metro de Granada este lunes, con el 60 % de los conductores como servicio mínimo",
+ "why": "El calendario de paros empezó el 30 de octubre y llega al 8 de enero sin convenio. Avanza ha retirado sus ofertas, así que la negociación tendrá que empezar de nuevo."
+}

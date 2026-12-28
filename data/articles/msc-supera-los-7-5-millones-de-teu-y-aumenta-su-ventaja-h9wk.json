@@ -1,0 +1,135 @@
+{
+ "actors": "MSC, Maersk, CMA CGM, COSCO y Hapag-Lloyd, las cinco primeras navieras de contenedores; y Alphaliner, la firma que mide sus flotas.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "MSC ha pasado de 7,5 millones de TEU de capacidad en su flota de portacontenedores. El 27 de diciembre operaba 7.561.039 TEU en 1.037 barcos, según los datos de Alphaliner que [publica El Estrecho Digital](https://www.elestrechodigital.com/en/carrier-ranking/msc). Es el 21,6 % de la capacidad mundial. Un TEU equivale a un contenedor de 20 pies.\n\nLa marca se superó entre el 10 de noviembre y el 10 de diciembre. En la primera fecha la naviera tenía [7,48 millones de TEU](https://trans.info/es/msc-amplia-su-ventaja-mientras-crecen-los-pedidos-de-portacontenedores-513798); en la segunda, [7,53 millones](https://www.diarioelcanal.com/navieras-mas-grandes-mundo/).\n\n## La distancia con las demás\n\n[Las cinco primeras](https://www.elestrechodigital.com/en/carrier-ranking), a 27 de diciembre:\n\n- MSC: 7,56 millones de TEU, el 21,6 % del total.\n- Maersk: 4,71 millones, el 13,4 %.\n- CMA CGM: 4,57 millones, el 13,1 %.\n- COSCO: 3,70 millones, el 10,6 %.\n- Hapag-Lloyd: 2,42 millones, el 6,9 %.\n\nDe la flota de MSC, 792 barcos son propios y 245, fletados.\n\n## Lo que viene\n\nMSC tiene encargados 187 barcos, con 3,44 millones de TEU. Son el 45,5 % de lo que opera hoy. COSCO ha pedido 2,10 millones; Maersk, 2,08, y CMA CGM, 1,92.\n\nEn este punto las fuentes no coinciden: El Canal Marítimo y Logístico, que también cita a Alphaliner, deja los pedidos de MSC en 2,9 millones de TEU, sin decir de qué fecha es el dato.\n",
+ "campaign": null,
+ "date": "2026-12-28",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 169,
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": null,
+ "id": "msc-supera-los-7-5-millones-de-teu-y-aumenta-su-ventaja-h9wk",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Flota de MSC",
+   "source": "Alphaliner, 27-12-2026, por El Estrecho Digital",
+   "value": "7.561.039 TEU en 1.037 barcos"
+  },
+  {
+   "label": "Cuota mundial de MSC",
+   "source": "Alphaliner, 27-12-2026, por El Estrecho Digital",
+   "value": "21,6 %"
+  },
+  {
+   "label": "Pedidos de MSC",
+   "source": "Alphaliner, 27-12-2026, por El Estrecho Digital",
+   "value": "3.437.508 TEU en 187 barcos"
+  },
+  {
+   "label": "Flota de Maersk",
+   "source": "Alphaliner, 27-12-2026, por El Estrecho Digital",
+   "value": "4.708.436 TEU"
+  }
+ ],
+ "key_fact": "7.561.039 TEU en 1.037 barcos, el 21,6 % de la capacidad mundial",
+ "kicker": "Navieras · Portacontenedores",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "carga-maritima"
+ ],
+ "next": "La distancia dependerá de cuándo se entreguen los barcos encargados. Los datos consultados no traen el calendario de entregas.",
+ "origen": "gestor",
+ "published_at": "2026-12-28T08:26:53+01:00",
+ "published_time": "08:26",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Autoridades portuarias, terminales, transitarios y cargadores que contratan transporte marítimo de contenedores.",
+ "review_note": "No hemos podido abrir la clasificación de Alphaliner. Las cifras proceden de tres medios profesionales que la citan, cada uno con su fecha; coinciden en la evolución de la flota y discrepan en los barcos encargados, como se dice en el texto.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "Capacidad, cuota y barcos encargados de MSC, Maersk, CMA CGM, COSCO y Hapag-Lloyd a 27 de diciembre de 2026.",
+ "seo_title": "MSC supera 7,5 millones de TEU: ranking de navieras 2026",
+ "sources": [
+  {
+   "accessed": "2026-12-28",
+   "kind": "medio",
+   "outlet": "El Estrecho Digital",
+   "published": "2026-12-27",
+   "title": "MSC: fleet and orderbook in 2026 (datos de Alphaliner a 27 de diciembre)",
+   "url": "https://www.elestrechodigital.com/en/carrier-ranking/msc"
+  },
+  {
+   "accessed": "2026-12-28",
+   "kind": "medio",
+   "outlet": "El Estrecho Digital",
+   "published": "2026-12-27",
+   "title": "Container carrier ranking 2026: top 100 by fleet (datos de Alphaliner a 27 de diciembre)",
+   "url": "https://www.elestrechodigital.com/en/carrier-ranking"
+  },
+  {
+   "accessed": "2026-12-28",
+   "kind": "medio",
+   "outlet": "El Canal Marítimo y Logístico",
+   "published": "2026-12-11",
+   "title": "Las 20 navieras más grandes del mundo en el 2026: ranking de diciembre",
+   "url": "https://www.diarioelcanal.com/navieras-mas-grandes-mundo/"
+  },
+  {
+   "accessed": "2026-12-28",
+   "kind": "medio",
+   "outlet": "Trans.INFO",
+   "published": "2026-11-17",
+   "title": "MSC lidera un mercado de contenedores más concentrado",
+   "url": "https://trans.info/es/msc-amplia-su-ventaja-mientras-crecen-los-pedidos-de-portacontenedores-513798"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "maritimo",
+ "subsector": "marítimo",
+ "subtitle": "La naviera opera el 21,6 % de la capacidad mundial de portacontenedores; Maersk, segunda, se queda en 4,71 millones",
+ "summary": "MSC opera ya 7,56 millones de TEU de capacidad en 1.037 portacontenedores, según los datos de Alphaliner a 27 de diciembre que publica El Estrecho Digital. Es el 21,6 % de la flota mundial. Maersk tiene 4,71 millones y CMA CGM, 4,57. Los barcos que MSC ha encargado suman otros 3,44 millones de TEU, el 45,5 % de su flota actual.",
+ "tags": [
+  "MSC",
+  "Maersk",
+  "portacontenedores",
+  "Alphaliner",
+  "navieras",
+  "flota mundial",
+  "CMA CGM"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "internacional"
+ ],
+ "timeline": [
+  {
+   "date": "2026-11-10",
+   "text": "MSC opera 7,48 millones de TEU"
+  },
+  {
+   "date": "2026-12-10",
+   "text": "MSC opera 7,53 millones de TEU"
+  },
+  {
+   "date": "2026-12-27",
+   "text": "MSC opera 7,56 millones de TEU"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "MSC supera los 7,5 millones de TEU y tiene encargados barcos que suman casi la mitad de su flota",
+ "why": "Una sola naviera opera más de una quinta parte de la capacidad mundial y ha encargado más capacidad que cualquiera de sus cuatro rivales más cercanas."
+}
