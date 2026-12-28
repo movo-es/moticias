@@ -2366,7 +2366,15 @@
   "nota": "Sala de prensa (cambio sala-de-prensa-v1, 9-11-2026, unido a prensa-y-medios). Tarifas de lanzamiento confirmadas por Rainer el 9-11-2026 (más IVA). Destinatarios: la base de prensa (Supabase, medios y periodistas); pedidos en prensa_notas; nunca datos personales en este repositorio.",
   "tarifas_publicas": true,
   "remitente": {
-   "nota": "El remitente real es el de src/prensa.py (PRENSA_REMITENTE en Vercel); prensa@moticias.com recibe las notas."
+   "nota": "El remitente real es el de src/prensa.py (PRENSA_REMITENTE en Vercel). Las notas se reciben por el formulario y en redaccion@moticias.com."
+  },
+  "remite_cliente": {
+   "nota": "Decisión de Rainer, 28-12-2026: las notas de clientes salen de prensa.<cliente>@amarantia.net o de su dominio propio. `dominios` = los autenticados en Brevo. `real: false` = solo a direcciones de prueba; pasa a true con la decisión escrita de Rainer y la revisión jurídica.",
+   "dominio": "amarantia.net",
+   "prefijo": "prensa.",
+   "dominios": ["amarantia.net"],
+   "real": false,
+   "pruebas_max": 3
   },
   "aviso_editor_jefe": "ruphoff@avionline.es",
   "ghost": {

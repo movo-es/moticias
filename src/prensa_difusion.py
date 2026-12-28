@@ -39,6 +39,20 @@ def url_nota(n, medio="email"):
     return base + "?" + urllib.parse.urlencode({"utm_source": "moticias", "utm_medium": medio, "utm_campaign": "np-" + n["id"]})
 
 
+def asunto(n, tx):
+    sm = tx.submodos.get(n["submodo"], (None, {"nombre": n["submodo"]}))[1]["nombre"]
+    terr = ", ".join(tx.nombre_territorio(t) for t in n["territorios"])
+    return ("%s: %s" % (" · ".join(x for x in (CFG["marca"]["etiqueta"], sm, terr) if x), n["titulo"]))[:200]
+
+
+def cuerpo_cliente(n, lineas):
+    """La nota de un cliente, que sale de su dirección: su texto y nada de MOTICIAS."""
+    partes = ["POR QUÉ LE LLEGA\n" + "\n".join(lineas), n["titulo"].upper() + ("\n" + n["subtitulo"] if n.get("subtitulo") else "")]
+    if n.get("embargo_hasta"):
+        partes.append("Embargo hasta " + n["embargo_hasta"])
+    return "\n\n".join(partes + [n[k] for k in ("cuerpo_md", "sobre_md", "contacto_prensa_md") if n.get(k)])[:19500]
+
+
 def cuerpo_envio(n, lineas, tx):
     """Texto plano para src/prensa.py (_html lo convierte: párrafos y enlaces)."""
     m = CFG["marca"]
@@ -56,6 +70,7 @@ def cuerpo_envio(n, lineas, tx):
 
 def planificar(nid, plan=None, aviso=True):
     import bd as BD
+    import prensa_cliente as PC
     n = P.leer_nota(nid)
     ped = P.leer_pedido(nid)
     if not ped:
@@ -90,12 +105,14 @@ def planificar(nid, plan=None, aviso=True):
         print("BLOQUEADO:", bloqueo, "· descartes:", fuera)
         return None
     lineas = ped.get("por_que") or por_que(n, an, tx)
-    sm = tx.submodos.get(n["submodo"], (None, {"nombre": n["submodo"]}))[1]["nombre"]
-    terr = ", ".join(tx.nombre_territorio(t) for t in n["territorios"])
+    remite = {}
+    if not ped.get("grupo"):  # la nota de un cliente sale de su dirección, no de MOTICIAS
+        r = PC.propuesta(ped.get("cuenta_id"), n["organizacion"]["nombre"])
+        remite = dict(zip(("remite_nombre", "remite_correo"), PC.validar(ped.get("cuenta_id"), r["nombre"], r["correo"])))
     e = BD.insertar("prensa_envios", {
-        "tipo": "nota_de_prensa", "por_cuenta_de": None if ped.get("grupo") else ped.get("cuenta_id"),
-        "asunto": ("%s · %s · %s: %s" % (CFG["marca"]["etiqueta"], sm, terr, n["titulo"]))[:200],
-        "cuerpo": cuerpo_envio(n, lineas, tx), "pieza_url": url_nota(n),
+        **remite, "nota_id": nid, "tipo": "nota_de_prensa", "por_cuenta_de": None if ped.get("grupo") else ped.get("cuenta_id"),
+        "asunto": asunto(n, tx),
+        "cuerpo": cuerpo_cliente(n, lineas) if remite else cuerpo_envio(n, lineas, tx), "pieza_url": url_nota(n),
         "filtro": {"sala_de_prensa": {"nota": nid, "plan": plan, "puntuacion": an["puntuacion"], "ejes": ejes,
                                       "relevancia_min": CFG["filtro_valor"]["relevancia_min_destinatario"], "descartes": fuera}},
         "creado_por": "sala de prensa"})[0]

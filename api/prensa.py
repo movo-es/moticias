@@ -3,7 +3,7 @@ Cambio sala-de-prensa-v1, unido a la base de prensa (prensa-y-medios): los datos
 
 Sirve app.moticias.com/prensa/ (página en app/public/prensa/index.html):
   POST /api/prensa?a=asesor        análisis automático + recomendación con la audiencia real de la base de prensa
-  POST /api/prensa?a=ia            segunda pasada con Claude (pide correo; ANTHROPIC_API_KEY en Vercel)
+  POST /api/prensa?a=ia            segunda pasada con Claude (pide correo; por la pasarela de IA de Vercel)
   POST /api/prensa?a=enviar        el cliente envía su nota y su plan → CRM (cuenta y persona) + prensa_notas
   GET  /api/prensa?a=confirmar&t=… el cliente confirma su correo (verificación del emisor si no escribe desde su dominio)
   GET  /api/prensa?a=informe&t=…   informe de repercusión del cliente, siempre al día, firmado
@@ -12,7 +12,7 @@ Las bajas de los destinatarios las atiende el gestor (src/prensa.py, ?a=prensa_b
 
 Variables de entorno (en Vercel, nunca en el repositorio): las de src/bd.py (SUPABASE_URL, SUPABASE_ANON_KEY,
 MOTICIAS_BD_CLAVE, que también firma los enlaces), BREVO_API_KEY y PRENSA_REMITENTE (correos de confirmación y aviso),
-ANTHROPIC_API_KEY (opcional).
+y la IA, sin clave propia: AI_GATEWAY_API_KEY o el acceso que Vercel pasa a cada función.
 """
 import datetime, html, json, os, sys, time, urllib.parse
 from http.server import BaseHTTPRequestHandler
@@ -23,6 +23,7 @@ import bd as BD  # noqa: E402
 import prensa_asesor as A  # noqa: E402
 import prensa_valor as PV  # noqa: E402
 import prensa_comun as P  # noqa: E402
+import redaccion as RD  # noqa: E402
 from taxonomia import Taxonomia  # noqa: E402
 
 V = A.cfg_vertical()
@@ -79,7 +80,7 @@ def asesor(d):
     return 200, {"analisis": an, "ejes_nombres": nombres, "audiencia": aud_pub, "medios": [m["nombre"] for m in medios], "recomendacion": recs}
 
 
-def ia(d):
+def ia(d, cab=None):
     if not P.norm_email(d.get("email")):
         return 400, {"error": "Para la revisión con IA necesitamos un correo de contacto."}
     ahora = time.time()
@@ -90,7 +91,7 @@ def ia(d):
     _IA.append(ahora)
     nota = nota_de(d)
     an = A.analizar(nota, V, TX)
-    return 200, {"ia": A.ia(nota, an)}
+    return 200, {"ia": A.ia(nota, an, RD._token(cab))}
 
 
 def _cuenta_cliente(nombre, web, dominio):
@@ -128,7 +129,7 @@ def enviar(d):
     if not d.get("acepta_condiciones"):
         return 400, {"error": "Debe aceptar las condiciones de publicación."}
     if not BD.configurada():
-        return 503, {"error": "La sala de prensa no está disponible ahora mismo. Escríbanos a prensa@moticias.com."}
+        return 503, {"error": "La sala de prensa no está disponible ahora mismo. Escríbanos a redaccion@moticias.com."}
     planes = {p["id"] for p in V["prensa"]["planes"]} | {p["id"] for p in V["prensa"]["visibilidad"]}
     plan = d.get("plan") if d.get("plan") in planes else "publicacion"
     web = str(cli.get("web") or "")[:200]
@@ -155,7 +156,7 @@ def enviar(d):
                                      "consentimientos": {"condiciones": True, "comunicaciones_moticias": bool(d.get("acepta_comunicaciones")), "fecha": P.ahora()},
                                      "embargo_hasta": d.get("embargo_hasta") or None})
     except BD.ErrorBD as e:
-        return 502, {"error": "No hemos podido registrar la nota (%s). Escríbanos a prensa@moticias.com." % e}
+        return 502, {"error": "No hemos podido registrar la nota (%s). Escríbanos a redaccion@moticias.com." % e}
     if not corporativo:
         enlace = "%s/api/prensa?a=confirmar&t=%s" % (P.base_app(), P.firmar("confirmar", nid))
         correo([email], "Confirme el envío de su nota a MOTICIAS",
@@ -245,7 +246,7 @@ class handler(BaseHTTPRequestHandler):
         if a == "asesor":
             return self._enviar(*asesor(d))
         if a == "ia":
-            return self._enviar(*ia(d))
+            return self._enviar(*ia(d, self.headers))
         if a == "enviar":
             return self._enviar(*enviar(d))
         return self._enviar(404, {"error": "acción desconocida"})

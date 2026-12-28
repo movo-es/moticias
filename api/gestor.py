@@ -1806,6 +1806,8 @@ def accion_prensa(ses, d, base):
         elif acc == "envio_crear":
             eid, n = PR.crear_envio(quien, d)
             return 200, {"ok": True, "id": eid, "destinatarios": n}
+        elif acc == "nota_prueba":  # borrador con la nota de un cliente y una sola dirección de prueba; no envía
+            return 200, {"ok": True, "id": PR.PC.preparar_prueba(quien, str(d.get("nota") or ""), d.get("correo"), d.get("nombre"), d.get("direccion"))}
         elif acc == "envio_quitar":
             return 200, {"ok": True, "n": PR.quitar(quien, d.get("id"), d.get("ids"), d.get("quitado") is not False)}
         elif acc == "envio_anadir":
@@ -3776,7 +3778,7 @@ class handler(BaseHTTPRequestHandler):
                     return self._enviar(200, {"cuentas": crm_cuentas(q)})
                 r = crm_ficha(q.get("id"), per)
                 return self._enviar(200 if r else 404, r or {"error": "cuenta no encontrada"})
-            if a in ("prensa_resumen", "prensa_medios", "prensa_medio", "prensa_envio", "prensa_destinatarios", "prensa_buscar"):
+            if a in ("prensa_resumen", "prensa_medios", "prensa_medio", "prensa_envio", "prensa_destinatarios", "prensa_buscar", "prensa_nota"):
                 if "crm" not in per:
                     return self._enviar(403, {"error": "tu rol no entra en prensa"})
                 if not BD.configurada():
@@ -3788,6 +3790,9 @@ class handler(BaseHTTPRequestHandler):
                 if a == "prensa_medio":
                     r = PR.ficha(q.get("id", ""))
                     return self._enviar(200 if r else 404, r or {"error": "medio no encontrado"})
+                if a == "prensa_nota":
+                    r = PR.PC.nota(str(q.get("id") or ""))
+                    return self._enviar(200 if r else 404, r or {"error": "nota no encontrada"})
                 if a == "prensa_buscar":
                     return self._enviar(200, PR.buscar_destinatarios(q.get("q")))
                 if a == "prensa_envio":

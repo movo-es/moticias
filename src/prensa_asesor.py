@@ -7,7 +7,7 @@ Qué hace:
                20, tono 15, datos y verificabilidad 15), con cada aviso ligado a la frase concreta y su arreglo.
   recomendar() cruza el análisis con la audiencia REAL de la base de prensa (periodistas y redacciones que pasan
                el filtro de valor de src/prensa_valor.py) y dice qué plan conviene, cuál no y por qué. Puede decir «no pague».
-  ia()         segunda pasada opcional con la API de Claude (ANTHROPIC_API_KEY): titulares y entradilla alternativos,
+  ia()         segunda pasada opcional con Claude por la pasarela de IA de Vercel: titulares y entradilla alternativos,
                versión recortada y preguntas de periodista. Nunca añade hechos: lo que falte va como [DATO].
 
 Uso:
@@ -317,13 +317,16 @@ def analizar(nota, vertical=None, tx=None, objetivo="noticia"):
 
 
 def propuestas(tit, sub, entr, org, ejes, tx, faltan):
-    """Sin IA: fórmula y esqueleto con huecos; nunca hechos nuevos."""
-    terr = ", ".join(tx.nombre_territorio(t) for t in ejes["territorios"] if t not in ("estado", "ue")) or "[DÓNDE]"
+    """Sin IA: las partes que debe llevar y un ejemplo inventado; nunca hechos nuevos."""
+    terr = ", ".join(tx.nombre_territorio(t) for t in ejes["territorios"] if t not in ("estado", "ue"))
     primera = frases(entr)[0] if entr else ""
     titular = re.sub(r"\s+", " ", primera)[:85].rstrip(" ,;:") if 40 <= len(primera) <= 110 else ""
-    return {"formula_titular": "[Quién] + [verbo en presente] + [qué] + [dónde] + [cifra]",
+    return {"titular_partes": ["quién", "qué hace (verbo en presente)", "dónde", "la cifra principal"],
             "titular_desde_entradilla": titular,
-            "esqueleto_entradilla": "%s %s [QUÉ: el hecho] en %s [CUÁNDO: fecha] [CIFRA: el dato que lo mide], lo que [A QUIÉN AFECTA]." % (org or "[QUIÉN]", "[verbo]", terr),
+            "entradilla_partes": ["quién" + (" (%s)" % org if org else ""), "qué ha pasado o va a pasar", "dónde" + (" (%s)" % terr if terr else ""),
+                                  "cuándo, con la fecha", "la cifra que lo mide", "a quién afecta"],
+            "ejemplo_titular": "Autocares del Valle abre una línea entre Jaén y Úbeda con 8 salidas diarias",
+            "ejemplo_entradilla": "Autocares del Valle abre el 12 de enero una línea de autobús entre Jaén y Úbeda, con 8 salidas diarias, que dará servicio a los vecinos de cinco municipios.",
             "falta_en_entradilla": faltan}
 
 
@@ -346,8 +349,11 @@ def recomendar(an, audiencia, medios_ejes, vertical=None, objetivo="noticia"):
         out.append({"id": pid, "nombre": nombre or p.get("nombre", pid), "precio_eur": precio if precio is not None else p.get("precio_eur", p.get("desde_eur")),
                     "desde": pid in vis, "recomendado": recomendado, "porque": porque})
 
-    aud_txt = ("%d periodista(s) y redacción(es) que pasan el filtro de valor para %s" % (n_dest, sector) if n_dest is not None
-               else "audiencia por confirmar")
+    medios_txt = "1 medio" if n_medios == 1 else "%d medios" % n_medios
+    aud_txt = ("audiencia por confirmar" if n_dest is None else "1 periodista o redacción que pasa el filtro de valor para %s" % sector if n_dest == 1
+               else "%d periodistas y redacciones que pasan el filtro de valor para %s" % (n_dest, sector))
+    # Una sola recomendación por nota: la opción más barata que basta. Lo demás se ofrece, no se recomienda.
+    difunde = s >= 60 and n_dest is not None and n_dest >= planes["difusion"]["requiere"]["destinatarios_min"] and not (autonomico and n_medios < 2)
     if tipo == "promocion" or objetivo == "venta":
         op("patrocinado", True, "Su texto presenta un producto, no un hecho noticiable. Como nota de prensa no lo publicaría ningún medio; como contenido patrocinado señalizado, llega al lector adecuado sin engañarle.")
         op("publicacion", False, "Se puede publicar en la lista solo si añade un hecho con fecha y cifra; ahora no lo hay.")
@@ -355,7 +361,7 @@ def recomendar(an, audiencia, medios_ejes, vertical=None, objetivo="noticia"):
         if objetivo in ("marca", "venta"):
             op("publicidad", False, "Si busca presencia sostenida ante un segmento durante semanas, la publicidad en secciones complementa al patrocinado.")
         return out
-    op("publicacion", s < 60 or n_dest is None or n_dest < planes["difusion"]["requiere"]["destinatarios_min"],
+    op("publicacion", not difunde,
        "Gratis. Queda en la lista de notas de prensa de %s, en el buscador y con enlace permanente." % sector)
     if n_dest is None:
         op("difusion", False, "Antes de cobrarle nada le confirmaremos cuántos periodistas y profesionales de su sector la recibirían. Publique gratis y le escribimos con la cifra.")
@@ -364,17 +370,20 @@ def recomendar(an, audiencia, medios_ejes, vertical=None, objetivo="noticia"):
     elif n_dest is not None and n_dest < planes["difusion"]["requiere"]["destinatarios_min"]:
         op("difusion", False, "Hoy solo hay %s: por debajo de %d no le cobramos una difusión que no rendiría. Publique gratis y se lo diremos cuando la audiencia crezca." % (aud_txt, planes["difusion"]["requiere"]["destinatarios_min"]))
     elif autonomico and n_medios < 2:
-        op("difusion", False, "Su noticia es de una sola comunidad y solo tenemos %d medio(s) que la cubran: la publicación gratuita basta." % n_medios)
+        op("difusion", False, "Su noticia es de una sola comunidad y solo tenemos %s para difundirla: la publicación gratuita basta." % medios_txt)
     else:
-        op("difusion", True, "La nota está en %d/100 y hay %s y %d medios del catálogo que cubren %s." % (s, aud_txt, n_medios, sector))
+        op("difusion", True, "La nota está en %d/100 y hay %s, de %s." % (s, aud_txt, medios_txt))
     req = planes["difusion-plus"]["requiere"]
     plus_ok = s >= req["puntuacion_min"] and n_dest is not None and n_dest >= req["destinatarios_min"]
-    op("difusion-plus", plus_ok,
-       ("Nota sólida (%d/100) y audiencia suficiente: la revisión de un editor y el envío a medios generalistas y regionales de %s suman." % (s, ", ".join(an["ejes"]["territorios"]))) if plus_ok
+    regiones = [tx.nombre_territorio(t) for t in an["ejes"]["territorios"] if t not in ("estado", "ue", "internacional", "pt-iberoamerica")]
+    op("difusion-plus", False,
+       ("Si quiere llegar más lejos: añade la revisión de un editor y el envío a medios generalistas%s. Su nota (%d/100) da para ello." % (
+           " y regionales (%s)" % ", ".join(regiones) if regiones else "", s)) if plus_ok and difunde
+       else "No compensa ahora: basta con la publicación gratuita." if plus_ok
        else "No compensa ahora: %s." % ("la nota necesita %d/100" % req["puntuacion_min"] if s < req["puntuacion_min"] else
                                          "audiencia por confirmar" if n_dest is None else "hacen falta %d destinatarios y hay %d" % (req["destinatarios_min"], n_dest)))
     if objetivo == "marca":
-        op("publicidad", True, "Para presencia sostenida de marca ante %s durante semanas: es complemento de la nota, no sustituto." % sector)
+        op("publicidad", False, "Para presencia sostenida de marca ante %s durante semanas: es complemento de la nota, no sustituto." % sector)
     else:
         op("patrocinado", False, "Solo si además quiere explicar a fondo un producto o servicio; para anunciar un hecho, la nota rinde más y cuesta menos.")
     return out
@@ -396,25 +405,32 @@ NOTA:
 %s"""
 
 
-def ia(nota, an, modelo=None):
-    key = os.environ.get("ANTHROPIC_API_KEY")
-    if not key:
-        return {"error": "sin ANTHROPIC_API_KEY: solo análisis automático"}
-    base = (os.environ.get("ANTHROPIC_API_URL") or "https://api.anthropic.com").rstrip("/")
+CAIDA = "La revisión con IA no está disponible en este momento. El análisis de arriba sigue siendo válido y puede enviar la nota sin ella."
+
+
+def ia(nota, an, clave=None, pide=None):
+    """Por la pasarela de IA de Vercel, como el resto del portal. Quien mira la página nunca lee un fallo técnico: va al registro."""
+    import redaccion as RD
+    import seo
     texto = "# %s\n## %s\n\n%s" % (nota.get("titulo", ""), nota.get("subtitulo", ""), (nota.get("cuerpo") or "")[:12000])
     av = "; ".join(a["que"] for a in an["avisos"][:10])
-    body = {"model": modelo or os.environ.get("PRENSA_MODELO") or "claude-sonnet-5-5", "max_tokens": 2500,
-            "messages": [{"role": "user", "content": PROMPT % (av, texto)}]}
-    req = urllib.request.Request(base + "/v1/messages", data=json.dumps(body).encode(), method="POST", headers={
-        "x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"})
     try:
-        with urllib.request.urlopen(req, timeout=90) as r:
-            res = json.loads(r.read())
-        txt = "".join(b.get("text", "") for b in res.get("content", []))
-        m = re.search(r"\{.*\}", txt, re.S)
-        return json.loads(m.group(0)) if m else {"error": "respuesta sin JSON"}
-    except (urllib.error.URLError, ValueError) as e:
-        return {"error": "IA no disponible: %s" % e}
+        if not clave:
+            raise RuntimeError("sin acceso a la pasarela de IA")
+        txt = (pide or seo.ia)([{"role": "user", "content": PROMPT % (av, texto)}],
+                               os.environ.get("MODELO_IA") or "anthropic/claude-opus-5.5", clave, 3500, 0.2, 100)[0]
+        d = RD._json_de(txt)
+        lista = lambda k: [str(x).strip() for x in d.get(k) or [] if str(x).strip()][:5] if isinstance(d.get(k), list) else []
+        r = {"titulares": lista("titulares"), "entradilla": str(d.get("entradilla") or ""), "recortada": str(d.get("recortada") or ""),
+             "preguntas_periodista": lista("preguntas_periodista"), "riesgos": lista("riesgos")}
+        if not r["recortada"] or not r["titulares"]:
+            raise ValueError("respuesta incompleta")
+    except Exception as e:  # cualquier fallo de la IA deja la página en pie
+        print("prensa · revisión con IA: %s: %s" % (type(e).__name__, e), file=sys.stderr)
+        return {"error": CAIDA}
+    propuesto = "\n".join(r["titulares"] + [r["entradilla"], r["recortada"]])
+    r["cifras_nuevas"] = sorted(RD.cifras(propuesto) - RD.cifras(texto), key=lambda x: (len(x), x))
+    return r
 
 
 def texto_humano(an, recs):
@@ -448,7 +464,7 @@ def main():
     recs = recomendar(an, aud, [{"nombre": x} for x in (aud or {}).get("nombres_medios", [])], v, a.objetivo)
     out = {"analisis": an, "audiencia": aud, "recomendacion": recs}
     if a.ia:
-        out["ia"] = ia(nota, an)
+        out["ia"] = ia(nota, an, os.environ.get("AI_GATEWAY_API_KEY"))
     print(json.dumps(out, ensure_ascii=False, indent=1) if a.json else texto_humano(an, recs) + (("\n\nIA:\n" + json.dumps(out["ia"], ensure_ascii=False, indent=1)) if a.ia else ""))
 
 
