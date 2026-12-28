@@ -177,6 +177,10 @@
   {
    "path": "/api/iq?a=semanal",
    "schedule": "7 16 * * 3"
+  },
+  {
+   "path": "/api/iq?a=avisos",
+   "schedule": "22 9 * * 1-5"
   }
  ],
  "rewrites": [

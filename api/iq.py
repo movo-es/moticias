@@ -6,7 +6,9 @@ Cambio OpenSpec `transport-iq-suscriptores` (22-12-2026). La lógica está en sr
   GET  /api/iq?a=formulario  opciones del alta y textos de los permisos
   POST /api/iq?a=alta · entrar · enlace · usar
   GET  /api/iq?a=yo · paquete                       con sesión
-  POST /api/iq?a=evento · deseo · salir · baja      con sesión
+  POST /api/iq?a=evento · deseo · perfil · salir · baja      con sesión
+  POST /api/iq?a=sinavisos   quitar los avisos desde el enlace del correo, sin sesión
+  GET  /api/iq?a=avisos      el cron de los avisos de oportunidades (apagado: `transport_iq.para_ti_correo`)
   GET  /api/iq?a=semanal     el cron de los miércoles: informe de altas, uso y deseos al editor jefe
 
 Con `transport_iq.activo` apagado solo contestan `recibir` y `semanal`.
@@ -88,10 +90,14 @@ class handler(BaseHTTPRequestHandler):
 
     def _get(self):
         a, c = self._accion(), IQ.config()
-        if a == "semanal":
+        if a in ("semanal", "avisos"):
             sec = os.environ.get("CRON_SECRET")
             if not sec or not hmac.compare_digest(self.headers.get("Authorization") or "", "Bearer " + sec):
                 raise IQ.Error(401, "Solo el cron.")
+        if a == "avisos":
+            r = IQ.avisar(c)
+            return self._enviar(502 if r.get("fallos") else 200, r)
+        if a == "semanal":
             if not IQ.activo(c):
                 return self._enviar(200, {"ok": True, "nota": "apagado"})
             import menciones as M
@@ -106,10 +112,9 @@ class handler(BaseHTTPRequestHandler):
         if a == "formulario":
             return self._enviar(200, IQ.formulario(c), guardar=900)
         if a == "yo":
-            return self._enviar(200, {"yo": IQ.mis_datos(self._sesion()), "aviso_prueba": c["aviso_prueba"]})
+            return self._enviar(200, {"yo": IQ.mis_datos(self._sesion()), "formulario": IQ.formulario(c), "aviso_prueba": c["aviso_prueba"]})
         if a == "paquete":
-            self._sesion()
-            return self._enviar(200, IQ.para_suscriptor(IQ.paquete()))
+            return self._enviar(200, IQ.para_suscriptor(IQ.paquete(), c, self._sesion()))
         raise IQ.Error(404, "Eso no existe.")
 
     def _post(self):
@@ -132,6 +137,8 @@ class handler(BaseHTTPRequestHandler):
         if a == "usar":
             s, r = IQ.usar_enlace(str(d.get("enlace") or ""), d.get("clave"))
             return self._enviar(200, r, IQ.galleta(s) if s else None)
+        if a == "sinavisos":
+            return self._enviar(200, IQ.sin_avisos(str(d.get("enlace") or ""), c))
         if a == "salir":
             return self._enviar(200, {"ok": True}, IQ.galleta())
         s = self._sesion()
@@ -139,6 +146,8 @@ class handler(BaseHTTPRequestHandler):
             return self._enviar(200, IQ.evento(s, d.get("tipo"), d.get("objeto")))
         if a == "deseo":
             return self._enviar(200, IQ.deseo(s, d.get("texto")))
+        if a == "perfil":
+            return self._enviar(200, IQ.guardar_perfil(s, d, c))
         if a == "baja":
             return self._enviar(200, IQ.baja(s), IQ.galleta())
         raise IQ.Error(404, "Eso no existe.")
