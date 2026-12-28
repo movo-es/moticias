@@ -4,7 +4,7 @@ import copy, os, sys, unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path[:0] = [os.path.join(ROOT, "src")]
-import prensa as PR, prensa_buzon as PB, prensa_valor as PV  # noqa: E402
+import prensa as PR, prensa_buzon as PB, prensa_cliente as PC, prensa_valor as PV  # noqa: E402
 
 
 class BDFalsa:
@@ -40,6 +40,8 @@ class BDFalsa:
         for f in filas if isinstance(filas, list) else [filas]:
             self.n += 1
             f = dict({"id": "u%d" % self.n if tabla == "crm_personas" else self.n}, **f)
+            if tabla == "prensa_envios":
+                f = dict({"estado": "borrador"}, **f)
             if tabla == "prensa_destinatarios":
                 f = dict({"estado": "pendiente", "quitado_at": None, "persona_id": None, "cuenta_id": None}, **f)
             self.t.setdefault(tabla, []).append(f)
@@ -65,7 +67,7 @@ class BDFalsa:
 class Caso(unittest.TestCase):
     def setUp(self):
         self.bd = b = BDFalsa()
-        for m in (PR, PB, PV):
+        for m in (PR, PB, PV, PC):
             m.BD = b
         self.bd_real, sys.modules["bd"] = sys.modules["bd"], b  # prensa_valor la importa al leer
         self.recalcular, PR.recalcular = PR.recalcular, lambda: None
@@ -88,6 +90,7 @@ class Caso(unittest.TestCase):
     def falso_brevo(self, metodo, ruta, cuerpo=None):
         if ruta == "/smtp/email":
             self.enviados.append(cuerpo["to"][0]["email"])
+            self.ultimo = cuerpo
             return {"messageId": "<m%d@brevo.example>" % len(self.enviados)}
         return {"events": self.eventos}
 
@@ -289,6 +292,69 @@ class Buzon(Caso):
             src = f.read()
         self.assertEqual(src.count("Request("), 1)
         self.assertNotRegex(src, r"method=|data=")
+
+
+class NotaDeCliente(Caso):
+    def setUp(self):
+        super().setUp()
+        self.bd.t["prensa_notas"] = [{"id": "2026-12-28-prueba", "cuenta_id": "c1", "titulo": "Autocares Prueba abre una línea de autobús entre Granada y Guadix",
+                                      "nota": {"subtitulo": "Empieza el 12 de enero", "organizacion": "Autocares Prueba, S.L.", "web": "",
+                                               "cuerpo": "La empresa abre una línea con 6 salidas diarias.\n\nLa inversión es de 1,2 millones de euros."},
+                                      "plan": "difusion", "asesor": {"puntuacion": 81}, "estado": "recibida", "recibida_at": "2026-12-28T20:00:00", "envio_id": None, "grupo": False}]
+
+    def preparar(self, correo="yo@casa.example", direccion="prensa.autocaresprueba@amarantia.net"):
+        return PC.preparar_prueba("jefe", "2026-12-28-prueba", correo, "Autocares Prueba", direccion)
+
+    def test_direccion_propuesta(self):
+        for org, esperado in (("Autocares Prueba, S.L.", "prensa.autocaresprueba@amarantia.net"), ("Ñandú Movilidad SAU", "prensa.nandumovilidad@amarantia.net"),
+                              ("Sala Bus S. A.", "prensa.salabus@amarantia.net"), ("", "prensa.nota@amarantia.net")):
+            self.assertEqual(PC.propuesta("c9", org)["correo"], esperado)
+        self.preparar(direccion="prensa.ap@amarantia.net")
+        self.assertEqual(PC.propuesta("c1", "Autocares Prueba")["correo"], "prensa.ap@amarantia.net")
+
+    def test_prueba_sale_del_cliente_y_no_nombra_moticias(self):
+        eid = self.preparar()
+        self.assertEqual(self.enviados, [])
+        self.assertIsNone(self.bd.t["prensa_notas"][0]["envio_id"])
+        self.assertTrue(PR.envio(eid)["en_pruebas"])
+        PR.enviar("jefe", eid, "https://x.example", 1)
+        self.assertEqual(self.enviados, ["yo@casa.example"])
+        c = self.ultimo
+        self.assertEqual(c["sender"], {"name": "Autocares Prueba", "email": "prensa.autocaresprueba@amarantia.net"})
+        self.assertEqual(c["replyTo"], {"email": "redaccion@moticias.com"})
+        self.assertNotIn("MOTICIAS", c["htmlContent"] + c["subject"])
+        self.assertIn("1,2 millones", c["htmlContent"])
+        self.assertIn("dese de baja", c["htmlContent"])
+
+    def test_en_pruebas_no_sale_a_ningun_medio(self):
+        eid = self.preparar()
+        for d in ({"correo": "ana@uno.example"}, {"correo": "avisos@dos.example", "prueba": True}):
+            with self.assertRaisesRegex(ValueError, "en pruebas"):
+                PR.anadir("jefe", eid, d)
+        with self.assertRaisesRegex(ValueError, "base de prensa"):
+            self.preparar("ana@uno.example")
+        for x in ({"persona_id": "p1", "cuenta_id": "m1", "correo": "ana@uno.example"}, {"correo": "avisos@dos.example"}):  # aunque se cuele en la base
+            f = self.bd.insertar("prensa_destinatarios", dict(x, envio_id=eid))[0]
+            with self.assertRaisesRegex(ValueError, "No se ha enviado nada"):
+                PR.enviar("jefe", eid, "https://x.example")
+            self.bd.t["prensa_destinatarios"] = [y for y in self.bd.t["prensa_destinatarios"] if y["id"] != f["id"]]
+        self.assertEqual(self.enviados, [])
+        self.assertEqual(next(e for e in self.bd.t["prensa_envios"] if e["id"] == eid).get("estado", "borrador"), "borrador")
+
+    def test_remitente_que_no_vale(self):
+        self.preparar()
+        for dire, dice in (("prensa.x@gmail.com", "autorizar"), ("hola@amarantia.net", "empieza por"), ("prensa@amarantia.net", "nombre del cliente"),
+                           ("prensa.ñu@amarantia.net", "válida"), ("prensa.a b@amarantia.net", "válida")):
+            with self.assertRaisesRegex(ValueError, dice):
+                self.preparar(direccion=dire)
+        with self.assertRaisesRegex(ValueError, "otro cliente"):
+            PC.validar("c2", "Otro", "prensa.autocaresprueba@amarantia.net")
+
+    def test_lo_de_moticias_sigue_igual(self):
+        self.enviar()
+        self.assertEqual(self.ultimo["sender"]["email"], "redaccion@moticias.com")
+        self.assertNotIn("replyTo", self.ultimo)
+        self.assertIn("Responsable: Avionline S.L. (MOTICIAS)", self.ultimo["htmlContent"])
 
 
 if __name__ == "__main__":

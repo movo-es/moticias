@@ -30,6 +30,13 @@ CFG = V["prensa"]
 
 
 def nueva(ruta_md, organizacion, web="", grupo=False, embargo=None, nid=None, texto=None):
+    nota = montar(texto, organizacion, web, grupo, embargo, nid, ruta_md)
+    P.guardar_nota(nota)
+    return nota
+
+
+def montar(texto, organizacion, web="", grupo=False, embargo=None, nid=None, ruta_md=None):
+    """La nota con sus ejes y huellas, sin guardarla en ningún sitio."""
     tx = Taxonomia()
     n = A.partir_md(texto) if texto is not None else A.leer_nota(ruta_md)
     ps = A.parrafos(n["cuerpo"])
@@ -43,8 +50,12 @@ def nueva(ruta_md, organizacion, web="", grupo=False, embargo=None, nid=None, te
             "modo": ejes["modo"], "submodo": ejes["submodo"], "temas": ejes["temas"], "territorios": ejes["territorios"],
             "taxonomia_manual": False, "ghost": None, "tipo_contenido": "nota_de_prensa"}
     nota["huellas"] = I.huellas(nota)
-    P.guardar_nota(nota)
     return nota
+
+
+def texto_de(ped):
+    x = ped.get("nota") or {}
+    return "# %s\n%s\n\n%s" % (ped["titulo"], ("## " + x["subtitulo"]) if x.get("subtitulo") else "", x.get("cuerpo") or "")
 
 
 def desde_pedido(nid):
@@ -54,8 +65,7 @@ def desde_pedido(nid):
     if not ped:
         raise SystemExit("No hay pedido %s en la base." % nid)
     x = ped.get("nota") or {}
-    texto = "# %s\n%s\n\n%s" % (ped["titulo"], ("## " + x["subtitulo"]) if x.get("subtitulo") else "", x.get("cuerpo") or "")
-    n = nueva(None, x.get("organizacion") or "", x.get("web") or "", ped.get("grupo"), ped.get("embargo_hasta"), nid=nid, texto=texto)
+    n = nueva(None, x.get("organizacion") or "", x.get("web") or "", ped.get("grupo"), ped.get("embargo_hasta"), nid=nid, texto=texto_de(ped))
     ver = ped.get("verificacion") or {}
     n["verificado_emisor"] = bool(ver.get("dominio_corporativo") or ver.get("correo_confirmado"))
     P.guardar_nota(n)

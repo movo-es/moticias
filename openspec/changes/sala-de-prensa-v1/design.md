@@ -48,7 +48,7 @@ Determinista (siempre, sin coste, sin red): longitud del titular, entradilla (¿
 
 Noticiabilidad (0–30): hay hecho fechado; hay cifra (importe, viajeros, plazas, kilómetros, flota, empleo); interviene una administración o hay contrato, concesión o norma; afecta a usuarios o al sector más allá de la empresa; es primero o único (si lo prueba); coincide con un tema con actividad reciente en MOTICIAS. Lo noticiable lo decide el hecho, no el adjetivo.
 
-Con `ANTHROPIC_API_KEY`: segunda pasada que devuelve titular y entradilla alternativos, versión recortada y las tres preguntas que hará un periodista. Instrucción cerrada: no añadir hechos, cifras ni citas; marcar `[DATO]`.
+Por la pasarela de IA de Vercel, sin clave propia (28-12-2026): segunda pasada que devuelve titular y entradilla alternativos, versión recortada y las tres preguntas que hará un periodista. Instrucción cerrada: no añadir hechos, cifras ni citas; marcar `[DATO]`.
 
 Recomendador: cuenta destinatarios reales que pasan las puertas 2 y 3 por tipo, y medios del catálogo para esos ejes. Reglas, en este orden: (a) si la nota es promoción de producto sin hecho → contenido patrocinado o nada; (b) si puntuación < 60 → arreglos y Publicación; (c) si destinatarios < mínimo del plan → Publicación y decirlo con el número; (d) si ámbito local → Difusión solo si hay medios de ese territorio; (e) Plus solo si hay interés regional o estatal y ≥ 30 destinatarios. Publicidad solo si el objetivo declarado es presencia sostenida. Cada recomendación lleva su porqué en una frase.
 

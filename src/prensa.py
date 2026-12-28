@@ -18,6 +18,7 @@ import datetime, hashlib, hmac, html, json, os, re, sys, urllib.error, urllib.pa
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import bd as BD  # noqa: E402
 import prensa_buzon as PB  # noqa: E402
+import prensa_cliente as PC  # noqa: E402
 
 TIPOS_MEDIO = {
     "generalista": "Generalista", "economico": "Económico", "b2b_sector": "B2B del sector", "b2b_otro_sector": "B2B de otro sector",
@@ -111,8 +112,15 @@ def resumen():
             "coberturas": sum(f.get("coberturas") or 0 for f in filas), "tipos": tipos,
             "respuestas": respuestas_sin_ver(), "devueltas": devueltas(), "buzon": PB.estado(),
             "envios": BD.leer("prensa_envios", select="id,tipo,asunto,estado,creado_at,enviado_at,creado_por", order="id.desc", limit="15"),
-            "ensayos": ensayos(),
+            "ensayos": ensayos(), "notas": notas_recibidas(),
             "cfg": {"tipos": TIPOS_MEDIO, "ambitos": AMBITOS, "roles": ROLES, "envios": TIPOS_ENVIO, "colaboracion": COLABORACION}}
+
+
+def notas_recibidas():
+    try:
+        return PC.recibidas()
+    except BD.ErrorBD:  # sin la tabla de la sala de prensa, el resto de la pestaña sigue
+        return []
 
 
 def ensayos():
@@ -396,7 +404,7 @@ def crear_envio(quien, d):
 
 
 def _borrador(eid):
-    e = BD.leer("prensa_envios", select="id,estado,tipo", id="eq.%d" % int(eid or 0))
+    e = BD.leer("prensa_envios", select="id,estado,tipo,remite_correo", id="eq.%d" % int(eid or 0))
     if not e:
         raise ValueError("envío no encontrado")
     if e[0]["estado"] not in ("borrador", "aprobado"):
@@ -451,6 +459,8 @@ def anadir(quien, eid, d):
     motivo = apartadas().get(correo)
     if motivo:
         raise ValueError("no se puede añadir: %s" % motivo)
+    if e.get("remite_correo") and not PC.CFG["real"] and (not d.get("prueba") or PC.en_la_base(correo)):
+        raise ValueError("los envíos de clientes están en pruebas: añade solo una dirección tuya, con «Añadir una dirección mía»")
     ya = BD.leer("prensa_destinatarios", select="id,quitado_at", envio_id="eq.%d" % e["id"], correo="eq." + correo)
     if ya:
         if not ya[0].get("quitado_at"):
@@ -498,7 +508,8 @@ def envio(eid):
     for x in dest:
         k = "quitado" if x.get("quitado_at") else x["estado"]
         est[k] = est.get(k, 0) + 1
-    return {"envio": e[0], "destinatarios": dest, "estados": est,
+    return {"envio": e[0], "destinatarios": dest, "estados": est, "remite": remitente(e[0]), "responder_a": responder_a(e[0]),
+            "en_pruebas": bool(e[0].get("remite_correo") and not PC.CFG["real"]),
             "respuestas": BD.leer("prensa_respuestas", select=PB.CAMPOS + ",crm_cuentas(nombre)", envio_id="eq.%d" % int(eid), order="recibido_at.desc", limit="200")}
 
 
@@ -541,13 +552,21 @@ def _html(e, nombre, baja_url):
     if e["tipo"] == "invitacion_suscripcion":
         extra += '<p><a href="%s" style="display:inline-block;background:#111;color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none">Suscribirme gratis a MOTICIAS</a></p>' % SUSCRIBIRSE
     etiqueta = {"nota_de_prensa": "Nota de prensa", "comunicado": "Comunicado", "noticia": "MOTICIAS · Noticia"}.get(e["tipo"], "MOTICIAS")
+    if e.get("remite_correo"):  # nota de un cliente: habla él, no MOTICIAS
+        cliente = html.escape(e.get("remite_nombre") or "")
+        etiqueta += " · " + cliente
+        extra = '<p><a href="%s">Leer la nota completa</a></p>' % html.escape(e["pieza_url"]) if e.get("pieza_url") else ""
+        pie = ("Recibe este correo como profesional de la información por su relación con el transporte y la movilidad. Nota de %s, enviada por su cuenta por "
+               "Avionline S.L., responsable del envío. Si no quiere recibir más notas de prensa") % cliente
+    else:
+        pie = ("Recibe este correo como profesional de la información por su relación con el transporte y la movilidad. Responsable: Avionline S.L. (MOTICIAS). "
+               "Si no quiere recibir más comunicaciones de MOTICIAS")
     return ('<div style="font:16px/1.5 Arial,Helvetica,sans-serif;color:#141414;max-width:640px">'
             '<p style="font:12px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#6b6f6c">%s</p>'
             '<p>%s</p><p>%s</p>%s'
             '<hr style="border:0;border-top:1px solid #e3e4e1;margin:24px 0">'
-            '<p style="font:12px Arial,sans-serif;color:#6b6f6c">Recibe este correo como profesional de la información por su relación con el '
-            'transporte y la movilidad. Responsable: Avionline S.L. (MOTICIAS). Si no quiere recibir más comunicaciones de MOTICIAS, '
-            '<a href="%s">dese de baja aquí</a>: no volveremos a escribirle.</p></div>') % (etiqueta, saludo, cuerpo, extra, html.escape(baja_url))
+            '<p style="font:12px Arial,sans-serif;color:#6b6f6c">%s, <a href="%s">dese de baja aquí</a>: no volveremos a escribirle.</p></div>') % (
+                etiqueta, saludo, cuerpo, extra, pie, html.escape(baja_url))
 
 
 def _brevo(metodo, ruta, cuerpo=None):
@@ -570,6 +589,14 @@ def _remitente():
     return {"name": m.group(1), "email": m.group(2)} if m else {"email": r.strip()}
 
 
+def remitente(e):
+    return {"name": e["remite_nombre"], "email": e["remite_correo"]} if e.get("remite_correo") else _remitente()
+
+
+def responder_a(e):
+    return PC.responder_a() if e.get("remite_correo") else os.environ.get("PRENSA_RESPONDER_A") or _remitente()["email"]
+
+
 def enviar(quien, eid, base, visto=None):
     """Aprueba y envía por Brevo (correo transaccional, uno por destinatario, con su enlace de baja). Solo el editor jefe."""
     datos = envio(eid)
@@ -583,6 +610,9 @@ def enviar(quien, eid, base, visto=None):
         raise ValueError("no queda nadie en la lista")
     if visto is not None and int(visto) != len(pend):
         raise ValueError("la lista ha cambiado: ahora son %d destinatarios. Vuelve a abrir el envío y repásala" % len(pend))
+    if e.get("remite_correo"):
+        PC.validar(e.get("por_cuenta_de"), e.get("remite_nombre"), e["remite_correo"])
+        PC.puerta(pend)
     BD.actualizar("prensa_envios", {"id": "eq.%d" % e["id"]}, {"estado": "aprobado", "aprobado_por": quien, "aprobado_at": ahora()})
     nombres = {x["id"]: ((x.get("crm_personas") or {}).get("nombre")) for x in datos["destinatarios"]}
     # «No contactar» puede haberse puesto después del borrador: se vuelve a comprobar.
@@ -590,7 +620,7 @@ def enviar(quien, eid, base, visto=None):
     dev, no = {x["correo"] for x in devueltas()}, apartadas()
     ok = err = 0
     con_envio = set()
-    remitente, tag = _remitente(), "prensa-%d" % e["id"]
+    sale_de, contestan_a, tag = remitente(e), responder_a(e), "prensa-%d" % e["id"]
     for x in pend:
         c = x["correo"].lower()
         if c in dev:  # se supo después de preparar el borrador
@@ -599,11 +629,11 @@ def enviar(quien, eid, base, visto=None):
         if x.get("persona_id") in bloqueados or c in no:
             BD.actualizar("prensa_destinatarios", {"id": "eq.%d" % x["id"]}, {"estado": "baja", "detalle": "No contactar"})
             continue
-        cuerpo = {"sender": remitente, "to": [{"email": x["correo"]}], "subject": e["asunto"], "tags": [tag, "prensa", e["tipo"]],
+        cuerpo = {"sender": sale_de, "to": [{"email": x["correo"]}], "subject": e["asunto"], "tags": [tag, "prensa", e["tipo"]],
                   "htmlContent": _html(e, nombres.get(x["id"]), enlace_baja(base, x.get("persona_id"), x["correo"])),
                   "headers": {"List-Unsubscribe": "<%s>" % enlace_baja(base, x.get("persona_id"), x["correo"])}}
-        if os.environ.get("PRENSA_RESPONDER_A"):
-            cuerpo["replyTo"] = {"email": os.environ["PRENSA_RESPONDER_A"]}
+        if contestan_a != sale_de["email"]:
+            cuerpo["replyTo"] = {"email": contestan_a}
         try:
             r = _brevo("POST", "/smtp/email", cuerpo)
             BD.actualizar("prensa_destinatarios", {"id": "eq.%d" % x["id"]}, {"estado": "enviado", "at": ahora(), "detalle": (r.get("messageId") or "")[:300] or None})
