@@ -28,6 +28,8 @@
    10. Ediciones especiales co-branded (cambio ediciones-co-branded, 5-12-2026): la entrada temporal del menú («Noticias
        Feriabus» hasta el último día de la feria) y, en la página de la edición, las etiquetas del formulario y la prueba del
        consentimiento. Las cajas de un mismo «reparto» (Movenbus y Feriabus) se reparten los huecos a partes iguales.
+   14. Buscador (cambio lupa-en-la-cabecera, 28-12-2026): la lupa de la cabecera, en el móvil y en el ordenador. El cuadro y la
+       búsqueda viven en sitio/buscador.js, que solo se descarga al pulsarla.
    Sin dependencias; si algo falla, el sitio sigue igual. */
 (function () {
   "use strict";
@@ -887,4 +889,30 @@
       r.temas.map(function (x) { return "<li>" + E(x) + "</li>"; }).join("") + '<li class="t">' + E(r.ritmo) + '</li></ul><a class="b" href="' + E(alta) + '">' + E(r.boton) + "</a><small>" + E(r.nota) + "</small>";
     rail.insertBefore(c, rail.firstChild);
   }
+  // ---------- 14. Buscador: la lupa de la cabecera (cambio lupa-en-la-cabecera, 28-12-2026) ----------
+  // Dos botones y se ve uno: en el ordenador, un campo ancho junto al logotipo; en el móvil, la lupa junto a «Suscríbete».
+  (function () {
+    var marca = d.querySelector("header.masthead .brand"), dcha = d.querySelector(".topbar .right");
+    if (!marca || !dcha || typeof HTMLDialogElement !== "function") return;
+    css.textContent += ".mtx-lupa{display:inline-flex;align-items:center;justify-content:center;cursor:pointer;font-family:inherit}.mtx-lupa svg{flex:none}.mtx-lupa:focus-visible{outline:3px solid #F26A1B;outline-offset:2px}" +
+      ".mtx-lupa.an{flex:0 1 330px;min-width:150px;margin:0 auto;height:46px;justify-content:flex-start;gap:10px;padding:0 16px;border:2px solid #0033A1;border-radius:999px;background:#fff;color:#0033A1;font-size:15px;font-weight:600;text-align:left;white-space:nowrap}.mtx-lupa.an:hover{background:#eef3ff}" +
+      ".mtx-lupa.mo{display:none;flex:none;position:relative;width:34px;height:34px;padding:0;border:0;border-radius:50%;background:#fff;color:#0033A1}.mtx-lupa.mo::after{content:'';position:absolute;inset:-5px}" +
+      "@media(max-width:860px){.mtx-lupa.an{display:none}.mtx-lupa.mo{display:inline-flex}.topbar .right{flex-wrap:nowrap;gap:10px;flex:none}.topbar .left{min-width:0}}@media(max-width:360px){.topbar .wrap{gap:8px}.topbar .right{gap:8px}.topbar a.btn{padding:3px 9px}}";
+    var ico = '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>';
+    var carga = null;
+    var abre = function () {
+      if (window.MTX_BUSCADOR) { window.MTX_BUSCADOR.abre(); return; }
+      if (carga) return;
+      carga = d.createElement("script"); carga.src = API + "/sitio/buscador.js";
+      carga.onload = function () { if (window.MTX_BUSCADOR) window.MTX_BUSCADOR.abre(); };
+      carga.onerror = function () { carga.remove(); carga = null; location.hash = "#/search"; };  // sin nuestro buscador, el de Ghost
+      d.head.appendChild(carga);
+    };
+    var boton = function (clase, texto) {
+      var b = d.createElement("button"); b.type = "button"; b.className = "mtx-lupa " + clase; b.setAttribute("aria-haspopup", "dialog");
+      b.setAttribute("aria-label", "Buscar en MOTICIAS"); b.innerHTML = ico + texto; b.onclick = abre; return b;
+    };
+    marca.insertBefore(boton("an", "<span>Buscar en MOTICIAS</span>"), marca.querySelector(".side"));
+    dcha.insertBefore(boton("mo", ""), dcha.querySelector("a.solid") || dcha.lastElementChild);
+  })();
 })();
