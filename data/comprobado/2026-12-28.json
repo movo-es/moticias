@@ -120,6 +120,42 @@
      "resultado": "conforme"
     }
    ]
+  },
+  {
+   "modelo": "fable",
+   "consultado": "2026-12-28T14:30",
+   "id": "air-europa-cancela-la-habana-28-y-29-la-easa-aconseja-evitar-q4wn",
+   "titular": "Air Europa cancela La Habana el 28 y el 29; la EASA aconseja no volar sobre Cuba hasta el 4 de enero",
+   "tipo": "gran noticia",
+   "resultado": "sin comprobar",
+   "decision": "publicada",
+   "motivo": "El boletín de la EASA, el aviso de la FAA y el anuncio de Air Europa no se pudieron abrir en su versión de hoy. Los datos coinciden con dos agencias de noticias y se publican atribuidos, con la limitación dicha en la nota. Se quitó el número del aviso de la FAA.",
+   "datos": [
+    {
+     "dato": "Air Europa cancela Madrid–La Habana el 28 y el 29 de diciembre",
+     "fuente": "https://www.eldiario.es/economia/air-europa-cancela-vuelos-madrid-habana-lunes-martes-ataque-eeuu_1_13762087.html",
+     "leido": "EFE lo publica así; la web de la aerolínea, en copia del 27-12, aún no lo recoge.",
+     "resultado": "sin comprobar"
+    },
+    {
+     "dato": "La EASA recomienda no volar en el espacio aéreo controlado desde La Habana, a todas las altitudes, hasta el 4 de enero de 2027",
+     "fuente": "https://www.infobae.com/america/agencias/2026/12/28/la-agencia-europea-de-seguridad-aerea-recomienda-no-volar-sobre-cuba-hasta-el-4-de-enero/",
+     "leido": "EFE lo publica así y añade que no es una prohibición formal; el boletín no se pudo abrir.",
+     "resultado": "sin comprobar"
+    },
+    {
+     "dato": "La FAA prohíbe operar a los suyos el 28 de diciembre de 07:00 a 19:00 UTC",
+     "fuente": "https://aerocorner.com/news/faa-cuba-airspace-ban-us-strike-december-28/",
+     "leido": "El medio lo publica así; la lista pública de la FAA aún no lo recogía.",
+     "resultado": "sin comprobar"
+    },
+    {
+     "dato": "Iberia, suspendida hasta el 30 de junio de 2027; Air Europa, única española con vuelos",
+     "fuente": "https://www.infobae.com/america/agencias/2026/12/28/amp-el-ataque-de-estados-unidos-a-la-habana-golpea-a-una-cuba-ya-abandonada-por-las-hoteleras-espanolas/",
+     "leido": "Europa Press lo publica así.",
+     "resultado": "sin comprobar"
+    }
+   ]
   }
  ]
 }

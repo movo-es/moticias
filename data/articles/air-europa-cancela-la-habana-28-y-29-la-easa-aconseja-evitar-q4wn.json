@@ -1,0 +1,197 @@
+{
+ "actors": "Air Europa, la Agencia Europea de Seguridad Aérea (EASA), la autoridad de aviación de Estados Unidos (FAA), Iberia, World2Fly y el grupo Lufthansa.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Air Europa ha [cancelado los vuelos entre Madrid y La Habana](https://www.eldiario.es/economia/air-europa-cancela-vuelos-madrid-habana-lunes-martes-ataque-eeuu_1_13762087.html) del lunes 28 y el martes 29 de diciembre. Lo publica EFE. La decisión llega tras el [ataque aéreo de Estados Unidos](https://www.infobae.com/america/agencias/2026/12/28/amp-el-ataque-de-estados-unidos-a-la-habana-golpea-a-una-cuba-ya-abandonada-por-las-hoteleras-espanolas/) de este lunes contra instalaciones militares y un astillero en el puerto de la capital cubana.\n\nLa compañía dice seguir las indicaciones de la Agencia Europea de Seguridad Aérea (EASA). El organismo [recomienda no volar, a ninguna altitud, en el espacio aéreo que se controla desde La Habana](https://www.infobae.com/america/agencias/2026/12/28/la-agencia-europea-de-seguridad-aerea-recomienda-no-volar-sobre-cuba-hasta-el-4-de-enero/). El aviso vale hasta el 4 de enero de 2027, salvo que se revise antes.\n\n## Un consejo, no un cierre\n\nLa EASA no prohíbe volar: cada compañía decide. La agencia considera alto el riesgo de que un avión civil sea identificado por error.\n\nEstados Unidos sí ha prohibido operar a los suyos. Según [medios de aviación](https://aerocorner.com/news/faa-cuba-airspace-ban-us-strike-december-28/), el aviso de su autoridad de aviación, la FAA, abarca todas las altitudes de la región de La Habana y rige el lunes de 8.00 a 20.00, hora peninsular española. No obliga a las aerolíneas de otros países.\n\nA primera hora de la tarde, el espacio aéreo cubano [seguía abierto a las compañías extranjeras](https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/central-america-and-caribbean/caribbean/flights-to-cuba-cancelled-and-rescheduled-after-us-military-operation-in-havana_a6b325d865854ea63b1483a85). El grupo Lufthansa, que lo cruza en otras rutas, ha dejado de hacerlo durante al menos 24 horas.\n\n## La última española\n\nAir Europa es [la única aerolínea española que vuela a Cuba](https://www.infobae.com/america/agencias/2026/12/28/air-europa-unica-aerolinea-espanola-que-opera-a-la-habana-mantiene-ruta-pero-no-descarta-ajustes/), con cinco frecuencias semanales. Ya operaba con dificultades: por la falta de combustible en la isla, el vuelo de vuelta [hace escala para repostar en Punta Cana](https://www.aireuropa.com/es/es/aea/comunicados/anuncios.html), en la República Dominicana.\n\nIberia tiene la ruta [suspendida hasta el 30 de junio de 2027](https://www.infobae.com/america/agencias/2026/12/28/amp-el-ataque-de-estados-unidos-a-la-habana-golpea-a-una-cuba-ya-abandonada-por-las-hoteleras-espanolas/). World2Fly también la había dejado, por la escasez de combustible y la caída de la demanda. Las dos decisiones son anteriores al ataque.\n\n## Si tenía billete\n\nAir Europa ofrece flexibilidad para cambiar las reservas; no hemos podido leer las condiciones. Ante una cancelación, la Agencia Estatal de Seguridad Aérea (AESA) recuerda que el viajero puede elegir entre [el reembolso en siete días o un transporte alternativo](https://www.seguridadaerea.gob.es/en/ambitos/derechos-de-los-pasajeros/competencia-en-derechos-de-los-pasajeros/competencia-de-aesa/cancelaciones), y que la aerolínea debe atenderlo mientras espera.\n\nLa indemnización es otra cosa. La compañía no la paga si demuestra circunstancias extraordinarias, y AESA cita entre ellas [la inestabilidad política y los riesgos para la seguridad](https://www.seguridadaerea.gob.es/es/noticias/aesa-te-recuerda-tus-derechos-si-esta-navidad-te-cancelan-o-se-retrasa-tu-vuelo).\n",
+ "campaign": null,
+ "date": "2026-12-28",
+ "deadline": null,
+ "doc_ref": null,
+ "event_date": "2026-12-28",
+ "extra": true,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 23.14,
+  "lon": -82.36,
+  "place": "La Habana, Cuba"
+ },
+ "id": "air-europa-cancela-la-habana-28-y-29-la-easa-aconseja-evitar-q4wn",
+ "image": {
+  "alt": "Boeing 787 Dreamliner de Air Europa, matrícula EC-MNS, en el aeropuerto de Ámsterdam-Schiphol (imagen de archivo)",
+  "credit": "Ian A Gratton",
+  "license": "CC BY 2.0",
+  "orig_src": "/_blob/ad77cd198385f2973d68961de8d5392f",
+  "source": "https://www.flickr.com/photos/60911558@N04/47117510174",
+  "src": "img/b-ad77cd198385f2973d68961de8d5392f.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Vuelos cancelados",
+   "source": "EFE en elDiario.es, 28-12-2026",
+   "value": "Madrid–La Habana, 28 y 29 de diciembre"
+  },
+  {
+   "label": "Frecuencia habitual de Air Europa",
+   "source": "EFE en Infobae, 28-12-2026",
+   "value": "5 vuelos semanales"
+  },
+  {
+   "label": "Recomendación de la EASA",
+   "source": "EFE en Infobae, 28-12-2026",
+   "value": "Hasta el 4 de enero de 2027, a todas las altitudes"
+  },
+  {
+   "label": "Prohibición de la FAA a sus operadores",
+   "source": "Aerocorner, 28-12-2026",
+   "value": "Lunes 28, de 8.00 a 20.00 (hora peninsular)"
+  },
+  {
+   "label": "Iberia, Madrid–La Habana",
+   "source": "Europa Press en Infobae, 28-12-2026",
+   "value": "Suspendida hasta el 30 de junio de 2027"
+  }
+ ],
+ "key_fact": "Sin vuelos de Air Europa entre Madrid y La Habana el 28 y el 29 de diciembre",
+ "kicker": "Aerolíneas · Cuba",
+ "kind": "noticia",
+ "medio": "aire",
+ "modo": "aire",
+ "modos": [
+  "aerolineas"
+ ],
+ "next": "Falta saber si Air Europa vuela a partir del miércoles 30. El 4 de enero vence la recomendación de la EASA, que puede revisarla antes.",
+ "published_at": "2026-12-28T14:35:00+01:00",
+ "published_time": "14:35",
+ "reg_kind": null,
+ "relevance": "ALTA",
+ "relevance_for": "Viajeros con billete a Cuba, agencias y turoperadores, aerolíneas con rutas al Caribe y gestores de viajes de empresa.",
+ "review_note": "No hemos podido abrir el boletín de la EASA ni el aviso de la FAA: su contenido procede de dos agencias de noticias y de medios de aviación que los citan. La página de avisos de Air Europa, en la versión que hemos leído, es anterior a la cancelación, que tomamos de EFE. La situación puede cambiar en horas: conviene confirmar cada vuelo con la compañía.",
+ "risk": "rutinaria",
+ "section": "aire",
+ "seo_description": "Air Europa cancela Madrid-La Habana el 28 y 29 de diciembre. Qué recomienda la EASA hasta el 4 de enero y qué puede pedir quien tiene billete.",
+ "seo_title": "Vuelos a Cuba: Air Europa cancela el 28 y 29 de diciembre",
+ "sources": [
+  {
+   "accessed": "2026-12-28",
+   "kind": "medio",
+   "outlet": "elDiario.es (EFE)",
+   "published": "2026-12-28",
+   "title": "Air Europa cancela sus vuelos entre Madrid y La Habana de este lunes y martes tras el ataque de EEUU",
+   "url": "https://www.eldiario.es/economia/air-europa-cancela-vuelos-madrid-habana-lunes-martes-ataque-eeuu_1_13762087.html"
+  },
+  {
+   "accessed": "2026-12-28",
+   "kind": "medio",
+   "outlet": "Infobae (EFE)",
+   "published": "2026-12-28",
+   "title": "La Agencia europea de seguridad aérea recomienda no volar sobre Cuba hasta el 4 de enero",
+   "url": "https://www.infobae.com/america/agencias/2026/12/28/la-agencia-europea-de-seguridad-aerea-recomienda-no-volar-sobre-cuba-hasta-el-4-de-enero/"
+  },
+  {
+   "accessed": "2026-12-28",
+   "kind": "medio",
+   "outlet": "Infobae (EFE)",
+   "published": "2026-12-28",
+   "title": "Air Europa, única aerolínea española que opera a La Habana, mantiene ruta pero no descarta ajustes",
+   "url": "https://www.infobae.com/america/agencias/2026/12/28/air-europa-unica-aerolinea-espanola-que-opera-a-la-habana-mantiene-ruta-pero-no-descarta-ajustes/"
+  },
+  {
+   "accessed": "2026-12-28",
+   "kind": "medio",
+   "outlet": "Infobae (Europa Press)",
+   "published": "2026-12-28",
+   "title": "El ataque de Estados Unidos a La Habana golpea a una Cuba ya abandonada por las hoteleras españolas",
+   "url": "https://www.infobae.com/america/agencias/2026/12/28/amp-el-ataque-de-estados-unidos-a-la-habana-golpea-a-una-cuba-ya-abandonada-por-las-hoteleras-espanolas/"
+  },
+  {
+   "accessed": "2026-12-28",
+   "kind": "medio",
+   "outlet": "Aviacionline",
+   "published": "2026-12-28",
+   "title": "Flights to Cuba cancelled and rescheduled after US military operation in Havana (en inglés)",
+   "url": "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/central-america-and-caribbean/caribbean/flights-to-cuba-cancelled-and-rescheduled-after-us-military-operation-in-havana_a6b325d865854ea63b1483a85"
+  },
+  {
+   "accessed": "2026-12-28",
+   "kind": "medio",
+   "outlet": "Aerocorner",
+   "published": "2026-12-28",
+   "title": "FAA Cuba Airspace Ban After Havana Strike (en inglés)",
+   "url": "https://aerocorner.com/news/faa-cuba-airspace-ban-us-strike-december-28/"
+  },
+  {
+   "accessed": "2026-12-28",
+   "kind": "oficial",
+   "outlet": "AESA",
+   "published": "2025-07-28",
+   "title": "Cancelaciones: derechos de los pasajeros (en inglés; versión del 28-07-2025)",
+   "url": "https://www.seguridadaerea.gob.es/en/ambitos/derechos-de-los-pasajeros/competencia-en-derechos-de-los-pasajeros/competencia-de-aesa/cancelaciones"
+  },
+  {
+   "accessed": "2026-12-28",
+   "kind": "oficial",
+   "outlet": "AESA",
+   "published": "2019-12-13",
+   "title": "AESA te recuerda tus derechos si esta Navidad te cancelan o se retrasa tu vuelo",
+   "url": "https://www.seguridadaerea.gob.es/es/noticias/aesa-te-recuerda-tus-derechos-si-esta-navidad-te-cancelan-o-se-retrasa-tu-vuelo"
+  },
+  {
+   "kind": "oficial",
+   "outlet": "Air Europa",
+   "title": "Comunicados y anuncios (versión del 27-12-2026: escala de repostaje en Punta Cana)",
+   "url": "https://www.aireuropa.com/es/es/aea/comunicados/anuncios.html",
+   "published": "2026-12-27",
+   "accessed": "2026-12-28"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "aerolineas",
+ "subsector": "aéreo",
+ "subtitle": "Es la única aerolínea española que mantenía la ruta. La recomendación europea llega tras el ataque de Estados Unidos en el puerto de la capital cubana",
+ "summary": "Air Europa ha cancelado sus vuelos entre Madrid y La Habana del lunes 28 y el martes 29 de diciembre, tras el ataque de Estados Unidos contra instalaciones del puerto de la capital cubana. Sigue el consejo de la Agencia Europea de Seguridad Aérea (EASA), que recomienda evitar el espacio aéreo controlado desde La Habana hasta el 4 de enero. Es una recomendación, no una prohibición.",
+ "tags": [
+  "Air Europa",
+  "Cuba",
+  "La Habana",
+  "EASA",
+  "FAA",
+  "Iberia",
+  "World2Fly",
+  "zonas de conflicto"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "seguridad",
+  "empresas"
+ ],
+ "territorios": [
+  "pt-iberoamerica",
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-28",
+   "text": "Ataque de Estados Unidos en el puerto de La Habana, recomendación de la EASA y cancelación de Air Europa"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "Segundo día sin vuelos de Air Europa entre Madrid y La Habana"
+  },
+  {
+   "date": "2027-01-04",
+   "text": "Vence la recomendación de la EASA, salvo revisión anterior"
+  },
+  {
+   "date": "2027-06-30",
+   "text": "Fin previsto de la suspensión de Iberia"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Air Europa cancela La Habana el 28 y el 29; la EASA aconseja no volar sobre Cuba hasta el 4 de enero",
+ "why": "Air Europa era la última aerolínea española con vuelos a Cuba. Mientras no los retome, ninguna compañía española une los dos países."
+}
