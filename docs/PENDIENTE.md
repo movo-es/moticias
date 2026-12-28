@@ -4,6 +4,7 @@ Lista de pendientes del proyecto (norma del centro, 07-12-2026): al fusionar un 
 
 ## Para mirar en el sitio real (Rainer o el equipo)
 - Doble comprobación con Fable: mirar el 29 y el 30-12-2026 cuánto tarda, cuántos tokens gasta y qué corrige; si deja a Rainer sin tokens, se quita (de `doble-comprobacion`).
+- «Proponer un tema» (de `proponer-tema`): sin probar con una cuenta de suscriptor, con la IA de verdad ni con los correos reales. Rainer propone un tema desde la lupa de https://www.moticias.com/ y se mira en la base el tema, su encargo y, al publicarse, el aviso.
 - Categoría común de cada rol en «Equipo»: https://app.moticias.com/gestor/?vista=equipo (de `categorias-de-roles`).
 - Icono de la cuenta arriba a la derecha y «Contraseña»: https://app.moticias.com/gestor/ (de `cuenta-siempre-visible`).
 - «¿Has olvidado tu contraseña?»: pedir el enlace una vez y comprobar que llega el correo (de `recuperar-contrasena`).
