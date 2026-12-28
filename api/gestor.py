@@ -3577,7 +3577,7 @@ class handler(BaseHTTPRequestHandler):
                 pass
             txt = ("Hecho: no volverá a recibir correos de MOTICIAS." if ok else "El enlace no es válido. Escriba a redaccion@moticias.com y le daremos de baja.")
             b = ("<!DOCTYPE html><meta charset=utf-8><meta name=viewport content='width=device-width'><meta name=robots content=noindex>"
-                 "<title>MOTICIAS</title><p style='font:18px/1.5 Georgia,serif;max-width:560px;margin:15vh auto;padding:0 20px'>%s</p>" % txt).encode()
+                 "<title>MOTICIAS</title><p style='font:18px/1.5 Arial,Helvetica,sans-serif;max-width:560px;margin:15vh auto;padding:0 20px'>%s</p>" % txt).encode()
             self.send_response(200 if ok else 400)
             self.send_header("Content-Type", "text/html; charset=utf-8")
             self.send_header("X-Robots-Tag", "noindex")

@@ -541,7 +541,7 @@ def _html(e, nombre, baja_url):
     if e["tipo"] == "invitacion_suscripcion":
         extra += '<p><a href="%s" style="display:inline-block;background:#111;color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none">Suscribirme gratis a MOTICIAS</a></p>' % SUSCRIBIRSE
     etiqueta = {"nota_de_prensa": "Nota de prensa", "comunicado": "Comunicado", "noticia": "MOTICIAS · Noticia"}.get(e["tipo"], "MOTICIAS")
-    return ('<div style="font:16px/1.5 Georgia,serif;color:#141414;max-width:640px">'
+    return ('<div style="font:16px/1.5 Arial,Helvetica,sans-serif;color:#141414;max-width:640px">'
             '<p style="font:12px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#6b6f6c">%s</p>'
             '<p>%s</p><p>%s</p>%s'
             '<hr style="border:0;border-top:1px solid #e3e4e1;margin:24px 0">'
