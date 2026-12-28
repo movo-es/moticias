@@ -209,6 +209,9 @@ const EST = {publicada:["pub","Publicada"], propuesta:["pro","Pendiente"], retir
 const puede = k => ((window._est || {}).permisos || []).includes(k);
 const jefe = () => puede("redaccion");
 const num = n => n == null ? "—" : Number(n).toLocaleString("es-ES");
+// «1 persona», «2 personas»: nunca «persona(s)».
+const SECCION = {tierra:"Tierra", mar:"Mar", aire:"Aire", logistica:"Logística", regulacion:"Regulación", licitaciones:"Licitaciones", analisis:"Análisis", empresas:"Empresas"};
+const cuantos = (n, uno, varios) => `${num(n)} ${Number(n) === 1 ? uno : varios || uno + "s"}`;
 let yo = null, vista = "piezas", filtro = "pendientes", cache = {piezas:null, productos:null, anuncios:null};
 
 async function api(a, body, params) {
@@ -876,20 +879,20 @@ function pintarPiezas() {
   if (filtro === "pendientes" && !grupos.pendientes.length && grupos.web.length) filtro = "web";
   const nombres = {pendientes:"Pendientes", web:"Falta en la web", publicadas:"Con caja", candidatas:"Posibles", todas:"Todas"};
   const lista = grupos[filtro];
-  const subir = grupos.web.length && puede("piezas") ? `<div class="card"><b>${grupos.web.length} pieza(s) con caja aprobada que aún no está en la web.</b><p><button class="b" id="subir" style="width:100%">Subir todo a la web ahora</button></p></div>` : "";
+  const subir = grupos.web.length && puede("piezas") ? `<div class="card"><b>${cuantos(grupos.web.length, "pieza")} con caja aprobada que aún no está en la web.</b><p><button class="b" id="subir" style="width:100%">Subir todo a la web ahora</button></p></div>` : "";
   const barr = puede("barrido") ? `<div class="card jefe" id="caja-barrido"><h2>✎ ¿Ha pasado algo gordo que aún no está?</h2><p class="mute">Lanza ahora la batida de grandes noticias. Si algo merece edición extra, se publica y llega el aviso al móvil; si no, queda guardado para la edición siguiente.</p><p><input id="pista" maxlength="200" placeholder="Pista opcional: tema, lugar o empresa" style="width:100%;box-sizing:border-box"></p><p><button class="b" id="barrido" style="width:100%">Iniciar barrido de noticias ahora</button></p></div>` : "";
   app.innerHTML = avisoConfig() + barr + cajaFirma() + subir + `<div class="filtros">${Object.keys(grupos).map(k => `<button data-f="${k}" class="${k===filtro?"on":""}">${nombres[k]} · ${grupos[k].length}</button>`).join("")}</div>`
     + (lista.length ? lista.map(p => {
       const act = p.menciones.filter(m => m.estado !== "retirada");
       const c = p.candidatos[0];
       const st = p.status === "retirada" ? ` <span class="chip ret">Retirada</span>` : p.status === "pendiente" ? ` <span class="chip pro">${p.sin_imagen ? "Le falta la foto" : "Sin publicar"}</span>` : "";
-      return `<button class="item" data-id="${E(p.id)}"><span class="mute">${E(p.date)} · ${E(p.section || "")}${p.kind === "analisis" ? " · análisis" : ""} · ${E(p.author || "")}</span>
+      return `<button class="item" data-id="${E(p.id)}"><span class="mute">${E(p.date)} · ${E(SECCION[p.section] || p.section || "")}${p.kind === "analisis" && p.section !== "analisis" ? " · Análisis" : ""} · ${E(p.author || "")}</span>
         <div class="t">${E(p.title)}${st}</div>
         <div class="row">${act.length ? act.map(m => `${chip(m.estado)} ${enWeb(m)} <span class="mute">${E(m.nombre || m.producto)} · ${POS[m.posicion || "estandar"][0]}</span>`).join(" ") : (c ? `<span class="mute">Posible: ${E(c.nombre)} · ${c.puntuacion}/${c.umbral}</span>` : `<span class="mute">Sin coincidencias</span>`)}</div></button>`;
     }).join("") : `<div class="vacio">Nada en «${nombres[filtro]}» en los últimos 30 días.</div>`);
   const bs = $("#subir"); if (bs) bs.onclick = async () => { bs.disabled = true; bs.textContent = "Subiendo…";
     try { const d = await api("republicar_pendientes", {}); const mal = d.piezas.filter(r => !r.ok);
-      aviso(mal.length ? `${d.piezas.length - mal.length} subidas; ${mal.length} con error: ${mal[0].detalle}` : `${d.piezas.length} pieza(s) actualizadas en la web`, !!mal.length); verPiezas(); }
+      aviso(mal.length ? `${d.piezas.length - mal.length} subidas; ${mal.length} con error: ${mal[0].detalle}` : `${cuantos(d.piezas.length, "pieza actualizada", "piezas actualizadas")} en la web`, !!mal.length); verPiezas(); }
     catch (e) { aviso(e.message, true); bs.disabled = false; } };
   const bb = $("#barrido"); if (bb) bb.onclick = async () => { if (!confirm("¿Lanzar ahora un barrido de noticias?")) return; bb.disabled = true; bb.textContent = "Lanzando…";
     try { const d = await api("barrido", {pista: ($("#pista") || {}).value || ""}); bb.textContent = (d.cola ? "Barrido encargado a las " : "Barrido lanzado a las ") + d.hora; aviso(d.mensaje || ("Barrido lanzado a las " + d.hora + ". El resultado llega como aviso al móvil.")); }
@@ -1298,6 +1301,11 @@ async function verProductos() {
 }
 
 // ---------- Publicidad y patrocinios ----------
+const HUECO = {"portada-premium":"portada, junto a la apertura", "articulo-lateral":"lateral del artículo", "portada-medio":"portada, entre bloques", "articulo-cierre":"final del artículo", pie:"pie de página", boletin:"boletín", licitaciones:"licitaciones abiertas", seccion:"página de sección", cabecera:"cabecera (retirado)"};
+const fechaLlana = f => f ? String(f).slice(0, 10).split("-").reverse().map(x => x.replace(/^0(?=\d$)/, "")).join("-") : "";
+const HOY_MADRID = () => new Date().toLocaleDateString("sv-SE", {timeZone: "Europe/Madrid"});
+// Una caja activa fuera de sus fechas no sale en la web: aquí se dice, en vez de «Activa».
+const estAd = a => a.status === "activo" && a.end && a.end < HOY_MADRID() ? ["ret", "Terminó su plazo"] : a.status === "activo" && a.start && a.start > HOY_MADRID() ? ["pro", "Empieza más adelante"] : EST_AD[a.status] || ["", a.status];
 const EST_AD = {propuesta:["pro","Propuesta"], activo:["pub","Activa"], pausado:["","Pausada"], terminado:["ret","Terminada"], borrador:["","Borrador"]};
 async function verAnuncios() {
   app.innerHTML = `<div class="vacio">Cargando publicidad…</div>`;
@@ -1310,8 +1318,8 @@ async function verAnuncios() {
     <p class="mute">Cajas con enlace fuera del texto de las piezas, en tres niveles: <b>Premium</b> (en la portada, un escalón bajo la apertura y a la derecha; y junto al texto del artículo), <b>Estándar</b> (entre bloques de la portada y tras el artículo) y <b>Básico</b> (antes del pie y en el boletín). Llevan siempre su etiqueta visible. ${sa ? "Solo tú las activas." : "Tú las propones; las activa el editor jefe."}</p>
     <div class="row"><button class="b" id="nueva">Nueva caja de publicidad o patrocinio</button>${sa || puede("contratos") ? `<button class="b2" id="seg">Seguimiento: vistas, clics y comprobaciones</button>` : ""}</div></div>
     <div id="form"></div>`
-   + lista.map(a => `<div class="card" data-a="${E(a.id)}"><div class="row" style="justify-content:space-between"><h2>${E(a.name)}</h2><span class="chip ${(EST_AD[a.status]||[""])[0]}">${E((EST_AD[a.status]||["",a.status])[1])}</span></div>
-    <p class="mute">${E(a.advertiser)} · ${E((P.tipos||{})[a.type] || a.type)} · ${E(((P.niveles||{})[a.nivel]||{}).nombre || a.nivel || "sin nivel")} · ${E((a.slots||[]).join(", ") || "sin huecos")}<br>${E(a.start || "")} → ${E(a.end || "")}${a.propuesto_por ? " · propuesta de " + E(a.propuesto_por) : ""}</p>
+   + lista.map(a => `<div class="card" data-a="${E(a.id)}"><div class="row" style="justify-content:space-between"><h2>${E(a.name)}</h2><span class="chip ${estAd(a)[0]}">${E(estAd(a)[1])}</span></div>
+    <p class="mute">${E(a.advertiser)} · ${E((P.tipos||{})[a.type] || a.type)} · ${E(((P.niveles||{})[a.nivel]||{}).nombre || a.nivel || "sin nivel")} · ${E((a.slots||[]).map(x => HUECO[x] || x).join("; ") || "sin huecos")}<br>${fechaLlana(a.start) || "sin fecha de inicio"} → ${fechaLlana(a.end) || "sin fecha de fin"}${a.propuesto_por ? " · propuesta de " + E(a.propuesto_por) : ""}</p>
     ${prevAd(a)}
     <div class="row" style="margin-top:8px">${sa ? (a.status === "activo" ? `<button class="b2" data-st="pausado">Pausar</button><button class="b2 bad" data-st="terminado">Terminar</button>` : `<button class="b" data-st="activo">Activar</button>${a.status !== "terminado" ? `<button class="b2 bad" data-st="terminado">Terminar</button>` : ""}`) : ""}
     ${sa || a.status === "propuesta" ? `<button class="b2" data-edit>Editar</button>` : ""}</div></div>`).join("");
@@ -1361,7 +1369,7 @@ async function formAd(a) {
     ${cuentas.length ? `<label>Cliente en el CRM</label><select id="f-cuenta"><option value="">—</option>${cuentas.map(c => `<option value="${c.id}" ${a.crm_cuenta_id===c.id?"selected":""}>${E(c.nombre)}</option>`).join("")}</select>` : ""}
     <label>Nombre interno</label><input id="f-name" value="${E(a.name)}" placeholder="Ej.: Alsa · campaña de invierno · premium">
     <label>Nivel</label><div class="seg" id="f-nivel">${Object.entries(P.niveles || {}).map(([k, n]) => `<button data-v="${k}" class="${a.nivel===k?"on":""}">${E(n.nombre)}</button>`).join("")}</div>
-    <label>Huecos</label>${huecos.map(([k, t]) => `<label class="chk"><input type="checkbox" value="${k}" ${(a.slots||[]).includes(k)?"checked":""}> <span><b>${k}</b> — ${E(t)}</span></label>`).join("")}
+    <label>Huecos</label>${huecos.map(([k, t]) => `<label class="chk"><input type="checkbox" value="${k}" ${(a.slots||[]).includes(k)?"checked":""}> <span><b>${E(HUECO[k] || k)}</b> — ${E(t)}</span></label>`).join("")}
     <label>Titular</label><input id="f-h" maxlength="140" value="${E(a.headline)}">
     <label>Texto</label><textarea id="f-t" maxlength="400" style="min-height:70px">${E(a.text)}</textarea>
     <label>Texto del enlace</label><input id="f-cta" maxlength="60" value="${E(a.cta)}" placeholder="Más información">
@@ -1514,7 +1522,7 @@ async function verCrm() {
 async function listaCrm() {
   const l = $("#lista"); if (!l) return; l.innerHTML = `<div class="vacio">Buscando…</div>`;
   let d; try { d = await api("crm_cuentas", null, {tipo: CRM.tipo, q: CRM.q}); } catch (e) { l.innerHTML = `<div class="vacio">${E(e.message)}</div>`; return; }
-  l.innerHTML = d.cuentas.length ? d.cuentas.map(c => `<button class="item" data-id="${c.id}"><span class="mute">${E(((CRM.cfg.tipos||{})[c.tipo]||{}).nombre || c.tipo)}${c.comunidad ? " · " + E(c.comunidad) : ""} · ${c.personas} persona(s)</span>
+  l.innerHTML = d.cuentas.length ? d.cuentas.map(c => `<button class="item" data-id="${c.id}"><span class="mute">${E(((CRM.cfg.tipos||{})[c.tipo]||{}).nombre || c.tipo)}${c.comunidad ? " · " + E(c.comunidad) : ""} · ${cuantos(c.personas || 0, "persona")}</span>
     <div class="t">${E(c.nombre)}</div><div class="row"><span class="chip">${E(nomEst(c.estado))}</span>${c.paso_fecha ? `<span class="mute"><span class="${fechaClase(c.paso_fecha)}">${E(c.paso_fecha)}</span> · ${E(c.paso_que)}</span>` : `<span class="mute">sin siguiente paso</span>`}</div></button>`).join("") : `<div class="vacio">No hay cuentas${CRM.q ? " con «" + E(CRM.q) + "»" : ""}.</div>`;
   l.querySelectorAll(".item").forEach(b => b.onclick = () => fichaCrm(b.dataset.id));
 }
@@ -1647,9 +1655,9 @@ async function verPrensa() {
 async function listaPrensa() {
   const l = $("#p-lista"); if (!l) return; l.innerHTML = `<div class="vacio">Buscando…</div>`;
   let d; try { d = await api("prensa_medios", null, {tipo: PRE.tipo, ambito: PRE.ambito, colab: PRE.colab, imp: PRE.imp, suscriptores: PRE.suscriptores, q: PRE.q}); } catch (e) { l.innerHTML = `<div class="vacio">${E(e.message)}</div>`; return; }
-  l.innerHTML = `<p class="mute">${d.medios.length} medio(s)</p>` + (d.medios.map(m => `<button class="item" data-id="${m.id}"><span class="mute">${E(PRE.cfg.tipos[m.tipo_medio] || m.tipo_medio)}${m.alcance ? " · " + E(m.alcance) : ""}${m.region ? " · " + E(m.region) : ""}${m.ambitos && m.ambitos.length ? " · " + E(m.ambitos.slice(0, 3).join(", ")) : ""}</span>
+  l.innerHTML = `<p class="mute">${cuantos(d.medios.length, "medio")}</p>` + (d.medios.map(m => `<button class="item" data-id="${m.id}"><span class="mute">${E(PRE.cfg.tipos[m.tipo_medio] || m.tipo_medio)}${m.alcance ? " · " + E(m.alcance) : ""}${m.region ? " · " + E(m.region) : ""}${m.ambitos && m.ambitos.length ? " · " + E(m.ambitos.slice(0, 3).join(", ")) : ""}</span>
     <div class="t">${E(m.nombre)}</div><div class="row"><span title="Importancia">${estrellas(m.importancia)}</span><span class="chip" title="Probabilidad de publicar">${pctPrensa(m.prob_publicacion ?? m.prob_previa)}</span>${colabChip(m.colaboracion)}
-    <span class="mute">${m.personas} periodista(s)${m.suscriptores ? " · ★ " + m.suscriptores + " suscriptor(es)" : ""}${m.coberturas ? " · " + m.coberturas + " cobertura(s)" : ""}${m.correo_redaccion ? " · buzón" : ""}${m.verificado_at ? "" : " · por verificar"}</span></div></button>`).join("") || `<div class="vacio">Nada con ese filtro.</div>`);
+    <span class="mute">${cuantos(m.personas || 0, "periodista")}${m.suscriptores ? " · ★ " + cuantos(m.suscriptores, "suscriptor", "suscriptores") : ""}${m.coberturas ? " · " + cuantos(m.coberturas, "cobertura") : ""}${m.correo_redaccion ? " · buzón" : ""}${m.verificado_at ? "" : " · por verificar"}</span></div></button>`).join("") || `<div class="vacio">Nada con ese filtro.</div>`);
   l.querySelectorAll("[data-id]").forEach(b => b.onclick = () => fichaMedio(b.dataset.id));
 }
 async function fichaMedio(id) {
@@ -1760,10 +1768,10 @@ function nuevoEnvio() {
     imp: $("#v-imp").value || null, excluir_poco_colaboradores: $("#v-poco").checked, solo_colaboradores: $("#v-solo").checked, incluir_buzones: $("#v-buz").checked});
   $("#v-contar").onclick = async ev => { ev.target.disabled = true;
     try { const d = await api("prensa_destinatarios", null, {tipo: $("#v-tipo").value, filtro: JSON.stringify(filtro())});
-      $("#v-res").innerHTML = `<div class="okbox"><b>${d.n}</b> destinatario(s).<br>${d.muestra.map(x => E((x.nombre ? x.nombre + " · " : "") + x.medio + " · " + x.correo)).join("<br>")}${d.n > d.muestra.length ? "<br>…" : ""}</div>`; }
+      $("#v-res").innerHTML = `<div class="okbox"><b>${cuantos(d.n, "destinatario")}</b>.<br>${d.muestra.map(x => E((x.nombre ? x.nombre + " · " : "") + x.medio + " · " + x.correo)).join("<br>")}${d.n > d.muestra.length ? "<br>…" : ""}</div>`; }
     catch (e) { aviso(e.message, true); } ev.target.disabled = false; };
   $("#v-ok").onclick = async ev => { ev.target.disabled = true;
-    try { const r = await api("prensa", {accion: "envio_crear", tipo: $("#v-tipo").value, asunto: $("#v-asu").value.trim(), cuerpo: $("#v-cue").value, pieza_url: $("#v-url").value.trim() || null, filtro: filtro()}); aviso(`Borrador guardado con ${r.destinatarios} destinatario(s)`); verEnvio(r.id); }
+    try { const r = await api("prensa", {accion: "envio_crear", tipo: $("#v-tipo").value, asunto: $("#v-asu").value.trim(), cuerpo: $("#v-cue").value, pieza_url: $("#v-url").value.trim() || null, filtro: filtro()}); aviso(`Borrador guardado con ${cuantos(r.destinatarios, "destinatario")}`); verEnvio(r.id); }
     catch (e) { aviso(e.message, true); ev.target.disabled = false; } };
 }
 // La lista de un borrador: quitar, devolver y añadir (src/prensa.py quitar · buscar_destinatarios · anadir).
@@ -1842,7 +1850,7 @@ async function verEnvio(id) {
     : `<div class="card"><h2>Destinatarios (${d.destinatarios.filter(x => !x.quitado_at).length})</h2>${d.destinatarios.filter(x => !x.quitado_at).map(x => `<div class="paso"><div style="overflow-wrap:anywhere">${quien(x)}<br><span class="mute">${E(x.correo)} · ${E(x.estado)}</span></div>${e.estado === "enviado" && x.estado !== "respondido" ? `<button class="b2" data-r="${x.id}" data-c="${x.cuenta_id || ""}" data-p="${x.persona_id || ""}">Respondió</button>` : ""}</div>`).join("")}</div>`}`;
   if (abierto) atarLista(id, d, pend);
   $("#volver").onclick = () => verPrensa();
-  const env = $("#x-env"); if (env) env.onclick = async () => { if (!pend()) return aviso("No queda nadie marcado en la lista", true); if (!confirm(`Se envía ahora a ${pend()} destinatario(s), uno a uno. ¿Adelante?`)) return; env.disabled = true;
+  const env = $("#x-env"); if (env) env.onclick = async () => { if (!pend()) return aviso("No queda nadie marcado en la lista", true); if (!confirm(`Se envía ahora a ${cuantos(pend(), "destinatario")}, uno a uno. ¿Adelante?`)) return; env.disabled = true;
     try { const r = await api("prensa", {accion: "envio_enviar", id: Number(id), n: pend()}); aviso(`Enviados: ${r.enviados}${r.errores ? " · errores: " + r.errores : ""}`); verEnvio(id); } catch (er) { aviso(er.message, true); env.disabled = false; } };
   const anu = $("#x-anu"); if (anu) anu.onclick = async () => { if (!confirm("¿Anular este envío?")) return; try { await api("prensa", {accion: "envio_anular", id: Number(id)}); verEnvio(id); } catch (er) { aviso(er.message, true); } };
   const sy = $("#x-sync"); if (sy) sy.onclick = async () => { sy.disabled = true; try { const r = await api("prensa", {accion: "sincronizar", id: Number(id)}); aviso(dichoSync(r), !!(r.buzon || {}).error); verEnvio(id); } catch (er) { aviso(er.message, true); sy.disabled = false; } };
@@ -1863,9 +1871,9 @@ async function verSuscriptores() {
     <div class="filtros" id="s-est">${[["", "Todos"], ["free", "Gratuitos"], ["paid", "De pago"], ["comped", "Cortesía"]].map(([k, t]) => `<button data-v="${k}" class="${SUS.estado===k?"on":""}">${t}</button>`).join("")}</div>
     <div class="filtros" id="s-cat"><button data-v="" class="${SUS.cat===""?"on":""}">Todas las categorías</button>${m.categorias.map(c => `<button data-v="${E(c.nombre)}" class="${SUS.cat===c.nombre?"on":""}">${E(c.nombre)} · ${c.n}</button>`).join("")}</div>
     <input id="s-q" placeholder="Buscar por nombre o correo" value="${E(SUS.q)}">
-    <p class="mute">${num(m.total)} resultado(s)${m.paginas > 1 ? " · página " + m.pagina + " de " + m.paginas : ""}</p>
+    <p class="mute">${cuantos(m.total, "resultado")}${m.paginas > 1 ? " · página " + m.pagina + " de " + m.paginas : ""}</p>
     ${m.miembros.map(x => `<div class="card" data-m="${x.id}"><div class="row" style="justify-content:space-between"><b>${E(x.nombre || x.email)}</b><span class="mute">${E(x.alta)} · ${E({free:"gratuito", paid:"de pago", comped:"cortesía"}[x.estado] || x.estado)}</span></div>
-      <span class="mute">${E(x.nombre ? x.email : "")}${x.boletines ? " · " + x.boletines + " boletín(es)" : " · sin boletín"}</span>
+      <span class="mute">${E(x.nombre ? x.email : "")}${x.boletines ? " · " + cuantos(x.boletines, "boletín", "boletines") : " · sin boletín"}</span>
       <div class="row" style="margin-top:6px">${x.categorias.map(c => `<span class="chip pub">${E(c)}</span>`).join("") || `<span class="mute">Sin categoría</span>`}${x.etiquetas.map(c => `<span class="chip">${E(c)}</span>`).join("")}</div>
       ${edita ? `<details><summary>Categoría</summary>${m.categorias.map(c => `<label class="chk"><input type="checkbox" value="${E(c.nombre)}" ${x.categorias.includes(c.nombre)?"checked":""}> <span>${E(c.nombre)}</span></label>`).join("")}<p><button class="b2" data-cat>Guardar categoría</button></p></details>` : ""}</div>`).join("")}
     <div class="row">${m.pagina > 1 ? `<button class="b2" id="s-ant">← Anteriores</button>` : ""}${m.pagina < m.paginas ? `<button class="b2" id="s-sig">Siguientes →</button>` : ""}</div>`}
@@ -2060,7 +2068,7 @@ async function verSeguimiento(dias) {
   app.querySelectorAll("[data-d]").forEach(b => b.onclick = () => verSeguimiento(+b.dataset.d));
   const comprobar = async (b, anuncio) => { b.disabled = true; b.innerHTML = `<span class="spin"></span>Comprobando…`;
     try { const r = await api("comprobar", anuncio ? {anuncio} : {}); const mal = r.resultados.filter(x => !x.ok);
-      aviso(mal.length ? `${mal.length} enlace(s) fallan: ${mal.map(x => x.nombre).join(", ")}` : `${r.resultados.length} enlace(s) funcionan`, !!mal.length); verSeguimiento(d.dias); }
+      aviso(mal.length ? `${cuantos(mal.length, "enlace falla", "enlaces fallan")}: ${mal.map(x => x.nombre).join(", ")}` : `${cuantos(r.resultados.length, "enlace funciona", "enlaces funcionan")}`, !!mal.length); verSeguimiento(d.dias); }
     catch (e) { aviso(e.message, true); b.disabled = false; } };
   const t = $("#todas"); if (t) t.onclick = () => comprobar(t);
   app.querySelectorAll("[data-comp]").forEach(b => b.onclick = () => comprobar(b, b.dataset.comp));
@@ -2225,7 +2233,7 @@ async function agAccion(acc, ids, b) {
   try {
     const r = await api("agenda", {accion: acc, ids, motivo});
     if (acc === "comprobar_enlace") { const x = (r.resultados || [])[0]; aviso(x ? (x.ok ? "El enlace responde (" + x.estado_http + ")" : "El enlace NO responde: " + (x.error || x.estado_http)) : "Sin enlace que comprobar", x && !x.ok); if (b) b.disabled = false; return; }
-    aviso((r.hechos || []).length + " hecho(s)" + ((r.errores || []).length ? " · " + r.errores.map(x => x.id + ": " + x.error).join(" | ") : "") + (r.web && r.web.ok ? " · web al día" : ""), (r.errores || []).length > 0);
+    aviso(cuantos((r.hechos || []).length, "hecho") + ((r.errores || []).length ? " · " + r.errores.map(x => x.id + ": " + x.error).join(" | ") : "") + (r.web && r.web.ok ? " · web al día" : ""), (r.errores || []).length > 0);
     verAgenda();
   } catch (e) { aviso(e.message + (e.datos && e.datos.errores ? ": " + e.datos.errores.map(x => x.error).join(" | ") : ""), true); if (b) b.disabled = false; }
 }
