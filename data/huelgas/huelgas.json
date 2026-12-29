@@ -1,8 +1,8 @@
 {
- "revisada_el": "2026-12-28",
+ "revisada_el": "2026-12-29",
  "notas": {
   "tierra": "En los trenes de España no nos consta ninguna huelga convocada para lo que queda de diciembre ni para enero.",
-  "fuentes": "El 28 de diciembre no hemos podido abrir las listas de servicios mínimos del Ministerio ni la del Gobierno Vasco: hemos comprobado las huelgas con paros en los próximos días en la prensa o en la web de la empresa. La de las pasarelas de Bilbao constaba como activa el 18 de diciembre y no hemos encontrado que se haya desconvocado."
+  "fuentes": "El 29 de diciembre no hemos podido abrir las listas de servicios mínimos del Ministerio. Hemos comprobado las huelgas con paros en los próximos días en la prensa y en la lista del Gobierno Vasco, que es del 18 de diciembre."
  },
  "huelgas": [
   {
@@ -77,10 +77,15 @@
      "nombre": "Granada Digital",
      "url": "https://www.granadadigital.es/metro-granada-mantiene-huelga-avanza/",
      "tipo": "prensa"
+    },
+    {
+     "nombre": "Última Hora",
+     "url": "https://www.ultimahora.es/noticias/comunidades/2026/12/28/2777889/jornada-huelga-total-este-lunes-metro-granada-servicios-minimos-del.html",
+     "tipo": "prensa"
     }
    ],
    "pieza": "huelga-total-en-el-metro-de-granada-este-28-de-diciembre-t6gm",
-   "comprobada_el": "2026-12-28",
+   "comprobada_el": "2026-12-29",
    "lugar_corto": "Granada"
   },
   {
@@ -456,7 +461,7 @@
     }
    ],
    "pieza": null,
-   "comprobada_el": "2026-12-28",
+   "comprobada_el": "2026-12-29",
    "lugar_corto": "Bilbao"
   },
   {
