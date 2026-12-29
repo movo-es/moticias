@@ -663,7 +663,7 @@ function qTarjeta(t){
           ${(t.temas || []).map(m => `<span class="q-e">${E((ej.tema || {})[m] || m)}</span>`).join("")}${(t.territorios || []).map(m => `<span class="q-e">${E((ej.region || {})[m] || m)}</span>`).join("")}
           <span class="q-e ${t.fiabilidad === "primaria" ? "fp" : t.fiabilidad === "secundaria" ? "fs" : "fn"}">${E(Q_FIA[t.fiabilidad])}</span>
           ${t.event_date ? `<span class="q-e">Hecho: ${E(t.event_date.slice(8, 10) + "-" + t.event_date.slice(5, 7))}</span>` : ""}${t.fecha_limite ? `<span class="q-e">Límite: ${E(t.fecha_limite.slice(8, 10) + "-" + t.fecha_limite.slice(5, 7))}</span>` : ""}
-          ${t.solucion ? `<span class="q-e sol">Solución: ${E(t.solucion)}</span>` : ""}${t.seccion ? `<span class="q-e">Sección: ${E(t.seccion)}</span>` : ""}</div>
+          ${t.solucion ? `<span class="q-e sol">Solución: ${E(t.solucion)}</span>` : ""}${t.seccion ? `<span class="q-e">Sección: ${E(enLetra(t.seccion))}</span>` : ""}</div>
         ${av.length > 1 ? `<button class="q-grupo" data-g>${Q.abiertos.has(t.id) ? "Ocultar" : "Ver"} ${av.length} avisos sobre el mismo hecho</button>` : av.length ? `<div class="q-av">${avHTML(av[0])}</div>` : ""}
         ${Q.abiertos.has(t.id) ? `<div class="q-av">${av.map(avHTML).join("")}</div>` : ""}
         ${t.motivo && ["sin_fuente", "archivado"].includes(t.estado) ? `<div class="q-motivo" style="padding:6px 0 0">${E(t.motivo)}</div>` : ""}
@@ -701,9 +701,9 @@ function qImportancia(xs, d){
   c.querySelector("#q-si").onclick = () => qHacer({op:"importancia", ids:xs.map(t => t.id), delta:d, motivo:c.querySelector("#q-porque").value}, "Importancia corregida");
 }
 function qSeccion(ids){
-  const c = qHoja(`<h2>Cambiar de sección</h2><div class="q-ops">${(Q.datos.secciones || []).map(s => `<button class="q-op" data-s="${E(s)}">${E(s)}</button>`).join("")}</div><div class="q-pie"><button class="b2" id="q-no">Cancelar</button></div>`);
+  const c = qHoja(`<h2>Cambiar de sección</h2><div class="q-ops">${(Q.datos.secciones || []).map(s => `<button class="q-op" data-s="${E(s)}">${E(enLetra(s))}</button>`).join("")}</div><div class="q-pie"><button class="b2" id="q-no">Cancelar</button></div>`);
   c.querySelector("#q-no").onclick = qCerrar;
-  c.querySelectorAll("[data-s]").forEach(b => b.onclick = () => qHacer({op:"seccion", ids, seccion:b.dataset.s}, "Sección: " + b.dataset.s));
+  c.querySelectorAll("[data-s]").forEach(b => b.onclick = () => qHacer({op:"seccion", ids, seccion:b.dataset.s}, "Sección: " + enLetra(b.dataset.s)));
 }
 function qOps(eje, actual, multi){
   const e = qEjes()[eje], act = [].concat(actual == null ? [] : actual).map(String);
@@ -724,7 +724,7 @@ function qEditar(t){
     <label>Fiabilidad de la fuente</label>${qOps("fiabilidad", x.fiabilidad || "sin_confirmar")}
     ${nuevo ? `<label>Importancia ${J ? "" : "(tu sugerencia; la decide el editor jefe)"}</label>${qOps("importancia", x.importancia)}` : ""}
     ${(Q.datos.soluciones || []).length ? `<label>Solución del grupo</label>${qOps("solucion", x.solucion || "ninguna")}` : ""}
-    <label>Sección</label><div class="q-ops" data-eje="seccion" data-multi="0">${(Q.datos.secciones || []).map(s => `<button type="button" class="q-op ${x.seccion === s ? "on" : ""}" data-k="${E(s)}">${E(s)}</button>`).join("")}</div>
+    <label>Sección</label><div class="q-ops" data-eje="seccion" data-multi="0">${(Q.datos.secciones || []).map(s => `<button type="button" class="q-op ${x.seccion === s ? "on" : ""}" data-k="${E(s)}">${E(enLetra(s))}</button>`).join("")}</div>
     <label for="q-fh">Fecha del hecho</label><input id="q-fh" type="date" value="${E(x.event_date || "")}">
     <label for="q-fl">Fecha límite (opcional)</label><input id="q-fl" type="date" value="${E(x.fecha_limite || "")}">
     <label class="chk"><input type="checkbox" id="q-nc" ${x.no_caduca ? "checked" : ""}> No caduca (análisis, «La voz del editor», textos de referencia)</label>
@@ -1632,7 +1632,7 @@ async function verPrensa() {
     ${r.devueltas.length ? `<details class="card" id="p-dev"><summary>Direcciones que no existen (${r.devueltas.length})</summary><p class="mute">Los correos a estas direcciones volvieron. No entran en más envíos.</p>${r.devueltas.map(devueltaHtml).join("")}</details>` : ""}
     <div class="filtros" id="p-tipo"><button data-v="" class="${PRE.tipo===""?"on":""}">Todos</button>${Object.entries(C.tipos).map(([k, t]) => `<button data-v="${k}" class="${PRE.tipo===k?"on":""}">${E(t)} · ${r.tipos[k] || 0}</button>`).join("")}</div>
     <div class="filtros" id="p-colab">${[["", "Cualquier relación"], ["sin", "Sin contacto aún"], ["colaborador", "Colaboradores"], ["neutral", "En observación"], ["poco_colaborador", "Poco colaboradores"]].map(([k, t]) => `<button data-v="${k}" class="${PRE.colab===k?"on":""}">${t}</button>`).join("")}</div>
-    <div class="row" style="margin-bottom:10px"><select id="p-amb" style="flex:1"><option value="">Toda la cobertura</option>${C.ambitos.map(a => `<option ${PRE.ambito===a?"selected":""}>${a}</option>`).join("")}</select>
+    <div class="row" style="margin-bottom:10px"><select id="p-amb" style="flex:1"><option value="">Toda la cobertura</option>${C.ambitos.map(a => `<option value="${a}" ${PRE.ambito===a?"selected":""}>${enLetra(a)}</option>`).join("")}</select>
       <select id="p-imp" style="flex:1"><option value="">Cualquier importancia</option>${[5,4,3,2].map(n => `<option value="${n}" ${PRE.imp==n?"selected":""}>${n} o más</option>`).join("")}</select>
       <label class="chk" style="margin:0"><input type="checkbox" id="p-sub" ${PRE.suscriptores?"checked":""}> con suscriptores</label></div>
     <input id="p-q" placeholder="Buscar medio, dominio o ciudad" value="${E(PRE.q)}"><div id="p-lista" style="margin-top:10px"></div>`;
@@ -1655,7 +1655,7 @@ async function verPrensa() {
 async function listaPrensa() {
   const l = $("#p-lista"); if (!l) return; l.innerHTML = `<div class="vacio">Buscando…</div>`;
   let d; try { d = await api("prensa_medios", null, {tipo: PRE.tipo, ambito: PRE.ambito, colab: PRE.colab, imp: PRE.imp, suscriptores: PRE.suscriptores, q: PRE.q}); } catch (e) { l.innerHTML = `<div class="vacio">${E(e.message)}</div>`; return; }
-  l.innerHTML = `<p class="mute">${cuantos(d.medios.length, "medio")}</p>` + (d.medios.map(m => `<button class="item" data-id="${m.id}"><span class="mute">${E(PRE.cfg.tipos[m.tipo_medio] || m.tipo_medio)}${m.alcance ? " · " + E(m.alcance) : ""}${m.region ? " · " + E(m.region) : ""}${m.ambitos && m.ambitos.length ? " · " + E(m.ambitos.slice(0, 3).join(", ")) : ""}</span>
+  l.innerHTML = `<p class="mute">${cuantos(d.medios.length, "medio")}</p>` + (d.medios.map(m => `<button class="item" data-id="${m.id}"><span class="mute">${E(PRE.cfg.tipos[m.tipo_medio] || m.tipo_medio)}${m.alcance ? " · " + E(enLetra(m.alcance)) : ""}${m.region ? " · " + E(m.region) : ""}${m.ambitos && m.ambitos.length ? " · " + E(m.ambitos.slice(0, 3).map(enLetra).join(", ")) : ""}</span>
     <div class="t">${E(m.nombre)}</div><div class="row"><span title="Importancia">${estrellas(m.importancia)}</span><span class="chip" title="Probabilidad de publicar">${pctPrensa(m.prob_publicacion ?? m.prob_previa)}</span>${colabChip(m.colaboracion)}
     <span class="mute">${cuantos(m.personas || 0, "periodista")}${m.suscriptores ? " · ★ " + cuantos(m.suscriptores, "suscriptor", "suscriptores") : ""}${m.coberturas ? " · " + cuantos(m.coberturas, "cobertura") : ""}${m.correo_redaccion ? " · buzón" : ""}${m.verificado_at ? "" : " · por verificar"}</span></div></button>`).join("") || `<div class="vacio">Nada con ese filtro.</div>`);
   l.querySelectorAll("[data-id]").forEach(b => b.onclick = () => fichaMedio(b.dataset.id));
@@ -1667,7 +1667,7 @@ async function fichaMedio(id) {
   const campo = (t, v) => v ? `<div><span class="mute">${t}</span><br>${v}</div>` : "";
   const sel = (id, opts, v, vacio) => `<select id="${id}">${vacio ? `<option value="">${vacio}</option>` : ""}${Object.entries(opts).map(([k, t]) => `<option value="${k}" ${v===k?"selected":""}>${E(t)}</option>`).join("")}</select>`;
   app.innerHTML = `<p><button class="b2" id="volver">← Prensa</button></p>
-  <div class="card"><span class="mute">${E(C.tipos[m.tipo_medio])} · ${E(m.alcance || "")} · ${E((m.ambitos || []).join(", "))}</span><h1>${E(m.nombre)}</h1>
+  <div class="card"><span class="mute">${E(C.tipos[m.tipo_medio])} · ${E(enLetra(m.alcance || ""))} · ${E((m.ambitos || []).map(enLetra).join(", "))}</span><h1>${E(m.nombre)}</h1>
     <div class="row"><span>${estrellas(m.importancia)}</span><span class="chip">Probabilidad ${pctPrensa(m.prob_publicacion ?? m.prob_previa)}${m.prob_manual ? " (fijada)" : ""}</span>${colabChip(m.colaboracion)}${m.colaboracion_manual ? `<span class="mute">fijada a mano</span>` : ""}</div>
     ${m.comentario_ia ? `<div class="caja"><p class="et">Comentario (IA)</p>${E(m.comentario_ia)}</div>` : ""}
     <div class="grid2" style="margin-top:8px">${campo("Web", enlace(m.web))}${campo("Correo de redacción", m.correo_redaccion ? `<a href="mailto:${E(m.correo_redaccion)}">${E(m.correo_redaccion)}</a>` : "")}${campo("Correo para notas", m.correo_notas ? `<a href="mailto:${E(m.correo_notas)}">${E(m.correo_notas)}</a>` : "")}
@@ -1701,7 +1701,7 @@ async function fichaMedio(id) {
       <label>Enlace a un artículo suyo</label><input id="n-art" placeholder="https://…"><label>De dónde sale el dato (enlace)</label><input id="n-fue" placeholder="https://… (página del medio, firma, perfil)">
       <p><button class="b" id="n-ok">Añadir</button></p></details></div>
   <div class="card"><h2>Coberturas a raíz de nuestros envíos (${f.coberturas.length})</h2>
-    ${f.coberturas.map(k => `<div class="paso"><div>${enlace(k.url)}<br><span class="mute">${E(k.titulo || "")} ${k.fecha ? "· " + E(k.fecha) : ""} ${k.alcance ? "· " + E(k.alcance) : ""} · ${E(k.detectada)}</span></div></div>`).join("") || `<p class="mute">Ninguna todavía.</p>`}
+    ${f.coberturas.map(k => `<div class="paso"><div>${enlace(k.url)}<br><span class="mute">${E(k.titulo || "")} ${k.fecha ? "· " + E(k.fecha) : ""} ${k.alcance ? "· " + E(enLetra(k.alcance)) : ""} · ${E(k.detectada)}</span></div></div>`).join("") || `<p class="mute">Ninguna todavía.</p>`}
     <details><summary>Añadir cobertura</summary><label>Enlace</label><input id="k-url" placeholder="https://…"><label>Titular</label><input id="k-tit"><label>Fecha</label><input id="k-fec" type="date">
       <label>Alcance</label><select id="k-alc"><option value="integra">Íntegra</option><option value="parcial">Parcial</option><option value="mencion">Mención</option><option value="cita">Cita</option></select><p><button class="b" id="k-ok">Guardar</button></p></details></div>
   ${f.devueltas.length ? `<div class="card"><h2>Direcciones que no existen</h2><p class="mute">No entran en más envíos. Si tienes la buena, corrígela arriba.</p>${f.devueltas.map(devueltaHtml).join("")}</div>` : ""}
@@ -1732,12 +1732,16 @@ async function fichaMedio(id) {
     try { await api("prensa", {accion: "cobertura", cuenta_id: id, url: $("#k-url").value.trim(), titulo: $("#k-tit").value.trim(), fecha: $("#k-fec").value || null, alcance: $("#k-alc").value}); aviso("Cobertura guardada"); fichaMedio(id); }
     catch (e) { aviso(e.message, true); ev.target.disabled = false; } };
 }
+// Ámbitos, alcance y secciones se guardan sin acentos; quien los lee los ve bien escritos.
+const EN_LETRA = {autobus: "autobús", aereo: "aéreo", maritimo: "marítimo", logistica: "logística", economia: "economía", administracion: "administración",
+  tecnologia: "tecnología", rrhh: "recursos humanos", autonomico: "autonómico", regulacion: "regulación", analisis: "análisis"};
+function enLetra(x) { return EN_LETRA[x] || x; }
 function nuevoMedio() {
   const C = PRE.cfg;
   app.innerHTML = `<p><button class="b2" id="volver">← Prensa</button></p><div class="card"><h1>Añadir medio</h1>
     <label>Nombre</label><input id="m-nom"><label>Web</label><input id="m-web" placeholder="https://…"><label>Tipo</label><select id="m-tipo">${Object.entries(C.tipos).map(([k, t]) => `<option value="${k}">${E(t)}</option>`).join("")}</select>
     <label>Alcance</label><select id="m-alc"><option value="nacional">Nacional</option><option value="autonomico">Autonómico</option><option value="provincial">Provincial</option><option value="local">Local</option><option value="internacional">Internacional</option></select>
-    <label>Ámbitos</label>${C.ambitos.map(a => `<label class="chk"><input type="checkbox" value="${a}"> ${a}</label>`).join("")}
+    <label>Ámbitos</label>${C.ambitos.map(a => `<label class="chk"><input type="checkbox" value="${a}"> ${enLetra(a)}</label>`).join("")}
     <label>Importancia (1–5)</label><input id="m-imp" type="number" min="1" max="5" value="3"><p><button class="b" id="m-ok">Guardar</button></p></div>`;
   $("#volver").onclick = () => verPrensa();
   $("#m-ok").onclick = async ev => { ev.target.disabled = true;
@@ -1756,7 +1760,7 @@ function nuevoEnvio() {
     <label>Enlace a la pieza o nota (opcional)</label><input id="v-url" placeholder="https://www.moticias.com/…">
     <h2 style="margin-top:14px">A quién</h2>
     <label>Tipos de medio (ninguno = todos)</label>${Object.entries(C.tipos).map(([k, t]) => `<label class="chk"><input type="checkbox" name="t" value="${k}"> ${E(t)}</label>`).join("")}
-    <label>Ámbitos (ninguno = todos)</label>${C.ambitos.map(a => `<label class="chk"><input type="checkbox" name="a" value="${a}"> ${a}</label>`).join("")}
+    <label>Ámbitos (ninguno = todos)</label>${C.ambitos.map(a => `<label class="chk"><input type="checkbox" name="a" value="${a}"> ${enLetra(a)}</label>`).join("")}
     <label>Importancia mínima</label><select id="v-imp"><option value="">Cualquiera</option>${[5,4,3,2].map(n => `<option value="${n}">${n} o más</option>`).join("")}</select>
     <label class="chk"><input type="checkbox" id="v-poco" checked> Excluir medios poco colaboradores</label>
     <label class="chk"><input type="checkbox" id="v-solo"> Solo periodistas colaboradores</label>
