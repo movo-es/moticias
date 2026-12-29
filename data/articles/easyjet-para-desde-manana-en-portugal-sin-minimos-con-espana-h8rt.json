@@ -1,0 +1,148 @@
+{
+ "actors": "El sindicato portugués de tripulantes SNPVAC, que convoca; easyJet; los ministerios portugueses de Infraestructuras y de Trabajo, que fijan los mínimos; y, en la huelga de tierra de Ryanair, el sindicato SITAVA.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Los tripulantes de cabina de easyJet en Portugal empiezan mañana, miércoles 30 de diciembre, una huelga de cinco días, hasta el domingo 3 de enero. El [despacho de servicios mínimos](https://www.dgert.gov.pt/wp-content/uploads/2026/12/Despacho_conjunto-81_2026_-EasyJet_SNPVAC.pdf) obliga a hacer 59 viajes de ida y vuelta, es decir, 118 vuelos, desde Lisboa y Oporto. Ninguno toca un aeropuerto español.\n\n## Lo que está protegido\n\nEl Gobierno portugués ha dado prioridad a Madeira y a los países con más emigrantes portugueses. Estos son los viajes de ida y vuelta garantizados en los cinco días:\n\n- Funchal y Porto Santo, en Madeira: 22.\n- Ginebra, Zúrich y Basilea: 16.\n- París-Orly, Lyon y Nantes: 11.\n- Luxemburgo: 10.\n\nSalen 33 de Oporto y 26 de Lisboa. Por días, hay 12 el miércoles, 11 el jueves, 10 el viernes, 11 el sábado y 15 el domingo. Faro no aparece en el despacho.\n\n## Lo que no\n\nLa compañía tenía [293 vuelos programados](https://eco.sapo.pt/2026/12/24/ryanair-e-easyjet-obrigadas-a-fazer-204-voos-na-greve-sindicato-considera-despacho-vergonhoso/) en Lisboa y Oporto para esos días. Los protegidos son el 40 %. Que un vuelo no esté en la lista no significa que se cancele: dependerá de cuántos tripulantes vayan a trabajar. No hemos encontrado una lista de cancelaciones de la compañía.\n\nEl fin de semana dejó una referencia. En la huelga del personal de tierra que atiende a Ryanair, el domingo 27 se [cancelaron 47 salidas desde Portugal, doce de ellas hacia España](https://www.hosteltur.com/180760_fin-de-ano-las-huelgas-aereas-en-portugal-amenazan-la-conectividad-con-espana.html), según Hosteltur, que cita a una plataforma de reclamaciones. Tampoco allí había rutas españolas protegidas. Ese paro terminó ayer, pero la huelga de horas extra sigue hasta el 31 de enero.\n\n## Si te cancelan el vuelo\n\nLa aerolínea debe ofrecer el reembolso o un transporte alternativo, y comida y alojamiento si hace falta esperar. En una huelga del personal propio de la compañía hay además derecho a una compensación de 250, 400 o 600 euros, según la distancia, si no avisó con antelación suficiente. El Tribunal de Justicia de la Unión Europea [no la considera una circunstancia extraordinaria](https://portal-cec.consumo.gob.es/es/comunicacion/noticias/2022/los-pasajeros-afectados-por-las-huelgas-del-personal-de-las-aerolineas), recuerda el Centro Europeo del Consumidor en España.\n\n## Por qué paran\n\nEl sindicato, el SNPVAC, dice que el [88 % de sus afiliados](https://eco.sapo.pt/2026/12/24/ryanair-e-easyjet-obrigadas-a-fazer-204-voos-na-greve-sindicato-considera-despacho-vergonhoso/) rechazó la última propuesta de convenio. Pide [mejores salarios, que se reconozca la antigüedad y horarios más estables](https://www.hosteltur.com/180760_fin-de-ano-las-huelgas-aereas-en-portugal-amenazan-la-conectividad-con-espana.html).\n\nEl tren tampoco es una salida segura en Nochevieja. Los maquinistas portugueses paran desde las 20.00 del día 31 hasta las 6.00 del 1 de enero, y Renfe avisa de que el Tren Celta entre Vigo y Oporto puede cambiar su recorrido. Está en la [página de huelgas de MOTICIAS](https://www.moticias.com/huelgas/).\n",
+ "campaign": null,
+ "date": "2026-12-29",
+ "deadline": null,
+ "doc_ref": "Despacho n.º 81/2026",
+ "event_date": "2026-12-30",
+ "featured": 0,
+ "fecha_limite": "2026-12-30",
+ "fiabilidad": "primaria",
+ "geo": {
+  "lat": 38.7742,
+  "lon": -9.1342,
+  "place": "Lisboa, Portugal"
+ },
+ "id": "easyjet-para-desde-manana-en-portugal-sin-minimos-con-espana-h8rt",
+ "image": {
+  "alt": "Airbus A321neo de easyJet en el aeropuerto de Londres-Gatwick (imagen de archivo)",
+  "credit": "BOSSHEP",
+  "license": "CC0 1.0",
+  "source": "https://commons.wikimedia.org/wiki/File:EasyJet_A321-200neo_at_LGW.jpg",
+  "src": "img/easyjet-a321neo-gatwick.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Vuelos protegidos",
+   "source": "Despacho n.º 81/2026, DGERT",
+   "value": "118 (59 viajes de ida y vuelta)"
+  },
+  {
+   "label": "Vuelos con España entre los protegidos",
+   "source": "Despacho n.º 81/2026, DGERT",
+   "value": "Ninguno"
+  },
+  {
+   "label": "Vuelos programados en Lisboa y Oporto",
+   "source": "ECO, 24-12-2026",
+   "value": "293"
+  },
+  {
+   "label": "Salidas canceladas hacia España el domingo 27 en la huelga de Ryanair",
+   "source": "Hosteltur, 29-12-2026",
+   "value": "12"
+  }
+ ],
+ "key_fact": "118 vuelos protegidos en cinco días, ninguno con España",
+ "kicker": "Huelgas · Aerolíneas",
+ "kind": "noticia",
+ "medio": "aire",
+ "modo": "aire",
+ "modos": [
+  "aerolineas"
+ ],
+ "next": "La huelga va del 30 de diciembre al 3 de enero. La de horas extra del personal de tierra que atiende a Ryanair sigue hasta el 31 de enero.",
+ "published_at": "2026-12-29T06:51:00+01:00",
+ "published_time": "06:51",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Viajeros con vuelo de easyJet desde o hacia Lisboa y Oporto, agencias, gestores de viajes de empresa y aeropuertos españoles con esas rutas.",
+ "review_note": "Rutinaria: servicios mínimos leídos en el despacho oficial portugués; el resto, en dos medios económicos y turísticos y en el Centro Europeo del Consumidor. No atribuye conductas a nadie.",
+ "risk": "rutinaria",
+ "section": "aire",
+ "seo_description": "Huelga de easyJet en Portugal del 30 de diciembre al 3 de enero: qué vuelos están protegidos, qué pasa con los de España y qué puedes pedir.",
+ "seo_title": "Huelga de easyJet en Portugal: vuelos protegidos y fechas",
+ "sources": [
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "DGERT (Gobierno de Portugal)",
+   "published": "",
+   "title": "Despacho conjunto n.º 81/2026, servicios mínimos en la huelga de easyJet (en portugués)",
+   "url": "https://www.dgert.gov.pt/wp-content/uploads/2026/12/Despacho_conjunto-81_2026_-EasyJet_SNPVAC.pdf"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "Centro Europeo del Consumidor en España",
+   "published": "2022-07-05",
+   "title": "Los pasajeros afectados por las huelgas del personal de las aerolíneas tienen derecho al reembolso del billete y a compensación económica",
+   "url": "https://portal-cec.consumo.gob.es/es/comunicacion/noticias/2022/los-pasajeros-afectados-por-las-huelgas-del-personal-de-las-aerolineas"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medios",
+   "outlet": "ECO",
+   "published": "2026-12-24",
+   "title": "Ryanair e EasyJet obrigadas a fazer 204 voos na greve (en portugués)",
+   "url": "https://eco.sapo.pt/2026/12/24/ryanair-e-easyjet-obrigadas-a-fazer-204-voos-na-greve-sindicato-considera-despacho-vergonhoso/"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medios",
+   "outlet": "Hosteltur",
+   "published": "2026-12-29",
+   "title": "Fin de Año: las huelgas aéreas en Portugal amenazan la conectividad con España",
+   "url": "https://www.hosteltur.com/180760_fin-de-ano-las-huelgas-aereas-en-portugal-amenazan-la-conectividad-con-espana.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "aerolineas",
+ "subsector": "aéreo",
+ "subtitle": "El Gobierno portugués protege 118 vuelos hasta el 3 de enero, con Madeira, Suiza, Francia y Luxemburgo. Que una ruta no esté en la lista no significa que se cancele",
+ "summary": "Los tripulantes de cabina de easyJet en Portugal están llamados a la huelga del miércoles 30 de diciembre al domingo 3 de enero. El Gobierno portugués obliga a hacer 59 viajes de ida y vuelta desde Lisboa y Oporto, y ninguno llega a un aeropuerto español. Los demás vuelos dependen de cuántos trabajadores secunden el paro. La huelga de tierra que afectó a Ryanair terminó ayer; el domingo se cancelaron doce salidas hacia España.",
+ "tags": [
+  "easyJet",
+  "Ryanair",
+  "huelga",
+  "servicios mínimos",
+  "Portugal",
+  "SNPVAC",
+  "derechos de los pasajeros"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "seguridad",
+  "empresas"
+ ],
+ "territorios": [
+  "pt-iberoamerica",
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-27",
+   "text": "Primer día de la huelga del personal de tierra que atiende a Ryanair en Portugal"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "Empieza la huelga de los tripulantes de easyJet"
+  },
+  {
+   "date": "2027-01-03",
+   "text": "Último día de la huelga de easyJet"
+  },
+  {
+   "date": "2027-01-31",
+   "text": "Fin de la huelga de horas extra en el servicio de tierra de Ryanair"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "easyJet empieza mañana cinco días de huelga en Portugal, sin vuelos con España en los servicios mínimos",
+ "why": "Coincide con el cambio de año y deja las rutas con España sin ninguna garantía oficial. El pasajero de un vuelo cancelado conserva su derecho al reembolso o a otro transporte."
+}

@@ -1,0 +1,120 @@
+{
+ "actors": "La Comisión Europea, que inspecciona; Puertos del Estado, que trasladó el resultado; la Autoridad Portuaria de Las Palmas, que preside Beatriz Calzada; y el Ministerio del Interior, que aprueba los planes de protección.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "La Comisión Europea ha dado por resueltos 31 de los 32 expedientes que abrió a la Autoridad Portuaria de Las Palmas por la protección de sus puertos, es decir, por cómo controla los accesos y responde a una amenaza. Lo publicaron ayer [Diario del Puerto](https://www.diariodelpuerto.com/maritimo/las-palmas-cierra-el-969-de-los-expedientes-de-la-comision-europea-sobre-proteccion-portuaria-BC27165895) y [Atlántico Hoy](https://www.atlanticohoy.com/economia/la-autoridad-portuaria-de-las-palmas-cierra-el-969percent-de-los-expedientes-abiertos-por-europa_1572087_102.html), que citan a la entidad. Queda uno: el del muelle de Cambulloneros.\n\nLos expedientes salen de tres inspecciones hechas desde febrero de 2024. El resultado llegó a través de Puertos del Estado. La situación de partida era delicada: la Comisión podía comunicar a los demás Estados un incumplimiento grave.\n\n## Lo que falta\n\nEn Cambulloneros comparten sitio los pesqueros y los buques sujetos al código internacional de protección, el ISPS. La Autoridad Portuaria ha trasladado a Bruselas sus medidas:\n\n- separar las operaciones de unos y otros;\n- crear recintos de seguridad mientras trabaja un buque ISPS;\n- controlar la puerta entre las dos zonas;\n- nombrar un responsable operativo de protección.\n\nNo se ha publicado una fecha para el cierre.\n\n## Quién responde\n\nEn España, un [real decreto de 2007](https://www.boe.es/eli/es/rd/2007/12/07/1617/con) reparte el trabajo. El Ministerio de Transportes es la autoridad nacional en protección marítima (artículo 4). El del Interior fija el nivel de protección de los puertos y aprueba sus evaluaciones y sus planes (artículo 5).\n\nMOTICIAS no ha podido leer la nota original de la Autoridad Portuaria ni el informe de la Comisión.\n",
+ "campaign": null,
+ "date": "2026-12-29",
+ "deadline": null,
+ "doc_ref": null,
+ "event_date": "2026-12-28",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "geo": {
+  "lat": 28.145,
+  "lon": -15.415,
+  "place": "Puerto de Las Palmas"
+ },
+ "id": "las-palmas-cierra-31-de-los-32-expedientes-de-proteccion-por-v5kc",
+ "image": {
+  "alt": "Buque de Salvamento Marítimo amarrado tras una valla en el puerto de Las Palmas, en septiembre de 2022 (imagen de archivo)",
+  "credit": "Mike Peel (www.mikepeel.net)",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:At_the_port_of_Las_Palmas_2022_001.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/At_the_port_of_Las_Palmas_2022_001.jpg/1280px-At_the_port_of_Las_Palmas_2022_001.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Expedientes cerrados",
+   "source": "Diario del Puerto y Atlántico Hoy, 28-12-2026",
+   "value": "31 de 32"
+  },
+  {
+   "label": "Inspecciones de la Comisión",
+   "source": "Diario del Puerto, 28-12-2026",
+   "value": "Tres desde febrero de 2024"
+  }
+ ],
+ "key_fact": "31 de 32 expedientes cerrados; falta el muelle de Cambulloneros",
+ "kicker": "Puertos · Protección",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "Falta que Bruselas acepte las medidas propuestas para Cambulloneros. No se ha publicado un plazo.",
+ "published_at": "2026-12-29T06:51:00+01:00",
+ "published_time": "06:51",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Autoridades portuarias, terminales, consignatarios, empresas de seguridad y operadores del muelle de Cambulloneros.",
+ "review_note": "Rutinaria: dos medios profesionales que coinciden y citan a la Autoridad Portuaria; no se ha encontrado la nota original ni el informe de la Comisión. El reparto de funciones, leído en el BOE.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "La Comisión Europea cierra 31 de los 32 expedientes abiertos a los puertos de Las Palmas por protección. Qué falta en el muelle de Cambulloneros.",
+ "seo_title": "Las Palmas y la protección portuaria: queda un expediente",
+ "sources": [
+  {
+   "accessed": "2026-12-29",
+   "kind": "medios",
+   "outlet": "Diario del Puerto",
+   "published": "2026-12-28",
+   "title": "Las Palmas cierra el 96,9% de los expedientes de la Comisión Europea sobre protección portuaria",
+   "url": "https://www.diariodelpuerto.com/maritimo/las-palmas-cierra-el-969-de-los-expedientes-de-la-comision-europea-sobre-proteccion-portuaria-BC27165895"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medios",
+   "outlet": "Atlántico Hoy",
+   "published": "2026-12-28",
+   "title": "La Autoridad Portuaria de Las Palmas cierra el 96,9% de los expedientes abiertos por Europa",
+   "url": "https://www.atlanticohoy.com/economia/la-autoridad-portuaria-de-las-palmas-cierra-el-969percent-de-los-expedientes-abiertos-por-europa_1572087_102.html"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2007-12-20",
+   "title": "Real Decreto 1617/2007, de 7 de diciembre, de protección de puertos y transporte marítimo (texto consolidado: arts. 4 y 5)",
+   "url": "https://www.boe.es/eli/es/rd/2007/12/07/1617/con"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "Queda el del muelle de Cambulloneros, donde comparten sitio los pesqueros y los buques obligados a cumplir el código internacional de protección",
+ "summary": "La Comisión Europea da por resueltos 31 de los 32 expedientes que abrió a la Autoridad Portuaria de Las Palmas tras inspeccionar la protección de sus puertos desde febrero de 2024. Falta el del muelle de Cambulloneros. La Autoridad Portuaria propone separar allí la actividad de los pesqueros y la de los buques sujetos al código ISPS. No hay fecha para el cierre.",
+ "tags": [
+  "puerto de Las Palmas",
+  "Autoridad Portuaria de Las Palmas",
+  "Comisión Europea",
+  "protección portuaria",
+  "código ISPS",
+  "Puertos del Estado"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "seguridad"
+ ],
+ "territorios": [
+  "canarias",
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2024-02",
+   "text": "Empiezan las inspecciones de la Comisión Europea"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "Se conoce el cierre de 31 de los 32 expedientes"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Las Palmas cierra 31 de los 32 expedientes de protección portuaria que le abrió la Comisión Europea",
+ "why": "Una inspección europea con deficiencias sin resolver puede acabar comunicada a los demás Estados como incumplimiento grave. Las Palmas partía de esa posibilidad."
+}

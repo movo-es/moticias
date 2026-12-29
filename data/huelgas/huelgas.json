@@ -268,6 +268,47 @@
    ]
   },
   {
+   "id": "easyjet-portugal",
+   "nombre": "Tripulantes de easyJet en Portugal",
+   "lugar": "Lisboa y Oporto; puede afectar a los vuelos con España",
+   "medio": "aire",
+   "estado": "convocada",
+   "inicio": "2026-12-30",
+   "fin": "2027-01-03",
+   "cuando": "Del miércoles 30 de diciembre al domingo 3 de enero",
+   "para": "Los tripulantes de cabina de easyJet en Portugal",
+   "convocan": "El sindicato SNPVAC",
+   "motivo": "Mejores salarios, el reconocimiento de la antigüedad y horarios más estables.",
+   "minimos": {
+    "texto": "118 vuelos en los cinco días, con Madeira, Suiza, Francia y Luxemburgo. Ninguno con España.",
+    "url": "https://www.dgert.gov.pt/wp-content/uploads/2026/12/Despacho_conjunto-81_2026_-EasyJet_SNPVAC.pdf",
+    "fuente": "Gobierno de Portugal",
+    "oficial": true,
+    "hasta": "2027-01-03"
+   },
+   "falta": "Qué vuelos cancelará la compañía. Que una ruta no esté en los servicios mínimos no significa que se cancele.",
+   "fuentes": [
+    {
+     "nombre": "Servicios mínimos del Gobierno de Portugal",
+     "url": "https://www.dgert.gov.pt/wp-content/uploads/2026/12/Despacho_conjunto-81_2026_-EasyJet_SNPVAC.pdf",
+     "tipo": "oficial"
+    },
+    {
+     "nombre": "ECO",
+     "url": "https://eco.sapo.pt/2026/12/24/ryanair-e-easyjet-obrigadas-a-fazer-204-voos-na-greve-sindicato-considera-despacho-vergonhoso/",
+     "tipo": "prensa"
+    },
+    {
+     "nombre": "Hosteltur",
+     "url": "https://www.hosteltur.com/180760_fin-de-ano-las-huelgas-aereas-en-portugal-amenazan-la-conectividad-con-espana.html",
+     "tipo": "prensa"
+    }
+   ],
+   "pieza": "easyjet-para-desde-manana-en-portugal-sin-minimos-con-espana-h8rt",
+   "comprobada_el": "2026-12-29",
+   "lugar_corto": "easyJet en Portugal"
+  },
+  {
    "id": "controladores-saerco",
    "nombre": "Controladores de ocho torres",
    "lugar": "Sevilla, Jerez, A Coruña, Vigo, Lanzarote, Fuerteventura, La Palma y Madrid-Cuatro Vientos",

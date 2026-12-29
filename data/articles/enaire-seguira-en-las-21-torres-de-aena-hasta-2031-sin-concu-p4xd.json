@@ -1,0 +1,190 @@
+{
+ "actors": "Aena, que contrata; Enaire, empresa pública que presta el servicio y tiene el 51 % de Aena; el Ministerio de Transportes, que decide qué torres se abren; y Skyway y Saerco, los proveedores privados con los que se han comparado los precios.",
+ "amount": "621.808.356,89 €",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Aena",
+ "body_md": "El viernes 1 de enero empieza el nuevo contrato de navegación aérea entre Aena y Enaire: hasta [621.808.356,89 euros](https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576876010265&ssbinary=true), sin IVA, en cinco años. Es un máximo estimado, según la comisión de auditoría de Aena. Se firmó el 21 de diciembre, sin concurso. Aena lo comunicó ese día a la Comisión Nacional del Mercado de Valores (CNMV) porque es una operación con su accionista mayoritario: Enaire, empresa pública, tiene el 51 % de su capital.\n\n## Qué contrata\n\n**Las torres.** Enaire dará el control de tránsito aéreo en 21 aeropuertos. La comunicación no los enumera. Según [Aviacionline](https://www.aviacionline.com/espanol/infraestructura/aeropuertos-de-europa/aeropuertos-de-espana/aena-renueva-con-enaire-los-servicios-de-navegacion-aerea-hasta-2031-por-621-8-millones-de-euros_a6b29b9e5d0b709e3dfab8de2), entre ellos están Madrid-Barajas y Barcelona-El Prat.\n\n**Los sistemas.** El contrato incluye además los servicios de comunicación, navegación, vigilancia y gestión del tráfico en todos los aeropuertos y helipuertos de la red.\n\nA Aena le corresponden 620,7 millones. Los otros 1,1 son de la filial que explota el aeropuerto de la Región de Murcia. El documento no reparte el importe por servicios. En el [contrato anterior](https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576857960522&ssbinary=true), el control de torre pesaba el 89 %.\n\n## Por qué no hay concurso\n\nLa [Ley 9/2010](https://www.boe.es/eli/es/l/2010/04/14/9/con) permite que Enaire o cualquier otro proveedor certificado en la Unión Europea lleve las torres. Pero solo obliga a buscar uno nuevo en los aeropuertos que señale una orden del Ministerio (disposición adicional segunda).\n\nLa [orden de diciembre de 2010](https://www.boe.es/eli/es/o/2010/12/22/fom3352) señaló trece: A Coruña, Alicante, Fuerteventura, Ibiza, Jerez, La Palma, Lanzarote, Madrid-Cuatro Vientos, Melilla, Sabadell, Sevilla, Valencia y Vigo. En los 21 que no están en esa lista, el proveedor sigue siendo Enaire. De ahí el procedimiento: negociado, sin publicidad y con un solo candidato.\n\nEn 2023 el Ministerio consultó la apertura de otros siete, entre ellos Palma, Málaga y Gran Canaria. El proceso está detenido, según Aviacionline. El mismo medio recuerda que Saerco y Skyway recurrieron el encargo de 2021 y que la Audiencia Nacional lo dio por bueno este año.\n\n## El precio\n\nEl contrato que termina el jueves se adjudicó por [601,2 millones](https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576857960522&ssbinary=true), también para 21 aeropuertos y cinco años. El nuevo sube un 3,4 %. Son unos 124 millones al año de media, frente a 120, según el cálculo de MOTICIAS.\n\nCon un solo candidato, el precio no sale de una competencia entre ofertas. La comisión de auditoría de Aena lo comparó con los contratos de Skyway y Saerco en España y con los datos de 38 proveedores europeos que recoge Eurocontrol. Concluyó que está dentro de lo que pactarían dos empresas independientes. La comunicación no publica las cifras de esa comparación. Dos consejeros dominicales se abstuvieron.\n\n## Lo que hay que vigilar\n\n**El plazo.** La comisión de auditoría dio su visto bueno el 22 de julio. La firma llegó cinco meses después, a diez días de que venciera el contrato anterior.\n\n**La apertura.** Si el Ministerio sacara más torres a concurso antes de 2032, habría que encajarlo en un contrato ya firmado. La comunicación a la CNMV no dice cómo.\n\n**El otro modelo.** Las torres que sí se abrieron tampoco están en calma: ocho de las que lleva Saerco siguen en huelga indefinida desde abril. MOTICIAS lo contó el 19 de diciembre («Ocho torres de control pasan la Navidad en huelga, con mínimos de hasta el 86 % en los vuelos con las islas»).\n",
+ "campaign": null,
+ "date": "2026-12-29",
+ "deadline": null,
+ "doc_ref": "DSA-394/2026",
+ "event_date": "2027-01-01",
+ "featured": 2,
+ "fecha_limite": "2027-01-01",
+ "fiabilidad": "primaria",
+ "geo": {
+  "lat": 40.4722,
+  "lon": -3.5609,
+  "place": "Madrid"
+ },
+ "id": "enaire-seguira-en-las-21-torres-de-aena-hasta-2031-sin-concu-p4xd",
+ "image": {
+  "alt": "Fanal acristalado de la torre de control del aeropuerto de Barcelona, bajo un cielo nublado (imagen de archivo)",
+  "credit": "Francis Lenn",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/38053290@N08/3654742754",
+  "src": "img/torre-control.jpg"
+ },
+ "importancia": 5,
+ "importancia_agente": 5,
+ "key_data": [
+  {
+   "label": "Importe máximo del contrato",
+   "source": "Aena, comunicación a la CNMV, 21-12-2026",
+   "value": "621.808.356,89 € (sin IVA)"
+  },
+  {
+   "label": "Contrato anterior (2022-2026)",
+   "source": "Aena, comunicación a la CNMV, 21-12-2021",
+   "value": "601.212.306,89 €"
+  },
+  {
+   "label": "Vigencia",
+   "source": "Aena, 21-12-2026",
+   "value": "Del 1-1-2027 al 31-12-2031"
+  },
+  {
+   "label": "Aeropuertos con torre de Enaire",
+   "source": "Aena, 21-12-2026",
+   "value": "21"
+  },
+  {
+   "label": "Aeropuertos abiertos a otros proveedores",
+   "source": "Orden FOM/3352/2010, artículo 1",
+   "value": "13"
+  },
+  {
+   "label": "Participación de Enaire en Aena",
+   "source": "Aena, 21-12-2026",
+   "value": "51 %"
+  }
+ ],
+ "key_fact": "Hasta 621,8 millones de euros en cinco años, un 3,4 % más que en 2022-2026",
+ "kicker": "Navegación aérea · Aeropuertos",
+ "kind": "noticia",
+ "medio": "aire",
+ "modo": "aire",
+ "modos": [
+  "aeropuertos"
+ ],
+ "next": "El contrato entra en vigor el 1 de enero de 2027. Abrir más torres depende de una orden del Ministerio, sin fecha.",
+ "published_at": "2026-12-29T06:51:00+01:00",
+ "published_time": "06:51",
+ "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "ocho-torres-de-control-pasan-la-navidad-en-huelga-transportes-j8pb",
+   "titulo": "Ocho torres de control pasan la Navidad en huelga, con mínimos de hasta el 86 % en los vuelos con las islas"
+  },
+  {
+   "id": "quien-regula-el-transporte-aereo-y-los-aeropuertos-en-espana-k4a7",
+   "titulo": "Quién regula el transporte aéreo y los aeropuertos en España y dónde se publica cada norma"
+  }
+ ],
+ "relevance": "ALTA",
+ "relevance_for": "Aerolíneas y gestores aeroportuarios, proveedores de navegación aérea, controladores, inversores de Aena y responsables de política aeroportuaria.",
+ "review_note": "Rutinaria: comunicación de Aena a la CNMV y su precedente de 2021, ley y orden leídas en el BOE. La consulta de 2023 y la sentencia sobre el encargo anterior se atribuyen a un medio de aviación. No atribuye conductas indebidas a nadie.",
+ "risk": "rutinaria",
+ "section": "aire",
+ "seo_description": "Enaire llevará la navegación aérea de Aena de 2027 a 2031 por hasta 621,8 millones, sin concurso. Qué incluye, qué dice la ley y qué torres se abrieron.",
+ "seo_title": "Aena y Enaire: contrato de torres de control hasta 2031",
+ "sources": [
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "Aena (comunicación a la CNMV)",
+   "published": "2026-12-21",
+   "title": "Comunicación de operaciones vinculadas – ENAIRE, expediente DSA-394/2026 (en inglés)",
+   "url": "https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576876010265&ssbinary=true"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "Aena (comunicación a la CNMV)",
+   "published": "2021-12-21",
+   "title": "Adjudicación del contrato DEA 384/2021 a ENAIRE (en inglés)",
+   "url": "https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576857960522&ssbinary=true"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2010-04-15",
+   "title": "Ley 9/2010, de 14 de abril, de servicios de tránsito aéreo (texto consolidado: art. 1 y disposición adicional segunda)",
+   "url": "https://www.boe.es/eli/es/l/2010/04/14/9/con"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2010-12-29",
+   "title": "Orden FOM/3352/2010, de 22 de diciembre, aeropuertos con nuevos proveedores de control de aeródromo",
+   "url": "https://www.boe.es/eli/es/o/2010/12/22/fom3352"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medios",
+   "outlet": "Aviacionline",
+   "published": "2026-12-21",
+   "title": "Aena renueva con ENAIRE los servicios de navegación aérea hasta 2031 por 621,8 millones de euros",
+   "url": "https://www.aviacionline.com/espanol/infraestructura/aeropuertos-de-europa/aeropuertos-de-espana/aena-renueva-con-enaire-los-servicios-de-navegacion-aerea-hasta-2031-por-621-8-millones-de-euros_a6b29b9e5d0b709e3dfab8de2"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "aeropuertos",
+ "subsector": "aéreo",
+ "subtitle": "El contrato empieza el viernes y su importe es un 3,4 % mayor que el del anterior. La ley permite otros proveedores, pero Aena solo debe buscarlos donde lo ordene el Ministerio",
+ "summary": "Aena ha contratado a Enaire, su accionista mayoritario, la navegación aérea de sus aeropuertos para cinco años. Pagará como máximo 621,8 millones de euros, sin IVA, del 1 de enero de 2027 al 31 de diciembre de 2031. El contrato se firmó el 21 de diciembre por un procedimiento negociado sin publicidad. Incluye el control de torre en 21 aeropuertos, los que el Ministerio no ha abierto a otros proveedores, y los sistemas de comunicación, navegación y vigilancia de toda la red.",
+ "tags": [
+  "Aena",
+  "Enaire",
+  "torres de control",
+  "navegación aérea",
+  "Saerco",
+  "Skyway",
+  "CNMV",
+  "Ministerio de Transportes"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones",
+  "empresas"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2010-04-14",
+   "text": "La Ley 9/2010 permite otros proveedores en las torres"
+  },
+  {
+   "date": "2010-12-22",
+   "text": "Una orden del Ministerio señala los trece aeropuertos que se abren"
+  },
+  {
+   "date": "2021-12-21",
+   "text": "Aena comunica el contrato con Enaire para 2022-2026"
+  },
+  {
+   "date": "2026-07-22",
+   "text": "La comisión de auditoría de Aena informa a favor del nuevo contrato"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Firma y comunicación a la CNMV"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Empieza el nuevo contrato"
+  },
+  {
+   "date": "2031-12-31",
+   "text": "Termina el contrato"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Enaire seguirá en las 21 torres de Aena hasta 2031 por un máximo de 621,8 millones, sin concurso",
+ "why": "Fija quién controla el tráfico en 21 aeropuertos durante cinco años y se adjudica sin competencia porque la norma no la exige. Abrirlos a otros proveedores depende de una orden del Ministerio."
+}

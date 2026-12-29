@@ -1,0 +1,143 @@
+{
+ "actors": "El Ministerio de Transportes, que publica el observatorio; Fenadismer, federación de asociaciones de transportistas; y las flotas de Portugal, Polonia, Lituania y Rumanía.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Las flotas extranjeras hicieron en 2024 el 38,6 % del transporte por carretera que sale de España hacia otros países y el 41,1 % del que entra. Son cifras en toneladas-kilómetro del [observatorio del Ministerio de Transportes](https://cdn.transportes.gob.es/portal-web-transportes/transporte-terrestre/servicios_transportista/observatorio-mercacnias-carretera/obs-tte-intnal-2026_resumen-ejec.pdf). La patronal Fenadismer [las difundió ayer](https://www.fenadismer.es/las-empresas-extranjeras-ya-controlan-el-40-del-transporte-internacional-en-espana/) para denunciar un «crecimiento preocupante» de esos camiones. Comparados con los de la [edición anterior](https://cdn.transportes.gob.es/portal-web-drupal/estudios_transporte/obs_transporte_internacional_2025_resumen_ejec_vi3ac.pdf), dicen otra cosa: su cuota bajó en lo que entra y casi no se movió en lo que sale.\n\n## Las cifras\n\nEl Ministerio publica la parte que hacen los vehículos españoles; el resto es de los extranjeros. La resta y la comparación entre las dos ediciones son de MOTICIAS:\n\n- Lo que sale de España: los extranjeros pasan del 38,7 % en 2023 al 38,6 % en 2024.\n- Lo que entra: del 42,8 % al 41,1 %.\n- En toneladas, sin contar la distancia, también bajan: del 32,6 % al 31,3 % en lo que sale y del 36 % al 34,5 % en lo que entra.\n\nFenadismer presenta el 38,6 % como la cuota de todo el transporte internacional con origen o destino en España. En el documento, esa cifra es solo la de las mercancías que salen.\n\nLos datos, además, no son de ahora. El observatorio está fechado en enero de 2026 y se refiere a 2024.\n\n## El cabotaje\n\nEl cabotaje son los portes entre dos puntos de España que hace un camión de otro país. Portugal hizo en 2024 el 30,1 % de las toneladas-kilómetro; Polonia, el 20,5 %, y Lituania, el 14,6 %. Polonia y Lituania suman el 35,1 %, como dice Fenadismer.\n\nEl año anterior el reparto era otro: Portugal tenía el 43,9 % y el tercer puesto era de Rumanía. Pero esa comparación vale poco. El propio Ministerio advertía en la edición de 2025 de que estos datos «son erráticos», porque son cantidades pequeñas y el error estadístico es grande.\n\n## Las empresas buzón\n\nFenadismer achaca el avance que denuncia a las empresas buzón. Según la federación, son grandes flotistas que trasladan sus sociedades a países del Este de Europa para pagar menos salarios e impuestos. Su dato más llamativo es que los camiones lituanos mueven un 506,8 % más de carga de la que Lituania genera o recibe en su comercio con España.\n\nLa federación pide que el plan de inspección de 2027 incluya un control prioritario de esas empresas, junto con Trabajo y las comunidades autónomas. El plan, que el Ministerio presentó en diciembre, [ya las cita entre sus prioridades](https://www.rutadeltransporte.com/noticias-transporte/el-ministerio-intensificara-en-2027-los-controles-sobre-el-transporte-y-la-aplicacion-de-la-clausula-del-combustible.html), según Ruta del Transporte. No se ha publicado cuántas inspecciones les dedicará. MOTICIAS contó el plan el 19 de diciembre («Transportes controlará al menos 3,46 millones de jornadas de conductores en 2027»).\n",
+ "campaign": null,
+ "date": "2026-12-29",
+ "deadline": null,
+ "doc_ref": null,
+ "event_date": "2026-12-28",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "geo": {
+  "lat": 42.4194,
+  "lon": 2.8753,
+  "place": "La Jonquera, Girona"
+ },
+ "id": "los-camiones-extranjeros-pierden-peso-en-lo-que-entra-en-esp-t9wz",
+ "image": {
+  "alt": "Camión articulado en la autovía A-68 (imagen de archivo)",
+  "credit": "Txemari",
+  "license": "CC0 1.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Autov%C3%ADa_A-68_-_50887599328.jpg",
+  "src": "img/camion-autovia-a68.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Cuota extranjera en lo que sale de España (t-km)",
+   "source": "Observatorio del Ministerio, ediciones de 2025 y 2026, pág. 26; resta de MOTICIAS",
+   "value": "38,7 % en 2023; 38,6 % en 2024"
+  },
+  {
+   "label": "Cuota extranjera en lo que entra (t-km)",
+   "source": "Observatorio del Ministerio, ediciones de 2025 y 2026, pág. 31; resta de MOTICIAS",
+   "value": "42,8 % en 2023; 41,1 % en 2024"
+  },
+  {
+   "label": "Cabotaje en España en 2024 (t-km)",
+   "source": "Observatorio del Ministerio, edición de 2026, pág. 39",
+   "value": "Portugal, 30,1 %; Polonia, 20,5 %; Lituania, 14,6 %"
+  }
+ ],
+ "key_fact": "Del 42,8 % al 41,1 %: cuota extranjera en lo que entra en España por carretera, de 2023 a 2024",
+ "kicker": "Mercancías · Carretera",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "mercancias-carretera"
+ ],
+ "next": "Queda por conocer cuántas inspecciones dedicará a las empresas buzón el plan de 2027.",
+ "published_at": "2026-12-29T06:51:00+01:00",
+ "published_time": "06:51",
+ "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "transportes-controlara-3-46-millones-de-jornadas-de-conducto-h3vq",
+   "titulo": "Transportes controlará al menos 3,46 millones de jornadas de conductores en 2027"
+  }
+ ],
+ "relevance": "MEDIA",
+ "relevance_for": "Empresas de transporte internacional, cargadores y transitarios, asociaciones del sector y servicios de inspección.",
+ "review_note": "Rutinaria: dos documentos del Ministerio y la nota de la patronal, leídos en su origen. Contradice la lectura que hace Fenadismer de los datos, con las cifras y las páginas a la vista (págs. 26, 31 y 39 de los dos resúmenes); no le atribuye mala fe.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Los camiones extranjeros mueven el 41,1 % de lo que entra en España por carretera, menos que el año anterior. Los datos oficiales, comparados.",
+ "seo_title": "Camiones extranjeros en España: qué dicen los datos",
+ "sources": [
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "Ministerio de Transportes",
+   "published": "2026-01",
+   "title": "Transporte internacional de mercancías por carretera, resumen ejecutivo (datos de 2024)",
+   "url": "https://cdn.transportes.gob.es/portal-web-transportes/transporte-terrestre/servicios_transportista/observatorio-mercacnias-carretera/obs-tte-intnal-2026_resumen-ejec.pdf"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "Ministerio de Transportes",
+   "published": "2025-05",
+   "title": "Transporte internacional de mercancías por carretera, resumen ejecutivo (datos de 2023)",
+   "url": "https://cdn.transportes.gob.es/portal-web-drupal/estudios_transporte/obs_transporte_internacional_2025_resumen_ejec_vi3ac.pdf"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "Fenadismer",
+   "published": "2026-12-28",
+   "title": "Las empresas extranjeras ya controlan el 40% del transporte internacional en España",
+   "url": "https://www.fenadismer.es/las-empresas-extranjeras-ya-controlan-el-40-del-transporte-internacional-en-espana/"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medios",
+   "outlet": "Ruta del Transporte",
+   "published": "2026-12-22",
+   "title": "El Ministerio intensificará en 2027 los controles sobre el transporte y la aplicación de la cláusula del combustible",
+   "url": "https://www.rutadeltransporte.com/noticias-transporte/el-ministerio-intensificara-en-2027-los-controles-sobre-el-transporte-y-la-aplicacion-de-la-clausula-del-combustible.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "carretera",
+ "subsector": "carretera",
+ "subtitle": "Fenadismer denuncia un «crecimiento preocupante». El observatorio del Ministerio no lo muestra entre 2023 y 2024: su cuota baja en lo que entra y apenas se mueve en lo que sale",
+ "summary": "Las flotas extranjeras hicieron en 2024 el 38,6 % del transporte por carretera que sale de España hacia otros países y el 41,1 % del que entra, en toneladas-kilómetro. La patronal Fenadismer usa esos datos para denunciar su crecimiento y pide más inspecciones contra las empresas buzón. La comparación con la edición anterior del mismo observatorio indica otra cosa: la cuota extranjera bajó en lo que entra y se quedó casi igual en lo que sale.",
+ "tags": [
+  "transporte internacional",
+  "cabotaje",
+  "Fenadismer",
+  "empresas buzón",
+  "Ministerio de Transportes",
+  "transporte de mercancías por carretera"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "estado",
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2025-05",
+   "text": "El Ministerio fecha la edición con los datos de 2023"
+  },
+  {
+   "date": "2026-01",
+   "text": "Edición con los datos de 2024"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "Fenadismer difunde los datos y pide más inspecciones"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Los camiones extranjeros pierden peso en lo que entra en España: del 42,8 % al 41,1 % en un año",
+ "why": "La cuota de las flotas extranjeras es el argumento con el que se piden más controles en 2027. Los datos oficiales no muestran ese crecimiento entre 2023 y 2024."
+}

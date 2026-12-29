@@ -1,0 +1,225 @@
+{
+ "actors": "Las autoridades de Estados Unidos y de Cuba; las consultoras de seguridad marítima Dryad Global y EOS Risk; el comité de riesgos de guerra del mercado de Londres; la agencia europea EASA y la estadounidense FAA; Air Europa, y las navieras CMA CGM y Hapag-Lloyd.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Estados Unidos atacó en la madrugada del lunes 28 de diciembre un astillero militar y varios almacenes en la orilla de Casablanca, dentro del puerto de La Habana. Las autoridades cubanas hablan de un herido, daños y un incendio ya apagado. [No consta el cierre de las terminales civiles](https://infopuertos.com/puerto-de-la-habana-ataque-astillero-eeuu/) ni hay noticia de mercantes afectados, según la prensa portuaria.\n\n## El mar\n\n**El tráfico.** La consultora de seguridad marítima [Dryad Global](https://channel16.dryadglobal.com/us-strikes-on-havana-what-are-the-maritime-security-risks-for-shipping-around-cuba) revisó el lunes los datos de seguimiento de buques. El paso por el estrecho de Florida mantiene sus rutas, los cruceros no han cambiado de velocidad y los buques que iban a puertos cubanos siguen en camino. No ve una salida general de mercantes de la isla.\n\n**El riesgo.** La firma considera poco probable un ataque deliberado contra un mercante. Sí ve más expuestas las escalas en Cuba y, sobre todo, los envíos de combustible, por las inspecciones y las sanciones de Estados Unidos. Aconseja pasar a entre 50 y 80 millas de la costa cubana cuando sea posible. Es un consejo, no una zona de exclusión oficial.\n\nOtra consultora, EOS Risk, [señala cuatro zonas peligrosas](https://www.newsminimalist.com/articles/eos-risk-group-flags-four-danger-zones-for-shipping-in-florida-straits-after-us-strikes-on-havana-fa902370) en el estrecho de Florida por la actividad de la Marina estadounidense, del 28 de diciembre al 4 de enero. Por ellas pasan de 2.000 a 2.500 buques comerciales al mes. No es un bloqueo. MOTICIAS no ha podido leer el aviso original, solo un resumen de prensa.\n\n## Los contenedores\n\nEl golpe comercial es anterior a las bombas. La mayor parte de los contenedores de Cuba se mueve por [Mariel, a unos 45 kilómetros al oeste](https://infopuertos.com/puerto-de-la-habana-ataque-astillero-eeuu/), no por el puerto atacado. Y desde mediados de mayo las dos navieras internacionales que atendían la isla, la francesa CMA CGM y la alemana Hapag-Lloyd, [dejaron de aceptar reservas nuevas](https://www.swissinfo.ch/spa/dos-grandes-navieras-dejan-de-tomar-reservas-en-cuba-tras-las-nuevas-sanciones-de-eeuu/91422338) por las sanciones de Estados Unidos. No hemos encontrado ningún anuncio de que las hayan reabierto.\n\n## El seguro\n\nLa póliza normal de un buque no cubre la guerra. En España lo dice el [artículo 418 de la Ley de Navegación Marítima](https://www.boe.es/buscar/act.php?id=BOE-A-2014-7877). Esa cobertura se contrata aparte, y el mercado de Londres publica una lista de zonas: quien entra en una de ellas [debe avisar a su asegurador](https://lmalloyds.com/specialist-areas/underwriting/listed-areas/), y la prima se negocia caso a caso.\n\nLa [lista vigente](https://lmalloyds.com/wp-content/uploads/2026/09/JWLA-035-Black-Sea.pdf), del 16 de septiembre, incluye a Venezuela y no a Cuba. Puede cambiar en cualquier momento. La agencia de calificación DBRS [avisa](https://www.infobae.com/america/agencias/2026/12/28/dbrs-advierte-de-subidas-en-las-primas-de-los-seguros-maritimos-y-de-aviacion-por-el-ataque-de-eeuu-a-cuba/) de que los seguros marítimos y de aviación serían los primeros en notar una escalada, porque Cuba está junto a las rutas que unen el golfo de México, el Atlántico y el canal de Panamá.\n\n## El aire\n\nEstados Unidos mantiene su prohibición. El [aviso de la FAA](https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0060_26_MUFH.pdf), su autoridad de aviación, impide volar en la región de La Habana, a cualquier altura, a las compañías, los pilotos y los aviones estadounidenses. Vence hoy, martes 29, a las 15.00, hora peninsular española. No obliga a las aerolíneas de otros países.\n\nLa agencia europea, la EASA, [recomienda no volar en toda la región hasta el 4 de enero](https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-10), salvo que revise antes su boletín. Teme que las defensas antiaéreas confundan un avión civil.\n\nAir Europa, la única española con la ruta, canceló los vuelos del 28 y el 29. Para los del 30 y el 31 de diciembre y el 3 de enero, [su página de avisos](https://www.aireuropa.com/es/es/aea/comunicados/anuncios.html), leída en la versión del lunes por la noche, permite cambiar la fecha sin coste y volar hasta el 31 de enero. No dice si esos vuelos saldrán.\n\n## Qué mirar\n\n- **Martes 29, 15.00:** vence la prohibición de Estados Unidos, si la FAA no publica otro aviso.\n- **Miércoles 30:** primer vuelo de Air Europa a La Habana que no figura como cancelado.\n- **4 de enero:** caducan la recomendación europea y el periodo de las cuatro zonas señaladas por EOS Risk.\n- **Sin fecha:** una revisión de la lista de Londres. Sería la señal de que el mercado ya trata a Cuba como zona de riesgo.\n",
+ "campaign": null,
+ "date": "2026-12-29",
+ "deadline": null,
+ "doc_ref": null,
+ "event_date": "2026-12-28",
+ "featured": 1,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "geo": {
+  "lat": 23.14,
+  "lon": -82.34,
+  "place": "Puerto de La Habana, Cuba"
+ },
+ "id": "el-trafico-maritimo-sigue-tras-el-ataque-al-puerto-de-la-hab-k7mv",
+ "image": {
+  "alt": "Grúas y un buque en los muelles de la bahía de La Habana, al amanecer, en abril de 2018 (imagen de archivo)",
+  "credit": "kuhnmi",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cranes_in_Havana_Bay_(42205125872).jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Cranes_in_Havana_Bay_%2842205125872%29.jpg/1280px-Cranes_in_Havana_Bay_%2842205125872%29.jpg"
+ },
+ "importancia": 5,
+ "importancia_agente": 5,
+ "key_data": [
+  {
+   "label": "Distancia aconsejada a la costa cubana",
+   "source": "Dryad Global, 28-12-2026",
+   "value": "Entre 50 y 80 millas náuticas"
+  },
+  {
+   "label": "Buques comerciales al mes en las cuatro zonas señaladas",
+   "source": "EOS Risk, según News Minimalist, 28-12-2026",
+   "value": "De 2.000 a 2.500"
+  },
+  {
+   "label": "Prohibición de volar para los operadores de EE. UU.",
+   "source": "FAA, aviso KICZ A0060/26",
+   "value": "Hasta el 29 de diciembre, 15.00 (hora peninsular)"
+  },
+  {
+   "label": "Recomendación europea de no volar",
+   "source": "EASA, boletín CZIB-2026-10, 28-12-2026",
+   "value": "Hasta el 4 de enero de 2027"
+  },
+  {
+   "label": "Lista de zonas de riesgo de guerra",
+   "source": "Lloyd's Market Association",
+   "value": "JWLA-035, del 16 de septiembre: sin Cuba"
+  }
+ ],
+ "key_fact": "50–80 millas: distancia a la costa cubana que aconseja una consultora marítima",
+ "kicker": "Puertos · Cuba",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos",
+  "carga-maritima",
+  "aerolineas"
+ ],
+ "next": "La prohibición de Estados Unidos vence este martes a las 15.00, hora peninsular, si no hay otro aviso. El 4 de enero caducan la recomendación europea y el aviso sobre cuatro zonas del estrecho de Florida.",
+ "published_at": "2026-12-29T06:51:00+01:00",
+ "published_time": "06:51",
+ "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "air-europa-cancela-la-habana-28-y-29-la-easa-aconseja-evitar-q4wn",
+   "titulo": "Air Europa cancela La Habana el 28 y el 29; la EASA aconseja no volar sobre Cuba hasta el 4 de enero"
+  },
+  {
+   "id": "seguro-de-guerra-en-el-mar-que-excluye-la-poliza-y-quien-paga-w7rm",
+   "titulo": "Seguro de guerra en el mar: qué deja fuera la póliza normal, quién paga la prima extra y qué mirar antes de embarcar"
+  }
+ ],
+ "relevance": "ALTA",
+ "relevance_for": "Navieras, consignatarios y transitarios con carga hacia Cuba o el Caribe, aseguradoras, exportadores, aerolíneas y viajeros con billete a La Habana.",
+ "review_note": "Rutinaria: aviso de la FAA, lista del mercado de Londres, ley española y página de Air Europa leídos en su origen. El estado del puerto y de las cuatro zonas procede de prensa y consultoras, y así se dice. Situación que puede cambiar en horas.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "Qué cambia para navieras, aseguradoras y aerolíneas tras el ataque al puerto de La Habana: tráfico, zonas de riesgo, vuelos y plazos.",
+ "seo_title": "Ataque al puerto de La Habana: barcos, vuelos y seguros",
+ "sources": [
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "FAA",
+   "published": "2026-12-28",
+   "title": "NOTAM KICZ A0060/26, región de información de vuelo de La Habana (en inglés)",
+   "url": "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0060_26_MUFH.pdf"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "EASA",
+   "published": "2026-12-28",
+   "title": "CZIB-2026-10, Airspace of Cuba (en inglés)",
+   "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-10"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "Lloyd's Market Association",
+   "published": "",
+   "title": "Listed areas (en inglés)",
+   "url": "https://lmalloyds.com/specialist-areas/underwriting/listed-areas/"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "Joint War Committee",
+   "published": "2026-09-16",
+   "title": "JWLA-035, lista de zonas de riesgo de guerra (en inglés)",
+   "url": "https://lmalloyds.com/wp-content/uploads/2026/09/JWLA-035-Black-Sea.pdf"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2014-07-25",
+   "title": "Ley 14/2014, de Navegación Marítima (texto consolidado: art. 418)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2014-7877"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "Air Europa",
+   "published": "2026-12-28",
+   "title": "Comunicados y anuncios: vuelos UX051 y UX052",
+   "url": "https://www.aireuropa.com/es/es/aea/comunicados/anuncios.html"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medios",
+   "outlet": "Dryad Global",
+   "published": "2026-12-28",
+   "title": "US strikes on Havana: What are the maritime security risks for shipping around Cuba? (en inglés)",
+   "url": "https://channel16.dryadglobal.com/us-strikes-on-havana-what-are-the-maritime-security-risks-for-shipping-around-cuba"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medios",
+   "outlet": "Infopuertos",
+   "published": "2026-12-28",
+   "title": "Puerto de La Habana: 32 bombas sobre el astillero militar y un nuevo riesgo para los barcos",
+   "url": "https://infopuertos.com/puerto-de-la-habana-ataque-astillero-eeuu/"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medios",
+   "outlet": "News Minimalist",
+   "published": "2026-12-28",
+   "title": "EOS Risk Group flags four danger zones for shipping in Florida Straits after US strikes on Havana (en inglés)",
+   "url": "https://www.newsminimalist.com/articles/eos-risk-group-flags-four-danger-zones-for-shipping-in-florida-straits-after-us-strikes-on-havana-fa902370"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medios",
+   "outlet": "Swissinfo (EFE)",
+   "published": "2026-05-15",
+   "title": "Dos grandes navieras dejan de tomar reservas en Cuba tras las nuevas sanciones de EEUU",
+   "url": "https://www.swissinfo.ch/spa/dos-grandes-navieras-dejan-de-tomar-reservas-en-cuba-tras-las-nuevas-sanciones-de-eeuu/91422338"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medios",
+   "outlet": "Infobae (Europa Press)",
+   "published": "2026-12-28",
+   "title": "DBRS advierte de subidas en las primas de los seguros marítimos y de aviación por el ataque de EEUU a Cuba",
+   "url": "https://www.infobae.com/america/agencias/2026/12/28/dbrs-advierte-de-subidas-en-las-primas-de-los-seguros-maritimos-y-de-aviacion-por-el-ataque-de-eeuu-a-cuba/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "No consta el cierre de las terminales civiles. El riesgo se concentra en las escalas en Cuba, en el combustible y en el seguro. Air Europa no aclara si volará mañana",
+ "summary": "Estados Unidos atacó el lunes un astillero militar y varios almacenes dentro del puerto de La Habana. No consta que las terminales civiles hayan cerrado, y los datos de seguimiento de buques muestran un tráfico casi normal en la zona. En el aire es distinto: Washington prohíbe a sus compañías volar en la región de La Habana hasta las 15.00 de este martes 29, hora peninsular, y la agencia europea lo desaconseja hasta el 4 de enero. La lista de zonas de riesgo de guerra que usan los aseguradores de Londres no incluye todavía a Cuba.",
+ "tags": [
+  "Cuba",
+  "La Habana",
+  "puerto de La Habana",
+  "seguro de guerra",
+  "EASA",
+  "FAA",
+  "Air Europa",
+  "zonas de conflicto"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "seguridad"
+ ],
+ "territorios": [
+  "pt-iberoamerica",
+  "internacional"
+ ],
+ "timeline": [
+  {
+   "date": "2026-05-15",
+   "text": "CMA CGM y Hapag-Lloyd dejan de aceptar reservas para Cuba, según EFE"
+  },
+  {
+   "date": "2026-09-16",
+   "text": "Última revisión de la lista de zonas de riesgo de guerra de Londres"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "Estados Unidos ataca un astillero militar en el puerto de La Habana"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "Vence a las 15.00, hora peninsular, la prohibición de vuelo de Estados Unidos"
+  },
+  {
+   "date": "2027-01-04",
+   "text": "Caducan la recomendación de la EASA y el aviso sobre el estrecho de Florida"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El tráfico marítimo sigue tras el ataque al puerto de La Habana; Europa pide no volar hasta el 4 de enero",
+ "why": "El ataque alcanza un puerto internacional junto a los corredores que unen el golfo de México, el Atlántico y el canal de Panamá. De momento complica las escalas en Cuba, no el paso por el estrecho."
+}

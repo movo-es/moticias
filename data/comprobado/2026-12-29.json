@@ -1,0 +1,155 @@
+{
+ "fecha": "2026-12-29",
+ "piezas": [
+  {
+   "modelo": "fable",
+   "consultado": "2026-12-29T06:34",
+   "id": "el-trafico-maritimo-sigue-tras-el-ataque-al-puerto-de-la-hab-k7mv",
+   "titular": "El tráfico marítimo sigue tras el ataque al puerto de La Habana; Europa pide no volar hasta el 4 de enero",
+   "tipo": "gran noticia",
+   "resultado": "conforme",
+   "decision": "corregida",
+   "motivo": "Los datos del titular coinciden con su fuente. Se quitó «ha prorrogado», que el aviso de la FAA no dice, y se cita el boletín de la EASA en su origen. Sin comprobar por el segundo modelo: EOS Risk, Infopuertos y la nota de EFE sobre las navieras; en el texto van atribuidos.",
+   "datos": [
+    {
+     "dato": "Prohibición de la FAA en la región de La Habana, a cualquier altura, hasta el 29 de diciembre a las 15.00 (hora peninsular), solo para operadores, pilotos y aviones de Estados Unidos",
+     "fuente": "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0060_26_MUFH.pdf",
+     "leido": "KICZ A0060/26: del 28 de diciembre, 14.35 UTC, al 29 de diciembre, 14.00 UTC.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "La EASA recomienda no volar en toda la región de La Habana hasta el 4 de enero de 2027",
+     "fuente": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-10",
+     "leido": "CZIB-2026-10, emitido el 28-12-2026, válido hasta el 4-1-2027 salvo revisión; recomienda no operar a ninguna altitud.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "La lista vigente de zonas de riesgo de guerra es la JWLA-035, del 16 de septiembre de 2026; incluye Venezuela y no Cuba",
+     "fuente": "https://lmalloyds.com/wp-content/uploads/2026/09/JWLA-035-Black-Sea.pdf",
+     "leido": "Circular del 16-9-2026; lista Venezuela y no menciona Cuba.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Air Europa canceló los vuelos UX051 y UX052 del 28 y el 29 de diciembre y ofrece cambio de fecha para los del 30, el 31 y el 3 de enero, sin decir si vuelan",
+     "fuente": "https://www.aireuropa.com/es/es/aea/comunicados/anuncios.html",
+     "leido": "Aviso actualizado el 28-12-2026, con esas fechas y cambio gratuito hasta el 31 de enero.",
+     "resultado": "conforme"
+    }
+   ]
+  },
+  {
+   "modelo": "fable",
+   "consultado": "2026-12-29T06:34",
+   "id": "enaire-seguira-en-las-21-torres-de-aena-hasta-2031-sin-concu-p4xd",
+   "titular": "Enaire seguirá en las 21 torres de Aena hasta 2031 por un máximo de 621,8 millones, sin concurso",
+   "tipo": "licitacion",
+   "resultado": "conforme",
+   "decision": "corregida",
+   "motivo": "Importe, plazo, procedimiento y base legal coinciden. El informe de auditoría habla de un «máximo estimado»: se corrigieron titular, entradilla, cifras y texto. Lo que se atribuye a Aviacionline no lo comprobó el segundo modelo.",
+   "datos": [
+    {
+     "dato": "Contrato de hasta 621.808.356,89 € sin IVA, del 1-1-2027 al 31-12-2031, firmado el 21-12-2026; 620,7 millones de Aena y 1,1 de la filial de Murcia; Enaire tiene el 51 % de Aena",
+     "fuente": "https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576876010265&ssbinary=true",
+     "leido": "Expediente DSA-394/2026, con esos importes y fechas; el informe de auditoría lo llama «estimated maximum».",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Control de torre en 21 aeropuertos por procedimiento negociado sin publicidad; informe de auditoría del 22 de julio; comparación con 38 proveedores; dos abstenciones",
+     "fuente": "https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576876010265&ssbinary=true",
+     "leido": "Coincide en todos los puntos.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "El contrato anterior (2022-2026) fue de 601.212.306,89 € para 21 aeropuertos, con el control de torre como el 89 % del servicio",
+     "fuente": "https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576857960522&ssbinary=true",
+     "leido": "Comunicación de 2021 con ese importe, plazo y porcentaje; el nuevo es un 3,43 % mayor.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "La Orden FOM/3352/2010 señaló trece aeropuertos para buscar otros proveedores",
+     "fuente": "https://www.boe.es/eli/es/o/2010/12/22/fom3352",
+     "leido": "Artículo 1: trece aeropuertos; sin modificaciones posteriores en su ficha.",
+     "resultado": "conforme"
+    }
+   ]
+  },
+  {
+   "modelo": "fable",
+   "consultado": "2026-12-29T06:34",
+   "id": "quien-decide-que-no-se-vuela-c3nf",
+   "titular": "Quién decide que no se vuela",
+   "tipo": "norma europea",
+   "resultado": "conforme",
+   "decision": "corregida",
+   "motivo": "Normas y avisos coinciden con su fuente. Queda sin comprobar que AESA y la Marina Mercante no hayan publicado un aviso: sus webs no se dejaron leer, y el texto dice «no hemos encontrado».",
+   "datos": [
+    {
+     "dato": "El artículo 88.3 del Reglamento (UE) 2018/1139 permite a la EASA recomendar medidas en zonas de conflicto, con acuerdo de la Comisión y consulta a los Estados",
+     "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:32018R1139",
+     "leido": "Coincide, incluida la cita «recomendando las medidas correctoras».",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Boletín europeo sobre Arabia Saudí vigente hasta el 31 de enero de 2027",
+     "fuente": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-09-r2",
+     "leido": "CZIB-2026-09-R2, revisado el 16-11-2026 y válido hasta el 31-1-2027.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "La Ley 21/2003 no menciona las zonas de conflicto; artículos 30 (medidas extraordinarias) y 33 (órdenes, instrucciones y directrices)",
+     "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-13616",
+     "leido": "Coincide en el texto consolidado.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "El Real Decreto 1617/2007 (artículo 5) deja en Interior el nivel de protección de los buques de bandera española",
+     "fuente": "https://www.boe.es/eli/es/rd/2007/12/07/1617/con",
+     "leido": "Artículo 5.1.º, con ese contenido.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "No consta ningún aviso de AESA ni de la Marina Mercante sobre Cuba",
+     "fuente": "https://www.seguridadaerea.gob.es/es/noticias",
+     "leido": "La página no dio contenido legible.",
+     "resultado": "sin comprobar"
+    }
+   ]
+  },
+  {
+   "modelo": "fable",
+   "consultado": "2026-12-29T06:34",
+   "id": "los-camiones-extranjeros-pierden-peso-en-lo-que-entra-en-esp-t9wz",
+   "titular": "Los camiones extranjeros pierden peso en lo que entra en España: del 42,8 % al 41,1 % en un año",
+   "tipo": "gran noticia",
+   "resultado": "conforme",
+   "decision": "corregida",
+   "motivo": "Las cifras eran exactas, pero el borrador comparaba el cabotaje de 2023 y 2024 sin decir que el propio Ministerio llama «erráticos» a esos datos, y el titular hablaba de una pérdida general que solo es clara en lo que entra. Se corrigieron titular, entradilla y el apartado del cabotaje, tras leer la página 39.",
+   "datos": [
+    {
+     "dato": "Cuota extranjera en lo que entra en España, en toneladas-kilómetro: 42,8 % en 2023 y 41,1 % en 2024",
+     "fuente": "https://cdn.transportes.gob.es/portal-web-transportes/transporte-terrestre/servicios_transportista/observatorio-mercacnias-carretera/obs-tte-intnal-2026_resumen-ejec.pdf",
+     "leido": "Pág. 31: los vehículos españoles hacen el 58,9 % en 2024; la edición de 2025 da el 57,2 % en 2023.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Cuota extranjera en lo que sale de España: 38,7 % en 2023 y 38,6 % en 2024",
+     "fuente": "https://cdn.transportes.gob.es/portal-web-drupal/estudios_transporte/obs_transporte_internacional_2025_resumen_ejec_vi3ac.pdf",
+     "leido": "Pág. 26: participación española del 61,3 % en 2023; la edición de 2026 da el 61,4 % en 2024.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Fenadismer habla de «crecimiento preocupante» y da el 38,6 % como cuota de todo el transporte internacional",
+     "fuente": "https://www.fenadismer.es/las-empresas-extranjeras-ya-controlan-el-40-del-transporte-internacional-en-espana/",
+     "leido": "La nota lo dice con esas palabras.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "El Ministerio advierte de que los datos de cabotaje en España «son erráticos» por el error estadístico",
+     "fuente": "https://cdn.transportes.gob.es/portal-web-drupal/estudios_transporte/obs_transporte_internacional_2025_resumen_ejec_vi3ac.pdf",
+     "leido": "Pág. 39 de la edición de 2025.",
+     "resultado": "conforme"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "actors": "La Dirección General de Tráfico; el Colegio de Gestores Administrativos de Madrid; la patronal de concesionarios, Faconauto; y las empresas de transporte que esperan vehículos.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "La matriculación de vehículos seguirá parada al menos hasta el 7 de enero, inclusive. Lo sostiene el Colegio de Gestores Administrativos de Madrid, que atribuye el aviso a la Dirección General de Tráfico (DGT) y no espera indicaciones nuevas antes del día 8, según [elDiario.es](https://www.eldiario.es/motor/tecnologia/apagon-digital-dgt-ciberataque-paraliza-entrega-vehiculos_1_13761320.html). El colegio desmiente así que se pudiera matricular desde el lunes 28 de diciembre. La DGT no da en público ninguna fecha: su mensaje dice que [no puede confirmar cuándo volverá el servicio](https://www.merca2.es/2026/12/28/dgt-caida-web-tramites-bloqueados-2592688/).\n\n## Qué cambió el lunes\n\n**Los expedientes.** Las gestorías ya pueden dar de alta expedientes en sus plataformas, salvo los de matriculación. No llegan a Tráfico: el envío sigue deshabilitado, según [una gestoría](https://gestoriarp.es/incidencia-dgt-justificante-60-dias-diciembre-2026/) que cita la circular 0324 del colegio.\n\n**El justificante.** También desde el lunes hay un justificante profesional con 60 días de validez. Cubre los casos en los que ya se podía emitir, depende de cada expediente y no es un permiso general para circular, según la misma fuente.\n\n## Qué supone para una flota\n\n**No puede circular.** El [Reglamento General de Vehículos](https://www.boe.es/eli/es/rd/1998/12/23/2822/con) exige matricular antes de poner en circulación (artículo 25). Prevé permisos temporales de 60 días en unos pocos casos, y uno es el vehículo comprado sin carrozar, habitual en autobuses y camiones (artículo 43). Pero los concede la Jefatura de Tráfico, y el colegio dice que ahora no es posible ningún trámite, ni por internet ni en persona.\n\n**No entra en la autorización.** Una empresa solo puede hacer transporte con vehículos cuya matrícula esté inscrita en el registro del sector. Para comprobar que el vehículo está matriculado y es suyo, la Administración debe atenerse «exclusivamente» a los datos de Tráfico, según el [reglamento de transportes terrestres](https://www.boe.es/eli/es/rd/1990/09/28/1211/con) (artículo 38). El contrato de compra no basta. El mismo artículo admite vehículos matriculados en otro país de la Unión, pero solo para mercancías y por un tiempo limitado.\n\n**El vehículo usado.** El comprador tiene 30 días para pedir el permiso a su nombre y no puede circular sin él (artículo 32 del Reglamento de Vehículos). Tráfico ha ampliado sus plazos desde el 22 de diciembre. Lo publicado sobre esa ampliación no dice nada de la prohibición de circular.\n\n## Los que caducan el jueves\n\nHay vehículos de fin de serie cuya homologación vence el 31 de diciembre. La patronal de concesionarios, Faconauto, busca con el Ministerio de Industria una resolución excepcional, según [elDiario.es](https://www.eldiario.es/motor/tecnologia/apagon-digital-dgt-ciberataque-paraliza-entrega-vehiculos_1_13761320.html).\n\nTambién propuso que los fabricantes enviaran una lista de bastidores antes del 4 de enero, para matricular esos vehículos en los ocho primeros días de servicio y con fecha de 31 de diciembre. El plan chocó con las instrucciones posteriores de Tráfico, según el mismo medio.\n\n## Lo que hay que vigilar\n\n**El 4 de enero.** Es la fecha en la que el colegio prevé su próxima comunicación.\n\n**El 8 de enero.** Es el primer día en que espera indicaciones. No es una fecha de reapertura.\n\nMOTICIAS contó el 27 de diciembre qué ocurre con el impuesto municipal de los vehículos cuya baja no se registre antes del 1 de enero («Tráfico sigue sin sede electrónica y las bajas de vehículos se acercan al 1 de enero sin poder registrarse»).\n",
+ "campaign": null,
+ "date": "2026-12-29",
+ "deadline": null,
+ "doc_ref": null,
+ "event_date": "2026-12-28",
+ "featured": 0,
+ "fecha_limite": "2027-01-07",
+ "fiabilidad": "secundaria",
+ "geo": {
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "place": "Madrid"
+ },
+ "id": "trafico-no-matriculara-al-menos-hasta-el-7-de-enero-segun-lo-w6mj",
+ "image": {
+  "alt": "Autocar nuevo en el expositor de una feria (imagen de archivo)",
+  "credit": "Jaime Collado Roldán",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Irizar_i6.jpg",
+  "src": "img/irizar-i6-feria.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Suspensión de las matriculaciones",
+   "source": "Colegio de Gestores Administrativos de Madrid, a través de elDiario.es, 28-12-2026",
+   "value": "Al menos hasta el 7-1-2027, inclusive"
+  },
+  {
+   "label": "Validez del justificante profesional",
+   "source": "Circular 0324 del Colegio de Gestores, a través de Gestoría RP y Merca2",
+   "value": "60 días"
+  },
+  {
+   "label": "Plazo para pedir el permiso de un vehículo usado",
+   "source": "Reglamento General de Vehículos, artículo 32.3",
+   "value": "30 días"
+  },
+  {
+   "label": "Permiso temporal para un vehículo sin carrozar",
+   "source": "Reglamento General de Vehículos, artículo 43.1",
+   "value": "60 días"
+  }
+ ],
+ "key_fact": "Sin matriculaciones al menos hasta el 7 de enero, inclusive",
+ "kicker": "Tráfico · Flotas",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus",
+  "mercancias-carretera"
+ ],
+ "next": "El colegio prevé su próxima comunicación para el 4 de enero. El día 8 es el primero en que espera indicaciones, no una fecha de reapertura.",
+ "published_at": "2026-12-29T06:51:00+01:00",
+ "published_time": "06:51",
+ "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "trafico-sigue-sin-sede-electronica-y-las-bajas-corren-h5rq",
+   "titulo": "Tráfico sigue sin sede electrónica y las bajas de vehículos se acercan al 1 de enero sin poder registrarse"
+  },
+  {
+   "id": "trafico-amplia-todos-sus-plazos-desde-el-22-de-diciembre-b8kx",
+   "titulo": "Tráfico amplía los plazos de todos sus trámites desde el 22 de diciembre, sin fecha de fin"
+  }
+ ],
+ "relevance": "MEDIA",
+ "relevance_for": "Operadores de autobús, transportistas, carroceros, concesionarios, empresas de alquiler y gestorías.",
+ "review_note": "Rutinaria: la suspensión y sus fechas se atribuyen al Colegio de Gestores a través de dos medios que coinciden y de una gestoría que cita su circular; las consecuencias para las flotas están leídas en dos reglamentos del BOE. No atribuye conductas indebidas a nadie.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Tráfico no matriculará al menos hasta el 7 de enero, según los gestores de Madrid. Qué supone para una empresa con un autobús o un camión sin matrícula.",
+ "seo_title": "Matricular vehículos: parado al menos hasta el 7 de enero",
+ "sources": [
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "1999-01-26",
+   "title": "Reglamento General de Vehículos, Real Decreto 2822/1998 (texto consolidado: arts. 25, 32 y 43)",
+   "url": "https://www.boe.es/eli/es/rd/1998/12/23/2822/con"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "1990-10-08",
+   "title": "Reglamento de la Ley de Ordenación de los Transportes Terrestres, Real Decreto 1211/1990 (texto consolidado: art. 38)",
+   "url": "https://www.boe.es/eli/es/rd/1990/09/28/1211/con"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "Ministerio del Interior",
+   "published": "2026-12-21",
+   "title": "Comunicado de la Dirección General de Tráfico (DGT)",
+   "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/Comunicado-de-la-Direccion-General-de-Trafico-DGT-./"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medios",
+   "outlet": "elDiario.es",
+   "published": "2026-12-28",
+   "title": "El «apagón» digital de la DGT por un ciberataque paraliza la entrega de vehículos",
+   "url": "https://www.eldiario.es/motor/tecnologia/apagon-digital-dgt-ciberataque-paraliza-entrega-vehiculos_1_13761320.html"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medios",
+   "outlet": "Merca2",
+   "published": "2026-12-28",
+   "title": "DGT caída web: multas, transferencias y renovación de carnet bloqueados sin fecha de restablecimiento",
+   "url": "https://www.merca2.es/2026/12/28/dgt-caida-web-tramites-bloqueados-2592688/"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medios",
+   "outlet": "Gestoría RP",
+   "published": "2026-12-26",
+   "title": "Incidencia DGT y justificante de 60 días (cita la circular 0324 del Colegio de Gestores Administrativos de Madrid)",
+   "url": "https://gestoriarp.es/incidencia-dgt-justificante-60-dias-diciembre-2026/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "carretera",
+ "subsector": "carretera",
+ "subtitle": "Un autobús comprado y sin matrícula no puede circular ni entrar en la autorización de transporte: la norma obliga a comprobarlo solo con los datos de Tráfico",
+ "summary": "La matriculación de vehículos seguirá suspendida al menos hasta el 7 de enero de 2027, inclusive, según el Colegio de Gestores Administrativos de Madrid, que no espera indicaciones de Tráfico antes del día 8. Desmiente que se pudiera matricular desde el lunes 28. Ese día sí empezó a emitirse, para casos ya previstos, un justificante profesional de 60 días. Una empresa de autobuses o de camiones no puede usar el vehículo nuevo ni vincularlo a su autorización de transporte.",
+ "tags": [
+  "Tráfico",
+  "DGT",
+  "matriculación",
+  "gestorías",
+  "autorización de transporte",
+  "flotas",
+  "ciberataque",
+  "Faconauto"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion",
+  "empresas"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-21",
+   "text": "Tráfico reconoce el ciberataque y limita sus servicios"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Fecha desde la que se amplían los plazos de sus trámites"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Circular del Colegio de Gestores de Madrid con las medidas excepcionales"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "Empieza a emitirse el justificante profesional de 60 días"
+  },
+  {
+   "date": "2027-01-04",
+   "text": "Próxima comunicación prevista por el colegio"
+  },
+  {
+   "date": "2027-01-08",
+   "text": "Primer día en que el colegio espera nuevas indicaciones"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Tráfico no matriculará vehículos al menos hasta el 7 de enero, según los gestores de Madrid",
+ "why": "Sin matrícula no hay permiso de circulación ni vinculación a la autorización de transporte. Las entregas de fin de año quedan paradas y algunas homologaciones caducan el 31 de diciembre."
+}
