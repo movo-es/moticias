@@ -1,0 +1,132 @@
+{
+ "actors": "La Dirección General de la Costa y el Mar, del Ministerio para la Transición Ecológica, que redacta los planes; las autoridades portuarias, las navieras, los promotores de eólica marina y el sector pesquero.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Dirección General de la Costa y el Mar",
+ "body_md": "El Ministerio para la Transición Ecológica abre la consulta pública del real decreto que aprobará los segundos planes de ordenación del espacio marítimo. Son los documentos que dicen qué actividad tiene preferencia en cada zona del mar. El [anuncio del BOE](https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42917) de hoy da 45 días hábiles para enviar observaciones. Acaban el 4 de marzo de 2027, según el cálculo de MOTICIAS, que no descuenta festivos autonómicos.\n\n## Qué regulan los de ahora\n\nLos [planes vigentes](https://www.boe.es/buscar/act.php?id=BOE-A-2023-5704) se aprobaron en febrero de 2023. Dos de sus piezas tocan de lleno a navieras y puertos.\n\n**La navegación.** Dan prioridad a los dispositivos de separación de tráfico, los carriles que ordenan el paso de barcos. Están en Finisterre, el estrecho de Gibraltar, Cabo de Gata, los cabos de Palos y La Nao y Canarias. Ahí se evita instalar infraestructuras en el mar, sobre todo parques eólicos.\n\n**Los puertos.** Señalan zonas para ampliar sus aguas de servicio y para verter el material de los dragados. Estar en el mapa no basta: cada ampliación necesita su propio trámite.\n\nEl texto de 2023 dejaba una puerta abierta: crear más adelante zonas preferentes para el tráfico nacional, por ejemplo entre las islas Canarias o entre la Península y Baleares. MOTICIAS no ha podido comprobar si el borrador nuevo lo hace. A primera hora de hoy, la página del Ministerio donde deben estar los documentos daba error.\n\n## Qué sale a consulta\n\nEl proyecto de real decreto, la parte común de los planes con sus mapas y el estudio ambiental, con un resumen de los planes y otro del estudio. Hay un plan por demarcación: noratlántica, sudatlántica, Estrecho y Alborán, levantino-balear y canaria. El diagnóstico de cada una se puede consultar, pero es solo informativo. Las observaciones se envían por correo electrónico a la dirección que da el anuncio.\n\n## Lo que hay que vigilar\n\n**El 4 de marzo de 2027.** Fin del plazo, salvo error en nuestro cálculo de días hábiles.\n\n**El 31 de diciembre de 2027.** Fecha límite para renovar los planes, según el decreto de 2023.\n",
+ "campaign": null,
+ "date": "2026-12-29",
+ "deadline": "2027-03-04",
+ "doc_ref": "BOE-B-2026-42917",
+ "event_date": "2026-12-29",
+ "featured": 0,
+ "fecha_limite": "2027-03-04",
+ "fiabilidad": "primaria",
+ "geo": {
+  "lat": 40.4491,
+  "lon": -3.6922,
+  "place": "Madrid"
+ },
+ "id": "el-gobierno-saca-a-consulta-los-planes-que-ordenan-el-mar-c-t8vz",
+ "image": {
+  "alt": "Un ferry navega tras el dique del puerto de Santa Cruz de Tenerife (imagen de archivo)",
+  "credit": "CARLOS TEIXIDOR CADENAS",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:El_ferry_Volc%C3%A1n_de_Timanfaya,_saliendo_del_puerto_de_Santa_Cruz_de_Tenerife.JPG",
+  "src": "img/ferry-armas-volcan-timanfaya.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Plazo de la consulta",
+   "source": "BOE-B-2026-42917, 29-12-2026",
+   "value": "45 días hábiles"
+  },
+  {
+   "label": "Planes",
+   "source": "BOE-B-2026-42917",
+   "value": "Cinco, uno por demarcación marina"
+  },
+  {
+   "label": "Fecha límite para renovar los actuales",
+   "source": "Real Decreto 150/2023",
+   "value": "31 de diciembre de 2027"
+  }
+ ],
+ "key_fact": "45 días hábiles para alegar",
+ "kicker": "Espacio marítimo · Consulta pública",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos",
+  "carga-maritima",
+  "pasaje-ferris"
+ ],
+ "next": "El plazo acaba el 4 de marzo de 2027, según el cálculo de MOTICIAS. Los planes tienen que estar renovados antes del 31 de diciembre de 2027.",
+ "published_at": "2026-12-29T07:38:00+01:00",
+ "published_time": "07:38",
+ "reg_kind": "consulta pública",
+ "relevance": "MEDIA",
+ "relevance_for": "Autoridades portuarias, navieras, consignatarios, promotores de eólica marina, pesca, acuicultura y puertos deportivos.",
+ "review_note": "Rutinaria: consulta y plazo leídos en el BOE de hoy; contenido de los planes vigentes, en el Real Decreto 150/2023. El borrador nuevo no se pudo leer y el texto lo dice. La fecha final es cálculo de la redacción, sin festivos autonómicos.",
+ "risk": "rutinaria",
+ "section": "regulacion",
+ "seo_description": "Sale a consulta el decreto con los nuevos planes del espacio marítimo. Qué regulan hoy para la navegación y los puertos, y hasta cuándo se puede alegar.",
+ "seo_title": "Planes del espacio marítimo: consulta de 45 días hábiles",
+ "sources": [
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-12-29",
+   "title": "BOE-B-2026-42917. Consulta e información pública del proyecto de real decreto de los planes de ordenación del espacio marítimo de segundo ciclo",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42917"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2023-03-04",
+   "title": "Real Decreto 150/2023, de 28 de febrero, por el que se aprueban los planes de ordenación del espacio marítimo de las cinco demarcaciones marinas españolas",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5704"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "Son cinco, uno por demarcación marina. Los vigentes protegen los carriles de navegación y reservan sitio para ampliar puertos, y hay que renovarlos antes de que acabe 2027",
+ "summary": "El Ministerio para la Transición Ecológica abre la consulta pública del real decreto que aprobará los segundos planes de ordenación del espacio marítimo. Son los documentos que dicen qué actividad tiene preferencia en cada zona del mar. Hay 45 días hábiles para enviar observaciones, hasta el 4 de marzo de 2027 según el cálculo de MOTICIAS. Los planes actuales son de 2023 y tienen que estar renovados el 31 de diciembre de 2027.",
+ "tags": [
+  "ordenación del espacio marítimo",
+  "puertos",
+  "navegación",
+  "eólica marina",
+  "consulta pública",
+  "Ministerio para la Transición Ecológica",
+  "dragados"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2014-07-23",
+   "text": "Directiva europea sobre la ordenación del espacio marítimo"
+  },
+  {
+   "date": "2023-03-04",
+   "text": "Se publican los planes vigentes"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "Se anuncia la consulta de los nuevos"
+  },
+  {
+   "date": "2027-03-04",
+   "text": "Fin del plazo, según el cálculo de MOTICIAS"
+  },
+  {
+   "date": "2027-12-31",
+   "text": "Fecha límite para renovar los planes"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El Gobierno saca a consulta los nuevos planes que ordenan el mar, con 45 días hábiles para alegar",
+ "why": "Los planes deciden dónde caben un parque eólico, la ampliación de un puerto o un vertido de dragado, y qué zonas quedan reservadas al paso de barcos."
+}

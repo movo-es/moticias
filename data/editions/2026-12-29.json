@@ -1,0 +1,146 @@
+{
+ "analysis_id": "quien-decide-que-no-se-vuela-c3nf",
+ "boe_range": [
+  "2026-12-29",
+  "2026-12-29"
+ ],
+ "boe_series": {
+  "2026-12-14": {
+   "disp": 1,
+   "lic": 18,
+   "total": 27
+  },
+  "2026-12-15": {
+   "disp": 4,
+   "lic": 11,
+   "total": 29
+  },
+  "2026-12-16": {
+   "disp": 0,
+   "lic": 5,
+   "total": 12
+  },
+  "2026-12-17": {
+   "disp": 2,
+   "lic": 21,
+   "total": 25
+  },
+  "2026-12-18": {
+   "disp": 2,
+   "lic": 7,
+   "total": 15
+  },
+  "2026-12-19": {
+   "disp": 4,
+   "lic": 0,
+   "total": 4
+  },
+  "2026-12-21": {
+   "disp": 8,
+   "lic": 21,
+   "total": 32
+  },
+  "2026-12-22": {
+   "disp": 4,
+   "lic": 17,
+   "total": 30
+  },
+  "2026-12-23": {
+   "disp": 8,
+   "lic": 9,
+   "total": 25
+  },
+  "2026-12-24": {
+   "disp": 5,
+   "lic": 13,
+   "total": 39
+  },
+  "2026-12-25": {
+   "disp": 2,
+   "lic": 0,
+   "total": 2
+  },
+  "2026-12-26": {
+   "disp": 0,
+   "lic": 0,
+   "total": 0
+  },
+  "2026-12-28": {
+   "disp": 6,
+   "lic": 12,
+   "total": 31
+  },
+  "2026-12-29": {
+   "disp": 3,
+   "lic": 14,
+   "total": 27
+  }
+ },
+ "closed_at": "07:41",
+ "date": "2026-12-29",
+ "document": {
+  "date": "2026-12-28",
+  "kicker": "Documento del día · Boletín de la EASA",
+  "ref": "CZIB-2026-10",
+  "source": "Agencia de la Unión Europea para la Seguridad Aérea (EASA)",
+  "summary": "Recomienda a las compañías no volar en la región de La Habana, a ninguna altura.\nVale hasta el 4 de enero de 2027, si no se revisa antes.\nTeme que las defensas antiaéreas confundan un avión civil.\nEs una recomendación: no obliga a las aerolíneas ni a los Estados.\nLa base legal de estos boletines es el artículo 88 del Reglamento (UE) 2018/1139.",
+  "title": "El boletín europeo que desaconseja volar en la región de La Habana",
+  "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-10"
+ },
+ "lead_id": "el-trafico-maritimo-sigue-tras-el-ataque-al-puerto-de-la-hab-k7mv",
+ "note_metodologica": "Edición nº 53 de MOTICIAS, cerrada a las 07:41 (CET) del martes 29 de diciembre de 2026. Nueve piezas: ocho noticias y un análisis. Se ha barrido el BOE del 29 de diciembre. Fuentes primarias abiertas en esta sesión: el aviso de la autoridad de aviación de Estados Unidos sobre La Habana y los boletines de la agencia europea sobre Cuba y Arabia Saudí; la lista de zonas de riesgo de guerra que usan los aseguradores de Londres; la página de avisos de la aerolínea española con la ruta de La Habana; la comunicación de Aena al supervisor de los mercados sobre el contrato de navegación aérea y la de 2021; el despacho portugués de servicios mínimos; las dos últimas ediciones del observatorio oficial del transporte internacional por carretera y la nota de la patronal que las comenta; las leyes de navegación marítima, de seguridad aérea y de servicios de tránsito aéreo, los reglamentos de vehículos y de transportes terrestres, el real decreto de protección portuaria y el reglamento europeo de aviación civil; dos anuncios del BOE de hoy, el del contrato de la autovía A-31 y el de la consulta de los planes del espacio marítimo, con la ley de contratos y el decreto vigente de esos planes. Se apoyan en medios citados en el texto, a falta de la nota original accesible, el estado del puerto de La Habana, las zonas señaladas en el estrecho de Florida, las reservas de contenedores hacia Cuba, la consulta de 2023 sobre las torres de control, los vuelos programados y cancelados en Portugal, el cierre de los expedientes de Las Palmas, las cifras de las diez concesiones de autovía que acaban este mes y la suspensión de las matriculaciones, que el texto atribuye al colegio de gestores de Madrid. Que no conste un aviso español sobre La Habana es el resultado de una búsqueda, no la confirmación de que no exista. Son cálculos de la redacción la comparación entre años del observatorio, el coste medio anual del contrato de navegación aérea y la fecha en que acaba la consulta de los planes del mar. La situación en Cuba puede cambiar en horas. El borrador de los nuevos planes del mar no se pudo leer, y así se dice en la pieza. El análisis corresponde al ámbito Regulación y gobernanza, según la rotación. La búsqueda de noticias y los borradores se apoyan en inteligencia artificial bajo supervisión editorial.",
+ "number": 53,
+ "ticker": [
+  {
+   "ref": "BOE-B-2026-42917",
+   "text": "Consulta pública de los nuevos planes del espacio marítimo: 45 días hábiles",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42917"
+  },
+  {
+   "ref": "BOE-B-2026-42876",
+   "text": "Contrato de emergencia para conservar la A-31 entre Bonete y Alicante",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42876"
+  },
+  {
+   "ref": "BOE-B-2026-42915",
+   "text": "Puertos 4.0 convoca 11,25 millones para proyectos precomerciales",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42915"
+  },
+  {
+   "ref": "BOE-A-2026-27471",
+   "text": "Peajes de acceso a la red eléctrica para 2027",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27471"
+  },
+  {
+   "ref": "BOE-A-2026-27418",
+   "text": "Precios medios de venta para calcular los impuestos de los vehículos en 2027",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27418"
+  },
+  {
+   "ref": "BOE-B-2026-42875",
+   "text": "Adif licita la reforma eléctrica de la estación de Chamartín",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42875"
+  },
+  {
+   "ref": "BOE-B-2026-42874",
+   "text": "Adif retrasa la apertura de ofertas del control de vegetación en alta velocidad",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42874"
+  },
+  {
+   "ref": "BOE-B-2026-42878",
+   "text": "Transportes adjudica la reconstrucción del puente viejo de Paiporta",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42878"
+  },
+  {
+   "ref": "BOE-B-2026-42913",
+   "text": "Santander amplía en 10.792 metros cuadrados la concesión de BMT Santander",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42913"
+  },
+  {
+   "ref": "BOE-B-2026-42914",
+   "text": "Santander concede un local para revisar equipos de salvamento de buques",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42914"
+  }
+ ],
+ "ticker_label": "Boletines"
+}

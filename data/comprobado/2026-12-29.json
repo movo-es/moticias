@@ -150,6 +150,42 @@
      "resultado": "conforme"
     }
    ]
+  },
+  {
+   "modelo": "ninguno",
+   "consultado": "2026-12-29T07:40",
+   "id": "el-estado-encarga-de-urgencia-la-a-31-a-la-empresa-cuya-conc-j4rn",
+   "titular": "El Estado encarga de urgencia la A-31 a la empresa cuya concesión venció el domingo",
+   "tipo": "licitacion",
+   "resultado": "sin comprobar",
+   "decision": "publicada",
+   "motivo": "El BOE salió a las 07:32, después de la pasada del segundo modelo: sin segunda comprobación. Los datos los leyó la redacción en el BOE.",
+   "datos": [
+    {
+     "dato": "Contrato de emergencia de 1.365.030,73 € a Viario A-31, adjudicado el 22-12-2026 con una oferta",
+     "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42876",
+     "leido": "Leído por la redacción, no por el segundo modelo.",
+     "resultado": "sin comprobar"
+    }
+   ]
+  },
+  {
+   "modelo": "ninguno",
+   "consultado": "2026-12-29T07:40",
+   "id": "el-gobierno-saca-a-consulta-los-planes-que-ordenan-el-mar-c-t8vz",
+   "titular": "El Gobierno saca a consulta los nuevos planes que ordenan el mar, con 45 días hábiles para alegar",
+   "tipo": "norma",
+   "resultado": "sin comprobar",
+   "decision": "publicada",
+   "motivo": "El BOE salió a las 07:32, después de la pasada del segundo modelo: sin segunda comprobación. Los datos los leyó la redacción en el BOE.",
+   "datos": [
+    {
+     "dato": "Consulta pública de 45 días hábiles del proyecto de real decreto de los planes de ordenación del espacio marítimo",
+     "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42917",
+     "leido": "Leído por la redacción, no por el segundo modelo.",
+     "resultado": "sin comprobar"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,156 @@
+{
+ "actors": "El Ministerio de Transportes, a través de su Demarcación de Carreteras en la Comunidad Valenciana; Viario A-31, S.A., concesionaria saliente y adjudicataria; y Seopan, la patronal de las concesionarias.",
+ "amount": "1.365.030,73 €",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Ministerio de Transportes y Movilidad Sostenible",
+ "body_md": "El Ministerio de Transportes ha adjudicado por emergencia la conservación de la autovía A-31 entre Bonete (Albacete) y Alicante a Viario A-31, la sociedad que [tenía la concesión](https://alicanteplaza.es/alicanteplaza/lantania-consigue-al-fin-sentarse-en-el-consejo-de-administracion-de-la-concesionaria-de-la-a31). El contrato es de 1.365.030,73 euros. Se decidió el 22 de diciembre, cinco días antes de que venciera la concesión, y sale hoy en el [BOE](https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42876). Hubo una sola oferta, en un procedimiento negociado y sin publicidad.\n\n## Por qué de urgencia\n\nEl secretario de Estado de Transportes declaró la emergencia el 30 de noviembre y habilitó hasta 1.651.687,18 euros. El anuncio dice que se trata de subsanar una «situación de grave peligro» en la autovía cuando acabe el plazo de la concesión, el 27 de diciembre. No explica en qué consiste.\n\nLa [Ley de Contratos](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902) permite en esos casos contratar libremente, sin tramitar un expediente, y obliga a informar al Consejo de Ministros en 30 días (artículo 120). Lo que no sea una emergencia tiene que contratarse por la vía ordinaria.\n\n## Las otras nueve\n\nLa A-31 es uno de los [diez contratos](https://forbes.es/ultima-hora/949612/el-estado-debera-conservar-casi-mil-kilometros-mas-de-autovias-desde-enero-al-vencer-10-contratos-de-concesion/) firmados en 2007 para tramos de la A-1, la A-2, la A-3, la A-4 y la A-31. Los diez acaban este mes y suman 993 kilómetros, el 9,5 % de la red estatal sin peaje. El conductor no pagaba: el Estado abonaba a la empresa una cantidad según el tráfico, lo que se conoce como peaje en sombra. Los pliegos permitían alargarlos seis años.\n\nDesde el 1 de enero los conserva el Estado. La patronal de las concesionarias, Seopan, calcula un gasto de 79,4 millones de euros al año. El Gobierno espera ahorrar más de 200 millones anuales respecto a lo que cuestan ahora. Las dos cifras son de junio.\n\nEn el BOE de hoy no hay anuncios parecidos para los otros nueve tramos.\n\n## Lo que hay que vigilar\n\n**El contrato ordinario.** El anuncio no dice cuánto dura el encargo ni cuándo saldrá a concurso la conservación de la A-31.\n\n**La plantilla.** En junio quedaba por negociar si las nuevas contratas se harán cargo de los trabajadores de las concesionarias, unos 500.\n",
+ "campaign": null,
+ "date": "2026-12-29",
+ "deadline": null,
+ "doc_ref": "BOE-B-2026-42876",
+ "event_date": "2026-12-22",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "geo": {
+  "lat": 38.3452,
+  "lon": -0.529,
+  "place": "Autovía A-31, Alicante"
+ },
+ "id": "el-estado-encarga-de-urgencia-la-a-31-a-la-empresa-cuya-conc-j4rn",
+ "image": {
+  "alt": "La autovía A-31 a su paso por Alicante, en diciembre de 2023 (imagen de archivo)",
+  "credit": "Varondán",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:A-31_Autov%C3%ADa_de_Alicante.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/A-31_Autov%C3%ADa_de_Alicante.jpg/1280px-A-31_Autov%C3%ADa_de_Alicante.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Contrato de emergencia",
+   "source": "BOE-B-2026-42876, 29-12-2026",
+   "value": "1.365.030,73 €"
+  },
+  {
+   "label": "Crédito habilitado",
+   "source": "BOE-B-2026-42876, 29-12-2026",
+   "value": "1.651.687,18 €"
+  },
+  {
+   "label": "Tramo",
+   "source": "BOE-B-2026-42876; resta de MOTICIAS",
+   "value": "Del kilómetro 124 al 235,4 (111,4 km)"
+  },
+  {
+   "label": "Autovías cuya concesión acaba este mes",
+   "source": "Forbes, 7-6-2026",
+   "value": "Diez contratos, 993 km"
+  }
+ ],
+ "key_fact": "1.365.030,73 euros, una sola oferta y la misma empresa",
+ "kicker": "Carreteras · Concesiones",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "carretera"
+ ],
+ "next": "El anuncio no dice cuánto dura el encargo ni cuándo saldrá el contrato ordinario. Desde el 1 de enero el Estado conserva los diez tramos.",
+ "published_at": "2026-12-29T07:38:00+01:00",
+ "published_time": "07:38",
+ "reg_kind": "adjudicación",
+ "relevance": "MEDIA",
+ "relevance_for": "Empresas de conservación de carreteras, concesionarias, transportistas y operadores de autobús que usan la A-31, y ayuntamientos del corredor Madrid–Alicante.",
+ "review_note": "Rutinaria: adjudicación, procedimiento e importes leídos en el BOE de hoy y régimen de emergencia en la Ley de Contratos. Que la adjudicataria era la concesionaria consta en un diario económico de Alicante (2023). El texto no atribuye ninguna irregularidad.",
+ "risk": "rutinaria",
+ "section": "licitaciones",
+ "seo_description": "Transportes adjudica por emergencia la conservación de la A-31 entre Bonete y Alicante a la sociedad que tenía la concesión. Qué pasa con las otras nueve.",
+ "seo_title": "A-31 Bonete–Alicante: acaba la concesión y sigue la empresa",
+ "sources": [
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-12-29",
+   "title": "BOE-B-2026-42876. Formalización del contrato de emergencia de la autovía A-31, tramo Bonete–Alicante",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42876"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2017-11-09",
+   "title": "Ley 9/2017, de Contratos del Sector Público (texto consolidado: art. 120)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medios",
+   "outlet": "Forbes España",
+   "published": "2026-06-07",
+   "title": "El Estado deberá conservar casi mil kilómetros más de autovías desde enero al vencer 10 contratos de concesión",
+   "url": "https://forbes.es/ultima-hora/949612/el-estado-debera-conservar-casi-mil-kilometros-mas-de-autovias-desde-enero-al-vencer-10-contratos-de-concesion/"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medios",
+   "outlet": "Alicante Plaza",
+   "published": "2023-11-22",
+   "title": "Lantania consigue al fin sentarse en el consejo de administración de la concesionaria de la A31",
+   "url": "https://alicanteplaza.es/alicanteplaza/lantania-consigue-al-fin-sentarse-en-el-consejo-de-administracion-de-la-concesionaria-de-la-a31"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "carretera",
+ "subsector": "carretera",
+ "subtitle": "Son 1,37 millones por conservar 111 kilómetros entre Bonete y Alicante. Este mes acaban diez concesiones de autovía de 2007, que suman 993 kilómetros",
+ "summary": "El Ministerio de Transportes ha adjudicado por emergencia la conservación de la autovía A-31 entre Bonete (Albacete) y Alicante a Viario A-31, la sociedad que la tenía en concesión hasta el domingo 27 de diciembre. El contrato es de 1,37 millones de euros, con una sola oferta y sin anuncio previo. Es uno de los diez tramos concedidos en 2007 que vuelven este mes al Estado. Suman 993 kilómetros y su conservación pasa a ser directa.",
+ "tags": [
+  "A-31",
+  "autovías",
+  "concesiones",
+  "contrato de emergencia",
+  "Ministerio de Transportes",
+  "Seopan",
+  "Alicante",
+  "conservación de carreteras"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones",
+  "infraestructuras"
+ ],
+ "territorios": [
+  "comunidad-valenciana",
+  "castilla-la-mancha",
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2007",
+   "text": "Se adjudican las diez concesiones"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Transportes declara la emergencia en la A-31"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Adjudicación a Viario A-31"
+  },
+  {
+   "date": "2026-12-27",
+   "text": "Vence la concesión"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "El Estado conserva directamente los diez tramos"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El Estado encarga de urgencia la A-31 a la empresa cuya concesión venció el domingo",
+ "why": "Enseña cómo empieza el relevo de las autovías concedidas en 2007: con un contrato de emergencia y con la misma empresa. El vencimiento estaba previsto para este mes."
+}
