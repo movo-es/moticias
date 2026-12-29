@@ -105,13 +105,15 @@
     });
   }
   window.maquetar = async function () {
+    await Promise.all([...document.fonts].map((f) => f.load().catch(() => null))); // todas, también las que solo usa lo que aún no está en la página (las noticias del diario): si llegan después de medir, el texto cambia de alto
     await document.fonts.ready;
     await Promise.all([...document.images].map((i) => i.decode().catch(() => avisos.push("Foto que no carga: " + i.src))));
-    flujo();
-    document.querySelectorAll("h1,h2,h3,.t,a.it").forEach((h) => { // «C-5» y «N-121-A» no se parten al final de una línea
+    const tf = document.getElementById("flujo"); // también en las noticias del diario antes de medirlas: el guion que no parte cambia las líneas
+    [...document.querySelectorAll("h1,h2,h3,.t,a.it"), ...(tf ? tf.content.querySelectorAll("h1,h2,h3,.t,a.it") : [])].forEach((h) => { // «C-5» y «N-121-A» no se parten al final de una línea
       const w = document.createTreeWalker(h, NodeFilter.SHOW_TEXT); let t;
       while ((t = w.nextNode())) t.data = t.data.replace(/\b([A-Z]{1,3}|\d{1,3})-(?=[0-9A-Z])/g, "$1-\u2060");
     });
+    flujo();
     document.querySelectorAll("article.art").forEach(articulo);
     document.querySelectorAll("[data-qr]").forEach((s) => { const q = qrcode(0, "M"); q.addData(s.dataset.qr); q.make(); s.outerHTML = q.createSvgTag({ cellSize: 2, margin: 0, scalable: true }); });
     document.querySelectorAll(".ajusta").forEach(ajusta);
@@ -125,6 +127,10 @@
       }
       if (mal()) avisos.push("La apertura no cabe en su sitio");
     });
+    const sale = () => [...document.querySelectorAll(".flujo")].some((c) => c.scrollWidth > c.clientWidth + 1 || c.scrollHeight > c.clientHeight + 1);
+    await document.fonts.ready;
+    if (sale()) flujo(); // el pie, la apertura o una letra que llega tarde han cambiado el alto después de repartir
+    if (sale()) avisos.push("Las noticias del diario se salen de su columna");
     const pags = [...document.querySelectorAll(".pag")];
     pags.forEach((p, i) => { const s = p.querySelector(".pie strong"); if (s) s.textContent = i + 1;
       const m = p.getBoundingClientRect(), pie = p.querySelector(":scope > .pie"), man = p.querySelector(":scope > .mancheta");
