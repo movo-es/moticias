@@ -152,38 +152,68 @@
    ]
   },
   {
-   "modelo": "ninguno",
-   "consultado": "2026-12-29T07:40",
+   "modelo": "fable",
+   "consultado": "2026-12-29T08:55",
    "id": "el-estado-encarga-de-urgencia-la-a-31-a-la-empresa-cuya-conc-j4rn",
-   "titular": "El Estado encarga de urgencia la A-31 a la empresa cuya concesión venció el domingo",
+   "titular": "El Estado encarga trabajos de urgencia en la A-31 a la empresa cuya concesión venció el domingo",
    "tipo": "licitacion",
-   "resultado": "sin comprobar",
-   "decision": "publicada",
-   "motivo": "El BOE salió a las 07:32, después de la pasada del segundo modelo: sin segunda comprobación. Los datos los leyó la redacción en el BOE.",
+   "resultado": "conforme",
+   "decision": "corregida",
+   "motivo": "Comprobada después de publicarse. El anuncio adjudica «diversas actuaciones», no la conservación de la vía, y el final de las otras nueve concesiones era una previsión de junio: se corrigieron titular, entradilla, texto y cronología, con nota de corrección.",
    "datos": [
     {
-     "dato": "Contrato de emergencia de 1.365.030,73 € a Viario A-31, adjudicado el 22-12-2026 con una oferta",
-     "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42876",
-     "leido": "Leído por la redacción, no por el segundo modelo.",
+     "dato": "Contrato de emergencia de 1.365.030,73 € a Viario A-31, adjudicado el 22-12-2026, con una oferta; emergencia declarada el 30-11-2026, con un crédito de 1.651.687,18 €; kilómetros 124 a 235,4",
+     "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42876",
+     "leido": "Coincide en todos los puntos.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "El contrato es para «diversas actuaciones» en la A-31 cuando expire la concesión, el 27-12-2026",
+     "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42876",
+     "leido": "«Ejecución de diversas actuaciones en la autovía A-31 […] subsanando la situación de grave peligro existente»; códigos de gestión de obras y asistencia en ingeniería civil.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Artículo 120 de la Ley de Contratos: contratación libre sin expediente y cuenta al Consejo de Ministros en 30 días",
+     "fuente": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902",
+     "leido": "Coincide en el texto consolidado.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Diez concesiones de 2007, 993 km, acaban en diciembre de 2026",
+     "fuente": "https://forbes.es/ultima-hora/949612/el-estado-debera-conservar-casi-mil-kilometros-mas-de-autovias-desde-enero-al-vencer-10-contratos-de-concesion/",
+     "leido": "Previsión de junio de 2026 en un medio; sin fuente primaria. En la pieza va como previsión.",
      "resultado": "sin comprobar"
     }
    ]
   },
   {
-   "modelo": "ninguno",
-   "consultado": "2026-12-29T07:40",
+   "modelo": "fable",
+   "consultado": "2026-12-29T08:55",
    "id": "el-gobierno-saca-a-consulta-los-planes-que-ordenan-el-mar-c-t8vz",
    "titular": "El Gobierno saca a consulta los nuevos planes que ordenan el mar, con 45 días hábiles para alegar",
    "tipo": "norma",
-   "resultado": "sin comprobar",
+   "resultado": "conforme",
    "decision": "publicada",
-   "motivo": "El BOE salió a las 07:32, después de la pasada del segundo modelo: sin segunda comprobación. Los datos los leyó la redacción en el BOE.",
+   "motivo": "Comprobada después de publicarse: los datos coinciden con el anuncio y con el Real Decreto 150/2023.",
    "datos": [
     {
-     "dato": "Consulta pública de 45 días hábiles del proyecto de real decreto de los planes de ordenación del espacio marítimo",
-     "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42917",
-     "leido": "Leído por la redacción, no por el segundo modelo.",
-     "resultado": "sin comprobar"
+     "dato": "Consulta e información pública, 45 días hábiles, del proyecto de real decreto de los segundos planes de ordenación del espacio marítimo",
+     "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42917",
+     "leido": "Coincide; lo acuerda la Dirección General de la Costa y el Mar el 22-12-2026.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "El plazo acaba el 4 de marzo de 2027, por cálculo propio",
+     "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-B-2026-42917",
+     "leido": "El anuncio da 45 días hábiles sin fecha final; el recuento desde el día siguiente a la publicación da esa fecha.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Los planes vigentes tienen que revisarse antes del 31 de diciembre de 2027",
+     "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-5704",
+     "leido": "«a más tardar el 31 de diciembre de 2027».",
+     "resultado": "conforme"
     }
    ]
   }
