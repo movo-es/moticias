@@ -1,0 +1,34 @@
+{
+ "id": "2026-09-16-transporte-escolar-castilla-la-mancha",
+ "clase": "recurso",
+ "fecha": "2026-09-16",
+ "titulo": "Anulada la aprobación del pliego del transporte escolar de Castilla-La Mancha por no desglosar los costes del presupuesto",
+ "organo": "Consejería de Educación, Cultura y Deportes de Castilla-La Mancha",
+ "territorio": "Castilla-La Mancha",
+ "medio": "tierra",
+ "modo": "autobús",
+ "contrato": "servicios",
+ "tribunal": "Tribunal Administrativo Central de Recursos Contractuales",
+ "objeto": "Transporte escolar en vehículos de 10 o más plazas en Albacete, Ciudad Real, Cuenca, Guadalajara y Toledo, cursos 2026-2027 a 2028-2029 (expediente 2026/000821-AB-I, II, III y CR-1)",
+ "resultado": "El tribunal estima en parte los recursos de una asociación empresarial y anula los apartados del presupuesto y del valor estimado, lo que anula la aprobación del pliego",
+ "importe": 31773847.35,
+ "importe_nota": "Presupuesto base de licitación que cita la resolución, que no aclara si suma los cuatro expedientes",
+ "resumen": [
+  "El Tribunal Administrativo Central de Recursos Contractuales anuló en septiembre la aprobación del pliego del transporte escolar de Castilla-La Mancha para tres cursos. Lo había recurrido la asociación empresarial Direbús, que consideraba el presupuesto insuficiente y fuera de mercado.",
+  "La ley obliga a detallar en el pliego los costes directos, los indirectos y los salariales, y este solo daba el precio diario por distancia y tamaño de autobús. La Consejería se había apoyado en un estudio de costes encargado a una empresa especializada, pero ese estudio no se publicó. Para el tribunal, el transporte escolar contratado por una comunidad autónoma no tiene un precio de mercado de referencia y por eso el desglose es obligatorio.",
+  "El tribunal no llega a decir si los precios eran bajos: sin desglose, nadie podía discutirlos. Sí rechaza la petición de incluir una revisión de precios, porque la ley la reserva, en los servicios, a los contratos con inversiones que tardan cinco años o más en recuperarse, y este dura tres cursos. La resolución es definitiva en vía administrativa y puede recurrirse ante el Tribunal Superior de Justicia de Castilla-La Mancha."
+ ],
+ "no_nombrar": [
+  "Direbús"
+ ],
+ "fuente": {
+  "url": "https://www.hacienda.gob.es/TACRC/Resoluciones/A%C3%B1o%202026/Recursos%200666%2C%200667%2C%200668%20y%200669-2026%20CLM%2066%2C%2067%2C%2068%20y%2069-2026%20%28Res%201442%29%2016-09-2026.pdf",
+  "nombre": "Resolución 1442/2026 del Tribunal Administrativo Central de Recursos Contractuales",
+  "leida": "2026-12-29"
+ },
+ "comprobado": {
+  "por": "fable",
+  "dia": "2026-12-29",
+  "resultado": "conforme"
+ }
+}

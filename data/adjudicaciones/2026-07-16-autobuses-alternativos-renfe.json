@@ -1,0 +1,37 @@
+{
+ "id": "2026-07-16-autobuses-alternativos-renfe",
+ "clase": "recurso",
+ "fecha": "2026-07-16",
+ "titulo": "El tribunal de recursos anula cláusulas del concurso de Renfe para sus autobuses alternativos, sin lotes ni publicidad europea",
+ "organo": "Renfe Viajeros",
+ "territorio": "Estatal",
+ "medio": "tierra",
+ "modo": "autobús",
+ "contrato": "acuerdo marco de servicios",
+ "tribunal": "Tribunal Administrativo Central de Recursos Contractuales",
+ "objeto": "Acuerdo marco del servicio de transporte alternativo por carretera (expediente 2026-00786)",
+ "resultado": "El tribunal estima las reclamaciones de dos asociaciones de transportistas, anula las cláusulas afectadas y devuelve el procedimiento al momento anterior a la aprobación de los documentos",
+ "importe": 923255637,
+ "importe_nota": "Valor estimado del contrato, según la resolución",
+ "resumen": [
+  "El Tribunal Administrativo Central de Recursos Contractuales dio la razón a Fenadismer y Anetra contra el acuerdo marco con el que Renfe Viajeros quería contratar los autobuses que sustituyen al tren cuando hay obras, averías u otras incidencias. El contrato duraba diez años, prorrogables cinco más, y lo prestaría una sociedad participada al 51 % por el adjudicatario y al 49 % por Renfe Viajeros.",
+  "El tribunal considera que el concurso está sujeto a la norma de los sectores especiales, el Real Decreto-ley 3/2020, y no solo a las instrucciones internas de Renfe Viajeros. De ahí salen los fallos: no se publicó en el Diario Oficial de la Unión Europea, superaba sin justificarlo el máximo general de ocho años de un acuerdo marco y no explicaba por qué no se dividía en lotes ni por qué hacía falta la sociedad participada.",
+  "También ve sin justificar la exigencia de 500 autobuses en propiedad, o de 300 en una de las empresas si se concurría en agrupación, y un presupuesto que solo daba cantidades globales por año. La resolución es definitiva en vía administrativa y puede recurrirse ante la Audiencia Nacional."
+ ],
+ "noticia": "el-tacrc-vuelve-a-suspender-el-concurso-de-autobuses-de-renf-s7kd",
+ "no_nombrar": [
+  "Renfe",
+  "Fenadismer",
+  "Anetra"
+ ],
+ "fuente": {
+  "url": "https://www.hacienda.gob.es/TACRC/Resoluciones/A%C3%B1o%202026/Recursos%200458%20y%20476-2026%20%28Res%201239%29%2016-07-2026.pdf",
+  "nombre": "Resolución 1239/2026 del Tribunal Administrativo Central de Recursos Contractuales",
+  "leida": "2026-12-29"
+ },
+ "comprobado": {
+  "por": "fable",
+  "dia": "2026-12-29",
+  "resultado": "conforme"
+ }
+}
