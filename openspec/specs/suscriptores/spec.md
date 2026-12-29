@@ -66,7 +66,7 @@ Con la sección encendida, la lectura semanal de tendencias mira la última lect
 ## Requisito: las pruebas del equipo no cuentan
 Un alta hecha desde `app.moticias.com/suscriptores/?de=prueba` funciona como cualquier otra, pero ni ella, ni su uso, ni lo que pida entran en el informe semanal.
 
-## Requisito: Para ti (perfilador de oportunidades; encendido el 28-12-2026)
+## Requisito: Para ti (perfilador de oportunidades; encendido el 28-12-2026, y su correo, el 29-12-2026)
 Con `transport_iq.para_ti` encendido, el sistema DEBE enseñar a cada operador o consultora los concursos y ayudas abiertos que encajan con su empresa, con el porqué y lo que tiene que mirar, por reglas fijas y sin IA (`src/perfilador.py`). Lo lejano solo sale si suele presentarse una sola empresa y el lote es grande; lo que no cabe en su flota, solo si ha dicho que va en UTE. NO DEBE decir con quién ir ni si otra empresa mira lo mismo. Lo que el anuncio no dice sale como duda, nunca como cero.
 
 #### Escenario: No tiene vehículos suficientes
