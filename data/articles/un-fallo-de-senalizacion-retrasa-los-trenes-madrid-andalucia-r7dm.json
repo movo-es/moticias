@@ -1,0 +1,140 @@
+{
+ "actors": "Adif, que gestiona la línea, y las compañías de alta velocidad que operan en ella.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Los trenes de alta velocidad entre Madrid y Andalucía circularon con retraso la mañana de este martes, 29 de diciembre, por una incidencia en los sistemas de señalización en Malagón (Ciudad Real). Adif lo comunicó en la red X con el aviso de que «puede afectar con retrasos», [según Libertad Digital](https://libertaddigital.com/madrid/2026-12-29/nuevos-retrasos-en-el-ave-madrid-andalucia-por-otra-incidencia-la-segunda-en-24-horas-7510737). El mensaje es de las 8:25 según unos medios y de las 8:35 según [otros](https://www.eldebate.com/economia/20261229/segundo-dia-retrasos-alta-velocidad-entre-madrid-andalucia-permanecer-cerrada-50-dias_496219.html).\n\nLa avería está resuelta, [según La Cerca](https://www.lacerca.com/noticias/ciudad_real/retrasos-madrid-andalucia-incidencia-solucionada-sistemas-senalizacion-malagon-842813-1.html), que sitúa la solución hacia las 11:30. La normalidad se recuperaba de forma gradual.\n\nNinguno de los medios consultados habla de un corte de la línea. Tampoco dan el número de trenes afectados, los minutos de demora ni la causa del fallo.\n\n## Dos días seguidos\n\nEl lunes 28 se detuvieron [todos los trenes entre Madrid y Sevilla](https://www.moticias.com/la-alta-velocidad-madrid-sevilla-se-detiene-quince-minutos-k3sp/) durante unos quince minutos, según Adif. No consta que las dos averías estén relacionadas.\n\n[El MIRA](https://www.elmira.es/articulo/andalucia/tercera-incidencia-ave-entre-madrid-andalucia-reapertura-averia-senalizacion-malagon-provoca-retrasos/20261229112929638249.html) cuenta al menos tres incidencias desde que la línea reabrió el 17 de diciembre: suma la falta de tensión en la catenaria del día 19, entre La Sagra y Mora y Orgaz (Toledo).\n",
+ "campaign": null,
+ "date": "2026-12-29",
+ "deadline": null,
+ "doc_ref": null,
+ "event_date": "2026-12-29",
+ "extra": true,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 39.17,
+  "lon": -3.85,
+  "place": "Malagón (Ciudad Real)"
+ },
+ "id": "un-fallo-de-senalizacion-retrasa-los-trenes-madrid-andalucia-r7dm",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Aviso de Adif",
+   "source": "Libertad Digital y El Debate, 29-12-2026",
+   "value": "8:25 u 8:35 del 29-12-2026, según el medio"
+  },
+  {
+   "label": "Avería resuelta",
+   "source": "La Cerca y Libertad Digital, 29-12-2026",
+   "value": "hacia las 11:30"
+  },
+  {
+   "label": "Incidencias desde la reapertura",
+   "source": "El MIRA, 29-12-2026",
+   "value": "al menos tres"
+  }
+ ],
+ "key_fact": "Segundo día seguido con retrasos en la línea",
+ "kicker": "Alta velocidad · Incidencia",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
+ "next": "Falta que Adif explique el origen del fallo y si guarda relación con el del lunes.",
+ "origen": "barrido",
+ "published_at": "2026-12-29T13:18:07+01:00",
+ "published_time": "13:18",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Operadores de alta velocidad y agencias y empresas que organizan viajes entre Madrid y Andalucía.",
+ "review_note": "No hemos podido abrir el mensaje original de Adif: lo tomamos de los medios que lo citan. La hora del aviso varía según la fuente, y uno de los medios no recoge hora de solución.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Qué pasó en la línea Madrid–Andalucía el 29 de diciembre de 2026: fallo de señalización en Malagón, horas y qué falta por saber.",
+ "seo_title": "Retrasos en el AVE Madrid–Andalucía el 29 de diciembre: Malagón",
+ "sources": [
+  {
+   "accessed": "2026-12-29",
+   "kind": "medios",
+   "outlet": "Libertad Digital",
+   "published": "2026-12-29",
+   "title": "Nuevos retrasos en el AVE Madrid-Andalucía por otra incidencia, la segunda en 24 horas",
+   "url": "https://libertaddigital.com/madrid/2026-12-29/nuevos-retrasos-en-el-ave-madrid-andalucia-por-otra-incidencia-la-segunda-en-24-horas-7510737"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medios",
+   "outlet": "La Cerca (Europa Press)",
+   "published": "2026-12-29",
+   "title": "Retrasos en AVE entre Madrid y Andalucía por una incidencia ya solucionada en sistemas de señalización en Malagón",
+   "url": "https://www.lacerca.com/noticias/ciudad_real/retrasos-madrid-andalucia-incidencia-solucionada-sistemas-senalizacion-malagon-842813-1.html"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medios",
+   "outlet": "El MIRA",
+   "published": "2026-12-29",
+   "title": "Tercera incidencia en el AVE entre Madrid y Andalucía desde su reapertura: una avería de señalización en Malagón provoca retrasos",
+   "url": "https://www.elmira.es/articulo/andalucia/tercera-incidencia-ave-entre-madrid-andalucia-reapertura-averia-senalizacion-malagon-provoca-retrasos/20261229112929638249.html"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medios",
+   "outlet": "El Debate",
+   "published": "2026-12-29",
+   "title": "Segundo día de retrasos en la Alta Velocidad entre Madrid y Andalucía tras permanecer cerrada 50 días",
+   "url": "https://www.eldebate.com/economia/20261229/segundo-dia-retrasos-alta-velocidad-entre-madrid-andalucia-permanecer-cerrada-50-dias_496219.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
+ "subsector": "ferrocarril",
+ "subtitle": "Adif avisó a primera hora de este martes y los medios dan la avería por resuelta; la víspera se había parado la línea Madrid–Sevilla",
+ "summary": "Una incidencia en los sistemas de señalización en Malagón (Ciudad Real) retrasó la mañana del 29 de diciembre los trenes de alta velocidad entre Madrid y Andalucía. Los medios la dan por resuelta. Es el segundo día seguido con problemas en la línea, que reabrió el 17 de diciembre.",
+ "tags": [
+  "Adif",
+  "alta velocidad",
+  "Madrid–Andalucía",
+  "señalización",
+  "incidencias ferroviarias",
+  "Malagón"
+ ],
+ "temas": [
+  "seguridad",
+  "infraestructuras"
+ ],
+ "territorios": [
+  "castilla-la-mancha",
+  "andalucia",
+  "madrid",
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-17",
+   "text": "La línea reabre tras el accidente de Urda"
+  },
+  {
+   "date": "2026-12-19",
+   "text": "Falta de tensión en la catenaria en la provincia de Toledo"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "Se detienen los trenes entre Madrid y Sevilla unos quince minutos, según Adif"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "Retrasos por una incidencia de señalización en Malagón"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Un fallo de señalización en Malagón retrasa los trenes de alta velocidad entre Madrid y Andalucía",
+ "why": "Son dos días seguidos de problemas en plena Navidad, en una línea que lleva menos de dos semanas reabierta."
+}
