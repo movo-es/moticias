@@ -72,6 +72,11 @@ La foto se busca primero en el archivo de Rainer Uphoff, con las condiciones de 
 ## Requisito: nada cortado
 Si un texto no cabe en su página, el generador lo avisa y termina con error. Un apartado omitido se dice en la página.
 
+#### Escenario: una noticia del diario se sale de su columna
+- **Dado** un diario cuyas noticias, una vez cargadas todas las letras, ocupan más que sus columnas
+- **Cuando** se maqueta
+- **Entonces** se reparten otra vez y, si siguen sin caber, la herramienta da el aviso «Las noticias del diario se salen de su columna» y el número no se envía sin arreglarlo
+
 ## Requisito: no envía ni publica
 El generador solo escribe PDF en `work/revista/`. Mientras sea prueba lo recibe solo el editor jefe, por una tarea programada; su dirección no está en el repositorio.
 
