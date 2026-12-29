@@ -1,0 +1,162 @@
+{
+ "actors": "El Ministerio de Transportes, que concede las ayudas; las patronales CETM, Confebus, Fenadismer y FVET; y los sindicatos UGT y CCOO.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "El Ministerio de Transportes ha repartido 3.857.955 euros entre 26 entidades para cursos de formación en el transporte por carretera. Es la misma cantidad que en 2025, pero cambia quién la recibe: UGT, que no figuraba entre los beneficiarios del año pasado, obtiene 313.945 euros, y Fenadismer pierde más de la mitad de su ayuda. La [resolución definitiva](https://cdnfomento.blob.core.windows.net/portal-web-sede/documentos/1.2026-12-03_resolucion_definitiva_formacion_2026.pdf.xsig_.pdf) es del 3 de diciembre. MOTICIAS la ha comparado con la [de 2025](https://cdn.transportes.gob.es/portal-web-sede/documentos/2025-11-12-resolucion-definitiva-formacion-2025.pdf.xsig_.pdf).\n\n## Quién gana y quién pierde\n\n- **UGT**: de no estar en la lista a 313.945 euros. Es la tercera entidad que más recibe.\n- **CCOO**: de 59.960 a 114.720 euros, un 91,3 % más.\n- **CETM**, la que más recibe: de 1.451.405 a 1.478.715 euros, un 1,9 % más. Se lleva el 38 % del total.\n- **Confebus**, la patronal del autobús: de 844.600 a 692.050 euros, un 18,1 % menos. Es la mayor bajada en euros, aunque sigue siendo la segunda.\n- **Fenadismer**: de 201.975 a 97.285 euros, un 51,8 % menos.\n- **FVET**, la federación valenciana: de 133.050 a 101.800 euros, un 23,5 % menos.\n\nTambién caen más de la mitad Antid, de 70.395 a 33.345 euros, y el sindicato SLT, de 52.580 a 25.335. Anetra, otra patronal del autobús, baja un 2,4 %, hasta 241.330 euros. Astic sube un 3,2 %, hasta 294.350.\n\nLas entidades beneficiarias pasan de 22 a 26 y los cursos, de 1.111 a 1.013.\n\n## Lo que se ha reclamado\n\nLa resolución no explica las diferencias con el año anterior. Sí dice que Fenadismer y Antid pidieron revisar la metodología del reparto y que el Ministerio lo rechazó. En cambio, aceptó las alegaciones de SLT, Direbus y la Fundación de los Ferrocarriles Españoles, por un error material.\n\nQuedan fuera Platransmer y Atfrie. Según el Ministerio, no cumplen el requisito de ámbito, que exige actuar en al menos tres comunidades autónomas.\n\n## Los plazos\n\nLas entidades tienen hasta el 12 de noviembre de 2027 para dar los cursos y justificar el gasto, después de una ampliación aprobada el 25 de noviembre. Deben comunicar cada curso con 30 días naturales de antelación. Antes, hasta el 10 de diciembre, tenían que justificar los cursos o presentar una garantía, según la [sede electrónica del Ministerio](https://sede.transportes.gob.es/areas-actividad/transporte-terrestre/ayudas-subvenciones-sector-transporte-terrestre/ayudas-formacion-sector-transporte-carretera).\n\nQuien no esté conforme puede pedir al Ministerio que revise su decisión en el plazo de un mes o acudir a la Audiencia Nacional en el de dos meses.\n",
+ "campaign": null,
+ "date": "2026-12-29",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 176,
+ "event_date": "2026-12-03",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 40.4466,
+  "lon": -3.6921,
+  "place": "Madrid"
+ },
+ "id": "ugt-entra-en-las-ayudas-a-la-formacion-del-transporte-y-fena-c5vk",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Total concedido en 2026",
+   "source": "Resolución definitiva de 3-12-2026, anejo 1",
+   "value": "3.857.955 € y 1.013 cursos, para 26 entidades"
+  },
+  {
+   "label": "Total concedido en 2025",
+   "source": "Resolución definitiva de 12-11-2025, anejo 1",
+   "value": "3.857.955 € y 1.111 cursos, para 22 entidades"
+  },
+  {
+   "label": "UGT",
+   "source": "Anejo 1 de las dos resoluciones",
+   "value": "313.945 €; no figuraba en 2025"
+  },
+  {
+   "label": "CCOO",
+   "source": "Anejo 1 de las dos resoluciones; porcentaje de MOTICIAS",
+   "value": "De 59.960 a 114.720 € (+91,3 %)"
+  },
+  {
+   "label": "Confebus",
+   "source": "Anejo 1 de las dos resoluciones; porcentaje de MOTICIAS",
+   "value": "De 844.600 a 692.050 € (−18,1 %)"
+  },
+  {
+   "label": "Fenadismer",
+   "source": "Anejo 1 de las dos resoluciones; porcentaje de MOTICIAS",
+   "value": "De 201.975 a 97.285 € (−51,8 %)"
+  }
+ ],
+ "key_fact": "3.857.955 euros, igual que en 2025, repartidos ahora entre 26 entidades",
+ "kicker": "Carretera · Formación",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "mercancias-carretera",
+  "autobus"
+ ],
+ "next": "Los cursos se pueden dar y justificar hasta el 12 de noviembre de 2027. Las entidades que no estén conformes pueden recurrir.",
+ "origen": "gestor",
+ "published_at": "2026-12-29T08:22:57+01:00",
+ "published_time": "08:22",
+ "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "siete-sindicatos-convocan-huelga-indefinida-en-el-autobus-y-h8c2",
+   "titulo": "Siete sindicatos convocan huelga indefinida en el autobús y el camión desde el 15 de enero"
+  }
+ ],
+ "relevance": "MEDIA",
+ "relevance_for": "Asociaciones y empresas de transporte de mercancías y de viajeros por carretera, sindicatos y centros de formación.",
+ "review_note": "Rutinaria: las dos resoluciones definitivas del Ministerio, leídas enteras; los importes suman el total oficial en ambos años. Variaciones y porcentajes, cálculo de MOTICIAS. La resolución no explica los cambios y la pieza no los atribuye a nada.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "UGT recibe 313.945 euros y Fenadismer pierde más de la mitad. Cuánto se lleva cada entidad de las ayudas a la formación del transporte y qué cambia.",
+ "seo_title": "Ayudas a la formación del transporte 2026: el reparto",
+ "sources": [
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "Ministerio de Transportes",
+   "published": "2026-12-03",
+   "title": "Resolución definitiva de las ayudas para la formación en relación con el transporte por carretera 2026",
+   "url": "https://cdnfomento.blob.core.windows.net/portal-web-sede/documentos/1.2026-12-03_resolucion_definitiva_formacion_2026.pdf.xsig_.pdf"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "Ministerio de Transportes",
+   "published": "2025-11-12",
+   "title": "Resolución definitiva de las ayudas para la formación en relación con el transporte por carretera 2025",
+   "url": "https://cdn.transportes.gob.es/portal-web-sede/documentos/2025-11-12-resolucion-definitiva-formacion-2025.pdf.xsig_.pdf"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "oficial",
+   "outlet": "Ministerio de Transportes, sede electrónica",
+   "published": "2026-12-03",
+   "title": "Ayudas a la formación del Sector Transporte por Carretera",
+   "url": "https://sede.transportes.gob.es/areas-actividad/transporte-terrestre/ayudas-subvenciones-sector-transporte-terrestre/ayudas-formacion-sector-transporte-carretera"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medios",
+   "outlet": "Cadena de Suministro",
+   "published": "2026-12-09",
+   "title": "Transportes modifica ligeramente el reparto de las ayudas para la formación en el transporte por carretera en 2026",
+   "url": "https://www.cadenadesuministro.es/transporte-carretera/transportes-modifica-ligeramente-reparto-ayudas-formacion-en-transporte-por-carretera-en-2026_1520156_102.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "carretera",
+ "subsector": "carretera",
+ "subtitle": "El Ministerio reparte lo mismo que en 2025, 3,86 millones, pero entre 26 entidades en vez de 22. La mayor bajada en euros es la de Confebus, la patronal del autobús",
+ "summary": "El Ministerio de Transportes ha repartido 3.857.955 euros para cursos de formación en el transporte por carretera, lo mismo que en 2025. UGT, que no estaba en la lista del año pasado, recibe 313.945 euros y CCOO casi dobla su ayuda. Fenadismer pierde más de la mitad y Confebus, un 18,1 %.",
+ "tags": [
+  "ayudas a la formación",
+  "UGT",
+  "CCOO",
+  "Fenadismer",
+  "Confebus",
+  "CETM",
+  "FVET",
+  "Ministerio de Transportes"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "comunidad-valenciana",
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-05-19",
+   "text": "El Ministerio convoca las ayudas de 2026"
+  },
+  {
+   "date": "2026-10-20",
+   "text": "Resolución provisional"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Resolución definitiva"
+  },
+  {
+   "date": "2027-11-12",
+   "text": "Fin del plazo para dar y justificar los cursos"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "UGT entra con 313.945 euros en las ayudas a la formación del transporte y Fenadismer pierde más de la mitad",
+ "why": "Estas ayudas pagan los cursos que las asociaciones ofrecen al sector. Con el mismo dinero y más entidades, algunas tendrán bastante menos para 2027."
+}
