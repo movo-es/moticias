@@ -8,6 +8,8 @@
  "date": "2026-11-09",
  "event_date": "2026-11-06",
  "featured": 0,
+ "fecha_limite": "2026-11-10",
+ "fiabilidad": "primaria",
  "firma_editor_jefe": false,
  "geo": null,
  "id": "el-avion-hace-de-ave-sin-las-reglas-del-ave-3ciu",
@@ -18,6 +20,8 @@
   "source": "https://www.flickr.com/photos/53768742@N02/25182408830",
   "src": "img/iberia-sevilla.jpg"
  },
+ "importancia": 4,
+ "importancia_agente": 4,
  "key_data": [
   {
    "label": "Capacidad alternativa en días de huelga",
@@ -48,10 +52,28 @@
  "key_fact": "Avión y autobús cubren en torno al 3 % de las plazas necesarias en las jornadas de huelga, según el Ministerio",
  "kicker": "Análisis · Aéreo",
  "kind": "analisis",
+ "medio": "aire",
  "modo": "aire",
+ "modos": [
+  "aerolineas"
+ ],
  "next": "El 10 de noviembre vence el plazo para prorrogar la limitación de precios; el 11, huelga general; Renfe tiene suspendida la venta hasta el 13 de diciembre.",
  "published_at": "2026-11-09T08:36:29+01:00",
  "published_time": "08:36",
+ "relacionadas": [
+  {
+   "id": "aire-puente-aereo-madrid-andalucia-urda",
+   "titulo": "Las aerolíneas sustituyen al AVE con Andalucía y el Gobierno topa los precios"
+  },
+  {
+   "id": "wizz-air-abre-su-base-de-madrid-y-entra-en-el-madrid-t3bx",
+   "titulo": "Wizz Air abre su base de Madrid y entra en el Madrid–Andalucía con un tope voluntario de 99,99 euros"
+  },
+  {
+   "id": "real-decreto-ley-32-2026-el-tope-de-precios-vence-el-10-h2vd",
+   "titulo": "Real Decreto-ley 32/2026: el tope de precios vence el 10 de noviembre y deja fuera a las aerolíneas"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Direcciones de aerolíneas y aeropuertos, Ministerio de Transportes y Movilidad Sostenible, Consumo, operadores ferroviarios y viajeros del corredor Madrid–Andalucía.",
  "review_note": "Crítica: análisis firmado por el editor jefe; queda pendiente de su aprobación.",
@@ -185,15 +207,7 @@
    "text": "Fin de la suspensión de venta de Renfe en el corredor"
   }
  ],
- "title": "El avión hace de AVE sin las reglas del AVE",
- "why": "La capacidad aérea que sostiene el corredor es voluntaria y el tope de precios no la alcanza sin aval europeo, mientras la reapertura llegará con menos frecuencias hasta comienzos de 2027.",
  "tipo_contenido": "editorial",
- "medio": "aire",
- "modos": [
-  "aerolineas"
- ],
- "importancia_agente": 4,
- "fiabilidad": "primaria",
- "fecha_limite": "2026-11-10",
- "importancia": 4
+ "title": "El avión hace de AVE sin las reglas del AVE",
+ "why": "La capacidad aérea que sostiene el corredor es voluntaria y el tope de precios no la alcanza sin aval europeo, mientras la reapertura llegará con menos frecuencias hasta comienzos de 2027."
 }

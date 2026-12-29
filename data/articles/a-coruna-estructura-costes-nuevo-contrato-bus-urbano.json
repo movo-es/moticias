@@ -7,6 +7,7 @@
  "doc_ref": "Anuncio de información previa TED 751966-2026; expediente DPE/2026/82",
  "event_date": "2026-11-03",
  "featured": 0,
+ "fiabilidad": "primaria",
  "geo": {
   "lat": 43.3623,
   "lon": -8.4115,
@@ -21,6 +22,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Autob%C3%BAs_380_da_Compa%C3%B1%C3%ADa_de_Tranv%C3%ADas_da_Coru%C3%B1a,_li%C3%B1a_2A_no_Paseo_da_D%C3%A1rsena.jpg",
   "src": "img/autobus-tranvias-coruna.jpg"
  },
+ "importancia": 3,
+ "importancia_agente": 3,
  "key_data": [
   {
    "label": "Estructura de costes aprobada",
@@ -66,6 +69,11 @@
  "key_fact": "Personal 51,63 %, amortización y financiación 30,88 %, explotación 17,49 %",
  "kicker": "Transporte urbano · Urbano",
  "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
  "next": "Falta el informe preceptivo sobre la estructura de costes (20 días desde su recepción) y la aprobación de los pliegos; después, la licitación en la Plataforma de Contratación y el DOUE, ya habilitada por el anuncio previo de octubre de 2025. No hay fecha ni importe oficiales. Entre el vencimiento de la concesión (31-12-2026) y el inicio estimado del nuevo contrato (31-05-2027) el servicio requerirá una prórroga o una medida de emergencia del artículo 5.5 del Reglamento 1370/2007.",
  "published_at": "2026-11-04T07:30:00+01:00",
  "published_time": "07:30",
@@ -74,6 +82,7 @@
  "relevance_for": "Grandes operadores urbanos (Alsa, Avanza, Monbus, Vectalia, Moventis) que vigilan el calendario de licitaciones municipales; fabricantes de autobuses eléctricos y proveedores de carga; ayuntamientos que preparan contratos con la misma técnica de estructura de costes.",
  "revised_at": "2026-11-04T16:25:00+01:00",
  "section": "licitaciones",
+ "seo_title": "A Coruña fija costes del futuro contrato de autobús urbano",
  "sources": [
   {
    "accessed": "2026-11-04",
@@ -172,12 +181,22 @@
    "url": "https://www.vozpopuli.com/economia/transporte/alsa-avanza-monbus-y-vectalia-abren-una-batalla-de-3000-millones-por-los-autobuses-urbanos.html"
   }
  ],
+ "status": "publicado",
+ "submodo": "urbano",
  "subsector": "urbano",
  "subtitle": "El Concello aprobó el 3 de noviembre de 2026 el reparto de costes (personal 51,63 %) que sustenta la fórmula de revisión de precios; anuncio previo en TED el 29",
  "summary": "El Concello da Coruña aprobó el 3 de noviembre de 2026 la estructura de costes del futuro contrato de autobús urbano: personal, 51,63 %; amortización y financiación, 30,88 %; explotación, 17,49 %. El 29 de octubre el DOUE publicó la propuesta (TED 751966-2026, expediente DPE/2026/82). Un anuncio previo de octubre de 2025 (TED 722254-2025) fija licitación competitiva, inicio estimado el 31 de mayo de 2027 y 180 meses de duración. La concesión de la Compañía de Tranvías de La Coruña, vigente desde 1987, vence el 31 de diciembre de 2026. No hay importe publicado.",
  "tags": [
   "urbano",
   "licitación"
+ ],
+ "temas": [
+  "concesiones",
+  "tecnologia"
+ ],
+ "territorios": [
+  "galicia",
+  "ue"
  ],
  "timeline": [
   {
@@ -213,25 +232,7 @@
    "text": "Inicio estimado del nuevo contrato según el anuncio previo"
   }
  ],
- "title": "A Coruña fija la estructura de costes del futuro contrato de autobús urbano eléctrico",
- "why": "A Coruña es una de las pocas capitales con un servicio urbano en manos de una concesión histórica sin competencia desde 1987, y el contrato saldrá por 15 años, el máximo del Reglamento 1370/2007 cuando el operador aporta los activos. La estructura de costes es requisito de la fórmula de revisión y, por tanto, de los pliegos. Como la Ley 9/2017 (art. 103.2) declara no revisables amortizaciones y costes financieros, el 30,88 % del coste quedará fijo durante toda la vida del contrato. La demanda creció un 7,02 % interanual hasta septiembre de 2025.",
- "modo": "tierra",
- "submodo": "urbano",
- "temas": [
-  "concesiones",
-  "tecnologia"
- ],
- "territorios": [
-  "galicia",
-  "ue"
- ],
  "tipo_contenido": "noticia",
- "status": "publicado",
- "medio": "tierra",
- "modos": [
-  "autobus"
- ],
- "importancia_agente": 3,
- "fiabilidad": "primaria",
- "importancia": 3
+ "title": "A Coruña fija la estructura de costes del futuro contrato de autobús urbano eléctrico",
+ "why": "A Coruña es una de las pocas capitales con un servicio urbano en manos de una concesión histórica sin competencia desde 1987, y el contrato saldrá por 15 años, el máximo del Reglamento 1370/2007 cuando el operador aporta los activos. La estructura de costes es requisito de la fórmula de revisión y, por tanto, de los pliegos. Como la Ley 9/2017 (art. 103.2) declara no revisables amortizaciones y costes financieros, el 30,88 % del coste quedará fijo durante toda la vida del contrato. La demanda creció un 7,02 % interanual hasta septiembre de 2025."
 }

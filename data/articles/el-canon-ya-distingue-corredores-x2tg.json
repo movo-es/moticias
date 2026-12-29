@@ -86,12 +86,28 @@
  "published_at": "2026-11-30T07:44:00+01:00",
  "published_time": "07:44",
  "reg_kind": "reglamento",
+ "relacionadas": [
+  {
+   "id": "el-estado-compromete-18-739-millones-con-adif-y-adif-av-hast-j2fb",
+   "titulo": "El Estado compromete 18.739 millones con Adif y Adif AV hasta 2030, un 47 % más que en el convenio anterior"
+  },
+  {
+   "id": "euskadi-ejecutara-la-fase-1-de-la-variante-sur-ferroviaria-pr3j",
+   "titulo": "Euskadi ejecutará la fase 1 de la Variante Sur Ferroviaria de Bilbao: 438 millones a cuenta del cupo"
+  },
+  {
+   "id": "cultura-justa-por-la-via-urgente-pd8b",
+   "titulo": "Cultura justa por la vía urgente"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Empresas ferroviarias de viajeros y mercancías, autoridades de transporte, CNMC, financiadores de material rodante y analistas de la liberalización de la alta velocidad.",
  "review_note": "Rutinaria: análisis sobre normas publicadas en el BOE, sin atribuir conductas indebidas a personas ni empresas.",
  "risk": "rutinaria",
  "scope": "Infraestructuras, financiación y Europa",
  "section": "analisis",
+ "seo_description": "Análisis: los cánones de Adif para 2026-2028 suben en 2028 el recargo de la alta velocidad en cuatro corredores y crean uno más barato a Málaga y Granada.",
+ "seo_title": "Cánones de Adif 2026-2028: recargos por corredor",
  "sources": [
   {
    "accessed": "2026-11-30",
@@ -204,7 +220,5 @@
  ],
  "tipo_contenido": "editorial",
  "title": "El canon ya distingue corredores",
- "why": "El canon es el precio regulado que pagan los operadores por usar la red, y estos reglamentos lo fijan hasta 2028, con una lógica por corredor que reordena los incentivos de la red.",
- "seo_description": "Análisis: los cánones de Adif para 2026-2028 suben en 2028 el recargo de la alta velocidad en cuatro corredores y crean uno más barato a Málaga y Granada.",
- "seo_title": "Cánones de Adif 2026-2028: recargos por corredor"
+ "why": "El canon es el precio regulado que pagan los operadores por usar la red, y estos reglamentos lo fijan hasta 2028, con una lógica por corredor que reordena los incentivos de la red."
 }

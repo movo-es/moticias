@@ -75,9 +75,30 @@
  "next": "El TACRC debe decidir si suspende de nuevo el procedimiento, como hizo en abril. Si repite los plazos de la primera ronda, el fondo no se despejará antes de la primavera de 2027.",
  "published_at": "2026-12-09T07:27:00+01:00",
  "published_time": "07:27",
+ "relacionadas": [
+  {
+   "id": "renfe-relanza-14-lotes-autobuses-planes-alternativos",
+   "titulo": "Renfe relanza en 14 lotes su concurso de autobuses para planes alternativos"
+  },
+  {
+   "id": "confebus-y-direbus-se-suman-a-anetra-y-fenadismer-contra-el-m5rj",
+   "titulo": "Confebús y Direbús se suman a Anetra y Fenadismer contra el segundo concurso de autobuses de Renfe"
+  },
+  {
+   "id": "el-abono-se-cobra-en-diferido-6bku",
+   "titulo": "El abono se cobra en diferido"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Empresas de autobús y autocar, especialmente pymes; grupos con flota grande; Renfe y Adif; administraciones que planifican cortes por obras; viajeros de líneas con obras programadas.",
  "review_note": "Crítica: trata el mercado del autobús en el que opera Movenbus y una disputa abierta entre Renfe y dos patronales ante el TACRC, con juicio sobre el diseño del concurso; lleva la nota de intereses. Publicada el 18-12-2026 por la regla del editor jefe de esa fecha: lo crítico se publica y se le avisa.",
+ "revisiones": [
+  {
+   "accion": "publicar por instrucción del editor jefe (18-12-2026)",
+   "en": "2026-12-18T10:24:58+01:00",
+   "por": "redacción horaria"
+  }
+ ],
  "risk": "critica",
  "scope": "Autobús y carretera",
  "section": "analisis",
@@ -182,12 +203,5 @@
  ],
  "tipo_contenido": "editorial",
  "title": "Lo previsible, en dos lotes",
- "why": "El gasto en planes alternativos se ha multiplicado en cinco años y un tercio de los procedimientos quedaban desiertos. Cómo se reparta el nuevo contrato decide si ese mercado lo atienden muchas empresas medianas o una sociedad con capital público.",
- "revisiones": [
-  {
-   "en": "2026-12-18T10:24:58+01:00",
-   "por": "redacción horaria",
-   "accion": "publicar por instrucción del editor jefe (18-12-2026)"
-  }
- ]
+ "why": "El gasto en planes alternativos se ha multiplicado en cinco años y un tercio de los procedimientos quedaban desiertos. Cómo se reparta el nuevo contrato decide si ese mercado lo atienden muchas empresas medianas o una sociedad con capital público."
 }

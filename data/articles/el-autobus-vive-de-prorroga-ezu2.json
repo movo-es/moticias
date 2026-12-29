@@ -64,6 +64,20 @@
  "next": "El plazo legal para aprobar el mapa concesional estatal vence el 5 de diciembre de 2026. Antes hay Consejo de Ministros los días 10, 17 y 24 de noviembre y el 1 de diciembre. En Cantabria, el plazo de solicitud de las ayudas termina quince días después de la publicación del decreto y el nuevo mapa de seis corredores sigue pendiente de aprobación.",
  "published_at": "2026-11-06T07:28:10+01:00",
  "published_time": "07:28",
+ "relacionadas": [
+  {
+   "id": "consulta-ce-simplificacion-transporte-carretera-omnibus",
+   "titulo": "Bruselas abre consulta sobre el ómnibus de simplificación del transporte por carretera"
+  },
+  {
+   "id": "confebus-iru-prorroga-marco-ayudas-combustible",
+   "titulo": "Confebús e IRU piden prorrogar a 2027 el marco europeo de ayudas al combustible"
+  },
+  {
+   "id": "permiso-para-probar-no-para-circular-m4zs",
+   "titulo": "Permiso para probar, no para circular"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Operadores de transporte regular de viajeros, con o sin concesión; direcciones generales de transporte estatales y autonómicas; interventores y asesores jurídicos; inversores y financiadores de flota.",
  "review_note": "Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original.",
