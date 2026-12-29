@@ -2675,7 +2675,7 @@ def _ajuste(clave):
     return f[0]["valor"] if f else None
 
 
-def _hoy_madrid():
+def _dia_madrid():
     from zoneinfo import ZoneInfo
     return datetime.datetime.now(ZoneInfo("Europe/Madrid")).date()
 
@@ -2691,7 +2691,7 @@ def _asistentes():
 
 
 def rendimiento_ahora(v, arts=None):
-    hoy = _hoy_madrid()
+    hoy = _dia_madrid()
     datos = BD.peticion("POST", "rpc/rendimiento_datos", cuerpo={"p_desde": (hoy - datetime.timedelta(days=35)).isoformat(), "p_hasta": hoy.isoformat()})
     return RE.calcular(datos, arts or SEO.articulos(), RE.ajustes(v), hoy, _asistentes(),
                        {"bing": bool(os.environ.get("BING_WEBMASTER_KEY")), "google": bool(os.environ.get("GSC_CLIENT_EMAIL") and os.environ.get("GSC_PRIVATE_KEY"))})
@@ -2781,7 +2781,7 @@ def repaso_diario(cab, ahora=None):
     v, inicio = vertical(), time.time()
     if not RE.ajustes(v)["activo"]:
         return {"ok": True, "nada": "apagado"}
-    dia = _hoy_madrid().isoformat()
+    dia = _dia_madrid().isoformat()
     utc = datetime.datetime.now(datetime.timezone.utc)
     f = BD.leer("seo_informes", select="estado,datos,creado_at", dia="eq." + dia, tipo="eq.diario")
     previo = (f[0].get("datos") or {}) if f else {}
@@ -2810,7 +2810,7 @@ def repaso_diario(cab, ahora=None):
         # lo que una persona deshizo o escribió a mano no se vuelve a tocar, por antiguo que sea
         cambios += BD.leer("seo_cambios", select="pieza,tipo,estado,nota,creado_at", quien="neq." + RE.QUIEN, order="creado_at.desc", limit="1000")
         cambios += BD.leer("seo_cambios", select="pieza,tipo,estado,nota,creado_at", estado="eq.deshecho", order="creado_at.desc", limit="1000")
-        plan = RE.elegir_arreglos(arts, r, cambios, aj, _hoy_madrid())
+        plan = RE.elegir_arreglos(arts, r, cambios, aj, _dia_madrid())
         hechos, avisos = _arreglar(plan, v, SEO._clave(cab), inicio + 130)
         por_subir, fallos = _subir_pendientes(list(dict.fromkeys(h["pieza"] for h in hechos)), v, inicio + 240)
         r.pop("_paginas", None)
@@ -2840,7 +2840,7 @@ def informe_semanal(ahora=None):
     pedido = bool(_ajuste("semanal_pedido"))
     if not pedido and not (ahora.weekday() == 2 and ahora.hour >= 15):
         return {"ok": True, "nada": "hoy no toca"}
-    para, dia = _ajuste("semanal_para") or [], _hoy_madrid().isoformat()
+    para, dia = _ajuste("semanal_para") or [], _dia_madrid().isoformat()
     f = BD.leer("seo_informes", select="estado,datos", dia="eq." + dia, tipo="eq.semanal")
     if not para or (not pedido and f and f[0]["estado"] == "hecho"):
         return {"ok": True, "nada": "ya enviado o sin destinatario"}
