@@ -1,0 +1,115 @@
+{
+ "actors": "ESP Solutions Holdings y seis de sus filiales; y la Sección de lo Mercantil del Tribunal de Instancia de Murcia.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "ESP Solutions Holdings, la matriz del grupo logístico murciano ESP Solutions, está en concurso voluntario de acreedores. Lo declaró el 21 de diciembre la Sección de lo Mercantil del Tribunal de Instancia de Murcia, y el auto se publicó al día siguiente en el Registro Público Concursal, según [Ruta del Transporte](https://www.rutadeltransporte.com/noticias-transporte/esp-solutions-entra-en-concurso-de-acreedores.html) e [Información Logística](https://informacionlogistica.com/esp-solutions-entra-en-concurso-mientras-reclama-40-millones-a-su-fundador/).\n\nLos gestores siguen al frente de la empresa, pero con sus facultades intervenidas: necesitan el visto bueno de la administración concursal para sus decisiones sobre el patrimonio.\n\nEl grupo mantiene la actividad y paga los salarios, según [Murcia Plaza](https://murciaplaza.com/murciaplaza/empresas-murcia/esp-solutions-entra-en-concurso-y-el-fondo-blantyre-intenta-recomprar-la-empresa-por-un-euro). Los otros dos medios indican que no consta ningún cese.\n\n## Las filiales\n\nOtras seis sociedades tienen su propio expediente:\n\n- ESP European Transports\n- ESP Fresh Logistics\n- Autransa\n- Transrocamar\n- Intertruckrental\n- PanEuropa Frigo Services\n\n## El tamaño del grupo\n\nESP Solutions facturó más de 250 millones de euros en 2024. Sobre la plantilla, las fuentes no coinciden: Información Logística habla de unos 2.000 trabajadores y Murcia Plaza, de más de 1.800.\n\nLa venta del negocio se preparaba antes del concurso. No consta que se haya adjudicado.\n",
+ "campaign": null,
+ "date": "2026-12-29",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 178,
+ "event_date": "2026-12-21",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": null,
+ "id": "esp-solutions-entra-en-concurso-de-acreedores-y-sigue-operando-k3vd",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Declaración del concurso",
+   "source": "Ruta del Transporte e Información Logística",
+   "value": "21 de diciembre de 2026"
+  },
+  {
+   "label": "Filiales con expediente propio",
+   "source": "Ruta del Transporte e Información Logística",
+   "value": "6"
+  },
+  {
+   "label": "Facturación en 2024",
+   "source": "Información Logística",
+   "value": "Más de 250 millones de euros"
+  }
+ ],
+ "key_fact": "Concurso voluntario declarado el 21 de diciembre de 2026",
+ "kicker": "Empresas · Logística",
+ "kind": "noticia",
+ "medio": "varios",
+ "modo": "logistica",
+ "modos": [],
+ "next": "El juzgado tendrá que decidir sobre la venta del negocio. No hemos encontrado una fecha.",
+ "origen": "gestor",
+ "published_at": "2026-12-29T09:23:24+01:00",
+ "published_time": "09:23",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Cargadores, transportistas subcontratados y proveedores que trabajan con el grupo.",
+ "review_note": "No hemos podido abrir el edicto del Registro Público Concursal. La declaración del concurso y la lista de filiales proceden de dos medios profesionales que coinciden; la continuidad de la actividad la afirma un tercero. Quedan fuera los datos que da un solo medio y las reclamaciones judiciales entre las partes.",
+ "risk": "critica",
+ "section": "logistica",
+ "seo_description": "La matriz de ESP Solutions está en concurso voluntario desde el 21 de diciembre de 2026. Seis filiales tienen expediente propio y el grupo sigue operando.",
+ "seo_title": "ESP Solutions, en concurso de acreedores: qué se sabe",
+ "sources": [
+  {
+   "accessed": "2026-12-29",
+   "kind": "medio",
+   "outlet": "Ruta del Transporte",
+   "published": "2026-12-23",
+   "title": "ESP Solutions entra en concurso de acreedores",
+   "url": "https://www.rutadeltransporte.com/noticias-transporte/esp-solutions-entra-en-concurso-de-acreedores.html"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medio",
+   "outlet": "Información Logística",
+   "published": "2026-12-28",
+   "title": "ESP Solutions entra en concurso mientras reclama 40 millones a su fundador",
+   "url": "https://informacionlogistica.com/esp-solutions-entra-en-concurso-mientras-reclama-40-millones-a-su-fundador/"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medio",
+   "outlet": "Murcia Plaza",
+   "published": "2026-12-29",
+   "title": "ESP Solutions entra en concurso y el fondo Blantyre intenta «recomprar» la empresa por un euro",
+   "url": "https://murciaplaza.com/murciaplaza/empresas-murcia/esp-solutions-entra-en-concurso-y-el-fondo-blantyre-intenta-recomprar-la-empresa-por-un-euro"
+  }
+ ],
+ "status": "publicado",
+ "submodo": null,
+ "subsector": "logística",
+ "subtitle": "El juzgado de Murcia declaró el 21 de diciembre el concurso voluntario de la matriz; seis filiales tienen expediente propio",
+ "summary": "ESP Solutions Holdings, matriz del grupo logístico murciano ESP Solutions, está en concurso voluntario de acreedores desde el 21 de diciembre. Seis filiales tienen expediente propio. El grupo sigue operando, según Murcia Plaza.",
+ "tags": [
+  "ESP Solutions",
+  "concurso de acreedores",
+  "logística",
+  "transporte frigorífico",
+  "Autransa",
+  "Murcia"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-21",
+   "text": "El juzgado declara el concurso voluntario de la matriz"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "El auto se publica en el Registro Público Concursal"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "ESP Solutions entra en concurso de acreedores y sigue operando",
+ "why": "Quien tenga facturas pendientes con el grupo debe saber qué sociedad se las debe: cada una de las concursadas tiene su propio expediente."
+}

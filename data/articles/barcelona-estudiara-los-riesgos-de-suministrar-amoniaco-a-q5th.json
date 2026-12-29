@@ -1,0 +1,114 @@
+{
+ "actors": "El puerto de Barcelona; ECMAR, que coordina; y otras 15 organizaciones, entre ellas la Autoridad Portuaria de Alicante.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "El puerto de Barcelona analizará los riesgos de suministrar nuevos combustibles a los barcos. Lo hará dentro de SAFE-PORT, un proyecto europeo que empieza el 1 de febrero de 2027, dura tres años y tiene dos millones de euros del programa Horizonte Europa, según [El Estrecho Digital](https://www.elestrechodigital.com/2026/12/28/puerto-de-barcelona-probara-la-seguridad-de-los-nuevos-combustibles-maritimos-en-el-proyecto-europeo-safe-port) y [El Canal Marítimo y Logístico](https://www.diarioelcanal.com/el-puerto-de-barcelona-sera-el-laboratorio-de-un-proyecto-europeo-sobre-nuevos-combustibles-marinos/).\n\nBarcelona será el puerto real en el que se estudien esos riesgos. También preparará protocolos, la respuesta ante accidentes y cursos para el sector.\n\n## Un curso sobre amoníaco\n\nLa prueba piloto será de formación: un curso sobre el suministro de amoníaco a los barcos, pensado para preparar a quienes lo enseñarán después en otros puertos europeos. No se ha anunciado que se vaya a suministrar amoníaco a un barco, ni la fecha del curso.\n\nEl proyecto revisará además las normas de cada país y hará guías para almacenar, manejar y suministrar estos combustibles.\n\n## Quién participa\n\nCoordina ECMAR, la asociación europea de investigación marítima aplicada. Con ella y Barcelona hay [otras 15 organizaciones](https://portalportuario.cl/port-de-barcelona-pondra-a-prueba-seguridad-de-nuevos-combustibles-maritimos-en-proyecto-europeo-safe-port/) de siete países, entre ellas las autoridades portuarias de Alicante, Londres y Aberdeen.\n",
+ "campaign": null,
+ "date": "2026-12-29",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 180,
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": null,
+ "id": "barcelona-estudiara-los-riesgos-de-suministrar-amoniaco-a-q5th",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Presupuesto",
+   "source": "El Estrecho Digital y El Canal Marítimo y Logístico, 28-12-2026",
+   "value": "2 millones de euros"
+  },
+  {
+   "label": "Inicio",
+   "source": "El Estrecho Digital y El Canal Marítimo y Logístico, 28-12-2026",
+   "value": "1 de febrero de 2027"
+  },
+  {
+   "label": "Duración",
+   "source": "El Estrecho Digital y El Canal Marítimo y Logístico, 28-12-2026",
+   "value": "Tres años"
+  }
+ ],
+ "key_fact": "Dos millones de euros y tres años, desde el 1 de febrero de 2027",
+ "kicker": "Puertos · Combustibles",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "El proyecto empieza el 1 de febrero de 2027. Falta la fecha del curso piloto.",
+ "origen": "gestor",
+ "published_at": "2026-12-29T09:23:24+01:00",
+ "published_time": "09:23",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Autoridades portuarias, suministradores de combustible, navieras y centros de formación marítima.",
+ "review_note": "No hemos encontrado la nota original del puerto ni la ficha del proyecto en la web de la Comisión Europea. Los datos proceden de tres medios profesionales que coinciden en el presupuesto, el calendario, los socios y el papel de Barcelona.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "Qué hará el puerto de Barcelona en SAFE-PORT, el proyecto europeo sobre la seguridad del amoníaco y otros combustibles: dinero, socios y calendario.",
+ "seo_title": "SAFE-PORT: Barcelona estudia los nuevos combustibles marinos",
+ "sources": [
+  {
+   "accessed": "2026-12-29",
+   "kind": "medio",
+   "outlet": "El Estrecho Digital",
+   "published": "2026-12-28",
+   "title": "El Puerto de Barcelona probará la seguridad de los nuevos combustibles marítimos en el proyecto europeo SAFE-PORT",
+   "url": "https://www.elestrechodigital.com/2026/12/28/puerto-de-barcelona-probara-la-seguridad-de-los-nuevos-combustibles-maritimos-en-el-proyecto-europeo-safe-port"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medio",
+   "outlet": "El Canal Marítimo y Logístico",
+   "published": "2026-12-28",
+   "title": "El puerto de Barcelona será el laboratorio de un proyecto europeo sobre nuevos combustibles marinos",
+   "url": "https://www.diarioelcanal.com/el-puerto-de-barcelona-sera-el-laboratorio-de-un-proyecto-europeo-sobre-nuevos-combustibles-marinos/"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medio",
+   "outlet": "PortalPortuario",
+   "published": "2026-12-28",
+   "title": "Port de Barcelona pondrá a prueba seguridad de nuevos combustibles marítimos en proyecto europeo Safe-Port",
+   "url": "https://portalportuario.cl/port-de-barcelona-pondra-a-prueba-seguridad-de-nuevos-combustibles-maritimos-en-proyecto-europeo-safe-port/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "El proyecto europeo SAFE-PORT empieza el 1 de febrero, dura tres años y tiene dos millones de euros",
+ "summary": "El puerto de Barcelona analizará los riesgos de suministrar nuevos combustibles a los barcos dentro del proyecto europeo SAFE-PORT. Empieza el 1 de febrero de 2027, dura tres años y tiene dos millones de euros. La prueba piloto será un curso sobre el suministro de amoníaco.",
+ "tags": [
+  "Puerto de Barcelona",
+  "SAFE-PORT",
+  "amoníaco",
+  "combustibles marinos",
+  "ECMAR",
+  "Horizonte Europa"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "cataluna",
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2027-02-01",
+   "text": "Empieza el proyecto SAFE-PORT"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Barcelona estudiará los riesgos de suministrar nuevos combustibles a los barcos",
+ "why": "El amoníaco es tóxico. Antes de suministrarlo a los barcos, los puertos necesitan normas de seguridad y personal formado."
+}

@@ -1,0 +1,118 @@
+{
+ "actors": "La Autoridad Portuaria de Tarragona, que licita y pone el 60 % del dinero; y los fondos europeos FEDER, que ponen el 40 %.",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "La Autoridad Portuaria de Tarragona ha sacado a licitación un sistema de baterías para guardar la energía solar que produce el puerto. El importe es de 3.534.953,52 euros, impuestos incluidos, y las ofertas se presentan hasta el 18 de enero, según [Diari de Tarragona](https://www.diaridetarragona.com/economia/279113/port-tarragona-invertira-3-5-millones-sistema-baterias-almacenar-energia-solar.html) y [Diari Més](https://www.diarimes.com/ca/tarragona/261228/port-tarragona-invertira-3-5-meur-bateries-per-emmagatzemar-energia-solar_248548.html).\n\nEl sistema irá en el muelle de Castilla. El contrato incluye:\n\n- el equipo de almacenamiento;\n- un centro de transformación;\n- 340 metros de cable subterráneo hasta la estación del muelle de Rioja;\n- los sistemas de protección, control y seguimiento.\n\nLas obras durarán siete meses. Los fondos europeos FEDER pagan el 40 % y la Autoridad Portuaria, el 60 %.\n\n## La planta solar que falta\n\nEl puerto tiene hoy 750 kW de potencia solar. Prevé otra planta de 600 kWp sobre las cubiertas de tres naves del mismo muelle, con la que pasaría de 1,35 MWp. Esa planta [todavía no se ha licitado](https://www.viaempresa.cat/territori/port-tarragona-invertira-35-milions-euros-emmagatzemar-energia-solar-produeix_2245540_102.html); costará alrededor de un millón de euros.\n\nNinguna de las fuentes consultadas dice cuánta energía podrán guardar las baterías.\n",
+ "campaign": null,
+ "date": "2026-12-29",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 179,
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": "2027-01-18",
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": null,
+ "id": "tarragona-licita-por-3-5-millones-las-baterias-para-guardar-n8wf",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Importe",
+   "source": "Diari de Tarragona y Diari Més, 28-12-2026",
+   "value": "3.534.953,52 euros, impuestos incluidos"
+  },
+  {
+   "label": "Fin del plazo de ofertas",
+   "source": "Diari de Tarragona y Diari Més, 28-12-2026",
+   "value": "18 de enero"
+  },
+  {
+   "label": "Duración de las obras",
+   "source": "Diari de Tarragona y Diari Més, 28-12-2026",
+   "value": "Siete meses"
+  },
+  {
+   "label": "Fondos FEDER",
+   "source": "Diari de Tarragona y Diari Més, 28-12-2026",
+   "value": "40 %"
+  }
+ ],
+ "key_fact": "3.534.953,52 euros, impuestos incluidos; ofertas hasta el 18 de enero",
+ "kicker": "Puertos · Energía",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "El plazo de ofertas acaba el 18 de enero. Después tiene que salir a licitación la planta solar de las naves.",
+ "origen": "gestor",
+ "published_at": "2026-12-29T09:23:24+01:00",
+ "published_time": "09:23",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Empresas de instalaciones eléctricas y almacenamiento de energía, y otras autoridades portuarias con plantas solares.",
+ "review_note": "No hemos podido abrir la nota del puerto ni el anuncio de licitación. Los datos proceden de tres medios que coinciden en el importe, el objeto y los plazos. Quien vaya a presentarse debe comprobar la fecha y la hora límite en la Plataforma de Contratación del Sector Público.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "Importe, plazo de ofertas, obras y financiación del sistema de baterías que licita la Autoridad Portuaria de Tarragona en el muelle de Castilla.",
+ "seo_title": "Puerto de Tarragona: licitación de baterías por 3,5 millones",
+ "sources": [
+  {
+   "accessed": "2026-12-29",
+   "kind": "medio",
+   "outlet": "Diari de Tarragona",
+   "published": "2026-12-28",
+   "title": "El Port de Tarragona invertirá 3,5 millones en un sistema de baterías para almacenar energía solar",
+   "url": "https://www.diaridetarragona.com/economia/279113/port-tarragona-invertira-3-5-millones-sistema-baterias-almacenar-energia-solar.html"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medio",
+   "outlet": "Diari Més",
+   "published": "2026-12-28",
+   "title": "Port Tarragona invertirà 3,5 MEUR en bateries per emmagatzemar energia solar",
+   "url": "https://www.diarimes.com/ca/tarragona/261228/port-tarragona-invertira-3-5-meur-bateries-per-emmagatzemar-energia-solar_248548.html"
+  },
+  {
+   "accessed": "2026-12-29",
+   "kind": "medio",
+   "outlet": "VIA Empresa",
+   "published": "2026-12-28",
+   "title": "El Port de Tarragona invertirà 3,5 milions d'euros per emmagatzemar l'energia solar que produeix",
+   "url": "https://www.viaempresa.cat/territori/port-tarragona-invertira-35-milions-euros-emmagatzemar-energia-solar-produeix_2245540_102.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "Las ofertas se presentan hasta el 18 de enero; las obras durarán siete meses en el muelle de Castilla",
+ "summary": "La Autoridad Portuaria de Tarragona ha sacado a licitación un sistema de baterías para guardar la energía solar que produce. Cuesta 3.534.953,52 euros, impuestos incluidos, y las ofertas se presentan hasta el 18 de enero.",
+ "tags": [
+  "Puerto de Tarragona",
+  "baterías",
+  "energía solar",
+  "licitaciones",
+  "FEDER",
+  "muelle de Castilla"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones"
+ ],
+ "territorios": [
+  "cataluna"
+ ],
+ "timeline": [
+  {
+   "date": "2027-01-18",
+   "text": "Acaba el plazo para presentar ofertas"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Tarragona licita por 3,5 millones las baterías para guardar la energía solar del puerto",
+ "why": "Con baterías, el puerto puede usar por la noche o en horas de más consumo la energía solar que produce de día."
+}
