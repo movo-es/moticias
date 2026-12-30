@@ -38,6 +38,20 @@ class Datos(unittest.TestCase):
         self.assertTrue(HU.validar(datos(h(), rev="2026-12-27"), HOY))
 
 
+class Afecta(unittest.TestCase):
+    def test_todas_dicen_a_quien_tocan(self):
+        self.assertEqual(HU.sin_afecta(HU.leer()), [])
+
+    def test_mal_puesto_no_vale_y_sin_poner_no_para_la_pagina(self):
+        sitio = {"nombre": "Soria", "lat": 41.76, "lon": -2.46, "radio_km": 12}
+        bien = {"servicios": ["autobus_urbano"], "gravedad": 2, "lugares": [sitio]}
+        self.assertEqual(HU.validar(datos(h(afecta=bien)), HOY), [])
+        self.assertEqual(HU.validar(datos(h()), HOY), [])
+        self.assertEqual(HU.sin_afecta(datos(h())), ["x"])
+        for mal in ({}, dict(bien, servicios=["cohete"]), dict(bien, gravedad=4), dict(bien, todo="espana"), dict(bien, lugares=[]), dict(bien, lugares=[dict(sitio, lat="41")])):
+            self.assertTrue(HU.validar(datos(h(afecta=mal)), HOY), mal)
+
+
 class Estados(unittest.TestCase):
     def test_la_resolucion_sola_no_prueba_que_siga(self):
         r = [{"nombre": "Resolución", "tipo": "oficial", "url": "https://cdn.transportes.gob.es/x.pdf"}]

@@ -17,6 +17,7 @@ Eres quien mantiene `https://www.moticias.com/huelgas/`. La gente decide si viaj
    - «En marcha» y «Terminada» no se escriben: salen solas de las fechas.
    - `dias`: los días exactos si no es seguida; `dias_semana` (0 = lunes) si se repite; nada si para todos los días. `cuando` y `horario` dicen lo mismo en palabras: cámbialos a la vez.
    - `minimos`: solo con enlace. `oficial: true` si enlaza la resolución o el boletín; `hasta`, si caduca.
+   - `afecta`: a qué servicios y sitios toca, SIEMPRE en una huelga nueva. De ahí lee el calendario de imprevistos de Conocimiento, y con él buq avisa a sus viajes y Amarantia deja de contar con ese recurso. `servicios`, de la lista `SERVICIOS` de `src/ghost_huelgas.py`; `gravedad`: 1, más tiempo de espera; 2, servicio reducido; 3, puede no haber servicio; y `lugares` (nombre, lat, lon, radio_km: 12 para una ciudad, 10 para un aeropuerto) o `"todo": "espana"`. Las coordenadas se copian de otra ficha o de una fuente, no se calculan a ojo.
    - `falta`: lo que no se sabe, dicho tal cual.
    - `para` y `convocan` van sin punto final; `motivo`, `falta` y `minimos.texto`, con él.
    `notas.tierra` dice si hay huelga de trenes en España: ponla al día con la lista de ferrocarril del Ministerio.
