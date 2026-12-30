@@ -1,8 +1,8 @@
 {
- "revisada_el": "2026-12-29",
+ "revisada_el": "2026-12-30",
  "notas": {
   "tierra": "En los trenes de España no nos consta ninguna huelga convocada para lo que queda de diciembre ni para enero.",
-  "fuentes": "El 29 de diciembre no hemos podido abrir las listas de servicios mínimos del Ministerio. Hemos comprobado las huelgas con paros en los próximos días en la prensa y en la lista del Gobierno Vasco, que es del 18 de diciembre."
+  "fuentes": "El 30 de diciembre no hemos podido abrir las listas de servicios mínimos del Ministerio. Hemos comprobado las huelgas con paros en los próximos días en las resoluciones publicadas, en las webs de las empresas, en la prensa y en la lista del Gobierno Vasco, que es del 18 de diciembre."
  },
  "huelgas": [
   {
@@ -32,7 +32,7 @@
     }
    ],
    "pieza": "siete-sindicatos-convocan-huelga-indefinida-en-el-autobus-y-h8c2",
-   "comprobada_el": "2026-12-26"
+   "comprobada_el": "2026-12-30"
   },
   {
    "id": "metro-de-granada",
@@ -262,7 +262,7 @@
    "convocan": "El sindicato SMAQ",
    "motivo": "Los salarios, la carrera profesional, los descansos y la seguridad ferroviaria.",
    "minimos": null,
-   "falta": "Si afecta al Tren Celta. Renfe avisa de que puede cambiar su recorrido, sin decir qué trenes. Avisará por SMS o correo a quien tenga billete.",
+   "falta": "Qué trenes se cancelan. Un calendario portugués de huelgas recoge paros parciales en la compañía ferroviaria CP hasta el 1 de enero, y solo consta que se fijaran servicios mínimos para el 18 de diciembre. Renfe avisa de que el Tren Celta puede cambiar su recorrido, sin decir qué trenes. Avisará por SMS o correo a quien tenga billete.",
    "fuentes": [
     {
      "nombre": "El Progreso",
@@ -287,6 +287,11 @@
     {
      "nombre": "24 Notícias",
      "url": "https://24noticias.sapo.pt/atualidade/artigos/cp-alerta-para-supressoes-que-podem-chegar-a-74-nos-comboios-na-passagem-de-ano",
+     "tipo": "prensa"
+    },
+    {
+     "nombre": "Há Greve",
+     "url": "https://hagreve.pt/",
      "tipo": "prensa"
     }
    ],
@@ -491,7 +496,7 @@
     }
    ],
    "pieza": null,
-   "comprobada_el": "2026-12-29",
+   "comprobada_el": "2026-12-30",
    "lugar_corto": "Bilbao"
   },
   {
