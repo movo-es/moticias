@@ -216,6 +216,48 @@
    "decision": "corregida",
    "resultado": "conforme",
    "consultado": "2026-12-30T07:45"
+  },
+  {
+   "id": "el-reino-unido-quiere-cobrar-el-co2-de-los-vuelos-a-canarias-c7rm",
+   "datos": [
+    {
+     "dato": "El mercado británico se extiende a los vuelos a las regiones ultraperiféricas de la UE desde 2028",
+     "leido": "«The UK ETS will therefore be extended to apply to flights from the UK to the EU Outermost Regions»; desde 2028. No nombra a Canarias ni da día.",
+     "fuente": "https://www.gov.uk/government/publications/uk-eu-linking-agreement-explainer/uk-eu-linking-agreement-explainer",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "50 % de los viajes marítimos internacionales desde el 1-1-2028, buques de 5.000 GT o más",
+     "leido": "«50% of emissions from international voyages from 1 January 2028», «for ships of 5,000 GT and above».",
+     "fuente": "https://www.gov.uk/government/publications/uk-eu-linking-agreement-explainer/uk-eu-linking-agreement-explainer",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Texto en borrador; leyes británicas en 2027; objetivo, 1-1-2028",
+     "leido": "Borrador publicado el 27-11-2026; la legislación, en 2027; el enlace, desde el 1 de enero de 2028.",
+     "fuente": "https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-explainer-ets-linking-html",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Primer plazo con derechos de los dos mercados: 30-09-2028",
+     "leido": "El primer plazo en que se aceptan derechos británicos y europeos es el 30 de septiembre de 2028.",
+     "fuente": "https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-explainer-ets-linking-html",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Excepción europea hasta 2030 y propuesta hasta 2035, solo para vuelos con el propio Estado",
+     "leido": "Artículo 3 quater, apartado 8: hasta el 31-12-2030, entre una región ultraperiférica y su mismo Estado miembro.",
+     "fuente": "https://eur-lex.europa.eu/eli/dir/2003/87/2024-03-01/eng/pdf",
+     "resultado": "conforme"
+    }
+   ],
+   "modelo": "fable",
+   "motivo": "Los cinco datos coinciden. Se añadió que la UE ya cobra los vuelos en sentido contrario y se precisó que el 1-1-2028 es un objetivo. La frase sobre firma y ratificación pendientes se apoya solo en un despacho de abogados, al que se atribuye.",
+   "titular": "El Reino Unido prevé cobrar el CO2 de los vuelos a Canarias desde 2028",
+   "decision": "corregida",
+   "resultado": "conforme",
+   "consultado": "2026-12-30T08:24",
+   "tipo": "norma europea"
   }
  ]
 }

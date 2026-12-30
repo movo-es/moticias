@@ -1,0 +1,125 @@
+{
+ "id": "iberia-express-volara-sin-escala-de-madrid-a-tel-aviv-desde-k3hd",
+ "date": "2026-12-30",
+ "published_at": "2026-12-30T08:24:00+01:00",
+ "published_time": "08:24",
+ "status": "publicado",
+ "kind": "noticia",
+ "tipo_contenido": "noticia",
+ "origen": "gestor",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "featured": 0,
+ "campaign": null,
+ "deadline": null,
+ "fecha_limite": "2027-01-11",
+ "doc_ref": null,
+ "amount": null,
+ "authority": null,
+ "reg_kind": null,
+ "event_date": "2027-01-11",
+ "risk": "rutinaria",
+ "taxonomia_manual": true,
+ "image": null,
+ "title": "Iberia Express volará sin escala de Madrid a Tel Aviv desde el 11 de enero",
+ "encargo_gestor": 183,
+ "kicker": "Aerolíneas · Israel",
+ "section": "aire",
+ "subsector": "aéreo",
+ "medio": "aire",
+ "modo": "aire",
+ "submodo": "aerolineas",
+ "modos": [
+  "aerolineas"
+ ],
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "madrid",
+  "internacional"
+ ],
+ "importancia": 3,
+ "importancia_agente": 3,
+ "relevance": "MEDIA",
+ "fiabilidad": "secundaria",
+ "geo": {
+  "lat": 40.47,
+  "lon": -3.56,
+  "place": "Aeropuerto de Madrid-Barajas"
+ },
+ "subtitle": "La ida deja de parar en Atenas; la compañía tendrá diez vuelos por semana, según ha confirmado a Europa Press",
+ "summary": "Iberia Express quitará el 11 de enero la escala en Atenas de sus vuelos de Madrid a Tel Aviv. La vuelta ya era directa. Tendrá diez frecuencias por semana: una diaria y otra más los martes, jueves y sábados.",
+ "key_fact": "Diez vuelos por semana entre Madrid y Tel Aviv, sin escala desde el 11 de enero",
+ "body_md": "Iberia Express quitará el 11 de enero la escala en Atenas de sus vuelos de Madrid a Tel Aviv. Hoy solo para en la ida; la vuelta ya es directa. La compañía [lo ha confirmado a Europa Press](https://www.democrata.es/economia/iberia-express-retomara-los-vuelos-directos-entre-madrid-y-tel-aviv-el-11-de-enero-de-2027/).\n\nTendrá diez frecuencias por semana: un vuelo diario y otro más los martes, jueves y sábados. La aerolínea también [lo ha comunicado a las agencias de viajes](https://www.que.es/2026/12/28/vuelo-madrid-tel-aviv-iberia-express/).\n\nLa ruta volvió con el horario de invierno. En octubre se anunció que la parada en Atenas sería [para cambiar de tripulación](https://www.theyeshivaworld.com/news/israel-news/2607521/return-to-israel-iberia-plans-seven-weekly-flights-from-october-25-new-thailand-connection-opens-via-warsaw.html) antes de seguir a Israel. Iberia canceló después [parte de los vuelos entre el 25 de octubre y el 9 de diciembre](https://www.thetraveler.org/iberia-trims-madrid-tel-aviv-flights-as-air-europa-continues-service/).\n",
+ "actors": "Iberia Express e Iberia.",
+ "relevance_for": "Agencias y gestores de viajes de empresa, aerolíneas con vuelos a Israel y pasajeros que conectan en Madrid.",
+ "why": "Sin la parada en Atenas, la ida es más corta y vuelve a ser comparable con la de una ruta directa normal para quien conecta en Madrid.",
+ "next": "El primer vuelo de ida sin escala está previsto para el 11 de enero. Conviene confirmar el horario con la compañía, porque la ruta ha tenido cancelaciones este invierno.",
+ "key_data": [
+  {
+   "label": "Vuelos sin escala",
+   "value": "Desde el 11-01-2027",
+   "source": "Demócrata, 28-12-2026"
+  },
+  {
+   "label": "Frecuencias",
+   "value": "10 por semana",
+   "source": "Demócrata, 28-12-2026"
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-10-25",
+   "text": "Fecha anunciada para la vuelta de la ruta, con escala en Atenas a la ida"
+  },
+  {
+   "date": "2027-01-11",
+   "text": "Primer día de los vuelos de ida sin escala"
+  }
+ ],
+ "sources": [
+  {
+   "accessed": "2026-12-30",
+   "kind": "medio",
+   "outlet": "Demócrata",
+   "published": "2026-12-28",
+   "title": "Iberia Express retomará los vuelos directos entre Madrid y Tel Aviv el 11 de enero de 2027",
+   "url": "https://www.democrata.es/economia/iberia-express-retomara-los-vuelos-directos-entre-madrid-y-tel-aviv-el-11-de-enero-de-2027/"
+  },
+  {
+   "accessed": "2026-12-30",
+   "kind": "medio",
+   "outlet": "Qué!",
+   "published": "2026-12-28",
+   "title": "Iberia Express recupera el vuelo Madrid-Tel Aviv sin parada técnica desde el 11 de enero",
+   "url": "https://www.que.es/2026/12/28/vuelo-madrid-tel-aviv-iberia-express/"
+  },
+  {
+   "accessed": "2026-12-30",
+   "kind": "medio",
+   "outlet": "The Yeshiva World",
+   "published": "2026-10-08",
+   "title": "Iberia plans seven weekly flights from October 25 (en inglés)",
+   "url": "https://www.theyeshivaworld.com/news/israel-news/2607521/return-to-israel-iberia-plans-seven-weekly-flights-from-october-25-new-thailand-connection-opens-via-warsaw.html"
+  },
+  {
+   "accessed": "2026-12-30",
+   "kind": "medio",
+   "outlet": "The Traveler",
+   "published": "2026-12-16",
+   "title": "Iberia trims Madrid–Tel Aviv flights as Air Europa continues service (en inglés)",
+   "url": "https://www.thetraveler.org/iberia-trims-madrid-tel-aviv-flights-as-air-europa-continues-service/"
+  }
+ ],
+ "tags": [
+  "Iberia Express",
+  "Iberia",
+  "Tel Aviv",
+  "Madrid-Barajas",
+  "Israel"
+ ],
+ "seo_title": "Iberia Express: Madrid–Tel Aviv sin escala desde el 11-1",
+ "seo_description": "Iberia Express quita la escala en Atenas de sus vuelos de Madrid a Tel Aviv el 11 de enero de 2027. Tendrá diez frecuencias por semana.",
+ "review_note": "No hemos encontrado una nota pública de Iberia Express. La fecha del 11 de enero y el fin de la escala coinciden en dos medios; las frecuencias son las que la compañía confirmó a Europa Press. Uno de los medios dice que la ruta llevaba cerca de dos años parada; los demás la dan por reanudada en otoño, y es lo que recogemos."
+}

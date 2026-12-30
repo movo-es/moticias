@@ -296,7 +296,7 @@
     "oficial": true,
     "hasta": "2027-01-03"
    },
-   "falta": "Qué vuelos cancelará la compañía. Que una ruta no esté en los servicios mínimos no significa que se cancele.",
+   "falta": "Qué vuelos con España se cancelan. El sindicato habla de más de 270 vuelos cancelados de los 293 programados en Lisboa y Oporto, y no hay lista por rutas.",
    "fuentes": [
     {
      "nombre": "Servicios mínimos del Gobierno de Portugal",
@@ -312,10 +312,15 @@
      "nombre": "Hosteltur",
      "url": "https://www.hosteltur.com/180760_fin-de-ano-las-huelgas-aereas-en-portugal-amenazan-la-conectividad-con-espana.html",
      "tipo": "prensa"
+    },
+    {
+     "nombre": "Hosteltur",
+     "url": "https://www.hosteltur.com/180812_easyjet-cancela-mas-de-270-vuelos-por-la-huelga-en-portugal-hasta-el-domingo.html",
+     "tipo": "prensa"
     }
    ],
    "pieza": "easyjet-para-desde-manana-en-portugal-sin-minimos-con-espana-h8rt",
-   "comprobada_el": "2026-12-29",
+   "comprobada_el": "2026-12-30",
    "lugar_corto": "easyJet en Portugal"
   },
   {
