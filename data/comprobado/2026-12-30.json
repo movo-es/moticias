@@ -258,6 +258,42 @@
    "resultado": "conforme",
    "consultado": "2026-12-30T08:24",
    "tipo": "norma europea"
+  },
+  {
+   "id": "camion-parado-a-la-espera-de-cargar-o-descargar-cuanto-se-cobra-p4rk",
+   "titular": "Camión parado a la espera de cargar o descargar: desde cuándo se cobra, cuánto y a quién se reclama",
+   "tipo": "norma",
+   "modelo": "fable",
+   "consultado": "2026-12-30T19:23:28+01:00",
+   "resultado": "conforme",
+   "decision": "publicada",
+   "motivo": "Los cuatro datos coinciden con las fuentes abiertas. Fuera del tope de cuatro: el cargador como único obligado, el arbitraje hasta 15.000 euros y el Real Decreto-ley 9/2026, leídos solo por la redacción.",
+   "datos": [
+    {
+     "dato": "Indemnización desde una hora de espera; sin contar la primera hora, máximo diez al día; +25 % el segundo día y +50 % desde el tercero",
+     "fuente": "https://www.boe.es/buscar/pdf/2009/BOE-A-2009-18004-consolidado.pdf",
+     "leido": "Art. 22: «Cuando el vehículo haya de esperar un plazo superior a una hora hasta que se concluya su carga o descarga»; IPREM/día × 2 por hora o fracción.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "40 euros por hora o fracción con el IPREM de 20 euros al día",
+     "fuente": "https://sede.madrid.es/UnidadWeb/UGBBDD/TramitesYGestiones/TarjetaAzul/ficheros/IPREMVigente_Dic2024.pdf",
+     "leido": "«El IPREM diario, 20 euros»; vigente hasta una nueva Ley de Presupuestos. 20 × 2 = 40.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Plazo general de un año; dos con dolo o infracción consciente y voluntaria; la reclamación escrita suspende la prescripción",
+     "fuente": "https://www.boe.es/buscar/pdf/2009/BOE-A-2009-18004-consolidado.pdf",
+     "leido": "Art. 79: «prescribirán en el plazo de un año»; «la reclamación por escrito suspenderá la referida prescripción».",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Investigación Especial 26-02 de la FMC, publicada el 29-12-2026; comentarios hasta el 1-3-2027",
+     "fuente": "https://www.federalregister.gov/documents/2026/12/29/2026-26369/in-the-matter-of-west-coast-marine-terminal-operators-agreement-fmc-no-201143",
+     "leido": "«Submit comments on or before March 1, 2027».",
+     "resultado": "conforme"
+    }
+   ]
   }
  ]
 }
