@@ -30,7 +30,7 @@ import urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IMG = os.path.join(ROOT, "portal", "img")
 CREDITOS = os.path.join(IMG, "credits.json")
-UA = "Moticias/1.0 (https://www.moticias.com; redaccion@moticias.com)"
+UA = "Moticias/1.0 (https://www.moticias.com)"
 PAUSA = 6
 _ultima = [0.0]
 
