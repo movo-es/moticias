@@ -1,0 +1,221 @@
+{
+ "fecha": "2026-12-30",
+ "piezas": [
+  {
+   "id": "estados-unidos-reabre-a-sus-aerolineas-casi-todo-el-cielo-de-v8rk",
+   "tipo": "gran noticia",
+   "datos": [
+    {
+     "dato": "La FAA solo cierra ya una zona del este de Cuba, a cualquier altura",
+     "leido": "Aviso KICZ A0062/26: prohíbe operar a cualquier altura en un cuadrilátero; con esas coordenadas, Santiago, Guantánamo y Moa quedan dentro, y Holguín y Camagüey, fuera.",
+     "fuente": "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0062_26_CUBA.pdf",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "En vigor desde el 29-12-2026 a las 19.43 y hasta el 30-12-2026 a las 20.00 (hora peninsular)",
+     "leido": "Del 29 de diciembre a las 18.43 UTC al 30 de diciembre a las 19.00 UTC.",
+     "fuente": "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0062_26_CUBA.pdf",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Obliga solo a compañías y operadores de Estados Unidos, a pilotos con licencia de la FAA y a aviones matriculados allí, y es el aviso vigente",
+     "leido": "La página de la FAA solo lista el A0062/26 para Cuba (copia de las 03.46 UTC del 30-12-2026).",
+     "fuente": "https://www.faa.gov/air_traffic/publications/us_restrictions/",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "La EASA recomienda no volar en toda la región de La Habana hasta el 4-1-2027",
+     "leido": "CZIB-2026-10, activo, emitido el 28-12-2026 y válido hasta el 4-1-2027 salvo revisión.",
+     "fuente": "https://www.easa.europa.eu/en/print/pdf/node/144756",
+     "resultado": "conforme"
+    }
+   ],
+   "modelo": "fable",
+   "motivo": "El aviso de la FAA y el boletín de la EASA dicen lo que dice la pieza. El segundo modelo no comprobó las cancelaciones de Air Europa, American Airlines y Air China, que van atribuidas a su fuente.",
+   "titular": "Estados Unidos reabre a sus aerolíneas casi todo el cielo de Cuba; Europa sigue pidiendo no volar",
+   "decision": "publicada",
+   "resultado": "conforme",
+   "consultado": "2026-12-30T06:37"
+  },
+  {
+   "id": "el-autobus-que-circula-entre-dos-contratos-r8vf",
+   "tipo": "norma",
+   "datos": [
+    {
+     "dato": "Aragón salda 1.748.881 euros de déficit entre el 1-11-2024 y el fin de cada concesión antigua, como tarde el 30-4-2026 (Decreto-ley 4/2026, de 2 de diciembre)",
+     "leido": "Texto del decreto-ley, Boletín Oficial de Aragón de 3-12-2026: 1.748.881,02 euros; entra en vigor el día de su publicación.",
+     "fuente": "https://laadministracionaldia.inap.es/noticia.asp?id=1271791",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Convalidado el 17-12-2026 con 63 votos a favor y una abstención; catorce empresas",
+     "leido": "No se encontró el acuerdo de convalidación ni el anexo de beneficiarios.",
+     "fuente": "https://www.cortesaragon.es/Pleno.2263.0.html",
+     "resultado": "sin comprobar"
+    },
+    {
+     "dato": "La prórroga de emergencia no puede pasar de dos años (LOTT, artículo 85)",
+     "leido": "Redacción vigente desde el 25-7-2013: no podrá ser superior a dos años y es obligatoria para el contratista.",
+     "fuente": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-1987-17803/texto/bloque/a85",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "El Reglamento (CE) 1370/2007 limita la emergencia a dos años (art. 5.5) y exige fijar la compensación por anticipado (art. 4.1.b)",
+     "leido": "Texto consolidado a 24-12-2017: las medidas de emergencia no exceden de dos años; los parámetros se establecen por anticipado, de modo objetivo y transparente.",
+     "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:02007R1370-20171224",
+     "resultado": "conforme"
+    }
+   ],
+   "modelo": "fable",
+   "motivo": "Los datos coincidían. Se añadieron el número y la fecha del decreto-ley, el tope del periodo compensado, el apartado exacto del reglamento europeo y su texto consolidado. La votación en las Cortes y el número de empresas van enlazados a la prensa aragonesa.",
+   "titular": "El autobús que circula entre dos contratos",
+   "decision": "corregida",
+   "resultado": "conforme",
+   "consultado": "2026-12-30T06:37"
+  },
+  {
+   "id": "el-transporte-dice-que-ya-se-puede-matricular-por-gestoria-w2fd",
+   "tipo": "gran noticia",
+   "datos": [
+    {
+     "dato": "La web de la DGT no abre y no aclara si se puede matricular",
+     "leido": "Solo muestra un aviso de tareas de actualización y mejora técnica; el servicio se restablecerá progresivamente, sin fecha ni mención a las matriculaciones.",
+     "fuente": "https://www.dgt.es/",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "La CETM y Conetrans dicen que se puede matricular un vehículo nuevo por gestoría",
+     "leido": "La sede electrónica no responde; el segundo modelo no abrió los comunicados.",
+     "fuente": "https://sede.dgt.gob.es/es/",
+     "resultado": "sin comprobar"
+    },
+    {
+     "dato": "Trámites limitados hasta después de Reyes, según la CETM; matriculación parada al menos hasta el 7-1-2027, según los gestores de Madrid",
+     "leido": "El aviso de la DGT no da ninguna fecha.",
+     "fuente": "https://www.dgt.es/",
+     "resultado": "sin comprobar"
+    }
+   ],
+   "modelo": "fable",
+   "motivo": "No hay fuente primaria para el dato del titular y por eso atribuye cada versión a quien la da. Coinciden cuatro medios profesionales sobre las patronales y uno generalista sobre los gestores. Se añadió el aviso de la web de la DGT.",
+   "titular": "El transporte dice que ya se puede matricular por gestoría; los gestores de Madrid lo negaban el lunes",
+   "decision": "publicada",
+   "resultado": "sin comprobar",
+   "consultado": "2026-12-30T06:37"
+  },
+  {
+   "id": "marruecos-encarga-a-caf-siete-trenes-mas-por-unos-150-n3wd",
+   "tipo": "gran noticia",
+   "datos": [
+    {
+     "dato": "La ONCF encarga siete trenes más por unos 150 millones, anunciado el 29-12-2026",
+     "leido": "Siete unidades más, de unos 150 millones de euros, sobre el contrato de 30 trenes de 2025; sin calendario de entregas.",
+     "fuente": "https://www.cafmobility.com/en/press-room/oncf-exercises-option-expand-intercity-train-order-for-morocco/",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Pedido inicial de 30 trenes por cerca de 600 millones",
+     "leido": "Cerca de 600 millones, sin contar las opciones, financiados con el FIEM (26-2-2025).",
+     "fuente": "https://www.cafmobility.com/en/press-room/caf-secures-major-intercity-train-contract-morocco/",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Crédito español de más de 750 millones para 40 trenes",
+     "leido": "Crédito para 40 trenes interurbanos, de más de 750 millones, por el FIEM, con garantía soberana de Marruecos.",
+     "fuente": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/economia-comercio-empresa/paginas/2025/270225-sector-ferroviario-marroqui.aspx",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "La opción firmada en 2025 era de diez trenes",
+     "leido": "Opción de incrementar el contrato con la entrega de 10 unidades adicionales (leído por la sesión).",
+     "fuente": "https://admin.cafmobility.com/uploads/CAF_Contrato_de_trenes_Intercity_para_Marruecos_26_02_25_c1771aba6a.pdf",
+     "resultado": "sin comprobar"
+    }
+   ],
+   "modelo": "fable",
+   "motivo": "La opción de diez trenes no está en la versión en inglés del comunicado de 2025. Consta en la versión en español, que la sesión abrió después; se cambió la fuente.",
+   "titular": "Marruecos encarga a CAF siete trenes más por unos 150 millones y eleva su pedido a 37",
+   "decision": "corregida",
+   "resultado": "conforme",
+   "consultado": "2026-12-30T06:37"
+  },
+  {
+   "id": "la-concesion-de-autobus-de-la-safor-sud-empieza-el-7-de-q4bm",
+   "tipo": "licitacion",
+   "datos": [
+    {
+     "dato": "Informe de la Oficina Nacional de Evaluación: máximo de 10.058.509,10 euros para el lote 4 y riesgo insuficiente para llamarlo concesión",
+     "leido": "Presupuesto base del lote 4, 10.058.509,10 euros; ingresos por billetes del primer año, 114.726,49; aprobado el 18-10-2024; no hay transferencia de riesgo operacional suficiente.",
+     "fuente": "https://www.hacienda.gob.es/RSC/ONE/informes-one/informe-ONE-13-2024.pdf",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Licitación anunciada el 11-2-2025 y adjudicada en junio de 2026",
+     "leido": "Anuncio del 11-2-2025; documentos de adjudicación de junio de 2026 y formalizaciones de septiembre y octubre.",
+     "fuente": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=atL8nUOKP2R70UvEyYJSGw%3D%3D",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "El lote de La Safor Sud, adjudicado a La Safor Jiménez Movilidad por 8,8 millones, con dos ofertas",
+     "leido": "Lote 4, CV-114: 8,8 millones, baja del 12,53 %, dos licitadores, adjudicación el 10-6-2026 (leído por la sesión).",
+     "fuente": "https://contratos.gobierto.es/adjudicatarios/la-safor-jimenez-movilidad",
+     "resultado": "sin comprobar"
+    },
+    {
+     "dato": "Empieza el 7-1-2027; 879.851,89 euros al año durante diez años",
+     "leido": "Coinciden dos medios locales; no se pudo abrir la nota de la Generalitat.",
+     "fuente": "https://diariodealicante.net/pego-nuevos-autobuses-gandia-enero-2027/",
+     "resultado": "sin comprobar"
+    }
+   ],
+   "modelo": "fable",
+   "motivo": "El segundo modelo no vio el lote 4 en la ficha citada. La sesión abrió la ficha del adjudicatario, que sí lo recoge, y cambió la fuente. Se quitó la fecha de fin del contrato y se sustituyó la fuente del importe por la que cita a la Generalitat. La nota oficial del 15-12-2026 no se deja abrir.",
+   "titular": "La concesión de autobús de La Safor Sud empieza el 7 de enero: diez años y 880.000 euros al año",
+   "decision": "corregida",
+   "resultado": "conforme",
+   "consultado": "2026-12-30T06:37"
+  },
+  {
+   "id": "las-mercancias-peligrosas-en-avion-cambian-de-normas-el-t5ng",
+   "tipo": "norma",
+   "datos": [
+    {
+     "dato": "Edición 2027-2028 de las Instrucciones Técnicas de la OACI, aplicable desde el 1-1-2027 por la remisión del Reglamento 965/2012",
+     "leido": "Resolución de 16-12-2026: da publicidad a la edición 2027-2028, aplicable a partir del 1-1-2027; el reglamento europeo la incorpora por referencia dinámica.",
+     "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27585",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Números ONU 3563 y 3564; instrucciones de embalaje 222, 950, 951 y 975 con baterías de ion sodio; marca y etiqueta en la misma cara",
+     "leido": "Lista de cambios de la OACI: las dos entradas nuevas, las cuatro instrucciones revisadas y el requisito nuevo 5;2.4.16.4.",
+     "fuente": "https://www.icao.int/sites/default/files/DangerousGoods/RevisionsIncorporatedIn2027_2028EditionOfTechnicalInstructionsForTheSafeTransportOfDangerousGoodsByAir.pdf",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Dos baterías externas por persona, en el equipaje de mano y sin recargarlas a bordo; hasta 160 Wh con permiso del operador",
+     "leido": "Apéndice de la OACI aplicable desde el 27-3-2026: no más de dos por persona, equipaje de mano, no recargarlas; se desaconseja usarlas para cargar otro aparato; de 100 a 160 Wh con aprobación.",
+     "fuente": "https://www.iata.org/contentassets/90f8038b0eea42069554b2f4530f49ea/guidance-to-operators---power-banks.pdf",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Manual de la IATA de 2027: sin baterías externas de más de 100 Wh y 18 baterías de repuesto por persona",
+     "leido": "Apartados 2.3.1.4 y 2.3.5.8: prohibidas las de más de 100 Wh; el límite pasa de 20 a 18 para compensar las dos externas.",
+     "fuente": "https://www.iata.org/contentassets/9dece0d6bb3c41d2bd95456b18215908/dgr-68-es-significant-changes.pdf",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Los operadores tienen que revisar sus manuales",
+     "leido": "Nueva disposición que pide a los operadores revisar sus manuales de operaciones cuando haga falta (leído por la sesión).",
+     "fuente": "https://www.icao.int/sites/default/files/DangerousGoods/RevisionsIncorporatedIn2027_2028EditionOfTechnicalInstructionsForTheSafeTransportOfDangerousGoodsByAir.pdf",
+     "resultado": "sin comprobar"
+    }
+   ],
+   "modelo": "fable",
+   "motivo": "Sin datos falsos. Dos frases sobre el manual de la IATA decían algo más que la fuente y se cambiaron por la redacción propuesta. El texto completo de las instrucciones no se ha leído.",
+   "titular": "Las mercancías peligrosas en avión cambian de normas el viernes: qué trae la edición 2027-2028",
+   "decision": "corregida",
+   "resultado": "conforme",
+   "consultado": "2026-12-30T07:45"
+  }
+ ]
+}

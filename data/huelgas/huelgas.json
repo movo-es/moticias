@@ -207,7 +207,7 @@
     "2026-12-23",
     "2026-12-30"
    ],
-   "cuando": "Queda un día: el miércoles 30 de diciembre",
+   "cuando": "Último día convocado: el miércoles 30 de diciembre",
    "para": "Unos 450 trabajadores del transporte interurbano de viajeros de la provincia",
    "convocan": "CCOO y UGT",
    "motivo": "La negociación del convenio colectivo.",
@@ -217,8 +217,13 @@
     "fuente": "Heraldo de León",
     "oficial": false
    },
-   "falta": "El horario del paro. CCOO no descarta una huelga indefinida si no hay avances, pero no la ha convocado.",
+   "falta": "El horario del paro y si habrá más. CCOO llevará los próximos pasos a asambleas y no descarta una huelga indefinida, que no está convocada.",
    "fuentes": [
+    {
+     "nombre": "Diario de León",
+     "url": "https://www.diariodeleon.es/leon/261229/2107523/autobuses-leon-ponferrada-vuelven-huelga-30-diciembre-concentraciones-paros.html",
+     "tipo": "prensa"
+    },
     {
      "nombre": "León 24 Horas",
      "url": "https://www.leon24horas.net/leon/transporte-interurbano-leon-amenaza-huelga-indefinida-bloqueo-negociacion-convenio/20261223142010217815.html",
@@ -230,8 +235,8 @@
      "tipo": "prensa"
     }
    ],
-   "pieza": null,
-   "comprobada_el": "2026-12-29",
+   "pieza": "el-autobus-interurbano-de-leon-cumple-su-noveno-dia-de-h6zt",
+   "comprobada_el": "2026-12-30",
    "lugar_corto": "León"
   },
   {

@@ -1,0 +1,150 @@
+{
+ "id": "las-mercancias-peligrosas-en-avion-cambian-de-normas-el-t5ng",
+ "geo": {
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "place": "España"
+ },
+ "why": "Son las reglas que deciden si un bulto sube o no al avión. Y alcanzan a cualquier viajero que lleve una batería externa en la mochila.",
+ "date": "2026-12-30",
+ "kind": "noticia",
+ "modo": "aire",
+ "next": "La edición nueva se aplica desde el viernes 1 de enero, también a los pasajeros.",
+ "risk": "rutinaria",
+ "tags": [
+  "mercancías peligrosas",
+  "OACI",
+  "IATA",
+  "baterías de litio",
+  "carga aérea",
+  "Aviación Civil",
+  "seguridad aérea"
+ ],
+ "image": {
+  "alt": "Mando de apertura de la bodega de carga de un Airbus A320neo en el aeropuerto de Madrid, en julio de 2025 (imagen de archivo)",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/EC-NZQ_A320neo_Iberia_MAD_02.jpg/1280px-EC-NZQ_A320neo_Iberia_MAD_02.jpg",
+  "credit": "Bene Riobó",
+  "source": "https://commons.wikimedia.org/wiki/File:EC-NZQ_A320neo_Iberia_MAD_02.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "medio": "aire",
+ "modos": [
+  "aerolineas",
+  "carga-aerea"
+ ],
+ "temas": [
+  "regulacion",
+  "seguridad"
+ ],
+ "title": "Las mercancías peligrosas en avión cambian de normas el viernes: qué trae la edición 2027-2028",
+ "actors": "La OACI, organización de la ONU para la aviación civil; la Dirección General de Aviación Civil, que publica las instrucciones; y la IATA, la asociación de aerolíneas, con su propio manual.",
+ "amount": null,
+ "author": "G. Jordan",
+ "kicker": "Regulación · Mercancías peligrosas en avión",
+ "status": "publicado",
+ "body_md": "Las normas para llevar mercancías peligrosas en avión cambian el viernes, 1 de enero. El BOE publica hoy las [Instrucciones Técnicas de la OACI](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27585), la organización de la ONU para la aviación civil, en su edición 2027-2028. Dicen qué se puede transportar, cómo se embala y cómo se etiqueta. Afectan a las aerolíneas, a los agentes de carga y a quien prepara el envío.\n\nLas publica una resolución de Aviación Civil del 16 de diciembre. El reglamento europeo de operaciones aéreas, el 965/2012, remite a la última versión aplicable de estas instrucciones, así que obligan sin aprobar otra norma.\n\n## Para la carga\n\nLa OACI ha publicado [la lista de cambios](https://www.icao.int/sites/default/files/DangerousGoods/RevisionsIncorporatedIn2027_2028EditionOfTechnicalInstructionsForTheSafeTransportOfDangerousGoodsByAir.pdf). Entre los que tocan el trabajo diario:\n\n- **Baterías en unidades de carga.** Hay dos números ONU nuevos para las baterías instaladas en una unidad de transporte: 3563, de litio metálico, y 3564, de ion sodio.\n- **Baterías de sodio.** Entran en las instrucciones de embalaje 222, 950, 951 y 975.\n- **Etiquetas.** Cuando un bulto lleva la marca de batería y una etiqueta de peligro que no es la de la clase 9, las dos van en la misma cara.\n- **Manuales.** Los operadores tienen que revisar los suyos cuando haga falta.\n\n## Para el pasajero\n\nLa edición recoge los límites a las baterías externas que la OACI aprobó en marzo. Son [dos por persona](https://www.iata.org/contentassets/90f8038b0eea42069554b2f4530f49ea/guidance-to-operators---power-banks.pdf), en el equipaje de mano, y no se pueden recargar a bordo. Usarlas para cargar el móvil durante el vuelo no está prohibido, pero se desaconseja.\n\nEl [manual de la IATA](https://www.iata.org/contentassets/9dece0d6bb3c41d2bd95456b18215908/dgr-68-es-significant-changes.pdf), la asociación mundial de aerolíneas, incorpora esos cambios y es más estricto: no admite las baterías externas de más de 100 vatios hora, que la OACI permite hasta 160 con permiso de la compañía. Y deja en 18 las baterías de repuesto por persona, que con las dos externas suman las 20 de antes. La compañía puede autorizar más de repuesto, pero no más de dos externas.\n",
+ "doc_ref": "BOE-A-2026-27585",
+ "section": "regulacion",
+ "sources": [
+  {
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27585",
+   "kind": "oficial",
+   "title": "Resolución de 16 de diciembre de 2026, de la Dirección General de Aviación Civil, por la que se publican las Instrucciones Técnicas para el transporte seguro de mercancías peligrosas por vía aérea",
+   "outlet": "BOE",
+   "accessed": "2026-12-30",
+   "published": "2026-12-30"
+  },
+  {
+   "url": "https://www.icao.int/sites/default/files/DangerousGoods/RevisionsIncorporatedIn2027_2028EditionOfTechnicalInstructionsForTheSafeTransportOfDangerousGoodsByAir.pdf",
+   "kind": "oficial",
+   "title": "Doc 9284: revisiones incorporadas en la edición 2027-2028 (en inglés)",
+   "outlet": "OACI",
+   "accessed": "2026-12-30",
+   "published": ""
+  },
+  {
+   "url": "https://www.iata.org/contentassets/9dece0d6bb3c41d2bd95456b18215908/dgr-68-es-significant-changes.pdf",
+   "kind": "oficial",
+   "title": "Cambios significativos de la 68.ª edición del manual de mercancías peligrosas (2027)",
+   "outlet": "IATA",
+   "accessed": "2026-12-30",
+   "published": ""
+  },
+  {
+   "url": "https://www.iata.org/contentassets/90f8038b0eea42069554b2f4530f49ea/guidance-to-operators---power-banks.pdf",
+   "kind": "oficial",
+   "title": "Guía para operadores sobre baterías externas, con el apéndice de la OACI de 27 de marzo de 2026 (en inglés)",
+   "outlet": "IATA",
+   "accessed": "2026-12-30",
+   "published": "2026-03-31"
+  }
+ ],
+ "submodo": "aerolineas",
+ "summary": "El BOE publica hoy las instrucciones de la OACI para llevar mercancías peligrosas en avión, en su edición 2027-2028. Se aplican desde el viernes 1 de enero. Traen números ONU nuevos para las baterías instaladas en unidades de carga, incluyen las de ion sodio en cuatro instrucciones de embalaje y piden a los operadores que tengan al día sus manuales. Para el pasajero se mantienen los límites aprobados en marzo: dos baterías externas por persona, en el equipaje de mano y sin recargarlas a bordo.",
+ "campaign": null,
+ "deadline": null,
+ "featured": 0,
+ "key_data": [
+  {
+   "label": "Norma",
+   "value": "Instrucciones Técnicas de la OACI (Doc 9284), edición 2027-2028",
+   "source": "BOE-A-2026-27585"
+  },
+  {
+   "label": "Se aplica desde",
+   "value": "1 de enero de 2027",
+   "source": "BOE-A-2026-27585"
+  },
+  {
+   "label": "Baterías externas por persona",
+   "value": "Dos, en el equipaje de mano",
+   "source": "OACI, 27-3-2026, en la guía de la IATA"
+  },
+  {
+   "label": "Baterías de repuesto en el manual de la IATA",
+   "value": "18 por persona, además de las dos externas; antes, 20 en total",
+   "source": "IATA, edición 68"
+  }
+ ],
+ "key_fact": "Se aplican desde el 1 de enero de 2027",
+ "reg_kind": "Resolución",
+ "subtitle": "El BOE publica las instrucciones de la OACI. Hay números nuevos para las baterías instaladas en unidades de carga, y siguen las dos baterías externas por pasajero",
+ "timeline": [
+  {
+   "date": "2026-03-27",
+   "text": "La OACI limita las baterías externas a dos por persona"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "Aviación Civil firma la resolución"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "El BOE publica la edición 2027-2028"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Empieza a aplicarse"
+  }
+ ],
+ "authority": "Ministerio de Transportes y Movilidad Sostenible",
+ "relevance": "MEDIA",
+ "seo_title": "Mercancías peligrosas en avión: cambios desde 2027",
+ "subsector": "aéreo",
+ "event_date": "2026-12-30",
+ "fiabilidad": "primaria",
+ "author_role": "Redactor responsable",
+ "importancia": 3,
+ "review_note": "Rutinaria: resolución leída en el BOE; lista de cambios de la OACI, resumen de la IATA y su guía de baterías externas, leídos en sus webs. El texto completo de las instrucciones no se ha leído. No atribuye conductas a nadie.",
+ "territorios": [
+  "estado",
+  "internacional"
+ ],
+ "published_at": "2026-12-30T07:45:00+01:00",
+ "relevance_for": "Aerolíneas, agentes de carga y de asistencia en tierra, expedidores de baterías, responsables de seguridad y formadores.",
+ "published_time": "07:45",
+ "tipo_contenido": "noticia",
+ "seo_description": "El BOE publica las instrucciones de la OACI para 2027-2028: baterías de litio y de sodio, etiquetas, manuales y baterías externas del pasajero.",
+ "taxonomia_manual": true,
+ "importancia_agente": 3
+}
