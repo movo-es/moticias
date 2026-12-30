@@ -40,6 +40,9 @@ ESTADOS = {"pendiente": "Sin ratificar", "convocada": "Convocada", "suspenso": "
 ORDEN = {"en_marcha": 0, "convocada": 1, "pendiente": 2, "suspenso": 3, "anunciada": 4}
 ROTULOS = dict(ESTADOS, en_marcha="En marcha", terminada="Terminada")
 TIPOS_FUENTE = ("oficial", "sindicato", "empresa", "prensa")
+# A qué servicios y a qué sitios toca. La página no lo enseña: lo lee el calendario de imprevistos de Conocimiento (cambio `huelgas-que-afectan`).
+SERVICIOS = ("metro", "tranvia", "tren", "autobus_urbano", "autobus_interurbano", "autobus_discrecional", "taxi", "avion", "equipajes",
+             "seguridad_aeropuerto", "barco", "mercancias", "carretera")
 
 PREGUNTAS = [
     ("¿Quién fija los servicios mínimos?", "La autoridad de la que depende el servicio: el Ministerio de Transportes en los vuelos y en los trenes de competencia estatal, y la "
@@ -103,6 +106,28 @@ def _url(u):
     return isinstance(u, str) and re.match(r"https://[^\s\"'<>]+$", u) is not None
 
 
+def _num(x, a, b):
+    return isinstance(x, (int, float)) and not isinstance(x, bool) and a <= x <= b
+
+
+def mal_afecta(a):
+    """Qué falla en `afecta`, o None. Gravedad: 1, más tiempo de espera; 2, servicio reducido; 3, puede no haber servicio."""
+    if not isinstance(a, dict) or not a.get("servicios") or any(x not in SERVICIOS for x in a["servicios"]):
+        return "servicios desconocidos o sin poner"
+    if a.get("gravedad") not in (1, 2, 3):
+        return "la gravedad es 1, 2 o 3"
+    if (a.get("todo") == "espana") == bool(a.get("lugares")):
+        return "o «todo»: «espana» o una lista de lugares"
+    if any(not x.get("nombre") or not _num(x.get("lat"), -90, 90) or not _num(x.get("lon"), -180, 180) or not _num(x.get("radio_km"), 1, 300) for x in a.get("lugares") or []):
+        return "cada lugar lleva nombre, lat, lon y radio_km"
+    return None
+
+
+def sin_afecta(d):
+    """Las huelgas que no dicen a quién tocan. No para la página; lo dice `validar` en pantalla."""
+    return [h.get("id") for h in d.get("huelgas") or [] if "afecta" not in h and h.get("estado") != "desconvocada"]
+
+
 def validar(d, hoy=None):
     """Lista de errores. Sin fuente, sin fecha de comprobación o con fechas que no cuadran, la página no se publica."""
     hoy, err, vistos = hoy or hoy_madrid(), [], set()
@@ -143,6 +168,8 @@ def validar(d, hoy=None):
                 err.append("%s: falta la fecha de inicio" % i)
         except (TypeError, ValueError):
             err.append("%s: una fecha no es AAAA-MM-DD" % i)
+        if "afecta" in h and mal_afecta(h["afecta"]):
+            err.append("%s: afecta: %s" % (i, mal_afecta(h["afecta"])))
         m = h.get("minimos")
         if m and (not m.get("texto") or not _url(m.get("url")) or not m.get("fuente")):
             err.append("%s: los servicios mínimos llevan texto, fuente y enlace" % i)
@@ -348,6 +375,8 @@ def main():
         return 0
     err = validar(d)
     print("\n".join(err) if err else "ok: %d huelgas, revisada el %s" % (len(d["huelgas"]), d["revisada_el"]))
+    if sin_afecta(d):
+        print("sin `afecta` (la página sale, pero el calendario de imprevistos no sabe a quién avisar): " + ", ".join(sin_afecta(d)))
     if orden == "vista" and not err:
         from ediciones_especiales import _fotos
         pag = construir(d, _f(sys.argv[2]) if len(sys.argv) > 2 else None, _fotos().get(FOTO))

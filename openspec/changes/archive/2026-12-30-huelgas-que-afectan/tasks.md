@@ -1,0 +1,3 @@
+- [x] `afecta` en las dieciséis fichas
+- [x] Validación y aviso cuando falta, con sus pruebas (`tests/test_huelgas.py`)
+- [x] Paso en `/huelgas-revisar`
