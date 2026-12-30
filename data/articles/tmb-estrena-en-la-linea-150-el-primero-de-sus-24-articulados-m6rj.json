@@ -1,0 +1,123 @@
+{
+ "actors": "Transports Metropolitans de Barcelona (TMB), BYD y Castrosua.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "Transports Metropolitans de Barcelona (TMB) puso en servicio el 23 de diciembre su primer autobús articulado eléctrico de BYD y Castrosua. Circula en [la línea 150](https://noticies.tmb.cat/sala-de-premsa/entra-servei-primer-autobusos-electrics-de-gran-capacitat-de-tmb) y sale de la cochera de la Zona Franca.\n\nEl autobús mide 18 metros y lleva hasta 125 pasajeros. Según TMB, puede trabajar más de 18 horas sin recargar. Su batería es de 684 kWh.\n\nEs el primero de un pedido de 24, por unos 18 millones de euros. TMB ha recibido cinco y está equipando los otros cuatro. Las 19 unidades que faltan llegarán [a lo largo de 2027](https://www.barcelonaaldia.com/2026/12/10/tmb-recibe-nuevos-autobuses-electricos-articulados-con-capacidad-para-125-personas/).\n\nEl pedido forma parte de un plan mayor: 136 autobuses nuevos antes de que acabe 2027. Para entonces, TMB espera tener 372 vehículos de cero emisiones, [más del 30 % de la flota](https://noticies.tmb.cat/sala-de-premsa/tmb-sumara-136-busos-abans-que-acabi-2027-terc-de-flota-ja-sera-de-zero-emissions). El plan incluye otros 37 articulados eléctricos, que en julio estaban en licitación.\n",
+ "campaign": null,
+ "date": "2026-12-30",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 189,
+ "event_date": "2026-12-23",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 41.37,
+  "lon": 2.15,
+  "place": "Barcelona"
+ },
+ "id": "tmb-estrena-en-la-linea-150-el-primero-de-sus-24-articulados-m6rj",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Pedido",
+   "source": "TMB, 23-12-2026",
+   "value": "24 articulados, unos 18 millones de euros"
+  },
+  {
+   "label": "Capacidad",
+   "source": "TMB, 23-12-2026",
+   "value": "125 pasajeros"
+  },
+  {
+   "label": "Autonomía",
+   "source": "TMB, 23-12-2026",
+   "value": "Más de 18 horas"
+  }
+ ],
+ "key_fact": "El primero de 24 articulados eléctricos, un pedido de unos 18 millones de euros",
+ "kicker": "Autobús urbano · Barcelona",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "TMB prevé sumar más unidades en las próximas semanas. Las 19 que aún no ha recibido llegarán durante 2027.",
+ "origen": "gestor",
+ "published_at": "2026-12-30T09:59:00+01:00",
+ "published_time": "09:59",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Operadores de autobús urbano, ayuntamientos que renuevan flota, fabricantes y carroceros.",
+ "review_note": "Los datos del autobús y del pedido salen de las notas de TMB. La nota del 23 de diciembre dice que el resto se sumará en las próximas semanas, sin detallar cuántos; que las 19 unidades aún no recibidas llegarán durante 2027 lo publica un medio el 10 de diciembre.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "TMB pone en servicio en la línea 150 de Barcelona el primero de 24 autobuses articulados eléctricos de BYD y Castrosua, de 18 metros y 125 plazas.",
+ "seo_title": "TMB estrena su primer articulado eléctrico BYD-Castrosua",
+ "sources": [
+  {
+   "accessed": "2026-12-30",
+   "kind": "oficial",
+   "outlet": "TMB",
+   "published": "2026-12-23",
+   "title": "Entra en servei el primer dels autobusos elèctrics de gran capacitat de TMB (en catalán)",
+   "url": "https://noticies.tmb.cat/sala-de-premsa/entra-servei-primer-autobusos-electrics-de-gran-capacitat-de-tmb"
+  },
+  {
+   "accessed": "2026-12-30",
+   "kind": "oficial",
+   "outlet": "TMB",
+   "published": "2026-07-14",
+   "title": "TMB sumarà 136 busos abans que acabi 2027 i un terç de la flota ja serà de zero emissions (en catalán)",
+   "url": "https://noticies.tmb.cat/sala-de-premsa/tmb-sumara-136-busos-abans-que-acabi-2027-terc-de-flota-ja-sera-de-zero-emissions"
+  },
+  {
+   "accessed": "2026-12-30",
+   "kind": "medio",
+   "outlet": "Barcelona al Día",
+   "published": "2026-12-10",
+   "title": "TMB recibe nuevos autobuses eléctricos articulados, con capacidad para 125 personas",
+   "url": "https://www.barcelonaaldia.com/2026/12/10/tmb-recibe-nuevos-autobuses-electricos-articulados-con-capacidad-para-125-personas/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "autobus",
+ "subsector": "autobus",
+ "subtitle": "Tiene 18 metros, 125 plazas y más de 18 horas de autonomía; el pedido cuesta unos 18 millones de euros",
+ "summary": "Transports Metropolitans de Barcelona (TMB) puso en servicio el 23 de diciembre, en la línea 150, su primer autobús articulado eléctrico de BYD y Castrosua. Es el primero de un pedido de 24, por unos 18 millones de euros. Ya ha recibido cinco.",
+ "tags": [
+  "TMB",
+  "BYD",
+  "Castrosua",
+  "autobús eléctrico",
+  "Barcelona"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas",
+  "tecnologia"
+ ],
+ "territorios": [
+  "cataluna"
+ ],
+ "timeline": [
+  {
+   "date": "2026-07-14",
+   "text": "TMB anuncia que sumará 136 autobuses antes de que acabe 2027"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Entra en servicio el primer articulado eléctrico, en la línea 150"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "TMB estrena en la línea 150 el primero de sus 24 articulados eléctricos de BYD y Castrosua",
+ "why": "Una autonomía de más de 18 horas permite hacer la jornada sin recargar en ruta y cargar de noche en la cochera."
+}
