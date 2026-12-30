@@ -19,6 +19,7 @@ import os
 import re
 import sys
 import time
+import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -122,11 +123,20 @@ def para_suscriptor(p, c=None, s=None):
     return q
 
 
+BORRADOR = "https://movo.es/ofertas/licitacion?u=%s&de=moticias&hueco=lista"
+
+
 def para_ti(p, s, desde=None):
     """Los concursos y las ayudas que encajan con esta empresa y siguen abiertos. `None` si no es de las que se presentan (src/perfilador.py)."""
     import perfilador
     perfil, desde = perfilador.de_suscriptor(s), desde or ahora().date().isoformat()
-    return None if perfil is None else perfilador.para(perfil, [o for k in ("concursos", "ayudas") for o in p.get(k) or [] if (o.get("cierre") or "9") >= desde])
+    if perfil is None:
+        return None
+    suyas = perfilador.para(perfil, [o for k in ("concursos", "ayudas") for o in p.get(k) or [] if (o.get("cierre") or "9") >= desde])
+    if not s.get("premium"):
+        return suyas
+    hoy = ahora().date().isoformat()       # premium: cada una llega ya con su propuesta de cómo ir y la puerta para pedir el borrador en MOVO
+    return [dict(o, propuesta=perfilador.como_ir(o, hoy), borrador=None if o["necesita"]["actividad"] == "ayuda" else BORRADOR % urllib.parse.quote(o["url"], safe="")) for o in suyas]
 
 
 def formulario(c):
@@ -429,6 +439,13 @@ def sin_avisos(valor, c=None, bd=None):
     return {"ok": True, "mensaje": "Hecho: no te mandaremos más avisos. Tu cuenta sigue igual."}
 
 
+def _propuesta(o):
+    """La valoración y la propuesta dentro del correo, solo a quien es premium. Reglas fijas, sin IA."""
+    E = html.escape
+    t = "".join("<br><b>%s.</b> %s" % (E(x["t"]), E(" ".join(x["l"]))) for x in o.get("propuesta") or [])
+    return t + ('<br><a href="%s">Pedir el borrador de la oferta en MOVO</a>' % E(o["borrador"]) if o.get("borrador") else "")
+
+
 AVISOS_POR_CORREO, DIAS_PARA_PREPARAR = 5, 5
 
 
@@ -449,7 +466,7 @@ def avisar(c=None, bd=None, enviar=None, hoy=None):
         if not nuevas:
             continue
         van = ["<b>%s</b><br>%s%s<br><span style=\"color:#5b6675\">%s</span>" % (
-            E(o["titulo"]), E(o.get("organo") or ""), " · cierra el %s" % "-".join(reversed(o["cierre"].split("-"))) if o.get("cierre") else "", E(". ".join(o["encaje"]["motivos"]) + "."))
+            E(o["titulo"]), E(o.get("organo") or ""), " · cierra el %s" % "-".join(reversed(o["cierre"].split("-"))) if o.get("cierre") else "", E(". ".join(o["encaje"]["motivos"]) + ".")) + _propuesta(o)
             for o in nuevas[:AVISOS_POR_CORREO]]
         mas = len(nuevas) - len(van)
         n = "Una oportunidad nueva" if len(nuevas) == 1 else "%d oportunidades nuevas" % len(nuevas)

@@ -232,7 +232,7 @@
   };
 
   // Solo llega con `transport_iq.para_ti` encendido y a quien puede presentarse. El encaje lo calcula el servidor (src/perfilador.py), sin IA.
-  const CLASE = { para_ti: ['Para ti', 'Trabajas en eso, por la zona y con vehículos suficientes.'], ute: ['Con otra empresa', 'Solo no llegas en vehículos, pero has dicho que vas en UTE.'], lejos: ['Lejos, pero podría compensar', 'Suele presentarse una sola empresa y el lote es grande.'] };
+  const CLASE = { para_ti: ['Para ti', 'Trabajas en eso, por la zona y con vehículos suficientes.'], ute: ['Con otra empresa', 'Solo no llegas: hace falta ir con otra empresa.'], lejos: ['Lejos, pero podría compensar', 'Suele presentarse una sola empresa y el lote es grande.'] };
   P.parati = () => {
     const l = E.datos.para_ti, y = E.yo || E.ejemplo, f = E.formulario;
     const tres = (n, t) => H`<label>${t}<select name="${n}">${opciones([['', 'No lo he dicho'], ['si', 'Sí'], ['no', 'No']], y[n] == null ? '' : y[n] ? 'si' : 'no')}</select></label>`;
@@ -247,7 +247,8 @@
           <div class="pasa"><button class="si">Guardar</button></div>${dice}</form></details>`}
       ${l.length === 0 && H`<p>Hoy no hay nada abierto que encaje. Lo miramos cada mañana. Mientras, tienes <a href="#concursos">todos los concursos</a>.</p>`}
       ${Object.entries(CLASE).map(([v, [t, q]]) => { const van = l.filter((o) => o.encaje.veredicto === v); return van.length > 0 && H`<h2>${t} (${van.length})</h2>${(op || v !== 'para_ti') && H`<p class="peq">${q}</p>`}<ul class="filas">${van.map((o) => H`<li><div><h3>${fuera(o.url, o.titulo, `concurso:${o.cierre || 'ayuda'}`)}</h3><p class="peq">${o.organo}</p>
-        <ul class="peq">${o.encaje.motivos.map((m) => H`<li>${m}</li>`)}${o.encaje.dudas.map((m) => H`<li><b>Míralo:</b> ${m[0].toLowerCase()}${m.slice(1)}</li>`)}</ul></div>
+        <ul class="peq">${o.encaje.motivos.map((m) => H`<li>${m}</li>`)}${o.encaje.dudas.map((m) => H`<li><b>Míralo:</b> ${m[0].toLowerCase()}${m.slice(1)}</li>`)}</ul>
+        ${o.propuesta && H`<details><summary>Nuestra propuesta</summary>${o.propuesta.map((x) => H`<p class="peq"><b>${x.t}.</b> ${x.l.join(' ')}</p>`)}${o.borrador && H`<p class="peq"><a href="${o.borrador}" target="_blank" rel="noopener">Pedir el borrador de la oferta en MOVO</a></p>`}</details>`}</div>
         <p class="dato">${o.importe ? eur(o.importe) : 'Sin importe'}${o.cierre ? H`<small class="${faltan(o.cierre) <= 7 ? 'urge' : ''}">${plazo(o)}, ${dia(o.cierre)}</small>` : H`<small>${o.plazo || 'plazo en el anuncio'}</small>`}</p></li>`)}</ul>`; })}
       <p class="peq">Lo decide una regla fija con lo que dice el anuncio y lo que nos cuentas; ninguna inteligencia artificial. Los vehículos calculados por el importe son una estimación nuestra. Comprueba siempre el pliego.</p>`;
   };

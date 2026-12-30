@@ -19,6 +19,8 @@ class Encaje(unittest.TestCase):
         for k in lee("tests/datos/perfilador-casos.json"):
             with self.subTest(k["caso"]):
                 self.assertEqual(P.encaje(k["perfil"], k["oportunidad"]), k["encaje"])
+                if k.get("como_ir"):
+                    self.assertEqual(P.como_ir(dict(k["oportunidad"], encaje=k["encaje"], cierre="2027-01-20"), "2026-12-30"), k["como_ir"])
 
     def test_todas_las_provincias_del_alta_tienen_comunidad(self):
         f = lee("verticals/movilidad.json")["transport_iq"]["formulario"]
