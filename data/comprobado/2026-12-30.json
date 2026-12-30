@@ -294,6 +294,78 @@
      "resultado": "conforme"
     }
    ]
+  },
+  {
+   "id": "contratar-a-un-conductor-de-camion-o-autobus-de-fuera-de-la-u-c8nd",
+   "titular": "Contratar a un conductor de camión o autobús de fuera de la UE: permiso, CAP y certificado, paso a paso",
+   "tipo": "norma",
+   "modelo": "fable",
+   "consultado": "2026-12-30T20:34:33+01:00",
+   "resultado": "conforme",
+   "decision": "publicada",
+   "motivo": "Los cuatro datos coinciden con el BOE. El comprobador dudaba de que el canje pueda pedirse antes de los seis meses porque solo leyó el art. 22.1; la redacción leyó el 22.2 del Reglamento General de Conductores, que lo permite «sin tener que esperar a que transcurra el plazo máximo de seis meses». Sin comprobar por el segundo modelo: si la Orden TRM/59/2025 tiene corrección de errores y la entrada en vigor del Reglamento de Extranjería, que la redacción leyó en los metadatos del BOE (20-05-2025).",
+   "datos": [
+    {
+     "dato": "El certificado de conductor queda solo para el transporte público internacional de mercancías desde el 29-01-2025; dos años de validez; silencio negativo a los cinco meses; los de la orden de 2002 valen como mucho hasta el 29-01-2027",
+     "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-1478",
+     "leido": "Deroga la Orden FOM/3399/2002, que lo exigía también a viajeros en autobús; art. 4.1, dos años; art. 3.3, cinco meses; disposición transitoria primera, tope de dos años desde la entrada en vigor.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "El catálogo de difícil cobertura del cuarto trimestre de 2026 no incluye conductores de camión ni de autobús",
+     "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-25347",
+     "leido": "Las únicas ocupaciones con «conductores» son los conductores-operadores de grúa en camión, fija y móvil.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "El permiso extranjero vale seis meses desde la residencia normal; canje sin convenio con prueba de 30 minutos como máximo y seis meses contratado",
+     "fuente": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2009-9481/texto",
+     "leido": "Arts. 21.2.c) y 22.1.b) del Reglamento General de Conductores.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Oferta de ocho días, resolución en tres meses como máximo, autorización limitada a una comunidad y una ocupación; CAP de 280 o 140 horas y 35 cada cinco años",
+     "fuente": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2024-24099/texto",
+     "leido": "Arts. 73, 75 y 77 del Real Decreto 1155/2024; las horas, en el Real Decreto 284/2021.",
+     "resultado": "conforme"
+    }
+   ]
+  },
+  {
+   "id": "china-ya-vende-siete-de-cada-diez-euros-en-autobuses-electric-h5wq",
+   "titular": "China ya se lleva siete de cada diez euros que España gasta fuera en autobuses eléctricos",
+   "tipo": "gran noticia",
+   "modelo": "fable",
+   "consultado": "2026-12-30T20:34:33+01:00",
+   "resultado": "conforme",
+   "decision": "publicada",
+   "motivo": "Sumas de doce meses rehechas con la serie de Eurostat actualizada el 16-12-2026: coinciden. Leídos solo por la redacción: la cuota de autobuses limpios, los derechos compensatorios, el dato de ACEA y las entregas de Palma y Madrid.",
+   "datos": [
+    {
+     "dato": "China, 70,2 % de los autobuses eléctricos importados por España en los doce meses hasta octubre de 2026 (108,1 de 154,1 M€), frente al 40,7 %",
+     "fuente": "https://ec.europa.eu/eurostat/api/comext/dissemination/sdmx/2.1/data/ds-045409/M.ES..8702+870210+870220+870230+870240+870290.1.VALUE_IN_EUROS?startPeriod=2024-11&endPeriod=2026-10&format=SDMX-CSV",
+     "leido": "Subpartida 8702 40: 70,17 % y 40,75 %.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Total importado, 863,2 M€ (+22,8 %); cuota china, 16,3 % frente a 9,9 %",
+     "fuente": "https://ec.europa.eu/eurostat/api/comext/dissemination/sdmx/2.1/data/ds-045409/M.ES..8702+870210+870220+870230+870240+870290.1.VALUE_IN_EUROS?startPeriod=2024-11&endPeriod=2026-10&format=SDMX-CSV",
+     "leido": "Partida 8702: 863,2 M€ frente a 703,2; China, 16,27 % y 9,88 %.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Turquía, primer proveedor con 235,1 M€ (27,2 %); China pasa de sexto a segundo",
+     "fuente": "https://ec.europa.eu/eurostat/api/comext/dissemination/sdmx/2.1/data/ds-045409/M.ES..8702+870210+870220+870230+870240+870290.1.VALUE_IN_EUROS?startPeriod=2024-11&endPeriod=2026-10&format=SDMX-CSV",
+     "leido": "TR 235,1; CN 140,4; DE 112,1; FR 95,0; PL 90,1. Periodo anterior: China, sexta.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Cuota china en el resto de tecnologías, 4,6 % frente a 5,1 %; ninguna compra a Hungría",
+     "fuente": "https://ec.europa.eu/eurostat/api/comext/dissemination/sdmx/2.1/data/ds-045409/M.ES..8702+870210+870220+870230+870240+870290.1.VALUE_IN_EUROS?startPeriod=2024-11&endPeriod=2026-10&format=SDMX-CSV",
+     "leido": "4,56 % y 5,12 %; no hay filas con socio HU.",
+     "resultado": "conforme"
+    }
+   ]
   }
  ]
 }
