@@ -1,0 +1,123 @@
+{
+ "actors": "La Autoridad Portuaria de Santander, que preside César Díaz, y las empresas que han presentado oferta, cuyos nombres no constan.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "El puerto de Santander ha recibido [11 ofertas para demoler una nave y 12 para demoler otra](https://elmercantil.com/2026/12/30/santander-recepcion-de-ofertas-espigon-norte/) en el Espigón Norte de Raos. El plazo terminó el 28 de diciembre. Los dos contratos salieron por [1.907.509 euros en total](https://www.puertosantander.es/es/noticias/la-autoridad-portuaria-demolera-dos-naves-en-el-espigon-norte-para-seguir-optimizando-el), según la Autoridad Portuaria.\n\n**Las naves.** La primera mide 2.400 metros cuadrados y su concesión acabó el 4 de marzo. El contrato para derribarla sale por 965.559 euros y dura cinco meses. La segunda mide 4.128 metros cuadrados y su concesión terminó en junio. En su caso son 941.950 euros y siete meses.\n\n**El suelo.** El puerto recupera más de 6.500 metros cuadrados para nuevos usos. Uno de ellos es la ampliación de la terminal de contenedores, según El Mercantil. Los trabajos incluyen retirar soleras y cimientos, gestionar los residuos y nivelar parte del terreno.\n\nEl puerto trabaja a la vez en otras ampliaciones de suelo, como la de la Zona de Actividades Logísticas y la del polígono de Wissocq.\n",
+ "campaign": null,
+ "date": "2026-12-30",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 190,
+ "event_date": "2026-12-28",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 43.44,
+  "lon": -3.82,
+  "place": "Puerto de Santander"
+ },
+ "id": "el-puerto-de-santander-recibe-23-ofertas-para-derribar-dos-n-h4qv",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Presupuesto de los dos contratos",
+   "source": "Autoridad Portuaria de Santander, 16-12-2026",
+   "value": "1.907.509 €"
+  },
+  {
+   "label": "Ofertas recibidas",
+   "source": "El Mercantil, 30-12-2026",
+   "value": "11 y 12"
+  },
+  {
+   "label": "Suelo que se recupera",
+   "source": "Autoridad Portuaria de Santander, 16-12-2026",
+   "value": "Más de 6.500 m²"
+  }
+ ],
+ "key_fact": "11 ofertas para una nave y 12 para la otra; 1.907.509 euros entre los dos contratos",
+ "kicker": "Puertos · Santander",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "La Autoridad Portuaria revisará la documentación administrativa, valorará las ofertas y propondrá la adjudicación. No hay fecha publicada.",
+ "origen": "gestor",
+ "published_at": "2026-12-30T15:21:00+01:00",
+ "published_time": "15:21",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Operadores de terminales, navieras y empresas que buscan suelo en el puerto de Santander; constructoras y empresas de demolición.",
+ "review_note": "Presupuesto, plazos y superficies salen de la nota de la Autoridad Portuaria del 16 de diciembre. El número de ofertas lo da un medio especializado; no hemos encontrado el acta de la licitación.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "El puerto de Santander recibe 23 ofertas para derribar dos naves del Espigón Norte de Raos. Los contratos suman 1,9 millones y liberan 6.500 m².",
+ "seo_title": "Puerto de Santander: 23 ofertas para derribar dos naves",
+ "sources": [
+  {
+   "accessed": "2026-12-30",
+   "kind": "oficial",
+   "outlet": "Autoridad Portuaria de Santander",
+   "published": "2026-12-16",
+   "title": "La Autoridad Portuaria demolerá dos naves en el Espigón Norte para seguir optimizando el espacio disponible en el Puerto",
+   "url": "https://www.puertosantander.es/es/noticias/la-autoridad-portuaria-demolera-dos-naves-en-el-espigon-norte-para-seguir-optimizando-el"
+  },
+  {
+   "accessed": "2026-12-30",
+   "kind": "medio",
+   "outlet": "El Mercantil",
+   "published": "2026-12-30",
+   "title": "El puerto de Santander cierra el plazo de ofertas para demoler las dos naves del Espigón Norte",
+   "url": "https://elmercantil.com/2026/12/30/santander-recepcion-de-ofertas-espigon-norte/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "Los dos contratos suman 1,9 millones de euros; el suelo servirá, entre otros usos, para ampliar la terminal de contenedores",
+ "summary": "La Autoridad Portuaria de Santander ha cerrado el plazo para optar al derribo de dos naves sin uso en el Espigón Norte de Raos. Hay 11 ofertas para la primera y 12 para la segunda. Los contratos suman 1.907.509 euros.",
+ "tags": [
+  "puerto de Santander",
+  "Espigón Norte de Raos",
+  "demolición de naves",
+  "suelo portuario",
+  "terminal de contenedores"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones",
+  "infraestructuras"
+ ],
+ "territorios": [
+  "cantabria"
+ ],
+ "timeline": [
+  {
+   "date": "2026-03-04",
+   "text": "Termina la concesión de la primera nave"
+  },
+  {
+   "date": "2026-06",
+   "text": "Termina la concesión de la segunda"
+  },
+  {
+   "date": "2026-12-16",
+   "text": "La Autoridad Portuaria anuncia la licitación"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "Acaba el plazo de ofertas"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El puerto de Santander recibe 23 ofertas para derribar dos naves y ganar 6.500 metros cuadrados",
+ "why": "El puerto busca suelo para el aumento de actividad en el Espigón Norte. Las concesiones de las dos naves terminaron este año."
+}

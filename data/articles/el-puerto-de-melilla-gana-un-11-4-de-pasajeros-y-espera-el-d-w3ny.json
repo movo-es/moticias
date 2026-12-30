@@ -1,0 +1,140 @@
+{
+ "actors": "La Autoridad Portuaria de Melilla, que preside Manuel Ángel Quevedo, y las navieras de línea y de crucero que usan el puerto.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "El puerto de Melilla ha movido 680.872 pasajeros, [un 11,4 % más que un año antes](https://www.elestrechodigital.com/2026/12/28/el-puerto-de-melilla-preve-duplicar-las-escalas-de-cruceros-en-2027), según el balance de 2026 de la Autoridad Portuaria. Los vehículos llegaron a 175.331, un 17,2 % más y un máximo histórico. Esta segunda cifra va [de diciembre de 2025 a noviembre de 2026](https://copemelilla.com/actualidad/la-autoridad-porturia-realiza-un-balance-satisfactorio-de-2026/227903); en la de pasajeros no se precisa el periodo.\n\nLa subida compensa en parte la caída de 2025. Ese año el puerto perdió 99.000 viajeros, [un 13,9 %](https://elfarodemelilla.es/el-trafico-de-pasajeros-en-barco-cae-un-139-en-2025-a-causa-de-la-ope/).\n\n**Los cruceros.** Hay 32 escalas reservadas para 2027, el doble que este año, con unos 40.000 pasajeros. Para 2028 las reservas ya pasan de 40.\n\n**El dinero.** La Autoridad Portuaria prevé ingresar [un 7,3 % más](https://copemelilla.com/actualidad/quevedo-ensalza-que-la-apm-tenga-en-la-actualidad-la-tesoreria-mejor-provista-de-su-historia/227909), a falta de cerrar las cuentas. Su presidente, Manuel Ángel Quevedo, asegura que la tesorería es la mayor de su historia. No hemos encontrado el importe.\n\n**Las obras.** El puerto cifra en [unos seis millones de euros](https://elfarodemelilla.es/la-autoridad-portuaria-resalta-el-impulso-de-nuevas-inversiones-durante-2026/) las obras y proyectos de 2026. Para 2027 prevé otros tres millones en la dársena de pesqueros, donde habrá una plaza pública de 5.000 metros cuadrados en 2028. También ha reforzado las defensas y los bolardos de Nordeste III para recibir cruceros grandes.\n",
+ "campaign": null,
+ "date": "2026-12-30",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 191,
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 35.29,
+  "lon": -2.93,
+  "place": "Puerto de Melilla"
+ },
+ "id": "el-puerto-de-melilla-gana-un-11-4-de-pasajeros-y-espera-el-d-w3ny",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Pasajeros",
+   "source": "Autoridad Portuaria, citada por El Estrecho Digital, 28-12-2026",
+   "value": "680.872 (+11,4 %)"
+  },
+  {
+   "label": "Vehículos, dic. 2025–nov. 2026",
+   "source": "Autoridad Portuaria, citada por COPE Melilla, 27-12-2026",
+   "value": "175.331 (+17,2 %)"
+  },
+  {
+   "label": "Escalas de crucero reservadas para 2027",
+   "source": "El Estrecho Digital, 28-12-2026",
+   "value": "32"
+  },
+  {
+   "label": "Ingresos previstos en 2026",
+   "source": "COPE Melilla, 27-12-2026",
+   "value": "+7,3 %"
+  }
+ ],
+ "key_fact": "680.872 pasajeros (+11,4 %) y 175.331 vehículos (+17,2 %)",
+ "kicker": "Puertos · Melilla",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "Falta el cierre definitivo de las cuentas de 2026, que dirá si se cumple la previsión de ingresos. En 2027 siguen las obras de la dársena de pesqueros.",
+ "origen": "gestor",
+ "published_at": "2026-12-30T15:21:00+01:00",
+ "published_time": "15:21",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Navieras de las líneas con la Península, compañías de cruceros, concesionarios del puerto y administraciones de Melilla.",
+ "review_note": "No hemos encontrado el balance en la web de la Autoridad Portuaria. Las cifras salen de tres medios que lo citan y coinciden. Son datos del propio puerto, y los ingresos, una previsión.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "El puerto de Melilla suma 680.872 pasajeros, un 11,4 % más, y espera 32 escalas de crucero en 2027, el doble que en 2026.",
+ "seo_title": "Puerto de Melilla: 680.872 pasajeros, un 11,4 % más",
+ "sources": [
+  {
+   "accessed": "2026-12-30",
+   "kind": "medio",
+   "outlet": "El Estrecho Digital",
+   "published": "2026-12-28",
+   "title": "El Puerto de Melilla prevé duplicar las escalas de cruceros en 2027",
+   "url": "https://www.elestrechodigital.com/2026/12/28/el-puerto-de-melilla-preve-duplicar-las-escalas-de-cruceros-en-2027"
+  },
+  {
+   "accessed": "2026-12-30",
+   "kind": "medio",
+   "outlet": "El Faro de Melilla",
+   "published": "2026-12-27",
+   "title": "La Autoridad Portuaria resalta el impulso de nuevas inversiones durante 2026",
+   "url": "https://elfarodemelilla.es/la-autoridad-portuaria-resalta-el-impulso-de-nuevas-inversiones-durante-2026/"
+  },
+  {
+   "accessed": "2026-12-30",
+   "kind": "medio",
+   "outlet": "COPE Melilla",
+   "published": "2026-12-27",
+   "title": "La Autoridad Portuaria realiza un balance «satisfactorio» de 2026",
+   "url": "https://copemelilla.com/actualidad/la-autoridad-porturia-realiza-un-balance-satisfactorio-de-2026/227903"
+  },
+  {
+   "accessed": "2026-12-30",
+   "kind": "medio",
+   "outlet": "COPE Melilla",
+   "published": "2026-12-27",
+   "title": "Quevedo ensalza que la APM tenga en la actualidad «la tesorería mejor provista de su historia»",
+   "url": "https://copemelilla.com/actualidad/quevedo-ensalza-que-la-apm-tenga-en-la-actualidad-la-tesoreria-mejor-provista-de-su-historia/227909"
+  },
+  {
+   "accessed": "2026-12-30",
+   "kind": "medio",
+   "outlet": "El Faro de Melilla",
+   "published": "2026-02-18",
+   "title": "El tráfico de pasajeros en barco cae un 13,9% en 2025 a causa de la OPE",
+   "url": "https://elfarodemelilla.es/el-trafico-de-pasajeros-en-barco-cae-un-139-en-2025-a-causa-de-la-ope/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "La Autoridad Portuaria habla de la mejor tesorería de su historia, pero no hemos encontrado la cifra",
+ "summary": "El puerto de Melilla suma 680.872 pasajeros, un 11,4 % más, y un máximo de 175.331 vehículos. Tiene reservadas 32 escalas de crucero para 2027, el doble que este año. Prevé ingresar un 7,3 % más y dice tener la mayor tesorería de su historia.",
+ "tags": [
+  "puerto de Melilla",
+  "Autoridad Portuaria de Melilla",
+  "cruceros",
+  "ferris",
+  "tráfico de pasajeros"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas",
+  "infraestructuras"
+ ],
+ "territorios": [
+  "melilla"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-27",
+   "text": "Se conoce el balance de la Autoridad Portuaria"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El puerto de Melilla gana un 11,4 % de pasajeros y espera el doble de cruceros en 2027",
+ "why": "El tráfico se recupera después de un 2025 en el que cayó un 13,9 %. Los cruceros traerían en 2027 unos 40.000 pasajeros a la ciudad."
+}
