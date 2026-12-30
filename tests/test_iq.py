@@ -339,6 +339,24 @@ class ParaTi(unittest.TestCase):
         self.bd.t["iq_avisos"].clear()
         self.assertEqual(IQ.avisar(self.c, self.bd, self.buzon)["correos"], 0)
 
+    def test_premium_recibe_valoracion_y_propuesta(self):
+        demanda = dict(OFERTA, url="https://ejemplo.es/2?a=1&b=2", necesita=dict(OFERTA["necesita"], actividad="demanda", a_demanda=True, provincias=["Lugo"], vecinas=[]))
+        self.bd.t["iq_paquete"][0]["datos"]["concursos"].append(demanda)
+        s = self.bd.t["iq_suscriptores"][0]
+        self.assertNotIn("propuesta", json.dumps(IQ.para_suscriptor(IQ.paquete(), self.c, s)))
+        s["premium"] = {"perfil": {"actividades": ["sistemas_demanda"], "provincias": ["Granada"], "toda_espana": True}}
+        q = IQ.para_suscriptor(IQ.paquete(), self.c, s)["para_ti"]
+        self.assertEqual([(o["encaje"]["veredicto"], len(o["propuesta"])) for o in q], [("ute", 4)])
+        self.assertIn("u=https%3A%2F%2Fejemplo.es%2F2%3Fa%3D1%26b%3D2&de=moticias", q[0]["borrador"])
+        self.assertNotIn("necesita", json.dumps(q))
+        self.assertEqual(IQ.avisar(self.c, self.bd, self.buzon)["correos"], 1)
+        self.assertIn("Antes de decidir", self.buzon.cartas[0][1])
+        self.assertIn("Pedir el borrador", self.buzon.cartas[0][1])
+
+    def test_nadie_se_hace_premium_desde_fuera(self):
+        IQ.guardar_perfil(self.s, {"segmentos": ["escolar"], "flota": "1-5", "premium": {"perfil": {}}}, self.c, self.bd)
+        self.assertFalse(self.bd.t["iq_suscriptores"][0].get("premium"))
+
     def test_correo_en_pruebas_solo_al_equipo(self):
         c = conf(para_ti=True, para_ti_correo="prueba")
         self.assertEqual(IQ.avisar(c, self.bd, self.buzon)["correos"], 0)

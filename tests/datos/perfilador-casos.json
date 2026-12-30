@@ -54,7 +54,33 @@
     "Las rutas del anuncio piden entre 20 y 25 vehículos"
    ],
    "dudas": []
-  }
+  },
+  "como_ir": [
+   {
+    "t": "Cómo ir",
+    "l": [
+     "Por tu cuenta, con tu flota."
+    ]
+   },
+   {
+    "t": "Lo que pide",
+    "l": [
+     "Las rutas del anuncio piden entre 20 y 25 vehículos"
+    ]
+   },
+   {
+    "t": "Antes de decidir",
+    "l": [
+     "Comprueba en el pliego la solvencia que exige y la garantía que hay que dejar."
+    ]
+   },
+   {
+    "t": "Calendario",
+    "l": [
+     "Quedan 21 días. Decide esta semana si vas."
+    ]
+   }
+  ]
  },
  {
   "caso": "Rainer: ese mismo no sale a uno de Málaga",
@@ -172,7 +198,33 @@
     "Podría compensar: en los parecidos suele presentarse una sola empresa y el lote es grande"
    ],
    "dudas": []
-  }
+  },
+  "como_ir": [
+   {
+    "t": "Cómo ir",
+    "l": [
+     "Lejos de tu base: solo si puedes dejar vehículos y personal allí. Cuenta ese coste desde el primer día."
+    ]
+   },
+   {
+    "t": "Lo que pide",
+    "l": [
+     "Las rutas del anuncio piden entre 20 y 25 vehículos"
+    ]
+   },
+   {
+    "t": "Antes de decidir",
+    "l": [
+     "Comprueba en el pliego la solvencia que exige y la garantía que hay que dejar."
+    ]
+   },
+   {
+    "t": "Calendario",
+    "l": [
+     "Quedan 21 días. Decide esta semana si vas."
+    ]
+   }
+  ]
  },
  {
   "caso": "Rainer: ni a uno de Barcelona con menos",
@@ -289,7 +341,34 @@
     "Con otra empresa, en UTE, podrías llegar"
    ],
    "dudas": []
-  }
+  },
+  "como_ir": [
+   {
+    "t": "Cómo ir",
+    "l": [
+     "Con otra empresa, en UTE. Entre las dos tenéis que sumar al menos 12 vehículos más de los que tienes.",
+     "Acordad por escrito quién pone qué antes de preparar nada."
+    ]
+   },
+   {
+    "t": "Lo que pide",
+    "l": [
+     "Las rutas del anuncio piden entre 20 y 25 vehículos"
+    ]
+   },
+   {
+    "t": "Antes de decidir",
+    "l": [
+     "Comprueba en el pliego la solvencia que exige y la garantía que hay que dejar."
+    ]
+   },
+   {
+    "t": "Calendario",
+    "l": [
+     "Quedan 21 días. Decide esta semana si vas."
+    ]
+   }
+  ]
  },
  {
   "caso": "Lejos y sin capacidad: no, aunque compense y vaya en UTE",
@@ -467,7 +546,33 @@
     "Las rutas del anuncio piden entre 20 y 25 vehículos"
    ],
    "dudas": []
-  }
+  },
+  "como_ir": [
+   {
+    "t": "Cómo ir",
+    "l": [
+     "Por tu cuenta, con tu flota."
+    ]
+   },
+   {
+    "t": "Lo que pide",
+    "l": [
+     "Las rutas del anuncio piden entre 20 y 25 vehículos"
+    ]
+   },
+   {
+    "t": "Antes de decidir",
+    "l": [
+     "Comprueba en el pliego la solvencia que exige y la garantía que hay que dejar."
+    ]
+   },
+   {
+    "t": "Calendario",
+    "l": [
+     "Quedan 21 días. Decide esta semana si vas."
+    ]
+   }
+  ]
  },
  {
   "caso": "Misma comunidad, sin ser vecina",
@@ -523,7 +628,33 @@
     "Las rutas del anuncio piden entre 20 y 25 vehículos"
    ],
    "dudas": []
-  }
+  },
+  "como_ir": [
+   {
+    "t": "Cómo ir",
+    "l": [
+     "Por tu cuenta, con tu flota."
+    ]
+   },
+   {
+    "t": "Lo que pide",
+    "l": [
+     "Las rutas del anuncio piden entre 20 y 25 vehículos"
+    ]
+   },
+   {
+    "t": "Antes de decidir",
+    "l": [
+     "Comprueba en el pliego la solvencia que exige y la garantía que hay que dejar."
+    ]
+   },
+   {
+    "t": "Calendario",
+    "l": [
+     "Quedan 21 días. Decide esta semana si vas."
+    ]
+   }
+  ]
  },
  {
   "caso": "Trabaja en toda la comunidad",
@@ -580,7 +711,33 @@
     "Las rutas del anuncio piden entre 20 y 25 vehículos"
    ],
    "dudas": []
-  }
+  },
+  "como_ir": [
+   {
+    "t": "Cómo ir",
+    "l": [
+     "Por tu cuenta, con tu flota."
+    ]
+   },
+   {
+    "t": "Lo que pide",
+    "l": [
+     "Las rutas del anuncio piden entre 20 y 25 vehículos"
+    ]
+   },
+   {
+    "t": "Antes de decidir",
+    "l": [
+     "Comprueba en el pliego la solvencia que exige y la garantía que hay que dejar."
+    ]
+   },
+   {
+    "t": "Calendario",
+    "l": [
+     "Quedan 21 días. Decide esta semana si vas."
+    ]
+   }
+  ]
  },
  {
   "caso": "El anuncio no dice la provincia",
@@ -633,7 +790,34 @@
    "dudas": [
     "El anuncio no dice la provincia"
    ]
-  }
+  },
+  "como_ir": [
+   {
+    "t": "Cómo ir",
+    "l": [
+     "Por tu cuenta, con tu flota."
+    ]
+   },
+   {
+    "t": "Lo que pide",
+    "l": [
+     "Las rutas del anuncio piden entre 20 y 25 vehículos"
+    ]
+   },
+   {
+    "t": "Antes de decidir",
+    "l": [
+     "El anuncio no dice la provincia.",
+     "Comprueba en el pliego la solvencia que exige y la garantía que hay que dejar."
+    ]
+   },
+   {
+    "t": "Calendario",
+    "l": [
+     "Quedan 21 días. Decide esta semana si vas."
+    ]
+   }
+  ]
  },
  {
   "caso": "El anuncio no dice dónde",
@@ -685,7 +869,34 @@
    "dudas": [
     "El anuncio no dice dónde se trabaja"
    ]
-  }
+  },
+  "como_ir": [
+   {
+    "t": "Cómo ir",
+    "l": [
+     "Por tu cuenta, con tu flota."
+    ]
+   },
+   {
+    "t": "Lo que pide",
+    "l": [
+     "Las rutas del anuncio piden entre 20 y 25 vehículos"
+    ]
+   },
+   {
+    "t": "Antes de decidir",
+    "l": [
+     "El anuncio no dice dónde se trabaja.",
+     "Comprueba en el pliego la solvencia que exige y la garantía que hay que dejar."
+    ]
+   },
+   {
+    "t": "Calendario",
+    "l": [
+     "Quedan 21 días. Decide esta semana si vas."
+    ]
+   }
+  ]
  },
  {
   "caso": "Toda España",
@@ -738,7 +949,34 @@
    "dudas": [
     "Mira en el pliego en qué zonas se trabaja"
    ]
-  }
+  },
+  "como_ir": [
+   {
+    "t": "Cómo ir",
+    "l": [
+     "Por tu cuenta, con tu flota."
+    ]
+   },
+   {
+    "t": "Lo que pide",
+    "l": [
+     "Las rutas del anuncio piden entre 20 y 25 vehículos"
+    ]
+   },
+   {
+    "t": "Antes de decidir",
+    "l": [
+     "Mira en el pliego en qué zonas se trabaja.",
+     "Comprueba en el pliego la solvencia que exige y la garantía que hay que dejar."
+    ]
+   },
+   {
+    "t": "Calendario",
+    "l": [
+     "Quedan 21 días. Decide esta semana si vas."
+    ]
+   }
+  ]
  },
  {
   "caso": "Siete lotes: a uno pequeño le caben cuatro",
@@ -827,7 +1065,34 @@
    "dudas": [
     "Puedes ir justo: cuenta solo los vehículos que tengas libres a esas horas"
    ]
-  }
+  },
+  "como_ir": [
+   {
+    "t": "Cómo ir",
+    "l": [
+     "Son 7 lotes y tu flota alcanza para 4, de uno en uno. Elige los que cubras sin quitar vehículos de otros servicios."
+    ]
+   },
+   {
+    "t": "Lo que pide",
+    "l": [
+     "El lote mayor es de 3.000.000 €, según el anuncio."
+    ]
+   },
+   {
+    "t": "Antes de decidir",
+    "l": [
+     "Puedes ir justo: cuenta solo los vehículos que tengas libres a esas horas.",
+     "Comprueba en el pliego la solvencia que exige y la garantía que hay que dejar."
+    ]
+   },
+   {
+    "t": "Calendario",
+    "l": [
+     "Quedan 21 días. Decide esta semana si vas."
+    ]
+   }
+  ]
  },
  {
   "caso": "Varios lotes y ninguno le cabe",
@@ -954,7 +1219,34 @@
    "dudas": [
     "Puedes ir justo: cuenta solo los vehículos que tengas libres a esas horas"
    ]
-  }
+  },
+  "como_ir": [
+   {
+    "t": "Cómo ir",
+    "l": [
+     "Por tu cuenta, con tu flota."
+    ]
+   },
+   {
+    "t": "Lo que pide",
+    "l": [
+     "Por su importe, calculamos que pide entre 200 y 240 vehículos"
+    ]
+   },
+   {
+    "t": "Antes de decidir",
+    "l": [
+     "Puedes ir justo: cuenta solo los vehículos que tengas libres a esas horas.",
+     "Comprueba en el pliego la solvencia que exige y la garantía que hay que dejar."
+    ]
+   },
+   {
+    "t": "Calendario",
+    "l": [
+     "Quedan 21 días. Decide esta semana si vas."
+    ]
+   }
+  ]
  },
  {
   "caso": "Sin decir la flota",
@@ -1009,7 +1301,34 @@
    "dudas": [
     "Dinos cuántos vehículos tienes y te diremos si te cabe"
    ]
-  }
+  },
+  "como_ir": [
+   {
+    "t": "Cómo ir",
+    "l": [
+     "Por tu cuenta, con tu flota."
+    ]
+   },
+   {
+    "t": "Lo que pide",
+    "l": [
+     "El anuncio no lo detalla: está en el pliego."
+    ]
+   },
+   {
+    "t": "Antes de decidir",
+    "l": [
+     "Dinos cuántos vehículos tienes y te diremos si te cabe.",
+     "Comprueba en el pliego la solvencia que exige y la garantía que hay que dejar."
+    ]
+   },
+   {
+    "t": "Calendario",
+    "l": [
+     "Quedan 21 días. Decide esta semana si vas."
+    ]
+   }
+  ]
  },
  {
   "caso": "Sin capacidad en el anuncio",
@@ -1063,7 +1382,34 @@
    "dudas": [
     "El anuncio no permite saber cuántos vehículos hacen falta"
    ]
-  }
+  },
+  "como_ir": [
+   {
+    "t": "Cómo ir",
+    "l": [
+     "Por tu cuenta, con tu flota."
+    ]
+   },
+   {
+    "t": "Lo que pide",
+    "l": [
+     "El anuncio no lo detalla: está en el pliego."
+    ]
+   },
+   {
+    "t": "Antes de decidir",
+    "l": [
+     "El anuncio no permite saber cuántos vehículos hacen falta.",
+     "Comprueba en el pliego la solvencia que exige y la garantía que hay que dejar."
+    ]
+   },
+   {
+    "t": "Calendario",
+    "l": [
+     "Quedan 21 días. Decide esta semana si vas."
+    ]
+   }
+  ]
  },
  {
   "caso": "Otra actividad",
@@ -1171,7 +1517,33 @@
     "Las rutas del anuncio piden entre 20 y 25 vehículos"
    ],
    "dudas": []
-  }
+  },
+  "como_ir": [
+   {
+    "t": "Cómo ir",
+    "l": [
+     "Por tu cuenta, con tu flota."
+    ]
+   },
+   {
+    "t": "Lo que pide",
+    "l": [
+     "Las rutas del anuncio piden entre 20 y 25 vehículos"
+    ]
+   },
+   {
+    "t": "Antes de decidir",
+    "l": [
+     "Comprueba en el pliego la solvencia que exige y la garantía que hay que dejar."
+    ]
+   },
+   {
+    "t": "Calendario",
+    "l": [
+     "Quedan 21 días. Decide esta semana si vas."
+    ]
+   }
+  ]
  },
  {
   "caso": "Adaptado sin saber si los tiene",
@@ -1230,7 +1602,34 @@
    "dudas": [
     "Pide vehículos adaptados: comprueba que tienes los que hacen falta"
    ]
-  }
+  },
+  "como_ir": [
+   {
+    "t": "Cómo ir",
+    "l": [
+     "Por tu cuenta, con tu flota."
+    ]
+   },
+   {
+    "t": "Lo que pide",
+    "l": [
+     "Las rutas del anuncio piden entre 20 y 25 vehículos"
+    ]
+   },
+   {
+    "t": "Antes de decidir",
+    "l": [
+     "Pide vehículos adaptados: comprueba que tienes los que hacen falta.",
+     "Comprueba en el pliego la solvencia que exige y la garantía que hay que dejar."
+    ]
+   },
+   {
+    "t": "Calendario",
+    "l": [
+     "Quedan 21 días. Decide esta semana si vas."
+    ]
+   }
+  ]
  },
  {
   "caso": "Adaptado y no los tiene",
@@ -1376,7 +1775,33 @@
     "Es en Barcelona, tu provincia"
    ],
    "dudas": []
-  }
+  },
+  "como_ir": [
+   {
+    "t": "Cómo ir",
+    "l": [
+     "Por tu cuenta, si cumples la solvencia que pide el pliego. Si no llegas, con otra empresa en UTE."
+    ]
+   },
+   {
+    "t": "Lo que pide",
+    "l": [
+     "El anuncio no lo detalla: está en el pliego."
+    ]
+   },
+   {
+    "t": "Antes de decidir",
+    "l": [
+     "Comprueba en el pliego la solvencia que exige y la garantía que hay que dejar."
+    ]
+   },
+   {
+    "t": "Calendario",
+    "l": [
+     "Quedan 21 días. Decide esta semana si vas."
+    ]
+   }
+  ]
  },
  {
   "caso": "Ayuda para autobús, en su comunidad",
@@ -1424,7 +1849,34 @@
    "dudas": [
     "El anuncio no dice la provincia"
    ]
-  }
+  },
+  "como_ir": [
+   {
+    "t": "Cómo ir",
+    "l": [
+     "Se pide, no se compite por precio: lee quién puede pedirla y qué gastos cubre."
+    ]
+   },
+   {
+    "t": "Lo que pide",
+    "l": [
+     "El anuncio no lo detalla: está en el pliego."
+    ]
+   },
+   {
+    "t": "Antes de decidir",
+    "l": [
+     "El anuncio no dice la provincia.",
+     "Comprueba en el pliego la solvencia que exige y la garantía que hay que dejar."
+    ]
+   },
+   {
+    "t": "Calendario",
+    "l": [
+     "Quedan 21 días. Decide esta semana si vas."
+    ]
+   }
+  ]
  },
  {
   "caso": "Ayuda lejos: nunca",
@@ -1537,6 +1989,380 @@
    ],
    "dudas": [
     "Es un acuerdo marco: entrar no garantiza trabajo"
+   ]
+  },
+  "como_ir": [
+   {
+    "t": "Cómo ir",
+    "l": [
+     "Por tu cuenta, con tu flota."
+    ]
+   },
+   {
+    "t": "Lo que pide",
+    "l": [
+     "Las rutas del anuncio piden entre 20 y 25 vehículos"
+    ]
+   },
+   {
+    "t": "Antes de decidir",
+    "l": [
+     "Es un acuerdo marco: entrar no garantiza trabajo.",
+     "Comprueba en el pliego la solvencia que exige y la garantía que hay que dejar."
+    ]
+   },
+   {
+    "t": "Calendario",
+    "l": [
+     "Quedan 21 días. Decide esta semana si vas."
+    ]
+   }
+  ]
+ },
+ {
+  "caso": "Sistema de transporte a demanda: taxis compartidos lejos de casa, con un operador",
+  "perfil": {
+   "actividades": [
+    "sistemas_demanda",
+    "consultoria"
+   ],
+   "provincias": [
+    "Granada"
+   ],
+   "comunidades": [],
+   "vehiculos": null,
+   "adaptados": null,
+   "ute": true,
+   "toda_espana": true
+  },
+  "oportunidad": {
+   "comunidad": "Canarias",
+   "parecidos": null,
+   "necesita": {
+    "sector": "taxi",
+    "actividad": "demanda",
+    "a_demanda": true,
+    "capacidad": null,
+    "adaptados": true,
+    "provincias": [
+     "Santa Cruz de Tenerife"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Las Palmas"
+    ],
+    "lotes": 1,
+    "importe_lote": 265202.08,
+    "anos": 2,
+    "marco": true
+   }
+  },
+  "encaje": {
+   "veredicto": "ute",
+   "por": null,
+   "cerca": 1,
+   "faltan": 0,
+   "motivos": [
+    "Tiene transporte a demanda: tú pones el sistema, no los vehículos",
+    "Es en Santa Cruz de Tenerife, y trabajas en toda España",
+    "El transporte lo pone un operador: id juntos en UTE o como su proveedor"
+   ],
+   "dudas": [
+    "Mira en el pliego si pide un sistema de reservas y si deja que lo ponga otra empresa",
+    "Es un acuerdo marco: entrar no garantiza trabajo"
+   ]
+  },
+  "como_ir": [
+   {
+    "t": "Cómo ir",
+    "l": [
+     "Con un operador que ponga los vehículos, el personal y la autorización. Tú pones el sistema: reservas, reparto y seguimiento.",
+     "En UTE respondéis los dos ante la administración; como su proveedor, responde él. Acordadlo por escrito antes de preparar nada."
+    ]
+   },
+   {
+    "t": "Lo que pide",
+    "l": [
+     "Dura 2 años, según el anuncio.",
+     "Vehículos adaptados."
+    ]
+   },
+   {
+    "t": "Antes de decidir",
+    "l": [
+     "Mira en el pliego si pide un sistema de reservas y si deja que lo ponga otra empresa.",
+     "Es un acuerdo marco: entrar no garantiza trabajo.",
+     "Comprueba en el pliego la solvencia que exige y la garantía que hay que dejar."
+    ]
+   },
+   {
+    "t": "Calendario",
+    "l": [
+     "Quedan 21 días. Decide esta semana si vas."
+    ]
+   }
+  ]
+ },
+ {
+  "caso": "Sistema de transporte a demanda: urbano que lleva una parte a demanda, sin pedirle vehículos",
+  "perfil": {
+   "actividades": [
+    "sistemas_demanda",
+    "consultoria"
+   ],
+   "provincias": [
+    "Granada"
+   ],
+   "comunidades": [],
+   "vehiculos": null,
+   "adaptados": null,
+   "ute": true,
+   "toda_espana": true
+  },
+  "oportunidad": {
+   "comunidad": "Comunitat Valenciana",
+   "parecidos": null,
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "publico",
+    "a_demanda": true,
+    "capacidad": {
+     "min": 4,
+     "max": 9,
+     "de": "estimado"
+    },
+    "adaptados": false,
+    "provincias": [
+     "Alicante / Alacant"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [],
+    "lotes": 1,
+    "importe_lote": 265202.08,
+    "anos": 2,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "ute",
+   "por": null,
+   "cerca": 1,
+   "faltan": 0,
+   "motivos": [
+    "Tiene transporte a demanda: tú pones el sistema, no los vehículos",
+    "Es en Alicante / Alacant, y trabajas en toda España",
+    "El transporte lo pone un operador: id juntos en UTE o como su proveedor"
+   ],
+   "dudas": [
+    "Mira en el pliego si pide un sistema de reservas y si deja que lo ponga otra empresa"
+   ]
+  },
+  "como_ir": [
+   {
+    "t": "Cómo ir",
+    "l": [
+     "Con un operador que ponga los vehículos, el personal y la autorización. Tú pones el sistema: reservas, reparto y seguimiento.",
+     "En UTE respondéis los dos ante la administración; como su proveedor, responde él. Acordadlo por escrito antes de preparar nada."
+    ]
+   },
+   {
+    "t": "Lo que pide",
+    "l": [
+     "Dura 2 años, según el anuncio."
+    ]
+   },
+   {
+    "t": "Antes de decidir",
+    "l": [
+     "Mira en el pliego si pide un sistema de reservas y si deja que lo ponga otra empresa.",
+     "Comprueba en el pliego la solvencia que exige y la garantía que hay que dejar."
+    ]
+   },
+   {
+    "t": "Calendario",
+    "l": [
+     "Quedan 21 días. Decide esta semana si vas."
+    ]
+   }
+  ]
+ },
+ {
+  "caso": "Sistema de transporte a demanda: un urbano sin parte a demanda no es para él",
+  "perfil": {
+   "actividades": [
+    "sistemas_demanda",
+    "consultoria"
+   ],
+   "provincias": [
+    "Granada"
+   ],
+   "comunidades": [],
+   "vehiculos": null,
+   "adaptados": null,
+   "ute": true,
+   "toda_espana": true
+  },
+  "oportunidad": {
+   "comunidad": "Comunitat Valenciana",
+   "parecidos": null,
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "publico",
+    "a_demanda": false,
+    "capacidad": {
+     "min": 4,
+     "max": 9,
+     "de": "estimado"
+    },
+    "adaptados": false,
+    "provincias": [
+     "Alicante / Alacant"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [],
+    "lotes": 1,
+    "importe_lote": 265202.08,
+    "anos": 2,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "no",
+   "por": "actividad",
+   "cerca": 0,
+   "faltan": 0,
+   "motivos": [],
+   "dudas": []
+  }
+ },
+ {
+  "caso": "Consultora que trabaja en toda España: un estudio de movilidad en Lugo",
+  "perfil": {
+   "actividades": [
+    "sistemas_demanda",
+    "consultoria"
+   ],
+   "provincias": [
+    "Granada"
+   ],
+   "comunidades": [],
+   "vehiculos": null,
+   "adaptados": null,
+   "ute": true,
+   "toda_espana": true
+  },
+  "oportunidad": {
+   "comunidad": "Galicia",
+   "parecidos": null,
+   "necesita": {
+    "sector": "consultoria",
+    "actividad": "consultoria",
+    "a_demanda": false,
+    "capacidad": null,
+    "adaptados": false,
+    "provincias": [
+     "Lugo"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [],
+    "lotes": 1,
+    "importe_lote": 265202.08,
+    "anos": 2,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "para_ti",
+   "por": null,
+   "cerca": 1,
+   "faltan": 0,
+   "motivos": [
+    "Es de consultoría, lo tuyo",
+    "Es en Lugo, y trabajas en toda España"
+   ],
+   "dudas": []
+  },
+  "como_ir": [
+   {
+    "t": "Cómo ir",
+    "l": [
+     "Por tu cuenta, si cumples la solvencia que pide el pliego. Si no llegas, con otra empresa en UTE."
+    ]
+   },
+   {
+    "t": "Lo que pide",
+    "l": [
+     "Dura 2 años, según el anuncio."
+    ]
+   },
+   {
+    "t": "Antes de decidir",
+    "l": [
+     "Comprueba en el pliego la solvencia que exige y la garantía que hay que dejar."
+    ]
+   },
+   {
+    "t": "Calendario",
+    "l": [
+     "Quedan 21 días. Decide esta semana si vas."
+    ]
+   }
+  ]
+ },
+ {
+  "caso": "Sin decir que trabaja en toda España, lo lejano sigue sin salir",
+  "perfil": {
+   "actividades": [
+    "sistemas_demanda",
+    "consultoria"
+   ],
+   "provincias": [
+    "Granada"
+   ],
+   "comunidades": [],
+   "vehiculos": null,
+   "adaptados": null,
+   "ute": true,
+   "toda_espana": false
+  },
+  "oportunidad": {
+   "comunidad": "Canarias",
+   "parecidos": null,
+   "necesita": {
+    "sector": "autobus",
+    "actividad": "demanda",
+    "a_demanda": true,
+    "capacidad": null,
+    "adaptados": false,
+    "provincias": [
+     "Santa Cruz de Tenerife"
+    ],
+    "provincia_segura": true,
+    "toda_espana": false,
+    "vecinas": [
+     "Las Palmas"
+    ],
+    "lotes": 1,
+    "importe_lote": 265202.08,
+    "anos": 2,
+    "marco": false
+   }
+  },
+  "encaje": {
+   "veredicto": "no",
+   "por": "lejos",
+   "cerca": 0,
+   "faltan": 0,
+   "motivos": [
+    "Tiene transporte a demanda: tú pones el sistema, no los vehículos",
+    "Es en Santa Cruz de Tenerife, lejos de donde trabajas"
+   ],
+   "dudas": [
+    "Mira en el pliego si pide un sistema de reservas y si deja que lo ponga otra empresa"
    ]
   }
  }
