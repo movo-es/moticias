@@ -12,6 +12,7 @@
  "doc_ref": "BOE-A-2026-23531",
  "event_date": "2026-11-10",
  "featured": 0,
+ "fiabilidad": "primaria",
  "firma_motivo": "las noticias las firma la redacción",
  "geo": {
   "lat": 40.4168,
@@ -27,6 +28,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Aviones,_San_Pablo_Airport,_Sevilla,_Espa%C3%B1a,_2015.JPG",
   "src": "img/aeropuerto-sevilla-iberia-vueling.jpg"
  },
+ "importancia": 4,
+ "importancia_agente": 4,
  "key_data": [
   {
    "label": "Direcciones de seguridad",
@@ -62,7 +65,11 @@
  "key_fact": "6 direcciones de seguridad (art. 28.2 del Estatuto de AESA, en la redacción del Real Decreto 466/2026)",
  "kicker": "Organismos · Aviación civil",
  "kind": "noticia",
+ "medio": "aire",
  "modo": "aire",
+ "modos": [
+  "aerolineas"
+ ],
  "next": "Falta saber quién dirigirá la Dirección de Seguridad de Aeronaves, que encabezaba Elena Carrera, y cómo se reparten los expedientes abiertos entre las dos direcciones; el estatuto reformado prevé además un contrato de gestión plurianual con objetivos para la agencia.",
  "published_at": "2026-11-12T07:24:34+01:00",
  "published_time": "07:24",
@@ -72,6 +79,7 @@
  "review_note": "Rutinaria: se apoya en tres disposiciones del BOE leídas en esta sesión (nombramientos, convocatoria y Real Decreto 466/2026); informa de nombramientos públicos sin atribuir conductas y omite la valoración de las candidaturas no seleccionadas.",
  "risk": "rutinaria",
  "section": "aire",
+ "seo_title": "AESA separa supervisión de operaciones aéreas y aeronaves",
  "sources": [
   {
    "accessed": "2026-11-12",
@@ -176,14 +184,7 @@
    "text": "El BOE publica los nombramientos"
   }
  ],
- "title": "AESA separa la supervisión de las operaciones aéreas de la de aeronaves y nombra a sus nuevos directores",
- "why": "Cambia el interlocutor de seguridad de los operadores aéreos: la operación y el personal de vuelo pasan a una dirección propia, separada de la aeronavegabilidad, y con ella la instrucción de los expedientes sancionadores de esa materia.",
  "tipo_contenido": "noticia",
- "medio": "aire",
- "modos": [
-  "aerolineas"
- ],
- "importancia_agente": 4,
- "fiabilidad": "primaria",
- "importancia": 4
+ "title": "AESA separa la supervisión de las operaciones aéreas de la de aeronaves y nombra a sus nuevos directores",
+ "why": "Cambia el interlocutor de seguridad de los operadores aéreos: la operación y el personal de vuelo pasan a una dirección propia, separada de la aeronavegabilidad, y con ella la instrucción de los expedientes sancionadores de esa materia."
 }

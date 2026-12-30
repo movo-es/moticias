@@ -5,6 +5,8 @@
  "date": "2026-11-04",
  "event_date": "2026-11-03",
  "featured": 0,
+ "fecha_limite": "2026-11-10",
+ "fiabilidad": "primaria",
  "geo": {
   "lat": 40.4068,
   "lon": -3.6894,
@@ -19,6 +21,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:AVE_en_Sevilla,_en_la_estaci%C3%B3n_de_Santa_Justa,_tren_Serie_100_de_Renfe.JPG",
   "src": "img/ave-santa-justa-sevilla.jpg"
  },
+ "importancia": 4,
+ "importancia_agente": 4,
  "key_data": [
   {
    "label": "Víctimas mortales en Urda",
@@ -64,9 +68,28 @@
  "key_fact": "170 caídas del LZB en el corredor Madrid–Sevilla entre el 1 de enero y el 28 de octubre de 2026, según el ministro Óscar Puente (30-10-2026)",
  "kicker": "Seguridad ferroviaria · Alta velocidad",
  "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
  "next": "Transportes ha pedido al Tribunal de Instancia de Orgaz permiso para reconstruir unos 400 metros de vía y prevé reabrir en un máximo de diez días desde la autorización, con menos trenes y composiciones dobles; Renfe no vende billetes hasta el 13 de diciembre. La AESF debe iniciar de inmediato la auditoría que actualiza la de noviembre de 2025. El ERTMS N2 entraría en servicio a comienzos de 2027. La modificación del artículo 38 del RD 929/2020 requiere un real decreto con audiencia pública y Consejo de Estado. Las elecciones del 29 de noviembre dejan la ejecución en manos de un Gobierno en funciones y de un ministro aún sin nombrar.",
  "published_at": "2026-11-04T07:30:00+01:00",
  "published_time": "07:30",
+ "relacionadas": [
+  {
+   "id": "cuatro-dias-de-huelga-en-enero-en-logista-leganes-n7vd",
+   "titulo": "CCOO convoca cuatro días de huelga en enero en el almacén de tabaco de Logista en Leganés"
+  },
+  {
+   "id": "real-decreto-ley-ayudas-urda-tope-precios",
+   "titulo": "Decreto-ley de Urda: 30 millones en ayudas y tope de precios al transporte alternativo"
+  },
+  {
+   "id": "renfe-consigna-lzb-40kmh-aitat-urda",
+   "titulo": "Renfe anula en horas su consigna de 40 km/h ante fallos del LZB en plena investigación"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Operadores de alta velocidad del corredor Madrid–Andalucía, reguladores de circulación y maquinistas, fabricantes de señalización y material rodante, agencias de viajes y turoperadores con reservas en el corredor, y compañías aéreas y de autobús que absorben la demanda desviada.",
  "revised_at": "2026-11-04T16:25:00+01:00",
@@ -169,11 +192,23 @@
    "url": "https://www.vozpopuli.com/espana/primer-informe-del-accidente-ferroviario-de-urda-la-colision-se-produjo-a-una-velocidad-de-entre-160-y-200-kmh.html"
   }
  ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
  "subsector": "ferrocarril",
  "subtitle": "Ocho medidas; la línea reabrirá con menos frecuencias hasta la auditoría de la AESF y la puesta en servicio del ERTMS N2, prevista a inicios de 2027",
  "summary": "El Consejo de Ministros recibió el 3 de noviembre un informe de Transportes con ocho medidas de seguridad para la alta velocidad tras el alcance de Urda (69 muertos): nuevo software en los CRC con alertas y libro electrónico de telefonemas; agente de IA y gemelo digital; terminar el ERTMS N2 en Madrid–Sevilla con auditoría extraordinaria de la AESF; validación de las decisiones en degradado por al menos dos reguladores; revisión normativa; estudio de seguridad pasiva en los coches; refuerzo de plantillas y cambio del artículo 38 del RD 929/2020; y formación. La línea reabrirá con menos trenes y composiciones dobles hasta comienzos de 2027. Esa noche dimitió el ministro Óscar Puente.",
  "tags": [
   "ferrocarril"
+ ],
+ "temas": [
+  "seguridad",
+  "regulacion"
+ ],
+ "territorios": [
+  "andalucia",
+  "madrid",
+  "castilla-la-mancha",
+  "estado"
  ],
  "timeline": [
   {
@@ -221,28 +256,7 @@
    "text": "Puesta en servicio prevista del ERTMS N2 y cierre de la auditoría extraordinaria de la AESF"
   }
  ],
- "title": "Plan de seguridad en alta velocidad: doble validación en el CRC y menos trenes a Sevilla",
- "why": "Es la primera respuesta normativa del Gobierno a dos accidentes con 115 muertos en nueve meses y cambia reglas operativas de fondo: la doble validación humana en situación degradada altera la práctica de los CRC, y la modificación del artículo 38 del RDSOIF afecta a los descansos de los reguladores. El recorte de frecuencias en la línea más antigua de la red, hasta comienzos de 2027, reduce la oferta de Renfe, Iryo y Ouigo en pleno conflicto laboral y con los cánones de Adif en discusión.",
- "modo": "tierra",
- "submodo": "ferrocarril",
- "temas": [
-  "seguridad",
-  "regulacion"
- ],
- "territorios": [
-  "andalucia",
-  "madrid",
-  "castilla-la-mancha",
-  "estado"
- ],
  "tipo_contenido": "noticia",
- "status": "publicado",
- "medio": "tierra",
- "modos": [
-  "tren-viajeros"
- ],
- "importancia_agente": 4,
- "fiabilidad": "primaria",
- "fecha_limite": "2026-11-10",
- "importancia": 4
+ "title": "Plan de seguridad en alta velocidad: doble validación en el CRC y menos trenes a Sevilla",
+ "why": "Es la primera respuesta normativa del Gobierno a dos accidentes con 115 muertos en nueve meses y cambia reglas operativas de fondo: la doble validación humana en situación degradada altera la práctica de los CRC, y la modificación del artículo 38 del RDSOIF afecta a los descansos de los reguladores. El recorte de frecuencias en la línea más antigua de la red, hasta comienzos de 2027, reduce la oferta de Renfe, Iryo y Ouigo en pleno conflicto laboral y con los cánones de Adif en discusión."
 }

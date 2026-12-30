@@ -76,6 +76,20 @@
  "origen": "gestor",
  "published_at": "2026-12-19T11:27:06+01:00",
  "published_time": "11:27",
+ "relacionadas": [
+  {
+   "id": "aena-licita-soporte-control-pasaportes-ees-27-millones",
+   "titulo": "Aena licita por 27,2 millones auxiliares para el control de pasaportes del sistema EES"
+  },
+  {
+   "id": "aire-amenazas-bomba-vuelos-europa-murcia",
+   "titulo": "Una oleada de falsas amenazas de bomba desvía y retiene vuelos en Europa, uno en Murcia"
+  },
+  {
+   "id": "fedex-amplia-instalaciones-carga-aerea-madrid-barajas",
+   "titulo": "FedEx amplía a más de 4.500 m² su superficie en la zona de carga de Barajas"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Aerolíneas, agentes de asistencia en tierra, gestores aeroportuarios, turoperadores con Canarias, gestores de viajes de empresa y responsables de relaciones laborales.",
  "review_note": "Crítica: conflicto laboral con empresa y sindicatos con nombre; los motivos son la versión sindical y no consta respuesta de Saerco en las fuentes abiertas. Fuente primaria: resoluciones de la Secretaría de Estado de 30-11 y 28-9-2026. Los porcentajes salen de las tablas de la resolución; los de Sevilla y Fuerteventura se contrastaron además con prensa y coinciden. El encargo no traía el alcance: confirmado, ocho torres.",

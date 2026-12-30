@@ -18,11 +18,11 @@
  },
  "id": "hecho-en-europa-autobuses-electricos-compra-publica-k7wd",
  "image": {
-  "src": "img/tmb-irizar-ie-tram-h16.jpg",
   "alt": "Autobús eléctrico Irizar ie tram en la línea H16 de Barcelona",
   "credit": "Oleksandr Dede",
   "license": "CC BY-SA 4.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Barcelona,_Irizar_ie_tram_18m_%C4%8D._8539.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Barcelona,_Irizar_ie_tram_18m_%C4%8D._8539.jpg",
+  "src": "img/tmb-irizar-ie-tram-h16.jpg"
  },
  "importancia": 4,
  "importancia_agente": 4,
@@ -70,6 +70,20 @@
  "origen": "gestor",
  "published_at": "2026-12-22T07:20:00+01:00",
  "published_time": "15:07",
+ "relacionadas": [
+  {
+   "id": "transportes-licita-por-73-millones-el-autobus-madrid-valenci-jk8t",
+   "titulo": "Transportes licita por 73 millones el autobús Madrid–Valencia, tercer contrato del nuevo mapa concesional"
+  },
+  {
+   "id": "el-gobierno-aprueba-los-31-corredores-que-faltaban-del-mapa-q7ze",
+   "titulo": "El Gobierno aprueba los 31 corredores que faltaban del mapa del autobús, con 180 millones hasta 2041"
+  },
+  {
+   "id": "consulta-ce-simplificacion-transporte-carretera-omnibus",
+   "titulo": "Bruselas abre consulta sobre el ómnibus de simplificación del transporte por carretera"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Responsables de compras de flotas urbanas, autoridades de transporte que preparan concesiones, operadores de autobús, fabricantes, carroceros y proveedores de baterías.",
  "review_note": "Los requisitos proceden de la propuesta de la Comisión y sus anexos y del texto del Consejo de 16 de diciembre, que es un borrador de negociación con correcciones a la vista. La posición del Parlamento se toma de resúmenes de prensa especializada; no se ha podido consultar su articulado, y por eso no se dan sus plazos para autobuses. La lectura sobre el control de las empresas y sobre las concesiones es de MOTICIAS. El anuncio de Palma contiene importes que no cuadran entre sí y no se reproducen.",

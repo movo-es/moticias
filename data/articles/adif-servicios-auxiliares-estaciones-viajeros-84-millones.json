@@ -5,6 +5,7 @@
  "date": "2026-11-04",
  "event_date": "2026-11-03",
  "featured": 0,
+ "fiabilidad": "primaria",
  "geo": {
   "lat": 40.4068,
   "lon": -3.6894,
@@ -19,6 +20,8 @@
   "source": "https://www.flickr.com/photos/66926737@N08/27534551896",
   "src": "img/atocha.jpg"
  },
+ "importancia": 3,
+ "importancia_agente": 3,
  "key_data": [
   {
    "label": "Valor estimado corregido",
@@ -64,6 +67,11 @@
  "key_fact": "Valor estimado corregido: 84.854.663,97 euros",
  "kicker": "Contratación · Estaciones",
  "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
  "next": "Ofertas hasta las 10:00 del 16 de noviembre de 2026 en la plataforma de licitación electrónica de Adif; apertura económica el 10 de diciembre. Los pliegos pueden recurrirse ante el TACRC en quince días hábiles. La adjudicación y formalización de los catorce lotes deben cerrarse antes del 28 de febrero de 2027, fin de la prórroga extraordinaria.",
  "published_at": "2026-11-04T07:30:00+01:00",
  "published_time": "07:30",
@@ -71,6 +79,7 @@
  "relevance_for": "Empresas de servicios auxiliares y facility services, operadores ferroviarios que usan las estaciones de Adif, sindicatos del sector de servicios y viajeros de la red.",
  "revised_at": "2026-11-04T16:25:00+01:00",
  "section": "licitaciones",
+ "seo_title": "Adif corrige a 84,9 millones la licitación de estaciones",
  "sources": [
   {
    "accessed": "2026-11-04",
@@ -153,11 +162,21 @@
    "url": "https://www.bolsamania.com/noticias/empresas/economiaempresas--adif-adjudica-a-ferrovial-acciona-y-salzillo-el-servicio-en-estaciones-por-237-millones-de-euros--8149890.html"
   }
  ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
  "subsector": "ferrocarril",
  "subtitle": "Una corrección de errores publicada el 3 de noviembre actualiza el valor estimado de la licitación publicada el 20 de octubre",
  "summary": "El BOE del 3 de noviembre corrige el valor estimado del contrato de Adif de servicios externos auxiliares y complementarios en estaciones de viajeros (expediente 2.26/30108.0128): de 84.644.891,13 a 84.854.663,97 euros, la cifra que ya figuraba en el DOUE desde el 15 de octubre. Son catorce lotes por subdirecciones y jefaturas de estaciones, 36 meses y ofertas hasta el 16 de noviembre. Es el segundo intento del año: Adif desistió en mayo de la licitación de febrero, de 71,43 millones, tras un recurso sindical contra la información de subrogación. Los contratos vigentes están prorrogados hasta el 28 de febrero de 2027.",
  "tags": [
   "ferrocarril"
+ ],
+ "temas": [
+  "concesiones",
+  "regulacion"
+ ],
+ "territorios": [
+  "madrid",
+  "estado"
  ],
  "timeline": [
   {
@@ -201,25 +220,7 @@
    "text": "Fin de la prórroga extraordinaria de los contratos vigentes"
   }
  ],
- "title": "Adif eleva a 84,9 millones el contrato de servicios auxiliares en estaciones de viajeros",
- "why": "El contrato fija quién atiende presencialmente las estaciones de Adif —apertura y cierre, información, control de accesos— durante tres años. Su valor se ha multiplicado por 2,65 desde 2021 y la licitación llega con el reloj en contra: los contratos vigentes vencen, ya prorrogados, el 28 de febrero de 2027. La corrección solo alinea el BOE con el DOUE y no altera plazos ni pliegos.",
- "modo": "tierra",
- "submodo": "ferrocarril",
- "temas": [
-  "concesiones",
-  "regulacion"
- ],
- "territorios": [
-  "madrid",
-  "estado"
- ],
  "tipo_contenido": "noticia",
- "status": "publicado",
- "medio": "tierra",
- "modos": [
-  "tren-viajeros"
- ],
- "importancia_agente": 3,
- "fiabilidad": "primaria",
- "importancia": 3
+ "title": "Adif eleva a 84,9 millones el contrato de servicios auxiliares en estaciones de viajeros",
+ "why": "El contrato fija quién atiende presencialmente las estaciones de Adif —apertura y cierre, información, control de accesos— durante tres años. Su valor se ha multiplicado por 2,65 desde 2021 y la licitación llega con el reloj en contra: los contratos vigentes vencen, ya prorrogados, el 28 de febrero de 2027. La corrección solo alinea el BOE con el DOUE y no altera plazos ni pliegos."
 }

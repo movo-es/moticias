@@ -1,131 +1,143 @@
 {
-    "id": "visto-bueno-ambiental-para-electrificar-pulpi-aguilas-h9ks",
-    "geo": {
-        "lat": 37.4063,
-        "lon": -1.5829,
-        "place": "Águilas"
-    },
-    "why": "Es el trámite que faltaba en materia ambiental para llevar a Águilas una vía electrificada y de ancho estándar. Sin él no se puede aprobar el proyecto.",
-    "date": "2026-12-28",
-    "kind": "noticia",
-    "modo": "tierra",
-    "next": "Adif tiene que aprobar el proyecto con las condiciones de la declaración y sacar la obra a concurso. El BOE no da fecha ni presupuesto.",
-    "risk": "rutinaria",
-    "tags": [
-        "Adif",
-        "electrificación ferroviaria",
-        "ancho estándar",
-        "Águilas",
-        "Pulpí",
-        "declaración de impacto ambiental"
-    ],
-    "image": {
-        "alt": "Tren de Renfe remolcado por una locomotora diésel, junto a una pasarela metálica (imagen de archivo; no corresponde a esta línea)",
-        "src": "img/cercanias-anden.jpg",
-        "credit": "elandroid",
-        "source": "https://www.flickr.com/photos/26802171@N05/8486066863",
-        "license": "CC BY 2.0"
-    },
-    "medio": "tierra",
-    "modos": [
-        "tren-viajeros"
-    ],
-    "temas": [
-        "infraestructuras",
-        "regulacion"
-    ],
-    "title": "Visto bueno ambiental para electrificar y pasar a ancho estándar los 17 kilómetros de Pulpí a Águilas",
-    "actors": "Adif, que promueve el proyecto; la Dirección General de Calidad y Evaluación Ambiental, que firma la declaración; los ayuntamientos de Pulpí, Cuevas del Almanzora y Águilas; y la Confederación Hidrográfica del Segura.",
-    "amount": null,
-    "author": "G. Jordan",
-    "kicker": "Infraestructuras · Ferrocarril",
-    "status": "publicado",
-    "body_md": "La vía entre Pulpí (Almería) y Águilas (Murcia) ya tiene declaración de impacto ambiental para pasar al ancho estándar y electrificarse. El BOE publica hoy la [resolución](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27405), firmada el 3 de diciembre por la Dirección General de Calidad y Evaluación Ambiental. Afecta a casi 17 kilómetros de la línea Murcia Mercancías–Águilas.\n\n## La obra\n\n- La vía pasa de 1.668 a 1.435 milímetros de ancho.\n- Se instala la catenaria, con dos autotransformadores junto a la vía.\n- Los cinco túneles, que suman unos 439 metros, se ensanchan para que quepa el tendido eléctrico.\n- Diez viaductos sustituyen a los puentes antiguos. Se calculan para avenidas de agua que se dan una vez cada 500 años.\n- Habrá una pasarela peatonal junto al apeadero de Pilar de Jaravía.\n\nEl plazo previsto es de quince meses. La resolución no indica presupuesto.\n\n## El trámite\n\nEn julio de 2023, el Ministerio concluyó que el proyecto podía tener efectos importantes y exigió una evaluación completa. Adif la sacó a información pública en mayo de 2024 y pidió la declaración en diciembre de ese año. Ha tardado casi dos años en salir.\n\n## Las condiciones\n\nLa declaración obliga a buscar flora protegida antes de empezar y a vigilar los efectos después. Una de las especies que más pesan es la tortuga mora, que vive en la zona protegida de las sierras Almagrera, de los Pinos y el Aguilón. El propio estudio admite que hoy existe riesgo de que los trenes la arrollen.",
-    "doc_ref": "BOE-A-2026-27405",
-    "section": "tierra",
-    "sources": [
-        {
-            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27405",
-            "kind": "oficial",
-            "title": "Declaración de impacto ambiental del tramo Pulpí–Águilas (BOE-A-2026-27405)",
-            "outlet": "BOE",
-            "accessed": "2026-12-28",
-            "published": "2026-12-28"
-        }
-    ],
-    "submodo": "ferrocarril",
-    "summary": "El Ministerio para la Transición Ecológica ha dado el visto bueno ambiental, con condiciones, a la reforma de la vía entre Pulpí (Almería) y Águilas (Murcia). El proyecto de Adif cambia el ancho ibérico por el estándar y electrifica casi 17 kilómetros de la línea Murcia Mercancías–Águilas. Hay que ampliar cinco túneles y sustituir los puentes antiguos por diez viaductos. Las obras durarían quince meses.",
-    "campaign": null,
-    "deadline": null,
-    "featured": 0,
-    "key_data": [
-        {
-            "label": "Longitud del tramo",
-            "value": "Casi 17 km",
-            "source": "BOE-A-2026-27405, 28-12-2026"
-        },
-        {
-            "label": "Duración prevista de la obra",
-            "value": "15 meses",
-            "source": "BOE-A-2026-27405, 28-12-2026"
-        },
-        {
-            "label": "Túneles que se amplían",
-            "value": "5 (unos 439 metros)",
-            "source": "BOE-A-2026-27405, 28-12-2026"
-        },
-        {
-            "label": "Viaductos nuevos",
-            "value": "10",
-            "source": "BOE-A-2026-27405, 28-12-2026"
-        }
-    ],
-    "key_fact": "Casi 17 kilómetros, cinco túneles ampliados, diez viaductos y quince meses de obra",
-    "reg_kind": "declaración de impacto ambiental",
-    "subtitle": "El BOE de hoy publica la declaración de impacto. Adif prevé 15 meses de obra, con cinco túneles ampliados y diez viaductos en lugar de los puentes actuales",
-    "timeline": [
-        {
-            "date": "2023-07-06",
-            "text": "El Ministerio exige una evaluación ambiental completa"
-        },
-        {
-            "date": "2024-05-23",
-            "text": "Adif saca el estudio a información pública"
-        },
-        {
-            "date": "2024-12-23",
-            "text": "Adif pide la declaración de impacto ambiental"
-        },
-        {
-            "date": "2026-12-03",
-            "text": "Se firma la declaración"
-        },
-        {
-            "date": "2026-12-28",
-            "text": "La publica el BOE"
-        }
-    ],
-    "authority": "Ministerio para la Transición Ecológica y el Reto Demográfico",
-    "relevance": "MEDIA",
-    "seo_title": "Tren a Águilas: visto bueno ambiental a la electrificación",
-    "subsector": "ferrocarril",
-    "event_date": "2026-12-28",
-    "fiabilidad": "primaria",
-    "author_role": "Redactor responsable",
-    "importancia": 4,
-    "review_note": "Rutinaria: resolución leída en el BOE de hoy. No atribuye conductas a nadie.",
-    "territorios": [
-        "murcia",
-        "andalucia"
-    ],
-    "fecha_limite": null,
-    "published_at": "2026-12-28T07:44:00+01:00",
-    "relacionadas": [
-    ],
-    "relevance_for": "Constructoras, ingenierías y fabricantes de catenaria; Renfe, por el servicio con Águilas; y las comunidades de Murcia y Andalucía.",
-    "published_time": "07:44",
-    "tipo_contenido": "noticia",
-    "seo_description": "El BOE publica la declaración ambiental del tramo Pulpí–Águilas: ancho estándar, catenaria, cinco túneles, diez viaductos y quince meses de obra.",
-    "taxonomia_manual": true,
-    "importancia_agente": 4
+ "actors": "Adif, que promueve el proyecto; la Dirección General de Calidad y Evaluación Ambiental, que firma la declaración; los ayuntamientos de Pulpí, Cuevas del Almanzora y Águilas; y la Confederación Hidrográfica del Segura.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+ "body_md": "La vía entre Pulpí (Almería) y Águilas (Murcia) ya tiene declaración de impacto ambiental para pasar al ancho estándar y electrificarse. El BOE publica hoy la [resolución](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27405), firmada el 3 de diciembre por la Dirección General de Calidad y Evaluación Ambiental. Afecta a casi 17 kilómetros de la línea Murcia Mercancías–Águilas.\n\n## La obra\n\n- La vía pasa de 1.668 a 1.435 milímetros de ancho.\n- Se instala la catenaria, con dos autotransformadores junto a la vía.\n- Los cinco túneles, que suman unos 439 metros, se ensanchan para que quepa el tendido eléctrico.\n- Diez viaductos sustituyen a los puentes antiguos. Se calculan para avenidas de agua que se dan una vez cada 500 años.\n- Habrá una pasarela peatonal junto al apeadero de Pilar de Jaravía.\n\nEl plazo previsto es de quince meses. La resolución no indica presupuesto.\n\n## El trámite\n\nEn julio de 2023, el Ministerio concluyó que el proyecto podía tener efectos importantes y exigió una evaluación completa. Adif la sacó a información pública en mayo de 2024 y pidió la declaración en diciembre de ese año. Ha tardado casi dos años en salir.\n\n## Las condiciones\n\nLa declaración obliga a buscar flora protegida antes de empezar y a vigilar los efectos después. Una de las especies que más pesan es la tortuga mora, que vive en la zona protegida de las sierras Almagrera, de los Pinos y el Aguilón. El propio estudio admite que hoy existe riesgo de que los trenes la arrollen.",
+ "campaign": null,
+ "date": "2026-12-28",
+ "deadline": null,
+ "doc_ref": "BOE-A-2026-27405",
+ "event_date": "2026-12-28",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "geo": {
+  "lat": 37.4063,
+  "lon": -1.5829,
+  "place": "Águilas"
+ },
+ "id": "visto-bueno-ambiental-para-electrificar-pulpi-aguilas-h9ks",
+ "image": {
+  "alt": "Tren de Renfe remolcado por una locomotora diésel, junto a una pasarela metálica (imagen de archivo; no corresponde a esta línea)",
+  "credit": "elandroid",
+  "license": "CC BY 2.0",
+  "source": "https://www.flickr.com/photos/26802171@N05/8486066863",
+  "src": "img/cercanias-anden.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Longitud del tramo",
+   "source": "BOE-A-2026-27405, 28-12-2026",
+   "value": "Casi 17 km"
+  },
+  {
+   "label": "Duración prevista de la obra",
+   "source": "BOE-A-2026-27405, 28-12-2026",
+   "value": "15 meses"
+  },
+  {
+   "label": "Túneles que se amplían",
+   "source": "BOE-A-2026-27405, 28-12-2026",
+   "value": "5 (unos 439 metros)"
+  },
+  {
+   "label": "Viaductos nuevos",
+   "source": "BOE-A-2026-27405, 28-12-2026",
+   "value": "10"
+  }
+ ],
+ "key_fact": "Casi 17 kilómetros, cinco túneles ampliados, diez viaductos y quince meses de obra",
+ "kicker": "Infraestructuras · Ferrocarril",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
+ "next": "Adif tiene que aprobar el proyecto con las condiciones de la declaración y sacar la obra a concurso. El BOE no da fecha ni presupuesto.",
+ "published_at": "2026-12-28T07:44:00+01:00",
+ "published_time": "07:44",
+ "reg_kind": "declaración de impacto ambiental",
+ "relacionadas": [
+  {
+   "id": "adif-av-adjudica-estacion-alta-velocidad-vera-almanzora",
+   "titulo": "Adif AV adjudica por 14 millones la nueva estación de alta velocidad de Vera-Almanzora"
+  },
+  {
+   "id": "carlos-cuerpo-asume-el-despacho-de-transportes-hasta-el-29-n-x4kq",
+   "titulo": "Carlos Cuerpo asume el despacho de Transportes hasta el 29-N tras el cese de Óscar Puente"
+  },
+  {
+   "id": "el-estado-compromete-18-739-millones-con-adif-y-adif-av-hast-j2fb",
+   "titulo": "El Estado compromete 18.739 millones con Adif y Adif AV hasta 2030, un 47 % más que en el convenio anterior"
+  }
+ ],
+ "relevance": "MEDIA",
+ "relevance_for": "Constructoras, ingenierías y fabricantes de catenaria; Renfe, por el servicio con Águilas; y las comunidades de Murcia y Andalucía.",
+ "review_note": "Rutinaria: resolución leída en el BOE de hoy. No atribuye conductas a nadie.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "El BOE publica la declaración ambiental del tramo Pulpí–Águilas: ancho estándar, catenaria, cinco túneles, diez viaductos y quince meses de obra.",
+ "seo_title": "Tren a Águilas: visto bueno ambiental a la electrificación",
+ "sources": [
+  {
+   "accessed": "2026-12-28",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-12-28",
+   "title": "Declaración de impacto ambiental del tramo Pulpí–Águilas (BOE-A-2026-27405)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27405"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
+ "subsector": "ferrocarril",
+ "subtitle": "El BOE de hoy publica la declaración de impacto. Adif prevé 15 meses de obra, con cinco túneles ampliados y diez viaductos en lugar de los puentes actuales",
+ "summary": "El Ministerio para la Transición Ecológica ha dado el visto bueno ambiental, con condiciones, a la reforma de la vía entre Pulpí (Almería) y Águilas (Murcia). El proyecto de Adif cambia el ancho ibérico por el estándar y electrifica casi 17 kilómetros de la línea Murcia Mercancías–Águilas. Hay que ampliar cinco túneles y sustituir los puentes antiguos por diez viaductos. Las obras durarían quince meses.",
+ "tags": [
+  "Adif",
+  "electrificación ferroviaria",
+  "ancho estándar",
+  "Águilas",
+  "Pulpí",
+  "declaración de impacto ambiental"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras",
+  "regulacion"
+ ],
+ "territorios": [
+  "murcia",
+  "andalucia"
+ ],
+ "timeline": [
+  {
+   "date": "2023-07-06",
+   "text": "El Ministerio exige una evaluación ambiental completa"
+  },
+  {
+   "date": "2024-05-23",
+   "text": "Adif saca el estudio a información pública"
+  },
+  {
+   "date": "2024-12-23",
+   "text": "Adif pide la declaración de impacto ambiental"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Se firma la declaración"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "La publica el BOE"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Visto bueno ambiental para electrificar y pasar a ancho estándar los 17 kilómetros de Pulpí a Águilas",
+ "why": "Es el trámite que faltaba en materia ambiental para llevar a Águilas una vía electrificada y de ancho estándar. Sin él no se puede aprobar el proyecto."
 }

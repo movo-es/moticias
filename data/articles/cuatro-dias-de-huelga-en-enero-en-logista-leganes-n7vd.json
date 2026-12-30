@@ -54,6 +54,20 @@
  "published_at": "2026-12-28T17:20:19+01:00",
  "published_time": "17:20",
  "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "renfe-consigna-lzb-40kmh-aitat-urda",
+   "titulo": "Renfe anula en horas su consigna de 40 km/h ante fallos del LZB en plena investigación"
+  },
+  {
+   "id": "huelgas-ferroviarias-semaf-adif-noviembre",
+   "titulo": "El ferrocarril encadena huelgas: Semaf el 10 y 12, huelga general el 11 y Adif el 17"
+  },
+  {
+   "id": "opa-cosmen-asterion-mobico-alsa",
+   "titulo": "Los Cosmen y Asterion formalizan la opa sobre Mobico para recuperar el control de Alsa"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Transportistas que cargan o descargan en el centro de Leganés, estancos y otros clientes de la distribución de tabaco, y responsables de relaciones laborales de la logística.",
  "review_note": "Crítica por precaución: es un conflicto laboral con una empresa identificada y las quejas son de una de las partes. No hemos encontrado el comunicado original del sindicato; los hechos proceden de dos medios profesionales que coinciden. El porcentaje de plantilla lo da solo uno de ellos.",

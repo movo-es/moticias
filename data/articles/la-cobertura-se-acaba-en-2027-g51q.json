@@ -64,12 +64,28 @@
  "next": "Programación del verano de 2027, que empieza el 28 de marzo; ejecución de la bonificación a residentes con las ampliaciones del Real Decreto-ley 45/2026; cierre de la compra de easyJet por Apollo a finales del primer trimestre de 2027.",
  "published_at": "2026-11-26T07:48:00+01:00",
  "published_time": "07:48",
+ "relacionadas": [
+  {
+   "id": "huelga-general-del-11-n-transportes-asegura-la-reubicacion-njxj",
+   "titulo": "Huelga general del 11-N: Transportes asegura la reubicación del 90 % de los pasajeros aéreos con las islas"
+  },
+  {
+   "id": "descuentos-de-2027-el-boe-fija-un-20-en-abonos-un-50-joven-y-irhb",
+   "titulo": "Descuentos de 2027: el BOE fija un 20 % en abonos, un 50 % joven y 639 millones para comunidades y municipios"
+  },
+  {
+   "id": "treinta-minutos-desde-2010-h7xa",
+   "titulo": "Treinta minutos desde 2010"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Aerolíneas y aeropuertos; administraciones de Canarias, Baleares, Ceuta y Melilla; Ministerio de Hacienda y Dirección General de Aviación Civil; turoperadores y destinos; analistas del sector aéreo.",
  "review_note": "Rutinaria: análisis de la redacción sobre documentos primarios (resultados de easyJet, BOE) y un medio profesional para los datos de Eurocontrol, IAG y Ryanair. No atribuye conductas indebidas.",
  "risk": "rutinaria",
  "scope": "Aéreo",
  "section": "analisis",
+ "seo_description": "Análisis: las coberturas aplazan hasta 2027 el coste del queroseno para las aerolíneas, y en las rutas con residentes una parte la pagará el Presupuesto.",
+ "seo_title": "Queroseno: las coberturas de las aerolíneas acaban en 2027",
  "sources": [
   {
    "accessed": "2026-11-26",
@@ -193,7 +209,5 @@
  ],
  "tipo_contenido": "editorial",
  "title": "La cobertura se acaba en 2027",
- "why": "El combustible es el primer coste de una aerolínea y su subida se trasladará en 2027 a capacidad y tarifas, con efecto directo en la conectividad española y en el gasto público de la bonificación a residentes.",
- "seo_description": "Análisis: las coberturas aplazan hasta 2027 el coste del queroseno para las aerolíneas, y en las rutas con residentes una parte la pagará el Presupuesto.",
- "seo_title": "Queroseno: las coberturas de las aerolíneas acaban en 2027"
+ "why": "El combustible es el primer coste de una aerolínea y su subida se trasladará en 2027 a capacidad y tarifas, con efecto directo en la conectividad española y en el gasto público de la bonificación a residentes."
 }

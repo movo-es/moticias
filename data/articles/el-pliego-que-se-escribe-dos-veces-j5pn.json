@@ -70,6 +70,20 @@
  "next": "El Bus Nàutic de Palma admite ofertas durante treinta días hábiles desde el 19 de diciembre. El de Eivissa, con un diseño muy parecido, cierra el 7 de enero de 2027. Pasaia no ha publicado la nueva convocatoria.",
  "published_at": "2026-12-19T07:25:33+01:00",
  "published_time": "07:25",
+ "relacionadas": [
+  {
+   "id": "el-barco-que-se-concede-como-un-muelle-go67",
+   "titulo": "El barco que se concede como un muelle"
+  },
+  {
+   "id": "treinta-minutos-desde-2010-h7xa",
+   "titulo": "Treinta minutos desde 2010"
+  },
+  {
+   "id": "bus-nautic-palma-concurso-concesion-15-anos-apb",
+   "titulo": "La APB convoca el concurso para la concesión del Bus Nàutic de Palma por 15 años"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Autoridades portuarias, operadores de terminales y de pasaje local, fondos e inversores en concesiones, servicios jurídicos de derecho portuario y ayuntamientos con transporte por el puerto.",
  "review_note": "Rutinaria: análisis firmado por la redacción sobre anuncios del BOE y textos legales; critica la falta de motivación publicada, no atribuye irregularidad a nadie y dice que la causa puede constar en el expediente.",

@@ -5,6 +5,8 @@
  "date": "2026-11-04",
  "event_date": "2026-11-03",
  "featured": 0,
+ "fecha_limite": "2026-11-05",
+ "fiabilidad": "primaria",
  "geo": {
   "lat": 40.4168,
   "lon": -3.7038,
@@ -19,6 +21,8 @@
   "source": "https://commons.wikimedia.org/w/index.php?curid=112420056",
   "src": "img/renfe-ouigo-atocha.jpg"
  },
+ "importancia": 4,
+ "importancia_agente": 4,
  "key_data": [
   {
    "label": "Seguimiento de la huelga de Semaf en Renfe del 29-O",
@@ -64,12 +68,44 @@
  "key_fact": "Seis jornadas con paros ferroviarios entre el 6 y el 17 de noviembre: Ouigo el 6 y el 9, Renfe el 10 y el 12, huelga general el 11 y Adif el 17",
  "kicker": "Conflicto laboral · Ferrocarril",
  "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
  "next": "Las comisiones de conflicto de Adif y Renfe se reúnen el 5 de noviembre; CCOO mantiene la huelga del 17 salvo acuerdo previo. Paros de Semaf el 10 (24 horas) y el 12 (parciales), huelga general el 11 y concentración en Madrid el 16. El comité de Adif volverá a reunirse el 18 de noviembre para evaluar nuevas acciones. El Ministerio deberá fijar servicios mínimos que resistan el control judicial.",
  "published_at": "2026-11-04T07:30:00+01:00",
  "published_time": "07:30",
+ "relacionadas": [
+  {
+   "id": "cuatro-dias-de-huelga-en-enero-en-logista-leganes-n7vd",
+   "titulo": "CCOO convoca cuatro días de huelga en enero en el almacén de tabaco de Logista en Leganés"
+  },
+  {
+   "id": "plan-seguridad-alta-velocidad-recorte-frecuencias",
+   "titulo": "Plan de seguridad en alta velocidad: doble validación en el CRC y menos trenes a Sevilla"
+  },
+  {
+   "id": "puente-dimite-ministro-transportes-urda",
+   "titulo": "Óscar Puente dimite como ministro de Transportes tras el accidente de Urda"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Viajeros de Cercanías, Media Distancia y alta velocidad; Renfe, Ouigo e Iryo y sus previsiones de ingresos; empresas de autobús que absorben demanda en días de paro; administraciones autonómicas titulares de servicios; y el propio Gobierno en campaña electoral.",
+ "review_note": "Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original.",
  "revised_at": "2026-11-04T16:25:00+01:00",
+ "revisiones": [
+  {
+   "accion": "sin estado y en borrador en Ghost desde su edición: pasa a la cola de aprobación del editor jefe",
+   "en": "2026-11-15T21:30+01:00",
+   "por": "sistema"
+  },
+  {
+   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)",
+   "en": "2026-12-18T20:15:00+01:00",
+   "por": "redacción"
+  }
+ ],
  "section": "tierra",
  "sources": [
   {
@@ -169,11 +205,21 @@
    "url": "https://elderecho.com/sindicatos-convocan-una-huelga-general-por-la-vivienda-el-11-de-noviembre"
   }
  ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
  "subsector": "ferrocarril",
  "subtitle": "El comité de Adif (CCOO, UGT, CGT, SF y SCF) convoca 24 horas de paro el 17 de noviembre por la seguridad; Renfe debate sumarse, CGT anuncia más paros y Semaf mantiene seis jornadas en Ouigo hasta el 8 de diciembre",
  "summary": "El comité general de empresa de Adif (CCOO, UGT, CGT, SF y SCF) acordó el 3 de noviembre una huelga de 24 horas el 17 de noviembre, con concentración en Madrid el 16, por la seguridad del sistema tras Urda. Se suma al calendario de Semaf en Renfe —paro de 24 horas el 10 y parciales el 12, con la huelga general del 11 en medio— y a las seis jornadas del mismo sindicato en Ouigo por el convenio (30-10, 2-11, 6-11, 9-11, 4-12 y 8-12). El seguimiento del 29 de octubre en Renfe fue del 26,6 %. Ouigo canceló toda su circulación el 30 de octubre y el 2 de noviembre tras suspender la Audiencia Nacional sus servicios mínimos del 72 %.",
  "tags": [
   "ferrocarril"
+ ],
+ "temas": [
+  "seguridad"
+ ],
+ "territorios": [
+  "madrid",
+  "castilla-la-mancha",
+  "estado"
  ],
  "timeline": [
   {
@@ -217,39 +263,7 @@
    "text": "Huelga de 24 horas en Adif (concentración en Madrid el 16; reunión del comité el 18); elecciones el 29; paros en Ouigo el 4 y 8 de diciembre"
   }
  ],
- "title": "El ferrocarril encadena huelgas: Semaf el 10 y 12, huelga general el 11 y Adif el 17",
- "why": "El conflicto desborda lo salarial y se centra en la seguridad: Semaf reclama el cumplimiento del acuerdo del 9 de febrero —grupos de trabajo paralizados desde abril—, protocolos vinculantes ante alertas meteorológicas, comunicaciones homogéneas, soluciones a las averías y cultura justa; CCOO pide plantillas y un grupo público que reúna Adif y Renfe. La suspensión cautelar de los mínimos de Ouigo por la Audiencia Nacional obliga al Ministerio a motivar mejor las tres resoluciones que debe dictar para el 10, el 12 y el 17. Todo con el corredor sur cerrado, un Ministerio sin titular y elecciones el 29-N.",
- "modo": "tierra",
- "submodo": "ferrocarril",
- "temas": [
-  "seguridad"
- ],
- "territorios": [
-  "madrid",
-  "castilla-la-mancha",
-  "estado"
- ],
  "tipo_contenido": "noticia",
- "status": "publicado",
- "revisiones": [
-  {
-   "en": "2026-11-15T21:30+01:00",
-   "por": "sistema",
-   "accion": "sin estado y en borrador en Ghost desde su edición: pasa a la cola de aprobación del editor jefe"
-  },
-  {
-   "en": "2026-12-18T20:15:00+01:00",
-   "por": "redacción",
-   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)"
-  }
- ],
- "medio": "tierra",
- "modos": [
-  "tren-viajeros"
- ],
- "importancia_agente": 4,
- "fiabilidad": "primaria",
- "fecha_limite": "2026-11-05",
- "importancia": 4,
- "review_note": "Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original."
+ "title": "El ferrocarril encadena huelgas: Semaf el 10 y 12, huelga general el 11 y Adif el 17",
+ "why": "El conflicto desborda lo salarial y se centra en la seguridad: Semaf reclama el cumplimiento del acuerdo del 9 de febrero —grupos de trabajo paralizados desde abril—, protocolos vinculantes ante alertas meteorológicas, comunicaciones homogéneas, soluciones a las averías y cultura justa; CCOO pide plantillas y un grupo público que reúna Adif y Renfe. La suspensión cautelar de los mínimos de Ouigo por la Audiencia Nacional obliga al Ministerio a motivar mejor las tres resoluciones que debe dictar para el 10, el 12 y el 17. Todo con el corredor sur cerrado, un Ministerio sin titular y elecciones el 29-N."
 }

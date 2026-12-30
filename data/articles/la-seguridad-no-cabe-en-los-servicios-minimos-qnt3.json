@@ -7,6 +7,7 @@
  "date": "2026-11-16",
  "event_date": "2026-11-12",
  "featured": 0,
+ "fecha_limite": "2026-11-17",
  "fiabilidad": "primaria",
  "firma_motivo": "sin motivo de importancia (`motivo_importante`)",
  "geo": {
@@ -64,12 +65,27 @@
  "next": "Martes 17: huelga y, en su caso, mínimos para Adif, Iryo, Ouigo y las mercancías. Lunes 23: nuevo paro de Semaf. 29 de noviembre: elecciones; desde el 30, Gobierno en funciones. Hasta el 10 de diciembre: convalidación del Real Decreto-ley 34/2026.",
  "published_at": "2026-11-16T07:24:00+01:00",
  "published_time": "07:24",
+ "relacionadas": [
+  {
+   "id": "cultura-justa-por-la-via-urgente-pd8b",
+   "titulo": "Cultura justa por la vía urgente"
+  },
+  {
+   "id": "una-semana-para-el-plan-una-legislatura-para-pagarlo-nyrv",
+   "titulo": "Una semana para el plan, una legislatura para pagarlo"
+  },
+  {
+   "id": "el-csic-ensayara-los-carriles-rotos-de-adamuz-seis-meses-a7gs",
+   "titulo": "El CSIC ensayará los carriles rotos de Adamuz durante seis meses y la investigación rebasará el plazo legal"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Operadores ferroviarios de viajeros y mercancías, gestores de infraestructura, comunidades autónomas con servicios ferroviarios, autoridades de seguridad, sindicatos y equipos de relaciones institucionales que siguen la transición de Gobierno.",
  "review_note": "Rutinaria: análisis institucional apoyado en la resolución de mínimos, la ficha de la CIAF, la Ley 50/1997, el Real Decreto-ley 17/1977 y la Constitución, leídos en esta sesión, y en piezas anteriores de MOTICIAS citadas por título; no atribuye culpa ni conducta indebida a personas ni empresas y cita Urda como investigación en curso.",
  "risk": "rutinaria",
  "scope": "Regulación y gobernanza",
  "section": "analisis",
+ "seo_description": "Análisis: Transportes responde a la huelga por la seguridad tras Urda con los mínimos de cualquier paro; lo pedido necesita reglas, responsables y fechas.",
  "sources": [
   {
    "accessed": "2026-11-16",
@@ -204,7 +220,5 @@
  ],
  "tipo_contenido": "editorial",
  "title": "La seguridad no cabe en los servicios mínimos",
- "why": "Tres jornadas de huelga en ocho días con la misma fórmula de mínimos muestran que el Estado tiene un instrumento para ordenar el paro y ninguno visible para cerrar su causa, justo cuando el Gobierno entra en la recta final antes de quedar en funciones.",
- "fecha_limite": "2026-11-17",
- "seo_description": "Análisis: Transportes responde a la huelga por la seguridad tras Urda con los mínimos de cualquier paro; lo pedido necesita reglas, responsables y fechas."
+ "why": "Tres jornadas de huelga en ocho días con la misma fórmula de mínimos muestran que el Estado tiene un instrumento para ordenar el paro y ninguno visible para cerrar su causa, justo cuando el Gobierno entra en la recta final antes de quedar en funciones."
 }

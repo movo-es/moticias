@@ -5,6 +5,7 @@
  "date": "2026-11-04",
  "event_date": "2026-11-01",
  "featured": 0,
+ "fiabilidad": "primaria",
  "geo": {
   "lat": 39.4139,
   "lon": -3.7128,
@@ -19,6 +20,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Renfe_AVE_S-100_Sevilla_Santa_Justa.JPG",
   "src": "img/ave-s100-santa-justa.jpg"
  },
+ "importancia": 4,
+ "importancia_agente": 4,
  "key_data": [
   {
    "label": "Velocidad estimada del impacto",
@@ -64,12 +67,44 @@
  "key_fact": "Impacto estimado entre 160 y 200 km/h; 379 viajeros en el AVE 2080 y 147 en el Iryo 6076; la consigna de 40 km/h duró menos de 24 horas",
  "kicker": "Investigación y protocolos · Ferrocarril",
  "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
  "next": "La AITAT prevé su informe final en un plazo de un año y aún no ha accedido a los registradores, pendientes de las condiciones que fije el juzgado de Orgaz. La AESF debe revisar la normativa de operación degradada dentro del plan aprobado el 3 de noviembre, que impone validación por un segundo regulador. Semaf e Iryo esperan respuesta a su petición de prohibir autorizaciones a velocidad normal cuando varios trenes puedan ocupar un mismo cantón.",
  "published_at": "2026-11-04T07:30:00+01:00",
  "published_time": "07:30",
+ "relacionadas": [
+  {
+   "id": "cuatro-dias-de-huelga-en-enero-en-logista-leganes-n7vd",
+   "titulo": "CCOO convoca cuatro días de huelga en enero en el almacén de tabaco de Logista en Leganés"
+  },
+  {
+   "id": "plan-seguridad-alta-velocidad-recorte-frecuencias",
+   "titulo": "Plan de seguridad en alta velocidad: doble validación en el CRC y menos trenes a Sevilla"
+  },
+  {
+   "id": "real-decreto-ley-ayudas-urda-tope-precios",
+   "titulo": "Decreto-ley de Urda: 30 millones en ayudas y tope de precios al transporte alternativo"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Maquinistas y reguladores de circulación, direcciones de seguridad de Renfe, Iryo y Ouigo, la AESF y Adif, fabricantes de sistemas de señalización, aseguradoras y despachos que preparan la vía penal y civil del accidente.",
+ "review_note": "Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original.",
  "revised_at": "2026-11-04T16:25:00+01:00",
+ "revisiones": [
+  {
+   "accion": "sin estado y en borrador en Ghost desde su edición: pasa a la cola de aprobación del editor jefe",
+   "en": "2026-11-15T21:30+01:00",
+   "por": "sistema"
+  },
+  {
+   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)",
+   "en": "2026-12-18T20:15:00+01:00",
+   "por": "redacción"
+  }
+ ],
  "section": "tierra",
  "sources": [
   {
@@ -169,11 +204,23 @@
    "url": "https://www.esdiario.com/nacional/261029/201595/ceo-iryo-accidente-urda.html"
   }
  ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
  "subsector": "ferrocarril",
  "subtitle": "Renfe presenta la consigna CR-V 32/2026 como una propuesta técnica pendiente de autorización; según The Objective se dictó sin Adif ni la AESF y solo para sus trenes. La AITAT sitúa el impacto de Urda entre 160 y 200 km/h",
  "summary": "Renfe Viajeros dejó sin efecto el 1 de noviembre, por correo interno, la consigna CR-V n.º 32/2026, conocida el 31 de octubre, que obligaba a sus maquinistas a detenerse y circular en marcha a la vista a un máximo de 40 km/h al perder la transmisión del LZB en la LAV Madrid–Sevilla. Renfe sostiene que era una propuesta técnica pendiente de autorización; según The Objective, se adoptó sin Adif ni la AESF y solo vinculaba a sus trenes. La nota de la AITAT del 29 de octubre fija la secuencia de Urda: avería del LZB a las 8:31, paso a BSL, Iryo 6076 detenido ante la señal E242 y alcance del AVE 2080 a las 8:53 a entre 160 y 200 km/h.",
  "tags": [
   "ferrocarril"
+ ],
+ "temas": [
+  "seguridad",
+  "empresas"
+ ],
+ "territorios": [
+  "castilla-la-mancha",
+  "andalucia",
+  "madrid",
+  "estado"
  ],
  "timeline": [
   {
@@ -213,40 +260,7 @@
    "text": "Plazo orientativo de un año para el informe final de la AITAT"
   }
  ],
- "title": "Renfe anula en horas su consigna de 40 km/h ante fallos del LZB en plena investigación",
- "why": "El episodio muestra la fractura de gobernanza del sistema: un operador difunde y retira en horas una regla de operación degradada que solo obligaba a sus trenes, al margen del gestor de infraestructura y del regulador, cuando el RCF reserva las consignas al administrador y la AESF certifica los sistemas de gestión de la seguridad. La nota de la AITAT confirma que ambos trenes compartían cantón bajo BSL y que, según los indicios, las barreras de mitigación no llegaron a actuar. Con 170 incidencias del LZB en el corredor en 2026 según el ministro, las reglas de operación degradada pasan a ser el núcleo regulatorio de la crisis.",
- "modo": "tierra",
- "submodo": "ferrocarril",
- "temas": [
-  "seguridad",
-  "empresas"
- ],
- "territorios": [
-  "castilla-la-mancha",
-  "andalucia",
-  "madrid",
-  "estado"
- ],
  "tipo_contenido": "noticia",
- "status": "publicado",
- "revisiones": [
-  {
-   "en": "2026-11-15T21:30+01:00",
-   "por": "sistema",
-   "accion": "sin estado y en borrador en Ghost desde su edición: pasa a la cola de aprobación del editor jefe"
-  },
-  {
-   "en": "2026-12-18T20:15:00+01:00",
-   "por": "redacción",
-   "accion": "publicar por instrucción del editor jefe (18-12-2026: publicar todos los pendientes)"
-  }
- ],
- "medio": "tierra",
- "modos": [
-  "tren-viajeros"
- ],
- "importancia_agente": 4,
- "fiabilidad": "primaria",
- "importancia": 4,
- "review_note": "Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original."
+ "title": "Renfe anula en horas su consigna de 40 km/h ante fallos del LZB en plena investigación",
+ "why": "El episodio muestra la fractura de gobernanza del sistema: un operador difunde y retira en horas una regla de operación degradada que solo obligaba a sus trenes, al margen del gestor de infraestructura y del regulador, cuando el RCF reserva las consignas al administrador y la AESF certifica los sistemas de gestión de la seguridad. La nota de la AITAT confirma que ambos trenes compartían cantón bajo BSL y que, según los indicios, las barreras de mitigación no llegaron a actuar. Con 170 incidencias del LZB en el corredor en 2026 según el ministro, las reglas de operación degradada pasan a ser el núcleo regulatorio de la crisis."
 }

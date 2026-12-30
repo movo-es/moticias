@@ -7,6 +7,8 @@
  "date": "2026-11-10",
  "event_date": "2026-11-06",
  "featured": 0,
+ "fecha_limite": "2026-12-01",
+ "fiabilidad": "primaria",
  "firma_motivo": "relevancia no ALTA",
  "geo": {
   "lat": 38.9106,
@@ -22,6 +24,8 @@
   "source": "https://www.flickr.com/photos/84038166@N00/2554236956",
   "src": "img/puerto-palma-muelle.jpg"
  },
+ "importancia": 3,
+ "importancia_agente": 3,
  "key_data": [
   {
    "label": "Bus Nàutic Eivissa",
@@ -52,7 +56,12 @@
  "key_fact": "15 años de exclusiva y 17.938,18 € anuales de tasa de ocupación en Eivissa; cero ofertas en la línea Península–Canarias",
  "kicker": "Análisis · Marítimo y puertos",
  "kind": "analisis",
+ "medio": "mar",
  "modo": "mar",
+ "modos": [
+  "puertos",
+  "pasaje-ferris"
+ ],
  "motivo_importante": "",
  "next": "El 21 de diciembre vence el plazo de ofertas del Bus Nàutic de Palma; el 7 de enero de 2027, el de Eivissa. Queda por saber cómo volverá a licitar la Marina Mercante la línea Península–Canarias.",
  "published_at": "2026-11-10T06:59:14+01:00",
@@ -63,6 +72,7 @@
  "risk": "rutinaria",
  "scope": "Marítimo y puertos",
  "section": "analisis",
+ "seo_description": "La Autoridad Portuaria de Baleares saca a concurso el Bus Nàutic de Eivissa: quince años en exclusiva. La línea estatal Península–Canarias queda desierta",
  "sources": [
   {
    "accessed": "2026-11-10",
@@ -168,16 +178,7 @@
    "text": "Vence el plazo de ofertas de Eivissa"
   }
  ],
- "title": "El barco que se concede como un muelle",
- "why": "Muestra dos modelos opuestos para el mismo servicio: el puerto cobra y concede en exclusiva por quince años; el Estado compensa y no encuentra navieras. El diseño del transporte marítimo de pasajeros depende del título jurídico del espacio, no de una planificación de red.",
  "tipo_contenido": "editorial",
- "medio": "mar",
- "modos": [
-  "puertos",
-  "pasaje-ferris"
- ],
- "importancia_agente": 3,
- "fiabilidad": "primaria",
- "fecha_limite": "2026-12-01",
- "importancia": 3
+ "title": "El barco que se concede como un muelle",
+ "why": "Muestra dos modelos opuestos para el mismo servicio: el puerto cobra y concede en exclusiva por quince años; el Estado compensa y no encuentra navieras. El diseño del transporte marítimo de pasajeros depende del título jurídico del espacio, no de una planificación de red."
 }

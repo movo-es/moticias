@@ -62,6 +62,20 @@
  "published_at": "2026-12-29T07:38:00+01:00",
  "published_time": "07:38",
  "reg_kind": "adjudicación",
+ "relacionadas": [
+  {
+   "id": "transportes-licita-por-611-9-millones-seis-concesiones-de-0bgh",
+   "titulo": "Transportes licita por 611,9 millones seis concesiones de áreas de servicio con recarga ultrarrápida"
+  },
+  {
+   "id": "fin-de-la-concesion-de-la-ap-68-el-estado-levanta-el-peaje-mjfw",
+   "titulo": "Fin de la concesión de la AP-68: el Estado levanta el peaje en 177 kilómetros de La Rioja y Aragón"
+  },
+  {
+   "id": "transportes-aprueba-el-trazado-definitivo-de-dos-tramos-de-txi2",
+   "titulo": "Transportes aprueba el trazado definitivo de dos tramos de la A-32 en Jaén: 20,5 kilómetros y 278,8 millones"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Empresas de conservación de carreteras, concesionarias, transportistas y operadores de autobús que usan la A-31, y ayuntamientos del corredor Madrid–Alicante.",
  "review_note": "Rutinaria: adjudicación, procedimiento e importes leídos en el BOE de hoy y régimen de emergencia en la Ley de Contratos. Que la adjudicataria era la concesionaria consta en un diario económico de Alicante (2023). El texto no atribuye ninguna irregularidad.",

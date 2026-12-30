@@ -5,6 +5,8 @@
  "date": "2026-11-04",
  "event_date": "2026-10-29",
  "featured": 0,
+ "fecha_limite": "2026-11-27",
+ "fiabilidad": "primaria",
  "geo": {
   "lat": 40.3456,
   "lon": -1.1065,
@@ -19,6 +21,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Mora_de_Rubielos_station.jpg",
   "src": "img/renfe-599-mora-de-rubielos.jpg"
  },
+ "importancia": 4,
+ "importancia_agente": 4,
  "key_data": [
   {
    "label": "Valor estimado",
@@ -64,6 +68,11 @@
  "key_fact": "51,54 millones de euros de valor estimado y 24 meses de obra",
  "kicker": "Licitación · Adif",
  "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
  "next": "El plazo de ofertas termina a las 13:00 del 27 de noviembre de 2026 y la apertura económica es el 14 de enero de 2027. La DIA, publicada el 26 de mayo de 2023, caduca a los cuatro años si no se inician las obras, salvo prórroga de dos años. Queda pendiente la licitación de las subestaciones y la reapertura de la línea, prevista en diciembre salvo Caminreal–Cariñena, cortado hasta el 1 de marzo de 2027.",
  "published_at": "2026-11-04T07:30:00+01:00",
  "published_time": "07:30",
@@ -71,6 +80,7 @@
  "relevance_for": "Constructoras e instaladoras de catenaria, ingenierías de supervisión, operadores de mercancías y viajeros del eje Zaragoza–Teruel–Valencia, Renfe Media Distancia y las administraciones aragonesa y valenciana.",
  "revised_at": "2026-11-04T16:25:00+01:00",
  "section": "licitaciones",
+ "seo_title": "Adif licita por 51,5 millones la catenaria Teruel–Sagunto",
  "sources": [
   {
    "accessed": "2026-11-04",
@@ -169,11 +179,22 @@
    "url": "https://www.energias-renovables.com/movilidad/adif-encarga-a-eiffage-la-electrificacion-de-20240116"
   }
  ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
  "subsector": "ferrocarril",
  "subtitle": "El contrato de la línea aérea de contacto, casi 130 kilómetros y 24 meses de obra, admite ofertas hasta el 27 de noviembre; las subestaciones que deben alimentarla siguen sin licitar y la línea lleva cerrada desde febrero de 2025",
  "summary": "El Consejo de Administración de Adif publicó en el BOE del 29 de octubre la licitación del proyecto constructivo para la electrificación de la línea Zaragoza–Teruel–Sagunto en su tramo Teruel–Sagunto (línea aérea de contacto). El valor estimado es de 51.538.518,31 euros y la duración prevista, 24 meses. Es un contrato de obras bajo el código CPV 45234160, trabajos de construcción de catenarias, que exige las clasificaciones A2-6 (explanaciones) y D4-6 (electrificación de ferrocarriles), ambas por encima de cinco millones de euros. Los pliegos son de acceso libre en la Plataforma de Contratación del Sector Público.",
  "tags": [
   "ferrocarril"
+ ],
+ "temas": [
+  "concesiones",
+  "infraestructuras"
+ ],
+ "territorios": [
+  "aragon",
+  "comunidad-valenciana",
+  "estado"
  ],
  "timeline": [
   {
@@ -217,27 +238,7 @@
    "text": "Vence el plazo de cuatro años de la DIA salvo inicio de obras o prórroga"
   }
  ],
- "title": "Adif licita por 51,5 millones la electrificación del tramo Teruel–Sagunto",
- "why": "La catenaria Teruel–Sagunto es una de las dos piezas que faltan para electrificar a 25 kV la línea de 311 kilómetros; la otra, las subestaciones de La Puebla de Valverde y Segorbe, sigue en fase de proyecto básico y sin licitar. Mientras no lleguen ambas y no entre en servicio la electrificación Zaragoza–Teruel, el eje seguirá con tracción diésel. La línea, del corredor Cantábrico–Mediterráneo, lleva cerrada desde febrero de 2025 por las obras de adaptación de gálibos y acumula tres fechas de reapertura incumplidas.",
- "modo": "tierra",
- "submodo": "ferrocarril",
- "temas": [
-  "concesiones",
-  "infraestructuras"
- ],
- "territorios": [
-  "aragon",
-  "comunidad-valenciana",
-  "estado"
- ],
  "tipo_contenido": "noticia",
- "status": "publicado",
- "medio": "tierra",
- "modos": [
-  "tren-viajeros"
- ],
- "importancia_agente": 4,
- "fiabilidad": "primaria",
- "fecha_limite": "2026-11-27",
- "importancia": 4
+ "title": "Adif licita por 51,5 millones la electrificación del tramo Teruel–Sagunto",
+ "why": "La catenaria Teruel–Sagunto es una de las dos piezas que faltan para electrificar a 25 kV la línea de 311 kilómetros; la otra, las subestaciones de La Puebla de Valverde y Segorbe, sigue en fase de proyecto básico y sin licitar. Mientras no lleguen ambas y no entre en servicio la electrificación Zaragoza–Teruel, el eje seguirá con tracción diésel. La línea, del corredor Cantábrico–Mediterráneo, lleva cerrada desde febrero de 2025 por las obras de adaptación de gálibos y acumula tres fechas de reapertura incumplidas."
 }

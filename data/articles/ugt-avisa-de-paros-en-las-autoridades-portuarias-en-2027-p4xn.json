@@ -56,6 +56,20 @@
  "origen": "gestor",
  "published_at": "2026-12-19T15:07:00+01:00",
  "published_time": "15:07",
+ "relacionadas": [
+  {
+   "id": "boluda-compra-el-mayor-operador-de-remolque-portuario-de-ucr-m8vx",
+   "titulo": "Boluda compra el mayor operador de remolque portuario de Ucrania con los puertos del mar Negro bajo ataque"
+  },
+  {
+   "id": "malaga-y-la-junta-sondean-a-las-navieras-para-abrir-una-line-xm7d",
+   "titulo": "Málaga y la Junta sondean a las navieras para abrir una línea de ferry directa con Ceuta"
+  },
+  {
+   "id": "ccoo-y-ugt-preparan-huelga-en-enero-en-navieras-y-consignata-z5qe",
+   "titulo": "CCOO y UGT preparan huelga en enero en navieras, consignatarias y estibadoras de Valencia"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Autoridades portuarias, navieras, terminales, consignatarios, operadores de ferris y cargadores.",
  "review_note": "El anuncio de UGT procede de dos medios; no se ha localizado el comunicado del sindicato. La reclamación de CSIF y el convenio se han leído en su fuente original. No consta la versión de Hacienda, Transportes ni Puertos del Estado, ni el desglose de los ocho millones. Los dos medios describen de forma distinta el objeto del juicio del 9 de febrero.",

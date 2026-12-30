@@ -18,11 +18,11 @@
  },
  "id": "la-investigacion-sobre-el-acceso-a-la-estiba-en-valencia-sig-40y2",
  "image": {
+  "alt": "Puerto de Valencia",
   "credit": "LAS NAVES - Centre d'Innovació",
   "license": "CC BY 2.0",
   "source": "https://www.flickr.com/photos/75616375@N02/9197668051",
-  "src": "img/puerto-valencia.jpg",
-  "alt": "Puerto de Valencia"
+  "src": "img/puerto-valencia.jpg"
  },
  "importancia": 3,
  "importancia_agente": 3,
@@ -60,6 +60,20 @@
  "origen": "gestor",
  "published_at": "2026-12-19T17:40:00+01:00",
  "published_time": "17:40",
+ "relacionadas": [
+  {
+   "id": "boluda-compra-el-mayor-operador-de-remolque-portuario-de-ucr-m8vx",
+   "titulo": "Boluda compra el mayor operador de remolque portuario de Ucrania con los puertos del mar Negro bajo ataque"
+  },
+  {
+   "id": "ccoo-y-ugt-preparan-huelga-en-enero-en-navieras-y-consignata-z5qe",
+   "titulo": "CCOO y UGT preparan huelga en enero en navieras, consignatarias y estibadoras de Valencia"
+  },
+  {
+   "id": "el-consell-cesa-al-vocal-naviero-del-puerto-de-valencia-y-no-mqhc",
+   "titulo": "El Consell cesa al vocal naviero del puerto de Valencia y nombra a Ignacio Ballester en su lugar"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Empresas estibadoras, terminales, navieras, centros portuarios de empleo, sindicatos y autoridades portuarias.",
  "review_note": "Los hechos proceden del comunicado de la Policía Nacional y de la decisión del juez, leídos a través de varios medios que coinciden en las cifras. Son hechos investigados, no probados: la causa está en instrucción y no hay sentencia. No se nombra a los detenidos. No se han encontrado declaraciones de sus defensas.",

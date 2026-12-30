@@ -5,6 +5,7 @@
  "date": "2026-11-04",
  "event_date": "2026-10-30",
  "featured": 0,
+ "fiabilidad": "primaria",
  "geo": {
   "lat": 40.4168,
   "lon": -3.7038,
@@ -19,6 +20,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:ALSA_coach_at_Frankfurt_am_Main_Hauptbahnhof_June_2012_(7407940424).jpg",
   "src": "img/autocar-alsa-irizar.jpg"
  },
+ "importancia": 4,
+ "importancia_agente": 4,
  "key_data": [
   {
    "label": "Precio y valoración",
@@ -64,9 +67,28 @@
  "key_fact": "46 peniques por acción: c. 308 millones de libras por el capital diluido y c. 2.323 millones de valor de empresa; prima del 55,1 % y 11,7 veces el EBIT ajustado de 2025",
  "kicker": "Movimientos empresariales · Autobús",
  "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
  "next": "El scheme document debe enviarse en 28 días (hasta el 27 de noviembre, salvo prórroga del Takeover Panel) y fijará la court meeting y la junta: se exige mayoría en número que represente el 75 % del valor votado, sin voto de las acciones de CMC en la court meeting. El cierre se prevé en el primer semestre de 2027, con long stop date el 29 de julio de 2027, sujeto a la Comisión Europea (concentraciones y subvenciones extranjeras), la CMA, el HSR estadounidense y las autoridades de Arabia Saudí y Marruecos, y a la sanción judicial. Antes, Mobico debe cerrar la venta de West Midlands (finales de noviembre) y publicar resultados a septiembre antes del 31 de diciembre.",
  "published_at": "2026-11-04T07:30:00+01:00",
  "published_time": "07:30",
+ "relacionadas": [
+  {
+   "id": "cuatro-dias-de-huelga-en-enero-en-logista-leganes-n7vd",
+   "titulo": "CCOO convoca cuatro días de huelga en enero en el almacén de tabaco de Logista en Leganés"
+  },
+  {
+   "id": "la-comunidad-de-madrid-pagara-460-6-millones-a-la-emt-en-202-x3hd",
+   "titulo": "La Comunidad de Madrid pagará 460,6 millones a la EMT en 2027, un 4,3 % más, y 23,5 extra por la luz de Metro"
+  },
+  {
+   "id": "transportes-licita-por-73-millones-el-autobus-madrid-valenci-jk8t",
+   "titulo": "Transportes licita por 73 millones el autobús Madrid–Valencia, tercer contrato del nuevo mapa concesional"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Competidores de Alsa en el mapa concesional estatal y en los contratos urbanos (Avanza, Moventis, Monbus, Vectalia, Grupo Ruiz), administraciones concedentes, entidades financieras acreedoras de Mobico, plantilla de Alsa y fondos de infraestructuras que analizan el transporte de viajeros en España.",
  "revised_at": "2026-11-04T16:25:00+01:00",
@@ -137,11 +159,22 @@
    "url": "https://www.ajbell.co.uk/market-research/LSE:MCG"
   }
  ],
+ "status": "publicado",
+ "submodo": "autobus",
  "subsector": "autobús",
  "subtitle": "46 peniques por acción en efectivo, 308 millones de libras por el capital y 2.323 millones de valor de empresa; el consejo la apoya y el cierre se prevé en 2027",
  "summary": "El 30 de octubre, Leita Mobility, filial de Autobuses de León S.L., anunció una oferta en efectivo recomendada por el 100 % de Mobico Group, matriz británica de Alsa y antigua National Express. La oferente está participada al 50,1 % por CMC Group, holding de la familia Cosmen, y al 49,9 % por Asterion Infra Fund III. Paga 46 peniques por acción: unos 308 millones de libras por el capital y 2.323 millones de valor de empresa. La prima es del 55,1 % sobre el cierre del 20 de octubre. Se instrumenta mediante scheme of arrangement con el apoyo de CMC, primer accionista con el 26 %, y del consejo.",
  "tags": [
   "autobús"
+ ],
+ "temas": [
+  "empresas",
+  "concesiones"
+ ],
+ "territorios": [
+  "madrid",
+  "castilla-y-leon",
+  "estado"
  ],
  "timeline": [
   {
@@ -189,26 +222,7 @@
    "text": "Long stop date del scheme"
   }
  ],
- "title": "Los Cosmen y Asterion formalizan la opa sobre Mobico para recuperar el control de Alsa",
- "why": "Devuelve a capital español el primer operador de autobuses del país, veintiún años después de que los Cosmen vendieran Alsa a National Express por 381 millones de euros. La entrada de Asterion, fondo de infraestructuras, indica que el transporte regular de viajeros se percibe como activo de largo plazo pese a la incertidumbre del mapa concesional. Con la matriz fuera de bolsa y reestructurada, Alsa gana margen para pujar en los corredores estatales y en los grandes contratos urbanos en licitación.",
- "modo": "tierra",
- "submodo": "autobus",
- "temas": [
-  "empresas",
-  "concesiones"
- ],
- "territorios": [
-  "madrid",
-  "castilla-y-leon",
-  "estado"
- ],
  "tipo_contenido": "noticia",
- "status": "publicado",
- "medio": "tierra",
- "modos": [
-  "autobus"
- ],
- "importancia_agente": 4,
- "fiabilidad": "primaria",
- "importancia": 4
+ "title": "Los Cosmen y Asterion formalizan la opa sobre Mobico para recuperar el control de Alsa",
+ "why": "Devuelve a capital español el primer operador de autobuses del país, veintiún años después de que los Cosmen vendieran Alsa a National Express por 381 millones de euros. La entrada de Asterion, fondo de infraestructuras, indica que el transporte regular de viajeros se percibe como activo de largo plazo pese a la incertidumbre del mapa concesional. Con la matriz fuera de bolsa y reestructurada, Alsa gana margen para pujar en los corredores estatales y en los grandes contratos urbanos en licitación."
 }

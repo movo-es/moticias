@@ -61,6 +61,20 @@
  "published_at": "2026-12-23T09:19:00+01:00",
  "published_time": "09:19",
  "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "acceso-ferroviario-al-puerto-de-barcelona-a-exposicion-r2kx",
+   "titulo": "El acceso ferroviario al puerto de Barcelona saldrá a información pública en semanas, con 650 millones"
+  },
+  {
+   "id": "un-incendio-en-una-tuberia-de-hidrogeno-paraliza-durante-hor-elcf",
+   "titulo": "Un incendio en una tubería de hidrógeno paraliza durante horas las terminales de contenedores de la Maasvlakte"
+  },
+  {
+   "id": "el-puerto-de-huelva-rehabilitara-en-2027-la-via-general-2-v6hd",
+   "titulo": "El puerto de Huelva rehabilitará en 2027 su vía general 2: 5.590 metros y 5,9 millones de presupuesto"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Operadores ferroviarios y logísticos que preparen oferta por la terminal, cargadores del Corredor del Henares, navieras y otras autoridades portuarias con terminales interiores.",
  "review_note": "No se ha encontrado una nota oficial de ninguno de los dos puertos sobre la participación de Barcelona. Las declaraciones proceden de dos medios profesionales que informaron del acto de Zaragoza y coinciden; los datos técnicos de la terminal, de la web del puerto de Tarragona.",

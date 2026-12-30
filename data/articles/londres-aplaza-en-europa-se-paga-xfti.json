@@ -87,6 +87,20 @@
  "published_at": "2026-12-05T07:36:00+01:00",
  "published_time": "07:36",
  "reg_kind": "acuerdo internacional",
+ "relacionadas": [
+  {
+   "id": "coches-electricos-en-barcos-y-muelles-normas-contra-incendio-m4rt",
+   "titulo": "Coches eléctricos en barcos y muelles: qué normas contra incendios hay hoy y cuáles siguen pendientes"
+  },
+  {
+   "id": "bruselas-abre-200-millones-del-fondo-de-innovacion-para-desc-9vq1",
+   "titulo": "Bruselas abre 200 millones del Fondo de Innovación para descarbonizar el transporte marítimo"
+  },
+  {
+   "id": "la-lista-que-deja-fuera-a-nador-hihb",
+   "titulo": "La lista que deja fuera a Nador"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Navieras de transporte marítimo de corta distancia, de pasaje y de transbordo rodado; operadores de autopistas del mar y cargadores intermodales; autoridades portuarias con tráfico de transbordo, como Algeciras y Valencia; Ministerio de Transportes y Movilidad Sostenible y Ministerio para la Transición Ecológica; administraciones de Canarias y Baleares.",
  "review_note": "Rutinaria: análisis de la redacción sobre fuentes oficiales (Comisión Europea, OMI, DOUE y BOE) y tres medios profesionales que coinciden en el aplazamiento; no atribuye conductas indebidas a nadie ni toca al grupo. Fuente primaria de la OMI sobre el resultado del MEPC 85 no accesible: el avance de la reunión y el discurso de apertura en imo.org dieron error de robots.txt tras reintento, por lo que el resultado se apoya en la nota de la Comisión del 4-12, Ship & Bunker (sin fecha visible) y Diario del Puerto (de pago: solo titular y entradilla); el calendario MEPC 86-88 sale de la página de la OMI sobre GEI, sin fecha de actualización. EUR-Lex devolvió páginas vacías: los artículos 3 octies bis, 3 octies ter, 3 octies octies y 12.3 se leyeron en el texto oficial del DOUE L 130 de 16-5-2023 que reproduce el BOE (DOUE-L-2023-80664); si se exige lectura en EUR-Lex, quitar los números de artículo. Las intervenciones de la conferencia de SPC Spain se atribuyen por cargo a partir de la crónica de Anave. Sin foto libre (Openverse limitado): imagen de archivo.",
