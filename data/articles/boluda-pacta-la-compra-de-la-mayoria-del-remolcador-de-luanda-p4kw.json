@@ -1,0 +1,117 @@
+{
+ "actors": "Boluda Towage, Epinosul, la Empresa Portuaria de Luanda y la Autoridad Reguladora de la Competencia de Angola.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "Boluda Towage, la división de remolque del grupo valenciano Boluda, ha acordado comprar la mayoría de Epinosul. Esta empresa remolca y asiste a los barcos en el puerto de Luanda, la capital de Angola. La compra no está cerrada: depende del permiso de la autoridad de competencia del país, según [el comunicado de la compañía que recoge Forbes](https://forbes.es/ultima-hora/1098040/boluda-towage-acuerda-tomar-el-control-del-operador-del-principal-puerto-de-angola/). En lo publicado no constan el precio ni el porcentaje.\n\nEpinosul trabaja con una concesión a largo plazo de la empresa pública que gestiona el puerto. En 2025 atendió a cerca de 1.800 buques e hizo [más de 3.100 servicios de remolque](https://www.puentedemando.com/boluda-towage-adquisicion-mayoritaria-epinosul-angola/).\n\nEs [la primera compra de Boluda Towage en Angola](https://www.naucher.com/boluda-towage-hace-su-primera-adquisicion-en-angola-y-compra-una-participacion-mayoritaria-de-epinosul/). Cuando se cierre, el grupo prevé invertir en 2027 en un remolcador para renovar la flota. En África ya trabaja en otros doce países y territorios, entre ellos Marruecos, Mauritania, Senegal, Costa de Marfil y Mozambique.\n\nEl acuerdo llega pocos días después de que Boluda anunciara, el 18 de diciembre, la toma de control de LBSH, el principal operador de remolque portuario de Ucrania.\n",
+ "campaign": null,
+ "date": "2026-12-30",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 185,
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": -8.79,
+  "lon": 13.24,
+  "place": "Puerto de Luanda (Angola)"
+ },
+ "id": "boluda-pacta-la-compra-de-la-mayoria-del-remolcador-de-luanda-p4kw",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Buques atendidos por Epinosul en 2025",
+   "source": "Puente de Mando, 29-12-2026",
+   "value": "Cerca de 1.800"
+  },
+  {
+   "label": "Servicios de remolque en 2025",
+   "source": "Puente de Mando, 29-12-2026",
+   "value": "Más de 3.100"
+  }
+ ],
+ "key_fact": "Cerca de 1.800 buques atendidos por Epinosul en 2025",
+ "kicker": "Remolque portuario · Angola",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "La autoridad angoleña de competencia tiene que autorizar la compra. No consta fecha para el cierre.",
+ "origen": "gestor",
+ "published_at": "2026-12-30T09:24:00+01:00",
+ "published_time": "09:24",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Navieras y consignatarios que hacen escala en Luanda, operadores de remolque y autoridades portuarias.",
+ "review_note": "No hemos encontrado el comunicado en la web de Boluda. Los datos salen de tres medios que lo recogen y coinciden en lo esencial. El precio, el porcentaje, el vendedor y el número de remolcadores no aparecen en ninguno.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "Boluda Towage acuerda comprar la mayoría de Epinosul, que remolca barcos en el puerto de Luanda. Falta el permiso de la autoridad de competencia.",
+ "seo_title": "Boluda pacta la compra de Epinosul, en Luanda (Angola)",
+ "sources": [
+  {
+   "accessed": "2026-12-30",
+   "kind": "medio",
+   "outlet": "Forbes España",
+   "published": "2026-12-29",
+   "title": "Boluda Towage acuerda tomar el control del operador del principal puerto de Angola",
+   "url": "https://forbes.es/ultima-hora/1098040/boluda-towage-acuerda-tomar-el-control-del-operador-del-principal-puerto-de-angola/"
+  },
+  {
+   "accessed": "2026-12-30",
+   "kind": "medio",
+   "outlet": "Puente de Mando",
+   "published": "2026-12-29",
+   "title": "Boluda Towage adquiere el control de la compañía angoleña de remolque Epinosul, que opera en el puerto de Luanda",
+   "url": "https://www.puentedemando.com/boluda-towage-adquisicion-mayoritaria-epinosul-angola/"
+  },
+  {
+   "accessed": "2026-12-30",
+   "kind": "medio",
+   "outlet": "Naucher",
+   "published": "2026-12-29",
+   "title": "Boluda Towage hace su primera adquisición en Angola y compra una participación mayoritaria de Epinosul",
+   "url": "https://www.naucher.com/boluda-towage-hace-su-primera-adquisicion-en-angola-y-compra-una-participacion-mayoritaria-de-epinosul/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "Falta el permiso de la autoridad angoleña de competencia; no constan el precio ni el porcentaje",
+ "summary": "Boluda Towage ha acordado comprar la mayoría de Epinosul, que remolca y asiste a los barcos en el puerto de Luanda. La operación necesita el permiso de la autoridad de competencia de Angola. En 2025, Epinosul atendió a cerca de 1.800 buques.",
+ "tags": [
+  "Boluda Towage",
+  "Epinosul",
+  "puerto de Luanda",
+  "Angola",
+  "remolque portuario"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "internacional"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-18",
+   "text": "Boluda anuncia la toma de control de LBSH, en Ucrania"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "Se conoce el acuerdo para comprar la mayoría de Epinosul"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Boluda pacta la compra de la mayoría de Epinosul, la empresa de remolque del puerto de Luanda",
+ "why": "Boluda entra en el principal puerto de Angola con una empresa que ya tiene concesión a largo plazo."
+}

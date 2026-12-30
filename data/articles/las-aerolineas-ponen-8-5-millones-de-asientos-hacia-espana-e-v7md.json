@@ -1,0 +1,128 @@
+{
+ "actors": "Turespaña y las aerolíneas que vuelan a España desde otros países.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "Las aerolíneas han programado unos 8,5 millones de asientos en vuelos internacionales a España para enero de 2027. Son un 1,9 % más que en enero de 2026, cuando fueron [unos 8,3 millones](https://nexotur.com/los-asientos-en-vuelos-internacionales-a-espana-creceran-casi-un-2-en-enero/). Los datos son de Turespaña, que los publicó el 29 de diciembre. No incluyen los vuelos nacionales.\n\nEl Reino Unido tiene 1,3 millones de plazas, la cifra más alta por países, pero [pierde un 8,6 %](https://www.hosteltur.com/180781_las-plazas-ofertadas-para-volar-a-espana-en-el-arranque-de-2027-crecen-un-19.html). Italia sube un 25,5 % y ronda el millón. Alemania casi no cambia: 887.492 asientos, un 0,6 % más. Francia baja un 3,4 %, hasta 562.424.\n\nEntre los demás mercados, crecen Polonia (10,9 %) y Suiza (9,5 %). Caen [Bélgica (14,7 %), Austria (21 %) y la República Checa (16,8 %)](https://www.democrata.es/economia/espana-programa-8-5-millones-de-asientos-en-vuelos-internacionales-para-enero-de-2027/).\n\nFuera de Europa, las plazas desde Estados Unidos bajan un 7,5 %, hasta 184.342. Las de México suben un 12,6 %.\n\nSon asientos programados, no pasajeros: las compañías aún pueden cambiar sus vuelos.\n",
+ "campaign": null,
+ "date": "2026-12-30",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 186,
+ "event_date": "2026-12-29",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 40.42,
+  "lon": -3.7,
+  "place": "España"
+ },
+ "id": "las-aerolineas-ponen-8-5-millones-de-asientos-hacia-espana-e-v7md",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Asientos internacionales, enero de 2027",
+   "source": "Turespaña, según Demócrata, 29-12-2026",
+   "value": "8,5 millones (+1,9 %)"
+  },
+  {
+   "label": "Reino Unido",
+   "source": "Turespaña, según Demócrata, 29-12-2026",
+   "value": "1,3 millones (−8,6 %)"
+  },
+  {
+   "label": "Italia",
+   "source": "Turespaña, según Demócrata, 29-12-2026",
+   "value": "1 millón (+25,5 %)"
+  },
+  {
+   "label": "Alemania",
+   "source": "Turespaña, según Demócrata, 29-12-2026",
+   "value": "887.492 (+0,6 %)"
+  },
+  {
+   "label": "Francia",
+   "source": "Turespaña, según Demócrata, 29-12-2026",
+   "value": "562.424 (−3,4 %)"
+  }
+ ],
+ "key_fact": "8,5 millones de asientos internacionales hacia España en enero, un 1,9 % más",
+ "kicker": "Aerolíneas · Oferta internacional",
+ "kind": "noticia",
+ "medio": "aire",
+ "modo": "aire",
+ "modos": [
+  "aerolineas"
+ ],
+ "next": "Habrá que ver cuántos de esos asientos se ocupan en enero.",
+ "origen": "gestor",
+ "published_at": "2026-12-30T09:24:00+01:00",
+ "published_time": "09:24",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Aerolíneas, aeropuertos, empresas de asistencia en tierra, hoteles, agencias y transporte discrecional y de traslados.",
+ "review_note": "No hemos encontrado la nota de Turespaña con estos datos. El total y las variaciones de los principales mercados coinciden en dos o más medios; el número de asientos de cada país y las variaciones de Suiza, Bélgica, Austria y la República Checa salen de uno solo.",
+ "risk": "rutinaria",
+ "section": "aire",
+ "seo_description": "Las aerolíneas programan 8,5 millones de asientos internacionales a España en enero de 2027, un 1,9 % más. El Reino Unido baja un 8,6 %.",
+ "seo_title": "Vuelos a España en enero: 8,5 millones de asientos",
+ "sources": [
+  {
+   "accessed": "2026-12-30",
+   "kind": "medio",
+   "outlet": "Demócrata",
+   "published": "2026-12-29",
+   "title": "Vuelos a España: 8,5 millones de plazas en enero",
+   "url": "https://www.democrata.es/economia/espana-programa-8-5-millones-de-asientos-en-vuelos-internacionales-para-enero-de-2027/"
+  },
+  {
+   "accessed": "2026-12-30",
+   "kind": "medio",
+   "outlet": "Hosteltur",
+   "published": "2026-12-29",
+   "title": "Las plazas ofertadas para volar a España en el arranque de 2027 crecen un 1,9%",
+   "url": "https://www.hosteltur.com/180781_las-plazas-ofertadas-para-volar-a-espana-en-el-arranque-de-2027-crecen-un-19.html"
+  },
+  {
+   "accessed": "2026-12-30",
+   "kind": "medio",
+   "outlet": "Nexotur",
+   "published": "2026-12-30",
+   "title": "Los asientos en vuelos internacionales a España crecerán casi un 2% en enero",
+   "url": "https://nexotur.com/los-asientos-en-vuelos-internacionales-a-espana-creceran-casi-un-2-en-enero/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "aerolineas",
+ "subsector": "aéreo",
+ "subtitle": "La oferta crece un 1,9 %: Italia suma un 25,5 % y el mercado británico pierde un 8,6 %, según Turespaña",
+ "summary": "Las aerolíneas han programado unos 8,5 millones de asientos en vuelos internacionales a España para enero de 2027, un 1,9 % más que un año antes. Las plazas desde el Reino Unido bajan un 8,6 % y las de Italia suben un 25,5 %. Son datos de Turespaña.",
+ "tags": [
+  "Turespaña",
+  "capacidad aérea",
+  "Reino Unido",
+  "Italia",
+  "vuelos internacionales"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-29",
+   "text": "Turespaña publica los asientos programados para enero de 2027"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Las aerolíneas ponen 8,5 millones de asientos hacia España en enero, con menos plazas desde el Reino Unido",
+ "why": "La oferta total crece poco y cambia de origen: menos plazas desde el Reino Unido, el mercado con más asientos, y muchas más desde Italia."
+}

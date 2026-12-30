@@ -1,0 +1,116 @@
+{
+ "actors": "La Autoridad Portuaria de Ceuta, que preside Juan Manuel Doncel, y Endesa.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "La Autoridad Portuaria de Ceuta y Endesa han firmado un protocolo para electrificar los muelles. El plan se llama ePortCeuta y dura [cuatro años, prorrogables por otros cuatro como máximo](https://elmercantil.com/2026/12/29/ceuta-y-endesa-colaboran-descarbonizar/). En lo publicado no constan importe ni fechas de obras.\n\nEl primer paso es un plan director. Dirá qué se hace antes, en qué plazos y cómo se paga. La electrificación empezaría por [los ferris que unen Ceuta con la Península](https://elperiodicodelaenergia.com/endesa-y-el-puerto-de-ceuta-lanzan-eportceuta-para-electrificar-los-muelles-y-conectar-los-ferris-a-la-red), que tomarían la corriente de tierra mientras están en el muelle. Antes hay que saber cuánta potencia necesita cada atraque y si la red puede darla.\n\nTambién se estudiarán placas solares, baterías y puntos de recarga para vehículos. Una comisión, con [dos representantes de cada parte](https://www.elestrechodigital.com/2026/12/28/el-puerto-de-ceuta-y-endesa-colaboraran-en-la-descarbonizacion-del-recinto-portuario), seguirá el trabajo.\n\nEl medio local Ceuta al Día [critica el acuerdo](https://www.ceutaldia.com/ute/puerto-blanquea-energia-contaminante-endesa-firma-protocolo-que-empresa-viste-verde/20261228202628326134.html): sostiene que la electricidad de la ciudad se sigue produciendo con diésel.\n",
+ "campaign": null,
+ "date": "2026-12-30",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 187,
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 35.89,
+  "lon": -5.31,
+  "place": "Puerto de Ceuta"
+ },
+ "id": "el-puerto-de-ceuta-y-endesa-estudiaran-como-enchufar-los-fer-t2nx",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Duración",
+   "source": "El Mercantil, 29-12-2026",
+   "value": "4 años, prorrogables hasta otros 4"
+  }
+ ],
+ "key_fact": "Cuatro años de protocolo, prorrogables otros cuatro, sin importe ni calendario conocidos",
+ "kicker": "Puertos · Ceuta",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "Las dos partes tienen que redactar el plan director, que fijará prioridades, plazos y forma de pago.",
+ "origen": "gestor",
+ "published_at": "2026-12-30T09:24:00+01:00",
+ "published_time": "09:24",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Navieras de la línea con la Península, autoridades portuarias, empresas de energía y concesionarios del puerto.",
+ "review_note": "No hemos abierto el comunicado de Endesa ni hemos encontrado el texto del protocolo. Los datos del acuerdo salen de tres medios que coinciden en lo esencial. La fecha exacta de la firma no consta; se dio a conocer el 28 de diciembre.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "El puerto de Ceuta y Endesa firman un protocolo de cuatro años para electrificar los muelles, empezando por los ferris. Faltan importe y calendario.",
+ "seo_title": "Ceuta y Endesa: plan para conectar los ferris a la red",
+ "sources": [
+  {
+   "accessed": "2026-12-30",
+   "kind": "medio",
+   "outlet": "El Mercantil",
+   "published": "2026-12-29",
+   "title": "Ceuta y Endesa colaboran para impulsar la transformación energética del puerto",
+   "url": "https://elmercantil.com/2026/12/29/ceuta-y-endesa-colaboran-descarbonizar/"
+  },
+  {
+   "accessed": "2026-12-30",
+   "kind": "medio",
+   "outlet": "El Periódico de la Energía",
+   "published": "2026-12-28",
+   "title": "Endesa y el Puerto de Ceuta lanzan ePortCeuta para electrificar los muelles y conectar los ferris a la red",
+   "url": "https://elperiodicodelaenergia.com/endesa-y-el-puerto-de-ceuta-lanzan-eportceuta-para-electrificar-los-muelles-y-conectar-los-ferris-a-la-red"
+  },
+  {
+   "accessed": "2026-12-30",
+   "kind": "medio",
+   "outlet": "El Estrecho Digital",
+   "published": "2026-12-28",
+   "title": "El Puerto de Ceuta y Endesa colaborarán en la descarbonización del recinto portuario",
+   "url": "https://www.elestrechodigital.com/2026/12/28/el-puerto-de-ceuta-y-endesa-colaboraran-en-la-descarbonizacion-del-recinto-portuario"
+  },
+  {
+   "accessed": "2026-12-30",
+   "kind": "medio",
+   "outlet": "Ceuta al Día",
+   "published": "2026-12-28",
+   "title": "El Puerto blanquea la energía contaminante de Endesa y firma un protocolo que la empresa viste de verde",
+   "url": "https://www.ceutaldia.com/ute/puerto-blanquea-energia-contaminante-endesa-firma-protocolo-que-empresa-viste-verde/20261228202628326134.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "El protocolo dura cuatro años y empieza por un plan director; no constan importe ni fecha de obras",
+ "summary": "La Autoridad Portuaria de Ceuta y Endesa han firmado un protocolo para electrificar los muelles, producir energía renovable y almacenarla. Lo primero será un plan director. La electrificación empezaría por los ferris con la Península. No constan importe ni calendario.",
+ "tags": [
+  "puerto de Ceuta",
+  "Endesa",
+  "ePortCeuta",
+  "electrificación de muelles",
+  "ferris"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras"
+ ],
+ "territorios": [
+  "ceuta"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-28",
+   "text": "Se da a conocer el protocolo entre el puerto y Endesa"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El puerto de Ceuta y Endesa estudiarán cómo enchufar los ferris a la red eléctrica",
+ "why": "Conectar los ferris a la red reduce humo y ruido en el puerto. Cuánto bajen las emisiones totales depende de cómo se produzca esa electricidad."
+}
