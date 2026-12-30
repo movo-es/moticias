@@ -1,0 +1,171 @@
+{
+ "id": "estados-unidos-reabre-a-sus-aerolineas-casi-todo-el-cielo-de-v8rk",
+ "geo": {
+  "lat": 22.99,
+  "lon": -82.41,
+  "place": "La Habana, Cuba"
+ },
+ "why": "Por primera vez desde el ataque, los dos avisos que miran las aerolíneas no dicen lo mismo. Estados Unidos se conforma con cerrar el este; Europa mantiene su recomendación en toda la región, también en La Habana. Ninguno de los dos obliga a una compañía española.",
+ "date": "2026-12-30",
+ "kind": "noticia",
+ "modo": "aire",
+ "next": "El aviso estadounidense vence hoy a las 20.00, hora peninsular, y puede prorrogarse. El europeo vale hasta el 4 de enero, salvo que se revise antes. Air Europa ofrece cambios gratuitos en los vuelos del 30 y el 31 de diciembre y del 3 de enero.",
+ "risk": "rutinaria",
+ "tags": [
+  "zonas de conflicto",
+  "Cuba",
+  "FAA",
+  "EASA",
+  "Air Europa",
+  "seguridad aérea",
+  "espacio aéreo"
+ ],
+ "image": {
+  "alt": "Terminal 3 del aeropuerto internacional José Martí de La Habana, en enero de 2019 (imagen de archivo)",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Havana_Airport_Terminal_3.jpg/1280px-Havana_Airport_Terminal_3.jpg",
+  "credit": "Tacorontey",
+  "source": "https://commons.wikimedia.org/wiki/File:Havana_Airport_Terminal_3.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "medio": "aire",
+ "modos": [
+  "aerolineas"
+ ],
+ "temas": [
+  "seguridad",
+  "regulacion"
+ ],
+ "title": "Estados Unidos reabre a sus aerolíneas casi todo el cielo de Cuba; Europa sigue pidiendo no volar",
+ "actors": "La FAA, autoridad de aviación de Estados Unidos; la EASA, agencia europea de seguridad aérea; Air Europa, única aerolínea española con vuelos regulares a Cuba; y American Airlines y Air China, que también han cancelado vuelos.",
+ "amount": null,
+ "author": "G. Jordan",
+ "kicker": "Espacio aéreo · Zonas de conflicto",
+ "status": "publicado",
+ "body_md": "La autoridad de aviación de Estados Unidos, la FAA, ha levantado la prohibición de volar en toda la región de La Habana que impuso a sus compañías tras el ataque del lunes 28 de diciembre. El [aviso que la sustituye](https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0062_26_CUBA.pdf) solo cierra una zona del este de Cuba, a cualquier altura. Entró en vigor el martes a las 19.43, hora peninsular, y vence hoy, miércoles 30, a las 20.00.\n\n## Qué se abre\n\n**La zona.** El área cerrada es un cuadrilátero sobre el extremo oriental de la isla. Con las coordenadas del aviso, Santiago de Cuba, Guantánamo y Moa quedan dentro. La Habana, Varadero, Santa Clara, Camagüey y el aeropuerto de Holguín quedan fuera; la comprobación es de MOTICIAS. Es [el cuarto aviso desde el lunes](https://gsmglobalnews.com/article/d20261229-faacuba3.html): los tres anteriores cerraban la región entera.\n\n**A quién obliga.** A las compañías y operadores comerciales estadounidenses, a los pilotos con licencia de la FAA y a los aviones matriculados en ese país. No a las aerolíneas de otros Estados. El motivo son los riesgos para el vuelo por la actividad militar en curso, según el texto.\n\n## Europa no se mueve\n\nLa agencia europea, la EASA, mantiene activo el [boletín que publicó el lunes](https://www.easa.europa.eu/en/print/pdf/node/144756). Pide a los operadores que no vuelen en la región de La Habana, a ninguna altura, hasta el 4 de enero, salvo que lo revise antes. Es una recomendación y no obliga a las aerolíneas. MOTICIAS explicó ayer ese reparto de papeles en «Quién decide que no se vuela».\n\nLa diferencia importa a quien tenga que decidir hoy. La FAA considera suficiente cerrar el este. La EASA ve un riesgo alto en todo el espacio aéreo cubano, por la presencia de defensas antiaéreas y por unas respuestas militares difíciles de prever.\n\n## Las aerolíneas\n\n**Air Europa.** Ha [cancelado el Madrid–La Habana de este miércoles](https://www.hosteltur.com/180805_air-europa-cancela-su-vuelo-a-la-habana-del-miercoles-ante-la-incertidumbre-sobre-cuba.html), después de suspender los vuelos del lunes y el martes. Es la única española con vuelos regulares a Cuba, cinco por semana antes del ataque. Su [página de avisos](https://www.aireuropa.com/es/es/aea/comunicados/anuncios.html) permite cambiar sin coste los billetes del 30 y el 31 de diciembre y del 3 de enero, para viajar hasta el 31 de enero. Iberia y World2Fly ya tenían suspendida la ruta.\n\n**Las demás.** American Airlines ha cancelado sus vuelos a Cuba [hasta el 1 de enero](https://www.freemalaysiatoday.com/category/world/2026/12/30/faa-eases-cuba-airspace-restrictions-for-us-airlines-after-strikes). Air China no opera hoy el Madrid–La Habana. Que se abra el espacio aéreo no devuelve los vuelos: el martes apenas pasaban aviones por el centro de la isla, según Reuters.\n\n**El resto del Caribe.** Cuba está en medio de muchas rutas. El 92 % del tráfico aéreo que llega a Jamaica la sobrevuela, según el ministro de Turismo jamaicano, citado por la misma agencia. Rodearla alarga los vuelos y gasta más combustible.\n\n## Lo que hay que vigilar\n\n- Hoy, a las 20.00 (hora peninsular): vence el aviso de la FAA. Los dos primeros se prorrogaron.\n- 31 de diciembre y 3 de enero: siguientes fechas con vuelo en la página de avisos de Air Europa.\n- 4 de enero: termina el boletín de la EASA.\n",
+ "doc_ref": null,
+ "section": "aire",
+ "sources": [
+  {
+   "url": "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0062_26_CUBA.pdf",
+   "kind": "oficial",
+   "title": "NOTAM KICZ A0062/26, partes del territorio y del espacio aéreo de Cuba (en inglés)",
+   "outlet": "FAA",
+   "accessed": "2026-12-30",
+   "published": "2026-12-29"
+  },
+  {
+   "url": "https://www.easa.europa.eu/en/print/pdf/node/144756",
+   "kind": "oficial",
+   "title": "CZIB-2026-10, Airspace of Cuba (en inglés)",
+   "outlet": "EASA",
+   "accessed": "2026-12-30",
+   "published": "2026-12-28"
+  },
+  {
+   "url": "https://www.aireuropa.com/es/es/aea/comunicados/anuncios.html",
+   "kind": "oficial",
+   "title": "Comunicados y anuncios: vuelos UX051 y UX052",
+   "outlet": "Air Europa",
+   "accessed": "2026-12-30",
+   "published": "2026-12-28"
+  },
+  {
+   "url": "https://www.hosteltur.com/180805_air-europa-cancela-su-vuelo-a-la-habana-del-miercoles-ante-la-incertidumbre-sobre-cuba.html",
+   "kind": "medios",
+   "title": "Air Europa cancela su vuelo a La Habana del miércoles ante la incertidumbre sobre Cuba",
+   "outlet": "Hosteltur",
+   "accessed": "2026-12-30",
+   "published": "2026-12-29"
+  },
+  {
+   "url": "https://www.freemalaysiatoday.com/category/world/2026/12/30/faa-eases-cuba-airspace-restrictions-for-us-airlines-after-strikes",
+   "kind": "medios",
+   "title": "FAA eases Cuba airspace restrictions for US airlines after strikes (en inglés)",
+   "outlet": "Reuters (en Free Malaysia Today)",
+   "accessed": "2026-12-30",
+   "published": "2026-12-30"
+  },
+  {
+   "url": "https://gsmglobalnews.com/article/d20261229-faacuba3.html",
+   "kind": "medios",
+   "title": "FAA Narrows Cuba Flight Ban (en inglés)",
+   "outlet": "GSM Global News",
+   "accessed": "2026-12-30",
+   "published": "2026-12-29"
+  }
+ ],
+ "submodo": "aerolineas",
+ "summary": "La autoridad de aviación de Estados Unidos, la FAA, ha levantado la prohibición de volar en toda la región de La Habana que impuso el lunes a sus compañías. Desde la tarde del martes solo les cierra el extremo oriental de Cuba, con Santiago y Guantánamo, hasta las 20.00 de hoy, hora peninsular. La agencia europea, la EASA, no ha cambiado su boletín: recomienda no volar en toda la región hasta el 4 de enero. Air Europa, la única aerolínea española con la ruta, cancela también el vuelo de este miércoles.",
+ "campaign": null,
+ "deadline": null,
+ "featured": 1,
+ "key_data": [
+  {
+   "label": "Aviso vigente de la FAA",
+   "value": "KICZ A0062/26",
+   "source": "FAA, 29-12-2026"
+  },
+  {
+   "label": "Vence",
+   "value": "30-12-2026, a las 20.00 (hora peninsular)",
+   "source": "FAA: 19.00 UTC"
+  },
+  {
+   "label": "Zona cerrada a operadores de EE. UU.",
+   "value": "El este de Cuba, a cualquier altura",
+   "source": "FAA, coordenadas del aviso"
+  },
+  {
+   "label": "Boletín europeo",
+   "value": "CZIB-2026-10, activo hasta el 4-1-2027",
+   "source": "EASA, 28-12-2026"
+  },
+  {
+   "label": "Vuelos de Air Europa antes del ataque",
+   "value": "Cinco por semana",
+   "source": "Hosteltur, 29-12-2026"
+  }
+ ],
+ "key_fact": "Aviso A0062/26 de la FAA: solo el este de Cuba, hasta las 20.00 de hoy (hora peninsular)",
+ "reg_kind": null,
+ "subtitle": "La prohibición se reduce al este de la isla y vence hoy a las 20.00. Air Europa cancela también el vuelo de este miércoles",
+ "timeline": [
+  {
+   "date": "2026-12-28",
+   "text": "Ataque de Estados Unidos en el puerto de La Habana; la FAA prohíbe volar a los suyos y la EASA lo desaconseja"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "La FAA reduce la prohibición al este de la isla, a las 19.43 (hora peninsular)"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "Air Europa no vuela a La Habana; el aviso de la FAA vence a las 20.00"
+  },
+  {
+   "date": "2027-01-04",
+   "text": "Termina el boletín de la EASA, si no se revisa antes"
+  }
+ ],
+ "authority": null,
+ "relevance": "ALTA",
+ "seo_title": "Cuba: la FAA reabre el cielo de La Habana y la EASA no",
+ "subsector": "aéreo",
+ "event_date": "2026-12-29",
+ "fiabilidad": "primaria",
+ "author_role": "Redactor responsable",
+ "importancia": 4,
+ "review_note": "Rutinaria: aviso de la FAA y boletín de la EASA leídos en su origen; la cancelación de Air Europa, por un medio especializado que cita a la compañía y por su página de avisos. No atribuye conductas indebidas a nadie.",
+ "territorios": [
+  "pt-iberoamerica",
+  "internacional",
+  "ue"
+ ],
+ "published_at": "2026-12-30T06:39:00+01:00",
+ "relevance_for": "Aerolíneas con rutas al Caribe, responsables de seguridad operacional, agencias de viajes, aseguradoras de aviación y pasajeros con billete a La Habana.",
+ "published_time": "06:39",
+ "tipo_contenido": "noticia",
+ "seo_description": "Estados Unidos limita al este de Cuba su prohibición de volar. La EASA mantiene su aviso hasta el 4 de enero y Air Europa cancela otro vuelo.",
+ "taxonomia_manual": true,
+ "importancia_agente": 4
+}

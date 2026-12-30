@@ -1,0 +1,139 @@
+{
+ "id": "air-nostrum-adelanta-otros-12-millones-a-la-sepi-dos-anos-j7xc",
+ "geo": {
+  "lat": 39.489,
+  "lon": -0.482,
+  "place": "Aeropuerto de Valencia"
+ },
+ "why": "Los préstamos de la pandemia siguen vivos y no todos acaban igual: Plus Ultra, otra aerolínea que recibió dinero de ese fondo, está despidiendo a casi toda su plantilla. Air Nostrum paga antes de plazo.",
+ "date": "2026-12-30",
+ "kind": "noticia",
+ "modo": "aire",
+ "next": "El préstamo de la SEPI vence en 2028 y los créditos avalados, entre 2027 y 2028. La compañía prevé cerrar 2026 con una deuda de 2,1 veces su resultado bruto de explotación.",
+ "risk": "rutinaria",
+ "tags": [
+  "Air Nostrum",
+  "SEPI",
+  "aerolíneas",
+  "ayudas públicas",
+  "Iberia",
+  "deuda"
+ ],
+ "image": {
+  "alt": "Avión ATR 72-600 de Air Nostrum en aproximación al aeropuerto de Palma, en septiembre de 2026 (imagen de archivo)",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/EC-LRH_ATR72-600%2C_Air_Nostrum_Iberia_Regional_%22Visit_Andorra%22%2C_Palma_de_Mallorca_09-04-26_%2855572531166%29.jpg/1280px-EC-LRH_ATR72-600%2C_Air_Nostrum_Iberia_Regional_%22Visit_Andorra%22%2C_Palma_de_Mallorca_09-04-26_%2855572531166%29.jpg",
+  "credit": "Duncan Kirk",
+  "source": "https://commons.wikimedia.org/wiki/File:EC-LRH_ATR72-600,_Air_Nostrum_Iberia_Regional_%22Visit_Andorra%22,_Palma_de_Mallorca_09-04-26_(55572531166).jpg",
+  "license": "CC BY 4.0"
+ },
+ "medio": "aire",
+ "modos": [
+  "aerolineas"
+ ],
+ "temas": [
+  "empresas"
+ ],
+ "title": "Air Nostrum adelanta otros 12 millones a la SEPI, dos años antes de que venza el préstamo público",
+ "actors": "Air Nostrum, aerolínea regional con sede en Valencia que vuela para Iberia; y la SEPI, que gestiona el Fondo de Apoyo a la Solvencia de Empresas Estratégicas.",
+ "amount": "12 millones de euros",
+ "author": "G. Jordan",
+ "kicker": "Aerolíneas · Deuda pública",
+ "status": "publicado",
+ "body_md": "Air Nostrum ha [adelantado 12 millones de euros](https://www.airnostrum.es/en/salaprensa/noticias/detalle/Air-Nostrum-makes-a-new-early-repayment-of-12-million-euros-to-SEPI-making-further-progress-in-reducing-its-debt/) del préstamo público que recibió por la pandemia. Los cobra la SEPI, la sociedad estatal que gestiona el Fondo de Apoyo a la Solvencia de Empresas Estratégicas. La aerolínea valenciana, que vuela para Iberia, lo comunicó el martes 29 de diciembre.\n\n## Lo que ha pagado\n\n**A la SEPI.** Recibió 111 millones en mayo de 2022. Hace justo un año [adelantó 20](https://www.airnostrum.es/en/salaprensa/noticias/detalle/Air-Nostrum-makes-an-early-repayment-of-20-million-euros-to-SEPI/). Sumados los intereses, lleva pagados 53,7 millones.\n\n**A los bancos.** Pidió además 133 millones con aval del ICO. Ha devuelto 95,3 de capital y 27,8 de intereses, y este año, unos 20 millones.\n\n**En total.** Desde 2021 ha destinado unos 215 millones a su deuda.\n\n## Lo que le queda\n\nDe los créditos con aval, 37,7 millones, que vencen entre 2027 y 2028. Del préstamo de la SEPI no da la cifra. Tras el pago de 2025 quedaban 91 millones de capital, y la compañía [no aclara](https://www.hosteltur.com/180777_air-nostrum-paga-otros-12-meur-a-la-sepi-y-eleva-a-215-meur-los-pagos-de-deuda-desde-2021.html) qué parte de los 12 nuevos es capital y cuál intereses. El saldo estaría entre 79 y 91 millones, más intereses, según el cálculo de MOTICIAS. Vence en 2028, después de que la SEPI aceptara aplazarlo.\n\n## El contexto\n\nAir Nostrum ganó 10,5 millones antes de impuestos en 2025, con unos ingresos de 690,1 millones, un 11 % más. Este año ha firmado cinco convenios, que cubren a pilotos, tripulantes, mecánicos y oficinas. Prevé cerrar 2026 con una deuda neta de 2,1 veces su resultado bruto de explotación.\n\nEl mismo fondo ayudó a Plus Ultra, que en diciembre empezó a despedir al 95 % de su plantilla, como contó MOTICIAS el día 23.\n",
+ "doc_ref": null,
+ "section": "aire",
+ "sources": [
+  {
+   "url": "https://www.airnostrum.es/en/salaprensa/noticias/detalle/Air-Nostrum-makes-a-new-early-repayment-of-12-million-euros-to-SEPI-making-further-progress-in-reducing-its-debt/",
+   "kind": "oficial",
+   "title": "Air Nostrum makes a new early repayment of 12 million euros to SEPI (en inglés)",
+   "outlet": "Air Nostrum",
+   "accessed": "2026-12-30",
+   "published": "2026-12-29"
+  },
+  {
+   "url": "https://www.airnostrum.es/en/salaprensa/noticias/detalle/Air-Nostrum-makes-an-early-repayment-of-20-million-euros-to-SEPI/",
+   "kind": "oficial",
+   "title": "Air Nostrum makes an early repayment of 20 million euros to SEPI (en inglés)",
+   "outlet": "Air Nostrum",
+   "accessed": "2026-12-30",
+   "published": "2025-12-29"
+  },
+  {
+   "url": "https://www.hosteltur.com/180777_air-nostrum-paga-otros-12-meur-a-la-sepi-y-eleva-a-215-meur-los-pagos-de-deuda-desde-2021.html",
+   "kind": "medios",
+   "title": "Air Nostrum paga otros 12 M€ a la SEPI y eleva a 215 M€ los pagos de deuda desde 2021",
+   "outlet": "Hosteltur",
+   "accessed": "2026-12-30",
+   "published": "2026-12-29"
+  }
+ ],
+ "submodo": "aerolineas",
+ "summary": "Air Nostrum ha devuelto por adelantado 12 millones de euros a la SEPI, la sociedad estatal que gestiona el préstamo público de 111 millones que recibió en mayo de 2022 por la pandemia. Hace un año adelantó otros 20. Con intereses, lleva pagados 53,7 millones. El resto vence en 2028. La aerolínea lo comunicó el martes 29 de diciembre y no precisa qué parte del pago es capital. También debe 37,7 millones de créditos con aval público, que devolverá en 2027 y 2028.",
+ "campaign": null,
+ "deadline": null,
+ "featured": 0,
+ "key_data": [
+  {
+   "label": "Préstamo de la SEPI",
+   "value": "111 M€, mayo de 2022",
+   "source": "Air Nostrum, 29-12-2026"
+  },
+  {
+   "label": "Pagado a la SEPI, con intereses",
+   "value": "53,7 M€",
+   "source": "Air Nostrum, 29-12-2026"
+  },
+  {
+   "label": "Créditos con aval del ICO por devolver",
+   "value": "37,7 M€",
+   "source": "Air Nostrum, 29-12-2026"
+  },
+  {
+   "label": "Pagos de deuda desde 2021",
+   "value": "215 M€",
+   "source": "Air Nostrum, 29-12-2026"
+  }
+ ],
+ "key_fact": "53,7 millones de euros pagados a la SEPI desde 2022, intereses incluidos",
+ "reg_kind": null,
+ "subtitle": "La aerolínea valenciana ha pagado ya 53,7 millones, entre capital e intereses, por los 111 que recibió en 2022. No dice cuánto le queda",
+ "timeline": [
+  {
+   "date": "2022-05",
+   "text": "Air Nostrum recibe 111 millones del fondo estatal"
+  },
+  {
+   "date": "2025-12-29",
+   "text": "Adelanta 20 millones; el capital pendiente baja a 91"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "Adelanta otros 12 millones"
+  },
+  {
+   "date": "2028",
+   "text": "Vence el préstamo"
+  }
+ ],
+ "authority": null,
+ "relevance": "MEDIA",
+ "seo_title": "Air Nostrum devuelve 12 millones más a la SEPI",
+ "subsector": "aéreo",
+ "event_date": "2026-12-29",
+ "fiabilidad": "primaria",
+ "author_role": "Redactor responsable",
+ "importancia": 3,
+ "review_note": "Rutinaria: comunicados de la propia aerolínea de 2026 y 2025 y un medio especializado. El saldo pendiente no se da porque la empresa no lo publica; la horquilla es un cálculo de la redacción y se presenta como tal.",
+ "territorios": [
+  "comunidad-valenciana",
+  "estado"
+ ],
+ "published_at": "2026-12-30T06:39:00+01:00",
+ "relevance_for": "Aerolíneas regionales, acreedores, administraciones con rutas de servicio público y responsables de los fondos de rescate.",
+ "published_time": "06:39",
+ "tipo_contenido": "noticia",
+ "seo_description": "Air Nostrum adelanta 12 millones del préstamo público de la pandemia. Cuánto ha pagado, cuánto le queda por devolver y cuándo vence.",
+ "taxonomia_manual": true,
+ "importancia_agente": 3
+}

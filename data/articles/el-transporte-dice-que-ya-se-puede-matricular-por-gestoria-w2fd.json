@@ -1,0 +1,163 @@
+{
+ "id": "el-transporte-dice-que-ya-se-puede-matricular-por-gestoria-w2fd",
+ "geo": {
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "place": "Madrid"
+ },
+ "why": "Un autobús sin matricular no puede circular ni entrar en la autorización de transporte. Si la vía de las gestorías funciona, hay dos días para matricular con fecha de 2026; si no, la entrega se va a enero.",
+ "date": "2026-12-30",
+ "kind": "noticia",
+ "modo": "tierra",
+ "next": "Queda por ver si Tráfico confirma la vía de las gestorías antes del jueves 31. Conetrans pide que las asociaciones de transportistas tengan el mismo acceso.",
+ "risk": "rutinaria",
+ "tags": [
+  "DGT",
+  "ciberataque",
+  "matriculación",
+  "CETM",
+  "Conetrans",
+  "gestores administrativos",
+  "transporte por carretera"
+ ],
+ "image": {
+  "alt": "Autocares de varias empresas aparcados en la estación de Pío XII de Donostia (imagen de archivo)",
+  "src": "img/autocares-estacion-pio-xii-donostia.jpg",
+  "credit": "DONOSTIA KULTURA",
+  "source": "https://www.flickr.com/photos/43860468@N02/23463071659",
+  "license": "CC BY-SA 2.0"
+ },
+ "medio": "tierra",
+ "modos": [
+  "autobus",
+  "mercancias-carretera"
+ ],
+ "temas": [
+  "tecnologia",
+  "regulacion"
+ ],
+ "title": "El transporte dice que ya se puede matricular por gestoría; los gestores de Madrid lo negaban el lunes",
+ "actors": "La Dirección General de Tráfico (DGT); la CETM, patronal del transporte de mercancías; Conetrans, una de sus confederaciones; y el Colegio de Gestores Administrativos de Madrid.",
+ "amount": null,
+ "author": "G. Jordan",
+ "kicker": "Tráfico · Matriculación de vehículos",
+ "status": "publicado",
+ "body_md": "Dos organizaciones del transporte por carretera dicen que vuelve a ser posible matricular un vehículo nuevo, aunque solo a través de una gestoría. La [CETM](https://elmercantil.com/2026/12/29/cetm-ciberataque-dgt/) lo comunicó el martes 29 de diciembre, después de hablar con la Dirección General de Tráfico (DGT), y [Conetrans](https://transporteprofesional.es/ultimas-noticias/conetrans-exige-a-la-dgt-igualdad-de-trato-entre-las-asociaciones-de-transporte-y-las-gestorias) lo da por hecho. El lunes, el colegio de gestores de Madrid [negaba de forma rotunda](https://www.eldiario.es/motor/tecnologia/apagon-digital-dgt-ciberataque-paraliza-entrega-vehiculos_1_13761320.html) que se pudiera. Tráfico no aclara en su web cuál de las dos versiones vale.\n\nMOTICIAS contó ayer la de los gestores en «Tráfico no matriculará vehículos al menos hasta el 7 de enero, según los gestores de Madrid». Puede que la puerta se abriera entre el lunes y el martes. Ninguna fuente consultada lo confirma.\n\n## Qué funciona\n\n**Matricular un vehículo nuevo.** Solo por gestoría, según las dos patronales. Las asociaciones de transportistas no tienen ese acceso. Conetrans pide [el mismo trato](https://transporte3.com/noticia/25065-ciberataque-dgt-transportistas-soluciones-tramites/) y que Tráfico restablezca su conexión con la red por la que tramitan.\n\n**Lo demás.** En persona, en las jefaturas provinciales, también lo que empezó en un ayuntamiento o en otra administración, [según la CETM](https://www.rutadeltransporte.com/noticias-transporte/la-interrupcion-de-servicios-de-la-dgt-por-el-ciberataque-se-mantendran-hasta-despues-reyes.html).\n\n**La web.** El martes [dejó de abrir](https://www.eldiario.es/motor/tecnologia/web-dgt-cae-ciberataque_1_13764241.html). La portada solo enseña un [aviso](https://www.dgt.es/) de «tareas de actualización y mejora técnica», sin fecha y sin una palabra sobre matriculaciones. A la CETM, Tráfico le ha dicho que la situación durará hasta después de Reyes.\n\n## Qué supone para una empresa\n\n**Los plazos.** Tráfico prepara una moratoria para los trámites en curso, que evite recargos y vencimientos. La CETM aconseja guardar un justificante con la fecha en que empezó cada uno.\n\n**Fuera de España.** Esa moratoria es española. La patronal advierte de que otro país puede no aceptarla y multar o inmovilizar el vehículo. Habla de camiones, pero un autocar en ruta internacional con un permiso o una inspección por renovar está en el mismo caso.\n\n**La entrega.** Un autobús sin matricular no puede circular ni inscribirse en la autorización de transporte. Hasta que Tráfico hable, una fecha de entrega depende de lo que confirme la gestoría en cada expediente.\n",
+ "doc_ref": null,
+ "section": "tierra",
+ "sources": [
+  {
+   "url": "https://www.dgt.es/",
+   "kind": "oficial",
+   "title": "Aviso en la portada de su web: tareas de actualización y mejora técnica",
+   "outlet": "Dirección General de Tráfico",
+   "accessed": "2026-12-30",
+   "published": ""
+  },
+  {
+   "url": "https://elmercantil.com/2026/12/29/cetm-ciberataque-dgt/",
+   "kind": "medios",
+   "title": "La patronal del transporte por carretera denuncia perjuicios a su actividad tras el «hackeo» a la DGT",
+   "outlet": "El Mercantil",
+   "accessed": "2026-12-30",
+   "published": "2026-12-29"
+  },
+  {
+   "url": "https://transporteprofesional.es/ultimas-noticias/conetrans-exige-a-la-dgt-igualdad-de-trato-entre-las-asociaciones-de-transporte-y-las-gestorias",
+   "kind": "medios",
+   "title": "Conetrans exige a la DGT igualdad de trato entre las asociaciones de transporte y las gestorías",
+   "outlet": "Transporte Profesional",
+   "accessed": "2026-12-30",
+   "published": "2026-12-29"
+  },
+  {
+   "url": "https://transporte3.com/noticia/25065-ciberataque-dgt-transportistas-soluciones-tramites/",
+   "kind": "medios",
+   "title": "Ciberataque a la DGT: los transportistas ofrecen soluciones para agilizar los trámites",
+   "outlet": "Transporte 3",
+   "accessed": "2026-12-30",
+   "published": "2026-12-29"
+  },
+  {
+   "url": "https://www.rutadeltransporte.com/noticias-transporte/la-interrupcion-de-servicios-de-la-dgt-por-el-ciberataque-se-mantendran-hasta-despues-reyes.html",
+   "kind": "medios",
+   "title": "La interrupción de servicios de la DGT por el ciberataque se mantendrá hasta después de Reyes",
+   "outlet": "Ruta del Transporte",
+   "accessed": "2026-12-30",
+   "published": "2026-12-29"
+  },
+  {
+   "url": "https://www.eldiario.es/motor/tecnologia/apagon-digital-dgt-ciberataque-paraliza-entrega-vehiculos_1_13761320.html",
+   "kind": "medios",
+   "title": "El «apagón» digital de la DGT por un ciberataque paraliza la entrega de vehículos",
+   "outlet": "elDiario.es",
+   "accessed": "2026-12-30",
+   "published": "2026-12-28"
+  },
+  {
+   "url": "https://www.eldiario.es/motor/tecnologia/web-dgt-cae-ciberataque_1_13764241.html",
+   "kind": "medios",
+   "title": "La DGT bloquea el acceso a su web por «tareas de actualización» tras el ciberataque",
+   "outlet": "elDiario.es",
+   "accessed": "2026-12-30",
+   "published": "2026-12-29"
+  }
+ ],
+ "submodo": "carretera",
+ "summary": "Dos organizaciones del transporte por carretera, la CETM y Conetrans, aseguran que Tráfico permite ya matricular vehículos nuevos, solo a través de una gestoría. El colegio de gestores de Madrid lo negaba el lunes y daba la matriculación por parada hasta el 7 de enero, como mínimo. La Dirección General de Tráfico no lo ha aclarado en las fuentes consultadas. Los demás trámites se hacen en persona, en las jefaturas, y la situación durará hasta después de Reyes, según comunicó a la CETM.",
+ "campaign": null,
+ "deadline": null,
+ "featured": 0,
+ "key_data": [
+  {
+   "label": "Vuelta a la normalidad",
+   "value": "Después de Reyes, sin fecha",
+   "source": "CETM, 29-12-2026"
+  },
+  {
+   "label": "Matriculación parada, según los gestores de Madrid",
+   "value": "Al menos hasta el 7-1-2027",
+   "source": "elDiario.es, 28-12-2026"
+  }
+ ],
+ "key_fact": "Trámites limitados hasta después de Reyes, según la DGT a la CETM",
+ "reg_kind": null,
+ "subtitle": "La DGT no lo aclara en su web, que dejó de abrir el martes. El resto de los trámites seguirá limitado hasta después de Reyes, según la patronal del camión",
+ "timeline": [
+  {
+   "date": "2026-12-21",
+   "text": "La DGT reconoce el ciberataque"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "Los gestores de Madrid niegan que se pueda matricular"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "La CETM y Conetrans dicen que ya se matricula por gestoría; la web de la DGT deja de abrir"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "Último día para matricular con fecha de 2026"
+  }
+ ],
+ "authority": null,
+ "relevance": "ALTA",
+ "seo_title": "DGT: ¿se puede matricular ya un vehículo nuevo?",
+ "subsector": "carretera",
+ "event_date": "2026-12-29",
+ "fiabilidad": "secundaria",
+ "author_role": "Redactor responsable",
+ "importancia": 4,
+ "review_note": "Rutinaria: dos patronales citadas por cuatro medios profesionales que coinciden, y el colegio de gestores por un quinto. Las versiones no encajan y el texto lo dice, sin dar la razón a nadie. No atribuye conductas indebidas.",
+ "territorios": [
+  "estado"
+ ],
+ "published_at": "2026-12-30T06:39:00+01:00",
+ "relevance_for": "Empresas de autobús y de camión con vehículos comprados y sin matrícula, concesionarios, gestorías y transportistas con servicios internacionales.",
+ "published_time": "06:39",
+ "tipo_contenido": "noticia",
+ "seo_description": "La CETM dice que ya se matricula por gestoría; los gestores de Madrid lo negaban. Qué trámites funcionan en Tráfico y qué pide el transporte.",
+ "taxonomia_manual": true,
+ "importancia_agente": 4
+}

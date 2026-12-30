@@ -1,0 +1,126 @@
+{
+ "id": "cartagena-espera-un-22-7-mas-de-escalas-de-crucero-en-2027-y-k5pn",
+ "geo": {
+  "lat": 37.597,
+  "lon": -0.984,
+  "place": "Puerto de Cartagena"
+ },
+ "why": "Más escalas con menos viajeros por barco cambian el trabajo del puerto: más días de muelle ocupado, más atraques coincidentes y más demanda de energía en tierra, con una media de pasajeros por escala que baja.",
+ "date": "2026-12-30",
+ "kind": "noticia",
+ "modo": "mar",
+ "next": "El 11 de enero empiezan las obras del paseo de la Marina. En FITUR se presentará el proyecto de la nueva terminal. La conexión eléctrica para cruceros se espera a finales de 2027.",
+ "risk": "rutinaria",
+ "tags": [
+  "puerto de Cartagena",
+  "cruceros",
+  "Autoridad Portuaria de Cartagena",
+  "electrificación de muelles",
+  "terminal de cruceros"
+ ],
+ "image": {
+  "alt": "El crucero Azamara Journey atracado en Cartagena, en septiembre de 2024 (imagen de archivo)",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Cruise_Ship_Azamara_Journey_at_Cartagena%2C_Spain.jpg/1280px-Cruise_Ship_Azamara_Journey_at_Cartagena%2C_Spain.jpg",
+  "credit": "PabtheSpanish",
+  "source": "https://commons.wikimedia.org/wiki/File:Cruise_Ship_Azamara_Journey_at_Cartagena,_Spain.jpg",
+  "license": "CC BY 4.0"
+ },
+ "medio": "mar",
+ "modos": [
+  "puertos",
+  "pasaje-ferris"
+ ],
+ "temas": [
+  "empresas"
+ ],
+ "title": "Cartagena espera un 22,7 % más de escalas de crucero en 2027 y solo un 4,1 % más de pasajeros",
+ "actors": "La Autoridad Portuaria de Cartagena, que preside Pedro Pablo Hernández, y las 43 navieras de crucero que hicieron escala este año.",
+ "amount": null,
+ "author": "G. Jordan",
+ "kicker": "Puertos · Cruceros",
+ "status": "publicado",
+ "body_md": "El puerto de Cartagena espera 249 escalas de crucero en 2027, un 22,7 % más que este año, y 320.000 pasajeros, solo un 4,1 % más. Los barcos crecen mucho más que los viajeros porque son más pequeños. La previsión la dio el martes 29 de diciembre el presidente de la Autoridad Portuaria, Pedro Pablo Hernández, junto con [el balance de 2026](https://www.la7tv.es/region/puerto-cartagena-cierra-2026-record-historico-mas-307000-cruceristas/20261229115757077622.html).\n\n## El año\n\nCartagena cierra con 307.422 cruceristas y 203 escalas, datos provisionales y los más altos de su historia. Son un 19,4 % más de pasajeros y un 9,7 % más de barcos que en 2025. Han pasado 43 navieras. En 44 días coincidieron varios cruceros: 33 veces dos, nueve veces tres y dos veces cuatro.\n\n## Los barcos\n\nSeis de cada diez escalas fueron de barcos con menos de 1.000 pasajeros; en 2023 era la mitad. El puerto [los busca a propósito](https://murciaplaza.com/murciaplaza/cartagena/el-puerto-de-cartagena-cerrara-2026-con-un-nuevo-record-de-cruceros-y-preve-superarlo-en-2027-con-cerca-de-320000-pasajeros): quiere un turismo menos masificado y depender menos de unas pocas compañías.\n\nLa media lo refleja. Este año han bajado del barco unas 1.500 personas por escala. Con la previsión de 2027 serían unas 1.300, según el cálculo de MOTICIAS.\n\n## Lo que viene\n\n- Más coincidencias en el muelle: 37 escalas dobles, 14 triples y cuatro cuádruples, y quizá un día con cinco barcos.\n- El 11 de enero empiezan las obras del paseo de la Marina: más de cinco millones de euros, IVA aparte, y doce meses.\n- En FITUR se presentará el proyecto de una terminal de cruceros nueva.\n- A finales de 2027, conexión eléctrica en el muelle para que los cruceros apaguen motores.\n\nLa previsión depende de que las navieras mantengan los itinerarios ya reservados. El puerto publicará el calendario a principios de año.\n",
+ "doc_ref": null,
+ "section": "mar",
+ "sources": [
+  {
+   "url": "https://www.la7tv.es/region/puerto-cartagena-cierra-2026-record-historico-mas-307000-cruceristas/20261229115757077622.html",
+   "kind": "medios",
+   "title": "El Puerto de Cartagena cierra 2026 con un récord histórico de más de 307.000 cruceristas",
+   "outlet": "La 7 Región de Murcia",
+   "accessed": "2026-12-30",
+   "published": "2026-12-29"
+  },
+  {
+   "url": "https://murciaplaza.com/murciaplaza/cartagena/el-puerto-de-cartagena-cerrara-2026-con-un-nuevo-record-de-cruceros-y-preve-superarlo-en-2027-con-cerca-de-320000-pasajeros",
+   "kind": "medios",
+   "title": "El Puerto de Cartagena cerrará 2026 con un nuevo récord de cruceros y prevé superarlo en 2027",
+   "outlet": "Murcia Plaza",
+   "accessed": "2026-12-30",
+   "published": "2026-12-29"
+  }
+ ],
+ "submodo": "puertos",
+ "summary": "El puerto de Cartagena cierra 2026 con 307.422 cruceristas y 203 escalas, su mejor año, según los datos provisionales de la Autoridad Portuaria. Para 2027 prevé 249 escalas, un 22,7 % más, y 320.000 pasajeros, un 4,1 % más. La diferencia se explica por el tamaño: seis de cada diez barcos llevan ya menos de 1.000 pasajeros. El puerto quiere ofrecerles conexión eléctrica en el muelle a finales de 2027. Las cifras las dio su presidente, Pedro Pablo Hernández, el martes 29 de diciembre.",
+ "campaign": null,
+ "deadline": null,
+ "featured": 0,
+ "key_data": [
+  {
+   "label": "Cruceristas en 2026 (provisional)",
+   "value": "307.422, un 19,4 % más",
+   "source": "La 7 Región de Murcia, 29-12-2026"
+  },
+  {
+   "label": "Escalas en 2026",
+   "value": "203, un 9,7 % más",
+   "source": "La 7 Región de Murcia, 29-12-2026"
+  },
+  {
+   "label": "Previsión para 2027",
+   "value": "249 escalas y 320.000 pasajeros",
+   "source": "Murcia Plaza, 29-12-2026"
+  },
+  {
+   "label": "Barcos de menos de 1.000 pasajeros",
+   "value": "60 % de las escalas (50 % en 2023)",
+   "source": "La 7 Región de Murcia, 29-12-2026"
+  }
+ ],
+ "key_fact": "249 escalas previstas en 2027, 46 más que este año",
+ "reg_kind": null,
+ "subtitle": "Cierra 2026 con récord, 307.422 cruceristas en 203 escalas. Vendrán barcos más pequeños, y el puerto quiere darles electricidad desde tierra a finales de 2027",
+ "timeline": [
+  {
+   "date": "2026-12-29",
+   "text": "La Autoridad Portuaria presenta el balance de 2026 y la previsión de 2027"
+  },
+  {
+   "date": "2027-01-11",
+   "text": "Empiezan las obras del paseo de la Marina, de doce meses"
+  },
+  {
+   "date": "2027-12",
+   "text": "Fecha prevista para dar electricidad a los cruceros en el muelle"
+  }
+ ],
+ "authority": null,
+ "relevance": "MEDIA",
+ "seo_title": "Cruceros en Cartagena: 249 escalas previstas en 2027",
+ "subsector": "marítimo",
+ "event_date": "2026-12-29",
+ "fiabilidad": "secundaria",
+ "author_role": "Redactor responsable",
+ "importancia": 3,
+ "review_note": "Rutinaria: dos medios de la Región de Murcia que coinciden en las cifras del presidente de la Autoridad Portuaria; la nota original no se ha localizado en su web. Las medias por escala son cálculos de la redacción.",
+ "territorios": [
+  "murcia"
+ ],
+ "published_at": "2026-12-30T06:39:00+01:00",
+ "relevance_for": "Navieras de crucero, consignatarios, agencias de excursiones, operadores de autocar que trabajan con escalas y otros puertos del Mediterráneo.",
+ "published_time": "06:39",
+ "tipo_contenido": "noticia",
+ "seo_description": "Cartagena cierra 2026 con 307.422 cruceristas y prevé 249 escalas en 2027. Por qué crecen más los barcos que los pasajeros y qué obras vienen.",
+ "taxonomia_manual": true,
+ "importancia_agente": 3
+}

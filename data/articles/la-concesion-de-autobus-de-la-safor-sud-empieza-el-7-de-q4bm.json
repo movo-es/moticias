@@ -1,0 +1,192 @@
+{
+ "id": "la-concesion-de-autobus-de-la-safor-sud-empieza-el-7-de-q4bm",
+ "geo": {
+  "lat": 38.968,
+  "lon": -0.184,
+  "place": "Gandia, Valencia"
+ },
+ "why": "Es otra pieza del mapa concesional valenciano que pasa del papel a la carretera. Y pone cifras a una discusión que afecta a todos los contratos de autobús rural: si la Administración paga casi todo el coste, el contrato se parece más a un servicio que a una concesión.",
+ "date": "2026-12-30",
+ "kind": "noticia",
+ "modo": "tierra",
+ "next": "El servicio empieza el jueves 7 de enero. Ese día terminan los refuerzos de emergencia, que duraban como máximo tres meses.",
+ "risk": "rutinaria",
+ "tags": [
+  "concesiones de autobús",
+  "Generalitat Valenciana",
+  "La Safor",
+  "Gandia",
+  "Oficina Nacional de Evaluación",
+  "autobús interurbano",
+  "mapa concesional"
+ ],
+ "image": {
+  "alt": "Autocares en las dársenas de la estación de autobuses de Gandia, en noviembre de 2017 (imagen de archivo)",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Estaci%C3%B3_d%27autobusos_de_Gandia.jpg/1280px-Estaci%C3%B3_d%27autobusos_de_Gandia.jpg",
+  "credit": "Joanbanjo",
+  "source": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3_d'autobusos_de_Gandia.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "medio": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "temas": [
+  "concesiones"
+ ],
+ "title": "La concesión de autobús de La Safor Sud empieza el 7 de enero: diez años y 880.000 euros al año",
+ "actors": "La Conselleria de Medio Ambiente, Infraestructuras y Territorio, que contrata; La Safor Jiménez Movilidad, que figura como adjudicataria en los datos de contratación pública; y la Oficina Nacional de Evaluación, que examinó el proyecto.",
+ "amount": "8,8 millones de euros en diez años",
+ "author": "G. Jordan",
+ "kicker": "Concesiones · Autobús interurbano",
+ "status": "publicado",
+ "body_md": "La concesión de autobús CV-114, La Safor Sud, entra en servicio el jueves 7 de enero. La Generalitat Valenciana pagará [879.851,89 euros al año](https://comarcalcv.com/gandia/gandia-renueva-el-transporte-urbano-con-31-millones-y-estrenara-la-conexion-comarcal-cv-114-el-7-de-enero/) durante diez años para unir con Gandia y Oliva a los municipios de la Safor, la Vall d'Albaida y la Marina Alta. Hasta ese día el refuerzo lo cubren dos contratos de emergencia, de 178.626,52 euros en total, que [el Consell ha ratificado](https://actualidadvalencia.com/consell-refuerzo-autobuses-safor-dana-adam/) esta semana. Se firmaron tras las inundaciones de la dana Adam, en octubre.\n\n## El servicio\n\nSon [nueve líneas](https://somgandia.com/autobuses-gandia-2027): ocho llegan a Gandia y una va de Vilallonga a Oliva. Harán 26.726 viajes y más de 480.000 kilómetros al año, con ocho autobuses y uno de reserva. En días laborables y por sentido, el cambio es este:\n\n- Oliva–Gandia: de 6 a 15 viajes.\n- Vilallonga–Gandia: de 4 a 7.\n- La Font d'en Carròs–Gandia: de 3 a 7.\n- Pego–Gandia: de 3 a 5, y [uno los sábados, domingos y festivos](https://diariodealicante.net/pego-nuevos-autobuses-gandia-enero-2027/).\n\n## El dinero\n\n**El precio.** La aportación queda un 12,5 % por debajo del máximo de licitación. Es un 16 % más que los [756.655 euros anuales](https://valenciaplaza.com/valenciaplaza/obras-publicas-mejora-el-servicio-de-autobus-publico-en-la-zona-sur-de-la-safor) con los que contaba el proyecto en 2020. Los dos porcentajes son cálculos de MOTICIAS.\n\n**El adjudicatario.** La licitación reunía cuatro corredores del litoral y se anunció en febrero de 2025. El de La Safor Sud recibió dos ofertas y [figura adjudicado](https://contratos.gobierto.es/adjudicatarios/la-safor-jimenez-movilidad) en junio de 2026 a La Safor Jiménez Movilidad. Los [otros tres](https://contratos.gobierto.es/licitaciones/4612846) son para Franjen y La Marina Gandiense. Del anuncio al primer autobús pasan casi 23 meses.\n\n## El riesgo\n\nAntes de licitar, la Generalitat pidió informe a la [Oficina Nacional de Evaluación](https://www.hacienda.gob.es/RSC/ONE/informes-one/informe-ONE-13-2024.pdf), el órgano estatal que revisa las concesiones. Lo aprobó en octubre de 2024. Concluye que el contrato no traslada al operador un riesgo suficiente para considerarlo una concesión, porque sus pérdidas posibles serían mínimas. Proponía dos salidas: tramitarlo como contrato de servicios o trasladar un riesgo real.\n\nLas cuentas del informe lo explican. En el primer año, los billetes de La Safor Sud sumarían 114.726 euros, y la aportación pública, un millón como máximo. De cada diez euros que ingresa el operador, uno vendría del viajero.\n\nLa licitación salió como concesión. MOTICIAS no ha podido comprobar si el pliego cambió el reparto de riesgos después del informe.\n",
+ "doc_ref": "CMAYOR/2022/03Y05/62 (lote 4)",
+ "section": "licitaciones",
+ "sources": [
+  {
+   "url": "https://www.hacienda.gob.es/RSC/ONE/informes-one/informe-ONE-13-2024.pdf",
+   "kind": "oficial",
+   "title": "Informe 24013: concesión de transporte público regular mediante autobús, Valencia litoral",
+   "outlet": "Oficina Nacional de Evaluación (Ministerio de Hacienda)",
+   "accessed": "2026-12-30",
+   "published": "2024-10-18"
+  },
+  {
+   "url": "https://contratos.gobierto.es/licitaciones/4612846",
+   "kind": "medios",
+   "title": "Concesión de transporte público regular mediante autobús, Valencia litoral, cuatro lotes",
+   "outlet": "Gobierto (datos de la Plataforma de Contratación del Sector Público)",
+   "accessed": "2026-12-30",
+   "published": ""
+  },
+  {
+   "url": "https://contratos.gobierto.es/adjudicatarios/la-safor-jimenez-movilidad",
+   "kind": "medios",
+   "title": "Adjudicaciones a La Safor Jiménez Movilidad: lote 4, CV-114 La Safor Sud",
+   "outlet": "Gobierto (datos de la Plataforma de Contratación del Sector Público)",
+   "accessed": "2026-12-30",
+   "published": ""
+  },
+  {
+   "url": "https://comarcalcv.com/gandia/gandia-renueva-el-transporte-urbano-con-31-millones-y-estrenara-la-conexion-comarcal-cv-114-el-7-de-enero/",
+   "kind": "medios",
+   "title": "Gandia renueva el transporte urbano con 31 millones y estrenará la conexión comarcal CV-114 el 7 de enero",
+   "outlet": "Comarcal CV",
+   "accessed": "2026-12-30",
+   "published": "2026-12-15"
+  },
+  {
+   "url": "https://diariodealicante.net/pego-nuevos-autobuses-gandia-enero-2027/",
+   "kind": "medios",
+   "title": "Pego tendrá más autobuses a Gandia y conexiones los fines de semana desde el 7 de enero",
+   "outlet": "Diario de Alicante",
+   "accessed": "2026-12-30",
+   "published": "2026-12-29"
+  },
+  {
+   "url": "https://actualidadvalencia.com/consell-refuerzo-autobuses-safor-dana-adam/",
+   "kind": "medios",
+   "title": "El Consell ratifica 178.626 euros para reforzar los autobuses de la Safor tras la dana Adam",
+   "outlet": "Actualidad Valencia",
+   "accessed": "2026-12-30",
+   "published": "2026-12-29"
+  },
+  {
+   "url": "https://somgandia.com/autobuses-gandia-2027",
+   "kind": "medios",
+   "title": "Los autobuses de Gandia en 2027: ocho líneas comarcales y más frecuencias",
+   "outlet": "Som Gandia",
+   "accessed": "2026-12-30",
+   "published": "2026-12-15"
+  },
+  {
+   "url": "https://valenciaplaza.com/valenciaplaza/obras-publicas-mejora-el-servicio-de-autobus-publico-en-la-zona-sur-de-la-safor",
+   "kind": "medios",
+   "title": "Obras Públicas mejora el servicio de autobús público en la zona sur de La Safor",
+   "outlet": "Valencia Plaza",
+   "accessed": "2026-12-30",
+   "published": "2020-07-27"
+  }
+ ],
+ "submodo": "autobus",
+ "summary": "La Generalitat Valenciana pone en marcha el 7 de enero la concesión de autobús CV-114, La Safor Sud. Une con Gandia y Oliva a municipios de la Safor, la Vall d'Albaida y la Marina Alta. El contrato dura diez años y cuesta a la Generalitat 879.851,89 euros anuales. Mientras llega, el servicio lo cubren dos contratos de emergencia, por 178.626 euros, que el Consell ha ratificado esta semana. En 2024, la Oficina Nacional de Evaluación concluyó que el riesgo que asume el operador no basta para llamarlo concesión.",
+ "campaign": null,
+ "deadline": null,
+ "featured": 0,
+ "key_data": [
+  {
+   "label": "Aportación anual de la Generalitat",
+   "value": "879.851,89 €",
+   "source": "Comarcal CV, 15-12-2026"
+  },
+  {
+   "label": "Máximo de licitación del lote",
+   "value": "10.058.509,10 € en diez años (sin IVA)",
+   "source": "Oficina Nacional de Evaluación, octubre de 2024"
+  },
+  {
+   "label": "Ingresos por billetes previstos el primer año",
+   "value": "114.726,49 €",
+   "source": "Oficina Nacional de Evaluación, octubre de 2024"
+  },
+  {
+   "label": "Servicio",
+   "value": "26.726 viajes y más de 480.000 km al año, con 8 autobuses y uno de reserva",
+   "source": "Comarcal CV, 15-12-2026"
+  },
+  {
+   "label": "Contratos de emergencia hasta el inicio",
+   "value": "178.626,52 €",
+   "source": "Actualidad Valencia, 29-12-2026"
+  }
+ ],
+ "key_fact": "879.851,89 euros al año durante diez años, un 12,5 % menos que el máximo de licitación",
+ "reg_kind": "Concesión",
+ "subtitle": "Sustituye a los refuerzos de emergencia que el Consell acaba de ratificar. La oficina estatal que evalúa las concesiones avisó de que el operador casi no asume riesgo",
+ "timeline": [
+  {
+   "date": "2020-07-27",
+   "text": "El proyecto de la CV-114 cuenta con 756.655 euros al año"
+  },
+  {
+   "date": "2024-10-18",
+   "text": "La Oficina Nacional de Evaluación aprueba su informe"
+  },
+  {
+   "date": "2025-02-11",
+   "text": "Se anuncia la licitación de los cuatro lotes"
+  },
+  {
+   "date": "2026-06-10",
+   "text": "Adjudicación, con dos ofertas"
+  },
+  {
+   "date": "2026-11-02",
+   "text": "Empiezan los refuerzos de emergencia tras la dana Adam"
+  },
+  {
+   "date": "2027-01-07",
+   "text": "Entra en servicio la nueva concesión"
+  }
+ ],
+ "authority": "Generalitat Valenciana",
+ "relevance": "MEDIA",
+ "seo_title": "La Safor Sud: nueva concesión de autobús CV-114",
+ "subsector": "autobús",
+ "event_date": "2027-01-07",
+ "fiabilidad": "primaria",
+ "author_role": "Redactor responsable",
+ "importancia": 3,
+ "review_note": "Rutinaria: informe oficial de la Oficina Nacional de Evaluación, datos de adjudicación de la Plataforma de Contratación recogidos por un agregador y prensa local. La nota de la Generalitat no se deja abrir de forma automática. El informe critica el diseño del contrato, no a la empresa ni a personas.",
+ "territorios": [
+  "comunidad-valenciana"
+ ],
+ "published_at": "2026-12-30T06:39:00+01:00",
+ "relevance_for": "Operadores de autobús interurbano, administraciones que preparan mapas concesionales, juristas de contratación pública y ayuntamientos de las tres comarcas.",
+ "published_time": "06:39",
+ "tipo_contenido": "noticia",
+ "seo_description": "La concesión CV-114 une desde el 7 de enero la Safor, la Vall d'Albaida y la Marina Alta con Gandia. Importe, líneas, plazos y quién asume el riesgo.",
+ "taxonomia_manual": true,
+ "importancia_agente": 3
+}

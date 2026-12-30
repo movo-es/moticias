@@ -1,0 +1,149 @@
+{
+ "id": "marruecos-encarga-a-caf-siete-trenes-mas-por-unos-150-n3wd",
+ "geo": {
+  "lat": 31.63,
+  "lon": -8.02,
+  "place": "Marrakech, Marruecos"
+ },
+ "why": "Consolida el primer contrato de CAF en Marruecos, un mercado que renueva su flota antes del Mundial de 2030. Y enseña el límite de la financiación: el crédito se anunció para 40 trenes y, con 37, los pedidos suman ya una cifra parecida.",
+ "date": "2026-12-30",
+ "kind": "noticia",
+ "modo": "tierra",
+ "next": "CAF no da calendario de entregas. La opción de 2025 era de diez trenes: quedarían tres, y la empresa no aclara si sigue abierta.",
+ "risk": "rutinaria",
+ "tags": [
+  "CAF",
+  "ONCF",
+  "Marruecos",
+  "material rodante",
+  "FIEM",
+  "ICO",
+  "Mundial 2030"
+ ],
+ "image": {
+  "alt": "Tren de la ONCF en la estación de Marrakech, en octubre de 2025 (imagen de archivo; no es un tren de CAF)",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ONCF_Train_614_E-1451_Marrakesh_Oct25_A7CR_08797.jpg/1280px-ONCF_Train_614_E-1451_Marrakesh_Oct25_A7CR_08797.jpg",
+  "credit": "Timothy A. Gonsalves",
+  "source": "https://commons.wikimedia.org/wiki/File:ONCF_Train_614_E-1451_Marrakesh_Oct25_A7CR_08797.jpg",
+  "license": "CC BY-SA 4.0"
+ },
+ "medio": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
+ "temas": [
+  "empresas"
+ ],
+ "title": "Marruecos encarga a CAF siete trenes más por unos 150 millones y eleva su pedido a 37",
+ "actors": "La ONCF, compañía pública de ferrocarriles de Marruecos; CAF, fabricante con sede en Beasain (Gipuzkoa); y el Ministerio de Economía, que financia la compra con el Fondo para la Internacionalización de la Empresa (FIEM) a través del ICO.",
+ "amount": "Unos 150 millones de euros",
+ "author": "G. Jordan",
+ "kicker": "Industria ferroviaria · Exportación",
+ "status": "publicado",
+ "body_md": "La compañía pública de ferrocarriles de Marruecos, la ONCF, encarga a CAF siete trenes interurbanos más. La ampliación vale unos 150 millones de euros y [ejecuta una opción](https://www.cafmobility.com/en/press-room/oncf-exercises-option-expand-intercity-train-order-for-morocco/) del contrato que las dos firmaron a principios de 2025. El pedido pasa de 30 a 37 trenes. CAF lo anunció el martes 29 de diciembre.\n\n## Las cuentas\n\n**El precio.** El [primer pedido](https://www.cafmobility.com/en/press-room/caf-secures-major-intercity-train-contract-morocco/) costó cerca de 600 millones, unos 20 por tren. El nuevo sale a algo más de 21. El cálculo es de MOTICIAS y parte de cifras redondeadas.\n\n**El crédito.** Presta España y devuelve Marruecos. El proyecto se financia con el Fondo para la Internacionalización de la Empresa (FIEM), que apoya la exportación. El Gobierno comunicó en febrero de 2025 un [crédito de más de 750 millones](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/economia-comercio-empresa/paginas/2025/270225-sector-ferroviario-marroqui.aspx) para 40 trenes, firmado por el ICO y la ONCF y con garantía soberana del Reino de Marruecos. Los dos pedidos suman ahora una cantidad parecida, con tres trenes menos.\n\n**La opción.** El contrato de 2025 permitía [añadir diez trenes](https://admin.cafmobility.com/uploads/CAF_Contrato_de_trenes_Intercity_para_Marruecos_26_02_25_c1771aba6a.pdf). Con siete, quedarían tres. CAF no dice si la opción sigue abierta.\n\n## Los trenes\n\nCada uno tendrá diez coches y más de 500 plazas, con espacios para personas con movilidad reducida, y podrá circular a 200 km/h. Irán a las líneas Fez–Marrakech y Kenitra–Fez. El comunicado no da fechas de entrega ni dice en qué planta se fabricarán.\n\n## El contexto\n\nEs el primer proyecto ferroviario de CAF en Marruecos. El país prepara el Mundial de 2030, que organiza con España y Portugal, y quiere que el tren llegue a más de 40 ciudades, frente a las 23 de 2025. Con ese plan, la red serviría al 87 % de la población en 2040, según la nota de CAF de entonces.\n",
+ "doc_ref": null,
+ "section": "tierra",
+ "sources": [
+  {
+   "url": "https://www.cafmobility.com/en/press-room/oncf-exercises-option-expand-intercity-train-order-for-morocco/",
+   "kind": "oficial",
+   "title": "ONCF exercises option to expand Intercity train order for Morocco (en inglés)",
+   "outlet": "CAF",
+   "accessed": "2026-12-30",
+   "published": "2026-12-29"
+  },
+  {
+   "url": "https://www.cafmobility.com/en/press-room/caf-secures-major-intercity-train-contract-morocco/",
+   "kind": "oficial",
+   "title": "CAF secures major intercity train contract in Morocco (en inglés)",
+   "outlet": "CAF",
+   "accessed": "2026-12-30",
+   "published": "2025-02-26"
+  },
+  {
+   "url": "https://admin.cafmobility.com/uploads/CAF_Contrato_de_trenes_Intercity_para_Marruecos_26_02_25_c1771aba6a.pdf",
+   "kind": "oficial",
+   "title": "CAF logra un importante contrato de trenes Intercity en Marruecos (PDF)",
+   "outlet": "CAF",
+   "accessed": "2026-12-30",
+   "published": "2025-02-26"
+  },
+  {
+   "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/economia-comercio-empresa/paginas/2025/270225-sector-ferroviario-marroqui.aspx",
+   "kind": "oficial",
+   "title": "España impulsa la internacionalización de sus empresas con un proyecto ferroviario clave en Marruecos",
+   "outlet": "La Moncloa (Ministerio de Economía, Comercio y Empresa)",
+   "accessed": "2026-12-30",
+   "published": "2025-02-27"
+  }
+ ],
+ "submodo": "ferrocarril",
+ "summary": "La compañía pública de ferrocarriles de Marruecos, la ONCF, ha usado una opción de su contrato con CAF y le encarga siete trenes interurbanos más, por unos 150 millones de euros. Se suman a los 30 que contrató a principios de 2025 por cerca de 600 millones. Circularán a un máximo de 200 km/h en las líneas Fez–Marrakech y Kenitra–Fez. El proyecto se paga con un crédito español a la exportación. CAF lo anunció el martes 29 de diciembre y no da fechas de entrega.",
+ "campaign": null,
+ "deadline": null,
+ "featured": 2,
+ "key_data": [
+  {
+   "label": "Pedido nuevo",
+   "value": "7 trenes, unos 150 M€",
+   "source": "CAF, 29-12-2026"
+  },
+  {
+   "label": "Pedido inicial",
+   "value": "30 trenes, cerca de 600 M€",
+   "source": "CAF, 26-2-2025"
+  },
+  {
+   "label": "Opción firmada en 2025",
+   "value": "10 trenes",
+   "source": "CAF, comunicado en español, 26-2-2025"
+  },
+  {
+   "label": "Crédito español",
+   "value": "Más de 750 M€, para 40 trenes",
+   "source": "Gobierno de España, 27-2-2025"
+  },
+  {
+   "label": "Cada tren",
+   "value": "10 coches, más de 500 plazas y 200 km/h",
+   "source": "CAF, 29-12-2026"
+  }
+ ],
+ "key_fact": "Siete trenes más, unos 150 millones de euros: 37 en total",
+ "reg_kind": null,
+ "subtitle": "La compañía ferroviaria marroquí usa parte de la opción firmada en 2025. Los dos pedidos casi agotan el crédito español de más de 750 millones que los financia",
+ "timeline": [
+  {
+   "date": "2025-02-26",
+   "text": "CAF anuncia el contrato de 30 trenes con la ONCF"
+  },
+  {
+   "date": "2025-02-27",
+   "text": "El Gobierno comunica la firma del crédito, de más de 750 millones"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "La ONCF ejecuta la opción y encarga siete trenes más"
+  }
+ ],
+ "authority": null,
+ "relevance": "ALTA",
+ "seo_title": "CAF: Marruecos amplía a 37 su pedido de trenes",
+ "subsector": "ferrocarril",
+ "event_date": "2026-12-29",
+ "fiabilidad": "primaria",
+ "author_role": "Redactor responsable",
+ "importancia": 4,
+ "review_note": "Rutinaria: comunicados de CAF de 2026 y 2025 y nota del Gobierno de 2025 sobre el crédito, leídos en su origen. El precio por tren y la suma de los pedidos son cálculos de la redacción sobre cifras redondeadas, y así se dice.",
+ "territorios": [
+  "internacional",
+  "pais-vasco"
+ ],
+ "published_at": "2026-12-30T06:39:00+01:00",
+ "relevance_for": "Fabricantes y proveedores de material rodante, operadores ferroviarios, inversores de CAF y responsables de comercio exterior.",
+ "published_time": "06:39",
+ "tipo_contenido": "noticia",
+ "seo_description": "La ONCF encarga a CAF siete trenes interurbanos más por unos 150 millones. Cuánto cuesta cada uno, cómo se financian y qué queda por decidir.",
+ "taxonomia_manual": true,
+ "importancia_agente": 4
+}
