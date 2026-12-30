@@ -1,0 +1,38 @@
+{
+ "id": "2026-03-05-marquesinas-autobus-ceuta",
+ "clase": "recurso",
+ "fecha": "2026-03-05",
+ "titulo": "El tribunal de recursos da la razón por segunda vez a la oferta excluida por barata en las marquesinas de Ceuta",
+ "organo": "Consejería de Hacienda, Transición Económica y Transformación Digital de Ceuta",
+ "territorio": "Ceuta",
+ "medio": "tierra",
+ "modo": "autobús",
+ "contrato": "mixto de suministro y montaje",
+ "tribunal": "Tribunal Administrativo Central de Recursos Contractuales",
+ "objeto": "Suministro y montaje de marquesinas para el servicio municipal de autobuses urbanos de Ceuta (expediente 74/24)",
+ "resultado": "El tribunal estima el recurso, anula la exclusión por baja anormal, da por aceptada la justificación del precio y manda seguir el procedimiento desde antes de la exclusión",
+ "importe": 1157138.04,
+ "importe_nota": "Valor estimado del contrato, sin el impuesto local (IPSI), según la resolución",
+ "ofertas": 6,
+ "resumen": [
+  "El Tribunal Administrativo Central de Recursos Contractuales anuló en marzo la exclusión de la oferta económicamente más ventajosa para las nuevas marquesinas del autobús urbano de Ceuta. De seis licitadores, cuatro habían quedado fuera por la documentación técnica y la ciudad excluyó a un quinto por considerar su precio anormalmente bajo.",
+  "Era la segunda vez que decidía. En septiembre de 2025 había estimado en parte un primer recurso y pedido a la ciudad que motivara mejor la exclusión. El nuevo informe técnico repitió la exclusión con tres argumentos: impuestos y tasas locales sin prever, menos camiones de los necesarios y un precio lejos de la media de otras ofertas consultadas.",
+  "Para el tribunal, ninguno bastaba: el cálculo del impuesto sumaba una parte que no es coste para la empresa, el número de camiones era una estimación sin documentos y la tabla de precios era la misma que ya había rechazado. Esta vez no devolvió el expediente para motivar de nuevo, sino que dio por aceptada la justificación. La resolución es definitiva en vía administrativa y puede recurrirse ante el Tribunal Superior de Justicia de Andalucía, Ceuta y Melilla."
+ ],
+ "no_nombrar": [
+  "Señalética y Mobiliario Urbano",
+  "Semoan",
+  "Ferreterías Doncel",
+  "Doncel"
+ ],
+ "fuente": {
+  "url": "https://www.hacienda.gob.es/TACRC/Resoluciones/A%C3%B1o%202026/Recurso%201990-2025%20ce%208-2025%20%28Res%20410%29%2005-03-2026.pdf",
+  "nombre": "Resolución 410/2026 del Tribunal Administrativo Central de Recursos Contractuales",
+  "leida": "2026-12-30"
+ },
+ "comprobado": {
+  "por": "fable",
+  "dia": "2026-12-30",
+  "resultado": "conforme"
+ }
+}
