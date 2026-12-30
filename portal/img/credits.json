@@ -1096,5 +1096,19 @@
   "width": 4160,
   "height": 3120,
   "openverse_id": ""
+ },
+ "buque-portacoches-le-havre": {
+  "query": "",
+  "title": "NOCC Oceanic, Le Havre, 2020",
+  "creator": "Philippe Alès",
+  "creator_url": "",
+  "license": "CC BY-SA 4.0",
+  "license_version": "",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:NOCC_Oceanic,_Le_Havre,_2020.jpg",
+  "provider": "wikimedia",
+  "width": 4936,
+  "height": 3039,
+  "openverse_id": ""
  }
 }
