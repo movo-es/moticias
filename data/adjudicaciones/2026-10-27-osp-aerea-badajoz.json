@@ -1,0 +1,36 @@
+{
+ "id": "2026-10-27-osp-aerea-badajoz",
+ "clase": "adjudicacion",
+ "fecha": "2026-10-27",
+ "titulo": "Aviación Civil adjudica los vuelos de Badajoz a Madrid y Barcelona a la única oferta presentada",
+ "organo": "Dirección General de Aviación Civil (Ministerio de Transportes y Movilidad Sostenible)",
+ "territorio": "Extremadura",
+ "medio": "aire",
+ "modo": "aereo",
+ "objeto": "Servicios de transporte aéreo sometidos a obligaciones de servicio público en las rutas Badajoz-Madrid y Badajoz-Barcelona (expediente 001A2026)",
+ "resultado": "Adjudicado el 27 de octubre de 2026 por 12.441.000 € a la única oferta presentada",
+ "adjudicatario": "UTE OSP BJZ 26-28 Air Nostrum Líneas Aéreas del Mediterráneo, S.A.U. y Mel Air Limited (a constituir)",
+ "importe": 12441000,
+ "importe_nota": "Valor de la oferta seleccionada, según el anuncio",
+ "ofertas": 1,
+ "noticia": "extremadura-pagara-12-4-millones-por-dos-anos-mas-de-vuelos-t2fz",
+ "resumen": [
+  "La Dirección General de Aviación Civil ha formalizado el contrato de las rutas aéreas Badajoz-Madrid y Badajoz-Barcelona con obligaciones de servicio público. Se tramitó por procedimiento abierto acelerado, con una declaración de urgencia del 1 de junio de 2026.",
+  "Se recibió una sola oferta, de una unión temporal de empresas que figura en el anuncio como «a constituir». La licitación se publicó en el Diario Oficial de la Unión Europea el 5 de agosto y en el Boletín Oficial del Estado el 7 de agosto; la adjudicación es del 27 de octubre y el anuncio de formalización salió el 18 de diciembre.",
+  "El concurso valoraba ocho criterios: antigüedad de la flota, tarifas, conectividad, frecuencias, compensación solicitada, más asientos, aeronaves de reserva y continuidad del servicio. El anuncio pone a todos la misma ponderación, un 1 %, de modo que no permite saber cuánto pesó cada uno."
+ ],
+ "no_nombrar": [
+  "Air Nostrum",
+  "Mel Air"
+ ],
+ "fuente": {
+  "url": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41461.pdf",
+  "nombre": "Boletín Oficial del Estado, anuncio BOE-B-2026-41461",
+  "leida": "2026-12-30"
+ },
+ "comprobado": {
+  "por": "fable",
+  "dia": "2026-12-30",
+  "resultado": "conforme"
+ }
+}
