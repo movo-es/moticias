@@ -94,7 +94,7 @@
    "url": "https://www.ch-aviation.com/news/174112-ryanair-accuses-rivals-of-anti-competitive-legal-attack"
   }
  ],
- "status": "pendiente",
+ "status": "retirada",
  "submodo": "aerolineas",
  "subsector": "aéreo",
  "subtitle": "La aerolínea sale en diciembre de la patronal que cofundó en 2016; la asociación de aerolíneas de red ENAA impugna en Irlanda la supervisión de la autoridad aeronáutica y la próxima vista es el 16 de diciembre",
@@ -148,5 +148,14 @@
  ],
  "tipo_contenido": "noticia",
  "title": "Ryanair deja Airlines for Europe por el pleito de Lufthansa y Air France-KLM sobre el control de su propiedad",
- "why": "La mayor aerolínea de bajo coste de Europa sale de la patronal común y el sector pierde una voz única ante Bruselas. El pleito de fondo, sobre la propiedad y el control de una aerolínea cotizada con accionistas extracomunitarios, puede tener alcance para todo el sector si prospera."
+ "why": "La mayor aerolínea de bajo coste de Europa sale de la patronal común y el sector pierde una voz única ante Bruselas. El pleito de fondo, sobre la propiedad y el control de una aerolínea cotizada con accionistas extracomunitarios, puede tener alcance para todo el sector si prospera.",
+ "status_antes": "pendiente",
+ "revisiones": [
+  {
+   "en": "2026-12-30T11:04+01:00",
+   "por": "redacción horaria, por delegación del editor jefe",
+   "accion": "retirar",
+   "motivo": "Nunca salió y la cubre ryanair-abandona-airlines-for-europe-la-vispera-de-la-vista-w2rn, del 16 de diciembre."
+  }
+ ]
 }

@@ -19,9 +19,9 @@ El BOE del día sale entre las 07:00 y las 07:30; si la API devuelve 404, reinte
 import argparse, datetime, json, os, re, sys, urllib.request, urllib.error
 
 API = "https://www.boe.es/datosabiertos/api/boe/sumario/%s"
-# Contacto de la cabecera User-Agent: el buzón de la redacción, nunca un correo personal (las sesiones programadas
-# bloquean las órdenes que llevan el correo de la cuenta; 14-11-2026). MOTICIAS_CONTACTO lo cambia sin tocar el código.
-UA = "Moticias/1.0 (%s)" % (os.environ.get("MOTICIAS_CONTACTO") or "redaccion@moticias.com")
+# Contacto de la cabecera User-Agent: la web, nunca un correo (las sesiones programadas bloquean las órdenes que llevan
+# uno; 14-11 y 30-12-2026). MOTICIAS_CONTACTO lo cambia sin tocar el código.
+UA = "Moticias/1.0 (%s)" % (os.environ.get("MOTICIAS_CONTACTO") or "https://www.moticias.com")
 
 KEYWORDS = ["transporte", "viajero", "ferroviari", "adif", "renfe", "autobús", "autobus", "autocar", "concesión", "concesion",
             "aeropuerto", "aena", "aéreo", "aereo", "aeronáutic", "aeronautic", "navegación", "navegacion", "puerto", "portuari",

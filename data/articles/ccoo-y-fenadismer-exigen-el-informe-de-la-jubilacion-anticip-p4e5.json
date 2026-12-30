@@ -151,7 +151,7 @@
    "url": "https://nexotrans.com/ccoo-y-fenadismer-urgen-a-resolver-la-jubilacion-anticipada-de-los-transportistas-ante-la-convocatoria-de-huelga/"
   }
  ],
- "status": "pendiente",
+ "status": "retirada",
  "submodo": "carretera",
  "subsector": "carretera",
  "subtitle": "El sindicato y la federación de transportistas piden a Seguridad Social que convoque la comisión de evaluación; el Real Decreto 402/2025 da seis meses para resolver y la solicitud cumplió trece",
@@ -208,5 +208,14 @@
  ],
  "tipo_contenido": "noticia",
  "title": "CCOO y Fenadismer exigen el informe de la jubilación anticipada del camión: el plazo legal venció en abril",
- "why": "La jubilación anticipada de los conductores es la causa de la huelga estatal convocada en la carretera para el 23 y el 24 de diciembre, y su real decreto depende de un Gobierno que ahora está en funciones. Que una organización empresarial firme con el sindicato cambia el tono del conflicto."
+ "why": "La jubilación anticipada de los conductores es la causa de la huelga estatal convocada en la carretera para el 23 y el 24 de diciembre, y su real decreto depende de un Gobierno que ahora está en funciones. Que una organización empresarial firme con el sindicato cambia el tono del conflicto.",
+ "status_antes": "pendiente",
+ "revisiones": [
+  {
+   "en": "2026-12-30T11:04+01:00",
+   "por": "redacción horaria, por delegación del editor jefe",
+   "accion": "retirar",
+   "motivo": "Nunca salió y ha caducado: la huelga del 23 y 24 de diciembre se desconvocó. La cubre siete-sindicatos-convocan-huelga-indefinida-en-el-autobus-y-h8c2."
+  }
+ ]
 }

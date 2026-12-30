@@ -16,7 +16,7 @@ import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36 MoticiasSensores/1.0"
-UA_PROPIO = "Moticias/1.0 (https://www.moticias.com; redaccion@moticias.com)"
+UA_PROPIO = "Moticias/1.0 (https://www.moticias.com)"
 
 
 def vertical(nombre="movilidad"):
