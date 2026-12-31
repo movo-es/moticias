@@ -1,0 +1,148 @@
+{
+ "actors": "Adif, que gestiona la línea y fija las limitaciones, y las compañías que operan en ella: Renfe, Iryo y Ouigo.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "Los trenes de alta velocidad no pueden pasar de 120 km/h entre Malagón y Calatrava (Ciudad Real), en la línea Madrid–Sevilla, por el estado de la vía. El tramo afectado mide ahora 20 kilómetros: Adif lo fijó primero en 25, lo dejó en 23 el lunes y lo ha vuelto a recortar tras los trabajos de mantenimiento, [según fuentes de la empresa citadas por EFE](https://www.infobae.com/espana/agencias/2026/12/31/adif-baja-temporalmente-la-velocidad-maxima-de-circulacion-en-la-linea-madrid-sevilla/).\n\nLa limitación afecta a la vía 2, la de los trenes que van [hacia Madrid](https://101tvsevilla.es/adif-limita-a-120-km-h-un-tramo-de-23-kilometros-de-la-linea-madrid-sevilla). Quedan trabajos pendientes entre los puntos kilométricos 163 y 183. Seguirán en los próximos días, en las horas reservadas al mantenimiento.\n\n## Trece limitaciones\n\nLa línea acumula 13 limitaciones de velocidad, ocho hacia Sevilla y cinco hacia Madrid, según documentación consultada por la Cadena SER que [recoge Artículo14](https://www.articulo14.es/sociedad/adif-limita-la-velocidad-en-23-kilometros-de-la-linea-madrid-sevilla-por-el-estado-de-la-via-20261231.html). Esa documentación todavía da 23 kilómetros para el tramo de Malagón. Adif no ha publicado la lista, o no la hemos encontrado en su web.\n\nLa línea [reabrió el 17 de diciembre](https://www.moticias.com/la-alta-velocidad-madrid-andalucia-vuelve-el-jueves-con-ofer-m7ad/) tras el accidente de Urda (Toledo). Adif anunció entonces que el mantenimiento hecho entre Madrid y Córdoba [permitía eliminar 15 limitaciones temporales](https://www.adif.es/w/adif_restablece_17_diciembre_circulacion_linea_alta_velocidad_madrid-sevilla), y que la oferta empezaría en torno al 60 % de las circulaciones para llegar al 100 % en unos dos meses.\n\n## Lo que no se sabe\n\nNinguna de las fuentes consultadas dice qué día empezó la limitación, cuándo se levantará, cuántos minutos añade al viaje ni si cambian los horarios.\n",
+ "campaign": null,
+ "date": "2026-12-31",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 204,
+ "event_date": "2026-12-31",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 39.17,
+  "lon": -3.85,
+  "place": "Malagón (Ciudad Real)"
+ },
+ "id": "adif-reduce-a-20-km-el-tramo-a-120-malagon-calatrava-v4hd",
+ "image": {
+  "alt": "Tren Avant de Renfe junto al andén de la estación de Ciudad Real, en la línea Madrid–Sevilla (imagen de archivo)",
+  "credit": "Vicuna R",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Avant_in_Ciudad_Real.jpg",
+  "src": "img/avant-ciudad-real.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Velocidad máxima en el tramo",
+   "source": "Fuentes de Adif, en EFE, 31-12-2026",
+   "value": "120 km/h"
+  },
+  {
+   "label": "Longitud del tramo limitado",
+   "source": "Fuentes de Adif, en EFE, 31-12-2026",
+   "value": "20 km (antes, 25 y 23)"
+  },
+  {
+   "label": "Limitaciones en la línea",
+   "source": "Documentación consultada por la Cadena SER, en Artículo14, 31-12-2026",
+   "value": "13: ocho hacia Sevilla y cinco hacia Madrid"
+  }
+ ],
+ "key_fact": "120 km/h como máximo en 20 kilómetros, hacia Madrid",
+ "kicker": "Alta velocidad · Infraestructura",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
+ "next": "Los trabajos entre los puntos kilométricos 163 y 183 siguen en los próximos días. Adif no ha dado fecha para levantar la limitación.",
+ "origen": "gestor",
+ "published_at": "2026-12-31T14:21:55+01:00",
+ "published_time": "14:21",
+ "reg_kind": null,
+ "relevance": "ALTA",
+ "relevance_for": "Operadores de alta velocidad, y agencias y empresas que organizan viajes entre Andalucía y Madrid.",
+ "review_note": "No hemos encontrado un aviso público de Adif sobre esta limitación: la contamos por fuentes de la empresa citadas por EFE y por dos medios que recogen documentación consultada por la Cadena SER. Las fuentes difieren en la longitud del tramo (20 o 23 kilómetros); damos la más reciente, que explica el recorte.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Adif mantiene limitada la velocidad a 120 km/h en 20 km de la línea Madrid–Sevilla, en Ciudad Real, hacia Madrid. Qué se sabe y qué falta por saber.",
+ "seo_title": "AVE Madrid–Sevilla: 120 km/h entre Malagón y Calatrava",
+ "sources": [
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "EFE, en Infobae",
+   "published": "2026-12-31",
+   "title": "Adif baja temporalmente la velocidad máxima de circulación en la línea Madrid-Sevilla",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/31/adif-baja-temporalmente-la-velocidad-maxima-de-circulacion-en-la-linea-madrid-sevilla/"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Artículo14",
+   "published": "2026-12-31",
+   "title": "Adif limita la velocidad en 23 kilómetros de la línea Madrid-Sevilla por el \"estado de la vía\"",
+   "url": "https://www.articulo14.es/sociedad/adif-limita-la-velocidad-en-23-kilometros-de-la-linea-madrid-sevilla-por-el-estado-de-la-via-20261231.html"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "101TV Sevilla",
+   "published": "2026-12-31",
+   "title": "Adif limita a 120 km/h un tramo de 23 kilómetros de la línea Madrid-Sevilla",
+   "url": "https://101tvsevilla.es/adif-limita-a-120-km-h-un-tramo-de-23-kilometros-de-la-linea-madrid-sevilla"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "oficial",
+   "outlet": "Adif",
+   "published": "2026-12-18",
+   "title": "Adif restablecerá el jueves 17 de diciembre la circulación en la línea de alta velocidad Madrid-Sevilla (nota actualizada el 18-12-2026)",
+   "url": "https://www.adif.es/w/adif_restablece_17_diciembre_circulacion_linea_alta_velocidad_madrid-sevilla"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
+ "subsector": "ferrocarril",
+ "subtitle": "Afecta a los trenes hacia Madrid por el estado de la vía; la línea suma 13 limitaciones de velocidad dos semanas después de reabrir",
+ "summary": "Los trenes hacia Madrid circulan a 120 km/h como máximo entre Malagón y Calatrava (Ciudad Real) por el estado de la vía. El tramo ha bajado de 25 a 23 y ahora a 20 kilómetros, según fuentes de Adif. La línea Madrid–Sevilla, reabierta el 17 de diciembre, acumula 13 limitaciones. No se sabe cuánto durará esta ni cuánto retrasa.",
+ "tags": [
+  "Adif",
+  "alta velocidad",
+  "Madrid–Sevilla",
+  "Malagón",
+  "limitaciones de velocidad",
+  "mantenimiento de vía"
+ ],
+ "temas": [
+  "infraestructuras",
+  "seguridad"
+ ],
+ "territorios": [
+  "castilla-la-mancha",
+  "andalucia",
+  "madrid",
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-10-28",
+   "text": "Accidente de Urda (Toledo); la línea se cierra"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "La línea reabre con la oferta reducida"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "El tramo limitado entre Malagón y Calatrava baja de 25 a 23 kilómetros"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "Se conoce que el tramo limitado queda en 20 kilómetros"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Adif reduce a 20 kilómetros el tramo limitado a 120 km/h entre Malagón y Calatrava, en la línea Madrid–Sevilla",
+ "why": "Las limitaciones de velocidad reducen el margen para cumplir los horarios en una línea que está recuperando su oferta por fases."
+}

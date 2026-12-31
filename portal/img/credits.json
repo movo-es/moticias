@@ -1124,5 +1124,19 @@
   "width": 2816,
   "height": 2112,
   "openverse_id": ""
+ },
+ "avant-ciudad-real": {
+  "query": "",
+  "title": "Avant in Ciudad Real",
+  "creator": "Vicuna R",
+  "creator_url": "",
+  "license": "CC BY-SA 2.0",
+  "license_version": "",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Avant_in_Ciudad_Real.jpg",
+  "provider": "wikimedia",
+  "width": 3840,
+  "height": 2160,
+  "openverse_id": ""
  }
 }

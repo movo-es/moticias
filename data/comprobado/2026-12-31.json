@@ -204,6 +204,42 @@
      "resultado": "conforme"
     }
    ]
+  },
+  {
+   "id": "adif-reduce-a-20-km-el-tramo-a-120-malagon-calatrava-v4hd",
+   "titular": "Adif reduce a 20 kilómetros el tramo limitado a 120 km/h entre Malagón y Calatrava, en la línea Madrid–Sevilla",
+   "tipo": "gran noticia",
+   "modelo": "fable",
+   "consultado": "2026-12-31 14:21",
+   "resultado": "conforme",
+   "decision": "publicada",
+   "motivo": "Sin aviso público de Adif: comprobado con las fuentes secundarias que cita la pieza. El 28-12 de la cronología sale de «el pasado lunes» de EFE.",
+   "datos": [
+    {
+     "dato": "Tramo a 120 km/h entre Malagón y Calatrava: 20 km, tras 25 y 23",
+     "fuente": "https://www.infobae.com/espana/agencias/2026/12/31/adif-baja-temporalmente-la-velocidad-maxima-de-circulacion-en-la-linea-madrid-sevilla/",
+     "leido": "Fuentes de Adif a EFE: se fijó en 25 km, el lunes se redujo a 23 y se ha recortado a 20; quedan trabajos entre los PK 163 y 183",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Afecta a los trenes hacia Madrid",
+     "fuente": "https://101tvsevilla.es/adif-limita-a-120-km-h-un-tramo-de-23-kilometros-de-la-linea-madrid-sevilla",
+     "leido": "Limitación en sentido Madrid; da todavía 23 km",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "13 limitaciones: ocho hacia Sevilla y cinco hacia Madrid",
+     "fuente": "https://www.articulo14.es/sociedad/adif-limita-la-velocidad-en-23-kilometros-de-la-linea-madrid-sevilla-por-el-estado-de-la-via-20261231.html",
+     "leido": "13 restricciones, ocho en sentido Sevilla y cinco hacia Madrid, según la Cadena SER",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Reapertura el 17-12 con el 60 % de la oferta y 15 limitaciones eliminadas",
+     "fuente": "https://www.adif.es/w/adif_restablece_17_diciembre_circulacion_linea_alta_velocidad_madrid-sevilla",
+     "leido": "Restablece el 17 de diciembre, en torno al 60 %, 100 % en unos dos meses; 15 limitaciones temporales eliminadas",
+     "resultado": "conforme"
+    }
+   ]
   }
  ]
 }
