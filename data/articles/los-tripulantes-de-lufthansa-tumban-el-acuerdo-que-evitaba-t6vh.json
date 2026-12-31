@@ -1,0 +1,138 @@
+{
+    "id": "los-tripulantes-de-lufthansa-tumban-el-acuerdo-que-evitaba-t6vh",
+    "geo": {
+        "lat": 50.0379,
+        "lon": 8.5622,
+        "place": "Fráncfort, Alemania"
+    },
+    "why": "El acuerdo quitaba del calendario las huelgas de unas 20.000 personas durante más de dos años. Sin él vuelve el riesgo, después de un 2026 en el que un solo paro canceló más de 520 vuelos.",
+    "date": "2026-12-31",
+    "kind": "noticia",
+    "modo": "aire",
+    "next": "UFO analizará el resultado y presentará nuevas demandas salariales. No hay fecha para volver a negociar.",
+    "risk": "rutinaria",
+    "tags": [
+        "Lufthansa",
+        "UFO",
+        "tripulantes de cabina",
+        "convenio colectivo",
+        "huelgas",
+        "Alemania"
+    ],
+    "image": {
+        "alt": "Airbus A320neo de Lufthansa en aproximación al aeropuerto de Londres-Heathrow, en julio de 2017 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Airbus_A320-271N_%E2%80%98D-AINA%E2%80%99_Lufthansa.jpg/1280px-Airbus_A320-271N_%E2%80%98D-AINA%E2%80%99_Lufthansa.jpg",
+        "credit": "HawkeyeUK",
+        "source": "https://commons.wikimedia.org/wiki/File:Airbus_A320-271N_%E2%80%98D-AINA%E2%80%99_Lufthansa.jpg",
+        "license": "CC BY-SA 2.0"
+    },
+    "medio": "aire",
+    "modos": [
+        "aerolineas"
+    ],
+    "temas": [
+        "empresas"
+    ],
+    "title": "Los tripulantes de Lufthansa tumban el acuerdo que evitaba huelgas por el salario hasta 2029",
+    "actors": "El sindicato de tripulantes de cabina UFO y su negociador, Harry Jaeger; y Lufthansa, cuyo consejero Michael Niggemann defendió el acuerdo de diciembre como un compromiso.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Relaciones laborales · Aerolíneas",
+    "status": "publicado",
+    "body_md": "Los tripulantes de cabina de Lufthansa han rechazado el convenio que su sindicato había pactado con la empresa. Solo el [33,78 % votó a favor](https://www.netz-trends.de/lufthansa-tarifpaket-kabine-dezember-2026/) y hacía falta más de la mitad. El sindicato, UFO, comunicó el resultado el lunes 28 de diciembre. No ha convocado ninguna huelga.\n\n## Lo que rechazan\n\nEl acuerdo se anunció el [1 de diciembre](https://newsroom.lufthansagroup.com/lufthansa-und-ufo-erzielen-langfristige-tarifeinigung/) y afectaba a unas 20.000 personas.\n\n**El sueldo.** Ninguna subida en 2027 y un 2,5 % desde el 1 de marzo de 2028.\n\n**El empleo.** Al menos mil puestos más de aquí a marzo de 2031, y plaza en Lufthansa para unos 700 tripulantes de CityLine, la filial que cierra.\n\n**El trabajo.** Más carga en los vuelos largos, pagada aparte.\n\n**La paz.** Sin huelgas por lo pactado hasta finales de marzo de 2029 en salarios y de 2030 en condiciones.\n\n## Qué pasa ahora\n\nEl negociador de UFO, Harry Jaeger, atribuye parte del rechazo a la congelación de 2027. El sindicato estudiará el resultado y presentará nuevas peticiones. Lufthansa dice que lo analizará con él e insiste en [mejorar la productividad](https://www.hosteltur.com/180825_conflicto-laboral-en-lufthansa-dos-de-cada-tres-tripulantes-de-cabina-rechazan-el-acuerdo.html).\n\nEl precedente está cerca. La huelga del 10 de abril, en Fráncfort y Múnich, canceló más de 520 vuelos y afectó a unos 90.000 pasajeros. Son los dos aeropuertos por los que la aerolínea conecta a sus viajeros, también a los que salen de España. Quien esté cerrando ahora viajes de empresa o de grupo para la primavera ya no puede contar con esa garantía.",
+    "doc_ref": null,
+    "section": "aire",
+    "sources": [
+        {
+            "url": "https://newsroom.lufthansagroup.com/lufthansa-und-ufo-erzielen-langfristige-tarifeinigung/",
+            "kind": "oficial",
+            "title": "Lufthansa und UFO erzielen langfristige Tarifeinigung (en alemán)",
+            "outlet": "Lufthansa Group",
+            "accessed": "2026-12-31",
+            "published": "2026-12-01"
+        },
+        {
+            "url": "https://www.hosteltur.com/180825_conflicto-laboral-en-lufthansa-dos-de-cada-tres-tripulantes-de-cabina-rechazan-el-acuerdo.html",
+            "kind": "medios",
+            "title": "Conflicto laboral en Lufthansa: dos de cada tres tripulantes de cabina rechazan el acuerdo",
+            "outlet": "Hosteltur",
+            "accessed": "2026-12-31",
+            "published": "2026-12-31"
+        },
+        {
+            "url": "https://www.netz-trends.de/lufthansa-tarifpaket-kabine-dezember-2026/",
+            "kind": "medios",
+            "title": "Lufthansa-Tarifpaket scheitert mit 33,78 Prozent Ja-Stimmen (en alemán)",
+            "outlet": "Netz-Trends",
+            "accessed": "2026-12-31",
+            "published": "2026-12-28"
+        }
+    ],
+    "submodo": "aerolineas",
+    "summary": "Los tripulantes de cabina de Lufthansa han rechazado el convenio que su sindicato, UFO, pactó con la compañía el 1 de diciembre. Solo votó a favor el 33,78 %. El acuerdo congelaba el sueldo en 2027 y a cambio daba empleo garantizado y paz laboral hasta 2029 en salarios y hasta 2030 en condiciones. UFO presentará nuevas peticiones. De momento no ha convocado huelga.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Votos a favor",
+            "value": "33,78 %",
+            "source": "UFO, en Hosteltur, 31-12-2026"
+        },
+        {
+            "label": "Tripulantes afectados",
+            "value": "Unos 20.000",
+            "source": "Lufthansa, 1-12-2026"
+        },
+        {
+            "label": "Salario pactado",
+            "value": "Congelado en 2027; un 2,5 % más desde marzo de 2028",
+            "source": "Hosteltur, 31-12-2026"
+        },
+        {
+            "label": "Huelga del 10 de abril de 2026",
+            "value": "Más de 520 vuelos cancelados y unos 90.000 pasajeros",
+            "source": "Hosteltur, 31-12-2026"
+        }
+    ],
+    "key_fact": "33,78 % de votos a favor; hacía falta más de la mitad",
+    "reg_kind": null,
+    "subtitle": "Solo el 33,78 % votó a favor. No hay paros convocados, pero la negociación vuelve a abrirse",
+    "timeline": [
+        {
+            "date": "2026-04-10",
+            "text": "Huelga de tripulantes de cabina en Fráncfort y Múnich"
+        },
+        {
+            "date": "2026-12-01",
+            "text": "Lufthansa y UFO anuncian el acuerdo"
+        },
+        {
+            "date": "2026-12-21",
+            "text": "Empieza la votación"
+        },
+        {
+            "date": "2026-12-28",
+            "text": "UFO comunica el rechazo"
+        }
+    ],
+    "authority": null,
+    "relevance": "MEDIA",
+    "seo_title": "Lufthansa: los tripulantes rechazan el convenio",
+    "subsector": "aéreo",
+    "event_date": "2026-12-28",
+    "fiabilidad": "secundaria",
+    "author_role": "Redactor responsable",
+    "importancia": 3,
+    "review_note": "Rutinaria: nota de Lufthansa del 1 de diciembre y dos medios que coinciden en el resultado de la votación, comunicado por el sindicato. La web de UFO no se ha dejado leer.",
+    "territorios": [
+        "ue"
+    ],
+    "published_at": "2026-12-31T06:41:00+01:00",
+    "relevance_for": "Agencias, empresas y aerolíneas que conectan viajeros por Fráncfort y Múnich, y aeropuertos españoles con vuelos de Lufthansa.",
+    "published_time": "06:41",
+    "tipo_contenido": "noticia",
+    "seo_description": "Los tripulantes de cabina de Lufthansa rechazan el convenio de diciembre con un 33,78 % de votos a favor. Qué pierden y si hay riesgo de huelga.",
+    "taxonomia_manual": true,
+    "importancia_agente": 3
+}

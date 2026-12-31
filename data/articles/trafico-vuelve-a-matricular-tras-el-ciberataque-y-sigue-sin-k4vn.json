@@ -1,0 +1,154 @@
+{
+    "id": "trafico-vuelve-a-matricular-tras-el-ciberataque-y-sigue-sin-k4vn",
+    "geo": {
+        "lat": 40.4168,
+        "lon": -3.7038,
+        "place": "Madrid"
+    },
+    "why": "Confirma que se puede volver a poner un vehículo nuevo en la calle. Y deja abierto lo que más pesa a fin de año: con qué fecha constará una baja que se apunta a mano, cuando el impuesto de circulación se devenga el 1 de enero.",
+    "date": "2026-12-31",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "Tráfico prevé ampliar la matriculación al resto de los vehículos en los próximos días. No hay fecha para la sede electrónica ni para el intercambio de datos con gestorías y otros terceros.",
+    "risk": "critica",
+    "tags": [
+        "DGT",
+        "ciberataque",
+        "matriculaciones",
+        "baja de vehículos",
+        "gestorías",
+        "ciberseguridad",
+        "Guardia Civil"
+    ],
+    "image": {
+        "alt": "Camión portavehículos cargado de coches nuevos en un polígono de Getafe (Madrid), en octubre de 2016 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Zona_industrial%2C_Getafe%2C_2016_%2807%29.jpg/1280px-Zona_industrial%2C_Getafe%2C_2016_%2807%29.jpg",
+        "credit": "Draceane",
+        "source": "https://commons.wikimedia.org/wiki/File:Zona_industrial,_Getafe,_2016_(07).jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "carretera",
+        "autobus",
+        "mercancias-carretera"
+    ],
+    "temas": [
+        "regulacion",
+        "tecnologia"
+    ],
+    "title": "Tráfico vuelve a matricular vehículos tras el ciberataque, sin fecha para los demás trámites",
+    "actors": "La Dirección General de Tráfico (DGT), del Ministerio del Interior; la Guardia Civil; el Tribunal Superior de Justicia de Cataluña; y quienes tramitan con Tráfico: gestorías, concesionarios, centros de tratamiento de vehículos y asociaciones de transportistas.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Administración · Trámites de flota",
+    "status": "publicado",
+    "body_md": "La Dirección General de Tráfico (DGT) ha vuelto a matricular vehículos. Lo comunicó el miércoles 30 de diciembre, doce días después de detectar el ciberataque que la llevó a apagar sus servicios electrónicos. Según [su comunicado](https://www.interior.gob.es/opencms/es/detalle/articulo/COMUNICADO-DGT-CIBERINCIDENCIA), retomó el trámite entre la tarde del martes y la mañana del miércoles con los expedientes que tenían toda la documentación. El resto irá «en días sucesivos». Para todo lo demás no da fecha.\n\nMOTICIAS contó ayer dos versiones opuestas: la patronal del camión daba por abierta la matriculación y el colegio de gestores de Madrid la negaba. El comunicado resuelve la duda.\n\n## Qué funciona\n\n**Matricular.** Sí, si el expediente está completo.\n\n**Dar de baja.** Los centros autorizados de tratamiento enviarán a Tráfico un fichero con los vehículos pendientes de baja definitiva. El trámite se hará a mano hasta que vuelva el servicio telemático.\n\n**Ir en persona.** Las jefaturas provinciales siguen abiertas y resuelven en papel algunos trámites que antes eran electrónicos. También hay exámenes de conducir.\n\n**Cambiar de titular.** El comunicado no lo menciona.\n\n**La web.** Sin fecha. Tampoco se pueden consultar en ella las notas de los exámenes: las dan las autoescuelas.\n\n## El plan\n\nSon tres fases, sin calendario. Primero, las comunicaciones y los servicios prioritarios. Después, los trámites electrónicos y el intercambio de datos con terceros, a medida que se compruebe que son seguros. Al final, la vuelta a la normalidad con más controles. A las empresas les importa la segunda: de ella dependen las gestorías, los concesionarios y las estaciones de ITV.\n\n## Qué supone para una flota\n\n**La baja antes de fin de año.** El impuesto municipal de circulación [se devenga el primer día del año](https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214). Quien haya llevado un autocar o un camión al desguace en diciembre y no tenga la baja registrada empieza 2027 con el vehículo vivo en el registro. La lista de los desguaces abre una vía para arreglarlo, pero el comunicado no dice con qué fecha constará la baja. Si se registra más tarde, la ley permite prorratear la cuota por trimestres.\n\n**Los plazos.** Los de vehículos, conductores y sanciones siguen ampliados desde el 22 de diciembre, hasta que los servicios vuelvan con seguridad.\n\n## La investigación\n\nLa Guardia Civil [detuvo el 29 de diciembre](https://web.guardiacivil.es/es/destacados/noticias/Detenido-en-Barcelona-el-presunto-autor-del-ciberataque-que-ha-afectado-a-los-servicios-de-la-DGT) en Barcelona a un hombre por su presunta relación con el ataque. Un juzgado de esa ciudad lo ha enviado a prisión provisional sin fianza, [según el Tribunal Superior de Justicia de Cataluña](https://www.publico.es/sociedad/guardia-civil-detiene-barcelona-presunto-autor-ciberataque-dgt.html). Se le investiga por revelación de secretos y acceso ilegal a datos informáticos.\n\nLos agentes vieron indicios del uso de una herramienta de inteligencia artificial capaz de automatizar partes del ataque. La nota no detalla qué información salió de Tráfico. La investigación sigue abierta.\n\n## Lo que hay que vigilar\n\n- Cuándo se amplía la matriculación a todos los vehículos.\n- Con qué fecha se registran las bajas que lleguen por lista.\n- Cuándo empieza la segunda fase, la que devuelve el acceso a gestorías y asociaciones.",
+    "doc_ref": null,
+    "section": "tierra",
+    "sources": [
+        {
+            "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/COMUNICADO-DGT-CIBERINCIDENCIA",
+            "kind": "oficial",
+            "title": "Comunicado de la DGT sobre la ciberincidencia",
+            "outlet": "Dirección General de Tráfico (web del Ministerio del Interior)",
+            "accessed": "2026-12-31",
+            "published": "2026-12-30"
+        },
+        {
+            "url": "https://web.guardiacivil.es/es/destacados/noticias/Detenido-en-Barcelona-el-presunto-autor-del-ciberataque-que-ha-afectado-a-los-servicios-de-la-DGT",
+            "kind": "oficial",
+            "title": "Detenido en Barcelona el presunto autor del ciberataque que ha afectado a los servicios de la DGT",
+            "outlet": "Guardia Civil",
+            "accessed": "2026-12-31",
+            "published": "2026-12-30"
+        },
+        {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214",
+            "kind": "oficial",
+            "title": "Real Decreto Legislativo 2/2004, Ley Reguladora de las Haciendas Locales (texto consolidado: artículo 96)",
+            "outlet": "BOE",
+            "accessed": "2026-12-31",
+            "published": "2004-03-09"
+        },
+        {
+            "url": "https://www.publico.es/sociedad/guardia-civil-detiene-barcelona-presunto-autor-ciberataque-dgt.html",
+            "kind": "medios",
+            "title": "La Guardia Civil detiene en Barcelona al presunto autor del ciberataque a la DGT",
+            "outlet": "Público",
+            "accessed": "2026-12-31",
+            "published": "2026-12-30"
+        }
+    ],
+    "submodo": "carretera",
+    "summary": "La Dirección General de Tráfico ha reanudado las matriculaciones tras el ciberataque que detectó el 18 de diciembre. Da prioridad a los expedientes con toda la documentación. Los desguaces le enviarán una lista con las bajas definitivas pendientes, que se tramitarán a mano. El resto de los servicios electrónicos volverá por fases y sin calendario. La Guardia Civil detuvo el martes en Barcelona al presunto autor. Un juzgado lo ha enviado a prisión provisional, según el Tribunal Superior de Justicia de Cataluña.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 1,
+    "key_data": [
+        {
+            "label": "Detección del ataque",
+            "value": "18 de diciembre de 2026",
+            "source": "Comunicado de la DGT, 30-12-2026"
+        },
+        {
+            "label": "Plazos ampliados",
+            "value": "Desde el 22 de diciembre, sin fecha de fin",
+            "source": "Comunicado de la DGT, 30-12-2026"
+        },
+        {
+            "label": "Operaciones que hace la DGT",
+            "value": "Más de cinco millones al día",
+            "source": "Comunicado de la DGT, 30-12-2026"
+        },
+        {
+            "label": "Devengo del impuesto de circulación",
+            "value": "Primer día del año",
+            "source": "Real Decreto Legislativo 2/2004, artículo 96"
+        }
+    ],
+    "key_fact": "Doce días sin matricular con normalidad; el resto de los servicios, sin fecha",
+    "reg_kind": null,
+    "subtitle": "Empieza por los expedientes completos. Las bajas definitivas se apuntarán a mano y los plazos siguen ampliados",
+    "timeline": [
+        {
+            "date": "2026-12-18",
+            "text": "La DGT detecta actividad maliciosa en sus sistemas y apaga los servicios electrónicos"
+        },
+        {
+            "date": "2026-12-22",
+            "text": "Se amplían los plazos de los trámites de vehículos, conductores y sanciones"
+        },
+        {
+            "date": "2026-12-29",
+            "text": "La Guardia Civil detiene en Barcelona al presunto autor"
+        },
+        {
+            "date": "2026-12-30",
+            "text": "La DGT comunica que ha vuelto a matricular y presenta un plan en tres fases"
+        },
+        {
+            "date": "2027-01-01",
+            "text": "Se devenga el impuesto de circulación de 2027"
+        }
+    ],
+    "authority": "Dirección General de Tráfico",
+    "relevance": "ALTA",
+    "seo_title": "La DGT vuelve a matricular tras el ciberataque",
+    "subsector": "carretera",
+    "event_date": "2026-12-30",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Crítica por la investigación judicial abierta: cuenta la detención, con la nota de la Guardia Civil, y el ingreso en prisión provisional, que solo se ha podido leer en un medio que cita al Tribunal Superior de Justicia de Cataluña. No da nombre ni datos que identifiquen al detenido. Lo demás sale del comunicado oficial de la DGT.",
+    "territorios": [
+        "estado"
+    ],
+    "published_at": "2026-12-31T06:37:00+01:00",
+    "relevance_for": "Empresas de autobús y de camión con vehículos nuevos por matricular o viejos por dar de baja, gestorías, concesionarios y responsables de flota.",
+    "published_time": "06:37",
+    "tipo_contenido": "noticia",
+    "seo_description": "Tráfico reanuda las matriculaciones con los expedientes completos. Las bajas irán a mano, los plazos siguen ampliados y lo demás no tiene fecha.",
+    "taxonomia_manual": true,
+    "importancia_agente": 4
+}

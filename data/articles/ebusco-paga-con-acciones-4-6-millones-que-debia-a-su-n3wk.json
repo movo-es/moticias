@@ -1,0 +1,134 @@
+{
+    "id": "ebusco-paga-con-acciones-4-6-millones-que-debia-a-su-n3wk",
+    "geo": {
+        "lat": 51.4625,
+        "lon": 5.7956,
+        "place": "Deurne, Países Bajos"
+    },
+    "why": "La solvencia del fabricante cuenta en una compra de autobuses: de ella dependen los repuestos, la garantía y las entregas. Esta operación baja la deuda de Ebusco y deja a su proveedor de baterías como accionista de peso.",
+    "date": "2026-12-31",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "El 12 de enero de 2027 hay junta extraordinaria de accionistas, que debe autorizar otro tramo de capital. El último pago comprometido por los inversores se espera en febrero.",
+    "risk": "rutinaria",
+    "tags": [
+        "Ebusco",
+        "Gotion",
+        "autobús eléctrico",
+        "baterías",
+        "fabricantes de autobuses",
+        "Países Bajos"
+    ],
+    "image": {
+        "alt": "Autobús eléctrico Ebusco 3.0 en la feria Busworld de Bruselas, en octubre de 2025 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Busworld_Europe_2025%2C_Brussels_%2820251003-P1052361%29.jpg/1280px-Busworld_Europe_2025%2C_Brussels_%2820251003-P1052361%29.jpg",
+        "credit": "Matti Blume",
+        "source": "https://commons.wikimedia.org/wiki/File:Busworld_Europe_2025,_Brussels_(20251003-P1052361).jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "autobus"
+    ],
+    "temas": [
+        "empresas"
+    ],
+    "title": "Ebusco paga con acciones 4,6 millones que debía a su proveedor de baterías",
+    "actors": "Ebusco Holding, con sede en Deurne (Países Bajos) y cotizada en Ámsterdam; y Gotion GmbH, filial del fabricante chino de baterías Gotion High-Tech.",
+    "amount": "4,6 millones de euros",
+    "author": "G. Jordan",
+    "kicker": "Fabricantes · Autobús eléctrico",
+    "status": "publicado",
+    "body_md": "Ebusco, el fabricante neerlandés de autobuses eléctricos, salda con acciones 4,6 millones de euros que debía a Gotion, el grupo chino que le suministra baterías. A cambio Gotion recibe [64,8 millones de títulos nuevos](https://www.busplaner.de/de/news/gotion-wandelt-4-6-mio-euro-seines-darlehens-ebusco-aktien-um-583791.html) y pasa del 1,74 % al 15,26 % del capital. La emisión estaba prevista antes de hoy.\n\n## Las cuentas\n\n**El precio.** Cada acción se entrega a 0,071 euros, alrededor de un 15 % por debajo de la cotización media de los cinco días anteriores al acuerdo de principio, del 16 de diciembre.\n\n**Lo que queda.** Unos 5,04 millones de principal, más los intereses. El préstamo vencía este mes y se amplió hasta el 1 de diciembre de 2027.\n\n**El dinero nuevo.** De esta operación no entra ninguno. Ebusco tiene aparte [compromisos de capital por 12 millones](https://www.diariodetransporte.com/empresas/fabricantes-del-sector/gotion-convertira-46-millones-de-euros-en-acciones-del-fabricante-de-autobuses-electricos-ebusco/), anunciados en noviembre, y ha recibido unos diez. Los otros dos llegarán en pagos de un millón, el último en febrero.\n\n## Qué cambia\n\nEl proveedor de baterías se convierte en accionista de peso y tiene representantes en los dos consejos de la empresa. La junta del 12 de enero votará una emisión pendiente de tres millones; las acciones nuevas de Gotion no podrán votar en ella.\n\nPara un operador, la noticia tiene dos lecturas. Ebusco debe menos y ha ganado un año. Pero sigue pagando a sus acreedores con acciones a siete céntimos, y eso es lo que tendrá que valorar quien le compre autobuses que necesitarán repuestos y garantía durante mucho tiempo.",
+    "doc_ref": null,
+    "section": "tierra",
+    "sources": [
+        {
+            "url": "https://www.busplaner.de/de/news/gotion-wandelt-4-6-mio-euro-seines-darlehens-ebusco-aktien-um-583791.html",
+            "kind": "medios",
+            "title": "Gotion wandelt 4,6 Mio. Euro seines Darlehens in Ebusco-Aktien um (en alemán)",
+            "outlet": "busplaner",
+            "accessed": "2026-12-31",
+            "published": "2026-12-30"
+        },
+        {
+            "url": "https://www.diariodetransporte.com/empresas/fabricantes-del-sector/gotion-convertira-46-millones-de-euros-en-acciones-del-fabricante-de-autobuses-electricos-ebusco/",
+            "kind": "medios",
+            "title": "Gotion convertirá 4,6 millones de euros en acciones del fabricante de autobuses eléctricos Ebusco",
+            "outlet": "Diario de Transporte",
+            "accessed": "2026-12-31",
+            "published": "2026-12-30"
+        }
+    ],
+    "submodo": "autobus",
+    "summary": "Ebusco, fabricante neerlandés de autobuses eléctricos, convierte en acciones 4,6 millones de euros de un préstamo de Gotion, el grupo chino que le suministra baterías. Gotion recibe 64,8 millones de títulos y sube al 15,26 % del capital. La operación reduce deuda, pero no aporta dinero nuevo. Quedan por devolver unos cinco millones más intereses, con vencimiento el 1 de diciembre de 2027.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Deuda convertida",
+            "value": "4,6 millones de euros, el 48 % del préstamo",
+            "source": "busplaner, 30-12-2026"
+        },
+        {
+            "label": "Acciones nuevas",
+            "value": "64.788.732, a 0,071 euros",
+            "source": "busplaner, 30-12-2026"
+        },
+        {
+            "label": "Participación de Gotion",
+            "value": "15,26 %, desde el 1,74 %",
+            "source": "Diario de Transporte, 30-12-2026"
+        },
+        {
+            "label": "Lo que queda del préstamo",
+            "value": "Unos 5,04 millones de euros, sin intereses",
+            "source": "busplaner, 30-12-2026"
+        }
+    ],
+    "key_fact": "Gotion sube del 1,74 % al 15,26 % de Ebusco",
+    "reg_kind": null,
+    "subtitle": "La china Gotion pasa del 1,74 % al 15,26 % del fabricante neerlandés de autobuses eléctricos, que todavía le debe unos cinco millones",
+    "timeline": [
+        {
+            "date": "2026-03-31",
+            "text": "Ebusco y Gotion firman el préstamo convertible, de unos 9,64 millones"
+        },
+        {
+            "date": "2026-11-04",
+            "text": "Ebusco anuncia compromisos de capital por 12 millones"
+        },
+        {
+            "date": "2026-12-31",
+            "text": "Fecha límite prevista para emitir las acciones de Gotion"
+        },
+        {
+            "date": "2027-01-12",
+            "text": "Junta extraordinaria de accionistas"
+        },
+        {
+            "date": "2027-12-01",
+            "text": "Vence lo que queda del préstamo"
+        }
+    ],
+    "authority": null,
+    "relevance": "MEDIA",
+    "seo_title": "Ebusco: Gotion sube al 15 % tras convertir deuda",
+    "subsector": "autobús",
+    "event_date": "2026-12-30",
+    "fiabilidad": "secundaria",
+    "author_role": "Redactor responsable",
+    "importancia": 2,
+    "review_note": "Rutinaria: dos medios especializados que coinciden en todas las cifras y citan el anuncio de la empresa, que MOTICIAS no ha podido abrir.",
+    "territorios": [
+        "ue"
+    ],
+    "published_at": "2026-12-31T06:39:00+01:00",
+    "relevance_for": "Operadores y ayuntamientos con autobuses de Ebusco o que estudien sus ofertas, y responsables de compras de autobuses eléctricos.",
+    "published_time": "06:39",
+    "tipo_contenido": "noticia",
+    "seo_description": "El fabricante de autobuses eléctricos Ebusco convierte en acciones 4,6 millones que debía a Gotion, su proveedor de baterías. Lo que le queda por pagar.",
+    "taxonomia_manual": true,
+    "importancia_agente": 2
+}

@@ -1,0 +1,130 @@
+{
+    "id": "naviera-elcano-refinancia-nueve-de-sus-veinte-buques-por-154-r2jd",
+    "geo": {
+        "lat": 40.4168,
+        "lon": -3.7038,
+        "place": "Madrid"
+    },
+    "why": "Elcano mueve graneles, productos químicos, gas y crudo para grandes empresas de energía y materias primas. Pasar deuda de corto plazo a siete años le da margen mientras vuelve a los beneficios.",
+    "date": "2026-12-31",
+    "kind": "noticia",
+    "modo": "logistica",
+    "next": "La compañía dice que se financiará solo con bonos y deuda bancaria a medio plazo. Las cuentas de 2026 completo dirán si las pérdidas se han frenado.",
+    "risk": "rutinaria",
+    "tags": [
+        "Naviera Elcano",
+        "navieras",
+        "financiación marítima",
+        "graneles",
+        "gas natural licuado"
+    ],
+    "image": {
+        "alt": "El gasero «Castillo de Villalba», vendido por Elcano en octubre, en el canal de Suez a la altura de Ismailía, en marzo de 2007 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/IsmailiaSuezCanal.jpg/1280px-IsmailiaSuezCanal.jpg",
+        "credit": "Roland Unger",
+        "source": "https://commons.wikimedia.org/wiki/File:IsmailiaSuezCanal.jpg",
+        "license": "CC BY-SA 3.0"
+    },
+    "medio": "mar",
+    "modos": [
+        "carga-maritima"
+    ],
+    "temas": [
+        "empresas"
+    ],
+    "title": "Naviera Elcano refinancia nueve de sus veinte buques por 154,1 millones de dólares a siete años",
+    "actors": "Empresa Naviera Elcano, con flota de quimiqueros, graneleros, gaseros y petroleros y filiales en Argentina, Brasil, Malta y Portugal. No ha dicho qué bancos participan.",
+    "amount": "154,1 millones de dólares",
+    "author": "G. Jordan",
+    "kicker": "Navieras · Financiación",
+    "status": "publicado",
+    "body_md": "Naviera Elcano ha refinanciado nueve de los veinte buques de su flota por [154,1 millones de dólares](https://elmercantil.com/2026/12/30/naviera-elcano-refinancia-nueve-buques/), que devolverá en siete años. Con ese dinero cancela toda la deuda ligada a esos barcos y una parte de la que vencía a corto plazo. El resto se queda como reserva de caja. La naviera no ha dicho qué bancos participan.\n\nA partir de ahora tendrá solo dos fuentes de financiación: los bonos que ya ha emitido y deuda bancaria a medio plazo.\n\n## De dónde viene\n\nEntre enero y septiembre Elcano ingresó [865,8 millones de dólares](https://www.alimarket.es/logistica/noticia/435486/naviera-elcano-factura-865-8-m--y-registra-perdidas-de-21-7-m--hasta-septiembre) y perdió 21,7. Las dos cifras necesitan una explicación.\n\n**Los ingresos.** De ellos, 614,8 millones vienen del transporte de crudo en Brasil, un negocio que mueve mucho y deja poco: aportó 1,7 millones al margen.\n\n**Las pérdidas.** La venta del «Castillo de Villalba», en octubre y por 23,2 millones netos, dejó una pérdida contable de 11,3. Sumaron los costes no previstos de poner de nuevo en marcha dos barcos parados.\n\nEn 2025 había perdido 34,9 millones, con ingresos de 700.\n\n## Qué cambia\n\nLa refinanciación no arregla la cuenta de resultados. Compra tiempo: cambia vencimientos cercanos por siete años de cuotas. La compañía cerró septiembre con 61,2 millones en caja, casi el doble que en diciembre de 2025.",
+    "doc_ref": null,
+    "section": "mar",
+    "sources": [
+        {
+            "url": "https://elmercantil.com/2026/12/30/naviera-elcano-refinancia-nueve-buques/",
+            "kind": "medios",
+            "title": "Naviera Elcano refinancia nueve de sus buques para amortizar parte de sus deudas",
+            "outlet": "El Mercantil",
+            "accessed": "2026-12-31",
+            "published": "2026-12-30"
+        },
+        {
+            "url": "https://www.alimarket.es/logistica/noticia/435486/naviera-elcano-factura-865-8-m--y-registra-perdidas-de-21-7-m--hasta-septiembre",
+            "kind": "medios",
+            "title": "Naviera Elcano factura 865,8 M$ y registra pérdidas de 21,7 M$ hasta septiembre",
+            "outlet": "Alimarket Logística",
+            "accessed": "2026-12-31",
+            "published": "2026-12-10"
+        }
+    ],
+    "submodo": "logistica-mar",
+    "summary": "Naviera Elcano ha cerrado la refinanciación de nueve de los veinte buques de su flota por 154,1 millones de dólares, a devolver en siete años. Con ese dinero cancela la deuda ligada a esos barcos y parte de la que vencía a corto plazo, y guarda una reserva de caja. La operación llega tras un ejercicio con más ingresos y pérdidas de 21,7 millones hasta septiembre.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Importe",
+            "value": "154,1 millones de dólares",
+            "source": "El Mercantil, 30-12-2026"
+        },
+        {
+            "label": "Plazo",
+            "value": "Siete años",
+            "source": "El Mercantil, 30-12-2026"
+        },
+        {
+            "label": "Ingresos, enero-septiembre de 2026",
+            "value": "865,8 millones de dólares",
+            "source": "Alimarket, 10-12-2026"
+        },
+        {
+            "label": "Pérdidas, enero-septiembre de 2026",
+            "value": "21,7 millones de dólares",
+            "source": "Alimarket, 10-12-2026"
+        },
+        {
+            "label": "Efectivo a 30 de septiembre",
+            "value": "61,2 millones de dólares",
+            "source": "Alimarket, 10-12-2026"
+        }
+    ],
+    "key_fact": "154,1 millones de dólares a siete años para nueve buques",
+    "reg_kind": null,
+    "subtitle": "La naviera española alarga deuda después de perder 21,7 millones de dólares hasta septiembre",
+    "timeline": [
+        {
+            "date": "2026-10",
+            "text": "Vende el «Castillo de Villalba» por 23,2 millones de dólares netos"
+        },
+        {
+            "date": "2026-11",
+            "text": "Cierra la refinanciación de cuatro buques"
+        },
+        {
+            "date": "2026-12-30",
+            "text": "Se conoce el cierre de los nueve"
+        }
+    ],
+    "authority": null,
+    "relevance": "MEDIA",
+    "seo_title": "Naviera Elcano refinancia nueve buques a siete años",
+    "subsector": "marítimo",
+    "event_date": "2026-12-30",
+    "fiabilidad": "secundaria",
+    "author_role": "Redactor responsable",
+    "importancia": 3,
+    "review_note": "Rutinaria: un medio que cita el comunicado de la naviera y otro que adelantó la operación con sus estados financieros. Las cifras van en dólares, la moneda de sus cuentas.",
+    "territorios": [
+        "estado"
+    ],
+    "published_at": "2026-12-31T06:41:00+01:00",
+    "relevance_for": "Navieras, financiadores e inversores en bonos marítimos, cargadores de graneles y gas, y proveedores de la compañía.",
+    "published_time": "06:41",
+    "tipo_contenido": "noticia",
+    "seo_description": "Naviera Elcano refinancia nueve de sus veinte buques por 154,1 millones de dólares a siete años, tras perder 21,7 millones hasta septiembre.",
+    "taxonomia_manual": true,
+    "importancia_agente": 3
+}

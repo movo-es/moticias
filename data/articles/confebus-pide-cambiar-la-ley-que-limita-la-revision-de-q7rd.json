@@ -1,0 +1,156 @@
+{
+    "id": "confebus-pide-cambiar-la-ley-que-limita-la-revision-de-q7rd",
+    "geo": {
+        "lat": 40.4168,
+        "lon": -3.7038,
+        "place": "Madrid"
+    },
+    "why": "La regla de revisión que figure en el pliego acompaña al contrato hasta el final. Si los concursos salen con la actual, un cambio de la ley posterior llegará tarde para esos contratos.",
+    "date": "2026-12-31",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "El Ministerio tiene hasta el 21 de junio de 2027 para iniciar las licitaciones, según el cálculo de MOTICIAS sobre la Ley 9/2025. La entrevista no da un calendario para el cambio de la ley.",
+    "risk": "rutinaria",
+    "tags": [
+        "Confebus",
+        "revisión de precios",
+        "Ley de Desindexación",
+        "mapa concesional",
+        "concesiones de autobús",
+        "conductores"
+    ],
+    "image": {
+        "alt": "Autocares en la estación de autobuses de Vitoria-Gasteiz, en agosto de 2026 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/At_Vitoria-Gasteiz_2026_020.jpg/1280px-At_Vitoria-Gasteiz_2026_020.jpg",
+        "credit": "Mike Peel (www.mikepeel.net)",
+        "source": "https://commons.wikimedia.org/wiki/File:At_Vitoria-Gasteiz_2026_020.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "autobus"
+    ],
+    "temas": [
+        "concesiones",
+        "regulacion"
+    ],
+    "title": "Confebus pide cambiar la ley que limita la revisión de precios antes de los concursos del autobús",
+    "actors": "Confebus y su presidente, Rafael Barbadillo; el Ministerio de Transportes, que debe convocar 31 corredores; y las Cortes, a las que corresponde cambiar la ley.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Concesiones · Autobús interurbano",
+    "status": "publicado",
+    "body_md": "Confebus, la patronal del autobús, quiere que 2027 sea el año de los concursos y que salgan con otra regla de precios. Su presidente, Rafael Barbadillo, pide reformar la Ley de Desindexación para que los contratos se actualicen de forma automática y según los costes reales, sobre todo los laborales. Lo plantea en [una entrevista](https://nexotrans.com/confebus-balance-2026-perspectivas-2027/) que publica hoy la revista Nexobús.\n\n## La regla que quiere cambiar\n\nLa [Ley 2/2015](https://www.boe.es/buscar/act.php?id=BOE-A-2015-3443) impide revisar periódicamente los contratos públicos con índices de precios. Admite excepciones, con índices específicos y solo para algunos costes. Los financieros, los generales, las amortizaciones y el beneficio quedan fuera.\n\nEl gasto en personal tiene un tope. El artículo 5 del [Real Decreto 55/2017](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2017-1150) prohíbe trasladar al contrato más de lo que suba el sueldo de los empleados públicos. Si el convenio de los conductores sube más, la diferencia la pone la empresa.\n\n## Por qué ahora\n\nEl 21 de diciembre el Gobierno aprobó los 31 corredores que faltaban del mapa estatal. La [Ley 9/2025](https://www.boe.es/buscar/act.php?id=BOE-A-2025-24545) da seis meses para iniciar las licitaciones, con una sola prórroga de otros seis, y dos años para tenerlas todas convocadas. Lo que diga cada pliego sobre los precios acompañará a la concesión durante años.\n\nCambiar una ley corresponde a las Cortes, que [se constituyeron el día 23](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742). Los plazos corren en paralelo, y el de los concursos es más corto.\n\n## Lo demás que pide\n\n- **Conductores.** Calcula que faltan unos 6.000. Quiere atraer a jóvenes y mujeres y agilizar la contratación en otros países.\n- **Dinero público.** Ayudas estables y que sigan los descuentos al viajero.\n- **Turismo.** Paradas y aparcamientos para autocares en los destinos y normas de acceso a las ciudades parecidas entre sí.\n- **Energía.** Renovar la flota sin que se imponga una sola tecnología.\n\nLas cifras con las que Confebus defiende su peso son propias: 3.600 millones de viajeros al año y el 62 % de los desplazamientos en transporte público.",
+    "doc_ref": null,
+    "section": "tierra",
+    "sources": [
+        {
+            "url": "https://nexotrans.com/confebus-balance-2026-perspectivas-2027/",
+            "kind": "medios",
+            "title": "Confebús: «2027 debe ser un año de decisiones y de concreción de las cuestiones estratégicas del Sector»",
+            "outlet": "Nexobús (Nexotrans)",
+            "accessed": "2026-12-31",
+            "published": "2026-12-31"
+        },
+        {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-3443",
+            "kind": "oficial",
+            "title": "Ley 2/2015, de desindexación de la economía española (texto consolidado: artículos 4 y 5)",
+            "outlet": "BOE",
+            "accessed": "2026-12-31",
+            "published": "2015-03-31"
+        },
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2017-1150",
+            "kind": "oficial",
+            "title": "Real Decreto 55/2017, que desarrolla la Ley 2/2015 (artículo 5)",
+            "outlet": "BOE",
+            "accessed": "2026-12-31",
+            "published": "2017-02-04"
+        },
+        {
+            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2025-24545",
+            "kind": "oficial",
+            "title": "Ley 9/2025, de Movilidad Sostenible (texto consolidado: disposición transitoria segunda)",
+            "outlet": "BOE",
+            "accessed": "2026-12-31",
+            "published": "2025-12-04"
+        },
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742",
+            "kind": "oficial",
+            "title": "Real Decreto de convocatoria de elecciones (sesión constitutiva de las Cortes, el 23 de diciembre)",
+            "outlet": "BOE",
+            "accessed": "2026-12-31",
+            "published": "2026-10-06"
+        }
+    ],
+    "submodo": "autobus",
+    "summary": "El presidente de Confebus, Rafael Barbadillo, pide que 2027 sea el año de las licitaciones del autobús y que antes se reforme la Ley de Desindexación. Quiere revisiones de precios automáticas y ligadas a los costes reales, sobre todo los laborales. Hoy un real decreto impide trasladar al contrato más de lo que suba el sueldo de los empleados públicos. El Estado tiene que empezar a licitar sus corredores antes del verano.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Tope para trasladar los salarios",
+            "value": "La subida de los empleados públicos",
+            "source": "Real Decreto 55/2017, artículo 5"
+        },
+        {
+            "label": "Corredores estatales por convocar",
+            "value": "31, aprobados el 21 de diciembre",
+            "source": "MOTICIAS, 22-12-2026"
+        },
+        {
+            "label": "Plazo para iniciar las licitaciones",
+            "value": "Seis meses desde la aprobación del mapa",
+            "source": "Ley 9/2025, disposición transitoria segunda"
+        },
+        {
+            "label": "Conductores que faltan",
+            "value": "Unos 6.000",
+            "source": "Confebus, en Nexobús, 31-12-2026"
+        }
+    ],
+    "key_fact": "El salario trasladable al contrato no puede subir más que el de los empleados públicos",
+    "reg_kind": null,
+    "subtitle": "La patronal quiere que los contratos recojan la subida real de los salarios. La norma de 2017 la topa con la de los empleados públicos",
+    "timeline": [
+        {
+            "date": "2015-03-31",
+            "text": "Se publica la Ley 2/2015, de desindexación"
+        },
+        {
+            "date": "2017-02-04",
+            "text": "El Real Decreto 55/2017 la desarrolla y fija el tope de los costes laborales"
+        },
+        {
+            "date": "2026-12-21",
+            "text": "El Gobierno aprueba los 31 corredores que faltaban del mapa estatal"
+        },
+        {
+            "date": "2027-06-21",
+            "text": "Límite para iniciar las licitaciones, según el cálculo de MOTICIAS"
+        }
+    ],
+    "authority": null,
+    "relevance": "MEDIA",
+    "seo_title": "Confebus: revisión de precios en las concesiones",
+    "subsector": "autobús",
+    "event_date": "2026-12-31",
+    "fiabilidad": "secundaria",
+    "author_note": "El editor jefe de MOTICIAS es cofundador de Movenbus, operador de transporte de viajeros. MOTICIAS no cubre operaciones propias de Movenbus y declara esta relación en toda pieza que toque su mercado.",
+    "author_role": "Redactor responsable",
+    "importancia": 3,
+    "review_note": "Rutinaria: posición pública de la patronal, en una entrevista firmada y citada por su nombre. El marco legal se ha leído en el BOE. Las cifras del sector son de la propia Confebus y así se dice.",
+    "territorios": [
+        "estado"
+    ],
+    "published_at": "2026-12-31T06:39:00+01:00",
+    "relevance_for": "Empresas de autobús que preparan ofertas, administraciones que redactan pliegos, consultores y financiadores de concesiones.",
+    "published_time": "06:39",
+    "tipo_contenido": "noticia",
+    "seo_description": "La patronal del autobús pide reformar la Ley de Desindexación antes de los concursos de 2027. Qué dice hoy la norma sobre los salarios.",
+    "taxonomia_manual": true,
+    "importancia_agente": 3
+}

@@ -1,0 +1,130 @@
+{
+    "id": "renfe-abarata-un-5-23-de-media-sus-bonos-ave-y-los-lleva-m8tc",
+    "geo": {
+        "lat": 40.4168,
+        "lon": -3.7038,
+        "place": "Madrid"
+    },
+    "why": "El bono fija el precio del viaje también en horas punta. Es la herramienta de Renfe para retener al viajero que repite, en un mercado donde los precios bajan por la competencia.",
+    "date": "2026-12-31",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "Lo publicado no aclara desde qué día se aplica ni da precios en euros.",
+    "risk": "rutinaria",
+    "tags": [
+        "Renfe",
+        "alta velocidad",
+        "bonos AVE",
+        "Euromed",
+        "tarifas",
+        "CNMC"
+    ],
+    "image": {
+        "alt": "Tren AVE de la serie 103 de Renfe en Figueres-Vilafant (Girona), en noviembre de 2012 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/103_en_Figueres-Vilafant.jpg/1280px-103_en_Figueres-Vilafant.jpg",
+        "credit": "Jordi Verdugo",
+        "source": "https://commons.wikimedia.org/wiki/File:103_en_Figueres-Vilafant.jpg",
+        "license": "CC BY-SA 2.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "tren-viajeros"
+    ],
+    "temas": [
+        "empresas"
+    ],
+    "title": "Renfe abarata un 5,23 % de media sus bonos AVE y los extiende a 863 trayectos más",
+    "actors": "Renfe, que compite en los principales corredores con Ouigo e Iryo; y los viajeros frecuentes, sobre todo por trabajo.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Tarifas · Alta velocidad",
+    "status": "publicado",
+    "body_md": "Renfe rebaja un 5,23 % de media el precio de sus bonos AVE y permite usarlos en [863 trayectos más](https://www.eldiario.es/economia/renfe-extiende-bonos-ave-863-nuevas-conexiones-baja-precio-5_1_13767120.html). Entran Madrid–Cádiz, los del Euromed y los que unen Madrid con el País Vasco. Lo anunció el miércoles 30 de diciembre.\n\n## Qué cambia\n\n**El precio.** La mayor bajada es la del bono flexible: un 13 % en asiento Estándar y un 19,5 % en Confort. Renfe da porcentajes, no euros.\n\n**El plazo.** Los viajes se podrán usar durante seis meses desde la compra. Hasta ahora eran [cuatro desde el primer billete](https://www.infobae.com/espana/2026/12/30/renfe-amplia-los-bonos-ave-a-863-conexiones-rebaja-su-precio-y-alarga-su-validez-hasta-seis-meses/).\n\n## Los tres bonos\n\n- **AVE.** Diez viajes para una persona, siempre en el mismo trayecto.\n- **Flexible.** Diez viajes para una persona, en cualquier trayecto nacional.\n- **Colaborativo.** Ocho viajes en un trayecto, para un máximo de cuatro personas.\n\nRenfe destaca que el bono AVE mantiene el precio en hora punta y que es «la única opción que permite anular los viajes sin coste».\n\n## El contexto\n\nLa rebaja llega con los precios a la baja. En el tercer trimestre los billetes de alta velocidad al sur costaron [un 10 % menos](https://www.cnmc.es/prensa) que un año antes, según la CNMC. Para una empresa que manda a la misma gente cada semana, la comparación útil es el precio por viaje del bono con el que ofrezcan Ouigo e Iryo ese día, y para hacerla falta que Renfe publique los importes.",
+    "doc_ref": null,
+    "section": "tierra",
+    "sources": [
+        {
+            "url": "https://www.eldiario.es/economia/renfe-extiende-bonos-ave-863-nuevas-conexiones-baja-precio-5_1_13767120.html",
+            "kind": "medios",
+            "title": "Renfe extiende los bonos del AVE a 863 nuevas conexiones y baja su precio un 5%",
+            "outlet": "elDiario.es (Europa Press)",
+            "accessed": "2026-12-31",
+            "published": "2026-12-30"
+        },
+        {
+            "url": "https://www.infobae.com/espana/2026/12/30/renfe-amplia-los-bonos-ave-a-863-conexiones-rebaja-su-precio-y-alarga-su-validez-hasta-seis-meses/",
+            "kind": "medios",
+            "title": "Renfe amplía los bonos AVE a 863 conexiones, rebaja su precio y alarga su validez hasta seis meses",
+            "outlet": "Infobae",
+            "accessed": "2026-12-31",
+            "published": "2026-12-30"
+        },
+        {
+            "url": "https://www.cnmc.es/prensa",
+            "kind": "oficial",
+            "title": "El número de viajeros al sur se recuperó en el tercer trimestre, con precios un 10 % más baratos (índice de notas de prensa)",
+            "outlet": "CNMC",
+            "accessed": "2026-12-31",
+            "published": "2026-12-21"
+        }
+    ],
+    "submodo": "ferrocarril",
+    "summary": "Renfe rebaja un 5,23 % de media el precio de los bonos para viajeros frecuentes de alta velocidad y los admite en 863 trayectos nuevos, entre ellos Madrid–Cádiz, los del Euromed y Madrid–País Vasco. La validez pasa de cuatro meses desde el primer billete a seis desde la compra. La mayor bajada es la del bono flexible, que vale para cualquier trayecto nacional.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Rebaja media",
+            "value": "5,23 %",
+            "source": "Comunicado de Renfe, en elDiario.es, 30-12-2026"
+        },
+        {
+            "label": "Bono flexible",
+            "value": "Un 13 % menos en Estándar y un 19,5 % en Confort",
+            "source": "Comunicado de Renfe, en elDiario.es, 30-12-2026"
+        },
+        {
+            "label": "Trayectos nuevos",
+            "value": "863",
+            "source": "Comunicado de Renfe, en elDiario.es, 30-12-2026"
+        },
+        {
+            "label": "Validez",
+            "value": "Seis meses desde la compra",
+            "source": "Comunicado de Renfe, en Infobae, 30-12-2026"
+        }
+    ],
+    "key_fact": "Bono flexible: un 13 % menos en Estándar y un 19,5 % en Confort",
+    "reg_kind": null,
+    "subtitle": "El flexible baja un 13 %, y un 19,5 % en Confort. Valdrán seis meses desde la compra",
+    "timeline": [
+        {
+            "date": "2026-12-21",
+            "text": "La CNMC cuenta que los precios de la alta velocidad al sur bajaron un 10 % en el tercer trimestre"
+        },
+        {
+            "date": "2026-12-30",
+            "text": "Renfe anuncia los cambios en los bonos"
+        }
+    ],
+    "authority": null,
+    "relevance": "MEDIA",
+    "seo_title": "Bonos AVE de Renfe: qué cambia en precio y plazo",
+    "subsector": "ferrocarril",
+    "event_date": "2026-12-30",
+    "fiabilidad": "secundaria",
+    "author_role": "Redactor responsable",
+    "importancia": 2,
+    "review_note": "Rutinaria: dos medios que coinciden y citan el comunicado de Renfe, que MOTICIAS no ha encontrado en su web. El dato de precios es de la CNMC.",
+    "territorios": [
+        "estado"
+    ],
+    "published_at": "2026-12-31T06:39:00+01:00",
+    "relevance_for": "Empresas con desplazamientos habituales, gestores de viajes, y operadores ferroviarios que compiten por el mismo cliente.",
+    "published_time": "06:39",
+    "tipo_contenido": "noticia",
+    "seo_description": "Renfe rebaja un 5,23 % de media los bonos AVE, los extiende a 863 trayectos y alarga su validez a seis meses. Las tres modalidades, explicadas.",
+    "taxonomia_manual": true,
+    "importancia_agente": 2
+}
