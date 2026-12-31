@@ -1,8 +1,8 @@
 {
- "revisada_el": "2026-12-30",
+ "revisada_el": "2026-12-31",
  "notas": {
   "tierra": "En los trenes de España no nos consta ninguna huelga convocada para lo que queda de diciembre ni para enero.",
-  "fuentes": "El 30 de diciembre no hemos podido abrir las listas de servicios mínimos del Ministerio. Hemos comprobado las huelgas con paros en los próximos días en las resoluciones publicadas, en las webs de las empresas, en la prensa y en la lista del Gobierno Vasco, que es del 18 de diciembre."
+  "fuentes": "El 31 de diciembre no hemos podido abrir las listas de servicios mínimos del Ministerio ni la del Gobierno Vasco. Hemos comprobado las huelgas con paros en los próximos días en la prensa y en las webs de los sindicatos."
  },
  "huelgas": [
   {
@@ -96,10 +96,15 @@
      "nombre": "Granada es Noticia",
      "url": "https://www.granadaesnoticia.com/provincia/el-metro-afronta-este-lunes-una-jornada-de-huelga-total-con-servicios-minimos-del-60",
      "tipo": "prensa"
+    },
+    {
+     "nombre": "CSIF",
+     "url": "https://www.csif.es/es/articulo/granada/general/99322",
+     "tipo": "sindicato"
     }
    ],
    "pieza": "huelga-total-en-el-metro-de-granada-este-28-de-diciembre-t6gm",
-   "comprobada_el": "2026-12-30",
+   "comprobada_el": "2026-12-31",
    "lugar_corto": "Granada",
    "afecta": {
     "servicios": [
@@ -168,7 +173,7 @@
     }
    ],
    "pieza": null,
-   "comprobada_el": "2026-12-30",
+   "comprobada_el": "2026-12-31",
    "lugar_corto": "Zaragoza",
    "afecta": {
     "servicios": [
@@ -232,7 +237,7 @@
     }
    ],
    "pieza": null,
-   "comprobada_el": "2026-12-30",
+   "comprobada_el": "2026-12-31",
    "lugar_corto": "Bilbao",
    "afecta": {
     "servicios": [
@@ -278,7 +283,7 @@
     "fuente": "Heraldo de León",
     "oficial": false
    },
-   "falta": "El horario del paro y si habrá más. CCOO llevará los próximos pasos a asambleas y no descarta una huelga indefinida, que no está convocada.",
+   "falta": "Si habrá más paros. CCOO y UGT lo decidirán en asambleas después de Reyes y no descartan una huelga indefinida, que no está convocada.",
    "fuentes": [
     {
      "nombre": "Diario de León",
@@ -294,10 +299,15 @@
      "nombre": "Heraldo de León",
      "url": "https://www.heraldodeleon.es/comarcas/provincia-leon/junta-establece-servicios-minimos-nueve-jornadas-huelga-aututobuses/20261028151250115306.html",
      "tipo": "prensa"
+    },
+    {
+     "nombre": "La Nueva Crónica",
+     "url": "https://www.lanuevacronica.com/actualidad/transporte-viajeros-leon-no-descarta-huelga-indefinida-despues-reyes_209253_102.html",
+     "tipo": "prensa"
     }
    ],
    "pieza": "el-autobus-interurbano-de-leon-cumple-su-noveno-dia-de-h6zt",
-   "comprobada_el": "2026-12-30",
+   "comprobada_el": "2026-12-31",
    "lugar_corto": "León",
    "afecta": {
     "servicios": [
@@ -327,7 +337,7 @@
    "convocan": "El sindicato SMAQ",
    "motivo": "Los salarios, la carrera profesional, los descansos y la seguridad ferroviaria.",
    "minimos": null,
-   "falta": "Qué trenes se cancelan. Un calendario portugués de huelgas recoge paros parciales en la compañía ferroviaria CP hasta el 1 de enero, y solo consta que se fijaran servicios mínimos para el 18 de diciembre. Renfe avisa de que el Tren Celta puede cambiar su recorrido, sin decir qué trenes. Avisará por SMS o correo a quien tenga billete.",
+   "falta": "Qué trenes se cancelan. La compañía portuguesa CP calcula que puede suprimir hasta el 74 % de los trenes de largo recorrido el 31 de diciembre y el 1 de enero, y espera efectos hasta el 2 de enero. Quien tenga billete puede pedir el reembolso o cambiarlo gratis, también en los trenes internacionales. Renfe avisa de que el Tren Celta puede cambiar su recorrido, sin decir qué trenes.",
    "fuentes": [
     {
      "nombre": "El Progreso",
@@ -358,10 +368,20 @@
      "nombre": "Há Greve",
      "url": "https://hagreve.pt/",
      "tipo": "prensa"
+    },
+    {
+     "nombre": "RTP",
+     "url": "https://www.rtp.pt/noticias/pais/greve-dos-maquinistas-pode-suprimir-ate-74-dos-comboios-de-longo-curso_n1788545",
+     "tipo": "prensa"
+    },
+    {
+     "nombre": "Aproxima Viagem",
+     "url": "https://www.aproximaviagem.pt/noticias/greves-transportes-passagem-de-ano-2026-2027/",
+     "tipo": "prensa"
     }
    ],
    "pieza": null,
-   "comprobada_el": "2026-12-30",
+   "comprobada_el": "2026-12-31",
    "lugar_corto": "Tren Celta Vigo-Oporto",
    "horario": [
     "Huelga total desde las 20.00 del jueves 31 de diciembre hasta las 6.00 del viernes 1 de enero"
@@ -406,7 +426,7 @@
     "oficial": true,
     "hasta": "2027-01-03"
    },
-   "falta": "Qué vuelos con España se cancelan. El sindicato habla de más de 270 vuelos cancelados de los 293 programados en Lisboa y Oporto, y no hay lista por rutas.",
+   "falta": "Qué vuelos con España se cancelan. easyJet ha cancelado 280 de unos 710 vuelos con origen o destino en Portugal en los cinco días. El sindicato habla del 60 %. No hemos encontrado una lista por rutas.",
    "fuentes": [
     {
      "nombre": "Servicios mínimos del Gobierno de Portugal",
@@ -427,10 +447,15 @@
      "nombre": "Hosteltur",
      "url": "https://www.hosteltur.com/180812_easyjet-cancela-mas-de-270-vuelos-por-la-huelga-en-portugal-hasta-el-domingo.html",
      "tipo": "prensa"
+    },
+    {
+     "nombre": "Observador",
+     "url": "https://observador.pt/2026/12/30/greve-dos-tripulantes-da-easyjet-arranca-com-60-dos-voos-cancelados-afirma-sindicato/",
+     "tipo": "prensa"
     }
    ],
-   "pieza": "easyjet-para-desde-manana-en-portugal-sin-minimos-con-espana-h8rt",
-   "comprobada_el": "2026-12-30",
+   "pieza": "portugal-pierde-403-vuelos-por-las-huelgas-de-easyjet-y-ryan-p3wd",
+   "comprobada_el": "2026-12-31",
    "lugar_corto": "easyJet en Portugal",
    "afecta": {
     "servicios": [
@@ -486,7 +511,7 @@
     }
    ],
    "pieza": "ocho-torres-de-control-pasan-la-navidad-en-huelga-transportes-j8pb",
-   "comprobada_el": "2026-12-30",
+   "comprobada_el": "2026-12-31",
    "lugar_corto": "Ocho aeropuertos",
    "afecta": {
     "servicios": [
@@ -642,7 +667,7 @@
     }
    ],
    "pieza": null,
-   "comprobada_el": "2026-12-30",
+   "comprobada_el": "2026-12-31",
    "afecta": {
     "servicios": [
      "equipajes"
@@ -685,7 +710,7 @@
     }
    ],
    "pieza": null,
-   "comprobada_el": "2026-12-30",
+   "comprobada_el": "2026-12-31",
    "lugar_corto": "Bilbao",
    "afecta": {
     "servicios": [
@@ -764,7 +789,7 @@
    "convocan": "CSIF",
    "motivo": "Las jornadas, las vacaciones y las sanciones.",
    "minimos": null,
-   "falta": "Que se cumpla el acuerdo del 22 de diciembre. Se revisa hasta el 30 de diciembre; si no se cumple, los paros de enero siguen convocados.",
+   "falta": "Saber si se ha cumplido el acuerdo del 22 de diciembre. El plazo terminó el 30 de diciembre y el 31 no hemos encontrado ninguna noticia del resultado. Si no se cumple, los paros de enero siguen convocados.",
    "fuentes": [
     {
      "nombre": "CSIF",
@@ -780,10 +805,15 @@
      "nombre": "Ara",
      "url": "https://es.ara.cat/economia/aerolineas/desconvocada-huelga-aeropuerto-barcelona-31-diciembre-principio-acuerdo-empresa-sindicatos_1_5951915.html",
      "tipo": "prensa"
+    },
+    {
+     "nombre": "Metrópoli Abierta",
+     "url": "https://metropoliabierta.elespanol.com/el-pulso-de-la-ciudad/20261223/desconvocan-huelga-vigilantes-aeropuerto-barcelona-acuerdo-partes/1003742822947_0.html",
+     "tipo": "prensa"
     }
    ],
    "pieza": "aena-espera-133-648-vuelos-en-navidad-y-los-filtros-de-el-p-r8tc",
-   "comprobada_el": "2026-12-30",
+   "comprobada_el": "2026-12-31",
    "afecta": {
     "servicios": [
      "seguridad_aeropuerto"

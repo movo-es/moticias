@@ -1,0 +1,165 @@
+{
+ "actors": "easyJet y el sindicato de tripulantes SNPVAC; el personal de tierra que atiende a Ryanair y el sindicato SITAVA; y la compañía ferroviaria CP.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "easyJet ha cancelado 280 vuelos de ida o vuelta a Portugal por la huelga de sus tripulantes de cabina, que empezó ayer y termina el domingo 3 de enero. Tenía unos 710 programados y [prevé hacer cerca del 61 %](https://observador.pt/2026/12/30/greve-dos-tripulantes-da-easyjet-arranca-com-60-dos-voos-cancelados-afirma-sindicato/). Los canceló [antes de que empezara el paro](https://jornaleconomico.sapo.pt/noticias/easyjet-cancela-280-voos-e-preve-operar-61-dos-voos-programados-durante-a-greve/).\n\nSe suman a los de la huelga del personal de tierra que atiende a Ryanair. En los dos días de paro total se cancelaron [58 vuelos el domingo 27 y 65 el lunes 28](https://www.dn.pt/economia/greve-da-ryanair-com-adeso-praticamente-total-cancela-65-voos-em-lisboa-porto-e-faro) en Lisboa, Oporto y Faro, según la web del gestor de los aeropuertos portugueses. En total son 403.\n\n## Dos cifras para la misma huelga\n\nEl sindicato de tripulantes, el SNPVAC, habla de un [60 % de vuelos cancelados](https://observador.pt/2026/12/30/greve-dos-tripulantes-da-easyjet-arranca-com-60-dos-voos-cancelados-afirma-sindicato/). La cuenta de la compañía da un 39 %. Ninguno explica la diferencia. easyJet cuenta todos los vuelos con origen o destino en Portugal.\n\nNo hemos encontrado una lista por rutas, así que no se sabe cuántos de los cancelados son con España. Los servicios mínimos [no incluyen ningún aeropuerto español](https://www.moticias.com/easyjet-para-desde-manana-en-portugal-sin-minimos-con-espana-h8rt/). Quien vuele estos días tiene que mirar el estado de su vuelo con la aerolínea.\n\n## Lo que queda\n\n- **easyJet:** hasta el domingo 3 de enero.\n- **Personal de tierra de Ryanair:** el paro total ha terminado, pero la huelga de horas extra [sigue hasta el 31 de enero](https://www.rtp.pt/noticias/economia/trabalhadores-do-handling-da-ryanair-comecam-hoje-dois-dias-de-greve-total_n1787892).\n- **Tren:** los maquinistas portugueses paran desde las 20.00 de hoy hasta las 6.00 de mañana, hora portuguesa. La compañía CP calcula que puede suprimir [hasta el 74 % de los trenes de largo recorrido](https://www.rtp.pt/noticias/pais/greve-dos-maquinistas-pode-suprimir-ate-74-dos-comboios-de-longo-curso_n1788545) hoy y mañana. Quien tenga billete puede [pedir el reembolso o cambiarlo gratis](https://www.aproximaviagem.pt/noticias/greves-transportes-passagem-de-ano-2026-2027/), también en los internacionales.\n",
+ "campaign": null,
+ "date": "2026-12-31",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 196,
+ "event_date": "2026-12-30",
+ "featured": 0,
+ "fecha_limite": "2027-01-03",
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 38.7742,
+  "lon": -9.1342,
+  "place": "Lisboa, Portugal"
+ },
+ "id": "portugal-pierde-403-vuelos-por-las-huelgas-de-easyjet-y-ryan-p3wd",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Vuelos cancelados por easyJet",
+   "source": "easyJet, en Observador, 30-12-2026",
+   "value": "280 de unos 710, hasta el 3 de enero"
+  },
+  {
+   "label": "Cancelados según el sindicato",
+   "source": "SNPVAC, en Observador, 30-12-2026",
+   "value": "60 %"
+  },
+  {
+   "label": "Cancelados en la huelga de tierra de Ryanair",
+   "source": "Diário de Notícias, 28-12-2026",
+   "value": "123 (58 el día 27 y 65 el 28)"
+  },
+  {
+   "label": "Trenes de largo recorrido que pueden suprimirse",
+   "source": "CP, en RTP, 30-12-2026",
+   "value": "Hasta el 74 %"
+  }
+ ],
+ "key_fact": "easyJet cancela 280 de unos 710 vuelos con Portugal hasta el 3 de enero",
+ "kicker": "Huelgas · Aerolíneas",
+ "kind": "noticia",
+ "medio": "aire",
+ "modo": "aire",
+ "modos": [
+  "aerolineas"
+ ],
+ "next": "La huelga de easyJet termina el 3 de enero y la de horas extra del personal de tierra de Ryanair, el 31 de enero.",
+ "origen": "gestor",
+ "published_at": "2026-12-31T08:22:00+01:00",
+ "published_time": "08:22",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Viajeros con vuelo a Lisboa, Oporto o Faro, agencias, gestores de viajes de empresa y aeropuertos españoles con rutas a Portugal.",
+ "review_note": "Sin nota pública de las aerolíneas: sus cifras y las de los sindicatos se toman de cuatro medios portugueses. El total de 403 es la suma de 280, 58 y 65. No hay lista de cancelaciones por rutas.",
+ "risk": "rutinaria",
+ "section": "aire",
+ "seo_description": "easyJet cancela 280 vuelos con Portugal hasta el 3 de enero y en Ryanair sigue el paro de horas extra hasta el 31. Qué vuelos y trenes están afectados.",
+ "seo_title": "Huelgas en Portugal: 403 vuelos cancelados y hasta cuándo",
+ "sources": [
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Observador",
+   "published": "2026-12-30",
+   "title": "Greve dos tripulantes da easyJet arranca com 60% dos voos cancelados, afirma sindicato (en portugués)",
+   "url": "https://observador.pt/2026/12/30/greve-dos-tripulantes-da-easyjet-arranca-com-60-dos-voos-cancelados-afirma-sindicato/"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Jornal Económico",
+   "published": "2026-12-29",
+   "title": "EasyJet cancela 280 voos e prevê operar 61% dos voos programados durante a greve (en portugués)",
+   "url": "https://jornaleconomico.sapo.pt/noticias/easyjet-cancela-280-voos-e-preve-operar-61-dos-voos-programados-durante-a-greve/"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Diário de Notícias",
+   "published": "2026-12-28",
+   "title": "Greve da Ryanair cancela 65 voos em Lisboa, Porto e Faro (en portugués)",
+   "url": "https://www.dn.pt/economia/greve-da-ryanair-com-adeso-praticamente-total-cancela-65-voos-em-lisboa-porto-e-faro"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "RTP",
+   "published": "2026-12-27",
+   "title": "Trabalhadores do handling da Ryanair começam hoje dois dias de greve total (en portugués)",
+   "url": "https://www.rtp.pt/noticias/economia/trabalhadores-do-handling-da-ryanair-comecam-hoje-dois-dias-de-greve-total_n1787892"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "RTP",
+   "published": "2026-12-30",
+   "title": "Greve dos maquinistas pode suprimir até 74% dos comboios de longo curso (en portugués)",
+   "url": "https://www.rtp.pt/noticias/pais/greve-dos-maquinistas-pode-suprimir-ate-74-dos-comboios-de-longo-curso_n1788545"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Aproxima Viagem",
+   "published": "2026-12-30",
+   "title": "Greves nos transportes na Passagem de Ano (en portugués)",
+   "url": "https://www.aproximaviagem.pt/noticias/greves-transportes-passagem-de-ano-2026-2027/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "aerolineas",
+ "subsector": "aéreo",
+ "subtitle": "easyJet ha quitado 280 de sus 710 vuelos hasta el domingo. En la asistencia en tierra de Ryanair sigue el paro de horas extra hasta el 31 de enero",
+ "summary": "easyJet ha cancelado 280 vuelos por la huelga de sus tripulantes en Portugal, que dura hasta el 3 de enero, y prevé hacer el 61 % de los programados. El 27 y el 28 de diciembre se cancelaron otros 123 en la huelga del personal de tierra que atiende a Ryanair.",
+ "tags": [
+  "easyJet",
+  "Ryanair",
+  "huelga",
+  "Portugal",
+  "SNPVAC",
+  "SITAVA",
+  "CP"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "pt-iberoamerica"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-25",
+   "text": "Empieza la huelga de horas extra del personal de tierra que atiende a Ryanair"
+  },
+  {
+   "date": "2026-12-27",
+   "text": "Primero de los dos días de paro total en ese servicio"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "Empieza la huelga de los tripulantes de easyJet"
+  },
+  {
+   "date": "2027-01-03",
+   "text": "Último día de la huelga de easyJet"
+  },
+  {
+   "date": "2027-01-31",
+   "text": "Fin previsto de la huelga de horas extra"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Las huelgas de easyJet y Ryanair en Portugal suman 403 vuelos cancelados",
+ "why": "Coincide con el cambio de año y con la huelga de trenes, así que cambiar de medio de transporte no siempre resuelve el viaje."
+}

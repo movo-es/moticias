@@ -1,0 +1,129 @@
+{
+ "actors": "La Autoridad Portuaria de Valencia, navieras, terminales y cargadores.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "La Autoridad Portuaria de Valencia, que gestiona también Sagunto y Gandia, movió en noviembre [492.241 TEU, un 1,89 % más](https://infopuertos.com/valenciaport-millon-teu-importacion-noviembre-2026/) que un año antes. El TEU es la medida del sector: un contenedor de veinte pies.\n\nEl aumento viene de lo que entra. Los contenedores llenos de importación subieron [un 9,77 %, hasta 98.571](https://empresaexterior.com/valenciaport-gestiona-492-241-contenedores-en-noviembre-impulsado-por-el-auge-de-las-importaciones/). Los de exportación bajaron un 2,73 %, hasta 84.603. Los de tránsito, que solo cambian de barco en el puerto, cayeron un 6,68 %, hasta 166.970. Contando solo los llenos, el mes acaba con un 1,56 % menos.\n\n## El año, casi plano\n\nDe enero a noviembre suman [5.210.773 TEU, un 0,46 % menos](https://www.logisticaprofesional.com/texto-diario/mostrar/6142462/valenciaport-supera-millon-contenedores-importados-hasta-noviembre). Las importaciones crecen un 10,70 % y pasan del millón. En toneladas, el tráfico total baja un 2,19 %, hasta 72,4 millones.\n\n- **China:** 877.133 TEU llenos, un 13,69 % más.\n- **Estados Unidos:** 294.812, un 11,28 % menos.\n- **Argelia:** 269.586, un 11,08 % menos.\n- **Turquía:** 177.177, un 16,44 % menos.\n\n## Camión, tren y coches\n\nPara el transporte por tierra importa más la importación que el tránsito: el contenedor que se queda en España sale por carretera o por tren; el de trasbordo no pasa la puerta. El ferrocarril llevó en once meses [3,37 millones de toneladas](https://empresaexterior.com/valenciaport-gestiona-492-241-contenedores-en-noviembre-impulsado-por-el-auge-de-las-importaciones/) con origen o destino en estos puertos, un 7,96 % más, y 258.910 TEU.\n\nLos vehículos que viajan como mercancía cayeron en noviembre un 19,76 %, hasta 47.248. Valencia perdió un tercio y Sagunto ganó casi un 5 %. En el año siguen un 7,11 % por encima.\n",
+ "campaign": null,
+ "date": "2026-12-31",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 197,
+ "event_date": "2026-12-22",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 39.444,
+  "lon": -0.317,
+  "place": "Puerto de Valencia"
+ },
+ "id": "el-puerto-de-valencia-importa-mas-y-pierde-trasbordo-en-nov-b4hz",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Contenedores en noviembre",
+   "source": "Autoridad Portuaria, en Infopuertos, 22-12-2026",
+   "value": "492.241 TEU (+1,89 %)"
+  },
+  {
+   "label": "Importación, llenos",
+   "source": "Autoridad Portuaria, en Empresa Exterior, 22-12-2026",
+   "value": "98.571 TEU (+9,77 %)"
+  },
+  {
+   "label": "Tránsito, llenos",
+   "source": "Autoridad Portuaria, en Empresa Exterior, 22-12-2026",
+   "value": "166.970 TEU (−6,68 %)"
+  },
+  {
+   "label": "Enero-noviembre",
+   "source": "Autoridad Portuaria, en Logística Profesional, 22-12-2026",
+   "value": "5.210.773 TEU (−0,46 %)"
+  }
+ ],
+ "key_fact": "492.241 TEU en noviembre, un 1,89 % más; 5,21 millones en once meses, un 0,46 % menos",
+ "kicker": "Puertos · Contenedores",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos",
+  "carga-maritima"
+ ],
+ "next": "Falta el dato de diciembre para saber si Valencia cierra 2026 por debajo de 2025.",
+ "origen": "gestor",
+ "published_at": "2026-12-31T08:22:00+01:00",
+ "published_time": "08:22",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Transitarios, cargadores, transportistas de contenedor, operadores ferroviarios y terminales.",
+ "review_note": "No hemos leído la nota original de la Autoridad Portuaria. Las cifras son suyas y coinciden en tres medios profesionales. Dos de ellos dan además un +1,98 % para el total de noviembre; usamos el +1,89 % de los titulares.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "El puerto de Valencia mueve 492.241 contenedores en noviembre de 2026, un 1,89 % más. Suben las importaciones y bajan la exportación y el trasbordo.",
+ "seo_title": "Puerto de Valencia: 492.241 contenedores en noviembre",
+ "sources": [
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Infopuertos",
+   "published": "2026-12-22",
+   "title": "Valenciaport pasa del millón de TEU de importación, pero pierde tránsito",
+   "url": "https://infopuertos.com/valenciaport-millon-teu-importacion-noviembre-2026/"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Empresa Exterior",
+   "published": "2026-12-22",
+   "title": "Valenciaport gestionó 492.241 contenedores en noviembre",
+   "url": "https://empresaexterior.com/valenciaport-gestiona-492-241-contenedores-en-noviembre-impulsado-por-el-auge-de-las-importaciones/"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Logística Profesional",
+   "published": "2026-12-22",
+   "title": "Valenciaport supera el millón de contenedores importados hasta noviembre",
+   "url": "https://www.logisticaprofesional.com/texto-diario/mostrar/6142462/valenciaport-supera-millon-contenedores-importados-hasta-noviembre"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "Las importaciones suben un 9,8 % en el mes y el tránsito baja un 6,7 %. En once meses, el total queda un 0,5 % por debajo de 2025",
+ "summary": "Los puertos de Valencia, Sagunto y Gandia movieron 492.241 contenedores de veinte pies (TEU) en noviembre, un 1,89 % más que un año antes. Crecen las importaciones y bajan las exportaciones y el trasbordo. De enero a noviembre suman 5,21 millones, un 0,46 % menos.",
+ "tags": [
+  "Valenciaport",
+  "puerto de Valencia",
+  "contenedores",
+  "importaciones",
+  "Sagunto",
+  "transporte marítimo"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras"
+ ],
+ "territorios": [
+  "comunidad-valenciana"
+ ],
+ "timeline": [
+  {
+   "date": "2026-11-30",
+   "text": "Cierre del mes al que se refieren los datos"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Los medios profesionales recogen las cifras de noviembre"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El puerto de Valencia importa más y pierde trasbordo: 492.241 contenedores en noviembre",
+ "why": "El puerto cambia de mezcla: entra más mercancía para España y se trasborda menos. Eso da más trabajo al camión y al tren, y menos a las terminales que viven del tránsito."
+}

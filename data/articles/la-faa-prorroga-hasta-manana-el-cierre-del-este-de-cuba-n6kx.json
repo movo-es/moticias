@@ -1,0 +1,138 @@
+{
+ "actors": "La FAA, autoridad de aviación de Estados Unidos; la EASA, agencia europea de seguridad aérea; Copa, Air Europa, American Airlines y las demás aerolíneas con vuelos a Cuba.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "La autoridad de aviación de Estados Unidos, la FAA, ha prorrogado la prohibición de volar sobre el este de Cuba que impuso a sus compañías. El nuevo aviso, el A0064/26, [vence mañana, 1 de enero, a las 14.00 de la costa este](https://avweb.com/aviation-news/restrictions-over-cuba-airspace-extended/), las 20.00 en la península.\n\nLa zona es [la misma que en el aviso anterior](https://gsmglobalnews.com/article/d20261230-faacuba4.html), que vencía ayer: el extremo oriental, a cualquier altura, con Santiago de Cuba y Guantánamo. La Habana, Holguín y Santa Clara quedan fuera. Obliga a los operadores, pilotos y aviones estadounidenses, no a las aerolíneas de otros países. El motivo sigue siendo la actividad militar en curso.\n\nLa agencia europea, la EASA, [no ha cambiado su recomendación](https://avweb.com/aviation-news/restrictions-over-cuba-airspace-extended/): no volar en ninguna parte de la región de La Habana hasta el 4 de enero, salvo que la revise antes. MOTICIAS explicó [la diferencia entre los dos avisos](https://www.moticias.com/estados-unidos-reabre-a-sus-aerolineas-casi-todo-el-cielo-de-v8rk/) en la pieza de ayer.\n\n## Quién vuela y quién no\n\nEs la situación que [recogía ayer CiberCuba](https://en.cibercuba.com/noticias/2026-12-30-u1-e129488-s27061-nid349623-vuelos-cuba-tras-ataque-militar-eeuu-aerolineas):\n\n- **Copa:** volvió a volar ayer, solo de día y con cambios de horario.\n- **Air Europa:** cancelado el Madrid–La Habana hasta el 4 de enero, ese día incluido.\n- **World2Fly:** suspendida, sin fecha de vuelta.\n- **Iberia:** sin vuelos directos desde junio.\n- **American Airlines:** cancelada hasta el 1 de enero; espera volver el día 2.\n- **Southwest:** cancelada hasta el 1 de enero, ese día incluido.\n- **Viva:** prevé volver el 2 de enero si la seguridad lo permite.\n- **Delta, Aeroméxico y Caribbean Airlines:** sin fecha.\n",
+ "campaign": null,
+ "date": "2026-12-31",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 198,
+ "event_date": "2026-12-30",
+ "featured": 0,
+ "fecha_limite": "2027-01-04",
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 20.02,
+  "lon": -75.83,
+  "place": "Santiago de Cuba"
+ },
+ "id": "la-faa-prorroga-hasta-manana-el-cierre-del-este-de-cuba-n6kx",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Fin del aviso de la FAA",
+   "source": "AVweb y GSM Global, 30-12-2026",
+   "value": "1 de enero, 20.00 (hora peninsular)"
+  },
+  {
+   "label": "Fin de la recomendación de la EASA",
+   "source": "AVweb, 30-12-2026",
+   "value": "4 de enero de 2027"
+  },
+  {
+   "label": "Cancelación de Air Europa",
+   "source": "CiberCuba, 30-12-2026",
+   "value": "Hasta el 4 de enero, incluido"
+  }
+ ],
+ "key_fact": "El este de Cuba sigue cerrado a las aerolíneas de EE. UU. hasta el 1 de enero a las 20.00",
+ "kicker": "Aerolíneas · Cuba",
+ "kind": "noticia",
+ "medio": "aire",
+ "modo": "aire",
+ "modos": [
+  "aerolineas"
+ ],
+ "next": "El aviso de la FAA vence el 1 de enero a las 20.00, hora peninsular, y puede prorrogarse. La recomendación europea termina el 4 de enero.",
+ "origen": "gestor",
+ "published_at": "2026-12-31T08:22:00+01:00",
+ "published_time": "08:22",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Aerolíneas, turoperadores, agencias y viajeros con billete a Cuba o con conexión en Panamá, y compañías que cruzan el Caribe.",
+ "review_note": "El número, la zona y el vencimiento del aviso de la FAA coinciden en dos medios especializados; no hemos leído el texto original. La situación de las aerolíneas procede de un solo medio y es la del 30 de diciembre.",
+ "risk": "rutinaria",
+ "section": "aire",
+ "seo_description": "Estados Unidos prorroga hasta el 1 de enero el cierre aéreo del este de Cuba. Copa vuelve de día y Air Europa cancela hasta el 4. Aerolínea por aerolínea.",
+ "seo_title": "Vuelos a Cuba: la FAA prorroga el cierre del este hasta el 1-1",
+ "sources": [
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "AVweb",
+   "published": "2026-12-30",
+   "title": "Restrictions Over Eastern Cuban Airspace Extended (en inglés)",
+   "url": "https://avweb.com/aviation-news/restrictions-over-cuba-airspace-extended/"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "GSM Global",
+   "published": "2026-12-30",
+   "title": "FAA Extends Eastern Cuba Airspace Ban: New Notice A0064/26 Runs to 2 p.m. ET on January 1 (en inglés)",
+   "url": "https://gsmglobalnews.com/article/d20261230-faacuba4.html"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "CiberCuba",
+   "published": "2026-12-30",
+   "title": "Situación de los vuelos a Cuba, aerolínea por aerolínea (en inglés)",
+   "url": "https://en.cibercuba.com/noticias/2026-12-30-u1-e129488-s27061-nid349623-vuelos-cuba-tras-ataque-militar-eeuu-aerolineas"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "aerolineas",
+ "subsector": "aéreo",
+ "subtitle": "El nuevo aviso de la FAA vence el 1 de enero a las 20.00, hora peninsular. Europa mantiene hasta el día 4 su recomendación de no volar",
+ "summary": "La autoridad de aviación de Estados Unidos ha prorrogado hasta el 1 de enero, a las 20.00 hora peninsular, la prohibición a sus aerolíneas de volar sobre el este de Cuba. El resto de la isla sigue abierto para ellas. Copa ha vuelto a volar, solo de día. Air Europa no vuela a La Habana hasta pasado el 4 de enero.",
+ "tags": [
+  "Cuba",
+  "FAA",
+  "EASA",
+  "Copa Airlines",
+  "Air Europa",
+  "La Habana",
+  "espacio aéreo"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "seguridad",
+  "regulacion"
+ ],
+ "territorios": [
+  "pt-iberoamerica",
+  "internacional"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-28",
+   "text": "La FAA cierra a sus aerolíneas toda la región de La Habana y la EASA recomienda no volar en ella"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "La FAA reduce el cierre al este de la isla"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "La FAA prorroga ese cierre y Copa vuelve a volar, solo de día"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Vence el aviso de la FAA"
+  },
+  {
+   "date": "2027-01-04",
+   "text": "Termina la recomendación de la EASA"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Estados Unidos prorroga hasta mañana el cierre aéreo del este de Cuba y Copa vuelve solo de día",
+ "why": "Copa ofrece otra vez una conexión con La Habana por Panamá mientras no vuelan las aerolíneas españolas. La prórroga indica que Estados Unidos aún ve riesgo en el este."
+}
