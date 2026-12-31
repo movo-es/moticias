@@ -1,0 +1,119 @@
+{
+ "actors": "AEMA-ITV, la asociación de las estaciones de ITV de la Comunidad de Madrid; los transportistas y las empresas dueñas de remolques y semirremolques.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "En noviembre, 2.478 remolques y semirremolques pasaron por las estaciones de ITV de la Comunidad de Madrid y [el 20,74 % no superó la inspección a la primera](https://www.rutadeltransporte.com/semirremolques-y-carrocerias/uno-de-cada-cinco-semirremolques-inspeccionados-en-madrid-no-supera-la-itv.html). Son unos 514 vehículos, según nuestro cálculo. Los datos salen del Archivo de Vehículos de la Comunidad de Madrid y los ha difundido AEMA-ITV, la asociación de las estaciones madrileñas.\n\n**Los defectos.** Las inspecciones encontraron [1.139 defectos graves o muy graves](https://transporte3.com/noticia/25070-uno-de-cada-cinco-remolques-y-semirremolques-no-supera-la-itv/). El reparto es este:\n\n- Frenos: 486, el 42,67 %.\n- Alumbrado: 302, el 26,51 %.\n- Acondicionamiento exterior: 173, el 15,19 %.\n- Otros: 178, el 15,63 %.\n\n**La norma.** Los remolques de transporte de más de 750 kilos pasan la ITV [cada año hasta que cumplen diez y cada seis meses a partir de entonces](https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841), según el artículo 6 del Real Decreto 920/2017. Es la misma frecuencia que la de los camiones de más de 3,5 toneladas.\n\nEl artículo 11 fija las consecuencias. Con un defecto grave, el vehículo solo puede ir al taller y volver a la estación. Con uno muy grave tiene que salir por medios ajenos. En los dos casos hay dos meses para repararlo y presentarlo de nuevo.\n\n**Lo que no dicen los datos.** Las cifras publicadas son de un solo mes y no se comparan con otros meses ni con otras comunidades. Tampoco separan los remolques ligeros de los semirremolques pesados ni indican su antigüedad. No permiten saber si la situación mejora o empeora.\n",
+ "campaign": null,
+ "date": "2026-12-31",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 202,
+ "event_date": "2026-12-30",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 40.42,
+  "lon": -3.7,
+  "place": "Comunidad de Madrid"
+ },
+ "id": "uno-de-cada-cinco-remolques-suspende-la-itv-en-madrid-t6mc",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Remolques y semirremolques inspeccionados en noviembre",
+   "source": "AEMA-ITV, citada por Ruta del Transporte, 30-12-2026",
+   "value": "2.478"
+  },
+  {
+   "label": "No superaron la ITV a la primera",
+   "source": "AEMA-ITV, citada por Ruta del Transporte, 30-12-2026",
+   "value": "20,74 %"
+  },
+  {
+   "label": "Defectos graves o muy graves",
+   "source": "AEMA-ITV, citada por Transporte 3, 30-12-2026",
+   "value": "1.139"
+  },
+  {
+   "label": "Defectos de frenos",
+   "source": "AEMA-ITV, citada por Transporte 3, 30-12-2026",
+   "value": "486 (42,67 %)"
+  }
+ ],
+ "key_fact": "20,74 % de rechazo a la primera; los frenos suman 486 de los 1.139 defectos graves o muy graves",
+ "kicker": "Logística · Seguridad de los remolques",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "logistica",
+ "modos": [
+  "mercancias-carretera"
+ ],
+ "next": "El dueño tiene dos meses, desde la primera inspección desfavorable o negativa, para reparar y volver. Si se pasa del plazo, la inspección se repite entera.",
+ "origen": "gestor",
+ "published_at": "2026-12-31T10:14:27+01:00",
+ "published_time": "10:14",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Transportistas, jefes de flota, empresas de alquiler de semirremolques y cargadores que contratan en Madrid.",
+ "review_note": "No hemos podido consultar la nota original de la asociación. Las cifras coinciden en dos medios especializados que la citan. La frecuencia de las inspecciones y los plazos se han comprobado en el texto consolidado del BOE.",
+ "risk": "rutinaria",
+ "section": "logistica",
+ "seo_description": "El 20,74 % de los remolques y semirremolques no pasó la ITV a la primera en Madrid en noviembre. Frenos y alumbrado reúnen el 69 % de los defectos graves.",
+ "seo_title": "ITV de remolques en Madrid: uno de cada cinco suspende",
+ "sources": [
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Ruta del Transporte",
+   "published": "2026-12-30",
+   "title": "Uno de cada cinco semirremolques inspeccionados en Madrid no supera la ITV",
+   "url": "https://www.rutadeltransporte.com/semirremolques-y-carrocerias/uno-de-cada-cinco-semirremolques-inspeccionados-en-madrid-no-supera-la-itv.html"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Transporte 3",
+   "published": "2026-12-30",
+   "title": "Uno de cada cinco remolques y semirremolques no supera la ITV",
+   "url": "https://transporte3.com/noticia/25070-uno-de-cada-cinco-remolques-y-semirremolques-no-supera-la-itv/"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2017-11-08",
+   "title": "Real Decreto 920/2017, de 23 de octubre, por el que se regula la inspección técnica de vehículos (texto consolidado, artículos 6 y 11)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "logistica-tierra",
+ "subsector": "carretera",
+ "subtitle": "En noviembre no pasaron la primera inspección el 20,74 % de los 2.478 remolques y semirremolques revisados en la Comunidad de Madrid",
+ "summary": "El 20,74 % de los remolques y semirremolques que pasaron la ITV en la Comunidad de Madrid en noviembre no la superó a la primera. Fueron 2.478 inspecciones, según el archivo regional de vehículos, con datos difundidos por la asociación madrileña de estaciones, AEMA-ITV. Los frenos y el alumbrado reúnen el 69 % de los defectos graves o muy graves.",
+ "tags": [
+  "ITV",
+  "remolques y semirremolques",
+  "AEMA-ITV",
+  "frenos",
+  "seguridad vial",
+  "Real Decreto 920/2017"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "seguridad"
+ ],
+ "territorios": [
+  "madrid"
+ ],
+ "timeline": [],
+ "tipo_contenido": "noticia",
+ "title": "Uno de cada cinco remolques suspende la ITV a la primera en Madrid, sobre todo por los frenos",
+ "why": "Un remolque con un defecto grave solo puede ir al taller y volver a la estación. Con uno muy grave no puede circular por sus medios, y el viaje previsto se queda sin plataforma."
+}
