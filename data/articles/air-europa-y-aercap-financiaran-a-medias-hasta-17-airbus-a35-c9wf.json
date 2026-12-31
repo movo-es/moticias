@@ -1,0 +1,164 @@
+{
+    "id": "air-europa-y-aercap-financiaran-a-medias-hasta-17-airbus-a35-c9wf",
+    "geo": {
+        "lat": 39.5696,
+        "lon": 2.6502,
+        "place": "Mallorca (sede de Air Europa)"
+    },
+    "why": "El pedido de 40 aviones ya se conocía; faltaba saber cómo se pagaría. El acuerdo lo aclara para una parte y deja a la aerolínea la mitad de la propiedad, en lugar de un alquiler.",
+    "date": "2026-12-31",
+    "kind": "noticia",
+    "modo": "aire",
+    "next": "La operación depende de la autorización de las autoridades competentes. Después, Air Europa tendrá que decidir si incluye los dos aviones previstos para 2028.",
+    "risk": "rutinaria",
+    "tags": [
+        "Air Europa",
+        "AerCap",
+        "Airbus",
+        "A350",
+        "financiación de aviones",
+        "largo radio"
+    ],
+    "image": {
+        "alt": "Un Boeing 787-8 de Air Europa, el modelo al que sustituirá el A350, llega a Madrid-Barajas en mayo de 2016 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Boeing_787-8_%E2%80%98EC-MIG%E2%80%99_Air_Europa_%2827188864746%29.jpg/1280px-Boeing_787-8_%E2%80%98EC-MIG%E2%80%99_Air_Europa_%2827188864746%29.jpg",
+        "credit": "Alan Wilson",
+        "source": "https://commons.wikimedia.org/wiki/File:Boeing_787-8_%E2%80%98EC-MIG%E2%80%99_Air_Europa_(27188864746).jpg",
+        "license": "CC BY-SA 2.0"
+    },
+    "medio": "aire",
+    "modos": [
+        "aerolineas"
+    ],
+    "temas": [
+        "empresas"
+    ],
+    "title": "Air Europa y AerCap financiarán a medias hasta 17 Airbus A350",
+    "actors": "Air Europa (Javier Hidalgo, accionista) y AerCap (Aengus Kelly, consejero delegado), arrendadora de aviones con sede en Dublín y cotizada en Nueva York.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Aerolíneas · Financiación de flota",
+    "status": "publicado",
+    "body_md": "Air Europa y la arrendadora de aviones AerCap van a crear una sociedad al 50 % para financiar hasta 17 Airbus A350-900. El [acuerdo](https://www.prnewswire.com/news-releases/aercap-and-air-europa-to-establish-joint-venture-to-finance-up-to-17-airbus-a350-aircraft-302976505.html) se anunció ayer, miércoles, y necesita todavía la autorización de las autoridades competentes.\n\nLos aviones forman dos grupos:\n\n- **Hasta quince** salen del pedido que la aerolínea ya tiene con Airbus. Se entregarán entre 2032 y 2034.\n- **Otros dos**, que Air Europa tiene contratados con AerCap para 2028, son opcionales. La aerolínea decidirá si los incluye.\n\n## Qué cambia para la aerolínea\n\nCuando una aerolínea recurre a una arrendadora, lo corriente es que pague un alquiler por un avión que no es suyo. Aquí Air Europa conservará la mitad de la propiedad. Javier Hidalgo, accionista de la compañía, destaca que es la primera vez en su historia que tendrá una participación así.\n\nNi el importe de la operación ni lo que pondrá cada socio [se han hecho públicos](https://fly-news.es/aviacion-comercial/air-europa-y-aercap-se-alian-para-financiar-compra-avoines-airbus-a350/).\n\n## Qué parte del pedido cubre\n\nAir Europa tiene encargados [40 A350-900](https://www.hosteltur.com/180474_air-europa-compra-otros-20-aviones-airbus-a350-para-su-largo-radio.html) desde que el 3 de diciembre hizo firme la compra de los últimos 20. De los 20 primeros, [tres llegan en 2028, dos en 2029 y el resto a partir de 2032](https://fly-news.es/aviacion-comercial/air-europa-compra-otros-20-airbus-a350/). La cuenta coincide: ese resto son 15 aviones, los mismos que puede financiar la sociedad y con entrega desde el mismo año.\n\nLos A350 sustituirán a los ocho Boeing 787-8 de la compañía, que vuelan sus rutas de largo radio.",
+    "doc_ref": null,
+    "section": "aire",
+    "sources": [
+        {
+            "url": "https://www.prnewswire.com/news-releases/aercap-and-air-europa-to-establish-joint-venture-to-finance-up-to-17-airbus-a350-aircraft-302976505.html",
+            "kind": "oficial",
+            "title": "AerCap and Air Europa to Establish Joint Venture to Finance up to 17 Airbus A350 Aircraft (en inglés)",
+            "outlet": "AerCap (comunicado difundido por PR Newswire)",
+            "accessed": "2026-12-31",
+            "published": "2026-12-30"
+        },
+        {
+            "url": "https://fly-news.es/aviacion-comercial/air-europa-y-aercap-se-alian-para-financiar-compra-avoines-airbus-a350/",
+            "kind": "medios",
+            "title": "Air Europa y AerCap se alían para financiar hasta 17 Airbus A350-900",
+            "outlet": "Fly News",
+            "accessed": "2026-12-31",
+            "published": "2026-12-31"
+        },
+        {
+            "url": "https://www.hosteltur.com/180474_air-europa-compra-otros-20-aviones-airbus-a350-para-su-largo-radio.html",
+            "kind": "medios",
+            "title": "Air Europa compra otros 20 aviones Airbus A350 para su largo radio",
+            "outlet": "Hosteltur",
+            "accessed": "2026-12-08",
+            "published": "2026-12-07"
+        },
+        {
+            "url": "https://fly-news.es/aviacion-comercial/air-europa-compra-otros-20-airbus-a350/",
+            "kind": "medios",
+            "title": "Air Europa compra otros 20 Airbus A350",
+            "outlet": "Fly News",
+            "accessed": "2026-12-08",
+            "published": "2026-12-07"
+        },
+        {
+            "url": "https://www.airbus.com/en/newsroom/press-releases/2025-11-air-europa-signs-mou-for-up-to-40-airbus-a350-900",
+            "kind": "oficial",
+            "title": "Air Europa signs MoU for up to 40 Airbus A350-900 (en inglés)",
+            "outlet": "Airbus",
+            "accessed": "2026-12-08",
+            "published": "2025-11-18"
+        }
+    ],
+    "submodo": "aerolineas",
+    "summary": "Air Europa y la arrendadora de aviones AerCap van a crear una sociedad al 50 % para financiar hasta 17 Airbus A350-900. Hasta quince salen del pedido que la aerolínea ya tiene con Airbus y llegarán entre 2032 y 2034. Los otros dos, contratados con AerCap para 2028, son opcionales. El acuerdo se anunció ayer y depende de las autoridades competentes.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Aviones",
+            "value": "Hasta 17 Airbus A350-900",
+            "source": "AerCap, 30-12-2026"
+        },
+        {
+            "label": "Reparto de la sociedad",
+            "value": "50 % cada socio",
+            "source": "AerCap, 30-12-2026"
+        },
+        {
+            "label": "Del pedido de Air Europa con Airbus",
+            "value": "Hasta 15, con entrega entre 2032 y 2034",
+            "source": "AerCap, 30-12-2026"
+        },
+        {
+            "label": "Opcionales, contratados con AerCap",
+            "value": "2, con entrega en 2028",
+            "source": "AerCap, 30-12-2026"
+        },
+        {
+            "label": "Pedido total de A350-900",
+            "value": "40 aviones",
+            "source": "Hosteltur, 7-12-2026"
+        }
+    ],
+    "key_fact": "Una sociedad al 50 % para financiar hasta 17 Airbus A350-900",
+    "reg_kind": null,
+    "subtitle": "La aerolínea conservará la mitad de la propiedad de los aviones; la operación necesita aún autorización",
+    "timeline": [
+        {
+            "date": "2025-11-18",
+            "text": "Air Europa y Airbus firman un memorando por hasta 40 A350-900"
+        },
+        {
+            "date": "2026-12-03",
+            "text": "La aerolínea hace firme la compra de los últimos 20"
+        },
+        {
+            "date": "2026-12-30",
+            "text": "Air Europa y AerCap anuncian la sociedad para financiar hasta 17"
+        },
+        {
+            "date": "2028",
+            "text": "Llegan los primeros A350 de la compañía"
+        },
+        {
+            "date": "2032",
+            "text": "Empieza la entrega de los que financiará la sociedad"
+        }
+    ],
+    "authority": null,
+    "relevance": "MEDIA",
+    "seo_title": "Air Europa y AerCap financiarán hasta 17 Airbus A350",
+    "subsector": "aéreo",
+    "event_date": "2026-12-30",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 3,
+    "review_note": "Rutinaria: comunicado de AerCap y un medio especializado que coincide con él. El pedido de 40 aviones y su calendario vienen de lo publicado el 7-12-2026 por dos medios.",
+    "territorios": [
+        "baleares",
+        "madrid"
+    ],
+    "published_at": "2026-12-31T07:15:00+01:00",
+    "relevance_for": "Aerolíneas, arrendadores y financiadores de aviones, gestores aeroportuarios y operadores turísticos con conexiones de largo radio.",
+    "published_time": "07:15",
+    "tipo_contenido": "noticia",
+    "seo_description": "Air Europa y la arrendadora AerCap crean una sociedad al 50 % para financiar hasta 17 Airbus A350-900, con entregas a partir de 2028.",
+    "taxonomia_manual": true,
+    "importancia_agente": 3
+}

@@ -1,0 +1,180 @@
+{
+    "id": "espana-y-francia-prorrogan-hasta-2028-la-gestion-del-pertus-k5lt",
+    "geo": {
+        "lat": 42.4622,
+        "lon": 2.8636,
+        "place": "Túnel del Pertús, entre Girona y Perpiñán"
+    },
+    "why": "Es la línea de alta velocidad que une España con Francia, y la usan trenes de viajeros y de mercancías. El acuerdo asegura quién la gestiona y quién paga hasta 2028, y enseña lo que cuesta que pasen menos trenes de los previstos.",
+    "date": "2026-12-31",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "La prórroga termina en diciembre de 2028 y el convenio no prevé otra. El reparto por años es orientativo: si el tráfico vuelve a caer, los Estados tendrían que firmar una quinta adenda.",
+    "risk": "rutinaria",
+    "tags": [
+        "Figueres-Perpiñán",
+        "túnel del Pertús",
+        "Línea Figueras Perpignan",
+        "Adif",
+        "SNCF Réseau",
+        "alta velocidad",
+        "mercancías por ferrocarril"
+    ],
+    "image": {
+        "alt": "Un tren de alta velocidad francés sale del túnel del Pertús, en febrero de 2025 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Un_TGV_Euroduplex_qui_sort_du_Tunnel.jpg/1280px-Un_TGV_Euroduplex_qui_sort_du_Tunnel.jpg",
+        "credit": "CG.220D",
+        "source": "https://commons.wikimedia.org/wiki/File:Un_TGV_Euroduplex_qui_sort_du_Tunnel.jpg",
+        "license": "CC0 1.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "tren-viajeros",
+        "tren-mercancias"
+    ],
+    "temas": [
+        "infraestructuras",
+        "regulacion"
+    ],
+    "title": "España y Francia prorrogan hasta 2028 la gestión del Pertús y suben a 47,5 millones el dinero público",
+    "actors": "España (Ministerio de Transportes y Movilidad Sostenible), Francia (Dirección General de las Infraestructuras, los Transportes y las Movilidades) y Línea Figueras Perpignan, filial de Adif y SNCF Réseau.",
+    "amount": "47.528.000 euros",
+    "author": "G. Jordan",
+    "kicker": "Ferrocarril · Línea internacional",
+    "status": "publicado",
+    "body_md": "España y Francia han prorrogado dos años el encargo a la empresa que gestiona la línea de alta velocidad entre Figueres y Perpiñán, la que cruza la frontera por el túnel del Pertús. El [acuerdo, publicado hoy en el BOE](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27597), llega hasta diciembre de 2028. También sube el dinero público: hasta 47,5 millones de euros para seis años, contados desde diciembre de 2022, y la mitad cada país.\n\nLa empresa se llama Línea Figueras Perpignan. Es una filial de Adif y de SNCF Réseau, los gestores de las vías en España y en Francia.\n\n## Por qué hace falta más dinero\n\nLa sociedad cobra a los trenes que usan la línea. Si no le alcanza, los dos Estados [ponen la diferencia](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-1010), con un tope. El de los cuatro primeros años, de 2023 a 2026, ha subido tres veces:\n\n- **9,2 millones** al firmar el convenio, en diciembre de 2022.\n- **19,2 millones** en la [adenda de diciembre de 2024](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-26772).\n- **22,2 millones** en la [de diciembre de 2025](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-1555).\n- **27,5 millones** en la de hoy, según su reparto orientativo por años. Es el triple que al principio.\n\nLos otros 20 millones son para la prórroga: 10,3 en 2027 y 9,7 en 2028.\n\nEl acuerdo lo atribuye a una fuerte caída del tráfico, sin dar cifras de trenes. Para atraer mercancías, lo que pagan esos trenes ya bajó un 90 % en enero de 2025.\n\n## De dónde viene\n\nLa línea entró en servicio de forma definitiva en enero de 2013, en manos de una concesionaria privada, TP Ferro. La empresa entró en concurso en 2015 y los dos Estados dieron por terminado el contrato en diciembre de 2016. Desde entonces la lleva la filial de Adif y SNCF Réseau.\n\nEn su primer encargo, de 2016 a 2022, el tope fue de [16,7 millones](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-5578) para seis años. El de ahora es casi el triple.\n\n## Qué mirar\n\nEl convenio prevé una sola prórroga, y es esta. En diciembre de 2028 los dos países necesitarán otro acuerdo o cambiar de modelo. Para las empresas que mueven trenes por el Pertús, la vía tiene gestor y dinero hasta entonces. Falta ver si vuelve el tráfico.",
+    "doc_ref": "BOE-A-2026-27597",
+    "section": "regulacion",
+    "sources": [
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27597",
+            "kind": "oficial",
+            "title": "Adenda n.º 4 al Convenio de 20 de diciembre de 2022, para la explotación y mantenimiento de la sección internacional entre Figueres y Perpiñán",
+            "outlet": "BOE",
+            "accessed": "2026-12-31",
+            "published": "2026-12-31"
+        },
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-1010",
+            "kind": "oficial",
+            "title": "Convenio para la explotación y mantenimiento de la sección internacional entre Perpiñán y Figueres, de 20 de diciembre de 2022",
+            "outlet": "BOE",
+            "accessed": "2026-12-31",
+            "published": "2023-01-16"
+        },
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-26772",
+            "kind": "oficial",
+            "title": "Adenda n.º 2 al Convenio de 20 de diciembre de 2022",
+            "outlet": "BOE",
+            "accessed": "2026-12-31",
+            "published": "2024-12-23"
+        },
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-1555",
+            "kind": "oficial",
+            "title": "Adenda n.º 3 al Convenio de 20 de diciembre de 2022",
+            "outlet": "BOE",
+            "accessed": "2026-12-31",
+            "published": "2026-01-23"
+        },
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2021-5578",
+            "kind": "oficial",
+            "title": "Adenda al Convenio de 19 de diciembre de 2016, que lo prorrogó hasta 2022",
+            "outlet": "BOE",
+            "accessed": "2026-12-31",
+            "published": "2021-04-09"
+        }
+    ],
+    "submodo": "ferrocarril",
+    "summary": "España y Francia prorrogan dos años, hasta diciembre de 2028, el encargo a la filial de Adif y SNCF Réseau que gestiona la línea de alta velocidad entre Figueres y Perpiñán. El acuerdo, publicado hoy en el BOE, eleva el dinero público a un máximo de 47,5 millones de euros en seis años, a medias entre los dos países. El tope de los cuatro primeros ha pasado de 9,2 a 27,5 millones por una fuerte caída del tráfico.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Tope de dinero público, 2023-2028",
+            "value": "47,528 millones de euros, la mitad cada país",
+            "source": "BOE-A-2026-27597"
+        },
+        {
+            "label": "Para la prórroga",
+            "value": "10,3 millones en 2027 y 9,7 en 2028",
+            "source": "BOE-A-2026-27597, suma de los dos países"
+        },
+        {
+            "label": "Tope de 2023 a 2026, al firmar el convenio",
+            "value": "9,2 millones de euros",
+            "source": "BOE-A-2023-1010"
+        },
+        {
+            "label": "Tope de 2023 a 2026, ahora",
+            "value": "27,5 millones de euros",
+            "source": "Cálculo de MOTICIAS con el reparto orientativo de BOE-A-2026-27597"
+        },
+        {
+            "label": "Tope del encargo anterior, 2016-2022",
+            "value": "16,7 millones de euros",
+            "source": "BOE-A-2021-5578"
+        },
+        {
+            "label": "Rebaja a los trenes de mercancías",
+            "value": "90 % desde enero de 2025",
+            "source": "BOE-A-2024-26772"
+        }
+    ],
+    "key_fact": "Dos años más de gestión y hasta 47,5 millones de euros para el periodo 2023-2028, a medias",
+    "reg_kind": "Convenio",
+    "subtitle": "La filial de Adif y SNCF Réseau seguirá dos años más; el tope previsto para 2023-2026 se ha triplicado por la caída del tráfico",
+    "timeline": [
+        {
+            "date": "2013-01-17",
+            "text": "Entra en servicio de forma definitiva la línea Figueres-Perpiñán"
+        },
+        {
+            "date": "2016-12-20",
+            "text": "Termina el contrato con TP Ferro; pasa a la filial de Adif y SNCF Réseau"
+        },
+        {
+            "date": "2022-12-20",
+            "text": "Convenio vigente: cuatro años y 9,2 millones como máximo"
+        },
+        {
+            "date": "2024-12-09",
+            "text": "El tope sube a 19,2 millones"
+        },
+        {
+            "date": "2025-12-05",
+            "text": "El tope sube a 22,2 millones"
+        },
+        {
+            "date": "2026-12-03",
+            "text": "Entra en vigor la cuarta adenda: dos años más y 47,5 millones en total"
+        },
+        {
+            "date": "2028-12",
+            "text": "Termina la prórroga"
+        }
+    ],
+    "authority": "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación",
+    "relevance": "ALTA",
+    "seo_title": "El túnel del Pertús: 47,5 millones y prórroga hasta 2028",
+    "subsector": "ferrocarril",
+    "event_date": "2026-12-31",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Rutinaria: todo sale de cinco textos del BOE. Son cálculos de MOTICIAS la fecha de diciembre de 2028 (cuatro años desde el 20-12-2022 más dos), los 27,5 millones de 2023 a 2026 y la suma de los dos países por año.",
+    "territorios": [
+        "cataluna",
+        "ue"
+    ],
+    "published_at": "2026-12-31T07:39:00+01:00",
+    "relevance_for": "Operadores ferroviarios de viajeros y de mercancías entre España y Francia, cargadores, operadores logísticos, puertos y agencias que venden trenes internacionales.",
+    "published_time": "07:39",
+    "tipo_contenido": "noticia",
+    "seo_description": "España y Francia prorrogan hasta 2028 la gestión de la línea de alta velocidad Figueres-Perpiñán y elevan el dinero público a 47,5 millones.",
+    "taxonomia_manual": true,
+    "importancia_agente": 4
+}

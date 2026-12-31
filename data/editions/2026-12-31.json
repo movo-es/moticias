@@ -1,0 +1,141 @@
+{
+    "date": "2026-12-31",
+    "number": 55,
+    "ticker": [
+        {
+            "ref": "BOE-A-2026-27597",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27597",
+            "text": "España y Francia prorrogan dos años la gestión de la línea entre Figueres y Perpiñán"
+        },
+        {
+            "ref": "BOE-A-2026-27598",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27598",
+            "text": "El puerto de Ceuta sigue con plan de protección por sus buques de pasaje de clase B"
+        },
+        {
+            "ref": "BOE-A-2026-27654",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27654",
+            "text": "Interior y el aeropuerto de Ciudad Real firman un convenio de seguridad para cuatro años"
+        },
+        {
+            "ref": "BOE-A-2026-27635",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27635",
+            "text": "Tráfico convoca 162 plazas de administrativo"
+        },
+        {
+            "ref": "BOE-A-2026-27636",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27636",
+            "text": "Tráfico convoca 52 plazas de técnico superior"
+        },
+        {
+            "ref": "BOE-B-2026-43015",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-43015",
+            "text": "Tarragona alarga hasta 2054 la concesión de Terquimsa en el muelle de la Química"
+        },
+        {
+            "ref": "BOE-B-2026-43014",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-43014",
+            "text": "Tarragona alarga hasta 2031 la terminal frigorífica de Fruport"
+        },
+        {
+            "ref": "BOE-B-2026-43012",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-43012",
+            "text": "Tarragona amplía 11.930 metros cuadrados la terminal de Euroports en el muelle de Cantabria"
+        },
+        {
+            "ref": "BOE-B-2026-43013",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-43013",
+            "text": "Castellón saca a consulta más plazo para la planta de biodiésel de Masol"
+        }
+    ],
+    "lead_id": "trafico-vuelve-a-matricular-tras-el-ciberataque-y-sigue-sin-k4vn",
+    "document": {
+        "ref": "BOE-A-2026-27597",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27597",
+        "date": "2026-12-31",
+        "title": "El acuerdo que alarga hasta 2028 la gestión de la línea del Pertús",
+        "kicker": "Documento del día · Convenio internacional",
+        "source": "BOE, Ministerio de Asuntos Exteriores, Unión Europea y Cooperación",
+        "summary": "Prorroga dos años el convenio de 2022 entre España, Francia y la empresa que gestiona la línea.\nFija un tope de dinero público de 47.528.000 euros para seis años, a medias.\nReparte, de forma orientativa, 10,3 millones en 2027 y 9,7 en 2028.\nReconoce una fuerte caída del tráfico, sin dar cifras.\nEstá en vigor desde el 3 de diciembre de 2026."
+    },
+    "boe_range": [
+        "2026-12-31",
+        "2026-12-31"
+    ],
+    "closed_at": "07:47",
+    "boe_series": {
+        "2026-12-16": {
+            "lic": 5,
+            "disp": 0,
+            "total": 12
+        },
+        "2026-12-17": {
+            "lic": 21,
+            "disp": 2,
+            "total": 25
+        },
+        "2026-12-18": {
+            "lic": 7,
+            "disp": 2,
+            "total": 15
+        },
+        "2026-12-19": {
+            "lic": 0,
+            "disp": 4,
+            "total": 4
+        },
+        "2026-12-21": {
+            "lic": 21,
+            "disp": 8,
+            "total": 32
+        },
+        "2026-12-22": {
+            "lic": 17,
+            "disp": 4,
+            "total": 30
+        },
+        "2026-12-23": {
+            "lic": 9,
+            "disp": 8,
+            "total": 25
+        },
+        "2026-12-24": {
+            "lic": 13,
+            "disp": 5,
+            "total": 39
+        },
+        "2026-12-25": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-12-26": {
+            "lic": 0,
+            "disp": 0,
+            "total": 0
+        },
+        "2026-12-28": {
+            "lic": 12,
+            "disp": 6,
+            "total": 31
+        },
+        "2026-12-29": {
+            "lic": 14,
+            "disp": 3,
+            "total": 27
+        },
+        "2026-12-30": {
+            "lic": 0,
+            "disp": 8,
+            "total": 9
+        },
+        "2026-12-31": {
+            "lic": 7,
+            "disp": 7,
+            "total": 18
+        }
+    },
+    "analysis_id": "el-ultimo-ano-del-contrato-de-cercanias-y-media-distancia-w7jn",
+    "ticker_label": "Boletines",
+    "note_metodologica": "Edición nº 55 de MOTICIAS, cerrada a las 07:47 (CET) del jueves 31 de diciembre de 2026. Once piezas: diez noticias y un análisis. Se ha barrido el BOE del 31 de diciembre, que hoy no trae licitaciones de transporte. Fuentes primarias abiertas en esta sesión: el comunicado de Tráfico sobre el ciberataque, la nota de la Guardia Civil sobre la detención y la Ley de Haciendas Locales; los cinco textos del BOE sobre la línea entre Figueres y Perpiñán; la adenda de 2022 al contrato de Cercanías y Media Distancia, el estudio y el informe anual de la autoridad de la competencia, el reglamento europeo de servicios públicos de transporte con su reforma de 2016 y el real decreto que convocó las elecciones; el real decreto de 2024 sobre los descuentos de la autopista gallega, el decreto-ley de 2022 que creó la ayuda a los peajes y el acuerdo de tarifas de las autopistas que gestiona el Estado; la Ley de Desindexación, su reglamento y la Ley de Movilidad Sostenible, en lo que toca a la revisión de precios; el anuncio sobre el puerto exterior de A Coruña y la Ley de Puertos; el comunicado del 1 de diciembre de la aerolínea alemana y el de la arrendadora que financiará aviones con la aerolínea española. Se apoyan en medios citados en el texto, a falta de la nota original accesible, los precios nuevos de la autopista gallega, la petición de la patronal del autobús, el pago con acciones del fabricante neerlandés, los bonos de alta velocidad, el plan del puerto de A Coruña, la refinanciación de la naviera, el resultado de la votación de los tripulantes y la prisión provisional del detenido. La orden con los peajes de 2027 no está en el BOE de hoy, y la pieza lo dice. Son cálculos de la redacción el desglose de la subida de la autopista, la fecha de febrero del contrato ferroviario, el límite de junio para empezar a licitar los autobuses, el fin de las alegaciones del puerto, la cuenta de los quince aviones, y la fecha final y las sumas por periodos de la línea del Pertús. El análisis corresponde al ámbito Ferrocarril, según la rotación. La búsqueda de noticias y los borradores se apoyan en inteligencia artificial bajo supervisión editorial."
+}
