@@ -1,0 +1,33 @@
+[
+ {
+  "titulo": "Adif limita a 120 km/h los trenes hacia Madrid en 23 kilómetros de la línea de Andalucía, entre Malagón y Calatrava",
+  "resumen": "Desde hoy, 31 de diciembre, los trenes hacia Madrid circulan a 120 km/h como máximo entre los puntos kilométricos 163,277 y 186,620, en Ciudad Real, por el estado de la vía. Con esta son 13 las limitaciones de la línea. No se ha dicho cuánto durará ni cuánto retrasa. Lo cuentan varios medios a partir de documentación de Adif; falta la confirmación pública de la empresa.",
+  "event_date": "2026-12-31",
+  "fuentes": [
+   {
+    "outlet": "El Mira",
+    "url": "https://www.elmira.es/articulo/andalucia/trece-limitaciones-madrid-sevilla-adif-frena-120-km-h-trenes-madrid-23-kilometros-estado-via/20261231111954639190.html",
+    "published": "2026-12-31"
+   },
+   {
+    "outlet": "elEconomista",
+    "url": "https://www.eleconomista.es/infraestructuras-servicios/noticias/14041525/12/26/el-estado-de-la-via-obliga-a-adif-a-limitar-la-velocidad-del-ave-madridandalucia-en-un-tramo-de-23km.html",
+    "published": "2026-12-31"
+   }
+  ],
+  "encontrado_en": "barrido a demanda 26 (aviso de sensores), 2026-12-31"
+ },
+ {
+  "titulo": "CCOO anularía la huelga de conductores de autobús y camión del 15 de enero para convocarla con otras fechas",
+  "resumen": "Un solo medio publica un comunicado interno de la sección catalana de CCOO: se anula la huelga indefinida del 15 de enero y se reorganizan las movilizaciones, con mediación el 8 de enero y registro de la convocatoria el 11. Ni CCOO ni los otros seis sindicatos convocantes lo han confirmado en público. Sin confirmar: no se publica ni se cambia la página de huelgas.",
+  "event_date": null,
+  "fuentes": [
+   {
+    "outlet": "Diario de Transporte",
+    "url": "https://www.diariodetransporte.com/historico/exclusiva/ccoo-anula-la-huelga-de-conductores-profesionales-del-15-de-enero/",
+    "published": "2026-12-31"
+   }
+  ],
+  "encontrado_en": "barrido a demanda 26 (aviso de sensores), 2026-12-31"
+ }
+]

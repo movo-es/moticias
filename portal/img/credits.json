@@ -1110,5 +1110,19 @@
   "width": 4936,
   "height": 3039,
   "openverse_id": ""
+ },
+ "cruce-carretera-tortum-artvin": {
+  "query": "",
+  "title": "Tortum aksu kapı - panoramio",
+  "creator": "Halis DURAN",
+  "creator_url": "",
+  "license": "CC BY-SA 3.0",
+  "license_version": "",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tortum_aksu_kap%C4%B1_-_panoramio.jpg",
+  "provider": "wikimedia",
+  "width": 2816,
+  "height": 2112,
+  "openverse_id": ""
  }
 }

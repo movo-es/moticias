@@ -1,173 +1,209 @@
 {
-    "fecha": "2026-12-31",
-    "piezas": [
-        {
-            "id": "trafico-vuelve-a-matricular-tras-el-ciberataque-y-sigue-sin-k4vn",
-            "tipo": "gran noticia",
-            "datos": [
-                {
-                    "dato": "La matriculación se ha retomado, por fases y sin fechas para el resto",
-                    "leido": "Comunicado del 30-12-2026: retomada durante la tarde de ayer y la mañana de hoy, primero los expedientes completos; tres fases, sin fechas; incidencia detectada el 18-12.",
-                    "fuente": "https://www.interior.gob.es/opencms/es/detalle/articulo/COMUNICADO-DGT-CIBERINCIDENCIA",
-                    "resultado": "conforme"
-                },
-                {
-                    "dato": "Las bajas se tramitan por fichero y a mano, y los plazos están ampliados desde el 22-12",
-                    "leido": "El mismo comunicado; también los más de 5 millones de operaciones diarias, las jefaturas y los exámenes.",
-                    "fuente": "https://www.interior.gob.es/opencms/es/detalle/articulo/COMUNICADO-DGT-CIBERINCIDENCIA",
-                    "resultado": "conforme"
-                },
-                {
-                    "dato": "Hay un detenido desde el 29-12 en Barcelona",
-                    "leido": "Nota de la Guardia Civil sobre la detención del presunto autor.",
-                    "fuente": "https://web.guardiacivil.es/es/destacados/noticias/Detenido-en-Barcelona-el-presunto-autor-del-ciberataque-que-ha-afectado-a-los-servicios-de-la-DGT",
-                    "resultado": "conforme"
-                },
-                {
-                    "dato": "Un juez ha enviado al detenido a prisión provisional",
-                    "leido": "Solo en un medio que cita al Tribunal Superior de Justicia de Cataluña; no se encontró su comunicado.",
-                    "fuente": "",
-                    "resultado": "sin comprobar"
-                },
-                {
-                    "dato": "El impuesto de circulación se devenga el 1 de enero y se prorratea por trimestres",
-                    "leido": "Artículo 96 de la Ley de Haciendas Locales, texto consolidado.",
-                    "fuente": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2004-4214/texto/bloque/a96",
-                    "resultado": "conforme"
-                }
-            ],
-            "modelo": "fable",
-            "motivo": "El comunicado de Tráfico y la nota de la Guardia Civil dicen lo que dice la pieza. Se añadió como fuente la nota de la Guardia Civil. La prisión provisional solo consta en un medio que cita al tribunal, y la pieza se la atribuye.",
-            "titular": "Tráfico vuelve a matricular vehículos tras el ciberataque, sin fecha para los demás trámites",
-            "decision": "corregida",
-            "resultado": "conforme",
-            "consultado": "2026-12-31T07:00"
-        },
-        {
-            "id": "el-ultimo-ano-del-contrato-de-cercanias-y-media-distancia-w7jn",
-            "tipo": "norma",
-            "datos": [
-                {
-                    "dato": "El contrato vence el 31-12-2027, puede prorrogarse cinco años y el indicador debe cumplirse diez meses antes",
-                    "leido": "Páginas 9 y 35: opción de cinco años, indicador diez meses antes, continuidad de dos años como máximo, 3 % de los servicios desde el 1-1-2028 y el resto quizá sin licitar hasta 2033.",
-                    "fuente": "https://www.cnmc.es/sites/default/files/6589667.pdf",
-                    "resultado": "conforme"
-                },
-                {
-                    "dato": "Compensación de 951,6 millones en 2022, 1.009 en 2026 y 1.018,4 en 2027, e informe antes del 31-5-2027",
-                    "leido": "951.581, 1.009.023 y 1.018.362 miles de euros; 914.778 en 2027 sin la parte de inversión.",
-                    "fuente": "https://cdn.transportes.gob.es/portal-web-transportes/ferroviario/viajeros-autobus-tren/viajeros-ferrocarril/2022-12-21_adenda_no4_contrato_osp_firmada.pdf",
-                    "resultado": "conforme"
-                },
-                {
-                    "dato": "Hay que anunciar en el diario europeo un año antes de licitar o adjudicar",
-                    "leido": "Artículos 5.5, 7.2 y 8.2 del Reglamento 1370/2007, texto consolidado.",
-                    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:02007R1370-20171224",
-                    "resultado": "conforme"
-                },
-                {
-                    "dato": "494,2 millones de viajeros en 2025, un 1,2 % menos; Cercanías, un 0,4 % menos, y Media Distancia, un 10,8 % menos",
-                    "leido": "Página 30: 494.154.776, 446.348.801 y 34.616.678 viajeros.",
-                    "fuente": "https://www.cnmc.es/sites/default/files/6703004.pdf",
-                    "resultado": "conforme"
-                },
-                {
-                    "dato": "Elecciones el 29-11-2026 y Cortes constituidas el 23-12-2026",
-                    "leido": "Real decreto de convocatoria.",
-                    "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-20742",
-                    "resultado": "conforme"
-                }
-            ],
-            "modelo": "fable",
-            "motivo": "Fechas, importes y artículos coinciden con la adenda, el estudio de la CNMC y el reglamento europeo. Se corrigieron el subtítulo, el matiz sobre la adjudicación directa y la atribución a la CNMC. El segundo modelo no pudo comprobar si hay anuncio en el diario europeo de licitaciones; la pieza dice solo que la redacción no lo ha encontrado.",
-            "titular": "El último año del contrato",
-            "decision": "corregida",
-            "resultado": "conforme",
-            "consultado": "2026-12-31T07:00"
-        },
-        {
-            "id": "la-ap-9-sube-un-5-69-este-viernes-mas-de-un-punto-sobre-lo-x3bm",
-            "tipo": "gran noticia",
-            "datos": [
-                {
-                    "dato": "El trayecto completo sube un 5,69 %, y los tramos, entre un 5,56 y un 5,94 %",
-                    "leido": "Precios de 2026 y 2027 por trayecto; el 5,69 % sale de Ferrol-Tui.",
-                    "fuente": "https://www.elespanol.com/quincemil/economia/20261230/autopista-ap-9-sube-coruna-vigo-euros-peajes/1003744511027_0.html",
-                    "resultado": "no coincide"
-                },
-                {
-                    "dato": "Publicación oficial de los peajes de 2027",
-                    "leido": "El sumario del día aún no estaba publicado a esa hora; la redacción lo leyó a las 07:34 y no la trae.",
-                    "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261231",
-                    "resultado": "sin comprobar"
-                },
-                {
-                    "dato": "Los pesados pagan la mitad con cualquier forma de pago",
-                    "leido": "Real Decreto 1342/2024.",
-                    "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-26993",
-                    "resultado": "conforme"
-                },
-                {
-                    "dato": "La ayuda del Estado que frenaba la subida termina el 31-12-2026",
-                    "leido": "Artículo 51 del Real Decreto-ley 20/2022, texto consolidado.",
-                    "fuente": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2022-22685/texto/bloque/a5-3",
-                    "resultado": "conforme"
-                },
-                {
-                    "dato": "Las autopistas que gestiona el Estado suben un 2 % como máximo",
-                    "leido": "Acuerdo de tarifas de 2025; el autocar de dos o tres ejes paga como pesado 1.",
-                    "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-25961",
-                    "resultado": "conforme"
-                }
-            ],
-            "modelo": "fable",
-            "motivo": "El titular daba el 5,69 % como subida general y es la del trayecto completo de Ferrol a Tui; por tramos va del 5,56 al 5,94 %. Corregidos el titular, las cifras clave y el máximo del 2 % en las autopistas del Estado.",
-            "titular": "La AP-9 sube cerca de un 5,7 % este viernes, más de un punto por encima de lo previsto",
-            "decision": "corregida",
-            "resultado": "no coincide",
-            "consultado": "2026-12-31T07:00"
-        },
-        {
-            "id": "espana-y-francia-prorrogan-hasta-2028-la-gestion-del-pertus-k5lt",
-            "tipo": "norma",
-            "datos": [
-                {
-                    "dato": "Prórroga de dos años, hasta diciembre de 2028",
-                    "leido": "Apartado 2 de la adenda 4: dos años desde la expiración de los cuatro primeros, que empezaron el 20-12-2022. La fecha final es un cálculo.",
-                    "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27597",
-                    "resultado": "conforme"
-                },
-                {
-                    "dato": "47,5 millones de euros en seis años, la mitad cada país",
-                    "leido": "47.528.000 euros en total y 23.764.000 por país.",
-                    "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27597",
-                    "resultado": "conforme"
-                },
-                {
-                    "dato": "El tope de 2023 a 2026 pasa de 9,2 a 27,5 millones",
-                    "leido": "9.200.000 euros en el convenio, 19.200.000 en la adenda 2, 22.200.000 en la adenda 3 y 27.543.000 al sumar el reparto indicativo de la adenda 4.",
-                    "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-1010",
-                    "resultado": "conforme"
-                },
-                {
-                    "dato": "El convenio prevé una sola prórroga",
-                    "leido": "Cláusula 6: podrá ser prorrogado por un periodo de dos años.",
-                    "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-1010",
-                    "resultado": "conforme"
-                },
-                {
-                    "dato": "16,7 millones de tope entre 2016 y 2022",
-                    "leido": "16,7 millones para los seis años, a partes iguales.",
-                    "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-5578",
-                    "resultado": "conforme"
-                }
-            ],
-            "modelo": "fable",
-            "motivo": "Fechas, importes y cláusulas coinciden con los cinco textos del BOE. Se cambió el titular, que podía entenderse como 47,5 millones de dinero nuevo, y se añadió la rebaja del 90 % a los trenes de mercancías.",
-            "titular": "España y Francia prorrogan hasta 2028 la gestión del Pertús y suben a 47,5 millones el dinero público",
-            "decision": "corregida",
-            "resultado": "conforme",
-            "consultado": "2026-12-31T07:44"
-        }
-    ]
+ "fecha": "2026-12-31",
+ "piezas": [
+  {
+   "id": "trafico-vuelve-a-matricular-tras-el-ciberataque-y-sigue-sin-k4vn",
+   "tipo": "gran noticia",
+   "datos": [
+    {
+     "dato": "La matriculación se ha retomado, por fases y sin fechas para el resto",
+     "leido": "Comunicado del 30-12-2026: retomada durante la tarde de ayer y la mañana de hoy, primero los expedientes completos; tres fases, sin fechas; incidencia detectada el 18-12.",
+     "fuente": "https://www.interior.gob.es/opencms/es/detalle/articulo/COMUNICADO-DGT-CIBERINCIDENCIA",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Las bajas se tramitan por fichero y a mano, y los plazos están ampliados desde el 22-12",
+     "leido": "El mismo comunicado; también los más de 5 millones de operaciones diarias, las jefaturas y los exámenes.",
+     "fuente": "https://www.interior.gob.es/opencms/es/detalle/articulo/COMUNICADO-DGT-CIBERINCIDENCIA",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Hay un detenido desde el 29-12 en Barcelona",
+     "leido": "Nota de la Guardia Civil sobre la detención del presunto autor.",
+     "fuente": "https://web.guardiacivil.es/es/destacados/noticias/Detenido-en-Barcelona-el-presunto-autor-del-ciberataque-que-ha-afectado-a-los-servicios-de-la-DGT",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Un juez ha enviado al detenido a prisión provisional",
+     "leido": "Solo en un medio que cita al Tribunal Superior de Justicia de Cataluña; no se encontró su comunicado.",
+     "fuente": "",
+     "resultado": "sin comprobar"
+    },
+    {
+     "dato": "El impuesto de circulación se devenga el 1 de enero y se prorratea por trimestres",
+     "leido": "Artículo 96 de la Ley de Haciendas Locales, texto consolidado.",
+     "fuente": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2004-4214/texto/bloque/a96",
+     "resultado": "conforme"
+    }
+   ],
+   "modelo": "fable",
+   "motivo": "El comunicado de Tráfico y la nota de la Guardia Civil dicen lo que dice la pieza. Se añadió como fuente la nota de la Guardia Civil. La prisión provisional solo consta en un medio que cita al tribunal, y la pieza se la atribuye.",
+   "titular": "Tráfico vuelve a matricular vehículos tras el ciberataque, sin fecha para los demás trámites",
+   "decision": "corregida",
+   "resultado": "conforme",
+   "consultado": "2026-12-31T07:00"
+  },
+  {
+   "id": "el-ultimo-ano-del-contrato-de-cercanias-y-media-distancia-w7jn",
+   "tipo": "norma",
+   "datos": [
+    {
+     "dato": "El contrato vence el 31-12-2027, puede prorrogarse cinco años y el indicador debe cumplirse diez meses antes",
+     "leido": "Páginas 9 y 35: opción de cinco años, indicador diez meses antes, continuidad de dos años como máximo, 3 % de los servicios desde el 1-1-2028 y el resto quizá sin licitar hasta 2033.",
+     "fuente": "https://www.cnmc.es/sites/default/files/6589667.pdf",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Compensación de 951,6 millones en 2022, 1.009 en 2026 y 1.018,4 en 2027, e informe antes del 31-5-2027",
+     "leido": "951.581, 1.009.023 y 1.018.362 miles de euros; 914.778 en 2027 sin la parte de inversión.",
+     "fuente": "https://cdn.transportes.gob.es/portal-web-transportes/ferroviario/viajeros-autobus-tren/viajeros-ferrocarril/2022-12-21_adenda_no4_contrato_osp_firmada.pdf",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Hay que anunciar en el diario europeo un año antes de licitar o adjudicar",
+     "leido": "Artículos 5.5, 7.2 y 8.2 del Reglamento 1370/2007, texto consolidado.",
+     "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:02007R1370-20171224",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "494,2 millones de viajeros en 2025, un 1,2 % menos; Cercanías, un 0,4 % menos, y Media Distancia, un 10,8 % menos",
+     "leido": "Página 30: 494.154.776, 446.348.801 y 34.616.678 viajeros.",
+     "fuente": "https://www.cnmc.es/sites/default/files/6703004.pdf",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Elecciones el 29-11-2026 y Cortes constituidas el 23-12-2026",
+     "leido": "Real decreto de convocatoria.",
+     "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-20742",
+     "resultado": "conforme"
+    }
+   ],
+   "modelo": "fable",
+   "motivo": "Fechas, importes y artículos coinciden con la adenda, el estudio de la CNMC y el reglamento europeo. Se corrigieron el subtítulo, el matiz sobre la adjudicación directa y la atribución a la CNMC. El segundo modelo no pudo comprobar si hay anuncio en el diario europeo de licitaciones; la pieza dice solo que la redacción no lo ha encontrado.",
+   "titular": "El último año del contrato",
+   "decision": "corregida",
+   "resultado": "conforme",
+   "consultado": "2026-12-31T07:00"
+  },
+  {
+   "id": "la-ap-9-sube-un-5-69-este-viernes-mas-de-un-punto-sobre-lo-x3bm",
+   "tipo": "gran noticia",
+   "datos": [
+    {
+     "dato": "El trayecto completo sube un 5,69 %, y los tramos, entre un 5,56 y un 5,94 %",
+     "leido": "Precios de 2026 y 2027 por trayecto; el 5,69 % sale de Ferrol-Tui.",
+     "fuente": "https://www.elespanol.com/quincemil/economia/20261230/autopista-ap-9-sube-coruna-vigo-euros-peajes/1003744511027_0.html",
+     "resultado": "no coincide"
+    },
+    {
+     "dato": "Publicación oficial de los peajes de 2027",
+     "leido": "El sumario del día aún no estaba publicado a esa hora; la redacción lo leyó a las 07:34 y no la trae.",
+     "fuente": "https://www.boe.es/datosabiertos/api/boe/sumario/20261231",
+     "resultado": "sin comprobar"
+    },
+    {
+     "dato": "Los pesados pagan la mitad con cualquier forma de pago",
+     "leido": "Real Decreto 1342/2024.",
+     "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2024-26993",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "La ayuda del Estado que frenaba la subida termina el 31-12-2026",
+     "leido": "Artículo 51 del Real Decreto-ley 20/2022, texto consolidado.",
+     "fuente": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2022-22685/texto/bloque/a5-3",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Las autopistas que gestiona el Estado suben un 2 % como máximo",
+     "leido": "Acuerdo de tarifas de 2025; el autocar de dos o tres ejes paga como pesado 1.",
+     "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-25961",
+     "resultado": "conforme"
+    }
+   ],
+   "modelo": "fable",
+   "motivo": "El titular daba el 5,69 % como subida general y es la del trayecto completo de Ferrol a Tui; por tramos va del 5,56 al 5,94 %. Corregidos el titular, las cifras clave y el máximo del 2 % en las autopistas del Estado.",
+   "titular": "La AP-9 sube cerca de un 5,7 % este viernes, más de un punto por encima de lo previsto",
+   "decision": "corregida",
+   "resultado": "no coincide",
+   "consultado": "2026-12-31T07:00"
+  },
+  {
+   "id": "espana-y-francia-prorrogan-hasta-2028-la-gestion-del-pertus-k5lt",
+   "tipo": "norma",
+   "datos": [
+    {
+     "dato": "Prórroga de dos años, hasta diciembre de 2028",
+     "leido": "Apartado 2 de la adenda 4: dos años desde la expiración de los cuatro primeros, que empezaron el 20-12-2022. La fecha final es un cálculo.",
+     "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27597",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "47,5 millones de euros en seis años, la mitad cada país",
+     "leido": "47.528.000 euros en total y 23.764.000 por país.",
+     "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2026-27597",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "El tope de 2023 a 2026 pasa de 9,2 a 27,5 millones",
+     "leido": "9.200.000 euros en el convenio, 19.200.000 en la adenda 2, 22.200.000 en la adenda 3 y 27.543.000 al sumar el reparto indicativo de la adenda 4.",
+     "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-1010",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "El convenio prevé una sola prórroga",
+     "leido": "Cláusula 6: podrá ser prorrogado por un periodo de dos años.",
+     "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2023-1010",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "16,7 millones de tope entre 2016 y 2022",
+     "leido": "16,7 millones para los seis años, a partes iguales.",
+     "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2021-5578",
+     "resultado": "conforme"
+    }
+   ],
+   "modelo": "fable",
+   "motivo": "Fechas, importes y cláusulas coinciden con los cinco textos del BOE. Se cambió el titular, que podía entenderse como 47,5 millones de dinero nuevo, y se añadió la rebaja del 90 % a los trenes de mercancías.",
+   "titular": "España y Francia prorrogan hasta 2028 la gestión del Pertús y suben a 47,5 millones el dinero público",
+   "decision": "corregida",
+   "resultado": "conforme",
+   "consultado": "2026-12-31T07:44"
+  },
+  {
+   "id": "veintitres-muertos-autocar-turquia-ano-nuevo-e7rz",
+   "titular": "Mueren al menos 23 personas al despeñarse en Turquía un autocar que iba a una fiesta de Año Nuevo",
+   "tipo": "gran noticia",
+   "modelo": "fable",
+   "consultado": "2026-12-31 13:26",
+   "resultado": "conforme",
+   "decision": "corregida",
+   "motivo": "Se quitó el orden entre los recuentos de heridos, se rebajó la atribución de la causa y el hielo se atribuye a los medios locales. No hay comunicado oficial turco enlazable; cifras leídas hasta las 10:28, hora de Madrid.",
+   "datos": [
+    {
+     "dato": "Al menos 23 muertos",
+     "fuente": "https://www.ksl.com/article/51655697/bus-crash-on-highway-in-eastern-turkey-kills-23-people-and-injures-26-state-media-reports",
+     "leido": "20 en el lugar y tres en el hospital, según el gobernador",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "48 ocupantes: 45 pasajeros y tres empleados",
+     "fuente": "https://www.democrata.es/internacional/un-autobus-turistico-cae-por-un-barranco-en-turquia-y-deja-al-menos-23-muertos-y-25-heridos/",
+     "leido": "A bordo iban 48 personas, 45 pasajeros y tres empleados, según TRT",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Autocar turístico de Diyarbakir a Tiflis que cayó unos 50 metros",
+     "fuente": "https://www.ksl.com/article/51655697/bus-crash-on-highway-in-eastern-turkey-kills-23-people-and-injures-26-state-media-reports",
+     "leido": "Uno de los siete vehículos que salieron de Diyarbakir hacia Tiflis; cayó unos 50 metros",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Investigan siete fiscales, tres peritos y cinco inspectores de Interior",
+     "fuente": "https://www.son.tv/faciaya-cifte-sorusturma-erzurumdaki-otobus-kazasi-icin-7-ek-savci-5-mufettis-ve-3-bilirkisi-gorevlendirildi/",
+     "leido": "Dos fiscales jefe adjuntos y cinco fiscales, tres peritos y cinco inspectores",
+     "resultado": "conforme"
+    }
+   ]
+  }
+ ]
 }

@@ -1,0 +1,179 @@
+{
+ "actors": "El gobernador de Erzurum, Aydın Baruş, que ha dado los datos de las víctimas; la fiscalía de Erzurum, que dirige la investigación; y el Ministerio del Interior turco, que ha enviado inspectores.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "Un autocar turístico se salió de la carretera esta madrugada en el este de Turquía y [cayó unos 50 metros](https://www.infobae.com/america/agencias/2026/12/31/al-menos-23-muertos-en-un-accidente-de-autobus-en-el-este-de-turquia/) por un barranco. Han muerto al menos 23 personas. Veinte fallecieron en el lugar y tres en el hospital, según el [gobernador de Erzurum, Aydın Baruş](https://www.ksl.com/article/51655697/bus-crash-on-highway-in-eastern-turkey-kills-23-people-and-injures-26-state-media-reports).\n\n## Qué se sabe\n\n**El viaje.** El autocar había salido de Diyarbakir, en el sureste del país, hacia Tiflis, la capital de Georgia, para una fiesta de Año Nuevo. Formaba parte de un grupo de varios vehículos.\n\n**El lugar.** Ocurrió sobre las dos y media, hora local, en el [kilómetro 52 de la carretera entre Erzurum y Tortum](https://www.democrata.es/internacional/un-autobus-turistico-cae-por-un-barranco-en-turquia-y-deja-al-menos-23-muertos-y-25-heridos/). La zona está a unos [2.000 metros de altitud](https://www.infobae.com/america/agencias/2026/12/31/al-menos-23-muertos-en-un-accidente-de-autobus-en-el-este-de-turquia/) y nevaba con viento fuerte.\n\n**Las víctimas.** Viajaban 48 personas: 45 pasajeros y tres empleados. Los heridos son 25 o [26](https://www.haberler.com/3-sayfa/erzurum-valisi-barus-otobus-kazasinda-23-kisinin-20577447-haberi/), según la fuente. Con 48 ocupantes solo cuadra la primera cifra. Las autoridades no han dicho si había extranjeros.\n\n## Qué se investiga\n\nLa calzada tenía [hielo](https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25), según los medios locales. El gobernador apunta a que el accidente pudo deberse a una conducción que no se ajustó al estado de la vía y al tiempo. Es una primera valoración: él mismo ha dicho que la causa la fijarán los equipos de tráfico y la fiscalía.\n\nLa fiscalía ha puesto a [siete fiscales y tres peritos](https://www.ankaramasasi.com.tr/haber/2238369/erzurum-daki-otobus-faciasinda-7-savci-ve-3-bilirkisi-gorevlendirildi), especialistas en tráfico, mecánica y seguridad laboral. El Ministerio del Interior ha enviado además a [cinco inspectores](https://www.son.tv/faciaya-cifte-sorusturma-erzurumdaki-otobus-kazasi-icin-7-ek-savci-5-mufettis-ve-3-bilirkisi-gorevlendirildi/). La investigación sigue en curso.",
+ "campaign": null,
+ "date": "2026-12-31",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 203,
+ "event_date": "2026-12-31",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 40.3,
+  "lon": 41.55,
+  "place": "Tortum, Erzurum (Turquía)"
+ },
+ "id": "veintitres-muertos-autocar-turquia-ano-nuevo-e7rz",
+ "image": {
+  "alt": "Cruce de la carretera de Tortum con los desvíos a Oltu, Ardahan y Artvin, en la provincia turca de Erzurum (imagen de archivo)",
+  "credit": "Halis DURAN",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tortum_aksu_kap%C4%B1_-_panoramio.jpg",
+  "src": "img/cruce-carretera-tortum-artvin.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Fallecidos",
+   "source": "Gobernador de Erzurum, en AP, 31-12-2026",
+   "value": "Al menos 23"
+  },
+  {
+   "label": "Heridos",
+   "source": "Al Jazeera y Haberler, 31-12-2026",
+   "value": "25 o 26, según la fuente"
+  },
+  {
+   "label": "Ocupantes",
+   "source": "Demócrata, con datos de TRT, 31-12-2026",
+   "value": "48: 45 pasajeros y tres empleados"
+  },
+  {
+   "label": "Caída",
+   "source": "EFE, en Infobae, 31-12-2026",
+   "value": "Unos 50 metros"
+  }
+ ],
+ "key_fact": "Al menos 23 muertos y 25 heridos; viajaban 48 personas",
+ "kicker": "Seguridad vial · Autobús discrecional",
+ "kind": "noticia",
+ "medio": "tierra",
+ "menciones": [
+  {
+   "cta": "Cómo trabaja Movenbus con operadores y contratantes",
+   "estado": "retirada",
+   "exclusividad": "compartida",
+   "motivo": "subsector autobús; sección tierra; autobús (cabecera); autocar (cabecera); discrecional (cabecera); flotas",
+   "nombre": "Movenbus",
+   "origen": "automatica",
+   "posicion": "estandar",
+   "producto": "movenbus",
+   "propuesta_en": "2026-12-31T13:22+01:00",
+   "puntuacion": 10,
+   "texto": "Coordinar decenas de autocares de pymes distintas para un mismo contratante —un plan alternativo de transporte, una sustitución por obras, un gran evento— es el problema que resuelve Movenbus: una sola interlocución que agrupa operadores pequeños y medianos de toda España.",
+   "url": "https://movenbus.com?utm_source=moticias&utm_medium=contenido-patrocinado&utm_campaign=moticias-grupo-movenbus&utm_content=veintitres-muertos-autocar-turquia-ano-nuevo-e7rz",
+   "motivo_retirada": "noticia de un accidente con víctimas"
+  }
+ ],
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "Los tres peritos nombrados por la fiscalía tienen que aclarar qué pasó. No se ha dado fecha para sus conclusiones.",
+ "origen": "gestor",
+ "published_at": "2026-12-31T13:22:00+01:00",
+ "published_time": "13:22",
+ "reg_kind": null,
+ "relevance": "ALTA",
+ "relevance_for": "Operadores de autobús discrecional y turístico, agencias que contratan circuitos por carretera en el extranjero y responsables de seguridad de flotas.",
+ "review_note": "Rutinaria: no se ha encontrado un comunicado oficial enlazable; se apoya en agencias y medios que coinciden y citan al gobernador, a la fiscalía y al Ministerio del Interior turco. No se nombra a la empresa ni al conductor.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Un autocar con 48 personas cae por un barranco en Erzurum, en el este de Turquía. Hay al menos 23 muertos. Qué se sabe del viaje y de la investigación.",
+ "seo_title": "Accidente de autocar en Turquía: 23 muertos",
+ "sources": [
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "AP, en KSL",
+   "published": "2026-12-31",
+   "title": "Bus crash on highway in eastern Turkey kills 23 people and injures 26, state media reports (en inglés)",
+   "url": "https://www.ksl.com/article/51655697/bus-crash-on-highway-in-eastern-turkey-kills-23-people-and-injures-26-state-media-reports"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "EFE, en Infobae",
+   "published": "2026-12-31",
+   "title": "Al menos 23 muertos en un accidente de autobús en el este de Turquía",
+   "url": "https://www.infobae.com/america/agencias/2026/12/31/al-menos-23-muertos-en-un-accidente-de-autobus-en-el-este-de-turquia/"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Al Jazeera",
+   "published": "2026-12-31",
+   "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25 (en inglés)",
+   "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Demócrata",
+   "published": "2026-12-31",
+   "title": "Un autobús turístico cae por un barranco en Turquía y deja al menos 23 muertos y 25 heridos",
+   "url": "https://www.democrata.es/internacional/un-autobus-turistico-cae-por-un-barranco-en-turquia-y-deja-al-menos-23-muertos-y-25-heridos/"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Haberler",
+   "published": "2026-12-31",
+   "title": "Erzurum Valisi Baruş, otobüs kazasında 23 kişinin öldüğünü, 26 yaralı olduğunu söyledi (en turco)",
+   "url": "https://www.haberler.com/3-sayfa/erzurum-valisi-barus-otobus-kazasinda-23-kisinin-20577447-haberi/"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Ankara Masası",
+   "published": "2026-12-31",
+   "title": "Erzurum'daki otobüs faciasında 7 savcı ve 3 bilirkişi görevlendirildi (en turco)",
+   "url": "https://www.ankaramasasi.com.tr/haber/2238369/erzurum-daki-otobus-faciasinda-7-savci-ve-3-bilirkisi-gorevlendirildi"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Son TV",
+   "published": "2026-12-31",
+   "title": "Erzurum'daki otobüs kazası için 7 ek savcı, 5 müfettiş ve 3 bilirkişi görevlendirildi (en turco)",
+   "url": "https://www.son.tv/faciaya-cifte-sorusturma-erzurumdaki-otobus-kazasi-icin-7-ek-savci-5-mufettis-ve-3-bilirkisi-gorevlendirildi/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "autobus",
+ "subsector": "autobús",
+ "subtitle": "Llevaba 48 ocupantes de Diyarbakir a Tiflis y cayó unos 50 metros en una carretera de montaña con nieve y hielo. La causa se investiga",
+ "summary": "Un autocar turístico cayó de madrugada unos 50 metros junto a la carretera entre Erzurum y Tortum, en el este de Turquía. Han muerto al menos 23 de sus 48 ocupantes y hay al menos 25 heridos. Iba a Tiflis, en Georgia, para celebrar el Año Nuevo. La fiscalía y el Ministerio del Interior investigan.",
+ "tags": [
+  "accidentes de autobús",
+  "autobús discrecional",
+  "transporte turístico",
+  "seguridad vial",
+  "Turquía",
+  "vialidad invernal"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "seguridad"
+ ],
+ "territorios": [
+  "internacional"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-31",
+   "text": "El autocar cae por un barranco hacia las 2.30, hora local; la fiscalía abre una investigación"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Mueren al menos 23 personas al despeñarse en Turquía un autocar que iba a una fiesta de Año Nuevo",
+ "why": "Era un viaje organizado, de noche, en invierno y por montaña: el tipo de servicio en el que pesa la decisión de salir, parar o cambiar de ruta. Lo que concluyan los peritos sobre la vía, el vehículo y la conducción interesa a cualquier empresa que haga circuitos."
+}
