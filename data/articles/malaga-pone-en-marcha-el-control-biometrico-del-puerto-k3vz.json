@@ -1,0 +1,159 @@
+{
+ "actors": "La Autoridad Portuaria de Málaga, la Policía Nacional y la unión de empresas Inetum España e Irium.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "El puerto de Málaga [ha puesto en funcionamiento](https://www.teleprensa.com/andalucia/malaga/puerto-pone-funcionamiento-sistema-europeo-reforzar-control-fronterizo-pasajeros/202612301312342591289.html) el sistema europeo de entradas y salidas, conocido por sus siglas inglesas, EES. Lo comunicó el 30 de diciembre la Autoridad Portuaria, sin precisar desde qué día funciona. El sistema registra la cara y las huellas de los viajeros de fuera de la UE que vienen para estancias cortas, de hasta 90 días, y [sustituye el sello en el pasaporte](https://alsoldelacosta.com/el-puerto-de-malaga-aplica-el-sistema-europeo-para-reforzar-el-control-fronterizo-de-pasajeros/).\n\n**Los equipos.** Las terminales de cruceros y ferris tienen 42 quioscos de registro, 12 puertas automáticas, nueve tabletas de verificación, cuatro de registro y cinco cabinas más. Doce de los quioscos van [en contenedores](https://malagaport.eu/en/el-puerto-de-malaga-refuerza-el-control-fronterizo-con-la-implantacion-del-sistema-europeo-entry-exit-system-ees/).\n\n**El contrato.** Lo ejecuta la unión de empresas formada por Inetum España e Irium Soluciones y Sistemas. Cuesta [1.831.035,58 euros más IVA](https://malagaport.eu/en/el-puerto-de-malaga-refuerza-el-control-fronterizo-con-la-implantacion-del-sistema-europeo-entry-exit-system-ees/), que paga el fondo europeo de fronteras y visados. De esa cantidad, 1.274.045,22 euros son para comprar e instalar los equipos. Los otros 556.990,36 cubren tres años de mantenimiento y de personal auxiliar, que trabaja bajo la supervisión de la Policía Nacional.\n\n## Los puertos, los últimos\n\nEl sistema arrancó en España el 12 de octubre de 2025. Interior fijó el orden: [primero los aeropuertos, después las fronteras terrestres y al final los puertos](https://www.interior.gob.es/opencms/es/detalle/articulo/La-Union-Europea-activa-su-nuevo-sistema-de-control-de-fronteras-el-12-de-octubre/). La Comisión Europea lo dio por [plenamente operativo el 10 de abril de 2026](https://home-affairs.ec.europa.eu/news/entryexit-system-ees-fully-operational-2026-04-10_en).\n\nEl puerto de Málaga firmó en julio de 2024 el convenio con la Secretaría de Estado de Seguridad. En octubre de 2025 anunció el contrato, con [seis meses para entregar los equipos y ponerlos en marcha](https://malagaport.eu/en/el-puerto-de-malaga-refuerza-el-control-fronterizo-con-la-implantacion-del-sistema-europeo-entry-exit-system-ees/).\n",
+ "campaign": null,
+ "date": "2026-12-31",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 201,
+ "event_date": "2026-12-30",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 36.712,
+  "lon": -4.415,
+  "place": "Puerto de Málaga"
+ },
+ "id": "malaga-pone-en-marcha-el-control-biometrico-del-puerto-k3vz",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Inversión",
+   "source": "Autoridad Portuaria de Málaga, 2-10-2025",
+   "value": "1.831.035,58 € más IVA"
+  },
+  {
+   "label": "Equipos e instalación",
+   "source": "Autoridad Portuaria de Málaga, 2-10-2025",
+   "value": "1.274.045,22 €"
+  },
+  {
+   "label": "Quioscos de registro",
+   "source": "Teleprensa, 30-12-2026",
+   "value": "42"
+  },
+  {
+   "label": "Puertas automáticas",
+   "source": "Teleprensa, 30-12-2026",
+   "value": "12"
+  }
+ ],
+ "key_fact": "42 quioscos y 12 puertas automáticas por 1,83 millones de euros más IVA",
+ "kicker": "Puertos · Control de fronteras",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos",
+  "pasaje-ferris"
+ ],
+ "next": "El contrato incluye tres años de mantenimiento y de personal que ayuda a los viajeros. Falta ver los tiempos de paso con varios barcos a la vez.",
+ "origen": "gestor",
+ "published_at": "2026-12-31T09:17:00+01:00",
+ "published_time": "09:17",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Navieras de cruceros y ferris, terminales de pasajeros, agentes marítimos y otras autoridades portuarias.",
+ "review_note": "Los importes y el contrato proceden de la nota de la Autoridad Portuaria de octubre de 2025. La puesta en funcionamiento la recogen varios medios a partir de su comunicado del 30 de diciembre, que no hemos encontrado en su web.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "El puerto de Málaga pone en marcha el sistema europeo EES en cruceros y ferris: 42 quioscos y 12 puertas automáticas por 1,83 millones de euros.",
+ "seo_title": "Puerto de Málaga: 42 quioscos para el control biométrico",
+ "sources": [
+  {
+   "accessed": "2026-12-31",
+   "kind": "oficial",
+   "outlet": "Autoridad Portuaria de Málaga",
+   "published": "2025-10-02",
+   "title": "El Puerto de Málaga refuerza el control fronterizo con la implantación del sistema europeo Entry Exit System (EES)",
+   "url": "https://malagaport.eu/en/el-puerto-de-malaga-refuerza-el-control-fronterizo-con-la-implantacion-del-sistema-europeo-entry-exit-system-ees/"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "oficial",
+   "outlet": "Comisión Europea",
+   "published": "2026-04-10",
+   "title": "Entry/Exit System (EES) fully operational",
+   "url": "https://home-affairs.ec.europa.eu/news/entryexit-system-ees-fully-operational-2026-04-10_en"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "oficial",
+   "outlet": "Ministerio del Interior",
+   "published": "2025-09-25",
+   "title": "La Unión Europea activa su nuevo sistema de control de fronteras el 12 de octubre",
+   "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/La-Union-Europea-activa-su-nuevo-sistema-de-control-de-fronteras-el-12-de-octubre/"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Teleprensa",
+   "published": "2026-12-30",
+   "title": "El Puerto pone en funcionamiento el sistema europeo para reforzar el control fronterizo de pasajeros",
+   "url": "https://www.teleprensa.com/andalucia/malaga/puerto-pone-funcionamiento-sistema-europeo-reforzar-control-fronterizo-pasajeros/202612301312342591289.html"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Al Sol de la Costa",
+   "published": "2026-12-30",
+   "title": "El Puerto de Málaga aplica el sistema europeo para reforzar el control fronterizo de pasajeros",
+   "url": "https://alsoldelacosta.com/el-puerto-de-malaga-aplica-el-sistema-europeo-para-reforzar-el-control-fronterizo-de-pasajeros/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "42 quioscos y 12 puertas automáticas sustituyen el sello en el pasaporte. Cuesta 1,83 millones, con fondos europeos",
+ "summary": "El puerto de Málaga ha puesto en marcha el sistema europeo de entradas y salidas (EES) en sus terminales de cruceros y ferris, según comunicó el 30 de diciembre. Los viajeros de fuera de la UE registran la cara y las huellas en lugar de recibir un sello en el pasaporte. La inversión es de 1.831.035,58 euros más IVA, con fondos europeos.",
+ "tags": [
+  "puerto de Málaga",
+  "EES",
+  "control de fronteras",
+  "cruceros",
+  "ferris",
+  "Inetum",
+  "Policía Nacional"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras",
+  "seguridad"
+ ],
+ "territorios": [
+  "andalucia"
+ ],
+ "timeline": [
+  {
+   "date": "2024-07",
+   "text": "Convenio entre la Secretaría de Estado de Seguridad y el puerto de Málaga"
+  },
+  {
+   "date": "2025-10-02",
+   "text": "El puerto anuncia la firma del contrato"
+  },
+  {
+   "date": "2025-10-12",
+   "text": "El sistema empieza a aplicarse de forma progresiva"
+  },
+  {
+   "date": "2026-04-10",
+   "text": "La Comisión Europea lo da por plenamente operativo"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "El puerto de Málaga comunica la puesta en funcionamiento"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El puerto de Málaga pone en marcha el registro biométrico de cruceristas y viajeros de ferri",
+ "why": "El registro es obligatorio en las fronteras exteriores del espacio Schengen. Con él cambia el control de pasajeros en las terminales de cruceros y ferris, que en España han sido las últimas en recibirlo."
+}

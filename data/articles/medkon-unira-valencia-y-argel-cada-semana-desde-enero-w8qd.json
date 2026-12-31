@@ -1,0 +1,111 @@
+{
+ "actors": "La naviera turca Medkon Lines, la alemana Hapag-Lloyd y los puertos de Valencia y Argel.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "Medkon Lines abrirá en enero de 2027 una línea semanal de contenedores entre Valencia y Argel. El servicio se llama Spain-Algiers Express (SAX), no hace más escalas y [empieza el día 18 en Argel](https://elmercantil.com/2026/12/30/medkon-lines-lanza-servicio-valencia-argelia/) con el buque Medkon M. Otra publicación del sector sitúa también el arranque [a mediados de enero](https://blueconomy.com/it/trasporto-marittimo-e-logistica/armatori/africa-medkon-spagna-mar-nero/).\n\nEs una línea de aporte: lleva y recoge contenedores de las grandes rutas que paran en Valencia. Según El Mercantil, Medkon la pone en marcha [tras ganar un concurso](https://elmercantil.com/2026/12/30/medkon-lines-lanza-servicio-valencia-argelia/) para ese transporte entre los dos puertos, y Hapag-Lloyd ofrecerá también espacio.\n\n**El barco.** El Medkon M es de 2006, lleva bandera turca y puede cargar 404 contenedores de veinte pies, según el mismo medio, que cita a la consultora Alphaliner. La otra publicación, que cita a DynaLiners, habla de un barco de 110. No nos consta cuál de los dos datos es el bueno.\n\n**El contexto.** Medkon ya tuvo una línea entre Valencia, Túnez y Argel, que dejó de funcionar. Vuelve en un momento flojo: los contenedores llenos entre los puertos de Valencia y Argelia bajaron [un 11,08 % hasta noviembre](https://www.moticias.com/el-puerto-de-valencia-importa-mas-y-pierde-trasbordo-en-nov-b4hz/).\n",
+ "campaign": null,
+ "date": "2026-12-31",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 200,
+ "event_date": "2026-12-30",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 39.444,
+  "lon": -0.317,
+  "place": "Puerto de Valencia"
+ },
+ "id": "medkon-unira-valencia-y-argel-cada-semana-desde-enero-w8qd",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Frecuencia",
+   "source": "El Mercantil, 30-12-2026",
+   "value": "Semanal, sin escalas intermedias"
+  },
+  {
+   "label": "Inicio previsto",
+   "source": "El Mercantil, 30-12-2026, y Blueconomy, 29-12-2026",
+   "value": "Mediados de enero de 2027"
+  }
+ ],
+ "key_fact": "Línea semanal Valencia–Argel desde mediados de enero de 2027, con un solo barco",
+ "kicker": "Navieras · Contenedores",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "carga-maritima",
+  "puertos"
+ ],
+ "next": "El primer viaje está previsto con salida de Argel el día 18. Falta que la naviera publique el horario completo.",
+ "origen": "gestor",
+ "published_at": "2026-12-31T09:17:00+01:00",
+ "published_time": "09:17",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Transitarios, exportadores a Argelia, terminales y agentes marítimos de Valencia.",
+ "review_note": "No hemos encontrado una nota de la naviera ni del puerto. El servicio, su frecuencia y su inicio coinciden en dos medios especializados; el concurso, el buque y la participación de Hapag-Lloyd constan solo en uno. Las dos publicaciones dan una capacidad distinta para el barco.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "La naviera turca Medkon Lines unirá Valencia y Argel cada semana desde mediados de enero de 2027, con un solo barco y sin escalas intermedias.",
+ "seo_title": "Medkon abre una línea semanal Valencia–Argel en enero",
+ "sources": [
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "El Mercantil",
+   "published": "2026-12-30",
+   "title": "Medkon Lines lanza una nueva conexión entre Valencia y Argel para 2027",
+   "url": "https://elmercantil.com/2026/12/30/medkon-lines-lanza-servicio-valencia-argelia/"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Blueconomy",
+   "published": "2026-12-29",
+   "title": "Dopo il Nord Africa, Medkon cresce in Spagna e Mar Nero",
+   "url": "https://blueconomy.com/it/trasporto-marittimo-e-logistica/armatori/africa-medkon-spagna-mar-nero/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "maritimo",
+ "subsector": "marítimo",
+ "subtitle": "Un solo barco, sin más escalas, para contenedores que enlazan con las grandes rutas. Hapag-Lloyd también venderá espacio",
+ "summary": "La naviera turca Medkon Lines abrirá a mediados de enero de 2027 una línea semanal de contenedores entre Valencia y Argel, sin escalas intermedias. La cubrirá un solo barco. Según la prensa especializada, llega tras ganar un concurso para mover contenedores entre los dos puertos, y Hapag-Lloyd venderá también espacio a bordo.",
+ "tags": [
+  "Medkon Lines",
+  "Hapag-Lloyd",
+  "puerto de Valencia",
+  "Argel",
+  "Argelia",
+  "contenedores"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "comunidad-valenciana"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-29",
+   "text": "Primera información publicada sobre la línea"
+  },
+  {
+   "date": "2027-01-18",
+   "text": "Salida prevista del primer viaje, desde Argel"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "La naviera turca Medkon unirá Valencia y Argel cada semana desde mediados de enero",
+ "why": "Añade una salida fija entre Valencia y Argel, justo cuando el tráfico del puerto con Argelia cae."
+}

@@ -49,6 +49,9 @@
  "kind": "noticia",
  "medio": "tierra",
  "modo": "logistica",
+ "modos": [
+  "mercancias-carretera"
+ ],
  "next": "El primer paro de enero es el lunes 4. Hasta entonces queda convocado el del 30 de diciembre. No nos consta una nueva reunión.",
  "origen": "gestor",
  "published_at": "2026-12-28T17:20:19+01:00",

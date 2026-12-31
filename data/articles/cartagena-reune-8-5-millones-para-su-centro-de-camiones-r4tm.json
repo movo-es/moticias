@@ -1,0 +1,156 @@
+{
+ "actors": "La Autoridad Portuaria de Cartagena, el Gobierno de la Región de Murcia, el Consorcio del Depósito Franco y la patronal Froet.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "El futuro centro de transportes de Cartagena tiene ya 8,5 millones de euros comprometidos, pero no una fecha de obra. La presidenta de la patronal murciana del transporte (Froet), Mercedes Pérez Sánchez, calificó de avance importante las aportaciones del puerto y del Gobierno regional en la [asamblea del 29 de diciembre](https://www.diariodelpuerto.com/maritimo/el-futuro-centro-de-transportes-de-cartagena-avanza-en-su-financiacion-con-el-respaldo-del-puerto-y-la-region-GD27175542).\n\n**El dinero.** El consejo de la Autoridad Portuaria aprobó el 14 de diciembre [4 millones, a pagar en dos partes iguales en 2026 y 2027](https://www.cartagenaactualidad.com/actualidad/puerto-comunidad-aportan-85-millones-impulsar-centro-transportes-zal-camachos/20261214133228234362.html). El Gobierno de la Región de Murcia había aprobado [4,5 millones en noviembre](https://www.cadenadesuministro.es/transporte-carretera/murcia-destinara-45-millones-euros-obras-centro-transportes-zal-camachos_1519653_102.html). Todo va al Consorcio del Depósito Franco, el organismo que promueve el centro. Con esta aportación, el puerto sube [del 37,19 % al 43,91 %](https://www.lareferencia.net/2026/12/14/el-puerto-de-cartagena-destina-cuatro-millones-de-euros-al-centro-de-transportes-de-los-69ef855ff7/) en el fondo del consorcio.\n\n**Las plazas.** El centro estará en Los Camachos, dentro de la zona logística prevista para el puerto. La primera fase ocupa 65.000 metros cuadrados y ofrece [227 plazas](https://www.murcia.com/cartagena/noticias/2026/12/15-4-millones-del-puerto-se-suman-a-los-4-5-de-la-carm-para-el-impulso-definitivo-al-centro-de.asp). El proyecto completo llega a 117.424 metros cuadrados y 509 plazas. Hoy, el aparcamiento de Santa Lucía tiene 110 y está lleno.\n\n## Lo que falta\n\nEn suelo, estudios y explanación se han gastado o comprometido 5,3 millones. Terminar la primera fase pide [otros 11,3 millones](https://www.cartagenaactualidad.com/actualidad/puerto-comunidad-aportan-85-millones-impulsar-centro-transportes-zal-camachos/20261214133228234362.html). Las informaciones publicadas no aclaran si los 8,5 millones cuentan dentro de esa cifra.\n\nLa parcela ya está explanada. El consorcio debe licitar primero los firmes, las redes, la electricidad y el cierre; después, el edificio con talleres, lavadero, oficinas y básculas. No consta calendario. Froet ya avisó en junio de 2025 de los retrasos y de que [unas 200 plazas eran insuficientes](https://www.diariodetransporte.com/carretera/mercancias/el-gobierno-de-murcia-destina-45-millones-al-nuevo-centro-de-transportes-de-cartagena/).\n",
+ "campaign": null,
+ "date": "2026-12-31",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 199,
+ "event_date": "2026-12-29",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 37.65,
+  "lon": -0.96,
+  "place": "Los Camachos, Cartagena"
+ },
+ "id": "cartagena-reune-8-5-millones-para-su-centro-de-camiones-r4tm",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Aportación del puerto",
+   "source": "Cartagena Actualidad, 14-12-2026",
+   "value": "4 M€ (2 en 2026 y 2 en 2027)"
+  },
+  {
+   "label": "Aportación de la Región de Murcia",
+   "source": "Cadena de Suministro, 16-11-2026",
+   "value": "4,5 M€"
+  },
+  {
+   "label": "Plazas de la primera fase",
+   "source": "murcia.com, 15-12-2026",
+   "value": "227, en 65.000 m²"
+  },
+  {
+   "label": "Pendiente para la primera fase",
+   "source": "Cartagena Actualidad, 14-12-2026",
+   "value": "11,3 M€"
+  }
+ ],
+ "key_fact": "8,5 millones comprometidos y 227 plazas en la primera fase; las obras, sin fecha",
+ "kicker": "Logística · Aparcamiento de camiones",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "logistica",
+ "modos": [
+  "mercancias-carretera"
+ ],
+ "next": "El Consorcio del Depósito Franco tiene que licitar firmes, redes, electricidad y cierre del recinto. El edificio de servicios irá después.",
+ "origen": "gestor",
+ "published_at": "2026-12-31T09:17:00+01:00",
+ "published_time": "09:17",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Transportistas, cargadores y operadores logísticos que trabajan con el puerto de Cartagena.",
+ "review_note": "No hemos encontrado la nota original del puerto ni la del Gobierno regional. Las cifras coinciden en varios medios, que las atribuyen a la Autoridad Portuaria y al Ayuntamiento de Cartagena.",
+ "risk": "rutinaria",
+ "section": "logistica",
+ "seo_description": "El puerto de Cartagena y la Región de Murcia suman 8,5 millones para el centro de transportes de Los Camachos: 227 plazas de camión y obras sin fecha.",
+ "seo_title": "Centro de transportes de Cartagena: 8,5 millones y 227 plazas",
+ "sources": [
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Diario del Puerto",
+   "published": "2026-12-30",
+   "title": "El futuro Centro de Transportes de Cartagena avanza en su financiación con el respaldo del Puerto y la Región",
+   "url": "https://www.diariodelpuerto.com/maritimo/el-futuro-centro-de-transportes-de-cartagena-avanza-en-su-financiacion-con-el-respaldo-del-puerto-y-la-region-GD27175542"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Cartagena Actualidad",
+   "published": "2026-12-14",
+   "title": "El Puerto y la Comunidad aportan 8,5 millones para impulsar el Centro de Transportes de la ZAL de Los Camachos",
+   "url": "https://www.cartagenaactualidad.com/actualidad/puerto-comunidad-aportan-85-millones-impulsar-centro-transportes-zal-camachos/20261214133228234362.html"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "murcia.com",
+   "published": "2026-12-15",
+   "title": "4 millones del Puerto se suman a los 4,5 de la CARM para el impulso definitivo al Centro de Transportes de la ZAL de Los Camachos",
+   "url": "https://www.murcia.com/cartagena/noticias/2026/12/15-4-millones-del-puerto-se-suman-a-los-4-5-de-la-carm-para-el-impulso-definitivo-al-centro-de.asp"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "La Referencia",
+   "published": "2026-12-14",
+   "title": "El Puerto de Cartagena destina cuatro millones de euros al Centro de Transportes de Los Camachos",
+   "url": "https://www.lareferencia.net/2026/12/14/el-puerto-de-cartagena-destina-cuatro-millones-de-euros-al-centro-de-transportes-de-los-69ef855ff7/"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Cadena de Suministro",
+   "published": "2026-11-16",
+   "title": "Murcia destinará 4,5 millones de euros a las obras del centro de transportes de la ZAL de Los Camachos",
+   "url": "https://www.cadenadesuministro.es/transporte-carretera/murcia-destinara-45-millones-euros-obras-centro-transportes-zal-camachos_1519653_102.html"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Diario de Transporte",
+   "published": "2026-11-12",
+   "title": "Murcia destina 4,5 millones al nuevo centro de transportes de Cartagena",
+   "url": "https://www.diariodetransporte.com/carretera/mercancias/el-gobierno-de-murcia-destina-45-millones-al-nuevo-centro-de-transportes-de-cartagena/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "logistica-tierra",
+ "subsector": "carretera",
+ "subtitle": "El puerto pone 4 millones y la Región de Murcia 4,5. La primera fase tendrá 227 plazas y terminarla pide otros 11,3 millones",
+ "summary": "El centro de transportes de Los Camachos, en Cartagena, tiene comprometidos 8,5 millones de euros: 4 de la Autoridad Portuaria y 4,5 de la Región de Murcia. La patronal regional del transporte, Froet, destacó ese avance en su asamblea del 29 de diciembre. La primera fase prevé 227 plazas para camiones, el doble que el aparcamiento actual. No hay fecha publicada para licitar las obras.",
+ "tags": [
+  "Autoridad Portuaria de Cartagena",
+  "Los Camachos",
+  "Froet",
+  "aparcamiento de camiones",
+  "Consorcio del Depósito Franco",
+  "puerto de Cartagena"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras"
+ ],
+ "territorios": [
+  "murcia"
+ ],
+ "timeline": [
+  {
+   "date": "2026-11-12",
+   "text": "El Gobierno de la Región de Murcia aprueba 4,5 millones"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "La Autoridad Portuaria de Cartagena aprueba 4 millones"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "Asamblea de Froet"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Cartagena reúne 8,5 millones para su centro de camiones, sin fecha todavía para las obras",
+ "why": "El aparcamiento de camiones de Santa Lucía tiene 110 plazas y está lleno. El centro daría sitio para parar y servicios al transportista que trabaja con el puerto."
+}
