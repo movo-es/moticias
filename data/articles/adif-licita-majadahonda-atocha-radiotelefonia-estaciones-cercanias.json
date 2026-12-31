@@ -5,6 +5,8 @@
  "date": "2026-11-04",
  "event_date": "2026-10-29",
  "featured": 0,
+ "fecha_limite": "2026-11-23",
+ "fiabilidad": "primaria",
  "geo": {
   "lat": 40.4729,
   "lon": -3.8722,
@@ -19,6 +21,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:UT_446_en_Majadahonda.jpg",
   "src": "img/cercanias-446-majadahonda.jpg"
  },
+ "importancia": 3,
+ "importancia_agente": 3,
  "key_data": [
   {
    "label": "Valor estimado conjunto de las cinco licitaciones",
@@ -64,6 +68,11 @@
  "key_fact": "Cinco licitaciones por 9,87 millones de euros en una semana",
  "kicker": "Licitaciones · Cercanías",
  "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
  "next": "Los plazos de ofertas se escalonan del 23 de noviembre de 2026 al 12 de febrero de 2027. Los proyectos de Majadahonda y La Serna tienen 33 y 30 meses de duración, por lo que, si se cumplen los plazos, sus obras no podrían licitarse antes de 2029 y no tienen financiación de obra publicada. Nanclares y La Garriga son obras con ejecución de 12 y 9 meses tras la formalización.",
  "published_at": "2026-11-04T07:30:00+01:00",
  "published_time": "07:30",
@@ -71,6 +80,7 @@
  "relevance_for": "Ingenierías de proyectos ferroviarios, constructoras clasificadas en estructuras y tendido de vía, proveedores de comunicaciones tren-tierra, ayuntamientos de Majadahonda, Fuenlabrada, Iruña de Oca y La Garriga, y usuarios de las líneas C-7 y C-10 (Majadahonda), C-5 (La Serna), del nudo de Atocha, del servicio regional Vitoria–Miranda y de la R3.",
  "revised_at": "2026-11-04T16:25:00+01:00",
  "section": "licitaciones",
+ "seo_title": "Adif licita cinco contratos: Majadahonda, Atocha y La Serna",
  "sources": [
   {
    "accessed": "2026-11-04",
@@ -169,11 +179,23 @@
    "url": "https://naciodigital.cat/latorredelpalau/societat/adif-destinara-659-milions-deuros-per-desdoblar-lr3-entre-parets-i-la-garriga.html"
   }
  ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
  "subsector": "ferrocarril",
  "subtitle": "Cinco contratos por 9,87 M€ en una semana: Majadahonda (1,06 M€), radiotelefonía de Atocha (0,84 M€), La Serna en Fuenlabrada (1,2 M€), Nanclares-Langraiz (3,83 M€) y La Garriga (2,94 M€)",
  "summary": "Entre el 23 y el 29 de octubre Adif publicó en el BOE una serie de licitaciones centradas en estaciones de Cercanías y red convencional: la redacción del anteproyecto global y los proyectos de construcción para remodelar la estación de Majadahonda y su aparcamiento (1.063.750 euros, 33 meses, ofertas hasta el 12 de febrero de 2027); el suministro e instalación de radiotelefonía tren-tierra en el entorno de Atocha Cercanías (838.152,99 euros, hasta el 23 de noviembre); la adaptación del proyecto de reforma integral de La Serna, en Fuenlabrada (1.198.576,85 euros, hasta el 14 de enero de 2027); el nuevo cruce a distinto nivel y la accesibilidad en Nanclares-Langraiz, en Álava (3.833.145,28 euros, hasta el 25 de noviembre); y la prolongación de la vía 4 en La Garriga, en Barcelona (2.940.211,66 euros, hasta el 27 de noviembre).",
  "tags": [
   "ferrocarril"
+ ],
+ "temas": [
+  "concesiones",
+  "infraestructuras"
+ ],
+ "territorios": [
+  "madrid",
+  "pais-vasco",
+  "cataluna",
+  "estado"
  ],
  "timeline": [
   {
@@ -217,28 +239,7 @@
    "text": "Apertura de la oferta económica de Majadahonda"
   }
  ],
- "title": "Adif saca a concurso la remodelación de Majadahonda y la radiotelefonía de Atocha Cercanías",
- "why": "Son contratos pequeños frente a la alta velocidad, pero describen dónde se juega la calidad diaria de las Cercanías: accesibilidad, pasos a distinto nivel, comunicaciones y aparcamientos disuasorios. La radiotelefonía de Atocha toca el nudo por el que pasan ocho líneas de Cercanías; el anuncio no precisa la tecnología. En Majadahonda el pliego vuelve sobre un aparcamiento de 1.060 plazas construido en 1991.",
- "modo": "tierra",
- "submodo": "ferrocarril",
- "temas": [
-  "concesiones",
-  "infraestructuras"
- ],
- "territorios": [
-  "madrid",
-  "pais-vasco",
-  "cataluna",
-  "estado"
- ],
  "tipo_contenido": "noticia",
- "status": "publicado",
- "medio": "tierra",
- "modos": [
-  "tren-viajeros"
- ],
- "importancia_agente": 3,
- "fiabilidad": "primaria",
- "fecha_limite": "2026-11-23",
- "importancia": 3
+ "title": "Adif saca a concurso la remodelación de Majadahonda y la radiotelefonía de Atocha Cercanías",
+ "why": "Son contratos pequeños frente a la alta velocidad, pero describen dónde se juega la calidad diaria de las Cercanías: accesibilidad, pasos a distinto nivel, comunicaciones y aparcamientos disuasorios. La radiotelefonía de Atocha toca el nudo por el que pasan ocho líneas de Cercanías; el anuncio no precisa la tecnología. En Majadahonda el pliego vuelve sobre un aparcamiento de 1.060 plazas construido en 1991."
 }

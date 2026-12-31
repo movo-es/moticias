@@ -1,84 +1,65 @@
 {
- "id": "mover-un-camion-articulado-cuesta-183-992-euros-al-ano-un-b9ts",
- "date": "2026-12-30",
- "published_at": "2026-12-30T08:24:00+01:00",
- "published_time": "08:24",
- "status": "publicado",
- "kind": "noticia",
- "tipo_contenido": "noticia",
- "origen": "gestor",
+ "actors": "FVET, Ministerio de Transportes y Movilidad Sostenible, empresas de transporte y cargadores.",
+ "amount": null,
  "author": "G. Jordan",
  "author_role": "Redactor responsable",
- "featured": 0,
- "campaign": null,
- "deadline": null,
- "fecha_limite": null,
- "doc_ref": null,
- "amount": null,
  "authority": null,
- "reg_kind": null,
- "event_date": null,
- "risk": "rutinaria",
- "taxonomia_manual": true,
- "image": null,
- "title": "Un camión articulado cuesta 183.992 euros al año, un 15,7 % más que en 2025",
+ "body_md": "Tener en marcha un camión articulado de carga general costaba 183.992 euros al año en octubre de 2026. Son 24.899 más que un año antes, un 15,7 %. Los datos son del Observatorio de Costes del Ministerio de Transportes y los ha difundido FVET, la federación valenciana de empresarios del transporte, [en un aviso sobre la subida](https://www.diariodelpuerto.com/carretera/fvet-alerta-de-un-incremento-de-los-costes-del-transporte-por-carretera-de-hasta-el-172-FC27169927).\n\nEl [17,2 % que encabeza el aviso](https://www.logisticaprofesional.com/texto-diario/mostrar/6148189/costes-explotacion-camiones-aumentan-hasta-172-ano) corresponde a los articulados frigoríficos, que cuestan 200.969 euros al año. El articulado que hace transporte internacional sube un 15,9 %, hasta 262.594 euros, y el portacontenedores, un 15,2 %, hasta 160.287.\n\n## Un tercio es gasóleo\n\nEl combustible supone 63.194 euros al año en el articulado de carga general, el 34,3 % de su coste. La subida se ha acelerado: solo entre julio y octubre, ese camión se encareció [un 7,7 %](https://nexotrans.com/los-costes-del-transporte-por-carretera-observa-un-crecimiento-llegando-hasta-un-172-en-un-ano/).\n\n## Qué pide la patronal\n\nFVET reclama que se aplique de verdad la revisión del precio del transporte según el gasóleo, obligatoria en los casos que marca la ley, y ayudas directas para las empresas con problemas de tesorería. Lo pide su presidente, Carlos Prades.\n",
+ "campaign": null,
+ "date": "2026-12-30",
+ "deadline": null,
+ "doc_ref": null,
  "encargo_gestor": 184,
- "kicker": "Mercancías por carretera · Costes",
- "section": "tierra",
- "subsector": "mercancías",
- "medio": "tierra",
- "modo": "logistica",
- "submodo": "mercancias-carretera",
- "modos": [
-  "mercancias-carretera"
- ],
- "temas": [
-  "empresas"
- ],
- "territorios": [
-  "estado",
-  "comunidad-valenciana"
- ],
- "importancia": 3,
- "importancia_agente": 3,
- "relevance": "MEDIA",
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": null,
  "fiabilidad": "secundaria",
  "geo": {
   "lat": 39.47,
   "lon": -0.38,
   "place": "Valencia"
  },
- "subtitle": "El frigorífico es el que más sube, un 17,2 %, según los datos del Ministerio que difunde la patronal valenciana FVET",
- "summary": "Tener en marcha un articulado de carga general costaba 183.992 euros al año en octubre, casi 25.000 más que un año antes. El gasóleo es el 34,3 % de ese coste. La patronal valenciana FVET pide que se aplique la revisión del precio del transporte según el combustible.",
- "key_fact": "183.992 euros al año cuesta un articulado de carga general, un 15,7 % más que en octubre de 2025",
- "body_md": "Tener en marcha un camión articulado de carga general costaba 183.992 euros al año en octubre de 2026. Son 24.899 más que un año antes, un 15,7 %. Los datos son del Observatorio de Costes del Ministerio de Transportes y los ha difundido FVET, la federación valenciana de empresarios del transporte, [en un aviso sobre la subida](https://www.diariodelpuerto.com/carretera/fvet-alerta-de-un-incremento-de-los-costes-del-transporte-por-carretera-de-hasta-el-172-FC27169927).\n\nEl [17,2 % que encabeza el aviso](https://www.logisticaprofesional.com/texto-diario/mostrar/6148189/costes-explotacion-camiones-aumentan-hasta-172-ano) corresponde a los articulados frigoríficos, que cuestan 200.969 euros al año. El articulado que hace transporte internacional sube un 15,9 %, hasta 262.594 euros, y el portacontenedores, un 15,2 %, hasta 160.287.\n\n## Un tercio es gasóleo\n\nEl combustible supone 63.194 euros al año en el articulado de carga general, el 34,3 % de su coste. La subida se ha acelerado: solo entre julio y octubre, ese camión se encareció [un 7,7 %](https://nexotrans.com/los-costes-del-transporte-por-carretera-observa-un-crecimiento-llegando-hasta-un-172-en-un-ano/).\n\n## Qué pide la patronal\n\nFVET reclama que se aplique de verdad la revisión del precio del transporte según el gasóleo, obligatoria en los casos que marca la ley, y ayudas directas para las empresas con problemas de tesorería. Lo pide su presidente, Carlos Prades.\n",
- "actors": "FVET, Ministerio de Transportes y Movilidad Sostenible, empresas de transporte y cargadores.",
- "relevance_for": "Empresas de transporte de mercancías, autónomos del camión, cargadores y operadores logísticos que negocian tarifas para 2027.",
- "why": "Es la referencia con la que transportistas y cargadores pueden comparar sus tarifas. Quien no haya revisado el precio en un año asume una subida de costes de más del 15 %.",
- "next": "Las empresas negocian ahora los precios de 2027. La próxima actualización del Observatorio dirá si la subida sigue.",
+ "id": "mover-un-camion-articulado-cuesta-183-992-euros-al-ano-un-b9ts",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
  "key_data": [
   {
    "label": "Articulado de carga general",
-   "value": "183.992 euros al año (+15,7 %)",
-   "source": "Observatorio de Costes, octubre de 2026, citado por FVET"
+   "source": "Observatorio de Costes, octubre de 2026, citado por FVET",
+   "value": "183.992 euros al año (+15,7 %)"
   },
   {
    "label": "Articulado frigorífico",
-   "value": "200.969 euros al año (+17,2 %)",
-   "source": "Observatorio de Costes, octubre de 2026, citado por FVET"
+   "source": "Observatorio de Costes, octubre de 2026, citado por FVET",
+   "value": "200.969 euros al año (+17,2 %)"
   },
   {
    "label": "Peso del gasóleo",
-   "value": "34,3 % del coste (63.194 euros)",
-   "source": "Observatorio de Costes, octubre de 2026, citado por FVET"
+   "source": "Observatorio de Costes, octubre de 2026, citado por FVET",
+   "value": "34,3 % del coste (63.194 euros)"
   }
  ],
- "timeline": [
-  {
-   "date": "2026-12-29",
-   "text": "FVET difunde los datos y avisa de la subida"
-  }
+ "key_fact": "183.992 euros al año cuesta un articulado de carga general, un 15,7 % más que en octubre de 2025",
+ "kicker": "Mercancías por carretera · Costes",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "logistica",
+ "modos": [
+  "mercancias-carretera"
  ],
+ "next": "Las empresas negocian ahora los precios de 2027. La próxima actualización del Observatorio dirá si la subida sigue.",
+ "origen": "gestor",
+ "published_at": "2026-12-30T08:24:00+01:00",
+ "published_time": "08:24",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Empresas de transporte de mercancías, autónomos del camión, cargadores y operadores logísticos que negocian tarifas para 2027.",
+ "review_note": "Las cifras son del Observatorio de Costes del Ministerio de Transportes con datos de octubre de 2026. No hemos podido abrir el documento original: las tomamos de tres medios que coinciden y que recogen el mismo aviso de FVET.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Camión articulado: 183.992 euros al año en octubre, un 15,7 % más; el gasóleo es el 34,3 %. La patronal valenciana FVET pide revisar precios por gasóleo",
+ "seo_title": "Cuánto cuesta un camión al año: 183.992 euros en 2026",
  "sources": [
   {
    "accessed": "2026-12-30",
@@ -105,6 +86,11 @@
    "url": "https://nexotrans.com/los-costes-del-transporte-por-carretera-observa-un-crecimiento-llegando-hasta-un-172-en-un-ano/"
   }
  ],
+ "status": "publicado",
+ "submodo": "mercancias-carretera",
+ "subsector": "mercancías",
+ "subtitle": "El frigorífico es el que más sube, un 17,2 %, según los datos del Ministerio que difunde la patronal valenciana FVET",
+ "summary": "Tener en marcha un articulado de carga general costaba 183.992 euros al año en octubre, casi 25.000 más que un año antes. El gasóleo es el 34,3 % de ese coste. La patronal valenciana FVET pide que se aplique la revisión del precio del transporte según el combustible.",
  "tags": [
   "FVET",
   "Observatorio de Costes",
@@ -113,7 +99,21 @@
   "camión",
   "tarifas del transporte"
  ],
- "seo_title": "Cuánto cuesta un camión al año: 183.992 euros en 2026",
- "seo_description": "Un articulado de carga general cuesta 183.992 euros al año, un 15,7 % más que en octubre de 2025. El frigorífico sube un 17,2 % y el gasóleo pesa un tercio.",
- "review_note": "Las cifras son del Observatorio de Costes del Ministerio de Transportes con datos de octubre de 2026. No hemos podido abrir el documento original: las tomamos de tres medios que coinciden y que recogen el mismo aviso de FVET."
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "estado",
+  "comunidad-valenciana"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-29",
+   "text": "FVET difunde los datos y avisa de la subida"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Un camión articulado cuesta 183.992 euros al año, un 15,7 % más que en 2025",
+ "why": "Es la referencia con la que transportistas y cargadores pueden comparar sus tarifas. Quien no haya revisado el precio en un año asume una subida de costes de más del 15 %."
 }

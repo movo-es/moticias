@@ -80,6 +80,20 @@
  ],
  "published_at": "2026-11-04T16:25:00+01:00",
  "published_time": "16:25",
+ "relacionadas": [
+  {
+   "id": "treinta-minutos-desde-2010-h7xa",
+   "titulo": "Treinta minutos desde 2010"
+  },
+  {
+   "id": "mar-fondo-contingencia-120-millones-residentes",
+   "titulo": "El Gobierno libera 120 millones del Fondo de Contingencia para el descuento de residentes"
+  },
+  {
+   "id": "descuentos-de-2027-el-boe-fija-un-20-en-abonos-un-50-joven-y-irhb",
+   "titulo": "Descuentos de 2027: el BOE fija un 20 % en abonos, un 50 % joven y 639 millones para comunidades y municipios"
+  }
+ ],
  "relevance": "ALTA",
  "review_note": "Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original.",
  "revisiones": [

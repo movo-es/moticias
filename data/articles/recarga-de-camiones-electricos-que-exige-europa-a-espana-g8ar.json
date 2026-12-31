@@ -71,6 +71,20 @@
  "origen": "gestor",
  "published_at": "2026-12-19T14:25:00+01:00",
  "published_time": "14:25",
+ "relacionadas": [
+  {
+   "id": "siete-sindicatos-convocan-huelga-indefinida-en-el-autobus-y-h8c2",
+   "titulo": "Siete sindicatos convocan huelga indefinida en el autobús y el camión desde el 15 de enero"
+  },
+  {
+   "id": "reforma-zonas-bajas-emisiones-real-decreto-1052-2022-reparto",
+   "titulo": "El Gobierno obliga a los ayuntamientos a demostrar que sus zonas de bajas emisiones restringen de verdad"
+  },
+  {
+   "id": "el-maquinista-por-decreto-el-conductor-por-expediente-95pp",
+   "titulo": "El maquinista por decreto, el conductor por expediente"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Empresas de transporte de mercancías y de autocares que estudian comprar vehículos eléctricos, operadores de recarga, áreas de servicio, distribuidoras eléctricas y administraciones titulares de carreteras.",
  "review_note": "Objetivos y excepciones: artículo 4 del Reglamento (UE) 2023/1804, leído en la edición española del diario oficial; la ficha del BOE no recoge cambios en ese artículo. La situación en España procede del borrador del marco nacional, con fecha de 9 de junio de 2026; no se ha encontrado la versión definitiva. El recuento de ACEA no lleva fecha en ese borrador, y el del observatorio europeo es de noviembre de 2025.",

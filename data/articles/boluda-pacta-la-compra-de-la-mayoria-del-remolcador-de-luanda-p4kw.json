@@ -49,6 +49,20 @@
  "published_at": "2026-12-30T09:24:00+01:00",
  "published_time": "09:24",
  "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "boluda-compra-el-mayor-operador-de-remolque-portuario-de-ucr-m8vx",
+   "titulo": "Boluda compra el mayor operador de remolque portuario de Ucrania con los puertos del mar Negro bajo ataque"
+  },
+  {
+   "id": "algeciras-tanger-med-roza-el-medio-millon-de-camiones-en-2026-ctcg",
+   "titulo": "La línea Algeciras–Tánger Med superará por primera vez el medio millón de camiones en un año"
+  },
+  {
+   "id": "gibraltar-encarga-a-msc-y-tallit-su-terminal-de-cruceros-j9vs",
+   "titulo": "Gibraltar firma con una filial de MSC y Tallit Alliance su nueva terminal de cruceros"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Navieras y consignatarios que hacen escala en Luanda, operadores de remolque y autoridades portuarias.",
  "review_note": "No hemos encontrado el comunicado en la web de Boluda. Los datos salen de tres medios que lo recogen y coinciden en lo esencial. El precio, el porcentaje, el vendedor y el número de remolcadores no aparecen en ninguno.",

@@ -8,6 +8,8 @@
  "doc_ref": "Expediente CNMC STP/DTSP/056/26",
  "event_date": "2026-10-13",
  "featured": 0,
+ "fecha_limite": "2026-11-16",
+ "fiabilidad": "primaria",
  "geo": {
   "lat": 40.4168,
   "lon": -3.7038,
@@ -22,6 +24,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:080_Edifici_CNMC,_c._Bol%C3%ADvia,_56_(Barcelona),_des_del_c._Badajoz.jpg",
   "src": "img/cnmc-sede-barcelona.jpg"
  },
+ "importancia": 3,
+ "importancia_agente": 3,
  "key_data": [
   {
    "label": "WACC antes de impuestos propuesto 2026",
@@ -67,6 +71,11 @@
  "key_fact": "WACC propuesto antes de impuestos: 7,20 % Renfe, 7,50 % Adif, 8,05 % resto (vigente: 7,33 %, 7,73 % y 8,17 %)",
  "kicker": "Regulación económica · Ferrocarril",
  "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
  "next": "El plazo de observaciones termina el 16 de noviembre de 2026 y las aportaciones serán públicas salvo indicación contraria. La Sala de Supervisión Regulatoria aprobará la referencia definitiva; en 2024 y 2025 lo hizo en noviembre. La resolución es recurrible ante la Audiencia Nacional. No fija tarifas: cada explotador decide las suyas y la CNMC usa el WACC para supervisarlas a posteriori.",
  "published_at": "2026-11-04T07:30:00+01:00",
  "published_time": "07:30",
@@ -75,6 +84,7 @@
  "relevance_for": "Empresas ferroviarias de viajeros y mercancías; explotadores de instalaciones de servicio, públicos y privados; inversores en terminales intermodales y talleres; asesores financieros que preparan planes de negocio ferroviarios y modelos de acceso a la red.",
  "revised_at": "2026-11-04T16:25:00+01:00",
  "section": "regulacion",
+ "seo_title": "CNMC propone bajar beneficio de instalaciones ferroviarias",
  "sources": [
   {
    "accessed": "2026-11-04",
@@ -157,12 +167,22 @@
    "url": "https://www.bolsamania.com/noticias/empresas/economiatransportes--la-cnmc-sube-las-tarifas-maximas-que-renfe-podra-cobrar-a-ouigo-por-el-uso-de-sus-talleres--21327469.html"
   }
  ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
  "subsector": "ferrocarril",
  "subtitle": "El expediente STP/DTSP/056/26 propone rebajar por primera vez la referencia: 7,20 % para Renfe, 7,50 % para Adif y 8,05 % para el resto de explotadores de estaciones, terminales y talleres; observaciones hasta el 16 de noviembre",
  "summary": "La CNMC tiene en consulta, del 13 de octubre al 16 de noviembre de 2026, la actualización del beneficio razonable que admite en los precios de las instalaciones de servicio ferroviarias (expediente STP/DTSP/056/26). Propone un WACC antes de impuestos del 7,20 % para Renfe, el 7,50 % para Adif y Adif AV y el 8,05 % para el resto, frente al 7,33 %, 7,73 % y 8,17 % vigentes desde noviembre de 2025. Es la primera rebaja de la serie y se debe a la caída de la beta de las comparables, que compensa la subida del bono español. La referencia aplica el artículo 101 de la Ley 38/2015.",
  "tags": [
   "ferrocarril",
   "consulta abierta"
+ ],
+ "temas": [
+  "regulacion",
+  "empresas"
+ ],
+ "territorios": [
+  "madrid",
+  "estado"
  ],
  "timeline": [
   {
@@ -198,26 +218,7 @@
    "text": "Resolución previsible de la Sala de Supervisión Regulatoria (sin fecha publicada)"
   }
  ],
- "title": "La CNMC consulta la referencia de beneficio razonable para instalaciones ferroviarias",
- "why": "El WACC es la vara con la que la CNMC comprueba, sobre las cuentas de los tres ejercicios anteriores, si los precios de estaciones, terminales y talleres superan el coste más un beneficio razonable, como exige el artículo 101 de la Ley 38/2015. Tras dos subidas consecutivas, la propuesta de 2026 baja las tres referencias entre 0,12 y 0,23 puntos. Afecta a los precios que Renfe Mantenimiento cobra a Ouigo e Iryo por sus talleres, en plena serie de conflictos de acceso resueltos por la CNMC.",
- "modo": "tierra",
- "submodo": "ferrocarril",
- "temas": [
-  "regulacion",
-  "empresas"
- ],
- "territorios": [
-  "madrid",
-  "estado"
- ],
  "tipo_contenido": "noticia",
- "status": "publicado",
- "medio": "tierra",
- "modos": [
-  "tren-viajeros"
- ],
- "importancia_agente": 3,
- "fiabilidad": "primaria",
- "fecha_limite": "2026-11-16",
- "importancia": 3
+ "title": "La CNMC consulta la referencia de beneficio razonable para instalaciones ferroviarias",
+ "why": "El WACC es la vara con la que la CNMC comprueba, sobre las cuentas de los tres ejercicios anteriores, si los precios de estaciones, terminales y talleres superan el coste más un beneficio razonable, como exige el artículo 101 de la Ley 38/2015. Tras dos subidas consecutivas, la propuesta de 2026 baja las tres referencias entre 0,12 y 0,23 puntos. Afecta a los precios que Renfe Mantenimiento cobra a Ouigo e Iryo por sus talleres, en plena serie de conflictos de acceso resueltos por la CNMC."
 }

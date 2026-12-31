@@ -107,6 +107,20 @@
  ],
  "published_at": "2026-11-04T16:25:00+01:00",
  "published_time": "16:25",
+ "relacionadas": [
+  {
+   "id": "transportes-licita-por-73-millones-el-autobus-madrid-valenci-jk8t",
+   "titulo": "Transportes licita por 73 millones el autobús Madrid–Valencia, tercer contrato del nuevo mapa concesional"
+  },
+  {
+   "id": "el-gobierno-aprueba-los-31-corredores-que-faltaban-del-mapa-q7ze",
+   "titulo": "El Gobierno aprueba los 31 corredores que faltaban del mapa del autobús, con 180 millones hasta 2041"
+  },
+  {
+   "id": "consulta-ce-simplificacion-transporte-carretera-omnibus",
+   "titulo": "Bruselas abre consulta sobre el ómnibus de simplificación del transporte por carretera"
+  }
+ ],
  "relevance": "ALTA",
  "review_note": "Publicada el 18-12-2026 por instrucción del editor jefe («Publica todos los pendientes»), con su fecha original.",
  "revisiones": [

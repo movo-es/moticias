@@ -9,6 +9,8 @@
  "doc_ref": "Expediente Aena SEG-399/2026; anuncio TED 756737-2026",
  "event_date": "2026-11-02",
  "featured": 0,
+ "fecha_limite": "2026-12-03",
+ "fiabilidad": "primaria",
  "geo": {
   "lat": 40.4983,
   "lon": -3.5676,
@@ -23,6 +25,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:France_Marseille_Provence_Airport_border_control.jpg",
   "src": "img/control-fronterizo-automatico-marsella.jpg"
  },
+ "importancia": 3,
+ "importancia_agente": 3,
  "key_data": [
   {
    "label": "Valor estimado",
@@ -68,6 +72,11 @@
  "key_fact": "27.163.955,76 € de valor estimado (13,17 M€ de presupuesto base) en 17 lotes; ofertas hasta el 3 de diciembre de 2026",
  "kicker": "Control de fronteras · Aéreo",
  "kind": "noticia",
+ "medio": "aire",
+ "modo": "aire",
+ "modos": [
+  "aeropuertos"
+ ],
  "next": "Ofertas hasta las 12:00 del 3 de diciembre de 2026 en la Plataforma de Contratación del Sector Público; apertura el 25 de enero de 2027. La adjudicación y el arranque no tienen fecha publicada, lo que pone en riesgo tener el servicio desplegado para la Semana Santa de 2027. Queda por aclarar cómo se cubre Málaga, ausente de los lotes.",
  "published_at": "2026-11-04T07:30:00+01:00",
  "published_time": "07:30",
@@ -76,6 +85,7 @@
  "relevance_for": "Empresas de servicios auxiliares aeroportuarios; aerolíneas con tráfico extracomunitario, en especial con Reino Unido; aeropuertos turísticos de Baleares, Canarias y Cataluña; turoperadores que gestionan tiempos de conexión y de llegada.",
  "revised_at": "2026-11-04T16:25:00+01:00",
  "section": "licitaciones",
+ "seo_title": "Aena licita apoyo al control de pasaportes por 27,2 millones",
  "sources": [
   {
    "accessed": "2026-11-04",
@@ -166,12 +176,24 @@
    "url": "https://alicanteplaza.es/el-aeropuerto-de-alicante-elche-busca-contratos-para-el-soporte-de-control-de-pasaportes-y-seguridad"
   }
  ],
+ "status": "publicado",
+ "submodo": "aeropuertos",
  "subsector": "aéreo",
  "subtitle": "Diecisiete lotes de doce meses prorrogables, con ofertas hasta el 3 de diciembre de 2026, para apoyar a Policía y Guardia Civil en el control fronterizo EES",
  "summary": "Aena publicó el 2 de noviembre de 2026 en el DOUE (TED 756737-2026) la licitación del servicio de apoyo a las Fuerzas y Cuerpos de Seguridad del Estado en el control de pasaportes del Sistema de Entradas y Salidas (EES), plenamente operativo desde el 10 de abril. El expediente SEG-399/2026 tiene un presupuesto base de 13,17 millones sin impuestos y un valor estimado de 27,16 millones con la prórroga, repartido en 17 lotes territoriales de doce meses. Madrid, con 7,26 millones, es el mayor; Málaga no figura. El precio es el único criterio. Ofertas hasta las 12:00 del 3 de diciembre; apertura el 25 de enero de 2027.",
  "tags": [
   "aéreo",
   "licitación"
+ ],
+ "temas": [
+  "concesiones",
+  "regulacion"
+ ],
+ "territorios": [
+  "madrid",
+  "andalucia",
+  "baleares",
+  "estado"
  ],
  "timeline": [
   {
@@ -211,28 +233,7 @@
    "text": "Apertura de ofertas (12:00)"
   }
  ],
- "title": "Aena licita por 27,2 millones auxiliares para el control de pasaportes del sistema EES",
- "why": "El EES sustituye el sellado manual por un registro biométrico que alarga cada paso por frontera, y desde el 6 de septiembre de 2026 ya no cabe la suspensión parcial que permitía el Reglamento (UE) 2025/1534. Sin esa válvula, la única respuesta a las colas es capacidad: más policías, que dependen de Interior, y personal auxiliar que ordene los flujos, que paga Aena. El contrato sustituye los encargos puente de 2026 por un servicio de doce meses en 17 aeropuertos.",
- "modo": "aire",
- "submodo": "aeropuertos",
- "temas": [
-  "concesiones",
-  "regulacion"
- ],
- "territorios": [
-  "madrid",
-  "andalucia",
-  "baleares",
-  "estado"
- ],
  "tipo_contenido": "noticia",
- "status": "publicado",
- "medio": "aire",
- "modos": [
-  "aeropuertos"
- ],
- "importancia_agente": 3,
- "fiabilidad": "primaria",
- "fecha_limite": "2026-12-03",
- "importancia": 3
+ "title": "Aena licita por 27,2 millones auxiliares para el control de pasaportes del sistema EES",
+ "why": "El EES sustituye el sellado manual por un registro biométrico que alarga cada paso por frontera, y desde el 6 de septiembre de 2026 ya no cabe la suspensión parcial que permitía el Reglamento (UE) 2025/1534. Sin esa válvula, la única respuesta a las colas es capacidad: más policías, que dependen de Interior, y personal auxiliar que ordene los flujos, que paga Aena. El contrato sustituye los encargos puente de 2026 por un servicio de doce meses en 17 aeropuertos."
 }

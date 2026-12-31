@@ -85,6 +85,20 @@
  "published_at": "2026-12-24T08:30:11+01:00",
  "published_time": "08:30",
  "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "la-concesion-no-se-defiende-en-abstracto-k8vb",
+   "titulo": "La concesión no se defiende en abstracto"
+  },
+  {
+   "id": "a-coruna-estructura-costes-nuevo-contrato-bus-urbano",
+   "titulo": "A Coruña fija la estructura de costes del futuro contrato de autobús urbano eléctrico"
+  },
+  {
+   "id": "consulta-ce-simplificacion-transporte-carretera-omnibus",
+   "titulo": "Bruselas abre consulta sobre el ómnibus de simplificación del transporte por carretera"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Direcciones financieras y de operaciones de empresas de autobús, órganos de contratación municipales, autoridades de transporte y responsables de compra de energía.",
  "review_note": "Los precios del mercado eléctrico proceden de dos consultoras que coinciden en la media de noviembre de 2026 y difieren en la de 2025; se dan las dos. La fórmula de Bilbobus es la de un proyecto de contrato, tal como la publicó en enero el informe de la Junta Asesora; no se ha comprobado si el pliego definitivo la mantiene. El efecto de duplicar el índice es un cálculo de la redacción a partir de los pesos publicados. No se calcula un coste por kilómetro porque no hay un consumo oficial en las fuentes.",
