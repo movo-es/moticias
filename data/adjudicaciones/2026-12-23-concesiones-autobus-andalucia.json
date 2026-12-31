@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-23-concesiones-autobus-andalucia",
+ "clase": "adjudicacion",
+ "fecha": "2026-12-23",
+ "titulo": "Andalucía formaliza 17 grandes concesiones de autobús interurbano, todas con una sola oferta",
+ "organo": "Consejería de Fomento y Movilidad (Junta de Andalucía)",
+ "territorio": "Andalucía",
+ "medio": "tierra",
+ "modo": "autobus",
+ "objeto": "Concesión del servicio público de transporte regular de viajeros de uso general por carretera en Andalucía. Son 21 lotes a cinco años, que el título del expediente presenta como contratos con un valor anual medio estimado de un millón de euros o más (expediente CONTR-2024-192809)",
+ "resultado": "Formalizados entre el 9 y el 23 de diciembre de 2026 17 de los 21 lotes, cada uno con una sola oferta. Un lote quedó sin adjudicar porque se rechazaron todas las ofertas y otro, porque no se recibió ninguna",
+ "adjudicatario": "Alsa (Nex Continental Holdings), cinco lotes; Damas, cuatro, y la UTE VJA-089 (Damas), uno; Transportes Bacoma, dos; Empresa Casal, dos; Avanza Movilidad Integral, Transportes Generales Comes y Empresa Liñán, uno cada una",
+ "resumen": [
+  "La Junta de Andalucía ha formalizado 17 de los 21 lotes de su concurso de grandes concesiones de autobús interurbano. En los 17 se recibió una sola oferta. El concurso se convocó en agosto de 2024 por procedimiento abierto, con un valor estimado de 657.793.343,31 €; el último anuncio de licitación, de julio de 2025, llevó el plazo de ofertas al 2 de septiembre de ese año.",
+  "El lote mayor de los formalizados es Málaga-Algeciras, con un valor estimado de 145.983.756,70 €, para Avanza. Le siguen Siles-Málaga-Almería, con 81.877.073,63 €, para Alsa; Sevilla-Cádiz-Algeciras-Ronda, con 77.186.860,33 €, para Comes, y Rosal de la Frontera-Ayamonte-Sevilla, con 64.069.904,25 €, para Damas. Los 17 lotes suman 596.230.622,68 € de valor estimado, una suma hecha por MOTICIAS. Es lo que se calculó antes de licitar, no el precio de adjudicación, que los anuncios dejan a cero.",
+  "Dos lotes quedaron sin adjudicatario, según sus anuncios de febrero y marzo de 2026: Córdoba-Estepa, porque se rechazaron todas las ofertas, y Albanchez de Mágina-Jaén, porque no se recibió ninguna. De Algeciras-Sevilla y Sevilla-Cabra-Baena no habíamos encontrado anuncio de resultado a 31 de diciembre."
+ ],
+ "noticia": "andalucia-estrena-la-concesion-malaga-algeciras-la-mayor-de-v9q2",
+ "no_nombrar": [
+  "Alsa",
+  "Nex Continental",
+  "Damas",
+  "Bacoma",
+  "Casal",
+  "Avanza",
+  "Comes",
+  "Liñán"
+ ],
+ "fuente": {
+  "url": "https://ted.europa.eu/es/notice/880619-2026/pdf",
+  "nombre": "Diario Oficial de la Unión Europea, anuncio 880619-2026 (lote Málaga-Algeciras) y los demás anuncios del expediente CONTR-2024-192809",
+  "leida": "2026-12-31"
+ },
+ "comprobado": {
+  "por": "fable",
+  "dia": "2026-12-31",
+  "resultado": "conforme"
+ }
+}
