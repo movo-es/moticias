@@ -1152,5 +1152,19 @@
   "width": 1920,
   "height": 1440,
   "openverse_id": ""
+ },
+ "transporte-por-carretera-50899631001": {
+  "query": "",
+  "title": "Transporte por carretera - 50899631001",
+  "creator": "Txemari",
+  "creator_url": "",
+  "license": "CC0 1.0",
+  "license_version": "",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "source": "https://commons.wikimedia.org/wiki/File:Transporte_por_carretera_-_50899631001.jpg",
+  "provider": "wikimedia",
+  "width": 2500,
+  "height": 1217,
+  "openverse_id": ""
  }
 }

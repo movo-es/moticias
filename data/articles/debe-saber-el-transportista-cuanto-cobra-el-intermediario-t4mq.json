@@ -1,0 +1,231 @@
+{
+ "actors": "FMCSA, la agencia federal estadounidense del transporte por carretera; OOIDA y SBTC (transportistas) y TIA (intermediarios); en España, operadores de transporte, transportistas, cargadores y el Ministerio de Transportes y Movilidad Sostenible.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "FMCSA; legislación estatal de transporte terrestre",
+ "body_md": "Estados Unidos reconoce al transportista el derecho a ver el registro de cada porte que contrata a través de un intermediario, incluido lo que este cobra. La agencia federal del transporte por carretera (FMCSA) quiere actualizar esa regla y [admite comentarios hasta el 8 de febrero de 2027](https://www.federalregister.gov/documents/2026/12/10/2026-25048/transparency-in-property-broker-transactions).\n\nEn España, ni la [Ley de Ordenación de los Transportes Terrestres](https://www.boe.es/buscar/act.php?id=BOE-A-1987-17803) (LOTT) ni [su reglamento](https://www.boe.es/buscar/act.php?id=BOE-A-1990-24442) ni la [Ley 15/2009 del contrato de transporte](https://www.boe.es/buscar/act.php?id=BOE-A-2009-18004) recogen un derecho parecido en los textos consolidados que hemos consultado. Lo que hacen es proteger el precio que recibe quien conduce el camión: debe figurar por escrito y cubrir sus costes.\n\n## La regla americana\n\nLa [norma federal vigente](https://www.ecfr.gov/current/title-49/section-371.3), el artículo 371.3 del título 49, obliga al intermediario a guardar durante tres años un registro de cada operación. En él constan la remuneración que recibe por intermediar y quién la paga, los portes que ha cobrado y la fecha en que pagó al transportista. Cada parte de la operación tiene derecho a revisarlo.\n\nEl conflicto está en los contratos. Muchos intermediarios incluyen una cláusula por la que el transportista renuncia a pedir ese registro. En mayo de 2020, dos organizaciones de transportistas, OOIDA y SBTC, solicitaron cambiar la norma. La primera pedía recibir los datos en 48 horas y prohibir las renuncias. La patronal de los intermediarios, TIA, pidió en agosto de ese año lo contrario: suprimir el derecho de consulta, por entender que pone en riesgo información comercial confidencial.\n\n## La nueva propuesta\n\nLa FMCSA presentó un primer texto el 20 de noviembre de 2024 y lo ha revisado con [otro publicado el 10 de diciembre de 2026](https://regulations.justia.com/regulations/fedreg/2026/12/10/2026-25048.html). Mantiene que los registros sean electrónicos. El plazo para entregarlos pasa de las 48 horas del primer texto a cinco días hábiles.\n\nEl registro reuniría todos los cargos, pagos y penalizaciones del envío. La agencia añade datos pensados para saber quién lleva la mercancía en cada momento: el número federal de cada transportista y el bastidor y la matrícula de tractoras y remolques. El intermediario tendría que facilitarlos al cargador antes de la hora de recogida.\n\nLas cláusulas de renuncia seguirían siendo posibles. La agencia no propone prohibirlas y sostiene que la ley no le da competencia para hacerlo. El registro habría que llevarlo en todo caso, pero un transportista que haya firmado la renuncia podría seguir sin verlo.\n\nEs una propuesta, no una norma aprobada. Una [corrección del 29 de diciembre](https://www.lexfed.com/federal-register/2026-26467) cambió un correo de contacto y mantuvo la fecha límite.\n\n## Dos contratos, dos precios\n\nEl modelo español parte de otro sitio. El artículo 119 de la LOTT exige una autorización de operador de transporte para intermediar, con excepciones para algunos transportistas y cooperativas. También obliga al operador a contratar en nombre propio con las dos partes: el cliente que encarga el envío y el transportista que lo hace.\n\nLa Ley 15/2009 lo completa. Su artículo 6 dice que el porteador que subcontrata queda obligado frente al segundo transportista «como cargador». El intermediario es, por tanto, transportista para su cliente y cliente para el transportista.\n\nEl resultado son dos contratos con dos precios. Las [condiciones generales de contratación](https://www.boe.es/buscar/act.php?id=BOE-A-2012-11324), aprobadas en 2012, lo dicen en su artículo 6: los términos del contrato entre el cargador y el operador «no predeterminan» los del contrato con el transportista. El artículo 18 de la LOTT añade que el precio de los transportes discrecionales lo fijan libremente las partes. En nuestra lectura, la diferencia entre ambos precios es el resultado de un negocio propio del operador, no una comisión que deba declarar al transportista.\n\nEso no impide pactarlo. Un transportista puede pedir en su contrato que se le informe del precio pagado por el cliente, y el operador puede negarse. Tampoco significa que los datos estén fuera del alcance de un juez o de la inspección, que es una cuestión distinta y que este análisis no aborda.\n\n## Lo que sí se puede exigir\n\n**El precio, por escrito.** Desde agosto de 2022, el artículo 10 bis de la Ley 15/2009 obliga a formalizar una carta de porte con el transportista efectivo por cada envío de más de 150 euros. Debe incluir el precio convenido y los gastos relacionados, salvo que consten en otro documento contractual escrito. Quedan fuera los transportes que no necesitan documento de control.\n\n**El coste, cubierto.** El mismo artículo dice que el precio debe cubrir los costes efectivos del transportista. Pagar por debajo puede ser una infracción muy grave, según el artículo 140.42 de la LOTT, con multa de 2.001 a 4.000 euros.\n\nHay dos condiciones. La regla se aplica a contratos de un único envío y exige que haya desigualdad entre las partes. La ley la da por hecha cuando quien contrata tiene autorización de operador de transporte y el transportista no. Pero es el transportista quien debe probar que cobró menos de lo que le costó el viaje.\n\n**El combustible, revisado.** Si el carburante varía un 5 % o más entre la firma y el viaje, el precio se ajusta de forma automática y la diferencia se desglosa en la factura. El pacto en contra es nulo.\n\n**La negativa, con efectos.** Si una parte se niega a formalizar la carta de porte obligatoria, la otra puede darla por desistida del contrato. No formalizarla se sanciona con entre 801 y 1.000 euros; omitir el precio cuando es obligatorio, con entre 601 y 800.\n\n## Lo que no dice el documento de control\n\nEl documento de control, [obligatorio en formato digital desde octubre](https://www.moticias.com/transportes-aclara-el-deca-cargador-y-transportista-siguen-r-d3ca/), no resuelve la cuestión. La [orden que lo regula](https://www.boe.es/buscar/act.php?id=BOE-A-2013-154) pide los datos del transportista efectivo y del «cargador contractual», que es quien le contrata directamente. Puede ser el dueño de la mercancía o un intermediario.\n\nEl precio no está entre los datos obligatorios. Tampoco la lista de empresas que han intervenido antes. Si hay tres contratos encadenados, el documento enseña el último.\n\nLa federación de transportistas Fenadismer ha pedido al ministerio que emitirlo [vuelva a ser tarea exclusiva del cargador](https://trans.info/es/solo-uno-de-cada-cuatro-cargadores-emite-el-deca-fenadismer-pide-devolverles-la-obligacion-en-exclusiva-518937), según la prensa del sector. Esa petición trata de quién hace el papeleo, no del margen del intermediario. En las fuentes abiertas para este análisis no consta que una asociación española reclame un derecho de consulta como el estadounidense.\n\n## Una ley pendiente\n\nEspaña sí se propuso mirar qué se queda en cada eslabón. El [Real Decreto-ley 14/2022](https://www.boe.es/buscar/act.php?id=BOE-A-2022-12925), de 1 de agosto, dio al Gobierno seis meses para llevar a las Cortes un proyecto de ley que revisara la subcontratación en el transporte de mercancías. El objetivo declarado era evitar «la pérdida de valor no productiva» en la cadena.\n\nEl plazo terminó a principios de febrero de 2023. En la búsqueda hecha para este análisis no hemos localizado ese proyecto.\n\nLas dos vías responden a problemas distintos. Ver el margen ayuda a negociar el siguiente viaje, pero no garantiza que el precio cubra los costes. La regla española protege ese mínimo, aunque deja al transportista la carga de probarlo y no le dice cuánto pagó el cliente.\n\nPara quien trabaja con intermediarios, lo útil hoy es tener calculado el coste de cada viaje y exigir que el precio conste antes de cargar. Sin esas dos cosas, la protección del artículo 10 bis es difícil de usar. Y si el intermediario no paga, queda [la reclamación directa al cargador](https://www.moticias.com/si-quiebra-el-intermediario-quien-paga-el-porte-accion-dire-k8vd/).\n\n## Lo que hay que vigilar\n\nEl 8 de febrero se cierra el plazo de comentarios en Estados Unidos. Después, la FMCSA tendrá que decidir si aprueba la norma y qué hace con las renuncias. En España, la incógnita es si el Gobierno retoma la ley sobre subcontratación que encargó el decreto de 2022.\n",
+ "campaign": null,
+ "cola_tema": 427,
+ "date": "2027-01-01",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 216,
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "importancia 3 (hace falta 4 o más)",
+ "geo": null,
+ "id": "debe-saber-el-transportista-cuanto-cobra-el-intermediario-t4mq",
+ "image": {
+  "src": "img/transporte-por-carretera-50899631001.jpg",
+  "alt": "Camiones en una autovía cerca de Tudela (imagen de archivo; matrículas y rótulos difuminados)",
+  "credit": "Txemari",
+  "license": "CC0 1.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Transporte_por_carretera_-_50899631001.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Carta de porte obligatoria con el transportista efectivo",
+   "source": "Ley 15/2009, artículo 10 bis",
+   "value": "Envíos de más de 150 euros, con el precio por escrito"
+  },
+  {
+   "label": "Multa por pagar menos que el coste del transportista",
+   "source": "LOTT, artículos 140.42 y 143.1.h",
+   "value": "De 2.001 a 4.000 euros, en contratos de un solo envío y con desigualdad entre las partes"
+  },
+  {
+   "label": "Multa por omitir el precio cuando es obligatorio",
+   "source": "LOTT, artículos 141.29 y 143.1.e",
+   "value": "De 601 a 800 euros"
+  },
+  {
+   "label": "Revisión automática por combustible",
+   "source": "Ley 15/2009, artículo 38",
+   "value": "Variación del 5 % o más"
+  },
+  {
+   "label": "Conservación del registro del intermediario en EE. UU.",
+   "source": "49 CFR 371.3(b)",
+   "value": "3 años"
+  },
+  {
+   "label": "Plazo propuesto en EE. UU. para entregar el registro",
+   "source": "FMCSA, 91 FR 81062, 10-12-2026",
+   "value": "5 días hábiles; 48 horas en el texto de 2024"
+  }
+ ],
+ "key_fact": "150 euros: a partir de ese precio, la carta de porte con el transportista efectivo es obligatoria y debe recoger lo que cobra",
+ "kicker": "Análisis · Intermediación en el transporte",
+ "kind": "analisis",
+ "medio": "tierra",
+ "modo": "logistica",
+ "modos": [
+  "mercancias-carretera"
+ ],
+ "next": "El 8 de febrero de 2027 termina el plazo de comentarios en Estados Unidos. En España queda por ver si el Gobierno retoma el proyecto de ley sobre subcontratación previsto en 2022.",
+ "notes": "El texto de la propuesta de la FMCSA se leyó hasta la sección VI en una copia; no se dan costes ni número de afectados porque esas secciones no se pudieron abrir. La ausencia de un derecho a conocer el margen se afirma solo respecto de los textos consolidados de la LOTT, su reglamento, la Ley 15/2009 y las condiciones generales de 2012. No consta proyecto de ley de subcontratación en la búsqueda hecha.",
+ "origen": "gestor",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Transportistas autónomos y flotas que trabajan con intermediarios, operadores de transporte, transitarios, cargadores y asesorías jurídicas del sector.",
+ "review_note": "Rutinaria: análisis sobre textos legales y un expediente oficial de la FMCSA, leídos el 1-1-2027. No atribuye conductas indebidas a nadie con nombre.",
+ "risk": "rutinaria",
+ "scope": "Regulación y gobernanza",
+ "section": "analisis",
+ "seo_description": "Qué dice la ley española sobre el margen del intermediario en el transporte por carretera, qué puede exigir el transportista y qué cambia en Estados Unidos.",
+ "seo_title": "¿Puede el transportista saber cuánto cobra el intermediario?",
+ "sources": [
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "1987-07-31",
+   "title": "Ley 16/1987, de Ordenación de los Transportes Terrestres, artículos 18, 119, 140, 141 y 143 (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1987-17803"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2009-11-12",
+   "title": "Ley 15/2009, del contrato de transporte terrestre de mercancías, artículos 5, 6, 10 bis y 38 (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-18004"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2022-08-02",
+   "title": "Real Decreto-ley 14/2022, de 1 de agosto, artículo 1 y disposición final decimosexta",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-12925"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2013-01-05",
+   "title": "Orden FOM/2861/2012, de 13 de diciembre, sobre el documento de control administrativo, artículos 4 y 6",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-154"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2012-09-05",
+   "title": "Orden FOM/1882/2012, de 1 de agosto, condiciones generales de contratación de los transportes de mercancías por carretera, artículo 6",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-11324"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "1990-10-08",
+   "title": "Real Decreto 1211/1990, Reglamento de la LOTT, artículos 159 y 164 (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-24442"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "Federal Register",
+   "published": "2026-12-10",
+   "title": "FMCSA, Transparency in Property Broker Transactions, propuesta suplementaria, 91 FR 81062 (ficha oficial, en inglés)",
+   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25048/transparency-in-property-broker-transactions"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "FMCSA (texto reproducido en Justia)",
+   "published": "2026-12-10",
+   "title": "Transparency in Property Broker Transactions, secciones I a VI (en inglés)",
+   "url": "https://regulations.justia.com/regulations/fedreg/2026/12/10/2026-25048.html"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "eCFR",
+   "published": "1997-04-01",
+   "title": "49 CFR 371.3, Records to be kept by brokers (texto vigente, en inglés)",
+   "url": "https://www.ecfr.gov/current/title-49/section-371.3"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "Federal Register (texto reproducido en LexFed)",
+   "published": "2026-12-29",
+   "title": "Corrección de la propuesta, documento 2026-26467 (en inglés)",
+   "url": "https://www.lexfed.com/federal-register/2026-26467"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "medio",
+   "outlet": "trans.info",
+   "published": "2026-12-08",
+   "title": "Fenadismer pide que emitir el documento de control vuelva a corresponder al cargador",
+   "url": "https://trans.info/es/solo-uno-de-cada-cuatro-cargadores-emite-el-deca-fenadismer-pide-devolverles-la-obligacion-en-exclusiva-518937"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "logistica-tierra",
+ "subsector": "mercancías por carretera",
+ "subtitle": "Estados Unidos lo reconoce y revisa ahora cómo aplicarlo; la ley española protege otra cosa: que el precio conste por escrito y cubra los costes de quien hace el viaje",
+ "summary": "Una norma de Estados Unidos permite al transportista revisar lo que cobra el intermediario, aunque muchos contratos le hacen renunciar a ello. Su regulador propone actualizarla y admite comentarios hasta el 8 de febrero. En España son dos contratos con dos precios: la ley obliga a poner por escrito lo que cobra quien hace el viaje y a cubrir sus costes, pero no recoge de forma expresa un derecho a conocer el margen.",
+ "tags": [
+  "intermediarios de transporte",
+  "operador de transporte",
+  "transportistas",
+  "LOTT",
+  "Ley 15/2009",
+  "carta de porte",
+  "FMCSA",
+  "subcontratación"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion",
+  "analisis"
+ ],
+ "territorios": [
+  "estado",
+  "internacional"
+ ],
+ "timeline": [
+  {
+   "date": "2020-05-19",
+   "text": "OOIDA pide a la FMCSA entrega electrónica en 48 horas y prohibir las renuncias"
+  },
+  {
+   "date": "2022-08-02",
+   "text": "Se publica el Real Decreto-ley 14/2022, que hace obligatoria la carta de porte con precio"
+  },
+  {
+   "date": "2024-11-20",
+   "text": "La FMCSA publica su primera propuesta"
+  },
+  {
+   "date": "2026-10-05",
+   "text": "El documento de control pasa a ser obligatorio en formato digital en España"
+  },
+  {
+   "date": "2026-12-10",
+   "text": "La FMCSA publica la propuesta revisada"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "Una corrección mantiene el plazo de comentarios"
+  },
+  {
+   "date": "2027-02-08",
+   "text": "Termina el plazo de comentarios en Estados Unidos"
+  }
+ ],
+ "tipo_contenido": "editorial",
+ "title": "El transportista español no tiene un derecho legal expreso a saber cuánto cobra el intermediario",
+ "why": "Muchos transportistas contratan con un intermediario sin saber qué paga el cliente final. Conviene distinguir lo que la ley les permite exigir —precio escrito, costes cubiertos, revisión por combustible— de lo que tendrían que negociar.",
+ "published_at": "2027-01-01T20:25:51+01:00",
+ "published_time": "20:25"
+}
