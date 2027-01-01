@@ -103,6 +103,10 @@
       if (!d) { x.closest("a").remove(); return; }
       d.id = x.dataset.ir; x.textContent = pags.indexOf(d.closest(".pag")) + 1;
     });
+    document.querySelectorAll("[data-pg]").forEach((x) => { // las llamadas de la portada: en qué página ha quedado cada noticia; la que no cabe, remite a la web
+      const d = document.querySelector('.flujo .np[data-id="' + x.dataset.pg + '"]');
+      x.textContent = d && d.dataset.n !== "0" ? "Página " + (pags.indexOf(d.closest(".pag")) + 1) : "En moticias.com";
+    });
   }
   window.maquetar = async function () {
     await Promise.all([...document.fonts].map((f) => f.load().catch(() => null))); // todas, también las que solo usa lo que aún no está en la página (las noticias del diario): si llegan después de medir, el texto cambia de alto

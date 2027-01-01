@@ -19,7 +19,16 @@ De lunes a viernes, salvo las fiestas de toda España. Las autonómicas no cuent
 - CUANDO la edición del día no está en `data/editions/`
 - ENTONCES no hay diario y lo dice.
 
-Bajo la apertura, una tabla de contenidos breve («Hoy») dice en qué página está cada apartado. Si las noticias no caben, se acortan primero las menos importantes y después se quedan fuera; el diario dice cuántas hay más en moticias.com.
+## Requisito: la portada del diario sigue el modelo elegido por Rainer
+La página 1 del diario lleva la noticia del día con su antetítulo, titular, entradilla (el subtítulo de la pieza), foto y el principio de su texto a dos columnas, con el enlace a la pieza entera; a la derecha, cuatro llamadas a las noticias de más importancia, cada una con su apartado y la página del diario donde está, y el análisis o La voz del editor en una caja oscura; debajo, tres cifras; después, «Hoy» y las noticias que quepan. Decisión de Rainer, 1-1-2027 («Me gusta este modelo de portada del diario», «Aplícala también a moticias»).
+#### Escenario: una llamada cuya noticia no cabe en el diario
+- CUANDO la noticia de una llamada se queda fuera de las dos páginas
+- ENTONCES la llamada dice «En moticias.com» en vez de una página, y enlaza a la pieza.
+#### Escenario: la noticia del día no tiene tres cifras
+- CUANDO la pieza que abre tiene menos de tres cifras clave
+- ENTONCES las tres cifras son de la pieza del día que más tenga, y la banda dice de cuál.
+
+Bajo las cifras de la portada, una tabla de contenidos breve («Hoy») dice en qué página está cada apartado. Si las noticias no caben, se acortan primero las menos importantes y después se quedan fuera; el diario dice cuántas hay más en moticias.com.
 #### Escenario: un día con muchas noticias
 - CUANDO las noticias del día no caben en dos páginas
 - ENTONCES el diario sigue teniendo dos, conserva las más importantes y dice cuántas más hay en la web.

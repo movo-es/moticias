@@ -776,8 +776,8 @@ def diario(d, h):
         d0 = k
         indice.setdefault(m["id"], []).append((k, mo["corto"] if mo else m["nombre"]))
         cita = re.search(r"^>>?\s*(.+)$", a["body_md"], re.M) if a is ana else None
-        flujo += '<div class="np%s" data-imp="%d" data-m="%s-%s">%s<a href="%s">%s<b class="t">%s<i>.</i></b> <span class="l">%s</span><span class="c">%s</span></a> %s%s</div>' % (
-            " ana" if a is ana else "", peso(a), k[0], k[1],
+        flujo += '<div class="np%s" data-imp="%d" data-m="%s-%s" data-id="%s">%s<a href="%s">%s<b class="t">%s<i>.</i></b> <span class="l">%s</span><span class="c">%s</span></a> %s%s</div>' % (
+            " ana" if a is ana else "", peso(a), k[0], k[1], E(a["id"]),
             '<span class="k">%s · %s</span>' % ("La voz del editor" if a["kind"] == "opinion" else "El análisis", E(a["author"])) if a is ana else "",
             E(url(a)), '<img src="file://%s" alt="%s">' % (E(foto(a)), E(a["image"]["alt"])) if a in fotos else "",
             E(a["title"].rstrip(".")), E(frases(a["summary"], 215)), E(frases(a["summary"], 120)), compartir(a),
@@ -790,20 +790,42 @@ def diario(d, h):
     else:
         otro = lead
     unidad = lambda c: c["texto"] if len(c["texto"]) <= 13 else c["numero"]  # noqa: E731
-    tira = "".join('<div><div class="cifra">%s</div><p>%s</p></div>' % (E(unidad(c)), E(c["etiqueta"])) for c in cif)
+    tira = "".join('<div><div class="cifra">%s</div><p>%s</p></div>' % (E(unidad(c)), E(c["etiqueta"])) for c in cif[:3])
     if tira:
         tira = '<a class="k" href="%s">En cifras · %s</a>%s' % (E(url(otro)), E((otro.get("kicker") or "").split(" · ")[-1]), tira)
     doc = ed.get("document") or {}
     col = lambda nom, c, filas: '<div style="--c:%s"><b>%s</b>%s</div>' % (c, E(nom), "".join('<a href="#%s"><span>%s</span><i data-ir="%s"></i></a>' % (E(k), E(t), E(k)) for k, t in filas))  # noqa: E731
     toc = "".join(col(MEDIOS[m][0], MEDIOS[m][1], dict.fromkeys(("%s-%s" % k, t) for k, t in indice[m])) for m in ("tierra", "mar", "aire") if m in indice)
     toc += col("Además", "var(--gris)", [("%s-%s" % k, t) for k, t in dict.fromkeys(indice.get("varios", []))] + [("documento", "Documento del día")] * bool(doc.get("title")) + [("fechas", "Fechas que vienen")])
+    # La portada sigue el modelo que eligió Rainer (1-1-2027, cambio portada-del-diario): la noticia del día con foto y texto a dos columnas;
+    # a la derecha, cuatro llamadas con su apartado y su página, y el análisis en caja oscura; debajo, tres cifras.
+    parr, n = [], 0
+    for q in re.split(r"\n\s*\n", lead.get("body_md") or ""):
+        q = q.strip()
+        if not q or q[0] in "#>|-*" or q.startswith("!["):
+            if parr:
+                break
+            continue
+        if parr and n + len(q.split()) > 150:
+            break
+        parr.append(q)
+        n += len(q.split())
+    texto = "".join("<p>%s</p>" % linea(re.sub(r"\s+", " ", q)) for q in parr)
+    llam = [a for a in sorted(resto, key=lambda a: (-peso(a), a["date"], a["id"])) if a is not ana][:4]
+    rot = lambda a: (apartado(a)["modo"] or apartado(a)["medio"])["nombre"]  # noqa: E731
+    der1 = "".join('<a class="ll" href="%s"><span class="k">%s</span><b>%s</b>%s<i data-pg="%s"></i></a>' % (
+        E(url(a)), E(rot(a)), E(a["title"].rstrip(".")), '<span class="r">%s</span>' % E(frases(a["summary"], 105)) if i < 1 else "", E(a["id"])) for i, a in enumerate(llam))
+    if ana:
+        der1 += '<a class="ll osc" href="%s"><span class="k">%s · %s</span><b>%s</b><i data-pg="%s"></i></a>' % (
+            E(url(ana)), "La voz del editor" if ana["kind"] == "opinion" else "El análisis", E(ana["author"]), E(ana["title"].rstrip(".")), E(ana["id"]))
     p1 = ('<section class="pag diario">%s<header class="dcab">%s<div><b>El diario de la mañana</b>%s<br>Edición n.º %s · cierre %s</div></header>'
-          '<div class="lead%s">%s<div><div class="fk"><span class="k">%s</span>%s</div><h1><a href="%s">%s</a></h1><p>%s</p></div></div>'
-          '<div class="tira">%s</div><nav class="hoy"><h2>Hoy</h2>%s</nav><div class="flujo"></div>%s</section>') % (
+          '<div class="pmod"><div class="pmi"><div class="fk"><span class="k">%s</span>%s</div><h1><a href="%s">%s</a></h1><p class="en">%s</p>%s<div class="ptx">%s</div>'
+          '<p class="sigue"><a href="%s">Sigue en moticias.com, con sus fuentes</a></p></div><div class="pmd">%s</div></div>'
+          '<div class="tira tres">%s</div><nav class="hoy"><h2>Hoy</h2>%s</nav><div class="flujo"></div>%s</section>') % (
         carril(DIAS[d.weekday()]), MARCA, E(larga(d)), E(ed.get("number")), E(ed.get("closed_at") or h.strftime("%H:%M")),
-        "" if fl else " sinfoto",
+        E(lead["kicker"]), compartir(lead), E(url(lead)), E(lead["title"]), E((lead.get("subtitle") or "").strip() or frases(lead["summary"], 200)),
         '<figure class="foto"><img src="file://%s" alt="%s"><figcaption>%s</figcaption></figure>' % (E(fl), E(lead["image"]["alt"]), E(credito(lead))) if fl else "",
-        E(lead["kicker"]), compartir(lead), E(url(lead)), E(lead["title"]), E(lead["summary"]), tira, toc, pie(numero_diario(ed)))
+        texto, E(url(lead)), der1, tira, toc, pie(numero_diario(ed)))
     der = ""
     if doc.get("title"):
         der += '<div class="boe" id="documento" data-ancla="documento"><span class="k">El documento del día</span><p style="font:600 11pt/1.16 Newsreader;margin:1.2mm 0 1.6mm"><a href="%s">%s</a></p><p style="font-size:7.8pt;line-height:1.36">%s</p></div>' % (E(doc["url"]), E(doc["title"]), E(frases((doc.get("summary") or "").replace("\n", " "), 330)))
