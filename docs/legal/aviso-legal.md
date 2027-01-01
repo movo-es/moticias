@@ -1,6 +1,6 @@
 # Aviso legal
 
-**Titular.** moticias.com es un medio de información profesional sobre movilidad, transporte y logística editado por Avionline S.L., con NIF B35946524, domicilio en Calle Villalba Hervás, 9, 38002 Santa Cruz de Tenerife, España, inscrita en el Registro Mercantil de Santa Cruz de Tenerife, tomo 3652, libro 0, folio 123, sección 0, hoja TF-63589, inscripción 2. Contacto: redaccion@moticias.com. Editor jefe: Rainer Uphoff.
+**Titular.** moticias.com es un medio de información profesional sobre movilidad, transporte y logística editado por Avionline S.L., con NIF B35946524, domicilio en Calle Villalba Hervás, 9, 38002 Santa Cruz de Tenerife, España, inscrita en el Registro Mercantil de Santa Cruz de Tenerife, tomo 3652, libro 0, folio 123, sección 0, hoja TF-63589, inscripción 2. Contacto: redaccion@moticias.com. Responsable editorial: Rainer Uphoff, editor jefe, periodista colegiado n.º 0400676 en el Colegio Profesional de Periodistas de Andalucía (CPPA).
 
 **Qué ofrece.** Noticias, análisis, columnas de opinión, referencia regulatoria, plazos y licitaciones del sector, una agenda de eventos y una sala de prensa que publica comunicados de empresas y organismos. Las condiciones de cada servicio de pago se indican antes de contratarlo.
 
