@@ -242,7 +242,7 @@ def hacer(que):
     with open(REPO + "/revista/epub.css", "rb") as f: F["estilo.css"] = f.read()
 
     # ---------- paquete ----------
-    tit = "%s · %s" % (R.numero_diario(num["ed"]), E(R.larga(d1))) if DIA else "MOTICIAS · " + E("Informe %s · %s" % (INF["nombre"], INF["fecha_mes"])) if INF else "MOTICIAS · Revista · " + R.rotulo_semana(que); uid = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, R.WEB + "/epub/%s" % que))
+    tit = "%s · %s" % (R.numero_diario(num["ed"]), E(R.larga(d1))) if DIA else "MOTICIAS · " + E("Informe %s · %s" % (INF["nombre"], INF["fecha_mes"])) if INF else (R.semanal_cfg().get("titulo") or "MOTICIAS · Revista") + " · " + R.rotulo_semana(que); uid = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, R.WEB + "/epub/%s" % que))
     indice, ult = "", None   # el índice del aparato, con un apartado por medio
     for q in docs:
         g = (q.get("g") or {}).get("nombre")

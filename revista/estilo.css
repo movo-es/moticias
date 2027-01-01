@@ -38,6 +38,7 @@ h1,h2,h3.t,.cifra{font-family:Newsreader,serif;font-weight:600;letter-spacing:-.
 .portada .arte{position:absolute;left:20mm;top:0;right:0;bottom:0;z-index:0}
 .portada .arte svg{width:100%;height:100%;display:block}
 .portada>*:not(.arte):not(.carril){position:relative;z-index:2}
+.portada .nombre{margin:1.5mm 0 -2mm;font:800 21pt/1 Jakarta,sans-serif;letter-spacing:.34em;text-transform:uppercase;color:var(--claro)}
 .portada .sobre{display:flex;justify-content:space-between;margin-top:5mm;font:400 7.6pt/1.3 Mono,monospace}
 .portada .llamada{margin-top:auto}
 .portada .llamada .k{color:var(--senal-clara);font-size:9pt}
@@ -55,7 +56,7 @@ h1,h2,h3.t,.cifra{font-family:Newsreader,serif;font-weight:600;letter-spacing:-.
 .sum p{font-size:8.2pt;line-height:1.38;color:var(--texto2)}
 .sum .k{font-size:6.4pt;color:var(--gris)}
 .sum img{grid-column:1/-1;width:100%;height:34mm;object-fit:cover;margin-bottom:2.6mm}
-.mancheta{margin-top:auto;background:var(--niebla);padding:5mm;display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:6mm;font-size:7.6pt;line-height:1.45}
+.mancheta{margin-top:auto;background:var(--niebla);padding:4.4mm 5mm;display:grid;grid-template-columns:1fr .9fr 1.35fr;gap:5mm;font-size:7.4pt;line-height:1.42}
 .mancheta b{display:block}
 /* artículos */
 .foto{position:relative;overflow:hidden;background:var(--niebla)}

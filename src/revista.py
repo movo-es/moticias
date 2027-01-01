@@ -587,8 +587,14 @@ def elige_portada(pt):
     return dict(pt, estilo=e, credito=f["credito"])
 
 
-def portada(pt, lomo, sobre, dibujo, cls=""):
-    """La primera página, igual para la semanal y los informes. `dibujo` es el SVG del estilo «ilustrada»."""
+def semanal_cfg():
+    """Nombre, ISSN y datos del semanario (verticals → revista.semanal; cambio moticias-semanal, 1-1-2027)."""
+    return (_json("verticals", "movilidad.json").get("revista") or {}).get("semanal") or {}
+
+
+def portada(pt, lomo, sobre, dibujo, cls="", nombre=""):
+    """La primera página, igual para la semanal y los informes. `dibujo` es el SVG del estilo «ilustrada».
+    `nombre`: la palabra que, con el logotipo, forma el título de la publicación («Semanal»)."""
     if pt["estilo"] == "sangre":
         f = pt["foto"]
         arte = '<img src="portadas/%s" alt="%s" style="object-position:%s">' % (E(f["src"]), E(f["alt"]), E(f.get("foco", "50% 50%")))
@@ -596,7 +602,7 @@ def portada(pt, lomo, sobre, dibujo, cls=""):
     else:
         with open(os.path.join(REV, "portadas", dibujo), encoding="utf-8") as x:
             arte = x.read()
-    return ('<section class="pag portada%s">%s<div class="arte">%s</div>%s<div class="sobre"><span>%s</span></div>'
+    return ('<section class="pag portada%s">%s<div class="arte">%s</div>%s' + ('<div class="nombre">%s</div>' % E(nombre) if nombre else "") + '<div class="sobre"><span>%s</span></div>'
             '<div class="llamada"><span class="k">%s</span><h1>%s</h1><p>%s</p></div><div class="otras">%s</div></section>') % (
         " " + cls if cls else "", carril(lomo), arte, MARCA_NEG, E(sobre), E(pt["antetitulo"]), "<br>".join(E(x) for x in pt["titular"]), E(pt["texto"]),
         "".join('<div><span class="k">%s</span>%s</div>' % (E(x["k"]), E(x["texto"])) for x in pt["llamadas"]))
@@ -644,7 +650,9 @@ def semanal(sem):
         sys.exit("\n".join(errores))
     num["paginas"] = en_orden(num, arts)
     pt = num["portada"]
-    out = [portada(pt, "Revista · %s%s" % (rotulo_semana(sem), " · prueba" if num.get("prueba") else ""), larga(fecha(num["fecha"]), False), pt.get("ilustracion"))]
+    S = semanal_cfg()
+    TIT = S.get("titulo") or "MOTICIAS · Revista"
+    out = [portada(pt, "%s · %s%s" % (TIT, rotulo_semana(sem), " · prueba" if num.get("prueba") else ""), larga(fecha(num["fecha"]), False), pt.get("ilustracion"), nombre=S.get("palabra", ""))]
     for p in num["paginas"]:
         t = p["tipo"]
         if t == "sumario":
@@ -674,7 +682,8 @@ def semanal(sem):
                     trio += una
             filas += '<div class="trio">%s</div>' % trio
             out.append('<section class="pag sumario">%s<h1>En este número</h1><div class="sum">%s</div><div class="mancheta"><div><b>MOTICIAS, con M de Movilidad</b>Noticias, análisis y normas del transporte de personas y mercancías por tierra, mar y aire.</div>'
-                       '<div><b>Rainer Uphoff</b>Editor jefe<br><b>G. Jordan</b>Redactor responsable</div><div><b>Edita Avionline S.L.</b>www.moticias.com<br>© %d Avionline S.L. y moticias.com</div></div>%s</section>' % (carril("Sumario"), filas, d1.year, pie(num["pie"])))
+                       '<div><b>%s</b>Semanario · %s<br>Editor jefe: Rainer Uphoff<br>Redactor responsable: G. Jordan</div><div><b>Edita %s</b>%s · www.moticias.com/%s/<br>© %d Avionline S.L. y moticias.com</div></div>%s</section>' % (
+                           carril("Sumario"), filas, E(TIT), E(S.get("issn", "")), E(S.get("editor", "Avionline S.L.")), E(S.get("direccion", "").replace("Calle ", "").replace(" (España)", "")), E(S.get("slug", "semanal")), d1.year, pie(num["pie"])))
         elif t in ("articulo", "voz"):
             out.append(p_articulo(p, arts[p["pieza"]], num))
         elif t == "cifras":
@@ -715,7 +724,7 @@ def semanal(sem):
         elif t == "contra":
             out.append('<section class="pag contra">%s%s<div><h1>%s</h1><p style="margin-top:7mm">%s</p></div><div class="qr"><span data-qr="%s/"></span><p style="font-size:12pt">%s</p></div></section>' % (
                 carril(""), MARCA_NEG, "<br>".join(E(x) for x in p["titular"]), E(p["texto"]), WEB, E(p["pie"])))
-    return a_pdf("revista-moticias-" + sem, "MOTICIAS · Revista · " + rotulo_semana(sem), "".join(out))
+    return a_pdf("revista-moticias-" + sem, "%s · %s" % (TIT, rotulo_semana(sem)), "".join(out))
 
 
 def GE_vertical():

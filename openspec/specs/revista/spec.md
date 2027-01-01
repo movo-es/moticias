@@ -78,7 +78,25 @@ Si un texto no cabe en su página, el generador lo avisa y termina con error. Un
 - **Entonces** se reparten otra vez y, si siguen sin caber, la herramienta da el aviso «Las noticias del diario se salen de su columna» y el número no se envía sin arreglarlo
 
 ## Requisito: no envía ni publica
-El generador solo escribe PDF en `work/revista/`. Mientras sea prueba lo recibe solo el editor jefe, por una tarea programada; su dirección no está en el repositorio.
+El generador solo escribe PDF en `work/revista/`. El diario y los informes los recibe solo el editor jefe, por una tarea programada; su dirección no está en el repositorio. La semanal se hace pública en un paso aparte (requisito siguiente).
+
+## Requisito: el semanario se llama «MOTICIAS Semanal» y tiene página propia
+El semanario es una publicación con título propio, «MOTICIAS Semanal», para poder tener su ISSN, distinto del de la web diaria (Rainer, 1-1-2027). El título, el ISSN, el editor, su dirección, el responsable editorial y el interruptor están en `verticals/movilidad.json → revista.semanal`. La portada lleva el logotipo y, debajo, la palabra «Semanal»; el lomo, el título del documento y la mancheta del sumario dicen «MOTICIAS Semanal»; la mancheta da el ISSN (o «ISSN en trámite»), el editor con su dirección y la dirección de la página. `moticias.com/semanal/` (`src/ghost_semanal.py`, cron `ghost_al_dia`) abre con una respuesta directa de 40 a 60 palabras, lista los números publicados con su portada, su PDF y su EPUB, y da los datos de la publicación; lleva datos estructurados de publicación periódica. Los números públicos están en `data/semanal/numeros.json` y sus ficheros en `app/public/semanal/`.
+#### Escenario: publicar un número
+- CUANDO se ejecuta `python3 -I src/ghost_semanal.py publicar AAAA-sNN` con el PDF y el EPUB de ese número ya hechos
+- ENTONCES se copian a `app/public/semanal/`, se saca la portada del PDF, el número entra en el índice y la página lo enseña en la pasada siguiente del cron.
+#### Escenario: un número de prueba
+- CUANDO el plan del número lleva `"prueba": true`
+- ENTONCES no se publica y lo dice.
+#### Escenario: retirar
+- CUANDO un número lleva `"retirado": true` en el índice
+- ENTONCES deja de salir en la página; no se borra del índice.
+#### Escenario: apagada
+- CUANDO `revista.semanal.activa` no es `true`
+- ENTONCES el cron no toca la página.
+#### Escenario: llega el ISSN
+- CUANDO `revista.semanal.issn` lleva un número con forma de ISSN
+- ENTONCES sale en la mancheta, en la página y en los datos estructurados; mientras diga «en trámite», los datos estructurados no declaran ninguno.
 
 ## Requisito: fotos y transparencia
 Cada foto lleva autor y licencia y no se repite en un número. El número dice que la selección y los gráficos se han hecho con IA.

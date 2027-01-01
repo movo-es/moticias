@@ -3958,7 +3958,21 @@
  },
  "revista": {
   "_nota": "Portada de la revista semanal y de los informes (Rainer, 28-12-2026). «sangre»: una gran foto que llena la página. «ilustrada»: el estilo anterior, dibujo vectorial y carril azul. Para volver al estilo antiguo basta con cambiar esta palabra. Ver revista/README.md.",
-  "portada": "sangre"
+  "portada": "sangre",
+  "semanal": {
+   "_nota": "El semanario tiene nombre propio para poder pedir su ISSN (Rainer, 1-1-2027; cambio moticias-semanal). El título, el ISSN y la página pública se cambian aquí. «activa»: si moticias.com/semanal/ se publica.",
+   "titulo": "MOTICIAS Semanal",
+   "palabra": "Semanal",
+   "lema": "Tierra, mar y aire. Cada semana.",
+   "issn": "ISSN en trámite",
+   "slug": "semanal",
+   "activa": true,
+   "primer_numero": "2026-s53",
+   "descargas": "https://app.moticias.com/semanal",
+   "editor": "Avionline S.L.",
+   "direccion": "Calle Villalba Hervás, 9, 38002 Santa Cruz de Tenerife (España)",
+   "responsable": "Rainer Uphoff, editor jefe, periodista colegiado n.º 0400676 en el Colegio Profesional de Periodistas de Andalucía (CPPA)"
+  }
  },
  "paginas_legales": {
   "nota": "Páginas legales de moticias.com desde docs/legal/ (src/ghost_legales.py, cron ghost_al_dia). Encendidas con el sí de Rainer del 22-12-2026; el pie de la web las enlaza.",
