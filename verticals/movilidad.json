@@ -3963,7 +3963,7 @@
  "paginas_legales": {
   "nota": "Páginas legales de moticias.com desde docs/legal/ (src/ghost_legales.py, cron ghost_al_dia). Encendidas con el sí de Rainer del 22-12-2026; el pie de la web las enlaza.",
   "activo": true,
-  "version": "2026-12-22",
+  "version": "2027-01-01",
   "paginas": [
    {
     "slug": "aviso-legal",
