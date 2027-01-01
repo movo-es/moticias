@@ -775,7 +775,7 @@
    "nombre": "Filtros de seguridad",
    "lugar": "Barcelona-El Prat",
    "medio": "aire",
-   "estado": "suspenso",
+   "estado": "convocada",
    "inicio": "2026-12-04",
    "fin": "2027-01-07",
    "dias": [
@@ -784,13 +784,23 @@
     "2027-01-06",
     "2027-01-07"
    ],
-   "cuando": "En el aire: 1, 5, 6 y 7 de enero",
+   "cuando": "1, 5, 6 y 7 de enero. La del día 1 empezó a las 0.00",
    "para": "Los vigilantes de I-SEC en los controles de pasajeros",
    "convocan": "CSIF",
-   "motivo": "Las jornadas, las vacaciones y las sanciones.",
+   "motivo": "Las jornadas, las vacaciones, la desconexión digital y las sanciones.",
    "minimos": null,
-   "falta": "Saber si se ha cumplido el acuerdo del 22 de diciembre. El plazo terminó el 30 de diciembre y el 31 no hemos encontrado ninguna noticia del resultado. Si no se cumple, los paros de enero siguen convocados.",
+   "falta": "Hasta qué hora dura cada día y los servicios mínimos de enero. En los paros de diciembre fueron del 90 %. La empresa dice que hubo avances, pero la suspensión no llegó a firmarse. El comité quiere un acuerdo final para desconvocar los días que quedan.",
    "fuentes": [
+    {
+     "nombre": "betevé",
+     "url": "https://beteve.cat/economia/vigilants-aeroport-prat-mantenen-vaga-gener-2027/",
+     "tipo": "prensa"
+    },
+    {
+     "nombre": "Ara",
+     "url": "https://es.ara.cat/economia/aerolineas/vuelve-huelga-aeropuerto-barcelona-1-enero_1_5958250.html",
+     "tipo": "prensa"
+    },
     {
      "nombre": "CSIF",
      "url": "https://www.csif.es/es/articulo/cataluna/general/101283",
@@ -813,7 +823,7 @@
     }
    ],
    "pieza": "aena-espera-133-648-vuelos-en-navidad-y-los-filtros-de-el-p-r8tc",
-   "comprobada_el": "2026-12-31",
+   "comprobada_el": "2027-01-01",
    "afecta": {
     "servicios": [
      "seguridad_aeropuerto"

@@ -1,0 +1,136 @@
+{
+ "actors": "Renfe Mercancías; Captrain España, de la SNCF francesa; Medway, Continental Rail y otros operadores privados; y la CNMC, que publica los datos.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Comisión Nacional de los Mercados y la Competencia (CNMC)",
+ "body_md": "Renfe Mercancías transportó el 26 % de la carga que se movió en tren entre julio y septiembre de 2026, y Captrain España, filial de la compañía pública francesa SNCF, el 21 %. Son cuotas medidas en toneladas-kilómetro, que multiplican el peso por la distancia. Las publicó la [CNMC](https://www.cnmc.es/prensa/informe-trimestral-transporte-20261221) el 21 de diciembre. El regulador dice que Renfe «continuó su tendencia bajista, al contrario que sus principales competidores».\n\n## El reparto\n\n- Renfe Mercancías: 26 %.\n- Captrain: 21 %.\n- Medway: 17 %.\n- Continental Rail: 15 %.\n- Transervi: 6 %.\n- Logitren: 5 %.\n\nLas cuotas de los cuatro últimos son de [El Mercantil](https://elmercantil.com/2026/12/21/negocio-ferroviario-tercer-trimestre-2026/) y [El Estrecho Digital](https://www.elestrechodigital.com/2026/12/22/transporte-ferroviario-de-mercancias-crece-un-68-en-toneladas), que coinciden al recoger el informe de la CNMC.\n\nRenfe perdió tres puntos en solo un trimestre. En un año, sus toneladas-kilómetro bajaron un 22,4 %, hasta 634,3 millones, y las de Captrain subieron un 3,1 %, según El Estrecho Digital. Con esas variaciones, MOTICIAS calcula que la distancia entre las dos era de unos 13 puntos hace un año. Ahora es de cinco. El hueco se ha cerrado sobre todo porque Renfe lleva menos carga: Captrain apenas gana cuota.\n\n## Más peso, viajes más cortos\n\nEl conjunto del mercado creció un 6,8 % en toneladas y solo un 1 % en toneladas-kilómetro, según la CNMC. Se cargó más, pero los trayectos fueron más cortos: 436 kilómetros de media, frente a 461 un año antes, según El Estrecho Digital. Según el mismo medio, más de la mitad de las toneladas fue en contenedores, cajas móviles o semirremolques.\n\nEl presidente de la asociación de empresas ferroviarias privadas, la AEFP, atribuye parte de la mejora a la terminal de La Llagosta, en Barcelona, según El Mercantil. Por ella pasan tráficos internacionales.\n\n## Con cautela\n\nEl Instituto Nacional de Estadística da otra foto del mismo trimestre: un 2 % menos de toneladas. Las dos estadísticas no se pueden comparar directamente. El trimestre termina en septiembre, así que no recoge lo ocurrido en la red desde octubre.\n",
+ "campaign": null,
+ "date": "2027-01-01",
+ "deadline": null,
+ "doc_ref": "INF/DTSP/038/26",
+ "encargo_gestor": 206,
+ "event_date": "2026-12-21",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": null,
+ "id": "captrain-se-acerca-a-renfe-en-el-tren-de-mercancias-q5wt",
+ "image": {
+  "credit": "Andrés Gómez - Club Ferroviario 241",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:253065_Renfe_mercancias_-_El_Casar_-_2012-10-04_-_Andres_Gomez-Club_Ferroviario_241.jpg",
+  "src": "img/renfe-mercancias-253-el-casar.jpg",
+  "alt": "Tren de mercancías de Renfe cargado de automóviles en la estación de El Casar (imagen de archivo)"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Cuota de Renfe Mercancías",
+   "source": "CNMC, 21-12-2026",
+   "value": "26 % de las toneladas-kilómetro"
+  },
+  {
+   "label": "Cuota de Captrain",
+   "source": "CNMC, 21-12-2026",
+   "value": "21 % de las toneladas-kilómetro"
+  },
+  {
+   "label": "Toneladas transportadas, en un año",
+   "source": "CNMC, 21-12-2026",
+   "value": "+6,8 %"
+  },
+  {
+   "label": "Toneladas-kilómetro, en un año",
+   "source": "CNMC, 21-12-2026",
+   "value": "+1 %"
+  },
+  {
+   "label": "Toneladas-kilómetro de Renfe, en un año",
+   "source": "El Estrecho Digital, 22-12-2026",
+   "value": "–22,4 %"
+  }
+ ],
+ "key_fact": "Renfe, 26 %; Captrain, 21 %, en toneladas-kilómetro del tercer trimestre de 2026",
+ "kicker": "Logística · Tren de mercancías",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "logistica",
+ "modos": [
+  "tren-mercancias"
+ ],
+ "next": "El informe del cuarto trimestre dirá si Renfe frena la caída. Si pierde otros tres puntos y Captrain sigue igual, quedarán casi empatadas.",
+ "origen": "gestor",
+ "published_at": "2027-01-01T08:21:16+01:00",
+ "published_time": "08:21",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Cargadores, operadores logísticos, terminales y puertos que contratan trenes, y empresas ferroviarias.",
+ "review_note": "Rutinaria: nota oficial de la CNMC para las dos cuotas principales y el crecimiento. El informe completo no se ha podido abrir; las demás cifras salen de dos medios que lo citan. La distancia de hace un año es un cálculo de MOTICIAS.",
+ "risk": "rutinaria",
+ "section": "logistica",
+ "seo_description": "Renfe mueve el 26 % de la carga por tren y Captrain el 21 %, según la CNMC. Cuotas de cada operador en el tercer trimestre de 2026 y qué ha cambiado.",
+ "seo_title": "Tren de mercancías: Captrain, a cinco puntos de Renfe",
+ "sources": [
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "CNMC",
+   "published": "2026-12-21",
+   "title": "El número de viajeros al Sur se recuperó en el tercer trimestre, con precios un 10 % más baratos (nota sobre el informe INF/DTSP/038/26)",
+   "url": "https://www.cnmc.es/prensa/informe-trimestral-transporte-20261221"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "medios",
+   "outlet": "El Mercantil",
+   "published": "2026-12-21",
+   "title": "El negocio ferroviario salva los muebles en el tercer trimestre por el efecto de La Llagosta",
+   "url": "https://elmercantil.com/2026/12/21/negocio-ferroviario-tercer-trimestre-2026/"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "medios",
+   "outlet": "El Estrecho Digital",
+   "published": "2026-12-22",
+   "title": "El transporte ferroviario de mercancías crece un 6,8 % en toneladas",
+   "url": "https://www.elestrechodigital.com/2026/12/22/transporte-ferroviario-de-mercancias-crece-un-68-en-toneladas"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "logistica-tierra",
+ "subsector": "ferroviario",
+ "subtitle": "Renfe movió el 26 % de la carga entre julio y septiembre y la filial de la SNCF, el 21 %, según la CNMC. El mercado creció un 6,8 % en toneladas, con viajes más cortos",
+ "summary": "Renfe Mercancías movió el 26 % de la carga por tren en el tercer trimestre de 2026 y Captrain, filial de la SNCF, el 21 %, según la CNMC. El hueco se ha estrechado porque Renfe lleva menos carga. El mercado creció un 6,8 % en toneladas y un 1 % en toneladas-kilómetro: más peso en viajes más cortos.",
+ "tags": [
+  "Captrain",
+  "Renfe Mercancías",
+  "CNMC",
+  "Medway",
+  "Continental Rail",
+  "tren de mercancías",
+  "La Llagosta"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-09-30",
+   "text": "Termina el trimestre que mide el informe"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "La CNMC publica los datos"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Captrain se queda a cinco puntos de Renfe en el tren de mercancías",
+ "why": "La empresa pública pierde su ventaja en el tren de mercancías. Quien contrata carga tiene ya cuatro operadores con un 15 % o más, y el segundo es de otra compañía pública, la francesa."
+}
