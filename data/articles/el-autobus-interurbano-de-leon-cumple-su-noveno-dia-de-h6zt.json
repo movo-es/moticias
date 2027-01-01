@@ -1,16 +1,129 @@
 {
- "id": "el-autobus-interurbano-de-leon-cumple-su-noveno-dia-de-h6zt",
+ "actors": "CCOO y UGT, que convocan; FELE-Alerbus, la patronal provincial, que preside el grupo Alsa; y la Junta de Castilla y León, titular de las líneas, que fijó los servicios mínimos y a la que los sindicatos piden que medie.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "El autobús interurbano de la provincia de León hace huelga hoy, 30 de diciembre, por novena vez en dos meses. [CCOO y UGT](https://www.diariodeleon.es/leon/261229/2107523/autobuses-leon-ponferrada-vuelven-huelga-30-diciembre-concentraciones-paros.html) mantienen el paro por el convenio provincial y se concentran a las 11.00 ante las estaciones de León y Ponferrada. Es el último día del calendario que empezó el 30 de octubre, y [no consta fecha](https://www.heraldodeleon.es/leon/leon-ponferrada-afrontan-otra-jornada-huelga-transporte-interurbano/20261229181233124742.html) para volver a negociar.\n\n## Qué se negocia\n\n**La oferta.** La patronal, FELE-Alerbus, propuso a primeros de diciembre [un convenio de 2026 a 2029](https://www.lanuevacronica.com/actualidad/patronal-sindicatos-transporte-interurbano-leon-se-culpan-bloqueo-mientras-se-mantiene-huelga_207859_102.html) con una subida del 16 %, un 4 % cada año. Añadía 90 euros al mes por un plus de presencia, 10 por domingo trabajado y 40 por festivo. Según las empresas, el conjunto de los conceptos retributivos subiría un 21 %.\n\n**La respuesta.** CCOO dice que la propuesta estaba condicionada a desconvocar la huelga y rechaza el plus de presencia. Los sindicatos reclaman acercar los salarios a los de otras provincias, acortar la jornada y regular mejor los descansos. Denuncian días de hasta 15 horas si se suman conducción y disponibilidad. En El Bierzo piden un 21 % en cuatro años.\n\n## Los servicios mínimos\n\nLa Junta los [fijó en octubre](https://infoleon.infobierzo.com/noticias-leon/servicios-minimos-huelga-transporte-interurbano-provincia-leon_1040047_102.html) para las nueve fechas:\n\n- En hora punta (de 7.00 a 10.00, de 13.30 a 16.00 y de 18.00 a 21.00), entre una y tres idas y vueltas por franja, según las que tenga la línea cada día.\n- A menos de 10 kilómetros de León, la mitad de las expediciones de esas franjas.\n- El resto del día, el 10 %, con al menos una ida y vuelta.\n- El transporte escolar, entero.\n\nCCOO los considera abusivos para la plantilla y a la vez insuficientes para el viajero.\n\n## La Junta\n\nLas líneas son de la Comunidad y las explotan empresas con financiación pública. Por eso los sindicatos piden al Gobierno autonómico que medie. La consejera de Movilidad, Cristina Sanchidrián, dijo la semana pasada que le quedaba por [cerrar «un par de reuniones»](https://www.leon24horas.net/leon/transporte-interurbano-leon-amenaza-huelga-indefinida-bloqueo-negociacion-convenio/20261223142010217815.html) con las partes; CCOO aseguraba el día 23 que nadie le había llamado.\n\n## Lo que hay que vigilar\n\nSi el bloqueo sigue después de hoy, CCOO convocará asambleas. Sobre la mesa hay más jornadas sueltas, paros de 24 horas y una huelga indefinida, que todavía no está convocada.\n",
+ "campaign": null,
+ "date": "2026-12-30",
+ "deadline": null,
+ "doc_ref": null,
+ "event_date": "2026-12-30",
+ "featured": 0,
+ "fiabilidad": "secundaria",
  "geo": {
   "lat": 42.598,
   "lon": -5.567,
   "place": "León"
  },
- "why": "Son dos meses de paros en una red que paga la Junta y en la que viajan gratis los empadronados en la comunidad. El desenlace interesa a quien tenga que negociar un convenio provincial en 2027.",
- "date": "2026-12-30",
+ "id": "el-autobus-interurbano-de-leon-cumple-su-noveno-dia-de-h6zt",
+ "image": {
+  "alt": "Autocares en las dársenas y la explanada de la estación de autobuses de Ponferrada, en octubre de 2019 (imagen de archivo)",
+  "credit": "Zarateman",
+  "license": "CC0 1.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Ponferrada_-_Estaci%C3%B3n_de_autobuses.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Ponferrada_-_Estaci%C3%B3n_de_autobuses.jpg/1280px-Ponferrada_-_Estaci%C3%B3n_de_autobuses.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Días de huelga",
+   "source": "Diario de León, 29-12-2026",
+   "value": "9, del 30 de octubre al 30 de diciembre"
+  },
+  {
+   "label": "Oferta de la patronal",
+   "source": "La Nueva Crónica, 4-12-2026",
+   "value": "16 % en cuatro años (4 % anual) y pluses"
+  },
+  {
+   "label": "Servicio escolar",
+   "source": "InfoLeón, 28-10-2026",
+   "value": "100 % garantizado"
+  }
+ ],
+ "key_fact": "Nueve días de huelga desde el 30 de octubre, sin convenio",
+ "kicker": "Relaciones laborales · Autobús interurbano",
  "kind": "noticia",
+ "medio": "tierra",
  "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
  "next": "Hoy hay concentraciones a las 11.00 ante las estaciones de León y Ponferrada. Después decidirán las asambleas: más días sueltos, paros de 24 horas o huelga indefinida, según CCOO.",
+ "published_at": "2026-12-30T06:39:00+01:00",
+ "published_time": "06:39",
+ "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "opa-cosmen-asterion-mobico-alsa",
+   "titulo": "Los Cosmen y Asterion formalizan la opa sobre Mobico para recuperar el control de Alsa"
+  },
+  {
+   "id": "valladolid-mantiene-hasta-junio-el-40-en-los-bonos-de-auvasa-k6tw",
+   "titulo": "Valladolid mantiene hasta junio la rebaja del 40 % en los bonos de Auvasa y deja el segundo semestre a la espera del Estado"
+  },
+  {
+   "id": "siete-sindicatos-convocan-huelga-indefinida-en-el-autobus-y-h8c2",
+   "titulo": "Siete sindicatos convocan huelga indefinida en el autobús y el camión desde el 15 de enero"
+  }
+ ],
+ "relevance": "MEDIA",
+ "relevance_for": "Operadores de autobús con contratos autonómicos, negociadores de convenios provinciales, administraciones titulares de líneas y viajeros de León y El Bierzo.",
+ "review_note": "Rutinaria: cinco medios de León que coinciden en fechas, convocantes y posiciones; sin acceso a la orden del Bocyl ni a los comunicados originales. Recoge las posturas de las dos partes y deja fuera las acusaciones cruzadas.",
  "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Noveno día de huelga en el autobús interurbano de León: qué ofrece la patronal, qué piden los sindicatos y qué servicios mínimos hay hoy.",
+ "seo_title": "Huelga de autobuses en León: noveno día sin acuerdo",
+ "sources": [
+  {
+   "accessed": "2026-12-30",
+   "kind": "medios",
+   "outlet": "Heraldo de León",
+   "published": "2026-12-29",
+   "title": "León y Ponferrada afrontan otra jornada de huelga en el transporte interurbano",
+   "url": "https://www.heraldodeleon.es/leon/leon-ponferrada-afrontan-otra-jornada-huelga-transporte-interurbano/20261229181233124742.html"
+  },
+  {
+   "accessed": "2026-12-30",
+   "kind": "medios",
+   "outlet": "Diario de León",
+   "published": "2026-12-29",
+   "title": "Los autobuses de León y Ponferrada vuelven a la huelga este 30 de diciembre",
+   "url": "https://www.diariodeleon.es/leon/261229/2107523/autobuses-leon-ponferrada-vuelven-huelga-30-diciembre-concentraciones-paros.html"
+  },
+  {
+   "accessed": "2026-12-30",
+   "kind": "medios",
+   "outlet": "León 24 Horas",
+   "published": "2026-12-23",
+   "title": "El transporte interurbano de León amenaza con una huelga indefinida",
+   "url": "https://www.leon24horas.net/leon/transporte-interurbano-leon-amenaza-huelga-indefinida-bloqueo-negociacion-convenio/20261223142010217815.html"
+  },
+  {
+   "accessed": "2026-12-30",
+   "kind": "medios",
+   "outlet": "La Nueva Crónica",
+   "published": "2026-12-04",
+   "title": "Patronal y sindicatos del transporte interurbano de León se culpan del bloqueo",
+   "url": "https://www.lanuevacronica.com/actualidad/patronal-sindicatos-transporte-interurbano-leon-se-culpan-bloqueo-mientras-se-mantiene-huelga_207859_102.html"
+  },
+  {
+   "accessed": "2026-12-30",
+   "kind": "medios",
+   "outlet": "InfoLeón",
+   "published": "2026-10-28",
+   "title": "Fijados los servicios mínimos para los 9 días de huelga del transporte interurbano",
+   "url": "https://infoleon.infobierzo.com/noticias-leon/servicios-minimos-huelga-transporte-interurbano-provincia-leon_1040047_102.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "autobus",
+ "subsector": "autobús",
+ "subtitle": "Hoy se agota el calendario que empezó el 30 de octubre. La patronal ofrece un 16 % en cuatro años y CCOO no descarta un paro indefinido",
+ "summary": "Los trabajadores del autobús interurbano de la provincia de León hacen huelga hoy, 30 de diciembre, por novena vez en dos meses. Es el último día del calendario que CCOO y UGT convocaron en octubre por el convenio provincial. La patronal, FELE-Alerbus, ofreció a principios de diciembre un 16 % en cuatro años y varios pluses. No consta fecha para volver a negociar. Si el bloqueo sigue, CCOO llevará a asambleas los próximos paros. Los servicios mínimos los fijó la Junta de Castilla y León para los nueve días.",
  "tags": [
   "huelgas",
   "León",
@@ -21,96 +134,13 @@
   "autobús interurbano",
   "convenio colectivo"
  ],
- "image": {
-  "alt": "Autocares en las dársenas y la explanada de la estación de autobuses de Ponferrada, en octubre de 2019 (imagen de archivo)",
-  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Ponferrada_-_Estaci%C3%B3n_de_autobuses.jpg/1280px-Ponferrada_-_Estaci%C3%B3n_de_autobuses.jpg",
-  "credit": "Zarateman",
-  "source": "https://commons.wikimedia.org/wiki/File:Ponferrada_-_Estaci%C3%B3n_de_autobuses.jpg",
-  "license": "CC0 1.0"
- },
- "medio": "tierra",
- "modos": [
-  "autobus"
- ],
+ "taxonomia_manual": true,
  "temas": [
   "empresas"
  ],
- "title": "El autobús interurbano de León cumple su noveno día de huelga sin fecha para volver a negociar",
- "actors": "CCOO y UGT, que convocan; FELE-Alerbus, la patronal provincial, que preside el grupo Alsa; y la Junta de Castilla y León, titular de las líneas, que fijó los servicios mínimos y a la que los sindicatos piden que medie.",
- "amount": null,
- "author": "G. Jordan",
- "kicker": "Relaciones laborales · Autobús interurbano",
- "status": "publicado",
- "body_md": "El autobús interurbano de la provincia de León hace huelga hoy, 30 de diciembre, por novena vez en dos meses. [CCOO y UGT](https://www.diariodeleon.es/leon/261229/2107523/autobuses-leon-ponferrada-vuelven-huelga-30-diciembre-concentraciones-paros.html) mantienen el paro por el convenio provincial y se concentran a las 11.00 ante las estaciones de León y Ponferrada. Es el último día del calendario que empezó el 30 de octubre, y [no consta fecha](https://www.heraldodeleon.es/leon/leon-ponferrada-afrontan-otra-jornada-huelga-transporte-interurbano/20261229181233124742.html) para volver a negociar.\n\n## Qué se negocia\n\n**La oferta.** La patronal, FELE-Alerbus, propuso a primeros de diciembre [un convenio de 2026 a 2029](https://www.lanuevacronica.com/actualidad/patronal-sindicatos-transporte-interurbano-leon-se-culpan-bloqueo-mientras-se-mantiene-huelga_207859_102.html) con una subida del 16 %, un 4 % cada año. Añadía 90 euros al mes por un plus de presencia, 10 por domingo trabajado y 40 por festivo. Según las empresas, el conjunto de los conceptos retributivos subiría un 21 %.\n\n**La respuesta.** CCOO dice que la propuesta estaba condicionada a desconvocar la huelga y rechaza el plus de presencia. Los sindicatos reclaman acercar los salarios a los de otras provincias, acortar la jornada y regular mejor los descansos. Denuncian días de hasta 15 horas si se suman conducción y disponibilidad. En El Bierzo piden un 21 % en cuatro años.\n\n## Los servicios mínimos\n\nLa Junta los [fijó en octubre](https://infoleon.infobierzo.com/noticias-leon/servicios-minimos-huelga-transporte-interurbano-provincia-leon_1040047_102.html) para las nueve fechas:\n\n- En hora punta (de 7.00 a 10.00, de 13.30 a 16.00 y de 18.00 a 21.00), entre una y tres idas y vueltas por franja, según las que tenga la línea cada día.\n- A menos de 10 kilómetros de León, la mitad de las expediciones de esas franjas.\n- El resto del día, el 10 %, con al menos una ida y vuelta.\n- El transporte escolar, entero.\n\nCCOO los considera abusivos para la plantilla y a la vez insuficientes para el viajero.\n\n## La Junta\n\nLas líneas son de la Comunidad y las explotan empresas con financiación pública. Por eso los sindicatos piden al Gobierno autonómico que medie. La consejera de Movilidad, Cristina Sanchidrián, dijo la semana pasada que le quedaba por [cerrar «un par de reuniones»](https://www.leon24horas.net/leon/transporte-interurbano-leon-amenaza-huelga-indefinida-bloqueo-negociacion-convenio/20261223142010217815.html) con las partes; CCOO aseguraba el día 23 que nadie le había llamado.\n\n## Lo que hay que vigilar\n\nSi el bloqueo sigue después de hoy, CCOO convocará asambleas. Sobre la mesa hay más jornadas sueltas, paros de 24 horas y una huelga indefinida, que todavía no está convocada.\n",
- "doc_ref": null,
- "section": "tierra",
- "sources": [
-  {
-   "url": "https://www.heraldodeleon.es/leon/leon-ponferrada-afrontan-otra-jornada-huelga-transporte-interurbano/20261229181233124742.html",
-   "kind": "medios",
-   "title": "León y Ponferrada afrontan otra jornada de huelga en el transporte interurbano",
-   "outlet": "Heraldo de León",
-   "accessed": "2026-12-30",
-   "published": "2026-12-29"
-  },
-  {
-   "url": "https://www.diariodeleon.es/leon/261229/2107523/autobuses-leon-ponferrada-vuelven-huelga-30-diciembre-concentraciones-paros.html",
-   "kind": "medios",
-   "title": "Los autobuses de León y Ponferrada vuelven a la huelga este 30 de diciembre",
-   "outlet": "Diario de León",
-   "accessed": "2026-12-30",
-   "published": "2026-12-29"
-  },
-  {
-   "url": "https://www.leon24horas.net/leon/transporte-interurbano-leon-amenaza-huelga-indefinida-bloqueo-negociacion-convenio/20261223142010217815.html",
-   "kind": "medios",
-   "title": "El transporte interurbano de León amenaza con una huelga indefinida",
-   "outlet": "León 24 Horas",
-   "accessed": "2026-12-30",
-   "published": "2026-12-23"
-  },
-  {
-   "url": "https://www.lanuevacronica.com/actualidad/patronal-sindicatos-transporte-interurbano-leon-se-culpan-bloqueo-mientras-se-mantiene-huelga_207859_102.html",
-   "kind": "medios",
-   "title": "Patronal y sindicatos del transporte interurbano de León se culpan del bloqueo",
-   "outlet": "La Nueva Crónica",
-   "accessed": "2026-12-30",
-   "published": "2026-12-04"
-  },
-  {
-   "url": "https://infoleon.infobierzo.com/noticias-leon/servicios-minimos-huelga-transporte-interurbano-provincia-leon_1040047_102.html",
-   "kind": "medios",
-   "title": "Fijados los servicios mínimos para los 9 días de huelga del transporte interurbano",
-   "outlet": "InfoLeón",
-   "accessed": "2026-12-30",
-   "published": "2026-10-28"
-  }
+ "territorios": [
+  "castilla-y-leon"
  ],
- "submodo": "autobus",
- "summary": "Los trabajadores del autobús interurbano de la provincia de León hacen huelga hoy, 30 de diciembre, por novena vez en dos meses. Es el último día del calendario que CCOO y UGT convocaron en octubre por el convenio provincial. La patronal, FELE-Alerbus, ofreció a principios de diciembre un 16 % en cuatro años y varios pluses. No consta fecha para volver a negociar. Si el bloqueo sigue, CCOO llevará a asambleas los próximos paros. Los servicios mínimos los fijó la Junta de Castilla y León para los nueve días.",
- "campaign": null,
- "deadline": null,
- "featured": 0,
- "key_data": [
-  {
-   "label": "Días de huelga",
-   "value": "9, del 30 de octubre al 30 de diciembre",
-   "source": "Diario de León, 29-12-2026"
-  },
-  {
-   "label": "Oferta de la patronal",
-   "value": "16 % en cuatro años (4 % anual) y pluses",
-   "source": "La Nueva Crónica, 4-12-2026"
-  },
-  {
-   "label": "Servicio escolar",
-   "value": "100 % garantizado",
-   "source": "InfoLeón, 28-10-2026"
-  }
- ],
- "key_fact": "Nueve días de huelga desde el 30 de octubre, sin convenio",
- "reg_kind": null,
- "subtitle": "Hoy se agota el calendario que empezó el 30 de octubre. La patronal ofrece un 16 % en cuatro años y CCOO no descarta un paro indefinido",
  "timeline": [
   {
    "date": "2026-10-28",
@@ -133,23 +163,7 @@
    "text": "Noveno paro, último del calendario"
   }
  ],
- "authority": null,
- "relevance": "MEDIA",
- "seo_title": "Huelga de autobuses en León: noveno día sin acuerdo",
- "subsector": "autobús",
- "event_date": "2026-12-30",
- "fiabilidad": "secundaria",
- "author_role": "Redactor responsable",
- "importancia": 3,
- "review_note": "Rutinaria: cinco medios de León que coinciden en fechas, convocantes y posiciones; sin acceso a la orden del Bocyl ni a los comunicados originales. Recoge las posturas de las dos partes y deja fuera las acusaciones cruzadas.",
- "territorios": [
-  "castilla-y-leon"
- ],
- "published_at": "2026-12-30T06:39:00+01:00",
- "relevance_for": "Operadores de autobús con contratos autonómicos, negociadores de convenios provinciales, administraciones titulares de líneas y viajeros de León y El Bierzo.",
- "published_time": "06:39",
  "tipo_contenido": "noticia",
- "seo_description": "Noveno día de huelga en el autobús interurbano de León: qué ofrece la patronal, qué piden los sindicatos y qué servicios mínimos hay hoy.",
- "taxonomia_manual": true,
- "importancia_agente": 3
+ "title": "El autobús interurbano de León cumple su noveno día de huelga sin fecha para volver a negociar",
+ "why": "Son dos meses de paros en una red que paga la Junta y en la que viajan gratis los empadronados en la comunidad. El desenlace interesa a quien tenga que negociar un convenio provincial en 2027."
 }

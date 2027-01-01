@@ -1,118 +1,130 @@
 {
-    "id": "carga-aerea-por-carretera-solo-con-transportista-aprobado-z3qn",
-    "geo": {
-        "lat": 40.4168,
-        "lon": -3.7038,
-        "place": "Madrid"
-    },
-    "why": "Una mercancía asegurada que suba a un camión sin aprobar no cumple la norma. El riesgo es quedarse sin transporte válido en la primera semana del año.",
-    "date": "2026-12-28",
-    "kind": "noticia",
-    "modo": "logistica",
-    "next": "La obligación empieza el viernes. AESA no publica en su página cuántas empresas tiene ya aprobadas.",
-    "risk": "rutinaria",
-    "tags": [
-        "AESA",
-        "carga aérea",
-        "transportista aprobado",
-        "seguridad aérea",
-        "transitarios",
-        "ATEIA"
-    ],
-    "image": {
-        "alt": "Carga de un contenedor aéreo en la bodega de un avión (imagen de archivo)",
-        "src": "img/carga-aerea-uld-cargador.jpg",
-        "credit": "Jamesshliu",
-        "source": "https://commons.wikimedia.org/wiki/File:Aircraft_cargo_(ULD)_loader_in_operaton.jpg",
-        "license": "CC BY-SA 3.0"
-    },
-    "medio": "aire",
-    "modos": [
-        "carga-aerea",
-        "mercancias-carretera"
-    ],
-    "temas": [
-        "regulacion",
-        "seguridad"
-    ],
-    "title": "La carga aérea ya inspeccionada solo podrá ir por carretera con transportistas aprobados desde el 1 de enero",
-    "actors": "AESA, que aprueba y supervisa; los transportistas por carretera; los agentes acreditados y expedidores conocidos, que les entregan la carga; y las aerolíneas que mueven carga aérea en camión.",
-    "amount": null,
-    "author": "G. Jordan",
-    "kicker": "Seguridad · Carga aérea",
-    "status": "publicado",
-    "body_md": "Desde el 1 de enero, un camión que lleve carga o correo aéreos que ya han pasado los controles de seguridad tendrá que ser de una empresa aprobada por la Agencia Estatal de Seguridad Aérea ([AESA](https://www.seguridadaerea.gob.es/es/ambitos/security/security/carga)). La figura se llama transportista aprobado y viene del Reglamento de Ejecución (UE) 2024/1255. Hasta ahora bastaba una declaración de compromiso del transportista, que desaparece, según recuerda la asociación de transitarios de Aragón, [ATEIA](https://www.ateiaaragon.org/transporte-mercancia-avsec_proxima-entrada-en-funcionamiento-del-transportista-aprobado-tir-f-74-26/).\n\n## Quién podrá llevarla\n\n- Un agente acreditado, con medios propios.\n- Un expedidor conocido, con medios propios y solo para los envíos que salgan de sus instalaciones.\n- Un transportista aprobado.\n\nLa regla no se aplica a los movimientos dentro de las zonas restringidas de seguridad de los aeropuertos.\n\n## Qué cambia para cada uno\n\n**El transitario** con condición de agente acreditado tiene que comprobar que su transportista está aprobado y firmar un contrato con él.\n\n**El transportista** pide a AESA la aprobación inicial. La agencia ha colgado en su web las instrucciones, un cuestionario previo y las preguntas frecuentes.\n\n**La aerolínea** que mueve carga aérea en camión puede contratar directamente al transportista aprobado.\n\n## Lo que no se sabe\n\nLa página de AESA, actualizada el 14 de diciembre, no dice cuántas empresas tienen ya la aprobación. Es el dato que dirá si hay camiones suficientes en la primera semana de enero.",
-    "doc_ref": "Reglamento de Ejecución (UE) 2024/1255",
-    "section": "logistica",
-    "sources": [
-        {
-            "url": "https://www.seguridadaerea.gob.es/es/ambitos/security/security/carga",
-            "kind": "oficial",
-            "title": "Seguridad de la carga aérea: transportista aprobado",
-            "outlet": "AESA",
-            "accessed": "2026-12-28",
-            "published": "2026-12-14"
-        },
-        {
-            "url": "https://www.ateiaaragon.org/transporte-mercancia-avsec_proxima-entrada-en-funcionamiento-del-transportista-aprobado-tir-f-74-26/",
-            "kind": "medios",
-            "title": "Próxima entrada en funcionamiento del transportista aprobado (circular 74/26)",
-            "outlet": "ATEIA Aragón",
-            "accessed": "2026-12-28",
-            "published": "2026-10-13"
-        }
-    ],
-    "submodo": "logistica-aire",
-    "summary": "Desde el 1 de enero, los camiones que lleven carga o correo aéreos que ya han pasado los controles de seguridad tendrán que ser de una empresa aprobada por la Agencia Estatal de Seguridad Aérea. Lo exige un reglamento europeo de 2024. Quedan fuera los agentes acreditados y los expedidores conocidos que usen medios propios. Los transitarios deben comprobar la aprobación y firmar un contrato con su transportista.",
-    "campaign": null,
-    "deadline": null,
-    "featured": 0,
-    "key_data": [
-        {
-            "label": "Fecha en que obliga",
-            "value": "1 de enero de 2027",
-            "source": "AESA, 14-12-2026"
-        },
-        {
-            "label": "Quién puede mover la carga asegurada",
-            "value": "Agente acreditado y expedidor conocido con medios propios, o transportista aprobado",
-            "source": "AESA, 14-12-2026"
-        }
-    ],
-    "key_fact": "1 de enero de 2027: la figura del transportista aprobado pasa a ser obligatoria",
-    "reg_kind": "reglamento de la UE",
-    "subtitle": "AESA tiene que dar antes el visto bueno a la empresa. Deja de valer la declaración de compromiso que firmaba el transportista",
-    "timeline": [
-        {
-            "date": "2024-05-03",
-            "text": "La Comisión aprueba el Reglamento de Ejecución (UE) 2024/1255"
-        },
-        {
-            "date": "2027-01-01",
-            "text": "El transportista aprobado pasa a ser obligatorio"
-        }
-    ],
-    "authority": "AESA",
-    "relevance": "MEDIA",
-    "seo_title": "Transportista aprobado de carga aérea: qué exige AESA",
-    "subsector": "carga aérea",
-    "event_date": "2027-01-01",
-    "fiabilidad": "primaria",
-    "author_role": "Redactor responsable",
-    "importancia": 3,
-    "review_note": "Rutinaria: página de AESA y circular de la asociación de transitarios de Aragón. El reglamento europeo se cita por esas dos fuentes.",
-    "territorios": [
-        "estado",
-        "ue"
-    ],
-    "fecha_limite": "2027-01-01",
-    "published_at": "2026-12-28T07:44:00+01:00",
-    "relacionadas": [
-    ],
-    "relevance_for": "Empresas de transporte que trabajan con aeropuertos, transitarios, aerolíneas de carga, operadores de comercio electrónico y responsables de seguridad.",
-    "published_time": "07:44",
-    "tipo_contenido": "noticia",
-    "seo_description": "Desde el 1 de enero la carga aérea asegurada solo puede ir por carretera con transportistas aprobados por AESA. Quién queda fuera y qué debe hacer.",
-    "taxonomia_manual": true,
-    "importancia_agente": 3
+ "actors": "AESA, que aprueba y supervisa; los transportistas por carretera; los agentes acreditados y expedidores conocidos, que les entregan la carga; y las aerolíneas que mueven carga aérea en camión.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "AESA",
+ "body_md": "Desde el 1 de enero, un camión que lleve carga o correo aéreos que ya han pasado los controles de seguridad tendrá que ser de una empresa aprobada por la Agencia Estatal de Seguridad Aérea ([AESA](https://www.seguridadaerea.gob.es/es/ambitos/security/security/carga)). La figura se llama transportista aprobado y viene del Reglamento de Ejecución (UE) 2024/1255. Hasta ahora bastaba una declaración de compromiso del transportista, que desaparece, según recuerda la asociación de transitarios de Aragón, [ATEIA](https://www.ateiaaragon.org/transporte-mercancia-avsec_proxima-entrada-en-funcionamiento-del-transportista-aprobado-tir-f-74-26/).\n\n## Quién podrá llevarla\n\n- Un agente acreditado, con medios propios.\n- Un expedidor conocido, con medios propios y solo para los envíos que salgan de sus instalaciones.\n- Un transportista aprobado.\n\nLa regla no se aplica a los movimientos dentro de las zonas restringidas de seguridad de los aeropuertos.\n\n## Qué cambia para cada uno\n\n**El transitario** con condición de agente acreditado tiene que comprobar que su transportista está aprobado y firmar un contrato con él.\n\n**El transportista** pide a AESA la aprobación inicial. La agencia ha colgado en su web las instrucciones, un cuestionario previo y las preguntas frecuentes.\n\n**La aerolínea** que mueve carga aérea en camión puede contratar directamente al transportista aprobado.\n\n## Lo que no se sabe\n\nLa página de AESA, actualizada el 14 de diciembre, no dice cuántas empresas tienen ya la aprobación. Es el dato que dirá si hay camiones suficientes en la primera semana de enero.",
+ "campaign": null,
+ "date": "2026-12-28",
+ "deadline": null,
+ "doc_ref": "Reglamento de Ejecución (UE) 2024/1255",
+ "event_date": "2027-01-01",
+ "featured": 0,
+ "fecha_limite": "2027-01-01",
+ "fiabilidad": "primaria",
+ "geo": {
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "place": "Madrid"
+ },
+ "id": "carga-aerea-por-carretera-solo-con-transportista-aprobado-z3qn",
+ "image": {
+  "alt": "Carga de un contenedor aéreo en la bodega de un avión (imagen de archivo)",
+  "credit": "Jamesshliu",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Aircraft_cargo_(ULD)_loader_in_operaton.jpg",
+  "src": "img/carga-aerea-uld-cargador.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Fecha en que obliga",
+   "source": "AESA, 14-12-2026",
+   "value": "1 de enero de 2027"
+  },
+  {
+   "label": "Quién puede mover la carga asegurada",
+   "source": "AESA, 14-12-2026",
+   "value": "Agente acreditado y expedidor conocido con medios propios, o transportista aprobado"
+  }
+ ],
+ "key_fact": "1 de enero de 2027: la figura del transportista aprobado pasa a ser obligatoria",
+ "kicker": "Seguridad · Carga aérea",
+ "kind": "noticia",
+ "medio": "aire",
+ "modo": "logistica",
+ "modos": [
+  "carga-aerea",
+  "mercancias-carretera"
+ ],
+ "next": "La obligación empieza el viernes. AESA no publica en su página cuántas empresas tiene ya aprobadas.",
+ "published_at": "2026-12-28T07:44:00+01:00",
+ "published_time": "07:44",
+ "reg_kind": "reglamento de la UE",
+ "relacionadas": [
+  {
+   "id": "repsol-vendera-a-dhl-express-unos-seis-millones-de-litros-de-bl3r",
+   "titulo": "Repsol venderá a DHL Express unos seis millones de litros de combustible sostenible de aviación en Vitoria"
+  },
+  {
+   "id": "las-mercancias-peligrosas-en-avion-cambian-de-normas-el-t5ng",
+   "titulo": "Las mercancías peligrosas en avión cambian de normas el viernes: qué trae la edición 2027-2028"
+  },
+  {
+   "id": "el-real-decreto-ley-41-2026-lleva-el-comercio-de-emisiones-a-8pjg",
+   "titulo": "El Real Decreto-ley 41/2026 lleva el comercio de emisiones a navieras, aerolíneas y combustibles de carretera"
+  }
+ ],
+ "relevance": "MEDIA",
+ "relevance_for": "Empresas de transporte que trabajan con aeropuertos, transitarios, aerolíneas de carga, operadores de comercio electrónico y responsables de seguridad.",
+ "review_note": "Rutinaria: página de AESA y circular de la asociación de transitarios de Aragón. El reglamento europeo se cita por esas dos fuentes.",
+ "risk": "rutinaria",
+ "section": "logistica",
+ "seo_description": "Desde el 1 de enero la carga aérea asegurada solo puede ir por carretera con transportistas aprobados por AESA. Quién queda fuera y qué debe hacer.",
+ "seo_title": "Transportista aprobado de carga aérea: qué exige AESA",
+ "sources": [
+  {
+   "accessed": "2026-12-28",
+   "kind": "oficial",
+   "outlet": "AESA",
+   "published": "2026-12-14",
+   "title": "Seguridad de la carga aérea: transportista aprobado",
+   "url": "https://www.seguridadaerea.gob.es/es/ambitos/security/security/carga"
+  },
+  {
+   "accessed": "2026-12-28",
+   "kind": "medios",
+   "outlet": "ATEIA Aragón",
+   "published": "2026-10-13",
+   "title": "Próxima entrada en funcionamiento del transportista aprobado (circular 74/26)",
+   "url": "https://www.ateiaaragon.org/transporte-mercancia-avsec_proxima-entrada-en-funcionamiento-del-transportista-aprobado-tir-f-74-26/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "logistica-aire",
+ "subsector": "carga aérea",
+ "subtitle": "AESA tiene que dar antes el visto bueno a la empresa. Deja de valer la declaración de compromiso que firmaba el transportista",
+ "summary": "Desde el 1 de enero, los camiones que lleven carga o correo aéreos que ya han pasado los controles de seguridad tendrán que ser de una empresa aprobada por la Agencia Estatal de Seguridad Aérea. Lo exige un reglamento europeo de 2024. Quedan fuera los agentes acreditados y los expedidores conocidos que usen medios propios. Los transitarios deben comprobar la aprobación y firmar un contrato con su transportista.",
+ "tags": [
+  "AESA",
+  "carga aérea",
+  "transportista aprobado",
+  "seguridad aérea",
+  "transitarios",
+  "ATEIA"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion",
+  "seguridad"
+ ],
+ "territorios": [
+  "estado",
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2024-05-03",
+   "text": "La Comisión aprueba el Reglamento de Ejecución (UE) 2024/1255"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "El transportista aprobado pasa a ser obligatorio"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "La carga aérea ya inspeccionada solo podrá ir por carretera con transportistas aprobados desde el 1 de enero",
+ "why": "Una mercancía asegurada que suba a un camión sin aprobar no cumple la norma. El riesgo es quedarse sin transporte válido en la primera semana del año."
 }

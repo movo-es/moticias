@@ -1,143 +1,157 @@
 {
-    "id": "a-coruna-aprueba-su-plan-de-puerto-hasta-2031-con-el-tren-h5pz",
-    "geo": {
-        "lat": 43.3667,
-        "lon": -8.3889,
-        "place": "A Coruña"
-    },
-    "why": "El puerto exterior necesita carga que hoy no pasa por A Coruña. Sin tren, el área de influencia se queda en Galicia; con él, compite por la mercancía del interior con otros puertos del norte.",
-    "date": "2026-12-31",
-    "kind": "noticia",
-    "modo": "mar",
-    "next": "El puerto espera la conexión ferroviaria de Langosteira en 2027. El plan se revisará cada seis meses. Falta el anuncio de licitación de Calvo Sotelo.",
-    "risk": "rutinaria",
-    "tags": [
-        "Puerto de A Coruña",
-        "Punta Langosteira",
-        "Autoridad Portuaria de A Coruña",
-        "tren de mercancías",
-        "cruceros",
-        "suministro eléctrico a buques"
-    ],
-    "image": {
-        "alt": "Vista del puerto interior de A Coruña, con camiones y furgonetas junto a una nave, en febrero de 2021 (imagen de archivo)",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Porto_da_Crunha_%2805%29.jpg/1280px-Porto_da_Crunha_%2805%29.jpg",
-        "credit": "One2",
-        "source": "https://commons.wikimedia.org/wiki/File:Porto_da_Crunha_(05).jpg",
-        "license": "CC BY-SA 4.0"
-    },
-    "medio": "mar",
-    "modos": [
-        "puertos",
-        "tren-mercancias"
-    ],
-    "temas": [
-        "infraestructuras"
-    ],
-    "title": "El puerto de A Coruña fía su plan hasta 2031 al tren de Langosteira y a la carga de la Meseta",
-    "actors": "La Autoridad Portuaria de A Coruña y su consejo de administración, y las empresas portuarias, instituciones y agentes económicos que han participado en el plan.",
-    "amount": "4,6 millones de euros",
-    "author": "G. Jordan",
-    "kicker": "Puertos · Planificación",
-    "status": "publicado",
-    "body_md": "El consejo de administración de la Autoridad Portuaria de A Coruña aprobó el miércoles 30 de diciembre su [plan estratégico para 2027-2031](https://www.elidealgallego.com/a-coruna/2026-12-30/aprobado-el-plan-estrategico-del-puerto-de-a-coruna-que-apuesta-por-potenciar-el-tren-899442.html). La idea nueva es buscar carga en la Meseta para el puerto exterior de Punta Langosteira, con la conexión ferroviaria que espera en servicio en 2027.\n\n## El plan\n\n**Los proyectos.** Son cuatro. Coruña Marítima transforma los muelles interiores. Green Port y Arteixo Litoral siguen en la lista. El que se incorpora es «El puerto y su hinterland», el que mira hacia el interior.\n\n**La Meseta.** El puerto ha dibujado [un mapa del suelo industrial y logístico](https://elmercantil.com/2026/12/30/a-coruna-traza-su-hoja-de-ruta-para-afrontar-el-desarrollo-de-langosteira-y-el-puerto-interior/) que podría conectarse con Langosteira y quiere acuerdos con empresas y polígonos.\n\n**Las revisiones.** Serán semestrales, para adaptarse a cambios económicos y geopolíticos.\n\n**Lo que no se sabe.** Lo publicado no da objetivos de tráfico ni la inversión total. Sin esas dos cifras no se puede medir si el plan se cumple.\n\n## El muelle de los cruceros\n\nLa misma sesión autorizó licitar la reparación estructural del muelle de Calvo Sotelo por 4,6 millones de euros. La obra durará 22 meses. El muelle se proyectó en 1923 y se terminó en 1946, y hoy recibe cruceros, sobre todo cuando coinciden dos en el mismo día. Llevará una toma para que los buques se conecten a la red eléctrica en su lado sur.\n\n## Los terrenos\n\nEl mismo día, el BOE [sacó a consulta](https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42951) cuánto valen el suelo y el agua del puerto exterior. De ese valor sale la tasa que pagarán las empresas que ocupen suelo, según el [artículo 175 de la Ley de Puertos](https://www.boe.es/buscar/act.php?id=BOE-A-2011-16467). Hay veinte días hábiles para alegar, hasta el 29 de enero según el cálculo de MOTICIAS.",
-    "doc_ref": null,
-    "section": "mar",
-    "sources": [
-        {
-            "url": "https://www.elidealgallego.com/a-coruna/2026-12-30/aprobado-el-plan-estrategico-del-puerto-de-a-coruna-que-apuesta-por-potenciar-el-tren-899442.html",
-            "kind": "medios",
-            "title": "Aprobado el Plan Estratégico del Puerto de A Coruña, que apuesta por potenciar el tren",
-            "outlet": "El Ideal Gallego",
-            "accessed": "2026-12-31",
-            "published": "2026-12-30"
-        },
-        {
-            "url": "https://elmercantil.com/2026/12/30/a-coruna-traza-su-hoja-de-ruta-para-afrontar-el-desarrollo-de-langosteira-y-el-puerto-interior/",
-            "kind": "medios",
-            "title": "A Coruña traza su hoja de ruta para afrontar el desarrollo de Langosteira y el puerto interior",
-            "outlet": "El Mercantil",
-            "accessed": "2026-12-31",
-            "published": "2026-12-30"
-        },
-        {
-            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42951",
-            "kind": "oficial",
-            "title": "Información pública de la propuesta de valoración de terrenos y lámina de agua del Puerto Exterior de A Coruña",
-            "outlet": "BOE",
-            "accessed": "2026-12-31",
-            "published": "2026-12-30"
-        },
-        {
-            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-16467",
-            "kind": "oficial",
-            "title": "Texto refundido de la Ley de Puertos del Estado y de la Marina Mercante (artículos 175 y 177)",
-            "outlet": "BOE",
-            "accessed": "2026-12-31",
-            "published": "2011-10-20"
-        }
-    ],
-    "submodo": "puertos",
-    "summary": "La Autoridad Portuaria de A Coruña ha aprobado su plan estratégico para 2027-2031. Quiere atraer hacia el puerto exterior de Punta Langosteira mercancía de la Meseta, con la conexión ferroviaria que espera tener en servicio en 2027. En la misma sesión autorizó licitar por 4,6 millones de euros la reparación del muelle de Calvo Sotelo, en el puerto interior, con toma eléctrica para buques.",
-    "campaign": null,
-    "deadline": null,
-    "featured": 0,
-    "key_data": [
-        {
-            "label": "Periodo del plan",
-            "value": "2027-2031, con revisiones semestrales",
-            "source": "El Ideal Gallego, 30-12-2026"
-        },
-        {
-            "label": "Conexión ferroviaria de Langosteira",
-            "value": "Prevista para 2027",
-            "source": "El Ideal Gallego, 30-12-2026"
-        },
-        {
-            "label": "Obra del muelle de Calvo Sotelo",
-            "value": "4,6 M€ y 22 meses",
-            "source": "El Mercantil, 30-12-2026"
-        },
-        {
-            "label": "Alegaciones al valor de los terrenos",
-            "value": "Hasta el 29 de enero de 2027",
-            "source": "BOE-B-2026-42951; la fecha es cálculo de MOTICIAS"
-        }
-    ],
-    "key_fact": "4,6 millones y 22 meses para el muelle de Calvo Sotelo",
-    "reg_kind": null,
-    "subtitle": "El consejo aprueba también licitar por 4,6 millones la reparación del muelle de Calvo Sotelo, donde atracan cruceros",
-    "timeline": [
-        {
-            "date": "2026-12-30",
-            "text": "El consejo de administración aprueba el plan y la licitación de Calvo Sotelo"
-        },
-        {
-            "date": "2026-12-30",
-            "text": "El BOE saca a consulta la valoración de los terrenos del puerto exterior"
-        },
-        {
-            "date": "2027-01-29",
-            "text": "Termina el plazo de alegaciones a esa valoración, según el cálculo de MOTICIAS"
-        }
-    ],
-    "authority": "Autoridad Portuaria de A Coruña",
-    "relevance": "MEDIA",
-    "seo_title": "Puerto de A Coruña: plan 2027-2031 y Langosteira",
-    "subsector": "marítimo",
-    "event_date": "2026-12-30",
-    "fiabilidad": "secundaria",
-    "author_role": "Redactor responsable",
-    "importancia": 3,
-    "review_note": "Rutinaria: dos medios que coinciden y citan a la Autoridad Portuaria, cuya web no se ha dejado leer, y el anuncio del BOE sobre los terrenos del puerto exterior.",
-    "territorios": [
-        "galicia"
-    ],
-    "published_at": "2026-12-31T06:41:00+01:00",
-    "relevance_for": "Cargadores y operadores logísticos de Galicia y Castilla y León, operadores de tren de mercancías, constructoras de obra marítima y navieras de cruceros.",
-    "published_time": "06:41",
-    "tipo_contenido": "noticia",
-    "seo_description": "El puerto de A Coruña aprueba su plan hasta 2031: tren a Langosteira en 2027, carga de la Meseta y 4,6 millones para el muelle de Calvo Sotelo.",
-    "taxonomia_manual": true,
-    "importancia_agente": 3
+ "actors": "La Autoridad Portuaria de A Coruña y su consejo de administración, y las empresas portuarias, instituciones y agentes económicos que han participado en el plan.",
+ "amount": "4,6 millones de euros",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Autoridad Portuaria de A Coruña",
+ "body_md": "El consejo de administración de la Autoridad Portuaria de A Coruña aprobó el miércoles 30 de diciembre su [plan estratégico para 2027-2031](https://www.elidealgallego.com/a-coruna/2026-12-30/aprobado-el-plan-estrategico-del-puerto-de-a-coruna-que-apuesta-por-potenciar-el-tren-899442.html). La idea nueva es buscar carga en la Meseta para el puerto exterior de Punta Langosteira, con la conexión ferroviaria que espera en servicio en 2027.\n\n## El plan\n\n**Los proyectos.** Son cuatro. Coruña Marítima transforma los muelles interiores. Green Port y Arteixo Litoral siguen en la lista. El que se incorpora es «El puerto y su hinterland», el que mira hacia el interior.\n\n**La Meseta.** El puerto ha dibujado [un mapa del suelo industrial y logístico](https://elmercantil.com/2026/12/30/a-coruna-traza-su-hoja-de-ruta-para-afrontar-el-desarrollo-de-langosteira-y-el-puerto-interior/) que podría conectarse con Langosteira y quiere acuerdos con empresas y polígonos.\n\n**Las revisiones.** Serán semestrales, para adaptarse a cambios económicos y geopolíticos.\n\n**Lo que no se sabe.** Lo publicado no da objetivos de tráfico ni la inversión total. Sin esas dos cifras no se puede medir si el plan se cumple.\n\n## El muelle de los cruceros\n\nLa misma sesión autorizó licitar la reparación estructural del muelle de Calvo Sotelo por 4,6 millones de euros. La obra durará 22 meses. El muelle se proyectó en 1923 y se terminó en 1946, y hoy recibe cruceros, sobre todo cuando coinciden dos en el mismo día. Llevará una toma para que los buques se conecten a la red eléctrica en su lado sur.\n\n## Los terrenos\n\nEl mismo día, el BOE [sacó a consulta](https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42951) cuánto valen el suelo y el agua del puerto exterior. De ese valor sale la tasa que pagarán las empresas que ocupen suelo, según el [artículo 175 de la Ley de Puertos](https://www.boe.es/buscar/act.php?id=BOE-A-2011-16467). Hay veinte días hábiles para alegar, hasta el 29 de enero según el cálculo de MOTICIAS.",
+ "campaign": null,
+ "date": "2026-12-31",
+ "deadline": null,
+ "doc_ref": null,
+ "event_date": "2026-12-30",
+ "featured": 0,
+ "fiabilidad": "secundaria",
+ "geo": {
+  "lat": 43.3667,
+  "lon": -8.3889,
+  "place": "A Coruña"
+ },
+ "id": "a-coruna-aprueba-su-plan-de-puerto-hasta-2031-con-el-tren-h5pz",
+ "image": {
+  "alt": "Vista del puerto interior de A Coruña, con camiones y furgonetas junto a una nave, en febrero de 2021 (imagen de archivo)",
+  "credit": "One2",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Porto_da_Crunha_(05).jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Porto_da_Crunha_%2805%29.jpg/1280px-Porto_da_Crunha_%2805%29.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Periodo del plan",
+   "source": "El Ideal Gallego, 30-12-2026",
+   "value": "2027-2031, con revisiones semestrales"
+  },
+  {
+   "label": "Conexión ferroviaria de Langosteira",
+   "source": "El Ideal Gallego, 30-12-2026",
+   "value": "Prevista para 2027"
+  },
+  {
+   "label": "Obra del muelle de Calvo Sotelo",
+   "source": "El Mercantil, 30-12-2026",
+   "value": "4,6 M€ y 22 meses"
+  },
+  {
+   "label": "Alegaciones al valor de los terrenos",
+   "source": "BOE-B-2026-42951; la fecha es cálculo de MOTICIAS",
+   "value": "Hasta el 29 de enero de 2027"
+  }
+ ],
+ "key_fact": "4,6 millones y 22 meses para el muelle de Calvo Sotelo",
+ "kicker": "Puertos · Planificación",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos",
+  "tren-mercancias"
+ ],
+ "next": "El puerto espera la conexión ferroviaria de Langosteira en 2027. El plan se revisará cada seis meses. Falta el anuncio de licitación de Calvo Sotelo.",
+ "published_at": "2026-12-31T06:41:00+01:00",
+ "published_time": "06:41",
+ "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "acceso-ferroviario-al-puerto-de-barcelona-a-exposicion-r2kx",
+   "titulo": "El acceso ferroviario al puerto de Barcelona saldrá a información pública en semanas, con 650 millones"
+  },
+  {
+   "id": "un-incendio-en-una-tuberia-de-hidrogeno-paraliza-durante-hor-elcf",
+   "titulo": "Un incendio en una tubería de hidrógeno paraliza durante horas las terminales de contenedores de la Maasvlakte"
+  },
+  {
+   "id": "tarragona-quiere-al-puerto-de-barcelona-en-marchamalo-h3rq",
+   "titulo": "Tarragona quiere que el puerto de Barcelona participe en su terminal ferroviaria de Marchamalo"
+  }
+ ],
+ "relevance": "MEDIA",
+ "relevance_for": "Cargadores y operadores logísticos de Galicia y Castilla y León, operadores de tren de mercancías, constructoras de obra marítima y navieras de cruceros.",
+ "review_note": "Rutinaria: dos medios que coinciden y citan a la Autoridad Portuaria, cuya web no se ha dejado leer, y el anuncio del BOE sobre los terrenos del puerto exterior.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "El puerto de A Coruña aprueba su plan hasta 2031: tren a Langosteira en 2027, carga de la Meseta y 4,6 millones para el muelle de Calvo Sotelo.",
+ "seo_title": "Puerto de A Coruña: plan 2027-2031 y Langosteira",
+ "sources": [
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "El Ideal Gallego",
+   "published": "2026-12-30",
+   "title": "Aprobado el Plan Estratégico del Puerto de A Coruña, que apuesta por potenciar el tren",
+   "url": "https://www.elidealgallego.com/a-coruna/2026-12-30/aprobado-el-plan-estrategico-del-puerto-de-a-coruna-que-apuesta-por-potenciar-el-tren-899442.html"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "El Mercantil",
+   "published": "2026-12-30",
+   "title": "A Coruña traza su hoja de ruta para afrontar el desarrollo de Langosteira y el puerto interior",
+   "url": "https://elmercantil.com/2026/12/30/a-coruna-traza-su-hoja-de-ruta-para-afrontar-el-desarrollo-de-langosteira-y-el-puerto-interior/"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-12-30",
+   "title": "Información pública de la propuesta de valoración de terrenos y lámina de agua del Puerto Exterior de A Coruña",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-42951"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2011-10-20",
+   "title": "Texto refundido de la Ley de Puertos del Estado y de la Marina Mercante (artículos 175 y 177)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-16467"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "El consejo aprueba también licitar por 4,6 millones la reparación del muelle de Calvo Sotelo, donde atracan cruceros",
+ "summary": "La Autoridad Portuaria de A Coruña ha aprobado su plan estratégico para 2027-2031. Quiere atraer hacia el puerto exterior de Punta Langosteira mercancía de la Meseta, con la conexión ferroviaria que espera tener en servicio en 2027. En la misma sesión autorizó licitar por 4,6 millones de euros la reparación del muelle de Calvo Sotelo, en el puerto interior, con toma eléctrica para buques.",
+ "tags": [
+  "Puerto de A Coruña",
+  "Punta Langosteira",
+  "Autoridad Portuaria de A Coruña",
+  "tren de mercancías",
+  "cruceros",
+  "suministro eléctrico a buques"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "infraestructuras"
+ ],
+ "territorios": [
+  "galicia"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-30",
+   "text": "El consejo de administración aprueba el plan y la licitación de Calvo Sotelo"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "El BOE saca a consulta la valoración de los terrenos del puerto exterior"
+  },
+  {
+   "date": "2027-01-29",
+   "text": "Termina el plazo de alegaciones a esa valoración, según el cálculo de MOTICIAS"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El puerto de A Coruña fía su plan hasta 2031 al tren de Langosteira y a la carga de la Meseta",
+ "why": "El puerto exterior necesita carga que hoy no pasa por A Coruña. Sin tren, el área de influencia se queda en Galicia; con él, compite por la mercancía del interior con otros puertos del norte."
 }

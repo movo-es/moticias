@@ -71,12 +71,28 @@
  "next": "Publicación del texto de la adenda; próxima actualización trimestral del catálogo de ocupaciones de difícil cobertura; constitución de las Cortes el 23 de diciembre y posición del nuevo Gobierno; balance del acuerdo, que no se ha difundido.",
  "published_at": "2026-12-02T07:30:00+01:00",
  "published_time": "07:30",
+ "relacionadas": [
+  {
+   "id": "el-2035-se-ablanda-en-estrasburgo-el-2040-sigue-en-la-ley-es-q4vn",
+   "titulo": "El 2035 se ablanda en Estrasburgo; el 2040 sigue en la ley española"
+  },
+  {
+   "id": "permiso-para-probar-no-para-circular-m4zs",
+   "titulo": "Permiso para probar, no para circular"
+  },
+  {
+   "id": "conduccion-asistida-de-tesla-que-se-podra-hacer-en-espana-t5mq",
+   "titulo": "La conducción asistida de Tesla pasa el voto europeo: cuándo podrá usarse en España y quién responde"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Operadores de autobús regular y discrecional y empresas de transporte de mercancías con vacantes de conductor, centros de formación CAP, asociaciones del sector, servicios públicos de empleo y el próximo Gobierno.",
  "review_note": "Rutinaria: análisis apoyado en el acuerdo de 2023 publicado por la DGT y en tres normas del BOE; la adenda, sin nota oficial localizada, se toma de dos medios profesionales que coinciden; no atribuye conductas a personas ni empresas.",
  "risk": "rutinaria",
  "scope": "Autobús y carretera",
  "section": "analisis",
+ "seo_description": "Análisis: el acuerdo de Inclusión, Transportes e Interior, prorrogado hasta 2029, lleva el CAP al país de origen sin saber cuántos conductores ha traído.",
+ "seo_title": "Conductores contratados en origen: prórroga sin balance",
  "sources": [
   {
    "accessed": "2026-12-02",
@@ -204,7 +220,5 @@
  ],
  "tipo_contenido": "editorial",
  "title": "Tres años más sin contar conductores",
- "why": "El propio Real Decreto 487/2026 sitúa el CAP «en un contexto de escasez de conductores»; el acuerdo es la vía específica para incorporarlos desde fuera de la Unión y ahora se extiende hasta 2029 con cambios en el CAP y en los plazos.",
- "seo_description": "Análisis: el acuerdo de Inclusión, Transportes e Interior, prorrogado hasta 2029, lleva el CAP al país de origen sin saber cuántos conductores ha traído.",
- "seo_title": "Conductores contratados en origen: prórroga sin balance"
+ "why": "El propio Real Decreto 487/2026 sitúa el CAP «en un contexto de escasez de conductores»; el acuerdo es la vía específica para incorporarlos desde fuera de la Unión y ahora se extiende hasta 2029 con cambios en el CAP y en los plazos."
 }

@@ -1,200 +1,214 @@
 {
-    "id": "el-ultimo-ano-del-contrato-de-cercanias-y-media-distancia-w7jn",
-    "geo": {
-        "lat": 40.4168,
-        "lon": -3.7038,
-        "place": "Madrid"
-    },
-    "why": "Mueve unos mil millones de euros de compensación al año. Lo que se decida en los próximos cinco meses puede fijar quién lleva esos trenes hasta 2032.",
-    "date": "2026-12-31",
-    "kind": "analisis",
-    "modo": "tierra",
-    "next": "El 28 de febrero de 2027 tiene que estar comprobado el indicador de eficiencia que permite la prórroga. Antes del 31 de mayo, el Ministerio debe llevar su informe al Consejo de Ministros.",
-    "risk": "rutinaria",
-    "tags": [
-        "Renfe",
-        "Cercanías",
-        "Media Distancia",
-        "Avant",
-        "CNMC",
-        "obligación de servicio público",
-        "Reglamento 1370/2007",
-        "Ministerio de Transportes"
-    ],
-    "image": {
-        "alt": "Un tren de Media Distancia y otro de Cercanías se cruzan en la estación de Pozuelo de Alarcón (Madrid), en 2019 (imagen de archivo)",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/446_449_-_Pozuelo_-_2019-09-24_-_Francisco_Osuna_Osuna.jpg/1280px-446_449_-_Pozuelo_-_2019-09-24_-_Francisco_Osuna_Osuna.jpg",
-        "credit": "Francisco Osuna Osuna",
-        "source": "https://commons.wikimedia.org/wiki/File:446_449_-_Pozuelo_-_2019-09-24_-_Francisco_Osuna_Osuna.jpg",
-        "license": "CC BY-SA 2.0"
-    },
-    "medio": "tierra",
-    "modos": [
-        "tren-viajeros"
-    ],
-    "scope": "Ferrocarril",
-    "temas": [
-        "analisis",
-        "concesiones"
-    ],
-    "title": "El último año del contrato",
-    "actors": "El Ministerio de Transportes, que contrata; Renfe Viajeros, que presta el servicio; la CNMC, que pide licitar antes; y el Consejo de Ministros, que tendrá que pronunciarse sobre la prórroga.",
-    "amount": "1.018 millones de euros de compensación en 2027 (adenda 4)",
-    "author": "G. Jordan",
-    "kicker": "Análisis · Servicio público ferroviario",
-    "status": "publicado",
-    "body_md": "Mañana empieza el último año del contrato por el que Renfe mueve los trenes de Cercanías, Media Distancia y Avant para el Estado. Se firmó en diciembre de 2018, vence el 31 de diciembre de 2027 y reserva para ese ejercicio [1.018 millones de euros](https://cdn.transportes.gob.es/portal-web-transportes/ferroviario/viajeros-autobus-tren/viajeros-ferrocarril/2022-12-21_adenda_no4_contrato_osp_firmada.pdf) de compensación. Hoy se acaba otro plazo, del que nadie ha hablado: el margen para preparar un relevo a tiempo.\n\n## La regla\n\n**El anuncio previo** es la pieza que falta. El [Reglamento europeo 1370/2007](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:02007R1370-20171224), en su artículo 7.2, obliga a publicar en el Diario Oficial de la Unión qué se va a contratar, cómo, dónde y desde cuándo. Hay que hacerlo un año antes de abrir un concurso o un año antes de adjudicar directamente.\n\nLa cuenta es corta. Si el anuncio saliera mañana, el concurso no podría abrirse hasta enero de 2028. Una adjudicación directa tampoco podría firmarse antes del día 1. El contrato habría vencido la víspera. MOTICIAS ha buscado ese anuncio en la web de contratación europea y en la del Ministerio y no lo ha encontrado.\n\n**Adjudicar sin concurso** ya no es, además, una decisión libre. Desde el 25 de diciembre de 2023 [la norma](https://www.boe.es/doue/2016/354/L00022-00031.pdf) solo lo admite en supuestos tasados. Para una red como la estatal, el camino es justificarlo por las características del mercado y demostrar que el contrato nuevo mejora la calidad o el coste del anterior.\n\n## Las salidas\n\n**La prórroga.** El contrato admite cinco años más, hasta el final de 2032. Tiene dos llaves. La primera es un indicador de eficiencia en la gestión, que según [la CNMC](https://www.cnmc.es/sites/default/files/6589667.pdf) debe estar cumplido diez meses antes del vencimiento: el 28 de febrero. La segunda es un informe del Ministerio al Consejo de Ministros, antes del 31 de mayo, que explique cómo ha ido el servicio y razone si conviene seguir.\n\n**La inercia.** Si para el 31 de diciembre de 2027 hay un procedimiento en marcha y sin terminar, Renfe puede seguir prestando el servicio mientras se resuelve, dos años como máximo. Esa cláusula es la que haría posible un concurso con el calendario ya perdido. Exige empezarlo.\n\n**La emergencia.** El reglamento permite prorrogar, adjudicar o imponer el servicio durante dos años si hay riesgo de que se interrumpa. Está pensada para imprevistos, y un vencimiento escrito desde 2018 no lo es.\n\n>> Quien no anuncia el relevo con un año de antelación ya ha elegido, aunque no lo diga.\n\n## El dinero\n\n**La compensación** crece poco y todos los años: 951,6 millones en 2022, 1.009 en 2026, 1.018,4 en 2027. Sin la inversión en trenes, la cifra del último año baja a 914,8. Son los importes de la adenda 4, de diciembre de 2022. Hay adendas posteriores y MOTICIAS no ha podido leerlas, así que la cantidad vigente puede ser otra.\n\n**Los trenes** son la otra cuenta. Al terminar el contrato, el Ministerio exigirá al que llegue que se quede con el material rodante y que compense a Renfe por su valor de mercado. Quien prepare una oferta necesita ese inventario y ese precio mucho antes de la fecha del concurso.\n\n## El viajero\n\nLa red de servicio público movió [494,2 millones de viajeros](https://www.cnmc.es/sites/default/files/6703004.pdf) en 2025, un 1,2 % menos. El promedio esconde dos realidades. Cercanías aguanta, con 446,3 millones y una caída del 0,4 %. La Media Distancia convencional pierde un 10,8 % y se queda en 34,6 millones. La CNMC cree que influyó la bajada de las subvenciones al viajero en 2025.\n\nEse dato debería abrir el informe de mayo. El tren regional es la parte del contrato que más necesita al Estado y la que peor ha ido. Prorrogar sin explicar por qué sería dar por bueno el resultado.\n\n## El regulador\n\n**La CNMC** lo ha dicho por escrito. En su estudio del 4 de mayo recomienda reservar la adjudicación directa para casos justificados uno a uno, recurrir lo menos posible a las prórrogas y adelantar concursos antes de 2033. Advierte de que, si se agota la prórroga, el 97 % del valor del servicio no se licitará hasta entonces.\n\n**El ensayo** que debía preparar el terreno tampoco ha llegado. El contrato preveía sacar a concurso alrededor de un 3 % de los servicios. La fecha era 2026 y una adenda la llevó al 1 de enero de 2028. A la CNMC no le consta que se hayan elegido las líneas.\n\n**Renfe** cuenta con seguir. Su presidente, Álvaro Fernández Heredia, dijo en octubre de 2025 a [un medio ferroviario](https://www.railin.net/en/news/renfe-expects-operate-pso-trains-until-2032/) que estaba convencido de que la prórroga se concederá.\n\n## Lo que toca\n\nEl Gobierno está en funciones desde las elecciones del 29 de noviembre y las Cortes [se constituyeron el día 23](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742). La primera llave se comprueba dentro de ocho semanas; el informe, dentro de cinco meses. Es probable que lo firme otro equipo, y conviene que no lo descubra en mayo.\n\nLa columna «Quien contrata el autobús debe contratar también el tren», del 21 de diciembre, defendió en estas páginas que no se prorrogue en bloque. Hay argumentos en contra: cinco años más dan estabilidad mientras llegan los trenes nuevos, y sustituir a Renfe en Cercanías exige años de preparación. Pero una prórroga razonada y una prórroga por falta de papeles son decisiones distintas, aunque acaben en la misma firma.\n\nTres gestos costarían poco. Publicar el resultado del indicador en cuanto exista. Colgar completas las adendas vigentes, con sus importes. Y enviar ya el anuncio europeo, que no obliga a licitar pero conserva la posibilidad de hacerlo con la cláusula de los dos años.\n\nLa fecha que hay que mirar es el 28 de febrero. Si llega sin que nadie diga si el indicador se cumple, el resto del calendario será un trámite.",
-    "doc_ref": null,
-    "section": "analisis",
-    "sources": [
-        {
-            "url": "https://cdn.transportes.gob.es/portal-web-transportes/ferroviario/viajeros-autobus-tren/viajeros-ferrocarril/2022-12-21_adenda_no4_contrato_osp_firmada.pdf",
-            "kind": "oficial",
-            "title": "Adenda nº 4 al contrato entre la Administración General del Estado y Renfe Viajeros 2018-2027",
-            "outlet": "Ministerio de Transportes",
-            "accessed": "2026-12-31",
-            "published": "2022-12-21"
-        },
-        {
-            "url": "https://www.cnmc.es/sites/default/files/6589667.pdf",
-            "kind": "oficial",
-            "title": "Estudio E/CNMC/001/24 sobre las obligaciones de servicio público en el ferrocarril de viajeros",
-            "outlet": "CNMC",
-            "accessed": "2026-12-31",
-            "published": "2026-05-04"
-        },
-        {
-            "url": "https://www.cnmc.es/sites/default/files/6703004.pdf",
-            "kind": "oficial",
-            "title": "Informe anual del sector ferroviario 2025 (INF/DTSP/039/26)",
-            "outlet": "CNMC",
-            "accessed": "2026-12-31",
-            "published": "2026-06-30"
-        },
-        {
-            "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:02007R1370-20171224",
-            "kind": "oficial",
-            "title": "Reglamento (CE) 1370/2007, sobre los servicios públicos de transporte de viajeros (texto consolidado: artículos 4.4, 5.5 y 7.2)",
-            "outlet": "EUR-Lex",
-            "accessed": "2026-12-31",
-            "published": "2007-12-03"
-        },
-        {
-            "url": "https://www.boe.es/doue/2016/354/L00022-00031.pdf",
-            "kind": "oficial",
-            "title": "Reglamento (UE) 2016/2338, que modifica el 1370/2007 para abrir el mercado nacional de viajeros por ferrocarril",
-            "outlet": "DOUE (copia del BOE)",
-            "accessed": "2026-12-31",
-            "published": "2016-12-23"
-        },
-        {
-            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742",
-            "kind": "oficial",
-            "title": "Real Decreto de disolución de las Cortes y convocatoria de elecciones (sesión constitutiva, el 23 de diciembre)",
-            "outlet": "BOE",
-            "accessed": "2026-12-31",
-            "published": "2026-10-06"
-        },
-        {
-            "url": "https://www.railin.net/en/news/renfe-expects-operate-pso-trains-until-2032/",
-            "kind": "medios",
-            "title": "Renfe expects monopoly on the PSO trains until 2032 (en inglés)",
-            "outlet": "Railin",
-            "accessed": "2026-12-31",
-            "published": "2025-10-30"
-        }
-    ],
-    "submodo": "ferrocarril",
-    "summary": "El contrato por el que Renfe presta Cercanías, Media Distancia y Avant para el Estado vence el 31 de diciembre de 2027. Europa exige anunciar con un año de antelación cualquier relevo, sea por concurso o por adjudicación directa. Ese margen se acaba hoy. El análisis repasa qué salidas quedan, cuánto cuestan y qué fechas las deciden, la primera el 28 de febrero.",
-    "campaign": null,
-    "deadline": "2027-02-28",
-    "featured": 0,
-    "key_data": [
-        {
-            "label": "Fin del contrato",
-            "value": "31 de diciembre de 2027, con opción a cinco años más",
-            "source": "CNMC, estudio E/CNMC/001/24, página 35, 4-5-2026"
-        },
-        {
-            "label": "Compensación prevista para 2027",
-            "value": "1.018,4 M€ con la inversión en trenes; 914,8 M€ sin ella",
-            "source": "Adenda 4 al contrato, cláusula octava, 21-12-2022"
-        },
-        {
-            "label": "Comprobación del indicador de eficiencia",
-            "value": "Diez meses antes del vencimiento: 28 de febrero de 2027",
-            "source": "CNMC, página 35; la fecha es cálculo de MOTICIAS"
-        },
-        {
-            "label": "Informe al Consejo de Ministros",
-            "value": "Antes del 31 de mayo de 2027",
-            "source": "Adenda 4, cláusula tercera"
-        },
-        {
-            "label": "Viajeros del servicio público en 2025",
-            "value": "494,2 millones, un 1,2 % menos",
-            "source": "CNMC, informe anual del sector ferroviario 2025, 30-6-2026"
-        },
-        {
-            "label": "Media Distancia convencional en 2025",
-            "value": "34,6 millones, un 10,8 % menos",
-            "source": "CNMC, informe anual del sector ferroviario 2025, 30-6-2026"
-        }
-    ],
-    "key_fact": "31 de diciembre de 2027: fin del contrato, prorrogable cinco años",
-    "reg_kind": null,
-    "subtitle": "Mañana empieza la cuenta atrás de Cercanías, Media Distancia y Avant. El plazo europeo para preparar un relevo a tiempo se acaba hoy",
-    "timeline": [
-        {
-            "date": "2018-12-18",
-            "text": "El Ministerio de Fomento y Renfe Viajeros firman el contrato, con efectos desde el 1 de enero de 2018"
-        },
-        {
-            "date": "2022-12-21",
-            "text": "La adenda 4 fija la compensación hasta 2027 y el informe previo a la prórroga"
-        },
-        {
-            "date": "2026-05-04",
-            "text": "La CNMC pide adelantar las licitaciones y limitar las prórrogas"
-        },
-        {
-            "date": "2027-02-28",
-            "text": "Diez meses antes del vencimiento: comprobación del indicador de eficiencia"
-        },
-        {
-            "date": "2027-05-31",
-            "text": "Límite para llevar al Consejo de Ministros el informe sobre la prórroga"
-        },
-        {
-            "date": "2027-12-31",
-            "text": "Vence el contrato"
-        },
-        {
-            "date": "2028-01-01",
-            "text": "Fecha desde la que se podría licitar alrededor del 3 % de los servicios"
-        },
-        {
-            "date": "2032-12-31",
-            "text": "Final de la prórroga, si se concede entera"
-        }
-    ],
-    "authority": "Ministerio de Transportes y Movilidad Sostenible",
-    "relevance": "ALTA",
-    "seo_title": "Contrato de Cercanías y Media Distancia: último año",
-    "subsector": "ferrocarril",
-    "event_date": "2026-12-31",
-    "fiabilidad": "primaria",
-    "author_role": "Redactor responsable",
-    "importancia": 4,
-    "review_note": "Rutinaria: análisis de la redacción sobre la adenda 4 del contrato, el estudio de la CNMC de mayo de 2026 y el Reglamento (CE) 1370/2007, leídos en su origen. Lo que se dice del anuncio europeo es que MOTICIAS no lo ha encontrado, no que no exista. Las fechas derivadas son cálculo de la redacción y así consta.",
-    "territorios": [
-        "estado"
-    ],
-    "published_at": "2026-12-31T06:38:00+01:00",
-    "relevance_for": "Administraciones con trenes de cercanías y regionales, operadores ferroviarios que quieran entrar en el servicio público, fabricantes, sindicatos y consultores.",
-    "published_time": "06:38",
-    "tipo_contenido": "editorial",
-    "seo_description": "El contrato de Renfe para Cercanías, Media Distancia y Avant vence en 2027. Qué salidas deja el reglamento europeo y qué fechas deciden la prórroga.",
-    "taxonomia_manual": true,
-    "importancia_agente": 4
+ "actors": "El Ministerio de Transportes, que contrata; Renfe Viajeros, que presta el servicio; la CNMC, que pide licitar antes; y el Consejo de Ministros, que tendrá que pronunciarse sobre la prórroga.",
+ "amount": "1.018 millones de euros de compensación en 2027 (adenda 4)",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Ministerio de Transportes y Movilidad Sostenible",
+ "body_md": "Mañana empieza el último año del contrato por el que Renfe mueve los trenes de Cercanías, Media Distancia y Avant para el Estado. Se firmó en diciembre de 2018, vence el 31 de diciembre de 2027 y reserva para ese ejercicio [1.018 millones de euros](https://cdn.transportes.gob.es/portal-web-transportes/ferroviario/viajeros-autobus-tren/viajeros-ferrocarril/2022-12-21_adenda_no4_contrato_osp_firmada.pdf) de compensación. Hoy se acaba otro plazo, del que nadie ha hablado: el margen para preparar un relevo a tiempo.\n\n## La regla\n\n**El anuncio previo** es la pieza que falta. El [Reglamento europeo 1370/2007](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:02007R1370-20171224), en su artículo 7.2, obliga a publicar en el Diario Oficial de la Unión qué se va a contratar, cómo, dónde y desde cuándo. Hay que hacerlo un año antes de abrir un concurso o un año antes de adjudicar directamente.\n\nLa cuenta es corta. Si el anuncio saliera mañana, el concurso no podría abrirse hasta enero de 2028. Una adjudicación directa tampoco podría firmarse antes del día 1. El contrato habría vencido la víspera. MOTICIAS ha buscado ese anuncio en la web de contratación europea y en la del Ministerio y no lo ha encontrado.\n\n**Adjudicar sin concurso** ya no es, además, una decisión libre. Desde el 25 de diciembre de 2023 [la norma](https://www.boe.es/doue/2016/354/L00022-00031.pdf) solo lo admite en supuestos tasados. Para una red como la estatal, el camino es justificarlo por las características del mercado y demostrar que el contrato nuevo mejora la calidad o el coste del anterior.\n\n## Las salidas\n\n**La prórroga.** El contrato admite cinco años más, hasta el final de 2032. Tiene dos llaves. La primera es un indicador de eficiencia en la gestión, que según [la CNMC](https://www.cnmc.es/sites/default/files/6589667.pdf) debe estar cumplido diez meses antes del vencimiento: el 28 de febrero. La segunda es un informe del Ministerio al Consejo de Ministros, antes del 31 de mayo, que explique cómo ha ido el servicio y razone si conviene seguir.\n\n**La inercia.** Si para el 31 de diciembre de 2027 hay un procedimiento en marcha y sin terminar, Renfe puede seguir prestando el servicio mientras se resuelve, dos años como máximo. Esa cláusula es la que haría posible un concurso con el calendario ya perdido. Exige empezarlo.\n\n**La emergencia.** El reglamento permite prorrogar, adjudicar o imponer el servicio durante dos años si hay riesgo de que se interrumpa. Está pensada para imprevistos, y un vencimiento escrito desde 2018 no lo es.\n\n>> Quien no anuncia el relevo con un año de antelación ya ha elegido, aunque no lo diga.\n\n## El dinero\n\n**La compensación** crece poco y todos los años: 951,6 millones en 2022, 1.009 en 2026, 1.018,4 en 2027. Sin la inversión en trenes, la cifra del último año baja a 914,8. Son los importes de la adenda 4, de diciembre de 2022. Hay adendas posteriores y MOTICIAS no ha podido leerlas, así que la cantidad vigente puede ser otra.\n\n**Los trenes** son la otra cuenta. Al terminar el contrato, el Ministerio exigirá al que llegue que se quede con el material rodante y que compense a Renfe por su valor de mercado. Quien prepare una oferta necesita ese inventario y ese precio mucho antes de la fecha del concurso.\n\n## El viajero\n\nLa red de servicio público movió [494,2 millones de viajeros](https://www.cnmc.es/sites/default/files/6703004.pdf) en 2025, un 1,2 % menos. El promedio esconde dos realidades. Cercanías aguanta, con 446,3 millones y una caída del 0,4 %. La Media Distancia convencional pierde un 10,8 % y se queda en 34,6 millones. La CNMC cree que influyó la bajada de las subvenciones al viajero en 2025.\n\nEse dato debería abrir el informe de mayo. El tren regional es la parte del contrato que más necesita al Estado y la que peor ha ido. Prorrogar sin explicar por qué sería dar por bueno el resultado.\n\n## El regulador\n\n**La CNMC** lo ha dicho por escrito. En su estudio del 4 de mayo recomienda reservar la adjudicación directa para casos justificados uno a uno, recurrir lo menos posible a las prórrogas y adelantar concursos antes de 2033. Advierte de que, si se agota la prórroga, el 97 % del valor del servicio no se licitará hasta entonces.\n\n**El ensayo** que debía preparar el terreno tampoco ha llegado. El contrato preveía sacar a concurso alrededor de un 3 % de los servicios. La fecha era 2026 y una adenda la llevó al 1 de enero de 2028. A la CNMC no le consta que se hayan elegido las líneas.\n\n**Renfe** cuenta con seguir. Su presidente, Álvaro Fernández Heredia, dijo en octubre de 2025 a [un medio ferroviario](https://www.railin.net/en/news/renfe-expects-operate-pso-trains-until-2032/) que estaba convencido de que la prórroga se concederá.\n\n## Lo que toca\n\nEl Gobierno está en funciones desde las elecciones del 29 de noviembre y las Cortes [se constituyeron el día 23](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742). La primera llave se comprueba dentro de ocho semanas; el informe, dentro de cinco meses. Es probable que lo firme otro equipo, y conviene que no lo descubra en mayo.\n\nLa columna «Quien contrata el autobús debe contratar también el tren», del 21 de diciembre, defendió en estas páginas que no se prorrogue en bloque. Hay argumentos en contra: cinco años más dan estabilidad mientras llegan los trenes nuevos, y sustituir a Renfe en Cercanías exige años de preparación. Pero una prórroga razonada y una prórroga por falta de papeles son decisiones distintas, aunque acaben en la misma firma.\n\nTres gestos costarían poco. Publicar el resultado del indicador en cuanto exista. Colgar completas las adendas vigentes, con sus importes. Y enviar ya el anuncio europeo, que no obliga a licitar pero conserva la posibilidad de hacerlo con la cláusula de los dos años.\n\nLa fecha que hay que mirar es el 28 de febrero. Si llega sin que nadie diga si el indicador se cumple, el resto del calendario será un trámite.",
+ "campaign": null,
+ "date": "2026-12-31",
+ "deadline": "2027-02-28",
+ "doc_ref": null,
+ "event_date": "2026-12-31",
+ "featured": 0,
+ "fiabilidad": "primaria",
+ "geo": {
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "place": "Madrid"
+ },
+ "id": "el-ultimo-ano-del-contrato-de-cercanias-y-media-distancia-w7jn",
+ "image": {
+  "alt": "Un tren de Media Distancia y otro de Cercanías se cruzan en la estación de Pozuelo de Alarcón (Madrid), en 2019 (imagen de archivo)",
+  "credit": "Francisco Osuna Osuna",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:446_449_-_Pozuelo_-_2019-09-24_-_Francisco_Osuna_Osuna.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/446_449_-_Pozuelo_-_2019-09-24_-_Francisco_Osuna_Osuna.jpg/1280px-446_449_-_Pozuelo_-_2019-09-24_-_Francisco_Osuna_Osuna.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Fin del contrato",
+   "source": "CNMC, estudio E/CNMC/001/24, página 35, 4-5-2026",
+   "value": "31 de diciembre de 2027, con opción a cinco años más"
+  },
+  {
+   "label": "Compensación prevista para 2027",
+   "source": "Adenda 4 al contrato, cláusula octava, 21-12-2022",
+   "value": "1.018,4 M€ con la inversión en trenes; 914,8 M€ sin ella"
+  },
+  {
+   "label": "Comprobación del indicador de eficiencia",
+   "source": "CNMC, página 35; la fecha es cálculo de MOTICIAS",
+   "value": "Diez meses antes del vencimiento: 28 de febrero de 2027"
+  },
+  {
+   "label": "Informe al Consejo de Ministros",
+   "source": "Adenda 4, cláusula tercera",
+   "value": "Antes del 31 de mayo de 2027"
+  },
+  {
+   "label": "Viajeros del servicio público en 2025",
+   "source": "CNMC, informe anual del sector ferroviario 2025, 30-6-2026",
+   "value": "494,2 millones, un 1,2 % menos"
+  },
+  {
+   "label": "Media Distancia convencional en 2025",
+   "source": "CNMC, informe anual del sector ferroviario 2025, 30-6-2026",
+   "value": "34,6 millones, un 10,8 % menos"
+  }
+ ],
+ "key_fact": "31 de diciembre de 2027: fin del contrato, prorrogable cinco años",
+ "kicker": "Análisis · Servicio público ferroviario",
+ "kind": "analisis",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
+ "next": "El 28 de febrero de 2027 tiene que estar comprobado el indicador de eficiencia que permite la prórroga. Antes del 31 de mayo, el Ministerio debe llevar su informe al Consejo de Ministros.",
+ "published_at": "2026-12-31T06:38:00+01:00",
+ "published_time": "06:38",
+ "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "lo-previsible-en-dos-lotes-fm46",
+   "titulo": "Lo previsible, en dos lotes"
+  },
+  {
+   "id": "cultura-justa-por-la-via-urgente-pd8b",
+   "titulo": "Cultura justa por la vía urgente"
+  },
+  {
+   "id": "una-semana-para-el-plan-una-legislatura-para-pagarlo-nyrv",
+   "titulo": "Una semana para el plan, una legislatura para pagarlo"
+  }
+ ],
+ "relevance": "ALTA",
+ "relevance_for": "Administraciones con trenes de cercanías y regionales, operadores ferroviarios que quieran entrar en el servicio público, fabricantes, sindicatos y consultores.",
+ "review_note": "Rutinaria: análisis de la redacción sobre la adenda 4 del contrato, el estudio de la CNMC de mayo de 2026 y el Reglamento (CE) 1370/2007, leídos en su origen. Lo que se dice del anuncio europeo es que MOTICIAS no lo ha encontrado, no que no exista. Las fechas derivadas son cálculo de la redacción y así consta.",
+ "risk": "rutinaria",
+ "scope": "Ferrocarril",
+ "section": "analisis",
+ "seo_description": "El contrato de Renfe para Cercanías, Media Distancia y Avant vence en 2027. Qué salidas deja el reglamento europeo y qué fechas deciden la prórroga.",
+ "seo_title": "Contrato de Cercanías y Media Distancia: último año",
+ "sources": [
+  {
+   "accessed": "2026-12-31",
+   "kind": "oficial",
+   "outlet": "Ministerio de Transportes",
+   "published": "2022-12-21",
+   "title": "Adenda nº 4 al contrato entre la Administración General del Estado y Renfe Viajeros 2018-2027",
+   "url": "https://cdn.transportes.gob.es/portal-web-transportes/ferroviario/viajeros-autobus-tren/viajeros-ferrocarril/2022-12-21_adenda_no4_contrato_osp_firmada.pdf"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "oficial",
+   "outlet": "CNMC",
+   "published": "2026-05-04",
+   "title": "Estudio E/CNMC/001/24 sobre las obligaciones de servicio público en el ferrocarril de viajeros",
+   "url": "https://www.cnmc.es/sites/default/files/6589667.pdf"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "oficial",
+   "outlet": "CNMC",
+   "published": "2026-06-30",
+   "title": "Informe anual del sector ferroviario 2025 (INF/DTSP/039/26)",
+   "url": "https://www.cnmc.es/sites/default/files/6703004.pdf"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "oficial",
+   "outlet": "EUR-Lex",
+   "published": "2007-12-03",
+   "title": "Reglamento (CE) 1370/2007, sobre los servicios públicos de transporte de viajeros (texto consolidado: artículos 4.4, 5.5 y 7.2)",
+   "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:02007R1370-20171224"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "oficial",
+   "outlet": "DOUE (copia del BOE)",
+   "published": "2016-12-23",
+   "title": "Reglamento (UE) 2016/2338, que modifica el 1370/2007 para abrir el mercado nacional de viajeros por ferrocarril",
+   "url": "https://www.boe.es/doue/2016/354/L00022-00031.pdf"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2026-10-06",
+   "title": "Real Decreto de disolución de las Cortes y convocatoria de elecciones (sesión constitutiva, el 23 de diciembre)",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Railin",
+   "published": "2025-10-30",
+   "title": "Renfe expects monopoly on the PSO trains until 2032 (en inglés)",
+   "url": "https://www.railin.net/en/news/renfe-expects-operate-pso-trains-until-2032/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
+ "subsector": "ferrocarril",
+ "subtitle": "Mañana empieza la cuenta atrás de Cercanías, Media Distancia y Avant. El plazo europeo para preparar un relevo a tiempo se acaba hoy",
+ "summary": "El contrato por el que Renfe presta Cercanías, Media Distancia y Avant para el Estado vence el 31 de diciembre de 2027. Europa exige anunciar con un año de antelación cualquier relevo, sea por concurso o por adjudicación directa. Ese margen se acaba hoy. El análisis repasa qué salidas quedan, cuánto cuestan y qué fechas las deciden, la primera el 28 de febrero.",
+ "tags": [
+  "Renfe",
+  "Cercanías",
+  "Media Distancia",
+  "Avant",
+  "CNMC",
+  "obligación de servicio público",
+  "Reglamento 1370/2007",
+  "Ministerio de Transportes"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "analisis",
+  "concesiones"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2018-12-18",
+   "text": "El Ministerio de Fomento y Renfe Viajeros firman el contrato, con efectos desde el 1 de enero de 2018"
+  },
+  {
+   "date": "2022-12-21",
+   "text": "La adenda 4 fija la compensación hasta 2027 y el informe previo a la prórroga"
+  },
+  {
+   "date": "2026-05-04",
+   "text": "La CNMC pide adelantar las licitaciones y limitar las prórrogas"
+  },
+  {
+   "date": "2027-02-28",
+   "text": "Diez meses antes del vencimiento: comprobación del indicador de eficiencia"
+  },
+  {
+   "date": "2027-05-31",
+   "text": "Límite para llevar al Consejo de Ministros el informe sobre la prórroga"
+  },
+  {
+   "date": "2027-12-31",
+   "text": "Vence el contrato"
+  },
+  {
+   "date": "2028-01-01",
+   "text": "Fecha desde la que se podría licitar alrededor del 3 % de los servicios"
+  },
+  {
+   "date": "2032-12-31",
+   "text": "Final de la prórroga, si se concede entera"
+  }
+ ],
+ "tipo_contenido": "editorial",
+ "title": "El último año del contrato",
+ "why": "Mueve unos mil millones de euros de compensación al año. Lo que se decida en los próximos cinco meses puede fijar quién lleva esos trenes hasta 2032."
 }

@@ -59,6 +59,20 @@
  "published_at": "2026-12-31T10:14:27+01:00",
  "published_time": "10:14",
  "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "cuatro-dias-de-huelga-en-enero-en-logista-leganes-n7vd",
+   "titulo": "CCOO convoca cuatro días de huelga en enero en el almacén de tabaco de Logista en Leganés"
+  },
+  {
+   "id": "cuando-trafico-se-apaga-x4jf",
+   "titulo": "Cuando Tráfico se apaga"
+  },
+  {
+   "id": "el-ciberataque-a-la-dgt-frena-la-matriculacion-de-vehiculos-d3wn",
+   "titulo": "El ciberataque a la DGT frena la matriculación y la transferencia de cientos de vehículos de transporte"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Transportistas, jefes de flota, empresas de alquiler de semirremolques y cargadores que contratan en Madrid.",
  "review_note": "No hemos podido consultar la nota original de la asociación. Las cifras coinciden en dos medios especializados que la citan. La frecuencia de las inspecciones y los plazos se han comprobado en el texto consolidado del BOE.",

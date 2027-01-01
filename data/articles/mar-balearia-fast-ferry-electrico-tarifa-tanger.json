@@ -5,6 +5,7 @@
  "date": "2026-11-04",
  "event_date": "2026-10-23",
  "featured": 0,
+ "fiabilidad": "primaria",
  "geo": {
   "lat": 43.5322,
   "lon": -5.6611,
@@ -19,6 +20,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Ferri_catamar%C3%A1n_%22Mercedes_Pinto%22,_de_Balearia-Canarias,_navegando_a_Tenerife._Espa%C3%B1a,_Spain.jpg",
   "src": "img/fast-ferry-balearia-mercedes-pinto.jpg"
  },
+ "importancia": 3,
+ "importancia_agente": 3,
  "key_data": [
   {
    "label": "Eslora y casco",
@@ -64,6 +67,11 @@
  "key_fact": "87 metros, 14 MWh de baterías, 804 pasajeros y 225 vehículos; más de 200 millones de inversión en dos buques y puertos",
  "kicker": "Descarbonización · Baleària",
  "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "pasaje-ferris"
+ ],
  "next": "Habilitación interior, instalación de equipos, pruebas de mar y entrega del primer buque antes del verano de 2027; incorporación del segundo tras la temporada alta. En paralelo deben completarse las instalaciones de recarga en Tarifa y Tánger Ville, sin las cuales la operación eléctrica no es posible; Marruecos no ha publicado calendario de obras. Baleària tampoco ha desglosado la inversión entre buques e infraestructura portuaria ni explicado el uso previsto de los generadores diésel de respaldo.",
  "published_at": "2026-11-04T07:30:00+01:00",
  "published_time": "07:30",
@@ -71,6 +79,7 @@
  "relevance_for": "Navieras del Estrecho y operadores de la Operación Paso del Estrecho; astilleros españoles y la cadena de suministro de baterías marinas; Puertos del Estado y la APBA, por la inversión en suministro eléctrico; los reguladores de FuelEU Maritime y del ETS marítimo; y Marruecos, socio del corredor verde.",
  "revised_at": "2026-11-04T16:25:00+01:00",
  "section": "mar",
+ "seo_title": "Baleària pone a flote su ferry eléctrico para Tarifa-Tánger",
  "sources": [
   {
    "accessed": "2026-11-04",
@@ -169,11 +178,22 @@
    "url": "https://www.elestrechodigital.com/en/imprimir/the-port-of-tarifa-surpasses-one-and-a-half-million-passengers-in-2025-with-a-growth-of-14"
   }
  ],
+ "status": "publicado",
+ "submodo": "maritimo",
  "subsector": "naviero",
  "subtitle": "El catamarán de 87 metros y 14 MWh de baterías, diseñado por Incat Crowther y construido por Armon para 804 pasajeros y 225 vehículos, entrará en servicio en verano de 2027; la inversión anunciada supera ya los 200 millones",
  "summary": "Astilleros Armon puso a flote a finales de octubre en su dique de Gijón el primer fast ferry eléctrico de Baleària, un catamarán de aluminio de 87 metros con 14 MWh de baterías, 804 plazas y 225 vehículos, diseñado por Incat Crowther. Operará desde el verano de 2027 la línea Tarifa–Tánger Ville, que Baleària explota desde mayo de 2025 con la concesión del atraque 3 de Tarifa otorgada por la APBA por 15 años. Un gemelo se incorporará tras el verano. La inversión anunciada, buques y electrificación de puertos, supera los 200 millones. El diseño mantiene generadores diésel de respaldo.",
  "tags": [
   "naviero"
+ ],
+ "temas": [
+  "infraestructuras",
+  "tecnologia"
+ ],
+ "territorios": [
+  "asturias",
+  "ceuta",
+  "estado"
  ],
  "timeline": [
   {
@@ -217,26 +237,7 @@
    "text": "Obligación de conexión eléctrica en muelle para buques de pasaje en puertos de la red transeuropea (FuelEU Maritime)"
   }
  ],
- "title": "Baleària pone a flote en Gijón el primer fast ferry 100 % eléctrico para Tarifa–Tánger",
- "why": "Es el primer intento de eliminar la combustión en la navegación ordinaria de una línea del Estrecho, y forma parte del compromiso con el que Baleària ganó la concesión de Tarifa por 15 años. Tarifa movió 1,52 millones de pasajeros en 2025, uno de cada cuatro de los puertos de la APBA. El proyecto ensaya recargas de 40 minutos en cada escala y da a Armon una referencia en propulsión eléctrica de alta velocidad. Su encaje con FuelEU Maritime y el ETS marítimo depende del arqueo del buque, que no consta.",
- "modo": "mar",
- "submodo": "maritimo",
- "temas": [
-  "infraestructuras",
-  "tecnologia"
- ],
- "territorios": [
-  "asturias",
-  "ceuta",
-  "estado"
- ],
  "tipo_contenido": "noticia",
- "status": "publicado",
- "medio": "mar",
- "modos": [
-  "pasaje-ferris"
- ],
- "importancia_agente": 3,
- "fiabilidad": "primaria",
- "importancia": 3
+ "title": "Baleària pone a flote en Gijón el primer fast ferry 100 % eléctrico para Tarifa–Tánger",
+ "why": "Es el primer intento de eliminar la combustión en la navegación ordinaria de una línea del Estrecho, y forma parte del compromiso con el que Baleària ganó la concesión de Tarifa por 15 años. Tarifa movió 1,52 millones de pasajeros en 2025, uno de cada cuatro de los puertos de la APBA. El proyecto ensaya recargas de 40 minutos en cada escala y da a Armon una referencia en propulsión eléctrica de alta velocidad. Su encaje con FuelEU Maritime y el ETS marítimo depende del arqueo del buque, que no consta."
 }

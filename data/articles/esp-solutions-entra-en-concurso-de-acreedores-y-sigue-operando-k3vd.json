@@ -46,6 +46,20 @@
  "published_at": "2026-12-29T09:23:24+01:00",
  "published_time": "09:23",
  "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "nombramientos-y-ceses-en-transportes-renfe-adif-y-aena-n3qd",
+   "titulo": "Nombramientos y ceses en Transportes, Renfe, Adif y Aena: dónde se publican y cómo seguirlos"
+  },
+  {
+   "id": "alsa-rail-asume-el-control-de-la-circulacion-ferroviaria-en-qses",
+   "titulo": "Alsa Rail asume el control de la circulación ferroviaria en el puerto de Gijón con un contrato de dos años"
+  },
+  {
+   "id": "logista-compra-el-negocio-aereo-y-maritimo-de-sese-w2fb",
+   "titulo": "Logista compra el negocio de transporte aéreo y marítimo de Sesé, que factura unos 120 millones"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Cargadores, transportistas subcontratados y proveedores que trabajan con el grupo.",
  "review_note": "No hemos podido abrir el edicto del Registro Público Concursal. La declaración del concurso y la lista de filiales proceden de dos medios profesionales que coinciden; la continuidad de la actividad la afirma un tercero. Quedan fuera los datos que da un solo medio y las reclamaciones judiciales entre las partes.",

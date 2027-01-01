@@ -9,6 +9,8 @@
  "doc_ref": "Anuncio TED 759602-2026; expediente 26/26 (contratacion.euskadi.eus)",
  "event_date": "2026-11-02",
  "featured": 0,
+ "fecha_limite": "2026-11-30",
+ "fiabilidad": "primaria",
  "geo": {
   "lat": 43.3183,
   "lon": -1.9812,
@@ -23,6 +25,8 @@
   "source": "https://commons.wikimedia.org/wiki/File:Town_hall_of_Donostia-San_Sebasti%C3%A1n.jpg",
   "src": "img/dbus-ayuntamiento-donostia.jpg"
  },
+ "importancia": 3,
+ "importancia_agente": 3,
  "key_data": [
   {
    "label": "Valor estimado",
@@ -63,6 +67,7 @@
  "key_fact": "2.822.018,40 € por seis años; ofertas hasta el 30 de noviembre de 2026",
  "kicker": "Transporte a la demanda · Urbano",
  "kind": "noticia",
+ "medio": "tierra",
  "menciones": [
   {
    "cta": "Transporte a la demanda con MUFMI",
@@ -79,6 +84,11 @@
    "url": "https://mufmi.com?utm_source=moticias&utm_medium=contenido-patrocinado&utm_campaign=moticias-grupo-mufmi&utm_content=dbus-licita-vehiculos-con-conductor-lineas-demanda-tb6-tb7"
   }
  ],
+ "modo": "tierra",
+ "modos": [
+  "transporte-demanda",
+  "autobus"
+ ],
  "next": "Ofertas hasta el 30 de noviembre de 2026 a las 23:59 en la plataforma de contratación de Euskadi; apertura el 15 de diciembre a las 10:00. Las ofertas deben mantenerse cuatro meses. El anuncio no prevé prórrogas. El contrato anterior de la TB7 terminó el 22 de septiembre de 2026 según la plataforma, y no consta cómo se presta el servicio hasta la nueva adjudicación.",
  "published_at": "2026-11-04T07:30:00+01:00",
  "published_time": "07:30",
@@ -87,6 +97,7 @@
  "relevance_for": "Pymes de autocar guipuzcoanas y del entorno; operadores de transporte a la demanda; proveedores tecnológicos de reserva y asignación de viajes; otras empresas municipales que estudian fórmulas mixtas para líneas de baja demanda.",
  "revised_at": "2026-11-04T16:25:00+01:00",
  "section": "licitaciones",
+ "seo_title": "Dbus licita autobús a demanda con conductor en San Sebastián",
  "sources": [
   {
    "accessed": "2026-11-04",
@@ -153,12 +164,22 @@
    "url": "https://www.ondavasca.com/comienza-la-electrificacion-de-las-cocheras-de-dbus-en-donostia/"
   }
  ],
+ "status": "publicado",
+ "submodo": "urbano",
  "subsector": "urbano",
  "subtitle": "La Compañía del Tranvía de San Sebastián busca operadores con autorización VDE para un contrato de seis años; ofertas hasta el 30 de noviembre de 2026",
  "summary": "La Compañía del Tranvía de San Sebastián, S.A.U. (Dbus) publicó el 2 de noviembre de 2026 en el DOUE (TED 759602-2026, expediente 26/26) la licitación de la cesión o arrendamiento de vehículos con conductor, con autorización de transporte público de viajeros en autobús, para el servicio a la demanda de las líneas TB6 y TB7. Valor estimado: 2.822.018,40 euros; duración: seis años. Procedimiento abierto, lote único, 60 % fórmulas y 40 % juicio de valor. Ofertas hasta el 30 de noviembre a las 23:59; apertura el 15 de diciembre. En 2024 el contrato de la TB7 tuvo una sola oferta.",
  "tags": [
   "urbano",
   "licitación"
+ ],
+ "temas": [
+  "concesiones",
+  "regulacion"
+ ],
+ "territorios": [
+  "pais-vasco",
+  "ue"
  ],
  "timeline": [
   {
@@ -198,27 +219,7 @@
    "text": "Apertura de ofertas (10:00)"
   }
  ],
- "title": "Dbus licita por 2,8 millones vehículos con conductor para sus líneas a la demanda",
- "why": "El contrato muestra cómo un operador público cubre líneas de baja demanda sin ampliar plantilla: compra capacidad externa con conductor y conserva planificación e imagen. Multiplica la escala del precedente de 2024 (TB7, 191.132,50 euros sin IVA, una sola oferta) y lo lleva al DOUE. Los seis años superan el límite general de cinco de la Ley 9/2017 (art. 29.4), lo que exige justificar la amortización de los vehículos. La exigencia de autorización de autobús excluye a taxis y VTC, que la LOTT limita al transporte interurbano en estos casos (art. 91.1).",
- "modo": "tierra",
- "submodo": "urbano",
- "temas": [
-  "concesiones",
-  "regulacion"
- ],
- "territorios": [
-  "pais-vasco",
-  "ue"
- ],
  "tipo_contenido": "noticia",
- "status": "publicado",
- "medio": "tierra",
- "modos": [
-  "transporte-demanda",
-  "autobus"
- ],
- "importancia_agente": 3,
- "fiabilidad": "primaria",
- "fecha_limite": "2026-11-30",
- "importancia": 3
+ "title": "Dbus licita por 2,8 millones vehículos con conductor para sus líneas a la demanda",
+ "why": "El contrato muestra cómo un operador público cubre líneas de baja demanda sin ampliar plantilla: compra capacidad externa con conductor y conserva planificación e imagen. Multiplica la escala del precedente de 2024 (TB7, 191.132,50 euros sin IVA, una sola oferta) y lo lleva al DOUE. Los seis años superan el límite general de cinco de la Ley 9/2017 (art. 29.4), lo que exige justificar la amortización de los vehículos. La exigencia de autorización de autobús excluye a taxis y VTC, que la LOTT limita al transporte interurbano en estos casos (art. 91.1)."
 }

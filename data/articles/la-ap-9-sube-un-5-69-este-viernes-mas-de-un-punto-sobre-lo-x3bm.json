@@ -1,187 +1,201 @@
 {
-    "id": "la-ap-9-sube-un-5-69-este-viernes-mas-de-un-punto-sobre-lo-x3bm",
-    "geo": {
-        "lat": 42.3486,
-        "lon": -8.6453,
-        "place": "Vilaboa (Pontevedra)"
-    },
-    "why": "Es el primer dato de los peajes de 2027 en una autopista en concesión. Supera la previsión, y la diferencia apunta a que las demás también subirán algo más de un 4,5 %.",
-    "date": "2026-12-31",
-    "kind": "noticia",
-    "modo": "tierra",
-    "next": "El Ministerio tiene que comunicar las tarifas de las demás concesiones antes de medianoche. En las autopistas que gestiona la empresa pública SEITT la subida será como máximo del 2 %.",
-    "risk": "rutinaria",
-    "tags": [
-        "peajes",
-        "AP-9",
-        "Audasa",
-        "autopistas de peaje",
-        "Ministerio de Transportes",
-        "Galicia"
-    ],
-    "image": {
-        "alt": "La autopista AP-9 a su paso por Vilaboa (Pontevedra), en octubre de 2020 (imagen de archivo)",
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/AP-9_en_Vilaboa.jpg/1280px-AP-9_en_Vilaboa.jpg",
-        "credit": "Bene Riobó",
-        "source": "https://commons.wikimedia.org/wiki/File:AP-9_en_Vilaboa.jpg",
-        "license": "CC BY-SA 4.0"
-    },
-    "medio": "tierra",
-    "modos": [
-        "carretera",
-        "autobus",
-        "mercancias-carretera"
-    ],
-    "temas": [
-        "concesiones",
-        "regulacion"
-    ],
-    "title": "La AP-9 sube cerca de un 5,7 % este viernes, más de un punto por encima de lo previsto",
-    "actors": "El Ministerio de Transportes, que aprueba las tarifas; Audasa, la concesionaria de la AP-9; y las empresas de autobús y de camión que usan la autopista.",
-    "amount": null,
-    "author": "G. Jordan",
-    "kicker": "Peajes · Autopistas del Estado",
-    "status": "publicado",
-    "body_md": "La AP-9 será cerca de un 5,7 % más cara desde el viernes 1 de enero. Ir de Ferrol a Tui en coche costará 29,70 euros, 1,60 más que hoy: un 5,69 %. Lo dicen las tarifas del Ministerio de Transportes a las que han tenido acceso [Quincemil](https://www.elespanol.com/quincemil/economia/20261230/autopista-ap-9-sube-coruna-vigo-euros-peajes/1003744511027_0.html), [Metropolitano](https://metropolitano.gal/enfoque/desvelados-los-precios-de-la-ap-9-en-galicia-para-2027-nuevo-sablazo-para-los-peajes/) y [VigoÉ](https://www.vigoe.es/actualidad/si-en-2027-quieres-ir-de-vigo-a-coruna-por-la-ap9-prepara-el-bolsillo-esto-es-lo-que-subira-el-peaje/), con los mismos precios. La orden no está en el BOE de hoy y MOTICIAS no la ha encontrado publicada en otro sitio oficial.\n\nEl sector contaba con un 4,45 % para esta autopista. MOTICIAS recogió esa previsión el 26 de diciembre, cuando aún no había tarifas.\n\n## Los precios\n\nEn turismo y sin descuentos:\n\n- A Coruña–Vigo: 22,60 euros (21,40 en 2026).\n- Santiago–Vigo: 13,30 (12,60).\n- A Coruña–Santiago: 9,30 (8,80).\n- Vigo–Pontevedra: 5,35 (5,05).\n\n## Camiones y autocares\n\nLos vehículos pesados seguirán pagando la mitad. El [Real Decreto 1342/2024](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-26993) les descuenta el 50 % en todos los recorridos, todos los días y con cualquier forma de pago. Es distinto del coche, que necesita telepeaje para tener rebaja.\n\nCon ese descuento, A Coruña–Santiago costará 8,25 euros a los de la categoría Pesados 1 y 10,15 a los de Pesados 2. En las autopistas del Estado, el autocar de dos o tres ejes [entra en la primera](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25961).\n\n## Por qué sube más\n\nLa cuenta tiene tres piezas:\n\n- **3,45 %** por la inflación y el tráfico, según [Diario de Pontevedra](https://www.diariodepontevedra.es/galicia/ap-9-afronta-nueva-subida-2027-peajes-casi-han-duplicado-dos-decadas/202612301248511483577.html).\n- **1 punto** para compensar a la concesionaria, Audasa, por ampliar el puente de Rande y la circunvalación de Santiago. Solo afecta a la AP-9.\n- **Hasta 1,15 puntos** por el final de la ayuda que limitó al 4 % la subida de 2023, según [Motor.es](https://www.motor.es/noticias/peajes-subiran-enero-2027-autopistas-espana-2026118311.html). La ley obliga a [suprimirla hoy](https://www.boe.es/buscar/act.php?id=BOE-A-2022-22685), como muy tarde.\n\nAplicadas una detrás de otra, dan un 5,69 %, lo mismo que sube el recorrido completo. El cálculo es de MOTICIAS; el Ministerio no ha explicado la cifra. Si vale para las demás, las concesiones que no tienen obras que compensar subirían cerca de un 4,6 %.\n\n## Lo que falta\n\nLas tarifas de la AP-6, la AP-46, la AP-51, la AP-53, la AP-61, la AP-66, la AP-71 y los tramos en concesión de la AP-7. En las radiales de Madrid y las otras autopistas que gestiona la empresa pública SEITT, la subida será como máximo del 2 %.\n\nQuien presupueste un viaje o renueve un contrato con los peajes incluidos debería esperar a la orden, o dejar escrito que el precio se ajustará cuando salga.",
-    "doc_ref": null,
-    "section": "tierra",
-    "sources": [
-        {
-            "url": "https://www.elespanol.com/quincemil/economia/20261230/autopista-ap-9-sube-coruna-vigo-euros-peajes/1003744511027_0.html",
-            "kind": "medios",
-            "title": "La autopista AP-9 sube un 5,69% en 2027 y A Coruña-Vigo ya son 22,60 euros: todos los peajes",
-            "outlet": "Quincemil (El Español)",
-            "accessed": "2026-12-31",
-            "published": "2026-12-30"
-        },
-        {
-            "url": "https://metropolitano.gal/enfoque/desvelados-los-precios-de-la-ap-9-en-galicia-para-2027-nuevo-sablazo-para-los-peajes/",
-            "kind": "medios",
-            "title": "Desvelados los precios de la AP-9 en Galicia para 2027",
-            "outlet": "Metropolitano",
-            "accessed": "2026-12-31",
-            "published": "2026-12-30"
-        },
-        {
-            "url": "https://www.vigoe.es/actualidad/si-en-2027-quieres-ir-de-vigo-a-coruna-por-la-ap9-prepara-el-bolsillo-esto-es-lo-que-subira-el-peaje/",
-            "kind": "medios",
-            "title": "Si en 2027 quieres ir de Vigo a Coruña por la AP9, prepara el bolsillo: esto es lo que subirá el peaje",
-            "outlet": "VigoÉ",
-            "accessed": "2026-12-31",
-            "published": "2026-12-30"
-        },
-        {
-            "url": "https://www.diariodepontevedra.es/galicia/ap-9-afronta-nueva-subida-2027-peajes-casi-han-duplicado-dos-decadas/202612301248511483577.html",
-            "kind": "medios",
-            "title": "La AP-9 afronta una nueva subida en 2027: los peajes casi se han duplicado en dos décadas",
-            "outlet": "Diario de Pontevedra",
-            "accessed": "2026-12-31",
-            "published": "2026-12-30"
-        },
-        {
-            "url": "https://www.motor.es/noticias/peajes-subiran-enero-2027-autopistas-espana-2026118311.html",
-            "kind": "medios",
-            "title": "Los peajes subirán más de un 4% el 1 de enero",
-            "outlet": "Motor.es",
-            "accessed": "2026-12-31",
-            "published": "2026-12-15"
-        },
-        {
-            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-26993",
-            "kind": "oficial",
-            "title": "Real Decreto 1342/2024, de 23 de diciembre: bonificaciones de peaje en la AP-9",
-            "outlet": "BOE",
-            "accessed": "2026-12-31",
-            "published": "2024-12-24"
-        },
-        {
-            "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22685",
-            "kind": "oficial",
-            "title": "Real Decreto-ley 20/2022 (artículo 51: subvención temporal de los peajes)",
-            "outlet": "BOE",
-            "accessed": "2026-12-31",
-            "published": "2022-12-28"
-        },
-        {
-            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25961",
-            "kind": "oficial",
-            "title": "Acuerdo del Consejo de Ministros sobre las tarifas de las autopistas de SEITT",
-            "outlet": "BOE",
-            "accessed": "2026-12-31",
-            "published": "2025-12-18"
-        }
-    ],
-    "submodo": "carretera",
-    "summary": "Los peajes de la AP-9, la autopista que cruza Galicia de Ferrol a Tui, suben cerca de un 5,7 % el 1 de enero. Lo recogen las tarifas del Ministerio de Transportes a las que han accedido tres medios gallegos. El sector esperaba alrededor de un 4,5 %. Los vehículos pesados siguen pagando la mitad en todos los recorridos. A primera hora de hoy, MOTICIAS no ha encontrado publicada la orden ni las tarifas del resto de las autopistas en concesión.",
-    "campaign": null,
-    "deadline": "2027-01-01",
-    "featured": 2,
-    "key_data": [
-        {
-            "label": "Ferrol–Tui en turismo",
-            "value": "29,70 €, desde 28,10: un 5,69 % más",
-            "source": "Quincemil y Metropolitano, 30-12-2026"
-        },
-        {
-            "label": "Los demás trayectos principales",
-            "value": "Entre un 5,3 % y un 5,9 % más",
-            "source": "Metropolitano, 30-12-2026"
-        },
-        {
-            "label": "A Coruña–Vigo en turismo",
-            "value": "22,60 €, desde 21,40",
-            "source": "Metropolitano, 30-12-2026"
-        },
-        {
-            "label": "A Coruña–Santiago, vehículo pesado",
-            "value": "8,25 € (Pesados 1) y 10,15 € (Pesados 2), con el 50 % descontado",
-            "source": "Quincemil, 30-12-2026"
-        },
-        {
-            "label": "Autopistas de SEITT",
-            "value": "2 % como máximo en 2027",
-            "source": "BOE-A-2025-25961"
-        }
-    ],
-    "key_fact": "Ferrol–Tui, de 28,10 a 29,70 euros",
-    "reg_kind": null,
-    "subtitle": "Ferrol–Tui costará 29,70 euros en coche. Camiones y autocares conservan la rebaja del 50 %. Faltan por conocer las tarifas de las demás concesiones",
-    "timeline": [
-        {
-            "date": "2024-12-24",
-            "text": "El BOE publica la rebaja del 50 % para los pesados en la AP-9"
-        },
-        {
-            "date": "2026-12-30",
-            "text": "Tres medios gallegos adelantan las tarifas de 2027"
-        },
-        {
-            "date": "2026-12-31",
-            "text": "Límite para suprimir la ayuda que frenó la subida de 2023"
-        },
-        {
-            "date": "2027-01-01",
-            "text": "Entran en vigor las tarifas nuevas"
-        }
-    ],
-    "authority": "Ministerio de Transportes y Movilidad Sostenible",
-    "relevance": "ALTA",
-    "seo_title": "Peajes 2027: la AP-9 sube cerca de un 5,7 %",
-    "subsector": "carretera",
-    "event_date": "2026-12-30",
-    "fiabilidad": "secundaria",
-    "author_role": "Redactor responsable",
-    "importancia": 4,
-    "review_note": "Rutinaria: tres medios que dicen haber visto las tarifas del Ministerio y dan los mismos precios. La orden no está en el BOE del 31-12-2026 ni se ha encontrado en la web del Ministerio, y así se dice. El desglose de la subida es un cálculo de MOTICIAS, no un dato oficial.",
-    "territorios": [
-        "galicia",
-        "estado"
-    ],
-    "published_at": "2026-12-31T07:46:00+01:00",
-    "relevance_for": "Operadores de autobús y transportistas con rutas en Galicia y norte de Portugal, y quien tenga contratos con los peajes incluidos en el precio.",
-    "published_time": "07:46",
-    "tipo_contenido": "noticia",
-    "seo_description": "La AP-9 sube cerca de un 5,7 % el 1 de enero de 2027. Precios por trayecto, descuentos para camiones y autocares, y por qué sube más de lo previsto.",
-    "taxonomia_manual": true,
-    "importancia_agente": 4
+ "actors": "El Ministerio de Transportes, que aprueba las tarifas; Audasa, la concesionaria de la AP-9; y las empresas de autobús y de camión que usan la autopista.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Ministerio de Transportes y Movilidad Sostenible",
+ "body_md": "La AP-9 será cerca de un 5,7 % más cara desde el viernes 1 de enero. Ir de Ferrol a Tui en coche costará 29,70 euros, 1,60 más que hoy: un 5,69 %. Lo dicen las tarifas del Ministerio de Transportes a las que han tenido acceso [Quincemil](https://www.elespanol.com/quincemil/economia/20261230/autopista-ap-9-sube-coruna-vigo-euros-peajes/1003744511027_0.html), [Metropolitano](https://metropolitano.gal/enfoque/desvelados-los-precios-de-la-ap-9-en-galicia-para-2027-nuevo-sablazo-para-los-peajes/) y [VigoÉ](https://www.vigoe.es/actualidad/si-en-2027-quieres-ir-de-vigo-a-coruna-por-la-ap9-prepara-el-bolsillo-esto-es-lo-que-subira-el-peaje/), con los mismos precios. La orden no está en el BOE de hoy y MOTICIAS no la ha encontrado publicada en otro sitio oficial.\n\nEl sector contaba con un 4,45 % para esta autopista. MOTICIAS recogió esa previsión el 26 de diciembre, cuando aún no había tarifas.\n\n## Los precios\n\nEn turismo y sin descuentos:\n\n- A Coruña–Vigo: 22,60 euros (21,40 en 2026).\n- Santiago–Vigo: 13,30 (12,60).\n- A Coruña–Santiago: 9,30 (8,80).\n- Vigo–Pontevedra: 5,35 (5,05).\n\n## Camiones y autocares\n\nLos vehículos pesados seguirán pagando la mitad. El [Real Decreto 1342/2024](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-26993) les descuenta el 50 % en todos los recorridos, todos los días y con cualquier forma de pago. Es distinto del coche, que necesita telepeaje para tener rebaja.\n\nCon ese descuento, A Coruña–Santiago costará 8,25 euros a los de la categoría Pesados 1 y 10,15 a los de Pesados 2. En las autopistas del Estado, el autocar de dos o tres ejes [entra en la primera](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25961).\n\n## Por qué sube más\n\nLa cuenta tiene tres piezas:\n\n- **3,45 %** por la inflación y el tráfico, según [Diario de Pontevedra](https://www.diariodepontevedra.es/galicia/ap-9-afronta-nueva-subida-2027-peajes-casi-han-duplicado-dos-decadas/202612301248511483577.html).\n- **1 punto** para compensar a la concesionaria, Audasa, por ampliar el puente de Rande y la circunvalación de Santiago. Solo afecta a la AP-9.\n- **Hasta 1,15 puntos** por el final de la ayuda que limitó al 4 % la subida de 2023, según [Motor.es](https://www.motor.es/noticias/peajes-subiran-enero-2027-autopistas-espana-2026118311.html). La ley obliga a [suprimirla hoy](https://www.boe.es/buscar/act.php?id=BOE-A-2022-22685), como muy tarde.\n\nAplicadas una detrás de otra, dan un 5,69 %, lo mismo que sube el recorrido completo. El cálculo es de MOTICIAS; el Ministerio no ha explicado la cifra. Si vale para las demás, las concesiones que no tienen obras que compensar subirían cerca de un 4,6 %.\n\n## Lo que falta\n\nLas tarifas de la AP-6, la AP-46, la AP-51, la AP-53, la AP-61, la AP-66, la AP-71 y los tramos en concesión de la AP-7. En las radiales de Madrid y las otras autopistas que gestiona la empresa pública SEITT, la subida será como máximo del 2 %.\n\nQuien presupueste un viaje o renueve un contrato con los peajes incluidos debería esperar a la orden, o dejar escrito que el precio se ajustará cuando salga.",
+ "campaign": null,
+ "date": "2026-12-31",
+ "deadline": "2027-01-01",
+ "doc_ref": null,
+ "event_date": "2026-12-30",
+ "featured": 2,
+ "fiabilidad": "secundaria",
+ "geo": {
+  "lat": 42.3486,
+  "lon": -8.6453,
+  "place": "Vilaboa (Pontevedra)"
+ },
+ "id": "la-ap-9-sube-un-5-69-este-viernes-mas-de-un-punto-sobre-lo-x3bm",
+ "image": {
+  "alt": "La autopista AP-9 a su paso por Vilaboa (Pontevedra), en octubre de 2020 (imagen de archivo)",
+  "credit": "Bene Riobó",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:AP-9_en_Vilaboa.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/AP-9_en_Vilaboa.jpg/1280px-AP-9_en_Vilaboa.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Ferrol–Tui en turismo",
+   "source": "Quincemil y Metropolitano, 30-12-2026",
+   "value": "29,70 €, desde 28,10: un 5,69 % más"
+  },
+  {
+   "label": "Los demás trayectos principales",
+   "source": "Metropolitano, 30-12-2026",
+   "value": "Entre un 5,3 % y un 5,9 % más"
+  },
+  {
+   "label": "A Coruña–Vigo en turismo",
+   "source": "Metropolitano, 30-12-2026",
+   "value": "22,60 €, desde 21,40"
+  },
+  {
+   "label": "A Coruña–Santiago, vehículo pesado",
+   "source": "Quincemil, 30-12-2026",
+   "value": "8,25 € (Pesados 1) y 10,15 € (Pesados 2), con el 50 % descontado"
+  },
+  {
+   "label": "Autopistas de SEITT",
+   "source": "BOE-A-2025-25961",
+   "value": "2 % como máximo en 2027"
+  }
+ ],
+ "key_fact": "Ferrol–Tui, de 28,10 a 29,70 euros",
+ "kicker": "Peajes · Autopistas del Estado",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "carretera",
+  "autobus",
+  "mercancias-carretera"
+ ],
+ "next": "El Ministerio tiene que comunicar las tarifas de las demás concesiones antes de medianoche. En las autopistas que gestiona la empresa pública SEITT la subida será como máximo del 2 %.",
+ "published_at": "2026-12-31T07:46:00+01:00",
+ "published_time": "07:46",
+ "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "los-sindicatos-del-transporte-por-carretera-no-descartan-una-h7g4",
+   "titulo": "Los sindicatos del transporte por carretera no descartan una huelga indefinida por la jubilación anticipada"
+  },
+  {
+   "id": "el-supremo-fija-como-reclamar-al-estado-el-tramo-autonomico-7z0b",
+   "titulo": "El Supremo fija cómo reclamar al Estado el tramo autonómico del gasóleo: habrá que probar el daño real"
+  },
+  {
+   "id": "trafico-vuelve-a-matricular-tras-el-ciberataque-y-sigue-sin-k4vn",
+   "titulo": "Tráfico vuelve a matricular vehículos tras el ciberataque, sin fecha para los demás trámites"
+  }
+ ],
+ "relevance": "ALTA",
+ "relevance_for": "Operadores de autobús y transportistas con rutas en Galicia y norte de Portugal, y quien tenga contratos con los peajes incluidos en el precio.",
+ "review_note": "Rutinaria: tres medios que dicen haber visto las tarifas del Ministerio y dan los mismos precios. La orden no está en el BOE del 31-12-2026 ni se ha encontrado en la web del Ministerio, y así se dice. El desglose de la subida es un cálculo de MOTICIAS, no un dato oficial.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "La AP-9 sube cerca de un 5,7 % el 1 de enero de 2027. Precios por trayecto, descuentos para camiones y autocares, y por qué sube más de lo previsto.",
+ "seo_title": "Peajes 2027: la AP-9 sube cerca de un 5,7 %",
+ "sources": [
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Quincemil (El Español)",
+   "published": "2026-12-30",
+   "title": "La autopista AP-9 sube un 5,69% en 2027 y A Coruña-Vigo ya son 22,60 euros: todos los peajes",
+   "url": "https://www.elespanol.com/quincemil/economia/20261230/autopista-ap-9-sube-coruna-vigo-euros-peajes/1003744511027_0.html"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Metropolitano",
+   "published": "2026-12-30",
+   "title": "Desvelados los precios de la AP-9 en Galicia para 2027",
+   "url": "https://metropolitano.gal/enfoque/desvelados-los-precios-de-la-ap-9-en-galicia-para-2027-nuevo-sablazo-para-los-peajes/"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "VigoÉ",
+   "published": "2026-12-30",
+   "title": "Si en 2027 quieres ir de Vigo a Coruña por la AP9, prepara el bolsillo: esto es lo que subirá el peaje",
+   "url": "https://www.vigoe.es/actualidad/si-en-2027-quieres-ir-de-vigo-a-coruna-por-la-ap9-prepara-el-bolsillo-esto-es-lo-que-subira-el-peaje/"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Diario de Pontevedra",
+   "published": "2026-12-30",
+   "title": "La AP-9 afronta una nueva subida en 2027: los peajes casi se han duplicado en dos décadas",
+   "url": "https://www.diariodepontevedra.es/galicia/ap-9-afronta-nueva-subida-2027-peajes-casi-han-duplicado-dos-decadas/202612301248511483577.html"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "medios",
+   "outlet": "Motor.es",
+   "published": "2026-12-15",
+   "title": "Los peajes subirán más de un 4% el 1 de enero",
+   "url": "https://www.motor.es/noticias/peajes-subiran-enero-2027-autopistas-espana-2026118311.html"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2024-12-24",
+   "title": "Real Decreto 1342/2024, de 23 de diciembre: bonificaciones de peaje en la AP-9",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-26993"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2022-12-28",
+   "title": "Real Decreto-ley 20/2022 (artículo 51: subvención temporal de los peajes)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22685"
+  },
+  {
+   "accessed": "2026-12-31",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2025-12-18",
+   "title": "Acuerdo del Consejo de Ministros sobre las tarifas de las autopistas de SEITT",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-25961"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "carretera",
+ "subsector": "carretera",
+ "subtitle": "Ferrol–Tui costará 29,70 euros en coche. Camiones y autocares conservan la rebaja del 50 %. Faltan por conocer las tarifas de las demás concesiones",
+ "summary": "Los peajes de la AP-9, la autopista que cruza Galicia de Ferrol a Tui, suben cerca de un 5,7 % el 1 de enero. Lo recogen las tarifas del Ministerio de Transportes a las que han accedido tres medios gallegos. El sector esperaba alrededor de un 4,5 %. Los vehículos pesados siguen pagando la mitad en todos los recorridos. A primera hora de hoy, MOTICIAS no ha encontrado publicada la orden ni las tarifas del resto de las autopistas en concesión.",
+ "tags": [
+  "peajes",
+  "AP-9",
+  "Audasa",
+  "autopistas de peaje",
+  "Ministerio de Transportes",
+  "Galicia"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones",
+  "regulacion"
+ ],
+ "territorios": [
+  "galicia",
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2024-12-24",
+   "text": "El BOE publica la rebaja del 50 % para los pesados en la AP-9"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "Tres medios gallegos adelantan las tarifas de 2027"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "Límite para suprimir la ayuda que frenó la subida de 2023"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Entran en vigor las tarifas nuevas"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "La AP-9 sube cerca de un 5,7 % este viernes, más de un punto por encima de lo previsto",
+ "why": "Es el primer dato de los peajes de 2027 en una autopista en concesión. Supera la previsión, y la diferencia apunta a que las demás también subirán algo más de un 4,5 %."
 }

@@ -52,6 +52,20 @@
  "published_at": "2026-12-28T08:26:53+01:00",
  "published_time": "08:26",
  "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "el-metro-se-planifica-a-veinte-anos-y-se-paga-convenio-a-con-pv7v",
+   "titulo": "El metro se planifica a veinte años y se paga convenio a convenio"
+  },
+  {
+   "id": "tarifas-2027-transporte-publico-barcelona-madrid-malaga-t7px",
+   "titulo": "Tarifas 2027: Barcelona sube un 4,2 %, Madrid fija el sencillo en 1,50 euros y Málaga congela sus abonos"
+  },
+  {
+   "id": "la-cuenta-que-paro-el-tranvia-pv2n",
+   "titulo": "La cuenta que paró el tranvía"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Viajeros del metro de Granada y su área metropolitana, operadores de metro y tranvía y administraciones que negocian o vigilan estos contratos.",
  "review_note": "Las fechas, los horarios de los paros y los servicios mínimos proceden de la resolución publicada en el BOJA. La votación, el contenido del preacuerdo y la postura de la empresa, de prensa granadina y andaluza. Las frecuencias de hoy las publica un solo medio y no las hemos podido comprobar en la web del metro.",
