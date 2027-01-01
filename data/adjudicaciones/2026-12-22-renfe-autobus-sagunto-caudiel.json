@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-22-renfe-autobus-sagunto-caudiel",
+ "clase": "adjudicacion",
+ "fecha": "2026-12-22",
+ "titulo": "Renfe publica, casi dos años después, el contrato de autobuses por las obras entre Sagunto, Caudiel y Zaragoza",
+ "organo": "Renfe Viajeros",
+ "territorio": "Comunitat Valenciana y Aragón",
+ "medio": "tierra",
+ "modo": "autobus",
+ "objeto": "Servicio de autobús alternativo entre estaciones de la línea C5 de Cercanías, de Sagunto a Caudiel, y entre Valencia Nord y Zaragoza, por obras en la vía (expediente 2024-01071)",
+ "resultado": "Adjudicado el 21 de enero de 2025 entre cuatro ofertas y firmado el 19 de febrero de 2025. El resultado se publicó en el Diario Oficial de la Unión Europea el 18 de diciembre de 2026 y dos anuncios de modificación, el 22 de diciembre",
+ "adjudicatario": "Empresa Monforte, S.A.U.",
+ "importe": 3065917.34,
+ "importe_nota": "Valor de la oferta ganadora según el anuncio de resultado. Coincide con el valor estimado que se publicó al licitar",
+ "ofertas": 4,
+ "resumen": [
+  "Renfe Viajeros adjudicó a Empresa Monforte los autobuses que sustituyen a los trenes de la línea C5 de Cercanías, entre Sagunto y Caudiel, y los que unen Valencia Nord y Zaragoza mientras duran las obras en la vía. Se recibieron cuatro ofertas en un procedimiento abierto.",
+  "El concurso se publicó el 16 de diciembre de 2024 y las ofertas se cerraron el 8 de enero de 2025. La oferta económica valía 80 puntos y la técnica, 20, las dos mediante fórmulas. La adjudicación es del 21 de enero de 2025 y el contrato, del 19 de febrero, pero el anuncio europeo de resultado no salió hasta el 18 de diciembre de 2026.",
+  "Cuatro días después se publicaron dos anuncios de modificación del contrato. Las dos dan el mismo motivo: una comunicación de Adif de que se alargaba la duración de las obras. Los datos que hemos podido leer de esos anuncios no dicen cuánto se amplía el plazo, y repiten el importe de la oferta ganadora."
+ ],
+ "no_nombrar": [
+  "Monforte"
+ ],
+ "fuente": {
+  "url": "https://ted.europa.eu/es/notice/881152-2026/pdf",
+  "nombre": "Diario Oficial de la Unión Europea, anuncio 881152-2026, con el de licitación 766486-2024 y los de modificación 890581-2026 y 892956-2026",
+  "leida": "2027-01-01"
+ },
+ "comprobado": {
+  "por": "fable",
+  "dia": "2027-01-01",
+  "resultado": "conforme"
+ }
+}
