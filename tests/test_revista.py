@@ -86,6 +86,31 @@ class Revista(unittest.TestCase):
             self.assertNotRegex(h, r"[\s«»]|%(?![0-9A-F]{2})")
         self.assertEqual(R.compartir(a).count("<a "), 5)
 
+    def test_la_portada_del_diario_sigue_el_modelo(self):
+        """Noticia del día con texto a dos columnas, cuatro llamadas con su página, el análisis en caja oscura y tres cifras (Rainer, 1-1-2027)."""
+        visto = {}
+        pdf, foto = R.a_pdf, R.foto
+        R.a_pdf = lambda nombre, titulo, cuerpo: visto.update(h=cuerpo) or 0
+        R.foto = lambda a: None  # sin red
+        try:
+            self.assertEqual(R.diario(datetime.date(2026, 12, 30), datetime.time(7, 45)), 0)
+        finally:
+            R.a_pdf, R.foto = pdf, foto
+        p1 = visto["h"].split('<section class="pag diario">')[1]
+        self.assertIn('<div class="pmod">', p1)
+        self.assertIn('<div class="ptx"><p>', p1)
+        self.assertEqual(p1.count('<a class="ll" '), 4)
+        self.assertEqual(p1.count('<a class="ll osc" '), 1)
+        self.assertEqual(p1.count("data-pg="), 5)
+        self.assertEqual(p1.split('<div class="tira tres">')[1].split("</nav>")[0].count('class="cifra"'), 3)
+        self.assertLess(p1.index('class="pmod"'), p1.index('class="tira tres"'))
+        self.assertLess(p1.index('class="tira tres"'), p1.index('class="hoy"'))
+        for i in re.findall(r'data-pg="([^"]+)"', p1):  # cada llamada es una noticia que va en el diario
+            self.assertIn('data-id="%s"' % i, visto["h"])
+        js = open(os.path.join(ROOT, "revista", "maqueta.js"), encoding="utf-8").read()
+        self.assertIn("[data-pg]", js)
+        self.assertIn("En moticias.com", js)
+
     def test_el_diario_lleva_el_numero_de_la_web_y_remite_a_moticias(self):
         for f in glob.glob(os.path.join(ROOT, "data", "editions", "*.json")):
             ed = json.load(open(f, encoding="utf-8"))

@@ -58,4 +58,4 @@ Lista de pendientes del proyecto (norma del centro, 07-12-2026): al fusionar un 
 - Mirar https://www.moticias.com/semanal/ ya publicada (la sube el cron `ghost_al_dia`).
 - Rainer pide el ISSN del semanario; cuando lo solicite, `revista.semanal.issn` pasa a «ISSN solicitado el …» y, cuando llegue, al número.
 - Enlace a «Semanal» en el menú de moticias.com (`m.js`, apartado 7): sin hacer.
-- La portada del diario con el modelo que pidió Rainer el 1-1-2027 («Aplícala también a moticias»): cambio aparte, `portada-del-diario`.
+- La portada del diario con el modelo que pidió Rainer el 1-1-2027 está hecha (cambio `portada-del-diario`); que la dé por buena al recibir el diario del lunes 4-1-2027.
