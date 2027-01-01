@@ -228,6 +228,14 @@ class CRM(unittest.TestCase):
         self.assertEqual(AG.estado_contacto([{"canal": "correo", "nivel": "general"}], None), "Contacto general · falta responsable")
         self.assertEqual(AG.estado_contacto([{"canal": "telefono", "nivel": "centralita"}], "X"), "Contacto general")
 
+    def test_duplicados_no_por_coincidir_el_dia(self):
+        a = {"id": "a", "titulo": "IX Simposio de Túneles de Carretera", "inicio": "2027-02-16", "ciudad": "Madrid", "sede": "Escuela de Caminos"}
+        b = {"id": "b", "titulo": "VII Congreso Marítimo Nacional", "inicio": "2027-02-16", "ciudad": "Madrid", "sede": "Campus Castellana"}
+        self.assertEqual(AG.duplicados(a, [a, b]), [])
+        self.assertEqual([x["id"] for x in AG.duplicados(a, [a, dict(b, sede="Escuela de Caminos")])], ["b"])
+        self.assertEqual([x["id"] for x in AG.duplicados(a, [dict(a, id="c", titulo="Simposio sobre túneles 2027", sede=None)])], ["c"])
+        self.assertEqual([x["id"] for x in AG.duplicados(a, [dict(a, id="d", inicio="2027-02-17")])], ["d"])
+
     def test_solo_el_jefe_publica(self):
         ses = {"permisos": ["proponer", "crm"], "nombre": "editor"}
         self.assertEqual(AG.accion(ses, {"accion": "publicar", "ids": [EVS[0]["id"]]}, {})[0], 403)
