@@ -1,0 +1,119 @@
+{
+ "actors": "La Coordinadora de Estibadores, sindicato de la estiba; y el juzgado de Valencia que instruye la causa.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "La Coordinadora de Estibadores ha apartado de sus cargos locales y estatales a los dos trabajadores del puerto de Valencia que siguen en prisión provisional. Lo confirmó la organización a Europa Press el 30 de diciembre, según [elDiario.es](https://www.eldiario.es/comunitat-valenciana/sindicato-coordinadora-aparta-responsables-prision-red-narcotrafico-puerto-valencia_1_13766942.html) y [Valencia Plaza](https://valenciaplaza.com/valenciaplaza/empresas1/la-coordinadora-de-estibadores-aparta-de-sus-cargos-a-los-dos-trabajadores-que-siguen-en-prision-por-la-trama-del-puerto). Un juez de Valencia investiga si organizaciones del narcotráfico se infiltraron en los puestos de trabajo de la estiba. La causa está en instrucción y rige la presunción de inocencia.\n\n## Qué dice el sindicato\n\nRepresentantes de varios puertos se reunieron el martes 29 en València. En su comunicado, la Coordinadora expresa su «rechazo absoluto a cualquier vinculación con el tráfico de drogas o la delincuencia organizada». Dice que respeta las actuaciones judiciales y la presunción de inocencia de los afectados, y rechaza que se criminalice a todo el colectivo.\n\nNo consta quién ocupará esos cargos. [Diario del Puerto](https://www.diariodelpuerto.com/maritimo/coordinadora-aparta-de-sus-cargos-a-los-dos-lideres-sindicales-valencianos-investigados-en-la-presunta-contratacion-irregular-de-estibadores-CD27178921) publicó ayer la misma decisión. MOTICIAS no ha podido abrir el comunicado original.\n\n## De dónde viene\n\nEs una pieza separada del llamado caso Spider. La operación policial, del 9 de diciembre, se saldó con 37 detenidos por la presunta contratación irregular de estibadores. MOTICIAS lo contó el día 19, con las respuestas de la empresa que cede los estibadores y de la Autoridad Portuaria («La investigación sobre el acceso a la estiba en Valencia sigue abierta, con 37 detenidos y cuatro en prisión»).",
+ "campaign": null,
+ "date": "2027-01-01",
+ "deadline": null,
+ "doc_ref": null,
+ "event_date": "2026-12-30",
+ "featured": 0,
+ "fiabilidad": "secundaria",
+ "geo": {
+  "lat": 39.448,
+  "lon": -0.317,
+  "place": "Puerto de Valencia"
+ },
+ "id": "coordinadora-aparta-a-sus-dos-cargos-en-prision-en-valencia-m2yb",
+ "image": {
+  "alt": "Grúas del puerto de Valencia vistas desde la playa, en enero de 2019 (imagen de archivo)",
+  "credit": "Steven Lek",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Port_of_Valencia_2019.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Port_of_Valencia_2019.jpg/1280px-Port_of_Valencia_2019.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Dirigentes apartados",
+   "source": "Europa Press, recogido por elDiario.es, 30-12-2026",
+   "value": "Dos, con cargos locales y estatales"
+  }
+ ],
+ "key_fact": "Dos dirigentes, apartados de sus cargos locales y estatales",
+ "kicker": "Estiba · Puertos",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "Falta saber quién ocupará esos cargos. La investigación judicial sigue abierta y no hay fecha de juicio.",
+ "published_at": "2027-01-01T06:31:34+01:00",
+ "published_time": "06:31",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Empresas estibadoras, navieras y autoridades portuarias que negocian con los sindicatos de la estiba.",
+ "review_note": "Crítica: investigación judicial abierta con dos personas identificables por su cargo. Sin nombres, con la presunción de inocencia expresa y tres medios que coinciden.",
+ "risk": "critica",
+ "section": "mar",
+ "seo_description": "La Coordinadora de Estibadores retira de sus cargos a los dos sindicalistas en prisión provisional en Valencia. Qué dice y cómo está la causa.",
+ "seo_title": "Estiba de Valencia: Coordinadora aparta a dos cargos",
+ "sources": [
+  {
+   "accessed": "2027-01-01",
+   "kind": "medios",
+   "outlet": "elDiario.es",
+   "published": "2026-12-30",
+   "title": "El sindicato Coordinadora aparta a los dos responsables en prisión por la red de narcotráfico en el Puerto de València",
+   "url": "https://www.eldiario.es/comunitat-valenciana/sindicato-coordinadora-aparta-responsables-prision-red-narcotrafico-puerto-valencia_1_13766942.html"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "medios",
+   "outlet": "Valencia Plaza",
+   "published": "2026-12-30",
+   "title": "La Coordinadora de Estibadores aparta de sus cargos a los dos trabajadores que siguen en prisión por la trama del Puerto",
+   "url": "https://valenciaplaza.com/valenciaplaza/empresas1/la-coordinadora-de-estibadores-aparta-de-sus-cargos-a-los-dos-trabajadores-que-siguen-en-prision-por-la-trama-del-puerto"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "medios",
+   "outlet": "Diario del Puerto",
+   "published": "2026-12-31",
+   "title": "Coordinadora aparta de sus cargos a los dos líderes sindicales valencianos investigados en la presunta contratación irregular de estibadores",
+   "url": "https://www.diariodelpuerto.com/maritimo/coordinadora-aparta-de-sus-cargos-a-los-dos-lideres-sindicales-valencianos-investigados-en-la-presunta-contratacion-irregular-de-estibadores-CD27178921"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "El sindicato rechaza cualquier vínculo con el narcotráfico y pide respetar la presunción de inocencia. La causa sigue en instrucción",
+ "summary": "La Coordinadora de Estibadores ha retirado de sus cargos locales y estatales a los dos trabajadores del puerto de Valencia que siguen en prisión provisional. Un juez investiga si organizaciones del narcotráfico se infiltraron en los puestos de trabajo de la estiba. El sindicato lo confirmó el 30 de diciembre, tras reunir en València a representantes de varios puertos, y rechaza que se criminalice a todo el colectivo.",
+ "tags": [
+  "Coordinadora de Estibadores",
+  "estiba",
+  "puerto de Valencia",
+  "caso Spider",
+  "sindicatos"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas",
+  "seguridad"
+ ],
+ "territorios": [
+  "comunidad-valenciana"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-09",
+   "text": "Operación policial, con 37 detenidos"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "Reunión del sindicato en València"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "La Coordinadora confirma que aparta a los dos dirigentes"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "La Coordinadora de la estiba aparta de sus cargos a los dos sindicalistas en prisión provisional en Valencia",
+ "why": "Los dos apartados tenían también cargos estatales, así que el relevo afecta al sindicato en otros puertos. Es su primera medida interna conocida desde las detenciones de diciembre."
+}

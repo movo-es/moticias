@@ -1,0 +1,186 @@
+{
+ "actors": "El Ayuntamiento de Bilbao, que paga y decide el servicio; la Agrupación Biobide 2026, de Transportes Rober y Transitia, adjudicataria; y la Junta Asesora de Contratación Pública de Euskadi, que informó la fórmula de revisión de precios.",
+ "amount": "538.840.792,83 euros, sin IVA",
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Ayuntamiento de Bilbao",
+ "body_md": "Bilbobus, el autobús urbano de Bilbao, empieza el año con un contrato nuevo: 538.840.792,83 euros y diez años. Lo ha ganado la Agrupación Biobide 2026, la única que se presentó, según el [expediente oficial](https://www.euskadi.eus/anuncio_contratacion/servicio-transporte-publico-urbano-colectivo-del-ayuntamiento-villa-bilbao-bilbobus-y-servicios-conexos/web01-tramite/es/). El importe adjudicado es el mismo del presupuesto. El contrato se firmó el 23 de noviembre y el 1 de enero es la fecha que puso el Ayuntamiento [al sacarlo a concurso](https://cronicavasca.elespanol.com/bilbao/20260408/ayuntamiento-bilbao-licita-millones-contrato-bilbobus-proximos/1003742749506_0.html). El texto firmado no dice el día de inicio, pero la primera anualidad es la de 2027, con 53 millones.\n\n## El contrato\n\n**Quién.** Detrás están Transportes Rober, del grupo Alsa, con un 60 %, y Transitia, con un 40 %. Han creado una sociedad para este servicio, Bilboko Mugikortasuna, que es la que [firma el contrato](https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroContratoPorIdFichero?idFichero=557202&R01HNoPortal=true).\n\n**El dinero.** Son unos 53,9 millones al año de media, según el cálculo de MOTICIAS. El valor estimado, un 20 % mayor, llega a 646,6 millones.\n\n**El plazo.** Son 120 meses, sin prórrogas. Si se cumple, acaba con 2036.\n\n**La puntuación.** El precio contaba un 42 % y la calidad, un 58 %.\n\n**El servicio.** El Ayuntamiento paga por kilómetros y por horas, y puede cambiar recorridos y frecuencias. El contrato incluye renovar autobuses y adaptar las cocheras de Elorrieta a más eléctricos. También prevé ensayos de conducción autónoma y de servicio a la demanda.\n\n## Cómo se actualizará el precio\n\nLa [Junta Asesora de Contratación Pública de Euskadi](https://www.euskadi.eus/contenidos/informacion/kpecpe_jasesora_com_perm/es_def/adjuntos/Informe-1-2026-Ayto-Bilbao-Transporte-publico-2026.pdf) examinó la fórmula en enero de 2026. En la propuesta que recibió, el personal pesa un 70 %, los carburantes un 8 % y la electricidad un 1 %. Los salarios se actualizan según el convenio, con el límite de los Presupuestos del Estado. La revisión puede empezar a los dos años de la firma, con un 20 % del importe ya ejecutado.\n\nEse 1 % llama la atención en un contrato pensado para tener más autobuses eléctricos. Si la flota cambia deprisa, la fórmula irá por detrás de la factura de la luz. MOTICIAS no ha leído el pliego definitivo y no sabe si los pesos cambiaron.\n\n## Un solo candidato\n\nNo es un caso aislado. Zaragoza adjudicó en diciembre su red a Avanza, también única candidata, como contó MOTICIAS el día 25. En Vigo, en cambio, [se presentaron seis](https://www.vozpopuli.com/economia/transporte/alsa-avanza-monbus-y-vectalia-abren-una-batalla-de-3000-millones-por-los-autobuses-urbanos.html).\n\nEn Bilbao el plazo de ofertas se amplió hasta el 27 de mayo y nadie más llegó. Biobide se llamaba ya la concesionaria en abril de 2024, cuando el Ayuntamiento [anunció que resolvería el contrato](https://orain.eus/es/actualidad/economia/2024/04/17/el-comite-de-bilbobus-admite-avances-en-reunion-con-empresa-pero-sin-acuerdo-cerrado/) en medio de una huelga indefinida.\n\n## Lo que falta saber\n\nMOTICIAS no ha encontrado una nota municipal que diga qué líneas u horarios cambian hoy, ni cuántos autobuses eléctricos nuevos llegarán cada año.",
+ "campaign": null,
+ "date": "2027-01-01",
+ "deadline": null,
+ "doc_ref": "2024-064082",
+ "event_date": "2027-01-01",
+ "featured": 2,
+ "fiabilidad": "primaria",
+ "geo": {
+  "lat": 43.263,
+  "lon": -2.935,
+  "place": "Bilbao"
+ },
+ "id": "bilbobus-estrena-hoy-contrato-de-539-millones-a-diez-anos-r4hm",
+ "image": {
+  "alt": "Autobús de Bilbobus en la línea 22, en septiembre de 2025 (imagen de archivo)",
+  "credit": "Urildun",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:MAN_Lion's_City_10_de_Bilbobus.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/MAN_Lion%27s_City_10_de_Bilbobus.jpg/1280px-MAN_Lion%27s_City_10_de_Bilbobus.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Importe adjudicado",
+   "source": "Expediente 2024-064082, Gobierno Vasco",
+   "value": "538.840.792,83 euros, sin IVA, igual al presupuesto"
+  },
+  {
+   "label": "Valor estimado",
+   "source": "Expediente 2024-064082, Gobierno Vasco",
+   "value": "646,6 millones de euros"
+  },
+  {
+   "label": "Plazo",
+   "source": "Expediente 2024-064082, Gobierno Vasco",
+   "value": "120 meses, sin prórrogas"
+  },
+  {
+   "label": "Ofertas recibidas",
+   "source": "Expediente 2024-064082, Gobierno Vasco",
+   "value": "Una"
+  },
+  {
+   "label": "Criterios",
+   "source": "Expediente 2024-064082, Gobierno Vasco",
+   "value": "Precio, 42 %; calidad, 58 %"
+  },
+  {
+   "label": "Peso del personal en la fórmula propuesta",
+   "source": "Junta Asesora de Contratación Pública de Euskadi, informe 1/2026",
+   "value": "70 %"
+  }
+ ],
+ "key_fact": "538.840.792,83 euros, diez años y una sola oferta",
+ "kicker": "Concesiones · Autobús urbano",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "autobus"
+ ],
+ "next": "La primera revisión de precios puede llegar a los dos años de la firma, desde finales de 2028. Falta que el Ayuntamiento detalle el calendario de autobuses nuevos y de las cocheras.",
+ "published_at": "2027-01-01T06:29:26+01:00",
+ "published_time": "06:29",
+ "reg_kind": "formalización",
+ "relevance": "ALTA",
+ "relevance_for": "Operadores de autobús urbano, ayuntamientos que preparan su próximo concurso y fabricantes de autobuses eléctricos.",
+ "review_note": "Rutinaria: expediente oficial de contratación e informe de la Junta Asesora; la prensa, solo para el contexto.",
+ "risk": "rutinaria",
+ "section": "licitaciones",
+ "seo_description": "Biobide gestionará el autobús urbano de Bilbao durante diez años por 538,8 millones. Fue la única oferta. Plazo, criterios y revisión de precios.",
+ "seo_title": "Bilbobus: contrato de 538,8 millones hasta 2036",
+ "sources": [
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "Gobierno Vasco, Contratación pública",
+   "published": "2026-11-30",
+   "title": "Servicio de transporte público urbano colectivo del Ayuntamiento de la Villa de Bilbao (BILBOBUS) y servicios conexos, expediente 2024-064082",
+   "url": "https://www.euskadi.eus/anuncio_contratacion/servicio-transporte-publico-urbano-colectivo-del-ayuntamiento-villa-bilbao-bilbobus-y-servicios-conexos/web01-tramite/es/"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "Junta Asesora de Contratación Pública de Euskadi",
+   "published": "2026-01-23",
+   "title": "Informe 1/2026, de 23 de enero: estructura de costes y fórmula de revisión de precios de Bilbobus",
+   "url": "https://www.euskadi.eus/contenidos/informacion/kpecpe_jasesora_com_perm/es_def/adjuntos/Informe-1-2026-Ayto-Bilbao-Transporte-publico-2026.pdf"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "medios",
+   "outlet": "Crónica Vasca",
+   "published": "2026-04-08",
+   "title": "El Ayuntamiento de Bilbao licita por 538,84 millones el nuevo contrato de Bilbobus para los próximos diez años",
+   "url": "https://cronicavasca.elespanol.com/bilbao/20260408/ayuntamiento-bilbao-licita-millones-contrato-bilbobus-proximos/1003742749506_0.html"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "medios",
+   "outlet": "Vozpópuli",
+   "published": "2026-04-13",
+   "title": "Alsa, Avanza, Monbus y Vectalia abren una batalla de 3.000 millones por los autobuses urbanos",
+   "url": "https://www.vozpopuli.com/economia/transporte/alsa-avanza-monbus-y-vectalia-abren-una-batalla-de-3000-millones-por-los-autobuses-urbanos.html"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "medios",
+   "outlet": "Orain (EITB)",
+   "published": "2024-04-17",
+   "title": "El comité de Bilbobus admite avances en la reunión con la empresa, pero sin un acuerdo cerrado",
+   "url": "https://orain.eus/es/actualidad/economia/2024/04/17/el-comite-de-bilbobus-admite-avances-en-reunion-con-empresa-pero-sin-acuerdo-cerrado/"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "Ayuntamiento de Bilbao",
+   "published": "2026-11-23",
+   "title": "Contrato del expediente 2024-064082, firmado el 23 de noviembre de 2026",
+   "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroContratoPorIdFichero?idFichero=557202&R01HNoPortal=true"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "autobus",
+ "subsector": "autobús",
+ "subtitle": "El importe adjudicado es igual al presupuesto, hasta el último céntimo. Son 120 meses sin prórroga, con más autobuses eléctricos y el precio revisable a los dos años de la firma",
+ "summary": "El autobús urbano de Bilbao empieza 2027 con un contrato de diez años y 538,8 millones de euros. Lo ha ganado la Agrupación Biobide 2026, de Transportes Rober y Transitia, que fue la única candidata, por el mismo importe del presupuesto. Se firmó el 23 de noviembre y no admite prórrogas. Prevé renovar autobuses y adaptar las cocheras de Elorrieta a una flota con más eléctricos.",
+ "tags": [
+  "Bilbobus",
+  "Biobide",
+  "Alsa",
+  "Ayuntamiento de Bilbao",
+  "autobús urbano",
+  "autobús eléctrico",
+  "concesiones"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones",
+  "empresas"
+ ],
+ "territorios": [
+  "pais-vasco"
+ ],
+ "timeline": [
+  {
+   "date": "2026-01-23",
+   "text": "La Junta Asesora informa la fórmula de revisión de precios"
+  },
+  {
+   "date": "2026-04-08",
+   "text": "Sale a concurso"
+  },
+  {
+   "date": "2026-05-27",
+   "text": "Termina el plazo de ofertas, ya ampliado"
+  },
+  {
+   "date": "2026-08-27",
+   "text": "Se adjudica a la Agrupación Biobide 2026"
+  },
+  {
+   "date": "2026-11-23",
+   "text": "Se firma el contrato"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Fecha prevista de inicio"
+  },
+  {
+   "date": "2028-11-23",
+   "text": "Desde esta fecha se podría revisar el precio, con un 20 % ya ejecutado"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Bilbobus estrena contrato: 538,8 millones en diez años para Biobide, la única que se presentó",
+ "why": "Es uno de los grandes contratos de autobús urbano de los últimos meses y se ha cerrado sin competencia, como el de Zaragoza. Fija el servicio, la flota y el precio hasta el final de 2036."
+}
