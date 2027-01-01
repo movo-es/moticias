@@ -1138,5 +1138,19 @@
   "width": 3840,
   "height": 2160,
   "openverse_id": ""
+ },
+ "cajas-carton-envios": {
+  "query": "",
+  "title": "Cajas de cartón",
+  "creator": "Milokito85",
+  "creator_url": "",
+  "license": "CC BY-SA 4.0",
+  "license_version": "",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Cajas_de_cart%C3%B3n.jpg",
+  "provider": "wikimedia",
+  "width": 1920,
+  "height": 1440,
+  "openverse_id": ""
  }
 }

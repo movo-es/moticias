@@ -1,0 +1,216 @@
+{
+ "actors": "Compradores; comercios electrónicos; empresas de paquetería y sus subcontratas; administración concursal; CNMC; Ministerio de Transportes y Movilidad Sostenible; juntas arbitrales.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_note": null,
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "**Respuesta directa.** Si la empresa de reparto cierra con paquetes dentro, el comprador reclama a la tienda, no al transportista. La tienda responde ante él hasta que tiene el paquete en la mano. Y es la tienda la que debe recuperar la mercancía o pedir la indemnización a la empresa con la que contrató el envío.\n\nSi esa empresa entra en concurso de acreedores, hay dos peticiones distintas. Los paquetes que siguen en la nave se reclaman como propios. El dinero por los que se han perdido se comunica como deuda, en el plazo de un mes desde que el concurso se publica en el BOE.\n\nEsta guía explica qué puede pedir cada uno, a quién y con qué plazo. Ninguna de las guías oficiales para usuarios que hemos leído trata el cierre de un operador: la respuesta sale de juntar cuatro leyes.\n\n## Comprador y tienda\n\nLa [ley de consumidores](https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555) es clara en su artículo 66 ter. Cuando la tienda envía el producto, el riesgo de pérdida o daño pasa al comprador solo cuando él, o la persona que haya indicado, lo tiene en su poder. El transportista no cuenta como esa persona.\n\nHay una excepción. Si el transporte lo encargó el comprador, o eligió un transportista que la tienda no ofrecía, el riesgo pasa a él en cuanto el paquete se entrega a ese transportista.\n\n**Los plazos.** Salvo otro acuerdo, la tienda tiene un máximo de 30 días naturales desde la compra para entregar. Si no cumple, el comprador le da un plazo adicional adecuado. Si tampoco entonces llega, puede resolver el contrato (artículo 66 bis). No hace falta esperar si la tienda se niega a entregar o si se pactó una fecha que era esencial.\n\nEl Centro Europeo del Consumidor en España lo resume así en [su folleto sobre envíos](https://portal-cec.consumo.gob.es/sites/default/files/documentos/FOLLETO_ENVIOS_Y_MENSAJERIA_SEPT_2026.pdf), de septiembre de 2026: la reclamación va al vendedor, no a la mensajería. En un mercado electrónico conviene mirar antes quién es el vendedor.\n\n## Tienda y empresa de reparto\n\nPara la tienda, el contrato que cuenta es el que firmó con la empresa de reparto. La [Ley 15/2009](https://www.boe.es/buscar/act.php?id=BOE-A-2009-18004), del contrato de transporte terrestre, hace responsable al transportista desde que recibe la mercancía hasta que la entrega. También responde de las empresas que subcontrate (artículos 6 y 47).\n\n**Cuándo se da por perdido.** A los 20 días de la fecha de entrega pactada. Si no se pactó ninguna, a los 30 días de que el transportista recogiera el envío (artículo 54). Desde esa fecha corre, en general, un año para reclamar.\n\n**Cuánto se cobra.** El valor de la mercancía, con un tope: un tercio del IPREM diario por cada kilo bruto perdido. Con los 20 euros diarios que fijó la [Ley de Presupuestos de 2023](https://www.boe.es/buscar/act.php?id=BOE-A-2022-22128), son unos 6,67 euros por kilo, según nuestro cálculo. Un teléfono de 800 euros en un paquete de medio kilo daría derecho a poco más de tres euros. El tope sube si la tienda declaró el valor en la carta de porte y pagó un suplemento, o si pactó un límite mayor. No se aplica si hubo dolo o una infracción consciente del transportista.\n\nLa [ley postal](https://www.boe.es/buscar/act.php?id=BOE-A-2010-20139) añade otra vía cuando la empresa presta servicios postales, que incluyen los paquetes. Reconoce indemnización por los envíos certificados y por los que llevan valor declarado. En el servicio postal universal ese valor va de 15 a 3.000 euros, según la [guía de la CNMC para usuarios postales](https://www.cnmc.es/sites/default/files/editor_contenidos/Postal/202412_STP_DTSP_070_24_Guia%20usuarios%20postales%20CNMC.pdf), de diciembre de 2024. Fuera de él, lo equivalente es el seguro que ofrezca cada empresa.\n\n**La reclamación.** Se presenta a la empresa en los seis meses siguientes a la admisión del envío, y debe contestar en un mes. Así lo fija el [reglamento postal de 2024](https://www.boe.es/buscar/act.php?id=BOE-A-2024-10010). En los envíos internacionales mandan los convenios; la guía de la CNMC da tres meses para la respuesta. Si no contesta, queda la Junta Arbitral de Consumo. Para los envíos del servicio universal también se puede acudir al Ministerio de Transportes, en el plazo de un mes. La CNMC [no resuelve reclamaciones individuales](https://blog.cnmc.es/2025/10/09/y-si-mi-paquete-no-llega-conoce-tus-derechos-en-el-dia-mundial-del-correo/).\n\n## Si hay concurso\n\n**Los paquetes.** La [Ley Concursal](https://www.boe.es/buscar/act.php?id=BOE-A-2020-4859) dice que los bienes ajenos que estén en poder de la empresa se entregan a sus dueños cuando estos los piden, salvo que la empresa tenga un derecho de uso, garantía o retención sobre ellos (artículo 239). La petición se dirige a la administración concursal. Si la niega, se puede recurrir ante el juez del concurso.\n\n¿Quién la hace? Lo normal es que sea la tienda. La ley postal considera que el envío es del remitente hasta que llega al destinatario, a efectos postales. Hará falta probar qué hay en cada bulto: número de seguimiento, albarán, factura y justificante de recogida.\n\n**La retención.** Un transportista puede negarse a entregar en destino si no le han pagado el porte, salvo que se le garantice el pago. Pero debe pedir el depósito de la mercancía al juzgado o a la Junta Arbitral del Transporte en un máximo de diez días (artículo 40 de la Ley 15/2009). Una tienda con facturas pendientes debe contar con esa objeción.\n\n**El dinero.** La indemnización por un paquete perdido antes del concurso es un crédito. Se comunica a la administración concursal en el plazo de un mes desde el día siguiente a la publicación en el BOE. No se pueden iniciar embargos por separado. Quien solo tiene un crédito cobra según el orden de la ley y el dinero que haya, y puede no cobrar.\n\n**El contrato.** El concurso no lo rompe por sí solo, y la cláusula que lo prevea se tiene por no puesta (artículo 156). Si la empresa sigue funcionando y deja de repartir después, la tienda sí puede resolver por ese incumplimiento (artículo 161).\n\nSi la empresa cierra sin declararse en concurso, no hay administrador al que dirigirse. La reclamación va a la propia empresa, por escrito y con fecha. Esa reclamación escrita suspende el plazo de un año.\n\n## La subcontrata\n\nMuchas entregas las hace otra empresa, o un autónomo. Si el paquete está en su furgoneta o en su nave, la tienda conserva su reclamación contra la empresa que contrató. Las quejas por pérdida o daño se pueden dirigir a cualquiera de las dos y valen frente a ambas (artículo 60 de la Ley 15/2009).\n\nEl riesgo de la subcontrata es otro: no cobrar. Puede reclamar el porte a quien encargó el transporte aunque este ya hubiera pagado. Lo explicamos en [la guía sobre la quiebra del intermediario](https://www.moticias.com/si-quiebra-el-intermediario-quien-paga-el-porte-accion-dire-k8vd/).\n\n## Qué hacer el primer día\n\n- **La tienda:** dejar de entregar bultos a esa empresa, bajar los datos de seguimiento antes de que se apague la web y listar qué envíos siguen sin entregar, con su valor.\n- **La tienda, después:** pedir por escrito la devolución de los bultos, mirar en el BOE si hay concurso y avisar a los compradores de cuándo recibirán otro envío o su dinero.\n- **La plataforma logística:** separar en su almacén lo que es de cada cliente y documentarlo. Sin esa prueba, recuperar la mercancía se complica.\n- **El comprador:** escribir a la tienda, guardar el pedido y el seguimiento, y darle un plazo concreto.\n\n## Lo que conviene cambiar antes\n\nEl límite por kilo protege al transportista, no al producto caro y ligero. La tienda que vende electrónica, joyería o cosmética debería comprobar si su contrato declara el valor o sube el tope.\n\nTambién ayuda repartir los envíos entre dos empresas y pactar qué pasa con los bultos en tránsito si una deja de operar. La ley no obliga a ninguna de las dos cosas.\n\n*Esta guía es información general y no sustituye al asesoramiento jurídico. Cada reclamación depende del contrato, de las fechas y de la prueba disponible.*\n",
+ "campaign": null,
+ "cola_tema": 426,
+ "date": "2027-01-01",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 215,
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "importancia 3 (hace falta 4 o más)",
+ "geo": null,
+ "id": "si-cierra-la-empresa-de-reparto-quien-responde-del-paquete-q7vp",
+ "image": {
+  "alt": "Pilas de cajas de cartón plegadas en un almacén (imagen de archivo)",
+  "credit": "Milokito85",
+  "license": "CC BY-SA 4.0",
+  "orig_src": "img/cajas-carton-envios.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Cajas_de_cart%C3%B3n.jpg",
+  "src": "img/cajas-carton-envios.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Entrega al comprador, salvo otro pacto",
+   "source": "Ley de consumidores, art. 66 bis",
+   "value": "Máximo de 30 días naturales desde la compra"
+  },
+  {
+   "label": "Envío que se considera perdido",
+   "source": "Ley 15/2009, art. 54",
+   "value": "20 días después de la fecha pactada; 30 desde la recogida si no la hay"
+  },
+  {
+   "label": "Tope de indemnización sin valor declarado",
+   "source": "Ley 15/2009, art. 57; Ley 31/2022, disp. adic. 90.ª",
+   "value": "Un tercio del IPREM diario por kilo: unos 6,67 euros con el IPREM de 2023 (cálculo propio)"
+  },
+  {
+   "label": "Reclamación al operador postal",
+   "source": "Real Decreto 437/2024, art. 10",
+   "value": "Seis meses desde la admisión del envío"
+  },
+  {
+   "label": "Respuesta del operador postal",
+   "source": "Ley 43/2010, art. 10",
+   "value": "Un mes desde la reclamación"
+  },
+  {
+   "label": "Comunicación de la deuda en el concurso",
+   "source": "Ley Concursal, art. 28",
+   "value": "Un mes desde el día siguiente a la publicación en el BOE"
+  },
+  {
+   "label": "Valor declarado en el servicio postal universal",
+   "source": "CNMC, guía de usuarios postales, p. 4",
+   "value": "De 15 a 3.000 euros"
+  }
+ ],
+ "key_fact": "Un mes desde la publicación del concurso en el BOE para comunicar lo que debe la empresa de reparto",
+ "kicker": "Referencia · Paquetería y comercio electrónico",
+ "kind": "reportaje",
+ "medio": "tierra",
+ "modo": "logistica",
+ "modos": [
+  "mercancias-carretera"
+ ],
+ "next": "Las tiendas pueden revisar ya si sus contratos declaran el valor de los envíos y qué prevén para los bultos en tránsito si el transportista deja de operar.",
+ "notes": "Las cuentas en euros son propias a partir de la fórmula legal. Ninguna guía oficial leída trata el cierre de un operador; la combinación de leyes es lectura de la redacción. Quién pide la separación en cada caso depende de quién acredite la propiedad.",
+ "origen": "gestor",
+ "published_at": "2027-01-01T19:24:07+01:00",
+ "published_time": "19:24",
+ "reg_kind": "referencia",
+ "relevance": "MEDIA",
+ "relevance_for": "Responsables de logística y atención al cliente de tiendas en línea, operadores logísticos, empresas de paquetería, asesorías y compradores con un envío parado.",
+ "review_note": "Rutinaria: guía de referencia con leyes leídas en el BOE el 1-1-2027 y documentos de la CNMC y del Centro Europeo del Consumidor. No nombra a ninguna empresa ni da por hecho ningún caso español.",
+ "risk": "rutinaria",
+ "scope": null,
+ "section": "logistica",
+ "seo_description": "Qué puede reclamar el comprador y qué la tienda si cierra la empresa de paquetería: a quién, en qué plazo y qué cambia con el concurso de acreedores.",
+ "seo_title": "Cierra la empresa de reparto: quién responde del paquete",
+ "sources": [
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2007-11-30",
+   "title": "Real Decreto Legislativo 1/2007, texto refundido de la Ley General para la Defensa de los Consumidores y Usuarios (consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2009-11-12",
+   "title": "Ley 15/2009, de 11 de noviembre, del contrato de transporte terrestre de mercancías (consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-18004"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2010-12-31",
+   "title": "Ley 43/2010, de 30 de diciembre, del servicio postal universal (consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-20139"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2024-05-18",
+   "title": "Real Decreto 437/2024, de 30 de abril, Reglamento de los servicios postales",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-10010"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2020-05-07",
+   "title": "Real Decreto Legislativo 1/2020, texto refundido de la Ley Concursal (consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-4859"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2022-12-24",
+   "title": "Ley 31/2022, de 23 de diciembre, de Presupuestos Generales del Estado para 2023 (IPREM)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-22128"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "CNMC",
+   "published": "2024-12-10",
+   "title": "Guía sobre los derechos de los usuarios postales y las obligaciones de los operadores (STP/DTSP/070/24)",
+   "url": "https://www.cnmc.es/sites/default/files/editor_contenidos/Postal/202412_STP_DTSP_070_24_Guia%20usuarios%20postales%20CNMC.pdf"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "CNMC",
+   "published": "2025-10-09",
+   "title": "¿Y si mi paquete no llega? Conoce tus derechos en el Día Mundial del Correo",
+   "url": "https://blog.cnmc.es/2025/10/09/y-si-mi-paquete-no-llega-conoce-tus-derechos-en-el-dia-mundial-del-correo/"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "Centro Europeo del Consumidor en España",
+   "published": "2026-09",
+   "title": "Envíos y mensajería. Derechos de las personas usuarias y consumidoras",
+   "url": "https://portal-cec.consumo.gob.es/sites/default/files/documentos/FOLLETO_ENVIOS_Y_MENSAJERIA_SEPT_2026.pdf"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "logistica-tierra",
+ "subsector": "carretera",
+ "subtitle": "El comprador reclama al vendedor. La tienda pide los bultos como propios y, si hay concurso, tiene un mes para comunicar lo que se le debe",
+ "summary": "Guía para comercios electrónicos, plataformas logísticas y compradores. Hasta la entrega, el riesgo de pérdida es de la tienda. Esta reclama a la empresa que contrató, aunque el reparto lo hiciera otra, con un tope de unos 6,67 euros por kilo si no declaró el valor. En un concurso, los paquetes localizados se piden como bienes propios y los perdidos se comunican como deuda.",
+ "tags": [
+  "paquetería",
+  "comercio electrónico",
+  "concurso de acreedores",
+  "CNMC",
+  "Ley 15/2009",
+  "Ley Concursal",
+  "derechos del consumidor"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion",
+  "empresas"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2007-11-30",
+   "text": "Se publica el texto refundido de la ley de consumidores"
+  },
+  {
+   "date": "2009-11-12",
+   "text": "Se publica la Ley 15/2009, del contrato de transporte terrestre de mercancías"
+  },
+  {
+   "date": "2010-12-31",
+   "text": "Se publica la Ley 43/2010, del servicio postal universal"
+  },
+  {
+   "date": "2020-05-07",
+   "text": "Se publica el texto refundido de la Ley Concursal"
+  },
+  {
+   "date": "2024-05-18",
+   "text": "Se publica el reglamento de los servicios postales, con el plazo de seis meses para reclamar"
+  },
+  {
+   "date": "2024-12-10",
+   "text": "La CNMC fecha su guía de derechos de los usuarios postales"
+  }
+ ],
+ "tipo_contenido": "editorial",
+ "title": "Si cierra la empresa de reparto, la tienda responde ante el comprador y debe recuperar los paquetes",
+ "why": "Cada relación tiene su ley, su plazo y su límite. Quien reclama a la empresa equivocada o deja pasar el mes del concurso puede quedarse sin la mercancía y sin el dinero."
+}
