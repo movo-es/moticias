@@ -1,0 +1,156 @@
+{
+ "actors": "Las aerolíneas que vuelan a Europa, europeas o no; la Comisión Europea y Eurocontrol, que ofrecen la herramienta de cálculo; y en España, el Ministerio para la Transición Ecológica.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Comisión Europea",
+ "body_md": "Las aerolíneas tienen que medir desde hoy, 1 de enero, el efecto sobre el clima que no es CO2 en todos sus vuelos a reacción que salgan del Espacio Económico Europeo (EEE) o lleguen a él. Son las estelas de condensación, los óxidos de nitrógeno, el hollín o el vapor de agua. Lo recuerda el [Ministerio para la Transición Ecológica](https://www.miteco.gob.es/ca/cambio-climatico/temas/comercio-de-derechos-de-emision/operadores-aereos-mrva-impactos.html) y lo fija el [Reglamento de Ejecución (UE) 2024/2493](https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=OJ:L_202402493).\n\nEn 2025 y 2026 solo era obligatorio en las rutas entre aeropuertos del EEE y en las que salían de él hacia Suiza y el Reino Unido. Un Madrid–Bogotá o un Pekín–Barcelona entran ahora en la cuenta, sea cual sea la bandera de la compañía.\n\n## Qué hay que hacer\n\n**Medir.** El resultado se da en toneladas equivalentes de CO2 por vuelo, a 20, 50 y 100 años. Hacen falta la trayectoria, el combustible, los datos del avión y del motor y la meteorología.\n\n**Con qué.** La Comisión y Eurocontrol ofrecen una herramienta, NEATS. También valen las propias, si Bruselas las aprueba. Los operadores pequeños pueden usar un método simplificado.\n\n**Si faltan datos.** Se aplican valores por defecto, prudentes a propósito.\n\n**Informar.** Los datos van en un informe aparte, junto al anual de emisiones. En España, antes del 28 de febrero, según el Ministerio.\n\n## Nadie paga, de momento\n\nLa norma obliga a informar. No obliga a entregar derechos de emisión por estos efectos. La Comisión tiene hasta el 31 de diciembre de 2027 para publicar un informe y, si lo ve necesario, proponer una ley.\n\nEs distinto de lo que pasa con el CO2 de esos mismos vuelos. Su excepción terminó ayer, y la Comisión ha propuesto [mantenerlos fuera en 2027 y 2028](https://theicct.org/wp-content/uploads/2026/12/ID-708-%E2%80%93-EU-ETS-revision_policy-update_final-1.pdf), pero la reforma no está aprobada. MOTICIAS lo explicó el 27 de diciembre («La exención de carbono de los vuelos a terceros países caduca el día 31 sin prórroga aprobada»).\n\n## Quién quería esperar\n\nLa [IATA](https://www.iata.org/contentassets/0bf212bfcb0548f2b6ad4c1e229f7e94/iata-policy-paper-on-the-2026-eu-ets-revision_20260701-final.pdf), la asociación mundial de aerolíneas, pidió aplazar la obligación para las compañías de fuera de la UE hasta que acabe la reforma del mercado de carbono. La organización ecologista [Transport & Environment](https://www.transportenvironment.org/articles/flying-blind-european-aviation-hits-new-emissions-high) defendía lo contrario: calcula que con las rutas europeas solas quedaba fuera más de la mitad del calentamiento causado por las estelas.\n\nMOTICIAS no ha encontrado ninguna norma que lo haya aplazado.\n\n## Lo que hay que vigilar\n\nEl primer año fue a trompicones. La herramienta completa se anunció para marzo de 2026, y España dio un mes desde entonces para entregar los datos de 2025. Con los vuelos largos hay más kilómetros que medir y compañías que nunca lo habían hecho.",
+ "campaign": null,
+ "date": "2027-01-01",
+ "deadline": null,
+ "doc_ref": "Reglamento de Ejecución (UE) 2024/2493",
+ "event_date": "2027-01-01",
+ "featured": 0,
+ "fiabilidad": "primaria",
+ "geo": null,
+ "id": "las-aerolineas-mediran-desde-hoy-sus-estelas-en-largo-radio-h6vz",
+ "image": {
+  "alt": "Tres estelas de condensación de aviones a reacción en un cielo despejado (imagen de archivo)",
+  "credit": "Iamdev37",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Contrails_(Condensation_Trail).jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Contrails_%28Condensation_Trail%29.jpg/1280px-Contrails_%28Condensation_Trail%29.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Desde cuándo",
+   "source": "Ministerio para la Transición Ecológica",
+   "value": "1 de enero de 2027, todos los vuelos con origen o destino en el EEE"
+  },
+  {
+   "label": "Hasta ayer",
+   "source": "Reglamento de Ejecución (UE) 2024/2493",
+   "value": "Solo rutas entre aeropuertos del EEE y salidas a Suiza y al Reino Unido"
+  },
+  {
+   "label": "Plazo del informe anual en España",
+   "source": "Ministerio para la Transición Ecológica",
+   "value": "Antes del 28 de febrero"
+  },
+  {
+   "label": "Informe de la Comisión",
+   "source": "Ministerio para la Transición Ecológica",
+   "value": "Antes del 31 de diciembre de 2027"
+  }
+ ],
+ "key_fact": "Obligatorio desde el 1 de enero de 2027 en todos los vuelos que entren o salgan del Espacio Económico Europeo",
+ "kicker": "Clima · Transporte aéreo",
+ "kind": "noticia",
+ "medio": "aire",
+ "modo": "aire",
+ "modos": [
+  "aerolineas"
+ ],
+ "next": "El informe de los vuelos de 2027 se entrega a principios de 2028. Antes, el 31 de diciembre de 2027, vence el plazo de la Comisión para decir si propone regular estos efectos.",
+ "published_at": "2027-01-01T06:29:26+01:00",
+ "published_time": "06:29",
+ "reg_kind": "reglamento",
+ "relevance": "ALTA",
+ "relevance_for": "Aerolíneas con rutas de largo radio, sus departamentos de emisiones y verificadores, y aeropuertos con tráfico intercontinental.",
+ "review_note": "Rutinaria: reglamento europeo y página oficial del Ministerio; las posturas de la IATA y de la organización ecologista, de sus documentos.",
+ "risk": "rutinaria",
+ "section": "aire",
+ "seo_description": "Desde el 1 de enero de 2027 las aerolíneas miden los efectos distintos del CO2 en todos los vuelos que entran o salen de Europa. Qué deben hacer.",
+ "seo_title": "Estelas y efectos no CO2: qué deben medir las aerolíneas",
+ "sources": [
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "Ministerio para la Transición Ecológica y el Reto Demográfico",
+   "published": "",
+   "title": "Seguimiento, notificación y verificación de los efectos de la aviación sobre el clima no derivados del CO2",
+   "url": "https://www.miteco.gob.es/ca/cambio-climatico/temas/comercio-de-derechos-de-emision/operadores-aereos-mrva-impactos.html"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "EUR-Lex",
+   "published": "",
+   "title": "Reglamento de Ejecución (UE) 2024/2493 de la Comisión, de 23 de septiembre de 2024",
+   "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=OJ:L_202402493"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "medios",
+   "outlet": "IATA",
+   "published": "2026-07-01",
+   "title": "Position paper on the 2026–2027 review of the EU ETS (en inglés)",
+   "url": "https://www.iata.org/contentassets/0bf212bfcb0548f2b6ad4c1e229f7e94/iata-policy-paper-on-the-2026-eu-ets-revision_20260701-final.pdf"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "medios",
+   "outlet": "Transport & Environment",
+   "published": "2026-05-08",
+   "title": "Flying blind: European aviation hits new emissions high (en inglés)",
+   "url": "https://www.transportenvironment.org/articles/flying-blind-european-aviation-hits-new-emissions-high"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "medios",
+   "outlet": "ICCT",
+   "published": "",
+   "title": "The EU ETS 2026 revision: Aviation and maritime provisions, diciembre de 2026 (en inglés)",
+   "url": "https://theicct.org/wp-content/uploads/2026/12/ID-708-%E2%80%93-EU-ETS-revision_policy-update_final-1.pdf"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "aerolineas",
+ "subsector": "aéreo",
+ "subtitle": "La obligación alcanzaba solo a las rutas europeas. Ahora entran las de largo radio: estelas, óxidos de nitrógeno y hollín. Hay que informar, no pagar",
+ "summary": "Desde el 1 de enero de 2027 las aerolíneas deben medir el efecto climático que no es CO2 en todos sus vuelos a reacción con origen o destino en el Espacio Económico Europeo. En 2025 y 2026 solo era obligatorio en las rutas europeas y en las que iban a Suiza y al Reino Unido. Los datos van en un informe anual. La norma no obliga a entregar derechos de emisión por ellos.",
+ "tags": [
+  "efectos no CO2",
+  "estelas de condensación",
+  "comercio de emisiones",
+  "Comisión Europea",
+  "Eurocontrol",
+  "aerolíneas",
+  "IATA"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion"
+ ],
+ "territorios": [
+  "ue",
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2024-09-23",
+   "text": "La Comisión aprueba el reglamento"
+  },
+  {
+   "date": "2025-01-01",
+   "text": "Empieza la medición en las rutas europeas"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Se extiende a todos los vuelos que entren o salgan del EEE"
+  },
+  {
+   "date": "2027-12-31",
+   "text": "Plazo de la Comisión para informar y, en su caso, proponer una ley"
+  },
+  {
+   "date": "2028-02-28",
+   "text": "Plazo en España para el primer informe con los vuelos de largo radio"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Todo vuelo que entre o salga de Europa tiene que medir desde hoy también lo que no es CO2",
+ "why": "Los datos de los vuelos largos servirán para decidir si Europa cobra algún día por las estelas. La Comisión tiene que presentar su informe antes de que acabe 2027."
+}

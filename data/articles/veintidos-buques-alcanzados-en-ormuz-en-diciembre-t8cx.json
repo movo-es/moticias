@@ -1,0 +1,138 @@
+{
+ "actors": "El Centro Conjunto de Información Marítima, de la coalición naval que lidera Estados Unidos; las navieras de petroleros y graneleros; y los hutíes, en el mar Rojo.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "Al menos 22 buques han sido alcanzados en el estrecho de Ormuz desde principios de diciembre, según el informe que difundió ayer, 31 de diciembre, el Centro Conjunto de Información Marítima (JMIC), de la coalición naval que lidera Estados Unidos. Lo recogen [PortalPortuario](https://portalportuario.cl/reportan-22-buques-atacados-en-el-estrecho-de-ormuz-desde-comienzos-de-diciembre-de-2026) y [Yeni Şafak](https://en.yenisafak.com/world/at-least-22-vessels-attacked-in-strait-of-hormuz-in-december-report-says-3727384), a partir de la agencia Anadolu. MOTICIAS no ha podido abrir el informe original.\n\n## Los últimos ataques\n\nEntre el 26 y el 29 de diciembre, proyectiles sin identificar alcanzaron cinco buques tanque y un granelero. Un tripulante del granelero, el *Ocean Freedom*, murió después por las heridas. El miércoles 30 ardió un barco de transporte de vehículos frente a Fuyaira, en Emiratos, y se evacuó a toda la tripulación.\n\nEl JMIC mantiene el nivel de amenaza en «crítico» y espera que los ataques sigan a un ritmo parecido. Desde marzo cuenta 262 incidentes en todo Oriente Medio, once de ellos desde el 27 de diciembre.\n\nOtro recuento, de las firmas ATL y MS Risk, da una cifra cercana: 21 incidentes en el estrecho en las cuatro semanas hasta el 28 de diciembre, 18 contra buques tanque, según [Diario del Puerto](https://www.diariodelpuerto.com/global/la-inseguridad-maritima-se-intensifica-en-el-entorno-del-estrecho-de-ormuz-MD27178646).\n\n## El tráfico\n\n- **138 buques al día** pasaban por Ormuz en 2025.\n- **35 al día**, entre el 24 y el 26 de diciembre.\n- **39 al día**, entre el 27 y el 30, con ayuda de Estados Unidos.\n- **Unos 406** esperaban fondeados el jueves por la mañana, cerca de 50 menos que la víspera.\n\n## El mar Rojo\n\nEl miércoles un proyectil alcanzó un petrolero en el puerto saudí de Jazán y provocó un incendio, sin heridos. Es el segundo en diez días. Los hutíes, que han reivindicado ataques contra ese puerto, pidieron el martes evacuar siete puertos saudíes, entre ellos Yeda y Yanbu, y que las navieras cancelen las escalas. Por Bab el Mandeb pasaron unos 24 buques al día, frente a 61 en 2023.\n\n## Qué supone para España\n\nLas fuentes consultadas no citan ningún barco español entre los alcanzados. Lo que llega antes es el coste: el riesgo de la zona cuenta en la prima extra de guerra. MOTICIAS explicó quién la paga en «Seguro de guerra en el mar: qué deja fuera la póliza normal, quién paga la prima extra y qué mirar antes de embarcar», del 25 de diciembre.",
+ "campaign": null,
+ "date": "2027-01-01",
+ "deadline": null,
+ "doc_ref": null,
+ "event_date": "2026-12-31",
+ "featured": 0,
+ "fiabilidad": "secundaria",
+ "geo": {
+  "lat": 26.57,
+  "lon": 56.25,
+  "place": "Estrecho de Ormuz"
+ },
+ "id": "veintidos-buques-alcanzados-en-ormuz-en-diciembre-t8cx",
+ "image": {
+  "alt": "Gran buque mercante en navegación (imagen de archivo)",
+  "credit": "Cloudapple",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Super_tanker_janv_2020.jpg",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Super_tanker_janv_2020.jpg/1280px-Super_tanker_janv_2020.jpg"
+ },
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Buques alcanzados en Ormuz en diciembre",
+   "source": "JMIC, recogido por PortalPortuario, 31-12-2026",
+   "value": "Al menos 22"
+  },
+  {
+   "label": "Tránsitos diarios, 27 a 30 de diciembre",
+   "source": "JMIC, recogido por Yeni Şafak, 31-12-2026",
+   "value": "Unos 39"
+  },
+  {
+   "label": "Tránsitos diarios en 2025",
+   "source": "JMIC, recogido por Yeni Şafak, 31-12-2026",
+   "value": "138"
+  },
+  {
+   "label": "Incidentes en Oriente Medio desde marzo",
+   "source": "JMIC, recogido por PortalPortuario, 31-12-2026",
+   "value": "262"
+  }
+ ],
+ "key_fact": "22 buques alcanzados en diciembre y 39 tránsitos al día, frente a 138 en 2025",
+ "kicker": "Seguridad marítima · Navieras",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "carga-maritima"
+ ],
+ "next": "El centro prevé ataques a un ritmo parecido. Habrá que ver si las navieras cancelan escalas en los puertos saudíes del mar Rojo.",
+ "published_at": "2027-01-01T06:31:34+01:00",
+ "published_time": "06:31",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Navieras, fletadores, aseguradoras y empresas que importan crudo, gas o mercancía por el golfo Pérsico y el mar Rojo.",
+ "review_note": "Rutinaria: dos medios que recogen el mismo informe del JMIC a través de la agencia Anadolu y un tercero con un recuento independiente parecido. El informe original no se pudo abrir.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "El JMIC cuenta 22 buques alcanzados en Ormuz en diciembre. Pasan 39 al día, frente a 138 en 2025. Qué ocurre también en los puertos del mar Rojo.",
+ "seo_title": "Ormuz: 22 buques atacados en diciembre y menos tráfico",
+ "sources": [
+  {
+   "accessed": "2027-01-01",
+   "kind": "medios",
+   "outlet": "PortalPortuario",
+   "published": "2026-12-31",
+   "title": "Reportan 22 buques atacados en el estrecho de Ormuz desde comienzos de diciembre de 2026",
+   "url": "https://portalportuario.cl/reportan-22-buques-atacados-en-el-estrecho-de-ormuz-desde-comienzos-de-diciembre-de-2026"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "medios",
+   "outlet": "Yeni Şafak",
+   "published": "2026-12-31",
+   "title": "At least 22 vessels attacked in Strait of Hormuz in December, report says (en inglés)",
+   "url": "https://en.yenisafak.com/world/at-least-22-vessels-attacked-in-strait-of-hormuz-in-december-report-says-3727384"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "medios",
+   "outlet": "Diario del Puerto",
+   "published": "2026-12-31",
+   "title": "La inseguridad marítima se intensifica en el entorno del estrecho de Ormuz",
+   "url": "https://www.diariodelpuerto.com/global/la-inseguridad-maritima-se-intensifica-en-el-entorno-del-estrecho-de-ormuz-MD27178646"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "maritimo",
+ "subsector": "marítimo",
+ "subtitle": "El centro internacional que vigila la zona mantiene el riesgo en «crítico» y espera más ataques a petroleros. En el mar Rojo, los hutíes piden vaciar siete puertos saudíes",
+ "summary": "Al menos 22 buques han sido alcanzados en el estrecho de Ormuz desde principios de diciembre, según el informe que difundió ayer el Centro Conjunto de Información Marítima (JMIC). Entre el 27 y el 30 pasaron unos 39 barcos al día; en 2025 eran 138. El riesgo sigue en «crítico». Un tripulante de un granelero ha muerto. En el mar Rojo, un petrolero ardió el miércoles en el puerto saudí de Jazán.",
+ "tags": [
+  "estrecho de Ormuz",
+  "seguridad marítima",
+  "petroleros",
+  "mar Rojo",
+  "navieras",
+  "seguro de guerra"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "seguridad"
+ ],
+ "territorios": [
+  "internacional"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-26",
+   "text": "Empieza la serie de ataques a cinco buques tanque y un granelero, hasta el día 29"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "Los hutíes piden evacuar siete puertos saudíes del mar Rojo"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "Arde un petrolero alcanzado en Jazán"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "El JMIC publica su informe y mantiene el riesgo en «crítico»"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Veintidós buques alcanzados en Ormuz en diciembre: pasan 39 al día, frente a los 138 de 2025",
+ "why": "Ormuz mueve poco más de la cuarta parte de los barcos de hace un año y el riesgo no baja. Eso encarece el seguro de guerra y retrasa cargas."
+}
