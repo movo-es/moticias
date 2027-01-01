@@ -1,0 +1,119 @@
+{
+ "actors": "Ports de la Generalitat, que gestiona Palamós y Roses; 17 compañías de cruceros, entre ellas Explora Journeys, Marella, Azamara y Windstar.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "Los puertos de Palamós y Roses, en Girona, han recibido 70.330 pasajeros de crucero en 2026. Es su récord y supone unos mil más que en 2025, en 68 escalas. La temporada terminó el 30 de diciembre en Palamós con la primera visita del Explora II. Los datos son de la Generalitat, que gestiona los dos puertos, y los recogen [El Mercantil](https://elmercantil.com/2026/12/31/cruceros-costa-brava-record/), [El Gerió Digital](https://www.gerio.cat/noticia/1772863/la-costa-brava-tanca-la-temporada-de-creuers-amb-record-de-visitants) y [Guia de Roses](https://guiaderoses.net/rosescostabrava/el-port-de-roses-ha-rebut-2-000-creueristes-aquest-2026-tots-en-creuers-de-gamma-alta/).\n\n## Más pasajeros, menos barcos\n\nPalamós recibió 63 escalas, dos menos que el año anterior, y un 5 % más de pasajeros, según El Mercantil. Trabajó diez meses seguidos, uno más que en 2025. Seis de cada diez escalas fueron en temporada baja. El 73 % de sus cruceristas son británicos.\n\nRoses es mucho más pequeño: cinco escalas y 2.000 pasajeros entre mayo y septiembre, todos en barcos de gama alta. Casi la mitad son estadounidenses.\n\nEntre los dos puertos han pasado 17 compañías y diez barcos que no habían venido nunca.\n\n## El dinero\n\nLa Generalitat estima en 6,7 millones de euros lo que dejan los cruceros en la zona, un 1,5 % más. El gasto medio es de unos 90 euros por pasajero, según El Gerió Digital. Es una estimación, no un gasto medido.\n\n## Una cifra que no cuadra\n\nLa de Palamós cambia según el medio: 68.350 pasajeros en El Mercantil y 68.530 en El Gerió Digital. Ninguna suma 70.330 con los 2.000 de Roses, que es un número redondeado. Por eso damos solo el total, en el que coinciden los tres.\n",
+ "campaign": null,
+ "date": "2027-01-01",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 211,
+ "event_date": "2026-12-30",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": null,
+ "id": "palamos-y-roses-baten-su-record-de-cruceristas-con-70330-n6cb",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Pasajeros de crucero en Palamós y Roses",
+   "source": "Generalitat de Catalunya, citada por El Mercantil, 31-12-2026",
+   "value": "70.330"
+  },
+  {
+   "label": "Escalas",
+   "source": "El Mercantil, 31-12-2026",
+   "value": "68 (63 en Palamós y 5 en Roses)"
+  },
+  {
+   "label": "Impacto económico estimado",
+   "source": "Guia de Roses, 30-12-2026",
+   "value": "6,7 millones de euros (+1,5 %)"
+  }
+ ],
+ "key_fact": "70.330 cruceristas y 68 escalas en 2026, récord de la Costa Brava",
+ "kicker": "Mar · Cruceros",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "puertos"
+ ],
+ "next": "No hemos encontrado la previsión de escalas de 2027. La de 2026 se conoció en marzo.",
+ "origen": "gestor",
+ "published_at": "2027-01-01T09:17:09+01:00",
+ "published_time": "09:17",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Navieras de cruceros, consignatarias, empresas de autocares y excursiones de Girona, ayuntamientos y puertos medianos que compiten por barcos de gama alta.",
+ "review_note": "Rutinaria: la nota de la Generalitat existe, pero no se ha podido abrir. Las cifras principales coinciden en tres medios. La cifra de pasajeros de Palamós difiere entre ellos y se dice en el texto.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "Palamós y Roses cierran 2026 con 70.330 cruceristas y 68 escalas, récord de la Costa Brava. Cuántos recibe cada puerto, de dónde vienen y cuánto dejan.",
+ "seo_title": "Cruceros en la Costa Brava: récord de 70.330 pasajeros",
+ "sources": [
+  {
+   "accessed": "2027-01-01",
+   "kind": "medios",
+   "outlet": "El Mercantil",
+   "published": "2026-12-31",
+   "title": "Los cruceros en la Costa Brava firman una temporada récord con más de 70.000 pasajeros",
+   "url": "https://elmercantil.com/2026/12/31/cruceros-costa-brava-record/"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "medios",
+   "outlet": "El Gerió Digital (ACN)",
+   "published": "2026-12-30",
+   "title": "La Costa Brava tanca la temporada de creuers amb rècord de visitants",
+   "url": "https://www.gerio.cat/noticia/1772863/la-costa-brava-tanca-la-temporada-de-creuers-amb-record-de-visitants"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "medios",
+   "outlet": "Guia de Roses",
+   "published": "2026-12-30",
+   "title": "El port de Roses ha rebut 2.000 creueristes aquest 2026, tots en creuers de gamma alta",
+   "url": "https://guiaderoses.net/rosescostabrava/el-port-de-roses-ha-rebut-2-000-creueristes-aquest-2026-tots-en-creuers-de-gamma-alta/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "La Costa Brava recibe unos mil pasajeros más que en 2025, en 68 escalas. Palamós concentra 63 y trabaja diez meses seguidos",
+ "summary": "Los puertos de Palamós y Roses cierran 2026 con 70.330 pasajeros de crucero, un récord, y 68 escalas. Son unos mil más que en 2025. Palamós crece un 5 % con dos escalas menos. La Generalitat, que gestiona los dos puertos, estima el impacto económico en 6,7 millones de euros.",
+ "tags": [
+  "cruceros",
+  "puerto de Palamós",
+  "puerto de Roses",
+  "Ports de la Generalitat",
+  "Costa Brava",
+  "Explora Journeys"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "cataluna"
+ ],
+ "timeline": [
+  {
+   "date": "2026-09-08",
+   "text": "Termina la temporada de cruceros en Roses"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "Termina la de Palamós con la primera escala del Explora II"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Palamós y Roses baten su récord de cruceristas con 70.330 en 2026",
+ "why": "Palamós crece con menos barcos y reparte las escalas fuera del verano. Para los autocares y las excursiones de la zona, eso es trabajo en los meses flojos."
+}

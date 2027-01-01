@@ -1,0 +1,117 @@
+{
+ "actors": "Maersk, MSC, CMA CGM y Cosco, las cuatro mayores; Arkas, Boluda y JSV; y Alphaliner, la consultora que publica los datos.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "Maersk ha aumentado un 30,1 % en un año la capacidad de sus barcos en las líneas que solo unen puertos del Mediterráneo. Ha pasado de 57.000 a 74.100 TEU, la medida que equivale a un contenedor de veinte pies. El conjunto del mercado ha perdido unos 13.000 TEU, un 2,4 %. Son datos de la consultora Alphaliner, que comparan diciembre de 2026 con diciembre de 2025 y que recogen [Shipmag](https://shipmag.it/maersk-allunga-nel-mediterraneo-301-di-capacita-e-navi-da-quasi-10-mila-teu) y [Messaggero Marittimo](https://messaggeromarittimo.it/maersk-capacita-in-crescita-del-30-sulle-rotte-intra-med).\n\nEstas líneas reparten por la región los contenedores que llegan en los grandes barcos y llevan la carga entre países vecinos.\n\n## Barcos más grandes\n\nMaersk crece con pocos barcos más. Tiene 25, dos más que hace un año, pero el tamaño medio ha subido de 2.478 a 2.966 TEU. El mayor es el Maersk Sirac, de 9.962 TEU, un tamaño poco habitual en rutas tan cortas.\n\nSu cuota pasa del 10,6 % al 14,2 % y es la tercera del mercado. Por delante siguen MSC, con el 26 %, y CMA CGM, con el 21 %, según [El Mercantil](https://elmercantil.com/2026/12/31/maersk-lidera-crecimiento-mediterraneo/), que cita la misma fuente.\n\n## Quién recorta\n\nCMA CGM ha bajado dos puntos de cuota. Según El Mercantil, ha retirado 14.000 TEU de capacidad semanal, 9.400 de ellos en los barcos que alimentan Argelia y Marruecos. Entre los servicios cancelados está el Wemed 2, que unía el norte de África con Malta. La turca Arkas ha cerrado su línea entre Argelia y España.\n\nEntre MSC, CMA CGM, Maersk y Cosco suman el 72 % de la capacidad, dos puntos más que hace un año y siete más que hace dos.\n\n## Las españolas\n\nBoluda es la decimotercera, con 5.322 TEU y una cuota del 1,02 %. JSV ha crecido un 19 %, con 632 TEU más, según el mismo medio.\n\nNinguna de las tres informaciones dice cuánta de esta capacidad pasa por Algeciras, Valencia o Barcelona.\n",
+ "campaign": null,
+ "date": "2027-01-01",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 209,
+ "event_date": "2026-12-31",
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": null,
+ "id": "maersk-suma-un-30-de-capacidad-en-el-mediterraneo-v4mt",
+ "image": null,
+ "importancia": 2,
+ "importancia_agente": 2,
+ "key_data": [
+  {
+   "label": "Capacidad de Maersk en el Mediterráneo",
+   "source": "Alphaliner, citado por Shipmag, 30-12-2026",
+   "value": "74.100 TEU (+30,1 % en un año)"
+  },
+  {
+   "label": "Cuota de Maersk",
+   "source": "Alphaliner, citado por Shipmag, 30-12-2026",
+   "value": "14,2 % (10,6 % hace un año)"
+  },
+  {
+   "label": "Capacidad del conjunto del mercado",
+   "source": "Alphaliner, citado por Messaggero Marittimo, 31-12-2026",
+   "value": "–2,4 %, unos 13.000 TEU"
+  },
+  {
+   "label": "Cuota de las cuatro mayores",
+   "source": "Alphaliner, citado por El Mercantil, 31-12-2026",
+   "value": "72 %"
+  }
+ ],
+ "key_fact": "Maersk, de 57.000 a 74.100 TEU en un año; el mercado, un 2,4 % menos",
+ "kicker": "Logística · Contenedores",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "logistica",
+ "modos": [
+  "carga-maritima"
+ ],
+ "next": "Las redes de 2027 de las grandes alianzas dirán si Maersk mantiene estos barcos en el Mediterráneo. También hay que ver si otra naviera ocupa el hueco de CMA CGM y Arkas en Argelia.",
+ "origen": "gestor",
+ "published_at": "2027-01-01T09:17:09+01:00",
+ "published_time": "09:17",
+ "reg_kind": null,
+ "relevance": "MEDIA",
+ "relevance_for": "Cargadores que mueven contenedores con el norte de África, Italia, Grecia o Turquía, transitarios, terminales y autoridades portuarias del Mediterráneo español.",
+ "review_note": "Rutinaria: el informe de Alphaliner es de pago y no se ha podido leer. Las cifras principales coinciden en dos medios profesionales italianos; las de MSC, CMA CGM, Arkas, Boluda y JSV son de un tercero que cita la misma fuente. Ese tercer medio fecha en 2023 el punto de partida del 30 %; los otros dos, y su propia cifra de cuota, lo sitúan en diciembre de 2025.",
+ "risk": "rutinaria",
+ "section": "logistica",
+ "seo_description": "Maersk pasa de 57.000 a 74.100 TEU en las líneas del Mediterráneo y llega al 14 % de cuota, según Alphaliner. CMA CGM recorta en Argelia y Marruecos.",
+ "seo_title": "Maersk crece un 30 % en los contenedores del Mediterráneo",
+ "sources": [
+  {
+   "accessed": "2027-01-01",
+   "kind": "medios",
+   "outlet": "Shipmag",
+   "published": "2026-12-30",
+   "title": "Maersk allunga nel Mediterraneo: +30,1% di capacità e navi da quasi 10 mila teu",
+   "url": "https://shipmag.it/maersk-allunga-nel-mediterraneo-301-di-capacita-e-navi-da-quasi-10-mila-teu"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "medios",
+   "outlet": "Messaggero Marittimo",
+   "published": "2026-12-31",
+   "title": "Maersk, capacità in crescita del 30% sulle rotte intra-Med",
+   "url": "https://messaggeromarittimo.it/maersk-capacita-in-crescita-del-30-sulle-rotte-intra-med"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "medios",
+   "outlet": "El Mercantil",
+   "published": "2026-12-31",
+   "title": "Maersk lidera el crecimiento en un negocio intramediterráneo con menos capacidad",
+   "url": "https://elmercantil.com/2026/12/31/maersk-lidera-crecimiento-mediterraneo/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "logistica-mar",
+ "subsector": "marítimo",
+ "subtitle": "La naviera pasa de 57.000 a 74.100 TEU en un año y alcanza el 14 % de las líneas internas del Mediterráneo, según Alphaliner. CMA CGM retira barcos",
+ "summary": "Maersk tiene 74.100 TEU en las líneas de contenedores que unen puertos del Mediterráneo, un 30,1 % más que hace un año, según Alphaliner. El conjunto del mercado pierde un 2,4 %. CMA CGM es la que más recorta, sobre todo en los barcos que alimentan Argelia y Marruecos.",
+ "tags": [
+  "Maersk",
+  "CMA CGM",
+  "MSC",
+  "Alphaliner",
+  "contenedores",
+  "Mediterráneo",
+  "Boluda",
+  "JSV"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "internacional"
+ ],
+ "timeline": [],
+ "tipo_contenido": "noticia",
+ "title": "Maersk suma un 30 % de capacidad en el Mediterráneo mientras el mercado se encoge",
+ "why": "Hay menos capacidad y está en menos manos. Quien exporta al norte de África tiene menos servicios entre los que elegir, sobre todo con Argelia y Marruecos."
+}

@@ -1,8 +1,8 @@
 {
- "revisada_el": "2026-12-31",
+ "revisada_el": "2027-01-01",
  "notas": {
-  "tierra": "En los trenes de España no nos consta ninguna huelga convocada para lo que queda de diciembre ni para enero.",
-  "fuentes": "El 31 de diciembre no hemos podido abrir las listas de servicios mínimos del Ministerio ni la del Gobierno Vasco. Hemos comprobado las huelgas con paros en los próximos días en la prensa y en las webs de los sindicatos."
+  "tierra": "En los trenes de España no nos consta ninguna huelga convocada para enero.",
+  "fuentes": "El 1 de enero no hemos podido abrir las listas de servicios mínimos del Ministerio. La última lista del Gobierno Vasco es del 18 de diciembre. Hemos comprobado las huelgas con paros en los próximos días en la prensa y en las resoluciones publicadas."
  },
  "huelgas": [
   {
@@ -58,9 +58,8 @@
     "2027-01-07",
     "2027-01-08"
    ],
-   "cuando": "28 de diciembre y 5 de enero, todo el día; 4, 7 y 8 de enero, por horas",
+   "cuando": "5 de enero, todo el día; 4, 7 y 8 de enero, por horas",
    "horario": [
-    "Lunes 28 de diciembre, todo el día",
     "Lunes 4 de enero, de 6.30 a 9.00, de 12.30 a 14.30 y de 18.15 a 20.45",
     "Martes 5 de enero, todo el día",
     "Jueves 7 de enero, de 7.00 a 9.30, de 13.00 a 15.30 y de 19.00 a 21.30",
@@ -104,7 +103,7 @@
     }
    ],
    "pieza": "huelga-total-en-el-metro-de-granada-este-28-de-diciembre-t6gm",
-   "comprobada_el": "2026-12-31",
+   "comprobada_el": "2027-01-01",
    "lugar_corto": "Granada",
    "afecta": {
     "servicios": [
@@ -139,9 +138,8 @@
     "2027-01-02",
     "2027-01-05"
    ],
-   "cuando": "Quedan tres paros parciales: 31 de diciembre, 2 y 5 de enero",
+   "cuando": "Quedan dos paros parciales: 2 y 5 de enero",
    "horario": [
-    "Jueves 31 de diciembre, de 12.00 a 14.20",
     "Sábado 2 de enero, de 18.00 a 20.20",
     "Martes 5 de enero, de 20.00 a 22.20"
    ],
@@ -149,7 +147,7 @@
    "convocan": "El comité de empresa",
    "motivo": "El convenio colectivo: jornada, descansos, seguridad y salarios.",
    "minimos": {
-    "texto": "60 % el 31 de diciembre y 50 % los otros dos días.",
+    "texto": "50 % los dos días que quedan.",
     "url": "https://www.tranviasdezaragoza.es/informacion-de-servicio-paros-parciales-y-servicios-minimos-del-4-de-diciembre-al-5-de-enero/",
     "fuente": "Tranvía de Zaragoza",
     "oficial": false
@@ -173,7 +171,7 @@
     }
    ],
    "pieza": null,
-   "comprobada_el": "2026-12-31",
+   "comprobada_el": "2027-01-01",
    "lugar_corto": "Zaragoza",
    "afecta": {
     "servicios": [
@@ -455,7 +453,7 @@
     }
    ],
    "pieza": "portugal-pierde-403-vuelos-por-las-huelgas-de-easyjet-y-ryan-p3wd",
-   "comprobada_el": "2026-12-31",
+   "comprobada_el": "2027-01-01",
    "lugar_corto": "easyJet en Portugal",
    "afecta": {
     "servicios": [
@@ -511,7 +509,7 @@
     }
    ],
    "pieza": "ocho-torres-de-control-pasan-la-navidad-en-huelga-transportes-j8pb",
-   "comprobada_el": "2026-12-31",
+   "comprobada_el": "2027-01-01",
    "lugar_corto": "Ocho aeropuertos",
    "afecta": {
     "servicios": [
@@ -608,7 +606,7 @@
     }
    ],
    "pieza": null,
-   "comprobada_el": "2026-12-30",
+   "comprobada_el": "2027-01-01",
    "afecta": {
     "servicios": [
      "avion"
@@ -667,7 +665,7 @@
     }
    ],
    "pieza": null,
-   "comprobada_el": "2026-12-31",
+   "comprobada_el": "2027-01-01",
    "afecta": {
     "servicios": [
      "equipajes"
@@ -710,7 +708,7 @@
     }
    ],
    "pieza": null,
-   "comprobada_el": "2026-12-31",
+   "comprobada_el": "2027-01-01",
    "lugar_corto": "Bilbao",
    "afecta": {
     "servicios": [
