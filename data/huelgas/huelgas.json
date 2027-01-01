@@ -785,10 +785,20 @@
    "cuando": "1, 5, 6 y 7 de enero. La del día 1 empezó a las 0.00",
    "para": "Los vigilantes de I-SEC en los controles de pasajeros",
    "convocan": "CSIF",
-   "motivo": "Las jornadas, las vacaciones, la desconexión digital y las sanciones.",
+   "motivo": "Los turnos, las vacaciones, la desconexión digital y las sanciones.",
    "minimos": null,
-   "falta": "Hasta qué hora dura cada día y los servicios mínimos de enero. En los paros de diciembre fueron del 90 %. La empresa dice que hubo avances, pero la suspensión no llegó a firmarse. El comité quiere un acuerdo final para desconvocar los días que quedan.",
+   "falta": "Hasta qué hora dura cada día y los servicios mínimos de enero. En los paros de diciembre fueron del 90 %. La empresa dice que hubo avances, pero la suspensión no llegó a firmarse. Los paros del 5, 6 y 7 siguen en pie mientras no haya acuerdo.",
    "fuentes": [
+    {
+     "nombre": "El Nacional",
+     "url": "https://www.elnacional.cat/es/sociedad/empresa-vigilantes-seguridad-prat-lamenta-mantenga-huelga-5-6-7-enero_1747152_102.html",
+     "tipo": "prensa"
+    },
+    {
+     "nombre": "Diari de Tarragona",
+     "url": "https://www.diaridetarragona.com/catalunya/279344/vigilantes-filtros-seguridad-prat-mantienen-huelga-1-5-6-7-enero.html",
+     "tipo": "prensa"
+    },
     {
      "nombre": "betevé",
      "url": "https://beteve.cat/economia/vigilants-aeroport-prat-mantenen-vaga-gener-2027/",
@@ -820,7 +830,7 @@
      "tipo": "prensa"
     }
    ],
-   "pieza": "aena-espera-133-648-vuelos-en-navidad-y-los-filtros-de-el-p-r8tc",
+   "pieza": "los-filtros-de-el-prat-mantienen-la-huelga-de-enero-k4sd",
    "comprobada_el": "2027-01-01",
    "afecta": {
     "servicios": [

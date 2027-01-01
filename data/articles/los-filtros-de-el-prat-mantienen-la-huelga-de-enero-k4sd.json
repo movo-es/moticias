@@ -1,0 +1,134 @@
+{
+ "actors": "Los vigilantes de los filtros de Barcelona-El Prat y su comité; CSIF, el sindicato convocante; I-SEC, la empresa que gestiona esos controles; y el Departamento de Trabajo de la Generalitat, que media.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": null,
+ "body_md": "Los vigilantes de los filtros de seguridad de Barcelona-El Prat mantienen la huelga de hoy, 1 de enero, y la de los días 5, 6 y 7. Lo han confirmado a la agencia ACN, según publica esta mañana [Diari de Tarragona](https://www.diaridetarragona.com/catalunya/279344/vigilantes-filtros-seguridad-prat-mantienen-huelga-1-5-6-7-enero.html). La convocó [CSIF](https://www.csif.es/es/articulo/cataluna/general/101283) en I-SEC, la empresa que gestiona esos controles, y llega hasta el 7 de enero.\n\n## Por qué vuelve\n\nEl 22 de diciembre hubo un acuerdo que retiró los paros del 23, el 24 y el 31. Los de enero quedaron pendientes de que la empresa cumpliera lo pactado.\n\nI-SEC lamenta que sigan «a pesar de los importantes avances alcanzados», según el comunicado que recoge [El Nacional](https://www.elnacional.cat/es/sociedad/empresa-vigilantes-seguridad-prat-lamenta-mantenga-huelga-5-6-7-enero_1747152_102.html). Dice que la mayoría de los problemas con las vacaciones están resueltos. También dice que el comité veía condiciones para suspender el paro, pero que «por razones operativas» no pudo formalizarlo. Es la versión de la empresa.\n\n## Qué los separa\n\n- **Los turnos y las vacaciones.** El comité dice que el servicio se cubre con horas extra obligadas y que las vacaciones se imponen. CSIF denunció en diciembre jornadas de hasta 260 horas al mes.\n- **Las sanciones.** Hay ocho expedientes desde que empezó el conflicto: un despido y siete amonestaciones o suspensiones, según El Nacional. La empresa se compromete a revisarlos uno a uno.\n\n## Qué falta por saber\n\nNo hemos encontrado los servicios mínimos de enero ni el horario de los paros. En el paro del 21 de diciembre hubo colas de hasta una hora. Tampoco hemos encontrado todavía datos de cómo va la jornada de hoy.\n\nI-SEC dice que su objetivo es la desconvocatoria definitiva de los días 5, 6 y 7. Mientras no se firme, la huelga sigue en pie. No cancela vuelos, pero alarga la espera en el control: quien lleve grupos al aeropuerto esos días debería adelantar la llegada.\n\nEl estado de esta y de las demás convocatorias está en nuestra [página de huelgas](https://www.moticias.com/huelgas/).\n",
+ "campaign": null,
+ "cola_tema": 424,
+ "date": "2027-01-01",
+ "deadline": null,
+ "doc_ref": null,
+ "encargo_gestor": 212,
+ "event_date": "2027-01-01",
+ "featured": 0,
+ "fecha_limite": "2027-01-07",
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": null,
+ "id": "los-filtros-de-el-prat-mantienen-la-huelga-de-enero-k4sd",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Días de huelga en enero",
+   "source": "Diari de Tarragona (ACN), 1-1-2027",
+   "value": "1, 5, 6 y 7"
+  },
+  {
+   "label": "Expedientes desde el inicio del conflicto",
+   "source": "El Nacional y Diari de Tarragona, 1-1-2027",
+   "value": "8 (un despido y siete amonestaciones o suspensiones)"
+  },
+  {
+   "label": "Jornadas que denuncia el sindicato",
+   "source": "CSIF, 3-12-2026",
+   "value": "Hasta 260 horas al mes"
+  }
+ ],
+ "key_fact": "Huelga hoy y los días 5, 6 y 7 de enero en los filtros de seguridad de El Prat",
+ "kicker": "Aire · Aeropuertos",
+ "kind": "noticia",
+ "medio": "aire",
+ "modo": "aire",
+ "modos": [
+  "aeropuertos"
+ ],
+ "next": "La empresa busca un acuerdo para retirar los paros del 5, 6 y 7 de enero. Falta conocer los servicios mínimos de esos días.",
+ "origen": "gestor",
+ "published_at": "2027-01-01T10:18:55+01:00",
+ "published_time": "10:18",
+ "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "aena-espera-133-648-vuelos-en-navidad-y-los-filtros-de-el-p-r8tc",
+   "titulo": "Aena espera 133.648 vuelos en Navidad, con huelga convocada en los filtros de El Prat desde el lunes"
+  }
+ ],
+ "relevance": "MEDIA",
+ "relevance_for": "Aerolíneas, agencias y organizadores de viajes en grupo, empresas de autocares con traslados al aeropuerto, asistencia en tierra y viajeros con vuelo esos días.",
+ "review_note": "Crítica por prudencia: recoge un conflicto laboral con nombre de empresa y sindicato, con acusaciones de una parte y la versión de la otra. La convocatoria está abierta en la web del sindicato; las fechas de enero coinciden en dos medios de hoy, los dos con información de la agencia ACN. El comunicado de la empresa se cita a través de El Nacional. No se han encontrado los servicios mínimos ni el horario de enero, y se dice en el texto.",
+ "risk": "critica",
+ "section": "aire",
+ "seo_description": "Los vigilantes de los filtros de El Prat mantienen la huelga el 1, 5, 6 y 7 de enero. Qué dice la empresa, qué piden y qué falta por saber.",
+ "seo_title": "Huelga en El Prat: 1, 5, 6 y 7 de enero de 2027",
+ "sources": [
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "CSIF",
+   "published": "2026-12-03",
+   "title": "CSIF convoca una huelga en los filtros de seguridad del aeropuerto de Barcelona por las jornadas de hasta 260 horas mensuales y los reiterados incumplimientos laborales de I-SEC",
+   "url": "https://www.csif.es/es/articulo/cataluna/general/101283"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "medios",
+   "outlet": "Diari de Tarragona (ACN)",
+   "published": "2027-01-01",
+   "title": "Los vigilantes de los filtros de seguridad de El Prat mantienen la huelga para el 1, 5, 6 y 7 de enero",
+   "url": "https://www.diaridetarragona.com/catalunya/279344/vigilantes-filtros-seguridad-prat-mantienen-huelga-1-5-6-7-enero.html"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "medios",
+   "outlet": "El Nacional (ACN)",
+   "published": "2027-01-01",
+   "title": "La empresa de los vigilantes de seguridad de El Prat lamenta que se mantenga la huelga el 5, 6 y 7 de enero",
+   "url": "https://www.elnacional.cat/es/sociedad/empresa-vigilantes-seguridad-prat-lamenta-mantenga-huelga-5-6-7-enero_1747152_102.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "aeropuertos",
+ "subsector": "aéreo",
+ "subtitle": "También hay paros los días 5, 6 y 7. La empresa habla de avances, pero no hay acuerdo firmado para retirarlos",
+ "summary": "Los vigilantes de los filtros de Barcelona-El Prat mantienen la huelga de hoy y la de los días 5, 6 y 7 de enero. La empresa, I-SEC, dice que hubo avances, pero la suspensión no llegó a formalizarse. No se conocen los servicios mínimos de enero.",
+ "tags": [
+  "huelga",
+  "aeropuerto de Barcelona-El Prat",
+  "I-SEC",
+  "CSIF",
+  "seguridad aeroportuaria",
+  "Navidad"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "cataluna"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-04",
+   "text": "Empieza el periodo de huelga convocado por CSIF"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Acuerdo que retira los paros del 23, el 24 y el 31 de diciembre"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Se mantiene el primer paro de enero"
+  },
+  {
+   "date": "2027-01-07",
+   "text": "Último día convocado"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Los filtros de seguridad de El Prat vuelven a la huelga hoy, sin acuerdo para el 5, 6 y 7 de enero",
+ "why": "Son días de regreso de las vacaciones. La huelga no cancela vuelos, pero en diciembre hubo colas de hasta una hora en los controles, y eso obliga a adelantar traslados y llegadas."
+}
