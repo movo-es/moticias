@@ -1,0 +1,2 @@
+- [x] 1. Carpeta `data/pistas/` con su explicación y el primer fichero (1-1-2027)
+- [x] 2. Paso nuevo en `docs/tarea-edicion-diaria.md`
