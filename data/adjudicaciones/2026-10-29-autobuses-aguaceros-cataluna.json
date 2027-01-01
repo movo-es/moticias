@@ -1,0 +1,35 @@
+{
+ "id": "2026-10-29-autobuses-aguaceros-cataluna",
+ "clase": "adjudicacion",
+ "fecha": "2026-10-29",
+ "titulo": "Cataluña contrata por 1,7 millones los autobuses para cubrir los cortes de tren por los aguaceros de octubre",
+ "organo": "Departamento de Territorio, Vivienda y Transición Ecológica (Generalitat de Catalunya)",
+ "territorio": "Cataluña",
+ "medio": "tierra",
+ "modo": "autobus",
+ "objeto": "Servicios extraordinarios de transporte público de viajeros por carretera para las personas afectadas por las interrupciones del tren tras los aguaceros que empezaron el 3 de octubre de 2026",
+ "resultado": "Contrato firmado el 29 de octubre de 2026 con una empresa. El anuncio dice que se recibieron 16 ofertas y que el único criterio fue el precio",
+ "adjudicatario": "Autocars del Penedès",
+ "importe": 1746420,
+ "importe_nota": "Valor de la oferta ganadora, según el anuncio",
+ "ofertas": 16,
+ "resumen": [
+  "La Generalitat de Catalunya ha publicado el contrato de los autobuses extraordinarios para los viajeros afectados por los cortes de tren tras los aguaceros que empezaron el 3 de octubre de 2026. El adjudicatario es Autocars del Penedès, por 1.746.420 €.",
+  "El contrato se firmó el 29 de octubre, 26 días después del inicio del temporal, y se publicó en el Diario Oficial de la Unión Europea el 10 de diciembre. El único criterio de adjudicación fue el precio y el anuncio cuenta 16 ofertas recibidas.",
+  "El anuncio clasifica el procedimiento como «otro procedimiento de una sola fase». En los datos que hemos podido leer no consta un anuncio de licitación previo, ni los recorridos, ni cuántos autobuses se contrataron."
+ ],
+ "no_nombrar": [
+  "Penedès",
+  "Penedes"
+ ],
+ "fuente": {
+  "url": "https://ted.europa.eu/es/notice/859535-2026/pdf",
+  "nombre": "Diario Oficial de la Unión Europea, anuncio 859535-2026",
+  "leida": "2027-01-01"
+ },
+ "comprobado": {
+  "por": "fable",
+  "dia": "2027-01-01",
+  "resultado": "conforme"
+ }
+}
