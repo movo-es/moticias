@@ -144,6 +144,42 @@
    "resultado": "conforme",
    "tipo": "gran noticia",
    "titular": "Dos maneras de pagar una torre"
+  },
+  {
+   "id": "quien-responde-en-la-aduana-desde-septiembre-de-2027-h6kv",
+   "titular": "Quién responde en la aduana: lo que cambia para el agente y el importador en septiembre de 2027",
+   "tipo": "norma europea",
+   "modelo": "fable",
+   "consultado": "2027-01-01T17:26:00+01:00",
+   "resultado": "conforme",
+   "decision": "publicada",
+   "motivo": "Los cuatro datos del titular coinciden con el reglamento leído en el BOE; sin corrección de errores ni modificación posterior",
+   "datos": [
+    {
+     "dato": "Aplicación general desde el 21 de septiembre de 2027, incluidas las reglas sobre importadores y representantes",
+     "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81428",
+     "leido": "Art. 287.2; las excepciones de los apartados 3, 4 y 5 no incluyen los artículos 27, 28, 33 ni 34, salvo la habilitación para actos delegados",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "El representante indirecto de un importador establecido en la UE responde de forma solidaria de las obligaciones del importador",
+     "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81428",
+     "leido": "Art. 33.2, a efectos del art. 27.2, que enumera cinco obligaciones",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Si el cliente no está establecido en la UE, el representante indirecto se considera importador",
+     "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81428",
+     "leido": "Art. 33.3, a efectos del art. 27.2",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Reglamento (UE) 2026/2108, publicado el 19 de septiembre de 2026, deroga el Reglamento (UE) 952/2013",
+     "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81428",
+     "leido": "Ficha del BOE: en vigor el 20-9-2026, sin corrección de errores; solo consta después el Reglamento 2026/2152",
+     "resultado": "conforme"
+    }
+   ]
   }
  ]
 }

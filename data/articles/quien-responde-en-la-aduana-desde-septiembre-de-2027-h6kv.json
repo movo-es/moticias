@@ -1,0 +1,203 @@
+{
+ "actors": "Agentes de aduanas y transitarios; importadores y exportadores; Agencia Tributaria (Departamento de Aduanas e Impuestos Especiales); Comisión Europea.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Parlamento Europeo y Consejo de la Unión Europea",
+ "body_md": "**Respuesta directa.** Desde el 21 de septiembre de 2027, el agente de aduanas que actúe como representante indirecto responderá de todas las obligaciones de su cliente ante la aduana, no solo de los derechos que se deban. Si el importador está establecido en la Unión Europea, los dos responderán de forma solidaria. Si no lo está, la ley tratará al agente como si fuera el importador.\n\nLo fija el artículo 33 del [Reglamento (UE) 2026/2108](https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81428), el nuevo Código Aduanero de la Unión, publicado el 19 de septiembre de 2026. Esta guía compara su texto con el del [código de 2013](https://www.boe.es/buscar/doc.php?id=DOUE-L-2013-82033), que se sigue aplicando hasta esa fecha.\n\n## Directa o indirecta\n\nLa diferencia está en el nombre que figura en la declaración, y no cambia con la reforma. En la representación **directa**, el agente actúa en nombre y por cuenta de su cliente. En la **indirecta**, actúa en su propio nombre, pero por cuenta del cliente.\n\nEl agente tiene que decir a la aduana que representa a otro y de qué manera. Si no lo dice, o si no tiene poder para hacerlo, se considera que actúa en su propio nombre y por cuenta propia (artículo 34). Es decir, responde él. La aduana puede pedirle la prueba del poder; a quien despacha de forma habitual no se la exigirá cada vez, pero debe poder enseñarla siempre.\n\n## Lo que ya ocurre hoy\n\nEl agente no parte de cero. Con el código de 2013, quien presenta la declaración responde de que los datos sean exactos y completos, de que los documentos sean auténticos y de que se cumplan las obligaciones del régimen aduanero. El artículo 15 extiende esa carga al representante que presenta la declaración.\n\nLa deuda también le alcanza ya. En la representación indirecta, el agente es el declarante y, por tanto, el deudor; su cliente lo es también (artículo 77), y ambos responden de manera solidaria (artículo 84).\n\nEn el IVA de importación, la ley española distingue entre las dos figuras. Quien actúa en nombre propio y por cuenta del importador es responsable solidario. Quien actúa en nombre del importador es responsable subsidiario: se le reclama después. El [artículo 87 de la Ley del IVA](https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740) excluye en ambos casos las deudas que se descubran en actuaciones hechas fuera de los recintos aduaneros.\n\n## Lo que cambia\n\nEl nuevo código define qué debe hacer el importador y después pone al representante indirecto a su lado. El artículo 27 enumera cinco obligaciones:\n\n- Facilitar la información exigida antes del levante de la mercancía, y conservarla.\n- Garantizar el pago de los derechos de aduana y de los demás gravámenes aplicables.\n- Garantizar que la mercancía cumple las demás normas que aplica la aduana, y guardar registros que lo prueben.\n- Avisar de movimientos sospechosos o manipulaciones no autorizadas que conozca.\n- Cumplir cualquier otra obligación que la legislación aduanera imponga al importador.\n\nLa tercera es la que más pesa para un agente. Deja de bastar con que los papeles cuadren: si el producto no cumple una norma que la aduana controla, el representante indirecto responde junto a su cliente. El considerando 21 lo dice de forma expresa: asume la deuda y también «el cumplimiento de otras disposiciones aplicadas por las autoridades aduaneras».\n\n**Cliente establecido en la Unión.** Responsabilidad solidaria en todo lo anterior (artículo 33.2).\n\n**Cliente de fuera de la Unión.** El agente se considera importador (artículo 33.3). El importador debe estar establecido en la Unión, y una de las excepciones es tener un representante indirecto que sí lo esté (artículo 27.3). Para una empresa británica, turca o china sin sede en la Unión, ese agente será a menudo la puerta de entrada. También será la persona a la que la aduana pida cuentas.\n\n**Exportación.** Se aplica la misma regla, con las obligaciones del exportador del artículo 28.\n\n**El representante directo.** El artículo 33 no le traslada las obligaciones del importador. Sigue expuesto si facilita una información que sabía falsa, o que debía haber sabido que lo era, y por eso se pagan menos derechos: en ese caso también es deudor (artículo 183.4).\n\n## Quién puede ser agente\n\nLos representantes deben estar establecidos en la Unión, salvo cuando trabajen para quien no está obligado a estarlo. Hoy ya es así.\n\nLo nuevo está en el artículo 33.7. Para trabajar en un país de la Unión distinto del propio hará falta tener el estatuto de operador económico autorizado de simplificaciones aduaneras o el nuevo de operador de confianza certificado. Ahora basta con cumplir los criterios. El mismo requisito se pedirá para despachar a libre práctica las ventas a distancia, es decir, las compras por internet que llegan de fuera de la Unión.\n\nEn España, además, hay que estar inscrito en el Registro de Representantes Aduaneros de la Agencia Tributaria y acreditar la capacitación, según el [Real Decreto 335/2010](https://www.boe.es/buscar/act.php?id=BOE-A-2010-5944). Ese decreto remite todavía al código de 2013. Las remisiones se leerán con la tabla de correspondencias del nuevo reglamento (artículo 284).\n\n## Qué revisar en el contrato\n\nLa ley fija quién responde ante la aduana. El reparto entre agente y cliente depende de lo que hayan firmado. Estos son los puntos que el nuevo texto obliga a mirar:\n\n- **El tipo de representación.** Que conste por escrito si es directa o indirecta, para qué operaciones y hasta cuándo.\n- **Quién es el importador.** El nuevo código lo define por quién decide traer la mercancía a la Unión (artículo 5), no por quién firma la declaración. Si el cliente es un intermediario, hay que saber quién está detrás.\n- **Dónde está establecido.** De ello depende que el agente sea responsable solidario o pase a ser el importador.\n- **La documentación del producto.** Certificados, licencias y pruebas de conformidad, antes del levante y no después. El contrato debe decir quién los guarda.\n- **El reembolso.** Qué devuelve el cliente si el agente paga derechos, IVA o una sanción, en qué plazo y con qué respaldo.\n- **La garantía ante la aduana.** La constituye el deudor o quien pueda llegar a serlo; otra persona, solo si la aduana lo permite (artículo 194). Si la pone el agente, conviene comprobar que su importe cubre el volumen real de cada cliente.\n- **El seguro.** Una póliza pensada para errores en la declaración puede no cubrir que el producto incumpla una norma. Hay que preguntarlo a la aseguradora.\n\nLas sanciones seguirán siendo nacionales. El reglamento obliga a cada país a castigar, como mínimo, siete tipos de infracción, entre ellos que el importador incumpla sus obligaciones (artículo 274). Entre las formas posibles están la multa, el decomiso de la mercancía y la pérdida de la autorización (artículo 275).\n\n## El calendario\n\nLa declaración en aduana no desaparece en 2027. El cambio al Centro de Datos Aduaneros, la plataforma común que la sustituirá, llega por fases:\n\n- **21 de septiembre de 2027:** aplicación general, incluidas las reglas sobre importadores y representantes.\n- **1 de julio de 2028:** el comercio electrónico empieza a usar el Centro de Datos.\n- **1 de marzo de 2031:** el resto de importadores y exportadores puede elegir entre la declaración y el Centro de Datos.\n- **1 de marzo de 2034:** el Centro de Datos pasa a ser obligatorio para todos. Hasta el 28 de febrero, quien presente una declaración seguirá siendo el deudor.\n\n## Lo que hay que vigilar\n\nLa Comisión puede decidir con un acto delegado en qué casos un agente de fuera de la Unión no podrá acogerse a la dispensa de establecimiento (artículo 33.8). En la ficha del reglamento en el BOE, leída el 1 de enero de 2027, solo consta un acto que lo desarrolle: el que fija [la tasa de 2 euros](https://boe.es/buscar/doc.php?id=DOUE-L-2026-81633) por categoría de artículo en las ventas a distancia. Nada sobre representantes.\n\nFalta saber también cuándo adaptará España su decreto de 2010 y su cuadro de sanciones. No hemos localizado ninguna fecha publicada.\n\n*Esta guía es información general y no asesoramiento jurídico. Cada contrato debe revisarlo un profesional.*\n",
+ "campaign": null,
+ "cola_tema": 425,
+ "date": "2027-01-01",
+ "deadline": null,
+ "doc_ref": "DOUE-L-2026-81428",
+ "encargo_gestor": 213,
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": null,
+ "fiabilidad": "primaria",
+ "firma_motivo": "sin motivo de importancia (`motivo_importante`)",
+ "geo": null,
+ "id": "quien-responde-en-la-aduana-desde-septiembre-de-2027-h6kv",
+ "image": {
+  "alt": "Grúas y contenedores en una terminal del puerto de Algeciras (imagen de archivo)",
+  "credit": "jssz",
+  "license": "CC BY-SA 2.0",
+  "orig_src": "img/puerto-algeciras.jpg",
+  "source": "https://www.flickr.com/photos/54533793@N05/7050719921",
+  "src": "img/puerto-algeciras.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Aplicación general del nuevo código",
+   "source": "Reglamento (UE) 2026/2108, art. 287.2",
+   "value": "21 de septiembre de 2027"
+  },
+  {
+   "label": "Cliente establecido en la UE",
+   "source": "Reglamento (UE) 2026/2108, art. 33.2",
+   "value": "Agente indirecto e importador responden de forma solidaria"
+  },
+  {
+   "label": "Cliente no establecido en la UE",
+   "source": "Reglamento (UE) 2026/2108, art. 33.3",
+   "value": "El agente indirecto se considera importador"
+  },
+  {
+   "label": "Obligaciones del importador",
+   "source": "Reglamento (UE) 2026/2108, art. 27.2",
+   "value": "Cinco, incluida la conformidad de la mercancía"
+  },
+  {
+   "label": "Infracciones que cada país debe sancionar",
+   "source": "Reglamento (UE) 2026/2108, art. 274.1",
+   "value": "Siete tipos, como mínimo"
+  },
+  {
+   "label": "IVA de importación en España",
+   "source": "Ley 37/1992, art. 87, apartados dos y tres",
+   "value": "Solidario el agente indirecto; subsidiario el directo"
+  }
+ ],
+ "key_fact": "21 de septiembre de 2027: el representante indirecto responde de todas las obligaciones del importador, no solo de la deuda",
+ "kicker": "Referencia · Aduanas",
+ "kind": "reportaje",
+ "medio": "varios",
+ "modo": "transversal",
+ "modos": [
+  "carga-maritima",
+  "carga-aerea",
+  "mercancias-carretera"
+ ],
+ "next": "La aplicación general llega el 21 de septiembre de 2027. Antes, la Comisión puede adoptar un acto delegado sobre los representantes de fuera de la Unión y España tiene que encajar su decreto de 2010.",
+ "notes": "El reglamento se leyó en la copia del DOUE que publica el BOE. La nota de la Agencia Tributaria del 29-9-2026 no se pudo abrir y no se cita.",
+ "origen": "gestor",
+ "published_at": "2027-01-01T17:26:31+01:00",
+ "published_time": "17:26",
+ "reg_kind": "referencia",
+ "relevance": "ALTA",
+ "relevance_for": "Importadores y exportadores, agentes de aduanas, transitarios, operadores logísticos, navieras y aerolíneas de carga, aseguradoras y asesorías de comercio exterior.",
+ "review_note": "Rutinaria: guía de referencia con textos oficiales leídos el 1-1-2027 en el BOE. No atribuye conductas a nadie con nombre.",
+ "risk": "rutinaria",
+ "section": "regulacion",
+ "seo_description": "Representación directa e indirecta con el Reglamento (UE) 2026/2108: de qué responde el agente, de qué el importador, qué contrato revisar y calendario.",
+ "seo_title": "Agente de aduanas e importador: quién responde en 2027",
+ "sources": [
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "DOUE, en el BOE",
+   "published": "2026-09-19",
+   "title": "Reglamento (UE) 2026/2108, de 16 de septiembre de 2026, por el que se establecen el Código Aduanero de la Unión y la Autoridad Aduanera de la Unión Europea",
+   "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2026-81428"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "DOUE, en el BOE",
+   "published": "2013-10-10",
+   "title": "Reglamento (UE) n.º 952/2013, de 9 de octubre de 2013, por el que se establece el código aduanero de la Unión",
+   "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2013-82033"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "DOUE, en el BOE",
+   "published": "2026-10-22",
+   "title": "Reglamento Delegado (UE) 2026/2152, de 21 de septiembre de 2026, sobre el importe de la tasa de gestión de la Unión",
+   "url": "https://boe.es/buscar/doc.php?id=DOUE-L-2026-81633"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2010-04-14",
+   "title": "Real Decreto 335/2010, de 19 de marzo, sobre el derecho a efectuar declaraciones en aduana y el representante aduanero (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-5944"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "1992-12-29",
+   "title": "Ley 37/1992, de 28 de diciembre, del Impuesto sobre el Valor Añadido (texto consolidado)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1992-28740"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "medio",
+   "outlet": "PwC",
+   "published": "2026-09-30",
+   "title": "Transición hacia el nuevo Código Aduanero de la Unión Europea",
+   "url": "https://periscopiofiscalylegal.pwc.es/transicion-hacia-el-nuevo-codigo-aduanero-de-la-union-europea/"
+  },
+  {
+   "accessed": "2027-01-01",
+   "kind": "medio",
+   "outlet": "Garrigues",
+   "published": "2026-10-21",
+   "title": "Estas son las principales novedades de la reforma aduanera de la Unión Europea",
+   "url": "https://www.garrigues.com/es_ES/noticia/estas-son-principales-novedades-reforma-aduanera-union-europea"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "transversal",
+ "subsector": "transversal",
+ "subtitle": "El representante indirecto responderá de todas las obligaciones de su cliente y, si este no está establecido en la Unión Europea, pasará a ser el importador",
+ "summary": "El nuevo Código Aduanero de la Unión se aplica desde el 21 de septiembre de 2027. El agente que actúe como representante indirecto responderá con su cliente de los derechos, de la información y de que la mercancía cumpla las normas. Si el cliente no está establecido en la Unión, el agente será el importador a efectos legales. Guía con los artículos, lo que ya se exige hoy y lo que conviene revisar en el contrato, la garantía y el seguro.",
+ "tags": [
+  "Código Aduanero de la Unión",
+  "agentes de aduanas",
+  "representante aduanero",
+  "importadores",
+  "transitarios",
+  "Agencia Tributaria",
+  "Reglamento (UE) 2026/2108"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion"
+ ],
+ "territorios": [
+  "estado",
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2013-10-10",
+   "text": "Se publica el Reglamento (UE) 952/2013, el código aduanero que se aplica hoy"
+  },
+  {
+   "date": "2026-09-19",
+   "text": "Se publica el Reglamento (UE) 2026/2108, el nuevo Código Aduanero de la Unión"
+  },
+  {
+   "date": "2026-09-20",
+   "text": "Entra en vigor; solo se aplican algunas disposiciones"
+  },
+  {
+   "date": "2026-11-01",
+   "text": "Empieza a cobrarse la tasa de gestión de 2 euros en las ventas a distancia"
+  },
+  {
+   "date": "2027-09-21",
+   "text": "Aplicación general, con las nuevas reglas sobre importadores y representantes"
+  },
+  {
+   "date": "2028-07-01",
+   "text": "El comercio electrónico empieza a usar el Centro de Datos Aduaneros"
+  },
+  {
+   "date": "2031-03-01",
+   "text": "Los demás importadores y exportadores pueden elegir entre declaración y Centro de Datos"
+  },
+  {
+   "date": "2034-03-01",
+   "text": "El Centro de Datos sustituye a la declaración en aduana para todos"
+  }
+ ],
+ "tipo_contenido": "editorial",
+ "title": "Quién responde en la aduana: lo que cambia para el agente y el importador en septiembre de 2027",
+ "why": "Un agente que hoy firma como representante indirecto asumirá un riesgo mayor con el mismo contrato. Quien no lo revise antes de septiembre puede acabar respondiendo de un producto que no ha visto."
+}
