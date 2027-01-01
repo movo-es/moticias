@@ -180,6 +180,54 @@
      "resultado": "conforme"
     }
    ]
+  },
+  {
+   "id": "que-frena-la-competencia-en-los-concursos-de-autobus-t8rk",
+   "titular": "Qué frena la competencia en los concursos de autobús",
+   "tipo": "gran noticia",
+   "modelo": "fable",
+   "consultado": "2027-01-01 18:30",
+   "resultado": "conforme",
+   "decision": "corregida",
+   "motivo": "El comprobador vio que el 20 % de los pliegos tipo es patrimonio neto, no cifra de negocio, y una de tres vías; corregido en el texto y en las cifras clave. También se atribuyó al informe lo que no está en la nota de prensa y se añadió la excepción del artículo 87.",
+   "datos": [
+    {
+     "dato": "41,93 % de lotes y contratos adjudicados en 2025 con un único licitador; 25 % del importe",
+     "fuente": "https://www.hacienda.gob.es/rsc/oirescon/informe-anual-supervision-2026/ias2026-conclusiones-recomendaciones.pdf",
+     "leido": "P. 9: el 41,93 % de los lotes o contratos se adjudica con un único licitador, el 25 % del importe; aprobado el 21-12-2026",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "2,82 licitadores de media en 2025; 2,94 en 2024",
+     "fuente": "https://www.hacienda.gob.es/rsc/oirescon/informe-anual-supervision-2026/ias2026-conclusiones-recomendaciones.pdf",
+     "leido": "P. 9: 2,82 en 2025 frente a 2,94 en 2024",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Servicios con un único licitador: 30,99 % en 2020 y 37,61 % en 2024 (procedimientos abiertos)",
+     "fuente": "https://www.hacienda.gob.es/rsc/oirescon/informes-especiales-supervision/ies-concurrencia-2024.pdf",
+     "leido": "Tabla 10, p. 30; por sectores, tabla 11, p. 31; lotes sin resultados concluyentes, p. 71",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Pliegos tipo estatales: sin lotes; patrimonio neto del 20 % del valor anual, negocio de 1,5 veces ese valor o garantía",
+     "fuente": "https://www.cnmc.es/sites/default/files/6198474.pdf",
+     "leido": "Pp. 6, 10, 11 y 19 del informe INF/CNMC/233/25; la CNMC propone dividir por servicios separables (p. 13)",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "14 licitaciones de rutas desde junio de 2022, por 1.943 millones; prórrogas generalizadas",
+     "fuente": "https://www.cnmc.es/sites/default/files/5745530.pdf",
+     "leido": "EI/01/2024, pp. 18 y 25",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Ley 9/2017, artículos 87, 90, 99 y 103",
+     "fuente": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2017-12902/texto/bloque/a8-9",
+     "leido": "Tope de 1,5 veces salvo casos justificados; tres últimos años ampliables; lotes o justificación; revisión con inversión a cinco años o más",
+     "resultado": "conforme"
+    }
+   ]
   }
  ]
 }
