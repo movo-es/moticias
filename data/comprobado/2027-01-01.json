@@ -1,0 +1,149 @@
+{
+ "fecha": "2027-01-01",
+ "piezas": [
+  {
+   "consultado": "2027-01-01T06:38:00+01:00",
+   "datos": [
+    {
+     "dato": "Subida de entre el 4,54 % y el 5,67 % desde el 1-1-2027, por orden ministerial",
+     "fuente": "https://rtvc.es/transportes-actualiza-los-peajes-para-2027-31-diciembre-2026/",
+     "leido": "Da los mismos porcentajes por autopista que El Independiente; la orden y la nota oficial no se han podido abrir.",
+     "resultado": "sin comprobar"
+    },
+    {
+     "dato": "La ayuda que limitó al 4 % la subida de 2023 debía quedar suprimida el 31-12-2026",
+     "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2022-22685",
+     "leido": "Artículo 51.3: como máximo, el 31 de diciembre de 2026 deberá quedar suprimida esta subvención.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Vías de SEITT: 2 % en 2027 y 0,1194 euros por kilómetro en 2025 para el autocar de dos o tres ejes con telepeaje",
+     "fuente": "https://www.boe.es/diario_boe/xml.php?id=BOE-A-2025-25961",
+     "leido": "Incremento máximo anual del 2 %, con un cuadro que da 2,0 % para 2027; pesados 1 con Tag, 0,1194.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Enero de 2026: entre un 3,64 % y un 4,68 %; sin ayuda, entre un 4,72 % y un 5,86 %",
+     "fuente": "https://cdn.transportes.gob.es/portal-web-transportes/recursos-web/transportes/media/press_release/251230-np-nacional-revision-tarifas-autopistas-estatales-y-seitt.pdf",
+     "leido": "La nota de 30-12-2025 da las dos horquillas.",
+     "resultado": "conforme"
+    }
+   ],
+   "decision": "publicada",
+   "id": "los-peajes-estatales-suben-hoy-hasta-un-5-67-sin-la-ayuda-k7dq",
+   "modelo": "fable",
+   "motivo": "Ni la nota del Ministerio ni la orden se dejan abrir: los porcentajes por autopista salen atribuidos a los dos medios que los dan iguales. Las normas de fondo, conformes.",
+   "resultado": "sin comprobar",
+   "tipo": "gran noticia",
+   "titular": "Los peajes del Estado suben desde hoy entre un 4,54 % y un 5,67 %, ya sin la ayuda pública de 2022"
+  },
+  {
+   "consultado": "2027-01-01T06:38:00+01:00",
+   "datos": [
+    {
+     "dato": "538.840.792,83 euros sin IVA, igual al presupuesto; valor estimado de 646,6 millones; una sola oferta",
+     "fuente": "https://www.euskadi.eus/anuncio_contratacion/servicio-transporte-publico-urbano-colectivo-del-ayuntamiento-villa-bilbao-bilbobus-y-servicios-conexos/web01-tramite/es/",
+     "leido": "Presupuesto y oferta adjudicataria de 538.840.792,83; valor estimado, 646.608.951,4; un licitador.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "120 meses sin prórroga; adjudicado el 27-8-2026 y firmado el 23-11-2026; precio 42 %, calidad 58 %",
+     "fuente": "https://www.euskadi.eus/anuncio_contratacion/servicio-transporte-publico-urbano-colectivo-del-ayuntamiento-villa-bilbao-bilbobus-y-servicios-conexos/web01-tramite/es/",
+     "leido": "Diez años, sin prórrogas; adjudicación 27/08/2026; formalización 23/11/2026; ponderación 42 y 58.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Inicio el 1 de enero de 2027",
+     "fuente": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroContratoPorIdFichero?idFichero=557202&R01HNoPortal=true",
+     "leido": "El contrato no da el día; la primera anualidad es 2027, con 53.035.319,74 euros.",
+     "resultado": "sin comprobar"
+    },
+    {
+     "dato": "Revisión de precios a los dos años de la firma, con un 20 % ejecutado; personal 70 %, carburantes 8 %, electricidad 1 % en la propuesta",
+     "fuente": "https://www.euskadi.eus/contenidos/informacion/kpecpe_jasesora_com_perm/es_def/adjuntos/Informe-1-2026-Ayto-Bilbao-Transporte-publico-2026.pdf",
+     "leido": "Informe 1/2026: pesos 0,700, 0,080 y 0,010; revisión tras dos años desde la formalización y un 20 % ejecutado.",
+     "resultado": "conforme"
+    }
+   ],
+   "decision": "corregida",
+   "id": "bilbobus-estrena-hoy-contrato-de-539-millones-a-diez-anos-r4hm",
+   "modelo": "fable",
+   "motivo": "Se quitó «hoy» del titular, porque ni el contrato ni la ficha dicen el día de inicio; se añadió quién forma la agrupación y se corrigió desde cuándo se puede revisar el precio.",
+   "resultado": "conforme",
+   "tipo": "licitacion",
+   "titular": "Bilbobus estrena contrato: 538,8 millones en diez años para Biobide, la única que se presentó"
+  },
+  {
+   "consultado": "2027-01-01T06:38:00+01:00",
+   "datos": [
+    {
+     "dato": "Desde el 1-1-2027, todos los vuelos que entren o salgan del EEE",
+     "fuente": "https://www.miteco.gob.es/ca/cambio-climatico/temas/comercio-de-derechos-de-emision/operadores-aereos-mrva-impactos.html",
+     "leido": "A partir de 1 enero de 2027, es obligatorio el seguimiento y la notificación de todos los vuelos entrantes y salientes del EEE.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "En 2025 y 2026, solo rutas entre aeródromos del EEE y salidas a Suiza y al Reino Unido",
+     "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=OJ:L_202402493",
+     "leido": "Para 2025 y 2026 la notificación solo se exige en esas rutas; el resto puede notificarse de forma voluntaria.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Informe antes del 28 de febrero; informe de la Comisión antes del 31-12-2027",
+     "fuente": "https://www.miteco.gob.es/ca/cambio-climatico/temas/comercio-de-derechos-de-emision/operadores-aereos-mrva-impactos.html",
+     "leido": "No más tarde del 28 de febrero de cada año; a más tardar el 31-12-2027 la Comisión presentará informe.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Ninguna norma posterior lo ha aplazado",
+     "fuente": "https://eur-lex.europa.eu/legal-content/ES/ALL/?uri=CELEX:32018R2066",
+     "leido": "No abrió; la pieza dice que MOTICIAS no ha encontrado ninguna.",
+     "resultado": "sin comprobar"
+    }
+   ],
+   "decision": "corregida",
+   "id": "las-aerolineas-mediran-desde-hoy-sus-estelas-en-largo-radio-h6vz",
+   "modelo": "fable",
+   "motivo": "Se precisó que la excepción del CO2 terminó ayer y que la Comisión propone mantener fuera esos vuelos en 2027 y 2028, sin que la reforma esté aprobada.",
+   "resultado": "conforme",
+   "tipo": "norma europea",
+   "titular": "Todo vuelo que entre o salga de Europa tiene que medir desde hoy también lo que no es CO2"
+  },
+  {
+   "consultado": "2027-01-01T06:38:00+01:00",
+   "datos": [
+    {
+     "dato": "621,8 millones como máximo, 21 torres, del 1-1-2027 al 31-12-2031",
+     "fuente": "https://www.aena.es/sites/Satellite?blobcol=urldata&blobkey=id&blobtable=MungoBlobs&blobwhere=1576876010265&ssbinary=true",
+     "leido": "621.808.356,89 euros, máximo estimado sin IVA; 21 aeropuertos no incluidos en la Orden FOM/3352/2010; cinco años desde el 1-1-2027.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "La orden de 2010 señaló trece aeropuertos",
+     "fuente": "https://www.boe.es/eli/es/o/2010/12/22/fom3352",
+     "leido": "El artículo 1 enumera trece, de A Coruña a Vigo.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Torres licitadas: cerca de un 60 % menos de coste por movimiento entre 2012 y 2017; no licitadas, un 15 % en conjunto y hasta un 20 % en las comparables",
+     "fuente": "https://www.cnmc.es/sites/default/files/2196411_8.pdf",
+     "leido": "Caída media próxima al 60 % en las licitadas; 15 % en el conjunto de las no liberalizadas; hasta un 20 % en las comparables; Enaire, 720 euros en 2010 y 504 en 2016, un 2 % menos eficiente que la media.",
+     "resultado": "conforme"
+    },
+    {
+     "dato": "Huelga de Saerco: 98 trabajadores en ocho aeropuertos, servicios mínimos hasta el 31-1-2027",
+     "fuente": "https://cdn.transportes.gob.es/portal-web-transportes/aereo/huelga-servicios-minimos/56_26-12-01--resolucion_huelga_saerco_vi.pdf",
+     "leido": "98 trabajadores según la empresa; ocho aeropuertos; hasta el 31 de enero de 2027.",
+     "resultado": "conforme"
+    }
+   ],
+   "decision": "corregida",
+   "id": "dos-maneras-de-pagar-una-torre-q9nf",
+   "modelo": "fable",
+   "motivo": "La caída del coste en las torres sin licitar no era «entre un 15 % y un 20 %»: es del 15 % en conjunto y de hasta un 20 % en las comparables. Al releer el estudio se corrigió además la comparación de Enaire con la media europea.",
+   "resultado": "conforme",
+   "tipo": "gran noticia",
+   "titular": "Dos maneras de pagar una torre"
+  }
+ ]
+}

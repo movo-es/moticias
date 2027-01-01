@@ -1,0 +1,146 @@
+{
+ "analysis_id": "dos-maneras-de-pagar-una-torre-q9nf",
+ "boe_range": [
+  "2027-01-01",
+  "2027-01-01"
+ ],
+ "boe_series": {
+  "2026-12-17": {
+   "disp": 2,
+   "lic": 21,
+   "total": 25
+  },
+  "2026-12-18": {
+   "disp": 2,
+   "lic": 7,
+   "total": 15
+  },
+  "2026-12-19": {
+   "disp": 4,
+   "lic": 0,
+   "total": 4
+  },
+  "2026-12-21": {
+   "disp": 8,
+   "lic": 21,
+   "total": 32
+  },
+  "2026-12-22": {
+   "disp": 4,
+   "lic": 17,
+   "total": 30
+  },
+  "2026-12-23": {
+   "disp": 8,
+   "lic": 9,
+   "total": 25
+  },
+  "2026-12-24": {
+   "disp": 5,
+   "lic": 13,
+   "total": 39
+  },
+  "2026-12-25": {
+   "disp": 2,
+   "lic": 0,
+   "total": 2
+  },
+  "2026-12-26": {
+   "disp": 0,
+   "lic": 0,
+   "total": 0
+  },
+  "2026-12-28": {
+   "disp": 6,
+   "lic": 12,
+   "total": 31
+  },
+  "2026-12-29": {
+   "disp": 3,
+   "lic": 14,
+   "total": 27
+  },
+  "2026-12-30": {
+   "disp": 8,
+   "lic": 0,
+   "total": 9
+  },
+  "2026-12-31": {
+   "disp": 7,
+   "lic": 7,
+   "total": 18
+  },
+  "2027-01-01": {
+   "disp": 1,
+   "lic": 0,
+   "total": 1
+  }
+ },
+ "closed_at": "07:37",
+ "date": "2027-01-01",
+ "document": {
+  "date": "2024-09-23",
+  "kicker": "Documento del día · Reglamento europeo",
+  "ref": "Reglamento de Ejecución (UE) 2024/2493",
+  "source": "EUR-Lex, Comisión Europea",
+  "summary": "Obliga a las aerolíneas a medir y notificar los efectos de sus vuelos sobre el clima que no son CO2.\nEn 2025 y 2026 solo se exigía en las rutas europeas y en las que salen hacia Suiza y el Reino Unido.\nDesde el 1 de enero de 2027 alcanza a todos los vuelos que entren o salgan del Espacio Económico Europeo.\nEl resultado se da para tres horizontes: 20, 50 y 100 años.\nEs una obligación de informar, no de pagar.",
+  "title": "El reglamento que obliga a medir lo que no es CO2 en todos los vuelos desde hoy",
+  "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=OJ:L_202402493"
+ },
+ "lead_id": "los-peajes-estatales-suben-hoy-hasta-un-5-67-sin-la-ayuda-k7dq",
+ "note_metodologica": "Edición nº 56 de MOTICIAS, cerrada a las 07:37 (CET) del viernes 1 de enero de 2027, día de Año Nuevo. Seis piezas: cinco noticias y un análisis. Se ha barrido el BOE del 1 de enero (núm. 1): una referencia del sector y ninguna licitación; el teletipo se completa con las del día 31. Fuentes primarias abiertas en esta sesión: el real decreto-ley de 2022 que limitó la subida de los peajes, la ley que fija su revisión, el acuerdo de tarifas de las autopistas que gestiona el Estado y la nota del Ministerio de hace un año; el expediente, el contrato firmado y el informe sobre la fórmula de precios del autobús urbano de Bilbao; el reglamento europeo sobre los efectos de la aviación que no son CO2 y la página del Ministerio para la Transición Ecológica que lo explica; y, para el análisis, la comunicación al regulador de la bolsa sobre el contrato de navegación aérea, la ley y la orden de 2010 que abrieron el control de torre, el estudio de 2018 y la nota de 2023 de la autoridad de la competencia, y la resolución de servicios mínimos vigente. Se apoyan en medios citados en el texto, a falta de la nota original accesible, los porcentajes de los peajes de 2027, el recuento de buques alcanzados en Ormuz y la decisión del sindicato de la estiba en Valencia. La orden con los peajes no está en el BOE del 31 de diciembre ni en el de hoy, y la pieza lo dice. Son cálculos de la redacción el precio por cada cien kilómetros de un autocar en las autopistas del Estado y las medias anuales de los contratos de Bilbao y de navegación aérea. Se ha añadido una revisión a la pieza del 31 de diciembre sobre la autopista gallega, con el porcentaje oficial. El análisis corresponde al ámbito Aéreo, según la rotación. La búsqueda de noticias y los borradores se apoyan en inteligencia artificial bajo supervisión editorial.",
+ "number": 56,
+ "ticker": [
+  {
+   "ref": "BOE-A-2027-68",
+   "text": "Enaire, Ineco y Senasa compartirán pabellón en la feria aérea de Lisboa, en mayo",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-68"
+  },
+  {
+   "ref": "BOE-A-2026-27597",
+   "text": "España y Francia prorrogan dos años la gestión de la línea entre Figueres y Perpiñán",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27597"
+  },
+  {
+   "ref": "BOE-A-2026-27598",
+   "text": "El puerto de Ceuta sigue con plan de protección por sus buques de pasaje de clase B",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27598"
+  },
+  {
+   "ref": "BOE-A-2026-27654",
+   "text": "Interior y el aeropuerto de Ciudad Real firman un convenio de seguridad para cuatro años",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27654"
+  },
+  {
+   "ref": "BOE-A-2026-27635",
+   "text": "Tráfico convoca 162 plazas de administrativo",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27635"
+  },
+  {
+   "ref": "BOE-A-2026-27636",
+   "text": "Tráfico convoca 52 plazas de técnico superior",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27636"
+  },
+  {
+   "ref": "BOE-B-2026-43015",
+   "text": "Tarragona alarga hasta 2054 la concesión de Terquimsa en el muelle de la Química",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-43015"
+  },
+  {
+   "ref": "BOE-B-2026-43014",
+   "text": "Tarragona alarga hasta 2031 la terminal frigorífica de Fruport",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-43014"
+  },
+  {
+   "ref": "BOE-B-2026-43012",
+   "text": "Tarragona amplía 11.930 metros cuadrados la terminal de Euroports en el muelle de Cantabria",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-43012"
+  },
+  {
+   "ref": "BOE-B-2026-43013",
+   "text": "Castellón saca a consulta más plazo para la planta de biodiésel de Masol",
+   "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-43013"
+  }
+ ],
+ "ticker_label": "Boletines"
+}
