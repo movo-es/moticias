@@ -1,0 +1,171 @@
+{
+ "version": 1,
+ "generado": "2027-01-01",
+ "aviso": "Pistas de geopolítica para transporte y viajes. No son alertas oficiales: antes de usarlas se abre la fuente. «Tendencia» compara la primera gravedad apuntada con la última.",
+ "pistas": [
+  {
+   "primera": "2027-01-01",
+   "historia": [
+    {
+     "dia": "2027-01-01",
+     "gravedad": 3,
+     "nota": "Irán habla de 13 petroleros incendiados en dos noches y lo atribuye a minas; los navieros, a drones. El barril de Brent cerró 2026 a unos 90 dólares."
+    }
+   ],
+   "id": "ormuz-petroleros",
+   "titulo": "Petroleros en llamas junto a Ormuz",
+   "hecho": "Irán habla de 13 petroleros incendiados en dos noches y lo atribuye a minas; los navieros, a drones. El barril de Brent cerró 2026 a unos 90 dólares.",
+   "lugar": "Estrecho de Ormuz",
+   "paises": [
+    "IR",
+    "OM",
+    "AE"
+   ],
+   "efecto": [
+    "maritimo",
+    "carga",
+    "energia",
+    "seguridad"
+   ],
+   "para": [
+    "moticias"
+   ],
+   "gravedad": 3,
+   "estado": "por_confirmar",
+   "fuentes": [
+    [
+     "AFP, en Al-Monitor",
+     "https://www.al-monitor.com/originals/2026/12/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis"
+    ],
+    [
+     "DW, en BioBioChile",
+     "https://www.biobiochile.cl/noticias/internacional/deutsche-welle/2026/12/31/iran-asegura-que-13-barcos-impactaron-minas-en-el-estrecho-de-ormuz-en-las-ultimas-dos-noches.shtml"
+    ]
+   ],
+   "comprobado": "2027-01-01",
+   "ultima": "2027-01-01",
+   "tendencia": "sin datos",
+   "dias_vista": 1,
+   "vigente": true
+  },
+  {
+   "primera": "2027-01-01",
+   "historia": [
+    {
+     "dia": "2027-01-01",
+     "gravedad": 3,
+     "nota": "Las autoridades hutíes cuentan 37 muertos en Moca el 28 de diciembre. Nadie independiente lo ha comprobado. Moca está cerca de la entrada sur del mar Rojo."
+    }
+   ],
+   "id": "yemen-mar-rojo",
+   "titulo": "Ataques en Taiz y Moca, junto a Bab el Mandeb",
+   "hecho": "Las autoridades hutíes cuentan 37 muertos en Moca el 28 de diciembre. Nadie independiente lo ha comprobado. Moca está cerca de la entrada sur del mar Rojo.",
+   "lugar": "Moca y Taiz",
+   "paises": [
+    "YE"
+   ],
+   "efecto": [
+    "maritimo",
+    "carga",
+    "seguridad"
+   ],
+   "para": [
+    "moticias"
+   ],
+   "gravedad": 3,
+   "estado": "por_confirmar",
+   "fuentes": [
+    [
+     "Latin Times",
+     "https://latintimes.com/yemen-mocha-strike-death-toll-houthi-saudi-arabia-603693"
+    ]
+   ],
+   "comprobado": "2027-01-01",
+   "ultima": "2027-01-01",
+   "tendencia": "sin datos",
+   "dias_vista": 1,
+   "vigente": true
+  },
+  {
+   "primera": "2027-01-01",
+   "historia": [
+    {
+     "dia": "2027-01-01",
+     "gravedad": 2,
+     "nota": "Récord de 9,11 metros en Asunción el 26 de diciembre y más de 51.000 evacuados. Catástrofe climática declarada en todo el país."
+    }
+   ],
+   "id": "paraguay-crecida",
+   "titulo": "Crecida del río Paraguay",
+   "hecho": "Récord de 9,11 metros en Asunción el 26 de diciembre y más de 51.000 evacuados. Catástrofe climática declarada en todo el país.",
+   "lugar": "Asunción, Concepción y Alberdi",
+   "paises": [
+    "PY"
+   ],
+   "efecto": [
+    "viajeros",
+    "carretera",
+    "carga"
+   ],
+   "para": [
+    "moticias",
+    "buq"
+   ],
+   "gravedad": 2,
+   "estado": "firme",
+   "fuentes": [
+    [
+     "Diario Hoy",
+     "https://www.hoy.com.py/nacionales/2026/12/26/paraguay-supera-los-50000-evacuados-ante-una-crecida-historica-del-rio-paraguay"
+    ],
+    [
+     "La Nación, balance",
+     "https://www.lanacion.com.py/politica/2026/12/29/emergencia-por-inundaciones-golpea-a-50534-familias-y-suma-31-muertes/?outputType=amp"
+    ]
+   ],
+   "comprobado": "2027-01-01",
+   "ultima": "2027-01-01",
+   "tendencia": "sin datos",
+   "dias_vista": 1,
+   "vigente": true
+  },
+  {
+   "primera": "2027-01-01",
+   "historia": [
+    {
+     "dia": "2027-01-01",
+     "gravedad": 1,
+     "nota": "La prohibición se aplica desde el 1 de enero de 2027."
+    }
+   ],
+   "id": "ue-gnl-ruso",
+   "titulo": "La UE deja de comprar gas licuado ruso con contratos largos",
+   "hecho": "La prohibición se aplica desde el 1 de enero de 2027.",
+   "lugar": "Unión Europea",
+   "paises": [
+    "RU"
+   ],
+   "efecto": [
+    "energia",
+    "maritimo",
+    "carga"
+   ],
+   "para": [
+    "moticias"
+   ],
+   "gravedad": 1,
+   "estado": "firme",
+   "fuentes": [
+    [
+     "Demócrata",
+     "https://www.democrata.es/europa/politica-mundial-2027-espana/"
+    ]
+   ],
+   "comprobado": "2027-01-01",
+   "ultima": "2027-01-01",
+   "tendencia": "sin datos",
+   "dias_vista": 1,
+   "vigente": true
+  }
+ ]
+}
