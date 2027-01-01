@@ -152,16 +152,27 @@ def evento_de_envio(env, v=None):
     return e
 
 
+# Palabras que llevan casi todos los títulos: compartir una no dice que sea el mismo evento
+_COMUNES = set("de del la las el los y e en al a con para por desde sobre i ii iii iv v vi vii viii ix x xi xii congreso feria foro salon summit jornada "
+               "jornadas encuentro simposio nacional internacional anual edicion sostenible movilidad transporte transportes turismo espana "
+               "2026 2027 2028".split())
+
+
 def duplicados(e, evs):
-    """Posibles duplicados: misma fecha de inicio y ciudad, o título muy parecido."""
-    t = set(EV.slug(e.get("titulo")).split("-")) - {"de", "del", "la", "el", "y", "en", "2026", "2027", "i", "ii"}
+    """Posibles duplicados: título muy parecido, o misma fecha de inicio y ciudad con algo más en común (una palabra propia del
+    título o el mismo recinto). Dos citas distintas el mismo día en Madrid no son un duplicado (1-1-2027)."""
+    def palabras(x):
+        return {p for p in EV.slug(x.get("titulo")).split("-") if p and p not in _COMUNES and not p.isdigit()}
+    t = palabras(e)
     out = []
     for x in evs:
         if x["id"] == e.get("id"):
             continue
-        tx = set(EV.slug(x.get("titulo")).split("-"))
+        tx = palabras(x)
         parecido = len(t & tx) / max(1, len(t)) if t else 0
-        if (x.get("inicio") == e.get("inicio") and EV.slug(x.get("ciudad")) == EV.slug(e.get("ciudad"))) or parecido >= 0.6:
+        mismo_dia = x.get("inicio") == e.get("inicio") and EV.slug(x.get("ciudad")) == EV.slug(e.get("ciudad"))
+        mismo_sitio = bool(EV.slug(e.get("sede"))) and EV.slug(x.get("sede")) == EV.slug(e.get("sede"))
+        if (mismo_dia and (t & tx or mismo_sitio)) or parecido >= 0.6:
             out.append({"id": x["id"], "titulo": x["titulo"], "inicio": x.get("inicio"), "ciudad": x.get("ciudad"), "estado": x.get("estado")})
     return out
 
@@ -414,7 +425,7 @@ def estado_de_cola(evs=None):
         except BD.ErrorBD:
             envios = []
     for x in envios:
-        x["duplicados"] = duplicados({"titulo": x["evento"].get("titulo"), "inicio": x["evento"].get("inicio"), "ciudad": x["evento"].get("ciudad")}, evs)
+        x["duplicados"] = duplicados({"titulo": x["evento"].get("titulo"), "inicio": x["evento"].get("inicio"), "ciudad": x["evento"].get("ciudad"), "sede": x["evento"].get("sede")}, evs)
     caidos = {x["evento_id"]: x for x in enlaces_caidos()} if BD.configurada() else {}
     prop = [dict(e, duplicados=duplicados(e, evs), errores=EV.validar(e)) for e in evs if e.get("estado") == "propuesto"]
     pub = [dict(e, caido=caidos.get(e["id"])) for e in sorted([e for e in evs if e.get("estado") in VISIBLES], key=lambda e: e.get("inicio") or "")]
