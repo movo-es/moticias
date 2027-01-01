@@ -3079,6 +3079,15 @@ def legales_al_dia():
     return LG.al_dia(url, key, vertical())
 
 
+def semanal_al_dia():
+    """Cron ghost_al_dia: página /semanal/ de MOTICIAS Semanal (cambio moticias-semanal); se apaga en verticals → revista.semanal.activa."""
+    import ghost_semanal as GS
+    url, key = os.environ.get("GHOST_URL"), os.environ.get("GHOST_ADMIN_KEY")
+    if not url or not key:
+        return {"ok": False, "error": "faltan GHOST_URL o GHOST_ADMIN_KEY"}
+    return GS.al_dia(url, key, vertical())
+
+
 def iq_al_dia():
     """Cron ghost_al_dia: página pública de Transport IQ, /suscriptores/ (verticals → transport_iq), y aviso si la lectura del día no llega."""
     import zoneinfo
@@ -3141,7 +3150,7 @@ def tema_al_dia():
 
 
 PASOS_VIGILADOS = {"agenda": "la agenda de eventos", "ediciones": "las ediciones especiales", "socios": "el directorio de socios",
-                   "legales": "las páginas legales", "iq": "la página de Transport IQ", "huelgas": "la página de huelgas", "licitaciones": "la página de licitaciones abiertas", "adjudicaciones": "la página de adjudicaciones", "boletin": "el boletín diario", "tema": "el aspecto de la web (tema de Ghost)", "buscadores": "el aviso a los buscadores"}
+                   "legales": "las páginas legales", "semanal": "la página de MOTICIAS Semanal", "iq": "la página de Transport IQ", "huelgas": "la página de huelgas", "licitaciones": "la página de licitaciones abiertas", "adjudicaciones": "la página de adjudicaciones", "boletin": "el boletín diario", "tema": "el aspecto de la web (tema de Ghost)", "buscadores": "el aviso a los buscadores"}
 
 
 def _fallo_de(x):
@@ -3492,7 +3501,7 @@ class handler(BaseHTTPRequestHandler):
                 r["socios"] = socios_al_dia()
             except Exception as e:  # noqa: BLE001
                 r["socios"] = {"ok": False, "error": str(e)[:300]}
-            for clave, paso in (("tema", tema_al_dia), ("legales", legales_al_dia), ("iq", iq_al_dia), ("huelgas", huelgas_al_dia), ("licitaciones", licitaciones_al_dia), ("adjudicaciones", adjudicaciones_al_dia), ("boletin", boletin_al_dia), ("ajustes", ajustes_al_dia)):
+            for clave, paso in (("tema", tema_al_dia), ("legales", legales_al_dia), ("semanal", semanal_al_dia), ("iq", iq_al_dia), ("huelgas", huelgas_al_dia), ("licitaciones", licitaciones_al_dia), ("adjudicaciones", adjudicaciones_al_dia), ("boletin", boletin_al_dia), ("ajustes", ajustes_al_dia)):
                 try:
                     if clave != "boletin" or (r.get("ok") and not r.get("publicadas")):  # el boletín, con la portada de hoy ya puesta
                         r[clave] = paso()

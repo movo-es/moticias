@@ -1,9 +1,9 @@
 {
-  "prueba": true,
+  "prueba": false,
   "fecha": "2026-12-28",
   "desde": "2026-12-21",
   "hasta": "2026-12-28",
-  "nota": "Todas las piezas se han publicado antes en moticias.com, con la fuente de cada dato enlazada y su fecha. La selección, los titulares cortos y los gráficos de este número son una prueba hecha con IA, sin revisión previa de una persona.",
+  "nota": "Todas las piezas se han publicado antes en moticias.com, con la fuente de cada dato enlazada y su fecha. La selección, los titulares cortos y los gráficos de este número se han hecho con IA, sin revisión previa de una persona.",
   "portada": {
     "estilo": "ilustrada",
     "foto": {

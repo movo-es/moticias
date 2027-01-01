@@ -2,6 +2,8 @@
 
 Parte de MOTICIAS que se gestiona sola: hace, con lo ya publicado en moticias.com, un **diario** de dos páginas (laborables) y una **revista semanal**. No publica ni envía nada; escribe PDF en `work/revista/`.
 
+
+El semanario se llama **MOTICIAS Semanal** (Rainer, 1-1-2027) y es una publicación con ISSN propio, distinta de la web diaria. Su nombre, su ISSN y sus datos de editor están en `verticals/movilidad.json → revista.semanal`; su página, `moticias.com/semanal/`, la hace `src/ghost_semanal.py`. Un número pasa a público con `python3 -I src/ghost_semanal.py publicar AAAA-sNN`.
 | Qué | Dónde |
 |---|---|
 | Generador | `src/revista.py` |
