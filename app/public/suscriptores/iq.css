@@ -230,3 +230,12 @@ footer a { color: #fff; }
   .filas > li, .barras div, .cifras { break-inside: avoid; }
   h2 { break-after: avoid; }
 }
+
+/* Boletín de licitaciones */
+.sector{margin-top:34px;border-top:3px solid var(--azul);padding-top:4px}
+.sector h2 small{font-weight:400;color:var(--sua)}
+.clase{margin:22px 0 4px;font-size:1.05rem}
+.lugar{margin:14px 0 2px;font-size:.82rem;font-weight:700;color:var(--azul)}
+.nuevo{color:var(--azul)}
+.valorada .peq{margin:4px 0 0}
+.casa{margin:18px 0 26px}

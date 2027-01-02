@@ -95,8 +95,8 @@ class handler(BaseHTTPRequestHandler):
             if not sec or not hmac.compare_digest(self.headers.get("Authorization") or "", "Bearer " + sec):
                 raise IQ.Error(401, "Solo el cron.")
         if a == "avisos":
-            r = IQ.avisar(c)
-            return self._enviar(502 if r.get("fallos") else 200, r)
+            r, b = IQ.avisar(c), IQ.enviar_boletin(c)
+            return self._enviar(502 if r.get("fallos") or b.get("fallos") else 200, dict(r, boletin=b))
         if a == "semanal":
             if not IQ.activo(c):
                 return self._enviar(200, {"ok": True, "nota": "apagado"})

@@ -34,7 +34,7 @@
   const ROL_DE = { administracion: 'administracion', comprador: 'administracion', proveedor: 'proveedor', fabricante: 'proveedor' };
   const SEGMENTOS = [['discrecional', 'Discrecional'], ['laboral', 'Especial laboral'], ['escolar', 'Especial escolar'], ['transfer', 'Traslados y aeropuertos'], ['publico', 'Transporte público']];
   const TIPO_CONCURSO = { escolar: 'Escolar', adaptado: 'Adaptado', publico: 'Transporte público', discrecional: 'Discrecional', laboral: 'Laboral', demanda: 'A demanda', consultoria: 'Consultoría', otros: 'Otros' };
-  const VISTAS = [['hoy', 'Hoy'], ['parati', 'Para ti'], ['indicadores', 'Indicadores'], ['concursos', 'Concursos'], ['adjudicaciones', 'Adjudicaciones'], ['normas', 'Normas'], ['costes', 'Costes'], ['modelos', 'Modelos'], ['informes', 'Informes'], ['metodo', 'Método']];
+  const VISTAS = [['hoy', 'Hoy'], ['parati', 'Para ti'], ['boletin', 'Boletín'], ['indicadores', 'Indicadores'], ['concursos', 'Concursos'], ['adjudicaciones', 'Adjudicaciones'], ['normas', 'Normas'], ['costes', 'Costes'], ['modelos', 'Modelos'], ['informes', 'Informes'], ['metodo', 'Método']];
   const LEGAL = 'https://www.moticias.com/privacidad/';
 
   const E = { modo: 'puerta', yo: null, datos: null, formulario: null, muestra: null, aviso: '', rol: 'operador', segmentos: SEGMENTOS.map((s) => s[0]), visto: new Set(), f: {} };
@@ -253,6 +253,37 @@
       <p class="peq">Lo decide una regla fija con lo que dice el anuncio y lo que nos cuentas; ninguna inteligencia artificial. Los vehículos calculados por el importe son una estimación nuestra. Comprueba siempre el pliego.</p>`;
   };
 
+  /* El boletín: solo lo nuevo. Primero lo suyo, con la primera valoración que escribe el servidor (src/boletin.py), y debajo todo.
+     El orden llega hecho: sector, clase, comunidad, provincia y de quien más manda a quien menos. Aquí solo se ponen los títulos cuando cambian. */
+  const NIVEL = { europeo: 'Unión Europea', estatal: 'Estado', autonomico: 'Comunidad autónoma', provincial: 'Provincia o isla', comarcal: 'Comarca o área metropolitana', municipal: 'Municipio', otro: 'Otros organismos' };
+  const nuevo = (o) => faltan(o.visto) >= -1;
+  const precio = (o) => H`<p class="dato">${o.importe ? eur(o.importe) : 'Sin importe'}<small class="${faltan(o.cierre) <= 7 ? 'urge' : ''}">${plazo(o)}, ${dia(o.cierre)}</small></p>`;
+  const filaNueva = (o) => H`<li><div><h3>${fuera(o.url, o.titulo, `boletin:${o.grupo}`)}</h3><p class="peq">${nuevo(o) && H`<b class="nuevo">Nueva</b> `}${o.organo} · ${NIVEL[o.nivel]}</p></div>${precio(o)}</li>`;
+  const filaValorada = (o, pie) => H`<li class="valorada"><div><h3>${fuera(o.url, o.titulo, `boletin-suya:${o.grupo}`)}</h3>${o.valoracion.map((x) => H`<p class="peq"><b>${x.t}.</b> ${x.l.join(' ')}</p>`)}${pie}</div>${precio(o)}</li>`;
+  P.boletin = () => {
+    const b = E.datos.boletin, f = E.f.boletin ||= { sector: '', comunidad: '', nivel: '', texto: '', como: '0' };
+    const como = b.como?.[+f.como], suyas = como ? como.suyas : b.suyas, orden = [...new Set(b.concursos.map((o) => o.sector))];
+    const lista = b.concursos.filter((o) => (!f.sector || o.sector === f.sector) && (!f.comunidad || o.comunidad === f.comunidad) && (!f.nivel || o.nivel === f.nivel) && plano(o.titulo + o.organo + o.provincia).includes(plano(f.texto)));
+    const comunidades = [...new Set(b.concursos.map((o) => o.comunidad).filter(Boolean))].sort((x, y) => x.localeCompare(y, 'es'));
+    const borrador = (o) => o.borrador ? H`<p class="peq"><a href="${o.borrador}" target="_blank" rel="noopener">Pedir el borrador de la oferta, hecho para tu empresa</a></p>` : '';
+    const primeras = (l, pinta) => H`<ul class="filas">${l.slice(0, 5).map(pinta)}</ul>${l.length > 5 && H`<details class="mas"><summary>Ver ${l.length - 5} más</summary><ul class="filas">${l.slice(5).map(pinta)}</ul></details>`}`;
+    return H`<h1>Boletín de licitaciones</h1><p class="ent">Solo lo nuevo: ${b.concursos.length === 1 ? '1 licitación' : `${b.concursos.length} licitaciones`} de movilidad, transporte y logística de las dos últimas semanas, todavía en plazo. De la Unión Europea, el Estado, las comunidades, las provincias y los municipios.</p>
+      ${b.casa && H`<section class="panel casa"><h2>Para nosotros (${b.casa.length})</h2><p class="peq">Solo lo ves tú. Cada una se valora, y se prepara su borrador, en MOVO licitaciones.</p>${b.casa.length ? primeras(b.casa, (o) => filaValorada(o, H`<p class="peq"><a href="${o.ficha}" target="_blank" rel="noopener">Valorarla y ver el borrador en MOVO</a></p>`)) : H`<p>Esta vez no hay ninguna.</p>`}</section>`}
+      ${b.como && H`<div class="filtros"><label>Ver el boletín como<select data-f="como">${opciones(b.como.map((x, k) => [String(k), x.nombre]), f.como)}</select></label></div>`}
+      ${suyas && H`<h2>Para tu empresa (${suyas.length})</h2><p class="peq">Las que podrían interesarte y que, por lo que nos has contado, puedes afrontar. Es una primera valoración con reglas fijas, sin inteligencia artificial.</p>
+        ${suyas.length ? primeras(suyas, (o) => filaValorada(o, borrador(o))) : H`<p>Esta vez no hay ninguna que encaje con tu empresa. Abajo las tienes todas.</p>`}`}
+      <h2>Todas las novedades</h2>
+      <div class="filtros"><label>Sector<select data-f="sector">${opciones([['', 'Todos'], ...orden.map((x) => [x, b.sectores[x]])], f.sector)}</select></label>
+        <label>Dónde<select data-f="comunidad">${opciones([['', 'Todo'], ...comunidades.map((c) => [c, c])], f.comunidad)}</select></label>
+        <label>Quién licita<select data-f="nivel">${opciones([['', 'Todos'], ...b.niveles.filter((n) => b.concursos.some((o) => o.nivel === n)).map((n) => [n, NIVEL[n]])], f.nivel)}</select></label>
+        <label>Buscar<input type="search" data-f="texto" value="${f.texto}"></label></div>
+      ${lista.length === 0 && H`<p>No hay ninguna con esos filtros. Quita alguno para ver más.</p>`}
+      ${orden.map((x) => { const l = lista.filter((o) => o.sector === x); return l.length > 0 && H`<section class="sector"><h2>${b.sectores[x]} <small>${l.length}</small></h2>
+        ${[...new Set(l.map((o) => o.grupo))].map((g) => { const de = l.filter((o) => o.grupo === g); return H`<h3 class="clase">${b.grupos[g]}</h3>
+          ${[...new Set(de.map((o) => o.comunidad))].map((c) => { const aqui = de.filter((o) => o.comunidad === c); return [...new Set(aqui.map((o) => o.provincia))].map((v) => H`<p class="lugar">${[c || 'Lugar sin precisar', v !== c && v].filter(Boolean).join(' · ')}</p><ul class="filas">${aqui.filter((o) => o.provincia === v).map(filaNueva)}</ul>`); })}`; })}</section>`; })}
+      <p class="peq">Fuentes: Diario Oficial de la Unión Europea y Plataforma de Contratación del Sector Público, con las plataformas autonómicas que vuelcan en ella. Comprueba siempre el plazo y las condiciones en el pliego. Es información, no asesoría legal ni fiscal.</p>`;
+  };
+
   P.normas = () => {
     const f = E.f.normas ||= { texto: '' }, busca = (n) => plano(n.titulo + (n.rango || '')).includes(plano(f.texto));
     const orden = ['critica', 'alta', 'media', 'baja'], nombre = { critica: 'Las que mandan', alta: 'Las que conviene tener a mano' };
@@ -396,12 +427,12 @@
     $('#cabecera').innerHTML = pon(H`<div class="an cab"><a class="marca" href="#hoy"><img src="${window.IQ_LOGO || '/suscriptores/movo.png'}" alt=""><span><b>Transport IQ <i>by movo</i></b><small>${E.modo === 'laboratorio' ? 'Laboratorio' : 'Suscriptores de MOTICIAS'}</small></span></a>
       ${dentro && H`<button type="button" id="abremenu" aria-expanded="false" aria-controls="menu">Menú</button>`}
       ${dentro && y?.correo && H`<details class="cuenta"><summary aria-label="Tu cuenta"><i>${(y.nombre || '?')[0].toUpperCase()}</i><span>${y.nombre} · Suscriptor</span></summary><div><p>${y.nombre} · Suscriptor</p><a href="#cuenta">Tus datos</a><button type="button" data-hace="clave">Contraseña</button><button type="button" data-hace="salir">Salir</button></div></details>`}</div>
-      ${dentro && H`<nav class="an" id="menu" aria-label="Secciones">${VISTAS.filter(([v]) => (v !== 'parati' || E.datos.para_ti) && (v !== 'adjudicaciones' || E.datos.adjudicaciones)).map(([v, t]) => H`<a href="#${v}" ${v === vista && crudo('aria-current="page"')}>${t}</a>`)}</nav>`}
+      ${dentro && H`<nav class="an" id="menu" aria-label="Secciones">${VISTAS.filter(([v]) => (v !== 'parati' || E.datos.para_ti) && (v !== 'boletin' || E.datos.boletin) && (v !== 'adjudicaciones' || E.datos.adjudicaciones)).map(([v, t]) => H`<a href="#${v}" ${v === vista && crudo('aria-current="page"')}>${t}</a>`)}</nav>`}
       ${E.aviso && H`<div class="aviso"><div class="an"><p>${E.modo === 'previa' && H`<b>Vista previa: solo la ves tú.</b> ${vista === 'puerta' ? H`<a href="#hoy">Ver el panel</a>` : H`<a href="#puerta">Ver la entrada</a>`} · `}${E.modo === 'laboratorio' && H`<b>Prototipo con datos reales del ${diaLargo(E.datos.dia)}.</b> `}${E.aviso}</p></div></div>`}`);
   }
   function pinta(foco = true) {
     const [vista, sub] = decodeURIComponent(location.hash.slice(1)).split('/');
-    const v = E.modo === 'puerta' ? 'puerta' : P[vista] && (vista !== 'puerta' || E.modo === 'previa') && (vista !== 'cuenta' || E.yo?.correo) && (vista !== 'parati' || E.datos.para_ti) ? vista : 'hoy';
+    const v = E.modo === 'puerta' ? 'puerta' : P[vista] && (vista !== 'puerta' || E.modo === 'previa') && (vista !== 'cuenta' || E.yo?.correo) && (vista !== 'parati' || E.datos.para_ti) && (vista !== 'boletin' || E.datos.boletin) ? vista : 'hoy';
     cabecera(v);
     $('#contenido').innerHTML = pon(H`${P[v](v === 'puerta' && vista !== 'puerta' ? '' : sub)}${!['puerta', 'cuenta'].includes(v) && deseo()}`);
     $$('[data-graf]').forEach(dibuja);
