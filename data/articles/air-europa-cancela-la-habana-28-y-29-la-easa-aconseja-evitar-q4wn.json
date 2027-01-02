@@ -68,6 +68,20 @@
  "published_at": "2026-12-28T14:35:00+01:00",
  "published_time": "14:35",
  "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "easyjet-para-desde-manana-en-portugal-sin-minimos-con-espana-h8rt",
+   "titulo": "easyJet empieza mañana cinco días de huelga en Portugal, sin vuelos con España en los servicios mínimos"
+  },
+  {
+   "id": "estados-unidos-reabre-a-sus-aerolineas-casi-todo-el-cielo-de-v8rk",
+   "titulo": "Estados Unidos reabre a sus aerolíneas casi todo el cielo de Cuba; Europa sigue pidiendo no volar"
+  },
+  {
+   "id": "aire-tap-lufthansa-firma-contrato-privatizacion",
+   "titulo": "Portugal firma la venta de hasta el 49,9 % de TAP a Lufthansa por 1.201 millones"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Viajeros con billete a Cuba, agencias y turoperadores, aerolíneas con rutas al Caribe y gestores de viajes de empresa.",
  "review_note": "No hemos podido abrir el boletín de la EASA ni el aviso de la FAA: su contenido procede de dos agencias de noticias y de medios de aviación que los citan. La página de avisos de Air Europa, en la versión que hemos leído, es anterior a la cancelación, que tomamos de EFE. La situación puede cambiar en horas: conviene confirmar cada vuelo con la compañía.",
@@ -141,12 +155,12 @@
    "url": "https://www.seguridadaerea.gob.es/es/noticias/aesa-te-recuerda-tus-derechos-si-esta-navidad-te-cancelan-o-se-retrasa-tu-vuelo"
   },
   {
+   "accessed": "2026-12-28",
    "kind": "oficial",
    "outlet": "Air Europa",
-   "title": "Comunicados y anuncios (versión del 27-12-2026: escala de repostaje en Punta Cana)",
-   "url": "https://www.aireuropa.com/es/es/aea/comunicados/anuncios.html",
    "published": "2026-12-27",
-   "accessed": "2026-12-28"
+   "title": "Comunicados y anuncios (versión del 27-12-2026: escala de repostaje en Punta Cana)",
+   "url": "https://www.aireuropa.com/es/es/aea/comunicados/anuncios.html"
   }
  ],
  "status": "publicado",

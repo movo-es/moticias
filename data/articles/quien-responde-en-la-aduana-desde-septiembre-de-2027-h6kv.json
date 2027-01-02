@@ -76,6 +76,20 @@
  "published_at": "2027-01-01T17:26:31+01:00",
  "published_time": "17:26",
  "reg_kind": "referencia",
+ "relacionadas": [
+  {
+   "id": "el-real-decreto-ley-41-2026-lleva-el-comercio-de-emisiones-a-8pjg",
+   "titulo": "El Real Decreto-ley 41/2026 lleva el comercio de emisiones a navieras, aerolíneas y combustibles de carretera"
+  },
+  {
+   "id": "convalidado-el-real-decreto-ley-41-2026-que-lleva-el-comerci-vdv9",
+   "titulo": "Convalidado el decreto-ley que lleva el comercio de emisiones a navieras, aerolíneas y combustibles"
+  },
+  {
+   "id": "carga-aerea-por-carretera-solo-con-transportista-aprobado-z3qn",
+   "titulo": "La carga aérea ya inspeccionada solo podrá ir por carretera con transportistas aprobados desde el 1 de enero"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Importadores y exportadores, agentes de aduanas, transitarios, operadores logísticos, navieras y aerolíneas de carga, aseguradoras y asesorías de comercio exterior.",
  "review_note": "Rutinaria: guía de referencia con textos oficiales leídos el 1-1-2027 en el BOE. No atribuye conductas a nadie con nombre.",

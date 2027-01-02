@@ -71,6 +71,20 @@
  "published_at": "2027-01-01T06:29:26+01:00",
  "published_time": "06:29",
  "reg_kind": "formalización",
+ "relacionadas": [
+  {
+   "id": "zaragoza-adjudica-a-avanza-el-autobus-por-1160-millones-n7cv",
+   "titulo": "Zaragoza adjudica a Avanza el autobús urbano por 1.160 millones y diez años: era la única oferta"
+  },
+  {
+   "id": "opa-cosmen-asterion-mobico-alsa",
+   "titulo": "Los Cosmen y Asterion formalizan la opa sobre Mobico para recuperar el control de Alsa"
+  },
+  {
+   "id": "flixbus-completa-su-primer-sevilla-amsterdam-con-cabotaje-h5jt",
+   "titulo": "FlixBus completa el primer Sevilla–Ámsterdam con cabotaje, con una inspección de Transportes en Madrid"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Operadores de autobús urbano, ayuntamientos que preparan su próximo concurso y fabricantes de autobuses eléctricos.",
  "review_note": "Rutinaria: expediente oficial de contratación e informe de la Junta Asesora; la prensa, solo para el contexto.",

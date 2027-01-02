@@ -19,11 +19,11 @@
  "geo": null,
  "id": "debe-saber-el-transportista-cuanto-cobra-el-intermediario-t4mq",
  "image": {
-  "src": "img/transporte-por-carretera-50899631001.jpg",
   "alt": "Camiones en una autovía cerca de Tudela (imagen de archivo; matrículas y rótulos difuminados)",
   "credit": "Txemari",
   "license": "CC0 1.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Transporte_por_carretera_-_50899631001.jpg"
+  "source": "https://commons.wikimedia.org/wiki/File:Transporte_por_carretera_-_50899631001.jpg",
+  "src": "img/transporte-por-carretera-50899631001.jpg"
  },
  "importancia": 3,
  "importancia_agente": 3,
@@ -70,6 +70,8 @@
  "next": "El 8 de febrero de 2027 termina el plazo de comentarios en Estados Unidos. En España queda por ver si el Gobierno retoma el proyecto de ley sobre subcontratación previsto en 2022.",
  "notes": "El texto de la propuesta de la FMCSA se leyó hasta la sección VI en una copia; no se dan costes ni número de afectados porque esas secciones no se pudieron abrir. La ausencia de un derecho a conocer el margen se afirma solo respecto de los textos consolidados de la LOTT, su reglamento, la Ley 15/2009 y las condiciones generales de 2012. No consta proyecto de ley de subcontratación en la búsqueda hecha.",
  "origen": "gestor",
+ "published_at": "2027-01-01T20:25:51+01:00",
+ "published_time": "20:25",
  "reg_kind": null,
  "relevance": "MEDIA",
  "relevance_for": "Transportistas autónomos y flotas que trabajan con intermediarios, operadores de transporte, transitarios, cargadores y asesorías jurídicas del sector.",
@@ -77,7 +79,7 @@
  "risk": "rutinaria",
  "scope": "Regulación y gobernanza",
  "section": "analisis",
- "seo_description": "Qué dice la ley española sobre el margen del intermediario en el transporte por carretera, qué puede exigir el transportista y qué cambia en Estados Unidos.",
+ "seo_description": "El transportista en España no tiene derecho legal expreso a saber cuánto cobra el intermediario. Estados Unidos lo reconoce y propone actualizar su norma",
  "seo_title": "¿Puede el transportista saber cuánto cobra el intermediario?",
  "sources": [
   {
@@ -225,7 +227,5 @@
  ],
  "tipo_contenido": "editorial",
  "title": "El transportista español no tiene un derecho legal expreso a saber cuánto cobra el intermediario",
- "why": "Muchos transportistas contratan con un intermediario sin saber qué paga el cliente final. Conviene distinguir lo que la ley les permite exigir —precio escrito, costes cubiertos, revisión por combustible— de lo que tendrían que negociar.",
- "published_at": "2027-01-01T20:25:51+01:00",
- "published_time": "20:25"
+ "why": "Muchos transportistas contratan con un intermediario sin saber qué paga el cliente final. Conviene distinguir lo que la ley les permite exigir —precio escrito, costes cubiertos, revisión por combustible— de lo que tendrían que negociar."
 }

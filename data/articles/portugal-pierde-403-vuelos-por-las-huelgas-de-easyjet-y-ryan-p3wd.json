@@ -59,6 +59,20 @@
  "published_at": "2026-12-31T08:22:00+01:00",
  "published_time": "08:22",
  "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "air-europa-cancela-la-habana-28-y-29-la-easa-aconseja-evitar-q4wn",
+   "titulo": "Air Europa cancela La Habana el 28 y el 29; la EASA aconseja no volar sobre Cuba hasta el 4 de enero"
+  },
+  {
+   "id": "aire-tap-lufthansa-firma-contrato-privatizacion",
+   "titulo": "Portugal firma la venta de hasta el 49,9 % de TAP a Lufthansa por 1.201 millones"
+  },
+  {
+   "id": "air-europa-vendera-desde-2027-vuelos-de-arajet-en-billete-un-tufy",
+   "titulo": "Air Europa venderá desde 2027 vuelos de Arajet en billete único con conexión en Santo Domingo y Punta Cana"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Viajeros con vuelo a Lisboa, Oporto o Faro, agencias, gestores de viajes de empresa y aeropuertos españoles con rutas a Portugal.",
  "review_note": "Sin nota pública de las aerolíneas: sus cifras y las de los sindicatos se toman de cuatro medios portugueses. El total de 403 es la suma de 280, 58 y 65. No hay lista de cancelaciones por rutas.",

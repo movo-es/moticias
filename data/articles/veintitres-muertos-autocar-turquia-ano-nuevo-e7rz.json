@@ -62,6 +62,7 @@
    "estado": "retirada",
    "exclusividad": "compartida",
    "motivo": "subsector autobús; sección tierra; autobús (cabecera); autocar (cabecera); discrecional (cabecera); flotas",
+   "motivo_retirada": "noticia de un accidente con víctimas",
    "nombre": "Movenbus",
    "origen": "automatica",
    "posicion": "estandar",
@@ -69,8 +70,7 @@
    "propuesta_en": "2026-12-31T13:22+01:00",
    "puntuacion": 10,
    "texto": "Coordinar decenas de autocares de pymes distintas para un mismo contratante —un plan alternativo de transporte, una sustitución por obras, un gran evento— es el problema que resuelve Movenbus: una sola interlocución que agrupa operadores pequeños y medianos de toda España.",
-   "url": "https://movenbus.com?utm_source=moticias&utm_medium=contenido-patrocinado&utm_campaign=moticias-grupo-movenbus&utm_content=veintitres-muertos-autocar-turquia-ano-nuevo-e7rz",
-   "motivo_retirada": "noticia de un accidente con víctimas"
+   "url": "https://movenbus.com?utm_source=moticias&utm_medium=contenido-patrocinado&utm_campaign=moticias-grupo-movenbus&utm_content=veintitres-muertos-autocar-turquia-ano-nuevo-e7rz"
   }
  ],
  "modo": "tierra",
@@ -82,6 +82,20 @@
  "published_at": "2026-12-31T13:22:00+01:00",
  "published_time": "13:22",
  "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "cuando-trafico-se-apaga-x4jf",
+   "titulo": "Cuando Tráfico se apaga"
+  },
+  {
+   "id": "el-ciberataque-a-la-dgt-frena-la-matriculacion-de-vehiculos-d3wn",
+   "titulo": "El ciberataque a la DGT frena la matriculación y la transferencia de cientos de vehículos de transporte"
+  },
+  {
+   "id": "moventis-y-dos-socios-ganan-dos-lotes-en-la-meca-k7wd",
+   "titulo": "Moventis y dos socios llevarán dos de los tres lotes del transporte a la Gran Mezquita de La Meca"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Operadores de autobús discrecional y turístico, agencias que contratan circuitos por carretera en el extranjero y responsables de seguridad de flotas.",
  "review_note": "Rutinaria: no se ha encontrado un comunicado oficial enlazable; se apoya en agencias y medios que coinciden y citan al gobernador, a la fiscalía y al Ministerio del Interior turco. No se nombra a la empresa ni al conductor.",

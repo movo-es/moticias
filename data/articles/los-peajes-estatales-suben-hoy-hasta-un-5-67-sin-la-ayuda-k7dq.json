@@ -63,6 +63,20 @@
  "published_at": "2027-01-01T06:29:26+01:00",
  "published_time": "06:29",
  "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "consulta-ce-simplificacion-transporte-carretera-omnibus",
+   "titulo": "Bruselas abre consulta sobre el ómnibus de simplificación del transporte por carretera"
+  },
+  {
+   "id": "los-sindicatos-del-transporte-por-carretera-no-descartan-una-h7g4",
+   "titulo": "Los sindicatos del transporte por carretera no descartan una huelga indefinida por la jubilación anticipada"
+  },
+  {
+   "id": "el-supremo-fija-como-reclamar-al-estado-el-tramo-autonomico-7z0b",
+   "titulo": "El Supremo fija cómo reclamar al Estado el tramo autonómico del gasóleo: habrá que probar el daño real"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Empresas de autobús y autocar, transportistas y cargadores que pagan peaje, y administraciones con contratos que lo incluyen en el precio.",
  "review_note": "Rutinaria: dos medios de confianza que coinciden en todos los porcentajes y citan la nota del Ministerio, y las normas leídas en el BOE. Precisa con el dato oficial un cálculo propio de ayer sobre la AP-9.",

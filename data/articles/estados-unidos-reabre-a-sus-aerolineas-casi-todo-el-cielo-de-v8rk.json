@@ -66,6 +66,20 @@
  "published_at": "2026-12-30T06:39:00+01:00",
  "published_time": "06:39",
  "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "nueva-zelanda-pide-a-la-easa-que-obligue-a-sustituir-el-inte-t4zk",
+   "titulo": "Nueva Zelanda pide a la EASA que obligue a sustituir el interruptor de fuego de motor de 13.651 Airbus"
+  },
+  {
+   "id": "la-faa-prorroga-hasta-manana-el-cierre-del-este-de-cuba-n6kx",
+   "titulo": "Estados Unidos prorroga hasta mañana el cierre aéreo del este de Cuba y Copa vuelve solo de día"
+  },
+  {
+   "id": "las-aerolineas-europeas-aplazan-a-enero-la-vuelta-a-riad-v4mk",
+   "titulo": "Las aerolíneas europeas aplazan a enero la vuelta a Riad y dejan Dubái a medias hasta marzo"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Aerolíneas con rutas al Caribe, responsables de seguridad operacional, agencias de viajes, aseguradoras de aviación y pasajeros con billete a La Habana.",
  "review_note": "Rutinaria: aviso de la FAA y boletín de la EASA leídos en su origen; la cancelación de Air Europa, por un medio especializado que cita a la compañía y por su página de avisos. No atribuye conductas indebidas a nadie.",

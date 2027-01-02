@@ -12,6 +12,8 @@
  "doc_ref": "BOE-B-2026-36702",
  "event_date": "2026-11-10",
  "featured": 0,
+ "fecha_limite": "2026-12-14",
+ "fiabilidad": "primaria",
  "firma_motivo": "las noticias las firma la redacción",
  "geo": {
   "lat": 43.5357,
@@ -20,6 +22,8 @@
  },
  "id": "adif-licita-por-1-73-millones-el-proyecto-del-tunel-v8dv",
  "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
  "key_data": [
   {
    "label": "Valor estimado",
@@ -55,7 +59,11 @@
  "key_fact": "1.729.830 € de valor estimado y 30 meses de plazo (BOE-B-2026-36702)",
  "kicker": "Licitaciones · Ferrocarril",
  "kind": "noticia",
+ "medio": "tierra",
  "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
  "next": "Ofertas hasta las 13:00 del 14 de diciembre de 2026; apertura económica el 11 de febrero de 2027; después, adjudicación, formalización y 30 meses de redacción; en paralelo, las obras de la fase 1 de la estación intermodal, con anualidades hasta 2029.",
  "published_at": "2026-11-12T07:40:24+01:00",
  "published_time": "07:40",
@@ -65,6 +73,7 @@
  "review_note": "Rutinaria: se apoya en cuatro documentos del BOE leídos en esta sesión (licitación, convenio de 2026, estudio informativo y declaración ambiental de 2022) y en dos leyes; no atribuye conductas a nadie.",
  "risk": "rutinaria",
  "section": "licitaciones",
+ "seo_title": "Adif licita el proyecto del túnel ferroviario de Gijón",
  "sources": [
   {
    "accessed": "2026-11-12",
@@ -168,15 +177,7 @@
    "text": "Apertura de las ofertas económicas"
   }
  ],
- "title": "Adif licita por 1,73 millones el proyecto del túnel ferroviario de Gijón y las estaciones de Bibio y Viesques",
- "why": "Es el contrato que permitirá licitar después la obra del túnel y de dos estaciones urbanas en Gijón, la parte ferroviaria de una integración que acumula convenios desde 2019 y un estudio informativo aprobado en 2022.",
  "tipo_contenido": "noticia",
- "medio": "tierra",
- "modos": [
-  "tren-viajeros"
- ],
- "importancia_agente": 3,
- "fiabilidad": "primaria",
- "fecha_limite": "2026-12-14",
- "importancia": 3
+ "title": "Adif licita por 1,73 millones el proyecto del túnel ferroviario de Gijón y las estaciones de Bibio y Viesques",
+ "why": "Es el contrato que permitirá licitar después la obra del túnel y de dos estaciones urbanas en Gijón, la parte ferroviaria de una integración que acumula convenios desde 2019 y un estudio informativo aprobado en 2022."
 }

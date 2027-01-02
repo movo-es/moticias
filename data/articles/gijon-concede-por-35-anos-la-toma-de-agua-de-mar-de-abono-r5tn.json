@@ -45,6 +45,20 @@
  "published_at": "2026-12-25T08:24:33+01:00",
  "published_time": "08:24",
  "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "barcelona-busca-socio-para-electrificar-los-muelles-c4zn",
+   "titulo": "El puerto de Barcelona busca un socio privado para dar electricidad a los buques durante 30 años"
+  },
+  {
+   "id": "valenciaport-licita-plataforma-pcs-2027-2029",
+   "titulo": "Valencia licita por 7,9 millones la explotación de su plataforma ValenciaportPCS para 2027-2029"
+  },
+  {
+   "id": "cada-puerto-su-enchufe-4sax",
+   "titulo": "Cada puerto, su enchufe"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Empresas energéticas e industriales de Asturias, promotores de hidrógeno en suelo portuario, autoridades portuarias y concesionarios de El Musel.",
  "review_note": "Rutinaria: dos medios que coinciden en titular, plazo y objeto; no se localizó la nota del puerto ni el anuncio en el BOE y la pieza lo dice.",

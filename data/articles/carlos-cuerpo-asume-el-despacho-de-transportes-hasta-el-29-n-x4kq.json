@@ -8,6 +8,8 @@
  "doc_ref": "BOE-A-2026-23172",
  "event_date": "2026-11-04",
  "featured": 0,
+ "fecha_limite": "2026-11-06",
+ "fiabilidad": "primaria",
  "geo": {
   "lat": 40.4437,
   "lon": -3.737,
@@ -22,6 +24,8 @@
   "source": "https://www.flickr.com/photos/29688980@N06/3743585364",
   "src": "img/b-b6e41ac0aea2acd271a97527cf2f1112.jpg"
  },
+ "importancia": 4,
+ "importancia_agente": 4,
  "key_data": [
   {
    "label": "Cese del ministro",
@@ -62,6 +66,11 @@
  "key_fact": "Real Decreto 975/2026: suplencia para el despacho ordinario, sin plazo en el texto; La Moncloa lo limita al 29 de noviembre",
  "kicker": "Gobierno · Política de transportes",
  "kind": "noticia",
+ "medio": "varios",
+ "modo": "transversal",
+ "modos": [
+  "tren-viajeros"
+ ],
  "next": "El 10 de noviembre vence la limitación de precios para los servicios afectados por el corte, prorrogable por acuerdo del Consejo de Ministros. El 12 termina la audiencia pública del Reglamento del Sector Ferroviario. Hay paros convocados en Ouigo (6 y 9), Renfe (10 y 12) y Adif (17). El 29 de noviembre se celebran las elecciones y desde el 30 el Gobierno estará en funciones. Queda por designar al presidente de Adif.",
  "published_at": "2026-11-05T07:03:00+01:00",
  "published_time": "07:03",
@@ -69,6 +78,8 @@
  "relevance": "ALTA",
  "relevance_for": "Operadores ferroviarios pendientes de la reapertura del corredor Madrid–Andalucía; empresas con expedientes, licitaciones o autorizaciones en trámite en el Ministerio, Adif, Renfe y las autoridades portuarias; comunidades autónomas con convenios y traspasos abiertos; sindicatos con huelgas convocadas; asociaciones que han presentado alegaciones al Reglamento del Sector Ferroviario; aerolíneas y operadores de autobús afectados por el tope de precios.",
  "section": "regulacion",
+ "seo_description": "Carlos Cuerpo suple a Óscar Puente en el Ministerio de Transportes: hereda la alta velocidad cortada, Adif sin presidente y huelgas convocadas",
+ "seo_title": "Transportes: Carlos Cuerpo suple a Óscar Puente tras su cese",
  "sources": [
   {
    "accessed": "2026-11-05",
@@ -167,6 +178,8 @@
    "url": "https://www.libertaddigital.com/libremercado/2026-11-04/huelgas-en-renfe-ouigo-y-adif-el-colapso-ferroviario-se-traslada-a-las-vias-en-noviembre-7486599/"
   }
  ],
+ "status": "publicado",
+ "submodo": "transversal",
  "subsector": "transversal",
  "subtitle": "El BOE extraordinario del 4 de noviembre publica los reales decretos 974 y 975/2026: el vicepresidente primero conserva Economía y recibe un ministerio con la alta velocidad cortada, Adif sin presidente y huelgas convocadas desde el día 6",
  "summary": "El Boletín Oficial del Estado publicó el 4 de noviembre, en edición extraordinaria, el cese de Óscar Puente como ministro de Transportes y Movilidad Sostenible y el encargo a Carlos Cuerpo, vicepresidente primero y ministro de Economía, del despacho ordinario del departamento. La fórmula es la suplencia del artículo 13.2 de la Ley del Gobierno, no un nombramiento. La Moncloa sitúa el encargo hasta las elecciones del 29 de noviembre. Cuerpo hereda el corte de la alta velocidad Madrid–Andalucía, la vacante en la presidencia de Adif, un calendario de huelgas y un tope de precios que vence el 10 de noviembre.",
@@ -177,6 +190,15 @@
   "Ley del Gobierno",
   "Adif",
   "elecciones 29-N"
+ ],
+ "temas": [
+  "regulacion",
+  "infraestructuras"
+ ],
+ "territorios": [
+  "andalucia",
+  "madrid",
+  "estado"
  ],
  "timeline": [
   {
@@ -220,27 +242,7 @@
    "text": "El Gobierno pasa a estar en funciones (artículo 21 de la Ley 50/1997)"
   }
  ],
- "title": "Carlos Cuerpo asume el despacho de Transportes hasta el 29-N tras el cese de Óscar Puente",
- "why": "El ministerio con más exposición del momento queda en régimen de suplencia durante veinticinco días, con las Cortes disueltas y sin posibilidad de tramitar leyes. La fórmula elegida —despacho ordinario, sin plazo en el real decreto— permite gestionar la crisis pero aplaza las decisiones de orientación. En ese intervalo vencen el tope de precios del Real Decreto-ley 32/2026, la audiencia del reglamento ferroviario y varias convocatorias de huelga, y hay que proponer al Consejo de Ministros un presidente para Adif.",
- "modo": "transversal",
- "submodo": "transversal",
- "temas": [
-  "regulacion",
-  "infraestructuras"
- ],
- "territorios": [
-  "andalucia",
-  "madrid",
-  "estado"
- ],
  "tipo_contenido": "noticia",
- "status": "publicado",
- "medio": "varios",
- "modos": [
-  "tren-viajeros"
- ],
- "importancia_agente": 4,
- "fiabilidad": "primaria",
- "fecha_limite": "2026-11-06",
- "importancia": 4
+ "title": "Carlos Cuerpo asume el despacho de Transportes hasta el 29-N tras el cese de Óscar Puente",
+ "why": "El ministerio con más exposición del momento queda en régimen de suplencia durante veinticinco días, con las Cortes disueltas y sin posibilidad de tramitar leyes. La fórmula elegida —despacho ordinario, sin plazo en el real decreto— permite gestionar la crisis pero aplaza las decisiones de orientación. En ese intervalo vencen el tope de precios del Real Decreto-ley 32/2026, la audiencia del reglamento ferroviario y varias convocatorias de huelga, y hay que proponer al Consejo de Ministros un presidente para Adif."
 }

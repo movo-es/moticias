@@ -60,6 +60,20 @@
  "published_at": "2026-12-25T10:19:30+01:00",
  "published_time": "10:19",
  "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "tarragona-estrena-la-nueva-red-de-autobuses-de-la-emt-w5kd",
+   "titulo": "Tarragona estrena la nueva red de autobuses de la EMT, con cuatro líneas fusionadas en dos"
+  },
+  {
+   "id": "tmb-estrena-en-la-linea-150-el-primero-de-sus-24-articulados-m6rj",
+   "titulo": "TMB estrena en la línea 150 el primero de sus 24 articulados eléctricos de BYD y Castrosua"
+  },
+  {
+   "id": "siete-sindicatos-convocan-huelga-indefinida-en-el-autobus-y-h8c2",
+   "titulo": "Siete sindicatos convocan huelga indefinida en el autobús y el camión desde el 15 de enero"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Operadores de autobús interurbano, administraciones que planifican líneas exprés, ayuntamientos del Baix Empordà y centros de trabajo y estudio de Girona.",
  "review_note": "Rutinaria: tres medios que coinciden en los 26 viajes nuevos; el paso de 6 a 32, las plazas y los viajeros, en uno solo y atribuidos. La nota de la Generalitat existe pero no se pudo abrir, y la pieza lo dice.",

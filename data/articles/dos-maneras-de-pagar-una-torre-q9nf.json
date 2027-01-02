@@ -72,6 +72,20 @@
  "published_at": "2027-01-01T06:31:34+01:00",
  "published_time": "06:31",
  "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "aena-licita-cinco-obras-por-1008-millones-en-barajas-t4k7",
+   "titulo": "Aena aprueba licitar cinco obras por 1.008 millones para ampliar Barajas, algo más de la mitad en la T4"
+  },
+  {
+   "id": "aena-vuelve-a-licitar-tenerife-sur-por-580-millones-q8wz",
+   "titulo": "Aena vuelve a licitar Tenerife Sur por 580 millones, un 25 % más, y saca a concurso Lanzarote por 248,5"
+  },
+  {
+   "id": "enaire-seguira-en-las-21-torres-de-aena-hasta-2031-sin-concu-p4xd",
+   "titulo": "Enaire seguirá en las 21 torres de Aena hasta 2031 por un máximo de 621,8 millones, sin concurso"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Aerolíneas, gestores de aeropuertos, proveedores de control aéreo y responsables públicos de la contratación.",
  "review_note": "Crítica por prudencia: juzga un contrato entre Aena y su accionista mayoritario y cita un conflicto laboral con nombre. Seis de las ocho fuentes son oficiales.",

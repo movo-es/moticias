@@ -75,13 +75,27 @@
  "published_at": "2027-01-01T18:30:16+01:00",
  "published_time": "18:30",
  "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "el-autobus-vive-de-prorroga-ezu2",
+   "titulo": "El autobús vive de prórroga"
+  },
+  {
+   "id": "lo-previsible-en-dos-lotes-fm46",
+   "titulo": "Lo previsible, en dos lotes"
+  },
+  {
+   "id": "la-concesion-no-se-defiende-en-abstracto-k8vb",
+   "titulo": "La concesión no se defiende en abstracto"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Responsables de contratación y movilidad de ayuntamientos y comunidades, operadores de autobús grandes y medianos, asesorías de contratación pública y autoridades de competencia.",
  "review_note": "Rutinaria: análisis con informes oficiales de la OIReScon y la CNMC y la Ley 9/2017, leídos el 1-1-2027. No atribuye conductas indebidas a nadie con nombre; declara la relación con Movenbus.",
  "risk": "rutinaria",
  "scope": "Autobús y carretera",
  "section": "analisis",
- "seo_description": "El 41,93 % de los contratos públicos de 2025 tuvo un solo licitador. Qué frena la competencia en el autobús según la CNMC y qué puede cambiar una administración.",
+ "seo_description": "Concursos de autobús en España: la CNMC señala qué frena la competencia (falta de lotes, solvencia, datos, duración) y qué puede cambiar la administración",
  "seo_title": "Concursos de autobús: qué frena la competencia",
  "sources": [
   {

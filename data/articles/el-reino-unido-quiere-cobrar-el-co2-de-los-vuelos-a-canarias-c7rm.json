@@ -1,102 +1,85 @@
 {
- "id": "el-reino-unido-quiere-cobrar-el-co2-de-los-vuelos-a-canarias-c7rm",
- "date": "2026-12-30",
- "published_at": "2026-12-30T08:24:00+01:00",
- "published_time": "08:24",
- "status": "publicado",
- "kind": "noticia",
- "tipo_contenido": "noticia",
- "origen": "gestor",
+ "actors": "Gobierno del Reino Unido, Comisión Europea, aerolíneas con vuelos entre el Reino Unido y Canarias, navieras y Gobierno de Canarias.",
+ "amount": null,
  "author": "G. Jordan",
  "author_role": "Redactor responsable",
- "featured": 0,
- "campaign": null,
- "deadline": null,
- "fecha_limite": null,
- "doc_ref": null,
- "amount": null,
  "authority": null,
- "reg_kind": null,
- "event_date": null,
- "risk": "rutinaria",
- "taxonomia_manual": true,
- "image": {
-  "alt": "Vista del aeropuerto de Lanzarote, con las pistas y el mar al fondo (imagen de archivo)",
-  "src": "img/b-5252334815507d129dc3ef16c21c4c1c.jpg",
-  "credit": "Andy_Mitchell_UK",
-  "source": "https://www.flickr.com/photos/19229064@N00/3229682986",
-  "license": "CC BY-SA 2.0"
- },
- "title": "El Reino Unido prevé cobrar el CO2 de los vuelos a Canarias desde 2028",
+ "body_md": "Los vuelos del Reino Unido a Canarias entrarán en el mercado de carbono británico en 2028 si sale adelante el acuerdo que lo conecta con el europeo. El Gobierno británico lo recoge en su [explicación del acuerdo](https://www.gov.uk/government/publications/uk-eu-linking-agreement-explainer/uk-eu-linking-agreement-explainer), publicada el 20 de noviembre y actualizada el 15 de diciembre: la ampliación alcanza a los vuelos con las regiones ultraperiféricas de la UE y al transporte marítimo internacional.\n\nLa UE ya aplica su mercado a los vuelos en sentido contrario, de esas regiones al Reino Unido. Londres haría lo mismo con la ida: la aerolínea tendría que entregar derechos por el CO2 que emite. El documento habla de regiones ultraperiféricas en general. Canarias, Madeira y Azores [estaban fuera del sistema británico](https://londonlovesbusiness.com/winter-sun-holiday-shock-labours-carbon-tax-threatens-to-drive-up-flights-to-the-canaries/) desde la salida del Reino Unido de la UE.\n\n## La mitad de cada viaje por mar\n\nEn el mar, el sistema británico sumará el 50 % de las emisiones de los viajes internacionales desde el 1 de enero de 2028. Afecta a los buques de 5.000 toneladas de arqueo bruto o más. Los trayectos nacionales [ya pagan desde el 1 de julio de 2026](https://www.gov.uk/government/publications/uk-eu-linking-agreement-explainer/uk-eu-linking-agreement-explainer).\n\nEl primer plazo en el que servirán los derechos de los dos mercados será [el 30 de septiembre de 2028](https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-explainer-ets-linking-html).\n\n## Falta la firma\n\nLa fecha de 2028 es un objetivo. El [borrador del texto legal](https://www.gov.uk/government/publications/uk-eu-linking-agreement-explainer/uk-eu-linking-agreement-explainer) se publicó el 27 de noviembre, y Londres cuenta con [aprobar las leyes necesarias en 2027](https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-explainer-ets-linking-html). El despacho Herbert Smith Freehills Kramer recuerda que el texto está [pendiente de revisión jurídica, firma y ratificación](https://www.hsfkramer.com/insights/2026-12/the-uk-eu-ets-linking-agreement).\n\n## Lo que no cambia en el lado europeo\n\nLa UE no cobra por los vuelos entre una región ultraperiférica y su propio país [hasta finales de 2030](https://eur-lex.europa.eu/eli/dir/2003/87/2024-03-01/eng/pdf). En julio, la Comisión [propuso alargarlo hasta 2035](https://europa.eu/newsroom/ecpc-failover/pdf/qanda-26-1598_en.pdf), y la propuesta [debe pasar por el Consejo y el Parlamento Europeo](https://www3.gobiernodecanarias.org/noticias/clavijo-celebra-que-bruselas-prorrogue-hasta-2035-la-exencion-rup-en-los-ets/). Esa excepción no alcanza a los vuelos con el Reino Unido.\n\n## El precio del billete\n\nNo hay una cifra oficial por pasajero. La red de agencias británica Advantage Travel Partnership espera que suban las tarifas; el Gobierno británico cree que el efecto [será insignificante](https://londonlovesbusiness.com/winter-sun-holiday-shock-labours-carbon-tax-threatens-to-drive-up-flights-to-the-canaries/).\n",
+ "campaign": null,
+ "date": "2026-12-30",
+ "deadline": null,
+ "doc_ref": null,
  "encargo_gestor": 182,
- "kicker": "Emisiones · Aviación y mar",
- "section": "regulacion",
- "subsector": "multimodal",
- "medio": "varios",
- "modo": "aire",
- "submodo": "aerolineas",
- "modos": [
-  "aerolineas"
- ],
- "temas": [
-  "regulacion"
- ],
- "territorios": [
-  "canarias",
-  "ue"
- ],
- "importancia": 4,
- "importancia_agente": 4,
- "relevance": "ALTA",
+ "event_date": null,
+ "featured": 0,
+ "fecha_limite": null,
  "fiabilidad": "primaria",
  "geo": {
   "lat": 28.95,
   "lon": -13.61,
   "place": "Aeropuerto de Lanzarote, Canarias"
  },
- "subtitle": "El acuerdo con la UE para unir los mercados de carbono incluye también la mitad de las emisiones de los viajes marítimos internacionales; falta firmarlo y aprobar las leyes",
- "summary": "El mercado de carbono británico se extenderá desde 2028 a los vuelos del Reino Unido a las regiones ultraperiféricas de la UE, entre ellas Canarias, y a la mitad de las emisiones de los viajes marítimos internacionales. Es un acuerdo con texto en borrador: faltan la firma y las leyes.",
- "key_fact": "Desde 2028, los vuelos del Reino Unido a Canarias entrarían en el mercado de carbono británico",
- "body_md": "Los vuelos del Reino Unido a Canarias entrarán en el mercado de carbono británico en 2028 si sale adelante el acuerdo que lo conecta con el europeo. El Gobierno británico lo recoge en su [explicación del acuerdo](https://www.gov.uk/government/publications/uk-eu-linking-agreement-explainer/uk-eu-linking-agreement-explainer), publicada el 20 de noviembre y actualizada el 15 de diciembre: la ampliación alcanza a los vuelos con las regiones ultraperiféricas de la UE y al transporte marítimo internacional.\n\nLa UE ya aplica su mercado a los vuelos en sentido contrario, de esas regiones al Reino Unido. Londres haría lo mismo con la ida: la aerolínea tendría que entregar derechos por el CO2 que emite. El documento habla de regiones ultraperiféricas en general. Canarias, Madeira y Azores [estaban fuera del sistema británico](https://londonlovesbusiness.com/winter-sun-holiday-shock-labours-carbon-tax-threatens-to-drive-up-flights-to-the-canaries/) desde la salida del Reino Unido de la UE.\n\n## La mitad de cada viaje por mar\n\nEn el mar, el sistema británico sumará el 50 % de las emisiones de los viajes internacionales desde el 1 de enero de 2028. Afecta a los buques de 5.000 toneladas de arqueo bruto o más. Los trayectos nacionales [ya pagan desde el 1 de julio de 2026](https://www.gov.uk/government/publications/uk-eu-linking-agreement-explainer/uk-eu-linking-agreement-explainer).\n\nEl primer plazo en el que servirán los derechos de los dos mercados será [el 30 de septiembre de 2028](https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-explainer-ets-linking-html).\n\n## Falta la firma\n\nLa fecha de 2028 es un objetivo. El [borrador del texto legal](https://www.gov.uk/government/publications/uk-eu-linking-agreement-explainer/uk-eu-linking-agreement-explainer) se publicó el 27 de noviembre, y Londres cuenta con [aprobar las leyes necesarias en 2027](https://www.gov.uk/government/publications/ukeu-summit-2026-key-documents/uk-eu-summit-2026-explainer-ets-linking-html). El despacho Herbert Smith Freehills Kramer recuerda que el texto está [pendiente de revisión jurídica, firma y ratificación](https://www.hsfkramer.com/insights/2026-12/the-uk-eu-ets-linking-agreement).\n\n## Lo que no cambia en el lado europeo\n\nLa UE no cobra por los vuelos entre una región ultraperiférica y su propio país [hasta finales de 2030](https://eur-lex.europa.eu/eli/dir/2003/87/2024-03-01/eng/pdf). En julio, la Comisión [propuso alargarlo hasta 2035](https://europa.eu/newsroom/ecpc-failover/pdf/qanda-26-1598_en.pdf), y la propuesta [debe pasar por el Consejo y el Parlamento Europeo](https://www3.gobiernodecanarias.org/noticias/clavijo-celebra-que-bruselas-prorrogue-hasta-2035-la-exencion-rup-en-los-ets/). Esa excepción no alcanza a los vuelos con el Reino Unido.\n\n## El precio del billete\n\nNo hay una cifra oficial por pasajero. La red de agencias británica Advantage Travel Partnership espera que suban las tarifas; el Gobierno británico cree que el efecto [será insignificante](https://londonlovesbusiness.com/winter-sun-holiday-shock-labours-carbon-tax-threatens-to-drive-up-flights-to-the-canaries/).\n",
- "actors": "Gobierno del Reino Unido, Comisión Europea, aerolíneas con vuelos entre el Reino Unido y Canarias, navieras y Gobierno de Canarias.",
- "relevance_for": "Aerolíneas y turoperadores con programación británica en Canarias, navieras con escalas en puertos del Reino Unido, destinos turísticos y responsables de emisiones.",
- "why": "Los vuelos desde el Reino Unido a Canarias pasarían a pagar por su CO2, y las navieras tendrían que contar con un segundo mercado, conectado con el europeo, en cada viaje internacional a un puerto británico.",
- "next": "El acuerdo tiene que firmarse y ratificarse, y el Reino Unido prevé aprobar sus leyes en 2027. Los dos lados quieren que la conexión funcione desde el 1 de enero de 2028.",
+ "id": "el-reino-unido-quiere-cobrar-el-co2-de-los-vuelos-a-canarias-c7rm",
+ "image": {
+  "alt": "Vista del aeropuerto de Lanzarote, con las pistas y el mar al fondo (imagen de archivo)",
+  "credit": "Andy_Mitchell_UK",
+  "license": "CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/19229064@N00/3229682986",
+  "src": "img/b-5252334815507d129dc3ef16c21c4c1c.jpg"
+ },
+ "importancia": 4,
+ "importancia_agente": 4,
  "key_data": [
   {
    "label": "Vuelos a regiones ultraperiféricas",
-   "value": "Desde 2028",
-   "source": "Gobierno británico, 15-12-2026"
+   "source": "Gobierno británico, 15-12-2026",
+   "value": "Desde 2028"
   },
   {
    "label": "Viajes marítimos internacionales",
-   "value": "50 % de las emisiones, desde el 1-1-2028",
-   "source": "Gobierno británico, 15-12-2026"
+   "source": "Gobierno británico, 15-12-2026",
+   "value": "50 % de las emisiones, desde el 1-1-2028"
   },
   {
    "label": "Primer plazo con derechos de los dos mercados",
-   "value": "30-09-2028",
-   "source": "Gobierno británico, 20-11-2026"
+   "source": "Gobierno británico, 20-11-2026",
+   "value": "30-09-2028"
   }
  ],
- "timeline": [
+ "key_fact": "Desde 2028, los vuelos del Reino Unido a Canarias entrarían en el mercado de carbono británico",
+ "kicker": "Emisiones · Aviación y mar",
+ "kind": "noticia",
+ "medio": "varios",
+ "modo": "aire",
+ "modos": [
+  "aerolineas"
+ ],
+ "next": "El acuerdo tiene que firmarse y ratificarse, y el Reino Unido prevé aprobar sus leyes en 2027. Los dos lados quieren que la conexión funcione desde el 1 de enero de 2028.",
+ "origen": "gestor",
+ "published_at": "2026-12-30T08:24:00+01:00",
+ "published_time": "08:24",
+ "reg_kind": null,
+ "relacionadas": [
   {
-   "date": "2026-11-20",
-   "text": "El Reino Unido y la UE anuncian el acuerdo"
+   "id": "el-carbono-se-mide-en-kilometros-ed2j",
+   "titulo": "El carbono se mide en kilómetros"
   },
   {
-   "date": "2026-11-27",
-   "text": "Se publica el borrador del texto legal"
+   "id": "el-real-decreto-ley-41-2026-lleva-el-comercio-de-emisiones-a-8pjg",
+   "titulo": "El Real Decreto-ley 41/2026 lleva el comercio de emisiones a navieras, aerolíneas y combustibles de carretera"
   },
   {
-   "date": "2028-01-01",
-   "text": "Fecha prevista de aplicación"
-  },
-  {
-   "date": "2028-09-30",
-   "text": "Primer plazo de entrega con derechos de los dos mercados"
+   "id": "descuentos-de-2027-el-boe-fija-un-20-en-abonos-un-50-joven-y-irhb",
+   "titulo": "Descuentos de 2027: el BOE fija un 20 % en abonos, un 50 % joven y 639 millones para comunidades y municipios"
   }
  ],
+ "relevance": "ALTA",
+ "relevance_for": "Aerolíneas y turoperadores con programación británica en Canarias, navieras con escalas en puertos del Reino Unido, destinos turísticos y responsables de emisiones.",
+ "review_note": "El alcance, los porcentajes y las fechas proceden de los dos documentos del Gobierno británico. El primero no nombra a Canarias, que es una de las regiones ultraperiféricas de la UE. El estado del texto legal se apoya en el análisis de un despacho de abogados, y las reacciones, en un medio británico.",
+ "risk": "rutinaria",
+ "section": "regulacion",
+ "seo_description": "El mercado de carbono británico incluirá desde 2028 los vuelos a Canarias y la mitad de las emisiones de los viajes marítimos internacionales. Qué falta.",
+ "seo_title": "Reino Unido: el CO2 de los vuelos a Canarias, desde 2028",
  "sources": [
   {
    "accessed": "2026-12-30",
@@ -155,6 +138,11 @@
    "url": "https://londonlovesbusiness.com/winter-sun-holiday-shock-labours-carbon-tax-threatens-to-drive-up-flights-to-the-canaries/"
   }
  ],
+ "status": "publicado",
+ "submodo": "aerolineas",
+ "subsector": "multimodal",
+ "subtitle": "El acuerdo con la UE para unir los mercados de carbono incluye también la mitad de las emisiones de los viajes marítimos internacionales; falta firmarlo y aprobar las leyes",
+ "summary": "El mercado de carbono británico se extenderá desde 2028 a los vuelos del Reino Unido a las regiones ultraperiféricas de la UE, entre ellas Canarias, y a la mitad de las emisiones de los viajes marítimos internacionales. Es un acuerdo con texto en borrador: faltan la firma y las leyes.",
  "tags": [
   "Canarias",
   "Reino Unido",
@@ -163,7 +151,33 @@
   "regiones ultraperiféricas",
   "transporte marítimo"
  ],
- "seo_title": "Reino Unido: el CO2 de los vuelos a Canarias, desde 2028",
- "seo_description": "El mercado de carbono británico incluirá desde 2028 los vuelos a Canarias y la mitad de las emisiones de los viajes marítimos internacionales. Qué falta.",
- "review_note": "El alcance, los porcentajes y las fechas proceden de los dos documentos del Gobierno británico. El primero no nombra a Canarias, que es una de las regiones ultraperiféricas de la UE. El estado del texto legal se apoya en el análisis de un despacho de abogados, y las reacciones, en un medio británico."
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion"
+ ],
+ "territorios": [
+  "canarias",
+  "ue"
+ ],
+ "timeline": [
+  {
+   "date": "2026-11-20",
+   "text": "El Reino Unido y la UE anuncian el acuerdo"
+  },
+  {
+   "date": "2026-11-27",
+   "text": "Se publica el borrador del texto legal"
+  },
+  {
+   "date": "2028-01-01",
+   "text": "Fecha prevista de aplicación"
+  },
+  {
+   "date": "2028-09-30",
+   "text": "Primer plazo de entrega con derechos de los dos mercados"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "El Reino Unido prevé cobrar el CO2 de los vuelos a Canarias desde 2028",
+ "why": "Los vuelos desde el Reino Unido a Canarias pasarían a pagar por su CO2, y las navieras tendrían que contar con un segundo mercado, conectado con el europeo, en cada viaje internacional a un puerto británico."
 }

@@ -53,6 +53,20 @@
  "published_at": "2026-12-30T08:24:00+01:00",
  "published_time": "08:24",
  "reg_kind": null,
+ "relacionadas": [
+  {
+   "id": "ugt-entra-en-las-ayudas-a-la-formacion-del-transporte-y-fena-c5vk",
+   "titulo": "UGT entra con 313.945 euros en las ayudas a la formación del transporte y Fenadismer pierde más de la mitad"
+  },
+  {
+   "id": "siete-sindicatos-convocan-huelga-indefinida-en-el-autobus-y-h8c2",
+   "titulo": "Siete sindicatos convocan huelga indefinida en el autobús y el camión desde el 15 de enero"
+  },
+  {
+   "id": "la-mediacion-acaba-sin-acuerdo-y-ccoo-mantiene-la-huelga-del-84y2",
+   "titulo": "La mediación acaba sin acuerdo y CCOO mantiene la huelga del 23 y 24 de diciembre en la carretera"
+  }
+ ],
  "relevance": "MEDIA",
  "relevance_for": "Empresas de transporte de mercancías, autónomos del camión, cargadores y operadores logísticos que negocian tarifas para 2027.",
  "review_note": "Las cifras son del Observatorio de Costes del Ministerio de Transportes con datos de octubre de 2026. No hemos podido abrir el documento original: las tomamos de tres medios que coinciden y que recogen el mismo aviso de FVET.",

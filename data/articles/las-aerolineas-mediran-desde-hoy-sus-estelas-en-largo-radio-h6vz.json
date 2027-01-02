@@ -57,6 +57,20 @@
  "published_at": "2027-01-01T06:29:26+01:00",
  "published_time": "06:29",
  "reg_kind": "reglamento",
+ "relacionadas": [
+  {
+   "id": "la-exencion-de-carbono-de-los-vuelos-fuera-del-eee-caduca-z4kd",
+   "titulo": "La exención de carbono de los vuelos a terceros países caduca el día 31 sin prórroga aprobada"
+  },
+  {
+   "id": "aire-puente-aereo-madrid-andalucia-urda",
+   "titulo": "Las aerolíneas sustituyen al AVE con Andalucía y el Gobierno topa los precios"
+  },
+  {
+   "id": "reglamento-2026-2202-derechos-pasajeros-aereos-cuenta-atras",
+   "titulo": "Reglamento (UE) 2026/2202: un año para adaptar la reforma de los derechos aéreos"
+  }
+ ],
  "relevance": "ALTA",
  "relevance_for": "Aerolíneas con rutas de largo radio, sus departamentos de emisiones y verificadores, y aeropuertos con tráfico intercontinental.",
  "review_note": "Rutinaria: reglamento europeo y página oficial del Ministerio; las posturas de la IATA y de la organización ecologista, de sus documentos.",
