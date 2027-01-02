@@ -1,0 +1,159 @@
+{
+ "actors": "El Parlamento Europeo y el Consejo, que aprobaron la norma; la Agencia Tributaria, autoridad competente en España; los puertos y plantas de Bilbao y Mugardos; Naturgy, con contrato de suministro desde Yamal; y las navieras de los metaneros.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "authority": "Parlamento Europeo y Consejo",
+ "body_md": "La Unión Europea ya no admite gas natural licuado (GNL) ruso, tampoco el de los contratos de más de un año. La excepción que los protegía terminó con 2026: el [Reglamento (UE) 2026/261](https://www.boe.es/doue/2026/261/L00001-00025.pdf) les aplica la prohibición desde el 1 de enero de 2027. Los contratos de hasta un año habían perdido la suya el 25 de abril.\n\nPara España es un asunto de puertos, porque todo el gas ruso llegaba por barco. Entre enero y noviembre de 2026 fueron 47.821 GWh, el 14,1 % del gas que recibió el país, según datos de Enagás que [cita Roams](https://roams.es/actualidad/energia/espana-perdera-enero-tercer-proveedor-gas-aporta-14-suministro/).\n\n## Bilbao y Mugardos\n\nCinco metaneros procedentes de la planta rusa de Yamal, en el Ártico, descargaron en España en diciembre, [según El Periódico de la Energía](https://elperiodicodelaenergia.com/el-ultimo-gas-del-artico-ruso-llega-a-bilbao-cinco-metaneros-de-yamal-han-atracado-en-espana-en-diciembre-antes-del-veto-europeo/): tres en Bilbao y dos en Mugardos (A Coruña). El último fue el Georgiy Ushakov, el día 28 en Bilbao, con 158.129 metros cúbicos. El medio cruza las descargas diarias de Enagás con la posición de los barcos; Enagás no publica el origen de cada cargamento.\n\nEl presidente del puerto de Bilbao, Iván Jiménez, había pedido en junio más tiempo, y la ministra Sara Aagesen lo rechazó, [según Merca2](https://www.merca2.es/2026/06/29/prohibicion-gas-ruso-puerto-bilbao-2407170/). Entre enero y mayo de 2026, el 59 % del gas que llegó a Bilbao era ruso, según la misma información.\n\n## Qué prohíbe la norma\n\n- **Importar GNL ruso**, directa o indirectamente, también si va mezclado con otro (artículo 3).\n- **No hay prórroga para los contratos largos por barco.** Los de gasoducto sí tienen más plazo: hasta el 30 de septiembre de 2027, o el 1 de noviembre si la Comisión aprecia que un país no llenará sus almacenes (artículo 4).\n- **Suspensión, solo en una emergencia declarada.** La decide la Comisión, por cuatro semanas como máximo cada vez, y solo ampara contratos de hasta un año (artículo 13).\n\nEl reglamento no sustituye a las sanciones: la prohibición del GNL que ya figura en el Reglamento 833/2014 se aplica por separado (artículo 14).\n\n## Qué cambia en el muelle\n\nEl trámite alcanza también al gas que no es ruso. En España autoriza la Aduana, [según la nota de la Agencia Tributaria](https://sede.agenciatributaria.gob.es/static_files/Sede/Tema/Aduanas/Notas_info/NI_2026/NInf_06_26.pdf). Quien importe gas de otro país debe demostrar dónde se produjo, cinco días hábiles antes de que entre en la Unión. Están exentos los cargamentos de Argelia, Catar, Estados Unidos, Nigeria, Noruega y Reino Unido, según la lista de esa nota, de febrero de 2026.\n\nCada país fija las multas. La máxima para una empresa no puede quedar por debajo del 3,5 % de su facturación mundial, de 40 millones de euros o del 300 % del valor de la operación (artículo 8).\n\n## Lo que hay que vigilar\n\n**El contrato de Naturgy.** La compañía tiene comprometidos 38 TWh al año de Yamal hasta 2041, con obligación de pago aunque no retire el gas, según Roams. El mismo medio recoge que la empresa prevé poder entregarlo fuera de la Unión en 2027 si se cumplen ciertas condiciones.\n\n**Los barcos en camino.** El Vladimir Rusanov y el Nikolay Urvantsev, que descargaron en Mugardos y Bilbao en diciembre, han vuelto a cargar y tenían llegadas previstas el 4 y el 8 de enero, sin puerto declarado, según El Periódico de la Energía.",
+ "campaign": null,
+ "date": "2027-01-02",
+ "deadline": null,
+ "doc_ref": "Reglamento (UE) 2026/261",
+ "encargo_gestor": 220,
+ "event_date": "2027-01-01",
+ "featured": 0,
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 43.36,
+  "lon": -3.09,
+  "place": "Puerto de Bilbao, Zierbena"
+ },
+ "id": "la-ue-cierra-la-entrada-al-gnl-ruso-de-largo-plazo-bilbao-g7nd",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Fin de la excepción para el GNL con contrato largo",
+   "source": "Reglamento (UE) 2026/261, artículo 4.3",
+   "value": "1 de enero de 2027"
+  },
+  {
+   "label": "GNL ruso recibido por España",
+   "source": "Enagás, citado por Roams, 17-12-2026",
+   "value": "47.821 GWh de enero a noviembre de 2026, el 14,1 % del gas"
+  },
+  {
+   "label": "Metaneros del Ártico ruso en diciembre",
+   "source": "El Periódico de la Energía, 29-12-2026",
+   "value": "5: tres en Bilbao y dos en Mugardos"
+  },
+  {
+   "label": "Multa máxima a empresas",
+   "source": "Reglamento (UE) 2026/261, artículo 8",
+   "value": "Cada país debe fijarla, como mínimo, en el 3,5 % de la facturación mundial, 40 millones de euros o el 300 % de la operación"
+  }
+ ],
+ "key_fact": "1 de enero de 2027: fin de la excepción para el GNL ruso con contrato largo",
+ "kicker": "Puertos · Gas natural licuado",
+ "kind": "noticia",
+ "medio": "mar",
+ "modo": "mar",
+ "modos": [
+  "carga-maritima",
+  "puertos"
+ ],
+ "next": "Los contratos largos por gasoducto tienen de plazo hasta el 30 de septiembre de 2027, o hasta el 1 de noviembre si un país no llena sus almacenes. La Comisión solo puede suspender el veto en una emergencia, cuatro semanas cada vez.",
+ "origen": "gestor",
+ "reg_kind": "Reglamento de la UE",
+ "relevance": "MEDIA",
+ "relevance_for": "Autoridades portuarias, plantas de regasificación, navieras y consignatarios de metaneros, agentes de aduanas, comercializadoras de gas y grandes consumidores.",
+ "review_note": "Rutinaria: la norma se ha leído en el Diario Oficial y el trámite español en la nota de la Agencia Tributaria. Los volúmenes y los barcos se atribuyen al medio que los publica.",
+ "risk": "rutinaria",
+ "section": "mar",
+ "seo_description": "Qué prohíbe el Reglamento (UE) 2026/261 desde el 1 de enero de 2027, qué pasa en Bilbao y Mugardos y qué pide la Aduana a los demás cargamentos.",
+ "seo_title": "GNL ruso prohibido desde el 1 de enero: qué cambia",
+ "sources": [
+  {
+   "accessed": "2027-01-02",
+   "kind": "oficial",
+   "outlet": "Diario Oficial de la Unión Europea, en el BOE",
+   "published": "2026-02-02",
+   "title": "Reglamento (UE) 2026/261, de 26 de enero de 2026, sobre la eliminación gradual de las importaciones de gas natural ruso",
+   "url": "https://www.boe.es/doue/2026/261/L00001-00025.pdf"
+  },
+  {
+   "accessed": "2027-01-02",
+   "kind": "oficial",
+   "outlet": "Agencia Tributaria, Aduanas",
+   "published": "2026-02-19",
+   "title": "Nota informativa 06/2026 sobre la importación de gas natural",
+   "url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Tema/Aduanas/Notas_info/NI_2026/NInf_06_26.pdf"
+  },
+  {
+   "accessed": "2027-01-02",
+   "kind": "medios",
+   "outlet": "El Periódico de la Energía",
+   "published": "2026-12-29",
+   "title": "El último gas del Ártico ruso llega a Bilbao",
+   "url": "https://elperiodicodelaenergia.com/el-ultimo-gas-del-artico-ruso-llega-a-bilbao-cinco-metaneros-de-yamal-han-atracado-en-espana-en-diciembre-antes-del-veto-europeo/"
+  },
+  {
+   "accessed": "2027-01-02",
+   "kind": "medios",
+   "outlet": "Roams",
+   "published": "2026-12-17",
+   "title": "España perderá en enero a su tercer proveedor de gas",
+   "url": "https://roams.es/actualidad/energia/espana-perdera-enero-tercer-proveedor-gas-aporta-14-suministro/"
+  },
+  {
+   "accessed": "2027-01-02",
+   "kind": "medios",
+   "outlet": "Merca2",
+   "published": "2026-06-29",
+   "title": "El puerto de Bilbao pide retrasar la prohibición del gas ruso",
+   "url": "https://www.merca2.es/2026/06/29/prohibicion-gas-ruso-puerto-bilbao-2407170/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "puertos",
+ "subsector": "marítimo",
+ "subtitle": "La última excepción, la de los contratos de más de un año, acabó con 2026. España recibió de Rusia el 14,1 % de su gas entre enero y noviembre, todo por barco",
+ "summary": "Desde el 1 de enero de 2027 no puede importarse en la Unión Europea gas natural licuado ruso, tampoco con contratos de más de un año firmados antes del 17 de junio de 2025. Era la última excepción que quedaba para el gas que llega por barco. España recibió de Rusia 47.821 GWh entre enero y noviembre de 2026, el 14,1 % de su gas. En diciembre, cinco metaneros procedentes del Ártico ruso descargaron en Bilbao y Mugardos, según El Periódico de la Energía. La Aduana es la autoridad que autoriza las importaciones de gas en España.",
+ "tags": [
+  "gas natural licuado",
+  "puerto de Bilbao",
+  "Mugardos",
+  "metaneros",
+  "Reglamento 2026/261",
+  "Naturgy",
+  "sanciones a Rusia",
+  "Agencia Tributaria"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "regulacion"
+ ],
+ "territorios": [
+  "ue",
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-02-02",
+   "text": "El Diario Oficial publica el Reglamento (UE) 2026/261"
+  },
+  {
+   "date": "2026-04-25",
+   "text": "Acaba la excepción para el GNL con contratos de hasta un año"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "Descarga en Bilbao el Georgiy Ushakov"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Acaba la excepción para el GNL con contratos de más de un año"
+  },
+  {
+   "date": "2027-09-30",
+   "text": "Acaba la excepción para los contratos largos por gasoducto"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "La UE cierra la puerta al GNL ruso de largo plazo, que en diciembre aún llegaba a Bilbao y Mugardos",
+ "why": "Los puertos que recibían este gas tienen que sustituirlo por cargamentos de otros países, y a algunos de ellos se les exige ahora probar el origen.",
+ "published_at": "2027-01-02T09:31:13+01:00",
+ "published_time": "09:31"
+}

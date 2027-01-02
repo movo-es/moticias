@@ -1,0 +1,143 @@
+{
+ "actors": "Nafarbide, sociedad pública navarra de carreteras; el departamento de Cohesión Territorial; la asociación de transportistas ANET; la patronal de ingenierías Tecniberia; y el Tribunal Administrativo de Contratos Públicos de Navarra.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Nafarbide, la sociedad pública de carreteras de Navarra, se ha quedado sin uno de los concursos que necesita para cobrar a los camiones en la A-1. El departamento de Cohesión Territorial estimó un recurso de ANET, la asociación navarra de transportistas, y la convocatoria quedó anulada, [según Transporte Profesional](https://transporteprofesional.es/noticias-cetm/asociaciones-transporte/anet-navarra/item/18658-nuevo-retraso-en-los-telepeajes-a-camiones-en-navarra). El recurso se aceptó el 27 de noviembre de 2026. Ese medio no explica en qué se basaba.\n\nEs el primer telepeaje previsto en la comunidad: 14 kilómetros entre Ziordia y el límite con Gipuzkoa.\n\n## Dos recursos\n\nANET no fue la única en recurrir. Tecniberia, la patronal de las ingenierías, había reclamado ante el Tribunal Administrativo de Contratos Públicos de Navarra contra la duración del contrato de dirección de obra, y la licitación estaba suspendida.\n\nEl tribunal no llegó a decidir sobre esa duración. En su Acuerdo 124/2026, de 1 de diciembre, reconoce que Tecniberia podía reclamar, pero cierra el caso porque la convocatoria ya se había anulado por el recurso de otra asociación, [según la reseña jurídica de Umerez](https://umerez.eu/2026/12/07/resoluciones-de-la-semana-contratacin.html).\n\n## Qué había en marcha\n\nEn septiembre salió a concurso otro contrato, la asistencia técnica para colocar los arcos y el sistema de cobro, por 337.000 euros sin IVA, [según Diario de Navarra](https://erreala.com/primer-paso-tecnico-para-implantar-el-telepeaje-de-camiones-en-la-a-1-entre-ziordia-alsasua-y-la-muga-con-guipuzcoa-diario-de-navarra/). Las informaciones consultadas no dicen que la anulación lo alcance.\n\nEl plan de entonces preveía 12 arcos, seis por sentido, sin barreras y con pago por dispositivo a bordo. Contaba con tres meses para redactar el proyecto y nueve de obra, y no esperaba cobrar antes de 2028.\n\nLa Ley Foral 23/2022 prevé el canon a los camiones en cinco vías. El Parlamento de Navarra [rechazó en junio](https://navarra.okdiario.com/articulo/politica/polemica-navarra-peajes-camiones-sobreviven-votos-chivite-socios/20260611165711648767.html) derogarlo y cerrar Nafarbide.\n\n## Lo que hay que vigilar\n\n- **La nueva convocatoria.** No consta fecha.\n- **La duración del contrato de dirección de obra.** La queja de las ingenierías quedó sin resolver y puede repetirse si el pliego no cambia.\n\nNo hemos podido consultar el acuerdo del tribunal en el portal de contratación de Navarra ni hemos encontrado una declaración de Nafarbide.",
+ "campaign": null,
+ "date": "2027-01-02",
+ "deadline": null,
+ "encargo_gestor": 221,
+ "event_date": "2026-11-27",
+ "featured": 0,
+ "fiabilidad": "secundaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 42.866,
+  "lon": -2.227,
+  "place": "Ziordia (Navarra)"
+ },
+ "id": "navarra-anula-el-concurso-de-su-primer-telepeaje-de-camiones-p4xz",
+ "image": null,
+ "importancia": 3,
+ "importancia_agente": 3,
+ "key_data": [
+  {
+   "label": "Tramo",
+   "source": "Transporte Profesional, 10-12-2026",
+   "value": "14 kilómetros de la A-1, entre Ziordia y el límite con Gipuzkoa"
+  },
+  {
+   "label": "Recurso aceptado",
+   "source": "Transporte Profesional, 10-12-2026",
+   "value": "27 de noviembre de 2026"
+  },
+  {
+   "label": "Acuerdo del tribunal de contratos",
+   "source": "Reseña de Umerez, 7-12-2026",
+   "value": "124/2026, de 1 de diciembre"
+  },
+  {
+   "label": "Arcos de cobro previstos",
+   "source": "Diario de Navarra, 24-9-2026, en Erreala",
+   "value": "12, seis por sentido"
+  }
+ ],
+ "key_fact": "27 de noviembre de 2026: aceptado el recurso que anula el concurso",
+ "kicker": "Peajes · Transporte de mercancías por carretera",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "mercancias-carretera",
+  "carretera"
+ ],
+ "next": "Nafarbide tiene que convocar de nuevo el concurso. En septiembre se calculaba que el peaje no funcionaría hasta 2028.",
+ "origen": "gestor",
+ "relevance": "MEDIA",
+ "relevance_for": "Empresas de transporte de mercancías que cruzan Navarra, cargadores, ingenierías, empresas de sistemas de peaje y administraciones que preparan cobros parecidos.",
+ "review_note": "Rutinaria: dos fuentes secundarias que coinciden en la anulación (prensa del sector y reseña jurídica del acuerdo del tribunal). No se ha podido abrir el portal de contratación de Navarra.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Por qué se anula el concurso del primer telepeaje de camiones de Navarra, en la A-1, quién recurrió y qué queda pendiente antes de que se pueda cobrar.",
+ "seo_title": "Navarra anula un concurso del telepeaje de la A-1",
+ "sources": [
+  {
+   "accessed": "2027-01-02",
+   "kind": "medios",
+   "outlet": "Transporte Profesional",
+   "published": "2026-12-10",
+   "title": "Nuevo retraso en los telepeajes a camiones en Navarra",
+   "url": "https://transporteprofesional.es/noticias-cetm/asociaciones-transporte/anet-navarra/item/18658-nuevo-retraso-en-los-telepeajes-a-camiones-en-navarra"
+  },
+  {
+   "accessed": "2027-01-02",
+   "kind": "medios",
+   "outlet": "Umerez, resoluciones de contratación pública",
+   "published": "2026-12-07",
+   "title": "Resoluciones de la semana: Acuerdo 124/2026 del Tribunal Administrativo de Contratos Públicos de Navarra",
+   "url": "https://umerez.eu/2026/12/07/resoluciones-de-la-semana-contratacin.html"
+  },
+  {
+   "accessed": "2027-01-02",
+   "kind": "medios",
+   "outlet": "Diario de Navarra, en Erreala",
+   "published": "2026-09-26",
+   "title": "Primer paso técnico para implantar el telepeaje de camiones en la A-1",
+   "url": "https://erreala.com/primer-paso-tecnico-para-implantar-el-telepeaje-de-camiones-en-la-a-1-entre-ziordia-alsasua-y-la-muga-con-guipuzcoa-diario-de-navarra/"
+  },
+  {
+   "accessed": "2027-01-02",
+   "kind": "medios",
+   "outlet": "Okdiario Navarra",
+   "published": "2026-06-11",
+   "title": "El Parlamento de Navarra rechaza suprimir los peajes a camiones y cerrar Nafarbide",
+   "url": "https://navarra.okdiario.com/articulo/politica/polemica-navarra-peajes-camiones-sobreviven-votos-chivite-socios/20260611165711648767.html"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "carretera",
+ "subsector": "carretera",
+ "subtitle": "El Gobierno foral dio la razón a los transportistas de ANET el 27 de noviembre. El cobro no se esperaba antes de 2028 y no hay fecha para volver a licitar",
+ "summary": "La sociedad pública Nafarbide ha tenido que anular un concurso de su primer telepeaje para camiones, previsto en 14 kilómetros de la A-1, entre Ziordia y el límite con Gipuzkoa. El departamento de Cohesión Territorial estimó un recurso de la asociación de transportistas ANET, aceptado el 27 de noviembre. Las ingenierías de Tecniberia también habían reclamado, por la duración del contrato de dirección de obra. El Tribunal Administrativo de Contratos Públicos de Navarra cerró esa reclamación el 1 de diciembre porque la convocatoria ya estaba anulada. No consta fecha para la nueva licitación.",
+ "tags": [
+  "Nafarbide",
+  "telepeaje",
+  "A-1",
+  "ANET",
+  "Tecniberia",
+  "peajes",
+  "transporte de mercancías",
+  "Gobierno de Navarra"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "concesiones"
+ ],
+ "territorios": [
+  "navarra"
+ ],
+ "timeline": [
+  {
+   "date": "2026-09-24",
+   "text": "Sale a concurso la asistencia técnica para los arcos y el sistema, por 337.000 euros sin IVA, según la prensa navarra"
+  },
+  {
+   "date": "2026-11-27",
+   "text": "Se acepta el recurso de ANET y la convocatoria queda anulada"
+  },
+  {
+   "date": "2026-12-01",
+   "text": "El tribunal de contratos cierra la reclamación de Tecniberia"
+  },
+  {
+   "date": "2028",
+   "text": "Año en que se preveía empezar a cobrar, según el calendario de septiembre"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Navarra anula un concurso clave de su primer telepeaje de camiones, en 14 kilómetros de la A-1",
+ "why": "Retrasa el primer cobro a camiones en la red navarra, que la ley foral prevé en cinco vías, y deja sin fecha el contrato que debe dirigir la obra.",
+ "published_at": "2027-01-02T09:31:13+01:00",
+ "published_time": "09:31"
+}
