@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-15-bizkaia-planeamiento-movilidad-carreteras",
+ "clase": "adjudicacion",
+ "fecha": "2026-12-15",
+ "titulo": "Bizkaia adjudica por 800.000 € la asistencia técnica para planificar su red de carreteras con criterios de movilidad sostenible",
+ "organo": "Departamento de Infraestructuras y Desarrollo Territorial (Diputación Foral de Bizkaia)",
+ "territorio": "País Vasco",
+ "medio": "tierra",
+ "modo": "consultoria",
+ "objeto": "Asistencia técnica para elaborar documentos de planeamiento que favorezcan el mallado, la movilidad sostenible, el equilibrio territorial y la reducción de la congestión en la red foral de carreteras (expediente 2026/0009/073/10)",
+ "resultado": "Contrato firmado el 15 de diciembre de 2026, por dos años con una prórroga posible de tres. Se recibieron cuatro ofertas",
+ "adjudicatario": "Fulcrum, Planificación, Análisis y Proyecto, S.A.U.",
+ "importe": 800000,
+ "importe_nota": "Valor de la oferta ganadora según el anuncio. El valor estimado del contrato era de 2.400.000 €; el anuncio no da el presupuesto de los dos primeros años, así que no se puede calcular la baja",
+ "ofertas": 4,
+ "resumen": [
+  "La Diputación Foral de Bizkaia ha contratado a Fulcrum para que le ayude a preparar los documentos de planeamiento de su red de carreteras: cómo conectarla mejor, favorecer la movilidad sostenible, equilibrar el territorio y reducir los atascos.",
+  "El contrato se firmó el 15 de diciembre de 2026 por 800.000 €. Dura dos años y admite una prórroga de tres. Hubo cuatro ofertas, dos de ellas de pequeñas o medianas empresas.",
+  "La oferta económica valía 41 puntos de 100. El resto se repartía entre el estudio de los trabajos que hay que hacer (46,5), las cláusulas sociales (10), la innovación (1,5) y la organización y calidad de la oferta (1). El concurso se publicó el 12 de mayo y el cierre pasó del 11 al 16 de junio."
+ ],
+ "no_nombrar": [
+  "Fulcrum"
+ ],
+ "fuente": {
+  "url": "https://ted.europa.eu/es/notice/877691-2026/pdf",
+  "nombre": "Diario Oficial de la Unión Europea, anuncio 877691-2026, con el de licitación 325312-2026 y sus cambios 386259-2026, 390711-2026 y 394636-2026",
+  "leida": "2027-01-02"
+ },
+ "comprobado": {
+  "por": "fable",
+  "dia": "2027-01-02",
+  "resultado": "conforme"
+ }
+}
