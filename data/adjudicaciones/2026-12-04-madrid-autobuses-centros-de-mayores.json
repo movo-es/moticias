@@ -1,0 +1,45 @@
+{
+ "id": "2026-12-04-madrid-autobuses-centros-de-mayores",
+ "clase": "adjudicacion",
+ "fecha": "2026-12-04",
+ "titulo": "Once empresas se reparten los 23 lotes de autobuses para las salidas de los centros de mayores de Madrid",
+ "organo": "Agencia Madrileña de Atención Social",
+ "territorio": "Comunidad de Madrid",
+ "medio": "tierra",
+ "modo": "autobus",
+ "objeto": "Transporte de usuarios de centros de mayores para salidas culturales y de ocio, en 23 lotes (expediente A/SER-007411/2026)",
+ "resultado": "Los 23 lotes, adjudicados el 2 y el 14 de octubre de 2026 y firmados el 4 de diciembre. El anuncio cuenta dos ofertas en cada lote",
+ "adjudicatario": "Cartour (6 lotes), Rutacar (4), Autocares Agarbus (3), Autocares Federico Bueno (3) y otras siete empresas, con un lote cada una",
+ "importe": 550333.81,
+ "importe_nota": "Suma de los 23 lotes, según el anuncio de resultado. El valor estimado de los 23 lotes sumaba 1.408.044 €, pero el anuncio no dice si incluye prórrogas o impuestos y las dos cifras pueden no ser comparables",
+ "resumen": [
+  "La Agencia Madrileña de Atención Social ha contratado los autobuses que llevarán a los usuarios de sus centros de mayores a salidas culturales y de ocio. Son 23 lotes, casi todos de uno o dos centros, por 550.333,81 € en total y doce meses desde el 1 de enero de 2027.",
+  "Cartour se queda con seis lotes; Rutacar, con cuatro; Autocares Agarbus y Autocares Federico Bueno, con tres cada una. Los siete restantes van, de uno en uno, a Autocares Ciudad Lineal, V. Jiménez, Autocares Redruejo y Bravo, Autocares Díaz Martín, Sierra Bus, Sanfiz y Hermanos Bravo Vázquez. El anuncio las clasifica como pequeñas y medianas empresas.",
+  "El precio fue el único criterio y el anuncio cuenta dos ofertas en cada lote. El lote más barato se adjudicó por 14.388,18 € y el más caro, por 35.464,37 €. El concurso se publicó el 19 de junio de 2026 y las ofertas se cerraron el 13 de julio."
+ ],
+ "no_nombrar": [
+  "Cartour",
+  "Rutacar",
+  "Agarbus",
+  "Federico Bueno",
+  "Ciudad Lineal",
+  "Redruejo",
+  "Sierra Bus",
+  "Sanfiz",
+  "Bravo V",
+  "Jiménez",
+  "Jimenez",
+  "Díaz Martín",
+  "Diaz Martin"
+ ],
+ "fuente": {
+  "url": "https://ted.europa.eu/es/notice/888305-2026/pdf",
+  "nombre": "Diario Oficial de la Unión Europea, anuncio 888305-2026, con el de licitación 421532-2026",
+  "leida": "2027-01-02"
+ },
+ "comprobado": {
+  "por": "fable",
+  "dia": "2027-01-02",
+  "resultado": "conforme"
+ }
+}
