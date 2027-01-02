@@ -1,0 +1,131 @@
+{
+    "id": "adif-sube-a-10-9-millones-el-ramal-al-puerto-de-barcelona-q8zt",
+    "geo": {
+        "lat": 41.34,
+        "lon": 2.13,
+        "place": "Zona Franca de Barcelona"
+    },
+    "why": "Es la conexión prevista para los trenes de mercancías de ancho europeo mientras no exista el nuevo acceso al puerto, y después quedará como alternativa.",
+    "date": "2027-01-02",
+    "kind": "noticia",
+    "modo": "logistica",
+    "next": "Adif tiene previstos 1,6 millones para 2027. Cuando acabe la obra entregará el ramal al Consorcio de la Zona Franca.",
+    "risk": "rutinaria",
+    "tags": [
+        "puerto de Barcelona",
+        "Adif",
+        "trenes de mercancías",
+        "Zona Franca",
+        "Corredor Mediterráneo",
+        "ancho europeo"
+    ],
+    "image": {
+        "alt": "Tren de contenedores a su paso por Miranda de Ebro (imagen de archivo)",
+        "src": "img/mercancias-miranda-de-ebro.jpg",
+        "credit": "José Ignacio Esnarriaga San José",
+        "source": "https://commons.wikimedia.org/wiki/File:Mercanc%C3%ADas_de_Continental-Rail_a_la_entrada_de_Miranda_de_Ebro.jpg",
+        "license": "CC BY 4.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "tren-mercancias",
+        "puertos"
+    ],
+    "temas": [
+        "infraestructuras"
+    ],
+    "title": "Adif sube a 10,9 millones el ramal de ancho europeo al puerto de Barcelona, un 69 % más que en 2024",
+    "actors": "Adif, que hace y paga la obra; la Autoridad Portuaria de Barcelona; y el Consorcio de la Zona Franca, que recibirá el ramal.",
+    "amount": "10.908.493,82 € (sin IVA)",
+    "author": "G. Jordan",
+    "kicker": "Mercancías · Ferrocarril y puertos",
+    "status": "publicado",
+    "body_md": "El ramal que llevará trenes de mercancías de ancho europeo al puerto de Barcelona por la calle 4 de la Zona Franca tiene ya un presupuesto de 10,9 millones de euros, sin IVA. Lo fija la [tercera adenda](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-139) del convenio entre Adif, la Autoridad Portuaria y el Consorcio de la Zona Franca, firmada el 19 de octubre y publicada hoy en el BOE. La adenda de 2024 lo dejaba en 6,45 millones: es un 69 % más.\n\nEl texto atribuye la subida a la adjudicación de las obras y no da más detalle.\n\n## Qué se hace\n\nAdif renueva una de las dos vías de la calle 4 con tres carriles, para que sirva al ancho europeo y al ibérico, y cambia la señalización. Lo hace y lo paga. El dinero se reparte así:\n\n- **Vía e infraestructura:** 3,37 millones.\n- **Materiales de vía:** 3,80 millones.\n- **Seguridad en la calle 4 y en el puerto:** 1,83 millones.\n- **Seguridad en la estación de Can Tunis:** 1,91 millones.\n\n## El calendario\n\nEl gasto terminaba en 2024. Ahora llega a 2027, con 1,6 millones para este año. El grueso, 5,5 millones, era el de 2026.\n\n## Para qué sirve\n\nEs la conexión de los trenes de ancho europeo con el Corredor Mediterráneo hasta que se abra el nuevo acceso ferroviario al puerto. Después quedará como alternativa. Ese acceso, de unos 650 millones, [todavía tiene que salir a información pública](https://elmercantil.com/2026/12/22/projecte-ferroportuari-barcelona/), como contó MOTICIAS el 24 de diciembre.\n\n## Lo que hay que vigilar\n\n- **La entrega.** Cuando acabe la obra, Adif cederá el ramal al Consorcio de la Zona Franca.\n- **El convenio de conexión** de las vías de Adif y las del puerto, que Adif tiene que impulsar.",
+    "doc_ref": "BOE-A-2027-139",
+    "section": "tierra",
+    "sources": [
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-139",
+            "kind": "oficial",
+            "title": "Resolución de 19 de octubre de 2026, de Adif: tercera adenda del convenio del ramal de la calle 4 de la Zona Franca",
+            "outlet": "BOE",
+            "accessed": "2027-01-02",
+            "published": "2027-01-02"
+        },
+        {
+            "url": "https://elmercantil.com/2026/12/22/projecte-ferroportuari-barcelona/",
+            "kind": "medios",
+            "title": "El proyecto de los accesos ferroportuarios de Barcelona sale a consulta pública (en catalán)",
+            "outlet": "El Mercantil",
+            "accessed": "2027-01-02",
+            "published": "2026-12-22"
+        }
+    ],
+    "submodo": "logistica-tierra",
+    "summary": "El BOE publica hoy la tercera adenda del convenio entre Adif, el puerto de Barcelona y el Consorcio de la Zona Franca. El presupuesto del ramal de la calle 4 pasa de 6,45 a 10,9 millones de euros tras adjudicarse las obras, y las anualidades, que acababan en 2024, llegan a 2027. Una de las dos vías tendrá tres carriles, para trenes de ancho europeo e ibérico. Será la conexión con el Corredor Mediterráneo hasta que se abra el nuevo acceso ferroviario.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Presupuesto del ramal",
+            "value": "10.908.493,82 euros, sin IVA",
+            "source": "BOE-A-2027-139"
+        },
+        {
+            "label": "Presupuesto en la adenda de 2024",
+            "value": "6.454.576,93 euros",
+            "source": "BOE-A-2027-139"
+        },
+        {
+            "label": "Aumento",
+            "value": "69 %",
+            "source": "Cálculo de la redacción"
+        },
+        {
+            "label": "Anualidades de 2026 y 2027",
+            "value": "5.532.777,41 y 1.598.595,01 euros",
+            "source": "BOE-A-2027-139"
+        }
+    ],
+    "key_fact": "10.908.493,82 euros, sin IVA; en la adenda de 2024 eran 6.454.576,93",
+    "reg_kind": null,
+    "subtitle": "El gasto previsto llega ahora a 2027. Es la vía de los trenes de mercancías por la Zona Franca hasta que se abra el nuevo acceso al puerto",
+    "timeline": [
+        {
+            "date": "2019-11-25",
+            "text": "Adif, el puerto y el Consorcio firman el convenio"
+        },
+        {
+            "date": "2024-02-06",
+            "text": "Segunda adenda: 6,45 millones y tres años más de plazo"
+        },
+        {
+            "date": "2026-10-19",
+            "text": "Tercera adenda: 10,9 millones y gasto hasta 2027"
+        },
+        {
+            "date": "2027-01-02",
+            "text": "La adenda se publica en el BOE"
+        }
+    ],
+    "authority": "Adif",
+    "relevance": "MEDIA",
+    "seo_title": "Puerto de Barcelona: el ramal de Adif sube a 10,9 millones",
+    "subsector": "ferrocarril",
+    "event_date": "2027-01-02",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 3,
+    "review_note": "Rutinaria: texto de la adenda en el BOE.",
+    "territorios": [
+        "cataluna"
+    ],
+    "published_at": "2027-01-02T07:39:04+01:00",
+    "relevance_for": "Operadores de trenes de mercancías, terminales del puerto de Barcelona, transitarios y cargadores del Corredor Mediterráneo, y constructoras ferroviarias.",
+    "published_time": "07:39",
+    "tipo_contenido": "noticia",
+    "seo_description": "El BOE publica la adenda del ramal de ancho europeo por la Zona Franca: 10,9 millones de euros, un 69 % más que en 2024, con gasto hasta 2027.",
+    "taxonomia_manual": true,
+    "importancia_agente": 3
+}

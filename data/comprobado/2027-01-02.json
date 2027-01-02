@@ -1,0 +1,209 @@
+{
+    "fecha": "2027-01-02",
+    "piezas": [
+        {
+            "id": "iran-irak-e-israel-cierran-el-espacio-aereo-dubai-retrasos-w3fd",
+            "tipo": "gran noticia",
+            "datos": [
+                {
+                    "dato": "Irán cerrado desde las 00:08 de Madrid y prorrogado hasta las 09:30 (NOTAM A0005/27 y A0006/27)",
+                    "leido": "El A0005/27 cierra la región de Teherán desde las 23:08 UTC; la prórroga hasta las 08:30 UTC, estimada, sale de Airways Magazine.",
+                    "fuente": "https://notams.online/icao/OIIX",
+                    "resultado": "conforme"
+                },
+                {
+                    "dato": "Irak cerrado hasta las 23:57 (A0002/27) e Israel hasta las 00:59 del domingo, salvo permiso previo (A0001/27)",
+                    "leido": "Irak, hasta las 22:57 UTC del 2 de enero; Israel, en la página de la región de Tel Aviv, hasta las 23:59 UTC.",
+                    "fuente": "https://notams.online/icao/ORBB",
+                    "resultado": "conforme"
+                },
+                {
+                    "dato": "Dubái: cierre parcial, retrasos y cancelaciones; Emirates sin facturar",
+                    "leido": "Lo confirma el gestor del aeropuerto; a las 05:51 de Madrid, Emirates trabajaba para reanudar las salidas y seguía sin facturar.",
+                    "fuente": "https://gulfnews.com/uae/dubai/timeline-uae-detects-missile-threat-dubai-reports-death-flights-disrupted-1.500803094",
+                    "resultado": "conforme"
+                },
+                {
+                    "dato": "Prohibición iraní a los petroleros desde las 14:30 de Madrid",
+                    "leido": "Desde las 17:00 de Teherán, 13:30 UTC, en las terminales de los dos golfos, según la televisión estatal iraní.",
+                    "fuente": "https://bnonews.com/index.php/2027/01/iran-threatens-to-strike-oil-terminals-in-persian-gulf-and-gulf-of-oman/",
+                    "resultado": "conforme"
+                },
+                {
+                    "dato": "217 pasos por Ormuz en siete días, un 75 % menos que antes de la guerra",
+                    "leido": "El comprobador no encontró la cifra en la página del aviso; la dan dos medios que citan el informe semanal de UKMTO, que no se ha abierto.",
+                    "fuente": "https://www.logisticsinsider.in/us-iran-war-resumes-shipping-aviation-risks/",
+                    "resultado": "sin comprobar"
+                },
+                {
+                    "dato": "Brent a 90,33 dólares el 31 de diciembre, un 7,1 % más en un día",
+                    "leido": "Da el cierre, la subida y que no cotizó el 1 de enero.",
+                    "fuente": "https://globaloilshock.com/en/news/brent-crude-price-uk-withdraws-iran-staff-1-january-2027/",
+                    "resultado": "conforme"
+                }
+            ],
+            "modelo": "fable",
+            "motivo": "Se precisó que el fin del cierre iraní es una hora estimada, que el aviso marítimo habla de interferencias electrónicas, también en el AIS, y qué medio cita los 217 pasos por Ormuz. Se añadió que Emirates trabajaba para reanudar las salidas.",
+            "titular": "Irán, Irak e Israel cierran el espacio aéreo tras los nuevos ataques; Dubái opera con retrasos",
+            "decision": "corregida",
+            "resultado": "conforme",
+            "consultado": "2027-01-02T07:19:00+01:00"
+        },
+        {
+            "id": "estados-unidos-cierra-la-importacion-de-autobuses-chinos-r7kd",
+            "tipo": "norma",
+            "datos": [
+                {
+                    "dato": "Importación de vehículos de más de 10.000 libras prohibida desde el 1-1-2027",
+                    "leido": "Secciones 4(a)(1) y 11(f)(2): en los vehículos pesados, la prohibición de importar se aplica desde el 1 de enero de 2027.",
+                    "fuente": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730enr/html/BILLS-119hr8730enr.htm",
+                    "resultado": "conforme"
+                },
+                {
+                    "dato": "Fabricación, venta y componentes vetados en pesados, desde el 31-12-2032",
+                    "leido": "Sección 11(f): las demás prohibiciones para los pesados empiezan el 31 de diciembre de 2032.",
+                    "fuente": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730enr/html/BILLS-119hr8730enr.htm",
+                    "resultado": "conforme"
+                },
+                {
+                    "dato": "Firmada el 30-12-2026; alcanza a China, Rusia, Irán y Corea del Norte",
+                    "leido": "Da la firma del 30 de diciembre; el texto de la ley nombra a los cuatro países.",
+                    "fuente": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/",
+                    "resultado": "conforme"
+                },
+                {
+                    "dato": "La regla de enero de 2025 solo alcanzaba a vehículos de menos de 10.001 libras",
+                    "leido": "La regla final se limita a los vehículos de menos de 10.001 libras.",
+                    "fuente": "https://www.bis.gov/press-release/commerce-finalizes-rule-secure-connected-vehicle-supply-chains-foreign-adversary-threats",
+                    "resultado": "conforme"
+                }
+            ],
+            "modelo": "fable",
+            "motivo": "Se añadió que el veto no es absoluto: la ley obliga a autorizar la fabricación y la venta a algunos fabricantes de vehículos pesados que ya habían pasado el control de inversiones extranjeras.",
+            "titular": "Estados Unidos prohíbe desde el 1 de enero importar autobuses y camiones chinos",
+            "decision": "corregida",
+            "resultado": "conforme",
+            "consultado": "2027-01-02T06:32:00+01:00"
+        },
+        {
+            "id": "isla-para-una-ley-puerto-para-la-otra-h3vx",
+            "tipo": "norma europea",
+            "datos": [
+                {
+                    "dato": "Derechos por el 70 % de las emisiones de 2025 y el 100 % desde las de 2026, a más tardar el 30 de septiembre",
+                    "leido": "El Real Decreto-ley 41/2026 da los dos porcentajes y la fecha de entrega.",
+                    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24438",
+                    "resultado": "conforme"
+                },
+                {
+                    "dato": "Las excepciones vencen el 31-12-2030 y el decreto-ley no nombra a Ceuta ni a Melilla",
+                    "leido": "Las excepciones llegan al 31 de diciembre de 2030; ninguna mención de las dos ciudades.",
+                    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24438",
+                    "resultado": "conforme"
+                },
+                {
+                    "dato": "Islas españolas exentas por población: Menorca, Ibiza y Formentera",
+                    "leido": "La lista de la Decisión de Ejecución (UE) 2023/2895 incluye las tres para España.",
+                    "fuente": "https://www.boe.es/doue/2023/2895/L00001-00009.pdf",
+                    "resultado": "conforme"
+                },
+                {
+                    "dato": "FuelEU, artículo 2.6: Ceuta y Melilla se consideran puertos situados en una isla",
+                    "leido": "Las ciudades de Ceuta y Melilla se considerarán puertos de escala situados en una isla, a efectos de esa exención.",
+                    "fuente": "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:32023R1805",
+                    "resultado": "conforme"
+                },
+                {
+                    "dato": "Rutas exentas de FuelEU hasta el 31-12-2029: Algeciras con Ceuta; Málaga, Almería y Motril con Melilla; Palma con Barcelona, Valencia y Denia",
+                    "leido": "La resolución de Marina Mercante da las rutas y la fecha.",
+                    "fuente": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-26657",
+                    "resultado": "conforme"
+                },
+                {
+                    "dato": "El viaje a un puerto de fuera de la Unión cuenta al 50 %",
+                    "leido": "La Directiva (UE) 2023/959 fija la mitad de las emisiones para esos viajes.",
+                    "fuente": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-80664",
+                    "resultado": "conforme"
+                }
+            ],
+            "modelo": "fable",
+            "motivo": "El subtítulo decía que FuelEU equipara las dos ciudades a una isla sin decir para qué; ahora precisa que es para eximir a sus ferris, y la cita del artículo 2.6 es la literal.",
+            "titular": "Isla para una ley, puerto para la otra",
+            "decision": "corregida",
+            "resultado": "conforme",
+            "consultado": "2027-01-02T06:46:00+01:00"
+        },
+        {
+            "id": "2026-apunta-al-minimo-de-muertes-en-carretera-sin-cifra-m4qt",
+            "tipo": "gran noticia",
+            "datos": [
+                {
+                    "dato": "1.022 fallecidos en 2026 antes de Navidad",
+                    "leido": "Da 1.022 hasta el 20 de diciembre, con datos de Tráfico; la página de Tráfico no se puede leer.",
+                    "fuente": "https://www.novedadesmotor.com/articulo/6151049-espana-cierra-2026-menor-numero-fallecidos-carretera-desde-hay-registros",
+                    "resultado": "sin comprobar"
+                },
+                {
+                    "dato": "1.119 fallecidos en 2025; 1.101 en 2019; 874 en 2020; 1.002 en 2021",
+                    "leido": "El informe del RACC da las cuatro cifras, del balance de Interior.",
+                    "fuente": "https://mobilitat.racc.cat/wp-content/uploads/2026/01/RACC_balance_siniestralidad_2025_OK.pdf",
+                    "resultado": "conforme"
+                },
+                {
+                    "dato": "Muertes en camión: 47 en 2024 y 58 en 2025",
+                    "leido": "La tabla por tipo de vehículo da las dos cifras.",
+                    "fuente": "https://mobilitat.racc.cat/wp-content/uploads/2026/01/RACC_balance_siniestralidad_2025_OK.pdf",
+                    "resultado": "conforme"
+                },
+                {
+                    "dato": "Euskadi: 30 fallecidos en 2026, doce menos que en 2025",
+                    "leido": "La nota del Gobierno Vasco da las dos cifras.",
+                    "fuente": "https://www.irekia.euskadi.eus/es/news/115292-euskadi-cierra-2026-con-personas-fallecidas-por-accidente-trafico-doce-menos-que-2025",
+                    "resultado": "conforme"
+                }
+            ],
+            "modelo": "fable",
+            "motivo": "La página de Tráfico está en mantenimiento: los 1.022 fallecidos salen atribuidos a los medios que los citan. Se añadió que la serie de uno de ellos da 1.122 para 2025 y el balance de Interior, 1.119.",
+            "titular": "2026 apunta al mínimo de muertes en carretera fuera de la pandemia, a falta de la cifra oficial",
+            "decision": "corregida",
+            "resultado": "sin comprobar",
+            "consultado": "2027-01-02T06:32:00+01:00"
+        },
+        {
+            "id": "paises-bajos-cobra-por-distancia-el-impuesto-al-vuelo-c8rj",
+            "tipo": "norma",
+            "datos": [
+                {
+                    "dato": "Tarifas de 31,04, 49,87 y 59,43 euros desde el 1-1-2027",
+                    "leido": "Da las tres tarifas y la fecha; pone a Egipto y Turquía en la intermedia.",
+                    "fuente": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/luchtvaart/belasting-op-luchtvaart",
+                    "resultado": "conforme"
+                },
+                {
+                    "dato": "Marruecos y Túnez, también en la tarifa intermedia",
+                    "leido": "Pone a los dos países en la tarifa intermedia.",
+                    "fuente": "https://www.welingelichtekringen.nl/samenleving/overwinteren-in-spanje-of-op-de-canarische-eilanden-verre-vluchten-worden-fors-duurder-maar-jij-betaalt-in-2027-maar-7",
+                    "resultado": "conforme"
+                },
+                {
+                    "dato": "Excepción para las regiones ultraperiféricas cercanas, Canarias entre ellas",
+                    "leido": "La memoria del proyecto nombra a Canarias.",
+                    "fuente": "https://www.rijksoverheid.nl/binaries/rijksoverheid/documenten/kamerstukken/2025/09/16/wetsvoorstel-wet-differentiatie-tarief-vliegbelasting/Wetsvoorstel-differentiatie-vliegbelasting.pdf",
+                    "resultado": "conforme"
+                },
+                {
+                    "dato": "España, Portugal y Francia no pusieron objeciones",
+                    "leido": "La carta del 9 de julio de 2026 informa al Senado de que los tres países no objetan.",
+                    "fuente": "https://www.eerstekamer.nl/behandeling/20260709/brief_van_de_staatssecretaris_van/document3/f=/vmz8kmtzlyrk.pdf",
+                    "resultado": "conforme"
+                }
+            ],
+            "modelo": "fable",
+            "motivo": "",
+            "titular": "Países Bajos ya cobra el impuesto al vuelo por distancia y deja a Canarias en la tarifa más baja",
+            "decision": "publicada",
+            "resultado": "conforme",
+            "consultado": "2027-01-02T06:46:00+01:00"
+        }
+    ]
+}

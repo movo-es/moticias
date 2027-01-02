@@ -1,0 +1,146 @@
+{
+    "date": "2027-01-02",
+    "number": 57,
+    "ticker": [
+        {
+            "ref": "BOE-A-2027-139",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-139",
+            "text": "Adif sube a 10,9 millones el ramal de ancho europeo al puerto de Barcelona"
+        },
+        {
+            "ref": "BOE-A-2027-142",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-142",
+            "text": "Marín y la Ría de Pontevedra fijan las reglas del practicaje: un solo prestador y diez años como máximo"
+        },
+        {
+            "ref": "BOE-A-2027-143",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-143",
+            "text": "Sevilla publica la ordenanza que regula la entrada y la salida de barcos del puerto"
+        },
+        {
+            "ref": "BOE-A-2027-140",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-140",
+            "text": "El puerto de Melilla pone al día las competencias que delega su consejo"
+        },
+        {
+            "ref": "BOE-A-2027-141",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-141",
+            "text": "La presidencia de Puertos del Estado podrá fijar la plantilla, los sueldos y las contrataciones del organismo"
+        },
+        {
+            "ref": "BOE-A-2027-68",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2027-68",
+            "text": "Enaire, Ineco y Senasa compartirán pabellón en la feria aérea de Lisboa, en mayo"
+        },
+        {
+            "ref": "BOE-A-2026-27597",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27597",
+            "text": "España y Francia prorrogan dos años la gestión de la línea entre Figueres y Perpiñán"
+        },
+        {
+            "ref": "BOE-A-2026-27598",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27598",
+            "text": "El puerto de Ceuta sigue con plan de protección por sus buques de pasaje de clase B"
+        },
+        {
+            "ref": "BOE-A-2026-27654",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27654",
+            "text": "Interior y el aeropuerto de Ciudad Real firman un convenio de seguridad para cuatro años"
+        },
+        {
+            "ref": "BOE-B-2026-43015",
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-43015",
+            "text": "Tarragona alarga hasta 2054 la concesión de Terquimsa en el muelle de la Química"
+        }
+    ],
+    "lead_id": "iran-irak-e-israel-cierran-el-espacio-aereo-dubai-retrasos-w3fd",
+    "document": {
+        "ref": "H.R. 8730",
+        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730enr/html/BILLS-119hr8730enr.htm",
+        "date": "2026-12-30",
+        "title": "La ley que cierra Estados Unidos a los autobuses y camiones chinos",
+        "kicker": "Documento del día · Ley de Estados Unidos",
+        "source": "Congreso de Estados Unidos (GovInfo)",
+        "summary": "Prohíbe importar vehículos diseñados o fabricados sobre todo en China, Rusia, Irán o Corea del Norte, o por empresas bajo su control.\nEn los de más de 10.000 libras, unos 4.500 kilos, la importación está vetada desde el 1 de enero de 2027.\nLa fabricación, la venta y los componentes de conexión vetados tienen de plazo hasta el 31 de diciembre de 2032.\nLa sanción mínima es de 1,5 millones de dólares o cinco veces el valor de la operación.\nEl Departamento de Comercio tiene un año para aprobar el reglamento."
+    },
+    "boe_range": [
+        "2027-01-02",
+        "2027-01-02"
+    ],
+    "closed_at": "07:42",
+    "boe_series": {
+        "2026-12-18": {
+            "lic": 7,
+            "disp": 2,
+            "total": 15
+        },
+        "2026-12-19": {
+            "lic": 0,
+            "disp": 4,
+            "total": 4
+        },
+        "2026-12-21": {
+            "lic": 21,
+            "disp": 8,
+            "total": 32
+        },
+        "2026-12-22": {
+            "lic": 17,
+            "disp": 4,
+            "total": 30
+        },
+        "2026-12-23": {
+            "lic": 9,
+            "disp": 8,
+            "total": 25
+        },
+        "2026-12-24": {
+            "lic": 13,
+            "disp": 5,
+            "total": 39
+        },
+        "2026-12-25": {
+            "lic": 0,
+            "disp": 2,
+            "total": 2
+        },
+        "2026-12-26": {
+            "lic": 0,
+            "disp": 0,
+            "total": 0
+        },
+        "2026-12-28": {
+            "lic": 12,
+            "disp": 6,
+            "total": 31
+        },
+        "2026-12-29": {
+            "lic": 14,
+            "disp": 3,
+            "total": 27
+        },
+        "2026-12-30": {
+            "lic": 0,
+            "disp": 8,
+            "total": 9
+        },
+        "2026-12-31": {
+            "lic": 7,
+            "disp": 7,
+            "total": 18
+        },
+        "2027-01-01": {
+            "lic": 0,
+            "disp": 1,
+            "total": 1
+        },
+        "2027-01-02": {
+            "lic": 0,
+            "disp": 7,
+            "total": 7
+        }
+    },
+    "analysis_id": "isla-para-una-ley-puerto-para-la-otra-h3vx",
+    "ticker_label": "Boletines",
+    "note_metodologica": "Edición nº 57 de MOTICIAS, cerrada a las 07:42 (CET) del sábado 2 de enero de 2027. Ocho piezas: siete noticias y un análisis. Se ha barrido el BOE del 2 de enero (núm. 2): siete referencias del sector, de las que se publican cinco, y ninguna licitación; el teletipo se completa con las de los días 1 de enero y 31 de diciembre. Fuentes primarias abiertas en esta sesión: los avisos oficiales a los pilotos que cierran el espacio aéreo de Irán, Irak e Israel y la lista de zonas de conflicto de la agencia europea de seguridad aérea; la ley de Estados Unidos sobre el vehículo conectado, la nota de su firma y la regla de 2025 a la que supera; la adenda del BOE sobre el ramal ferroviario del puerto de Barcelona; el balance de accidentes del Gobierno Vasco; la nota del ministerio bávaro sobre el precio del abono alemán y el real decreto-ley con las ayudas españolas de 2027; cuatro documentos del Gobierno y del Senado de los Países Bajos sobre el impuesto al vuelo; y, para el análisis y la pieza de los buques de trabajo en el mar, el Real Decreto-ley 41/2026, la directiva y el reglamento europeos de 2023, la lista europea de islas exentas, la resolución de Marina Mercante de 2024, tres documentos del Consejo de la Unión, las enmiendas publicadas por el Congreso y la nota de Hacienda sobre las líneas marítimas. Se apoyan en medios citados en el texto la situación de los vuelos en Dubái, la prohibición iraní a los petroleros, el cierre del petróleo, el precio del derecho de emisión y la cifra nacional de fallecidos en carretera, a falta del balance oficial. Son cálculos de la redacción el paso a hora de Madrid de los cierres aéreos, la diferencia de 18,83 euros entre las tarifas neerlandesas, la subida del 69 % del ramal de Barcelona y el coste del carbono por tonelada al 70 y al 100 %. La pieza de apertura recoge una situación que cambia por horas. La orden con los peajes de 2027 tampoco está en el BOE de hoy. El análisis corresponde al ámbito Marítimo y puertos, según la rotación. La búsqueda de noticias y los borradores se apoyan en inteligencia artificial bajo supervisión editorial."
+}
