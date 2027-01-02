@@ -1,0 +1,205 @@
+{
+ "actors": "La Dirección General de Tráfico y el Ministerio del Interior. El Ministerio de Transportes y las comunidades autónomas. Concesionarios, gestorías y empresas de transporte. La Guardia Civil y el Centro Criptológico Nacional.",
+ "author": "Rainer Uphoff",
+ "author_note": "Rainer Uphoff es cofundador de Movenbus, operador de transporte de viajeros por carretera. Esta columna trata de la matriculación de vehículos, de la que dependen los autobuses y autocares, un mercado en el que operan empresas del sector de Movenbus. MOTICIAS no cubre operaciones propias de Movenbus y declara esta relación en toda pieza que toque su mercado.",
+ "author_role": "Editor jefe de MOTICIAS",
+ "body_md": "El ciberataque a la Dirección General de Tráfico (DGT) dejó España sin matricular vehículos durante más de una semana. Apagar los sistemas fue prudente. Lo que no es aceptable es que, apagados los sistemas, no hubiera otra manera de hacer el trámite. Un registro del que dependen las flotas, los concesionarios y las licencias de transporte necesita un procedimiento manual escrito, conocido de antemano y con fecha de activación. Interior debe publicarlo antes del próximo ataque.\n\n## Los hechos\n\n**El apagón.** Según el comunicado que Tráfico difundió el 30 de diciembre y [recogió la prensa](https://www.diaridetarragona.com/sociedad/279236/dgt-restablece-gradualmente-matriculacion-vehiculos-ciberataque-18-diciembre.html), el ataque es del día 18. El organismo suspendió sus servicios telemáticos [por recomendación](https://transporte3.com/noticia/25049-ciberataque-dgt-ampliacion-plazos-administrativos/) del Centro Criptológico Nacional y del centro de ciberseguridad de la Administración del Estado. Por ellos pasan más de cinco millones de operaciones al día.\n\n**El alcance.** La Guardia Civil, que detuvo a un sospechoso en Barcelona el 29 de diciembre, [enumera lo afectado](https://web.guardiacivil.es/es/destacados/noticias/Detenido-en-Barcelona-el-presunto-autor-del-ciberataque-que-ha-afectado-a-los-servicios-de-la-DGT): la sede electrónica, la aplicación miDGT, las matriculaciones y las transferencias de titularidad. Y nombra a los perjudicados: personas, concesionarios, gestorías y empresas de transporte.\n\n**La confusión.** La patronal de los concesionarios planteó el día 23 seguir matriculando a través de las gestorías. El colegio de gestores de Madrid lo desmintió [«de forma rotunda, categórica e inequívoca»](https://www.eldiario.es/motor/tecnologia/apagon-digital-dgt-ciberataque-paraliza-entrega-vehiculos_1_13761320.html): Tráfico le había dicho que no se podía tramitar nada, ni por vía telemática ni a mano, hasta nuevo aviso.\n\n**La vuelta.** La matriculación se reanudó a finales de diciembre, primero con los expedientes completos. Para el resto hay un plan de tres fases y [ningún plazo concretado](https://www.vozpopuli.com/economia/la-dgt-retoma-las-matriculaciones-tras-el-ciberataque-y-prepara-la-reapertura-de-sus-servicios-en-tres-fases.html). Las bajas por desguace se harán a mano, con un listado que envían los centros autorizados.\n\n## Por qué importa\n\nEse listado es la prueba. El procedimiento manual era posible. Se comunicó doce días después del ataque, para un trámite, cuando debería haber estado en un cajón para todos los esenciales.\n\nEn el transporte profesional el daño se encadena. La comunidad autónoma que da de alta un autocar en una autorización debe comprobar de quién es. Y el [reglamento de transportes](https://www.boe.es/buscar/act.php?id=BOE-A-1990-24442) le ordena atenerse «exclusivamente a los datos obrantes en los registros de la Jefatura Central de Tráfico». Es una buena norma en un día normal: evita pedir dos veces el mismo papel. En un día malo, convierte la avería de un organismo en la parada de todos los que lo consultan.\n\nLa ley ofrece un remedio, pero a medias. Desde 2022, la Administración [puede ampliar todos los plazos](https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565) si un ciberincidente afecta gravemente a sus sistemas. Tráfico lo hizo, con efecto desde el 22 de diciembre. Eso protege a quien tiene que recurrir una multa. A quien ha comprado un autobús y no puede sacarlo a la carretera, un plazo más largo no le sirve de nada. No necesita tiempo: necesita la matrícula.\n\n>> Ampliar los plazos protege el expediente. No pone el vehículo en la carretera.\n\n## La norma que ya existe\n\nNadie tiene que inventar la obligación. El [Esquema Nacional de Seguridad](https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191), en vigor desde 2022, exige a los sistemas públicos los mecanismos necesarios para seguir operando «en caso de pérdida de los medios habituales» (artículo 26). Para los de mayor exigencia pide algo más concreto: un plan de continuidad con funciones, responsables, medios alternativos y personal formado, y pruebas periódicas para corregir sus errores. También ordena auditar los sistemas al menos cada dos años.\n\nLa letra pequeña importa. El plan solo es obligatorio si la disponibilidad del sistema está clasificada en el nivel alto. En las fuentes consultadas no hemos encontrado qué nivel tiene el registro de vehículos, si tenía plan ni cuándo se probó por última vez. Las tres respuestas caben en media página y no dan ninguna pista a un atacante.\n\n## La objeción\n\nHay una objeción de peso. En un ataque en curso, lo primero es contener. Un procedimiento manual improvisado abre la puerta al fraude: vehículos robados, bastidores duplicados, titulares falsos. Un registro lento es un problema; un registro contaminado es mucho peor. Además, explicar en público cómo se trabaja sin sistemas puede ayudar a quien quiera tirarlos.\n\nLo primero es cierto, y por eso el procedimiento tiene que estar escrito antes. Lo que se improvisa es lo que se falsifica. Lo segundo confunde dos cosas. Los detalles técnicos deben ser reservados. El trámite, no: qué se puede pedir en ventanilla, con qué documentos, quién firma y qué validez tiene el papel. Eso lo necesita saber una empresa de autobuses, no un pirata informático.\n\nY conviene ser justos con Tráfico. Consultó a quien debía, apagó a tiempo, mantuvo los exámenes y, según la Guardia Civil, su rapidez al entregar información fue decisiva para localizar al sospechoso. Falló el día después, no la alarma.\n\n## Lo que toca\n\nNuestra posición: los registros esenciales del Estado deben poder funcionar despacio, pero no pararse.\n\n**El Ministerio del Interior** debe publicar, cuando los servicios estén restablecidos, un informe con lo ocurrido: qué falló en la continuidad, qué datos salieron y qué cambia. Y debe aprobar un procedimiento manual para matricular, transferir y dar de baja, que se active a las 48 horas de cualquier caída, con prioridad para los vehículos de servicio público.\n\n**El Ministerio de Transportes y las comunidades autónomas** deben pactar qué documento provisional de Tráfico vale para dar de alta un vehículo en una autorización de transporte mientras el registro no conteste. Es una línea en un reglamento.\n\n**Las Cortes** deberían preguntar lo mismo por los demás registros únicos: qué nivel de disponibilidad tienen y cuándo ensayaron por última vez su caída.\n\nLa investigación dirá quién atacó a Tráfico. No dirá por qué un país entero dependía de que una web respondiera. Esa pregunta es para Interior, y conviene hacérsela antes de que todo vuelva a funcionar y deje de parecer urgente.",
+ "campaign": null,
+ "date": "2027-01-04",
+ "etiquetas_manual": true,
+ "event_date": "2026-12-30",
+ "featured": 0,
+ "fiabilidad": "primaria",
+ "firma_editor_jefe": true,
+ "geo": null,
+ "id": "si-trafico-se-apaga-el-mostrador-tiene-que-funcionar-h7qd",
+ "image": {
+  "alt": "Edificio de la sede de la Dirección General de Tráfico en Madrid, visto desde la esquina",
+  "credit": "Zarateman",
+  "license": "CC0 1.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Madrid_-_Sede_de_la_Direcci%C3%B3n_General_de_Tr%C3%A1fico_(DGT)_4.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Madrid_-_Sede_de_la_Direcci%C3%B3n_General_de_Tr%C3%A1fico_(DGT)_4.JPG",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Madrid_-_Sede_de_la_Direcci%C3%B3n_General_de_Tr%C3%A1fico_%28DGT%29_4.JPG/1280px-Madrid_-_Sede_de_la_Direcci%C3%B3n_General_de_Tr%C3%A1fico_%28DGT%29_4.JPG"
+ },
+ "image_alternativas": [
+  {
+   "alt": "Fachada de la sede de la Dirección General de Tráfico en Madrid, con arbustos en primer plano",
+   "credit": "Zarateman",
+   "license": "CC0 1.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Madrid_-_Sede_de_la_Direcci%C3%B3n_General_de_Tr%C3%A1fico_(DGT)_2.JPG",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Madrid_-_Sede_de_la_Direcci%C3%B3n_General_de_Tr%C3%A1fico_(DGT)_2.JPG",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Madrid_-_Sede_de_la_Direcci%C3%B3n_General_de_Tr%C3%A1fico_%28DGT%29_2.JPG/1280px-Madrid_-_Sede_de_la_Direcci%C3%B3n_General_de_Tr%C3%A1fico_%28DGT%29_2.JPG"
+  },
+  {
+   "alt": "Fachada completa de la sede de la Dirección General de Tráfico en Madrid",
+   "credit": "Zarateman",
+   "license": "CC0 1.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Madrid_-_Sede_de_la_Direcci%C3%B3n_General_de_Tr%C3%A1fico_(DGT)_3.JPG",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Madrid_-_Sede_de_la_Direcci%C3%B3n_General_de_Tr%C3%A1fico_(DGT)_3.JPG",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Madrid_-_Sede_de_la_Direcci%C3%B3n_General_de_Tr%C3%A1fico_%28DGT%29_3.JPG/1280px-Madrid_-_Sede_de_la_Direcci%C3%B3n_General_de_Tr%C3%A1fico_%28DGT%29_3.JPG"
+  }
+ ],
+ "importancia": 4,
+ "importancia_agente": 4,
+ "interests_note": "Rainer Uphoff es cofundador de Movenbus, operador de transporte de viajeros por carretera. Esta columna trata de la matriculación de vehículos, de la que dependen los autobuses y autocares, un mercado en el que operan empresas del sector de Movenbus. MOTICIAS no cubre operaciones propias de Movenbus y declara esta relación en toda pieza que toque su mercado.",
+ "key_data": [
+  {
+   "label": "Operaciones diarias de la DGT",
+   "source": "DGT, comunicado del 30-12-2026, citado por la prensa",
+   "value": "más de 5 millones"
+  },
+  {
+   "label": "Plazos ampliados desde",
+   "source": "Transporte 3, 24-12-2026",
+   "value": "22-12-2026, sin fecha de fin"
+  },
+  {
+   "label": "Auditoría de seguridad obligatoria",
+   "source": "RD 311/2022, artículo 31",
+   "value": "al menos cada 2 años"
+  }
+ ],
+ "key_fact": "La matriculación de vehículos estuvo parada más de una semana y Tráfico no ha dado plazos para recuperar el resto de servicios",
+ "kicker": "La voz del editor · Ciberseguridad y flotas",
+ "kind": "opinion",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "carretera"
+ ],
+ "next": "Tráfico debe restablecer los trámites electrónicos en tres fases, sin calendario. La investigación de la Guardia Civil sigue abierta.",
+ "published_at": "2027-01-04T08:00:00+01:00",
+ "published_time": "08:00",
+ "relevance": "ALTA",
+ "relevance_for": "Ministerio del Interior y DGT; Ministerio de Transportes y comunidades autónomas; empresas de autobús y de camión; concesionarios y gestorías; grupos parlamentarios.",
+ "review_note": "El comunicado de la DGT del 30-12-2026 (interior.gob.es) respondió 403 en esta sesión: sus datos se citan por la prensa que lo recoge (Diari de Tarragona, Vozpópuli) y coinciden con lo que MOTICIAS leyó en el original el 31-12-2026. Las 48 horas son propuesta de la columna, no norma. El plan de continuidad del ENS (op.cont.2) solo se aplica con disponibilidad de nivel alto.",
+ "revisiones": [
+  {
+   "accion": "columna de «La voz del editor» (tarea de los sábados); programada para el lunes 4-1 a las 08:00, con aviso al editor jefe para que pueda cambiarla o retirarla antes",
+   "en": "2027-01-02T08:15+01:00",
+   "por": "redacción"
+  }
+ ],
+ "risk": "critica",
+ "scope": "Matriculación y registros de vehículos",
+ "section": "analisis",
+ "seo_description": "El ciberataque a Tráfico paró la matriculación más de una semana. Por qué Interior debe publicar y ensayar un trámite manual.",
+ "seo_title": "Ciberataque a la DGT: falta un procedimiento manual",
+ "sources": [
+  {
+   "accessed": "2027-01-02",
+   "kind": "oficial",
+   "outlet": "Guardia Civil",
+   "published": "2026-12-30",
+   "title": "Detenido en Barcelona el presunto autor del ciberataque que ha afectado a los servicios de la DGT",
+   "url": "https://web.guardiacivil.es/es/destacados/noticias/Detenido-en-Barcelona-el-presunto-autor-del-ciberataque-que-ha-afectado-a-los-servicios-de-la-DGT"
+  },
+  {
+   "accessed": "2027-01-02",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2022-05-04",
+   "title": "Real Decreto 311/2022, Esquema Nacional de Seguridad (texto consolidado: artículos 26 y 31 y anexo II, op.cont)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191"
+  },
+  {
+   "accessed": "2027-01-02",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "2015-10-02",
+   "title": "Ley 39/2015, del Procedimiento Administrativo Común (texto consolidado: artículo 32)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+  },
+  {
+   "accessed": "2027-01-02",
+   "kind": "oficial",
+   "outlet": "BOE",
+   "published": "1990-10-08",
+   "title": "Reglamento de la Ley de Ordenación de los Transportes Terrestres (texto consolidado: artículo 38)",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1990-24442"
+  },
+  {
+   "accessed": "2027-01-02",
+   "kind": "medios",
+   "outlet": "Diari de Tarragona",
+   "published": "2026-12-30",
+   "title": "La DGT restablece gradualmente la matriculación de vehículos tras el ciberataque del 18 de diciembre",
+   "url": "https://www.diaridetarragona.com/sociedad/279236/dgt-restablece-gradualmente-matriculacion-vehiculos-ciberataque-18-diciembre.html"
+  },
+  {
+   "accessed": "2027-01-02",
+   "kind": "medios",
+   "outlet": "Vozpópuli",
+   "published": "2026-12-30",
+   "title": "La DGT retoma las matriculaciones tras el ciberataque y prepara la reapertura de sus servicios en tres fases",
+   "url": "https://www.vozpopuli.com/economia/la-dgt-retoma-las-matriculaciones-tras-el-ciberataque-y-prepara-la-reapertura-de-sus-servicios-en-tres-fases.html"
+  },
+  {
+   "accessed": "2027-01-02",
+   "kind": "medios",
+   "outlet": "elDiario.es",
+   "published": "2026-12-28",
+   "title": "El «apagón» digital de la DGT por un ciberataque paraliza la entrega de vehículos",
+   "url": "https://www.eldiario.es/motor/tecnologia/apagon-digital-dgt-ciberataque-paraliza-entrega-vehiculos_1_13761320.html"
+  },
+  {
+   "accessed": "2027-01-02",
+   "kind": "medios",
+   "outlet": "Transporte 3",
+   "published": "2026-12-24",
+   "title": "Ciberataque a la DGT: Tráfico amplía los plazos de todos los procedimientos administrativos",
+   "url": "https://transporte3.com/noticia/25049-ciberataque-dgt-ampliacion-plazos-administrativos/"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "carretera",
+ "subsector": "carretera",
+ "subtitle": "El ciberataque paró la matriculación más de una semana. Interior debe escribir, publicar y ensayar un procedimiento manual para los registros de los que depende el transporte",
+ "summary": "El ciberataque a la Dirección General de Tráfico detuvo la matriculación durante más de una semana. Apagar los sistemas fue prudente, pero no había un procedimiento manual conocido para sustituirlos. El Esquema Nacional de Seguridad ya exige prever la continuidad. La columna pide que Interior informe de lo ocurrido y apruebe un trámite manual que se active a las 48 horas, y que Transportes y las comunidades acepten un documento provisional.",
+ "tags": [
+  "DGT",
+  "ciberataque",
+  "matriculación de vehículos",
+  "Esquema Nacional de Seguridad",
+  "Ministerio del Interior",
+  "autorizaciones de transporte",
+  "ciberseguridad"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "analisis",
+  "regulacion"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-12-18",
+   "text": "Fecha del ciberataque, según Tráfico"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Empieza la ampliación general de plazos"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "La Guardia Civil detiene a un sospechoso en Barcelona"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "Tráfico comunica que ha retomado la matriculación"
+  }
+ ],
+ "tipo_contenido": "editorial",
+ "title": "Si Tráfico se apaga, el mostrador tiene que funcionar",
+ "voz": {
+  "enfoque": "Apagar los sistemas fue prudente, pero un registro del que dependen todas las flotas necesita un procedimiento manual escrito, publicado y ensayado; Interior debe aprobarlo antes del próximo ataque.",
+  "origen": "tarea de los sábados",
+  "por_que_ahora": "La matriculación volvió a finales de diciembre tras el ciberataque y el resto sigue sin plazos (https://www.vozpopuli.com/economia/la-dgt-retoma-las-matriculaciones-tras-el-ciberataque-y-prepara-la-reapertura-de-sus-servicios-en-tres-fases.html); la patronal catalana del automóvil pide mecanismos de contingencia (https://www.diaridetarragona.com/sociedad/279236/dgt-restablece-gradualmente-matriculacion-vehiculos-ciberataque-18-diciembre.html) y las gestorías y los concesionarios dieron versiones opuestas (https://www.eldiario.es/motor/tecnologia/apagon-digital-dgt-ciberataque-paraliza-entrega-vehiculos_1_13761320.html).",
+  "propuesta": 1,
+  "salida": "lunes",
+  "semana": "2027-W01"
+ },
+ "why": "Sin matrícula no hay vehículo, y sin registro la comunidad autónoma no puede darlo de alta en una autorización de transporte. La caída de un organismo detiene a todos los demás."
+}
