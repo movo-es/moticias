@@ -115,6 +115,12 @@ def para_suscriptor(p, c=None, s=None):
     q, fuera = dict(p), {"necesita"} | (set() if c.get("para_quien") is True else {"para_quien", "parecidos"})
     q["concursos"] = [{a: b for a, b in k.items() if a not in fuera} for k in p.get("concursos") or []]
     q.pop("ayudas", None)
+    q.pop("boletin", None)
+    if c.get("boletin") is True:
+        import boletin
+        suyo = boletin.compone(p, s, ahora().date().isoformat())
+        if suyo:
+            q["boletin"] = suyo
     if c.get("para_ti") is True and s:
         suyas = para_ti(p, s)
         if suyas is not None:
@@ -148,8 +154,13 @@ def formulario(c):
 def previa(c=None, bd=None):
     """Todo, también los modelos del laboratorio y aunque esté apagado. Solo la pide el gestor, con la sesión del superadministrador."""
     p = paquete(bd)
-    ejemplo = (c or config())["para_ti_ejemplo"]      # una empresa inventada, para ver «Para ti» antes de encenderlo
-    return {"paquete": dict(p, para_ti=para_ti(p, ejemplo)), "ejemplo": ejemplo, "muestra": muestra(p), "formulario": formulario(c or config())}
+    c = c or config()
+    ejemplo, hoy = c["para_ti_ejemplo"], ahora().date().isoformat()      # una empresa inventada, para ver «Para ti» antes de encenderlo
+    import boletin
+    b = boletin.compone(p, ejemplo, hoy, casa=c["boletin_casa"])
+    if b:       # «Ver como»: el mismo boletín con los ojos de cada clase de empresa
+        b["como"] = [{"nombre": x["nombre"], "suyas": boletin.compone(p, x["ficha"], hoy)["suyas"]} for x in c["boletin_ejemplos"]]
+    return {"paquete": dict(p, para_ti=para_ti(p, ejemplo), boletin=b), "ejemplo": ejemplo, "muestra": muestra(p), "formulario": formulario(c)}
 
 
 def para_la_web(c=None, ver=False):
@@ -476,6 +487,35 @@ def avisar(c=None, bd=None, enviar=None, hoy=None):
                         '<a href="%s/suscriptores/#sinavisos=%s" style="color:#5b6675">Dejar de recibir estos avisos</a>.' % (c["aplicacion"], _firmar({"t": "sinavisos", "id": s["id"]})))
         if ok:      # solo lo que de verdad salió: lo demás se intenta en la pasada siguiente
             bd.insertar("iq_avisos", [{"suscriptor": s["id"], "url": u} for u in dict.fromkeys(o["url"] for o in nuevas)])
+        r["correos" if ok else "fallos"] += 1
+    return r
+
+
+def enviar_boletin(c=None, bd=None, enviar=None, hoy=None):
+    """El boletín por correo, un día fijo a la semana y a quien pidió novedades. Cada semana sale una vez por persona: queda apuntado en `iq_avisos`."""
+    c, bd, hoy = c or config(), _bd(bd), hoy or ahora().date()
+    if not (activo(c) and c.get("boletin") is True and c.get("boletin_correo") in (True, "prueba")):
+        return {"ok": True, "nota": "apagado"}
+    if hoy.isoweekday() != c["boletin_correo_dia"]:
+        return {"ok": True, "nota": "hoy no toca"}
+    import boletin
+    p, r, E = paquete(bd), {"ok": True, "correos": 0, "fallos": 0}, html.escape
+    desde, semana_ = (hoy - datetime.timedelta(days=6)).isoformat(), "boletin:%d-s%02d" % hoy.isocalendar()[:2]
+    for s in bd.leer("iq_suscriptores", estado="eq.activo", select="*", limit="5000"):
+        if c["boletin_correo"] == "prueba" and s.get("origen") != "prueba" or not _quiere_avisos(s["id"], bd) or bd.leer("iq_avisos", suscriptor="eq." + str(s["id"]), url="eq." + semana_, select="url"):
+            continue
+        b = boletin.compone(p, s, hoy.isoformat())
+        van = b and boletin.parrafos(b, desde)
+        if not van:
+            continue
+        n = sum(1 for o in b["concursos"] if o["visto"] >= desde)
+        ok, _ = _correo(s["correo"], "Boletín de licitaciones: %s" % ("una nueva" if n == 1 else "%d nuevas" % n),
+                        ["Hola, %s:" % E(s["nombre"].split()[0]), "Las licitaciones de movilidad, transporte y logística que han salido esta semana."] + van
+                        + ["La primera valoración sale de reglas fijas y de lo que dice el anuncio. Comprueba siempre el pliego. Es información, no asesoría legal ni fiscal."],
+                        ("Ver el boletín", c["aplicacion"] + "/suscriptores/#boletin"), enviar,
+                        '<a href="%s/suscriptores/#sinavisos=%s" style="color:#5b6675">Dejar de recibir estos avisos</a>.' % (c["aplicacion"], _firmar({"t": "sinavisos", "id": s["id"]})))
+        if ok:
+            bd.insertar("iq_avisos", [{"suscriptor": s["id"], "url": semana_}])
         r["correos" if ok else "fallos"] += 1
     return r
 
