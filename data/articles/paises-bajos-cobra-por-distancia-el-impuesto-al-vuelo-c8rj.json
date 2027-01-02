@@ -1,0 +1,166 @@
+{
+    "id": "paises-bajos-cobra-por-distancia-el-impuesto-al-vuelo-c8rj",
+    "geo": {
+        "lat": 52.3086,
+        "lon": 4.7639,
+        "place": "Aeropuerto de Ámsterdam-Schiphol"
+    },
+    "why": "Abarata en términos relativos los destinos españoles frente a los de Marruecos, Túnez, Turquía y Egipto en un mercado emisor importante. Y confirma que los impuestos al vuelo se diseñan país a país.",
+    "date": "2027-01-02",
+    "kind": "noticia",
+    "modo": "aire",
+    "next": "Las tarifas se actualizan con la inflación. En 2030 habrá una propia para los aviones privados, de 420 a 2.100 euros por pasajero.",
+    "risk": "rutinaria",
+    "tags": [
+        "Países Bajos",
+        "impuesto al vuelo",
+        "Canarias",
+        "aerolíneas",
+        "Schiphol",
+        "regiones ultraperiféricas",
+        "turismo"
+    ],
+    "image": {
+        "alt": "Aviones de Transavia y KLM en el aeropuerto de Ámsterdam-Schiphol, en diciembre de 2011 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Line-up_TRA_%26_KLM_%286569447869%29.jpg/1280px-Line-up_TRA_%26_KLM_%286569447869%29.jpg",
+        "credit": "Maarten Visser",
+        "source": "https://commons.wikimedia.org/wiki/File:Line-up_TRA_%26_KLM_(6569447869).jpg",
+        "license": "CC BY-SA 2.0"
+    },
+    "medio": "aire",
+    "modos": [
+        "aerolineas",
+        "aeropuertos"
+    ],
+    "temas": [
+        "regulacion"
+    ],
+    "title": "Países Bajos ya cobra el impuesto al vuelo por distancia y deja a Canarias en la tarifa más baja",
+    "actors": "El Gobierno y el Parlamento de los Países Bajos; los gestores de los aeropuertos neerlandeses, que ingresan el impuesto; las aerolíneas, que lo cobran en el billete; y España, Portugal y Francia, que fueron consultadas por sus regiones ultraperiféricas.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Fiscalidad · Transporte aéreo",
+    "status": "publicado",
+    "body_md": "El impuesto que paga cada pasajero que sale de un aeropuerto neerlandés depende desde el 1 de enero de lo lejos que vaya. Hay [tres tarifas](https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/luchtvaart/belasting-op-luchtvaart): 31,04, 49,87 y 59,43 euros. Hasta ahora había una sola, [de 30,25](https://www.welingelichtekringen.nl/samenleving/overwinteren-in-spanje-of-op-de-canarische-eilanden-verre-vluchten-worden-fors-duurder-maar-jij-betaalt-in-2027-maar-7).\n\nTodos los destinos españoles están en la más baja. También Canarias.\n\n## Por qué Canarias no paga más\n\nPor distancia le tocaría la tarifa intermedia, que empieza a unos 2.000 kilómetros de Ámsterdam. La [ley neerlandesa](https://www.rijksoverheid.nl/binaries/rijksoverheid/documenten/kamerstukken/2025/09/16/wetsvoorstel-wet-differentiatie-tarief-vliegbelasting/Wetsvoorstel-differentiatie-vliegbelasting.pdf) hace una excepción con las regiones ultraperiféricas de la Unión cuya capital esté a menos de unos 3.500 kilómetros: Canarias, Madeira y Azores. El Gobierno neerlandés [informó a España, Portugal y Francia](https://www.eerstekamer.nl/behandeling/20260709/brief_van_de_staatssecretaris_van/document3/f=/vmz8kmtzlyrk.pdf), que no pusieron objeciones, según escribió al Senado el 9 de julio.\n\n## La ventaja\n\nMarruecos, Túnez, Turquía y Egipto pagan la intermedia. La diferencia con cualquier destino español es de 18,83 euros por pasajero. Para una familia de cuatro son algo más de 75 euros.\n\nEl impuesto se paga solo a la salida de Países Bajos, no a la vuelta. Cuenta el destino final, y no lo pagan los pasajeros de otros países que hacen transbordo en Ámsterdam. Lo ingresa el gestor del aeropuerto y la aerolínea lo suma al billete.\n\n## Lo que se ha suavizado\n\nLos vuelos largos iban a pagar 74,81 euros. El [plan fiscal de 2027](https://ondernemersplein.overheid.nl/wetswijzigingen/hoge-tarief-vliegbelasting-stijgt-minder-hard/) lo dejó en 59,43.\n\n## El otro lado del canal\n\nNo todos los países tratan igual a Canarias. El Reino Unido prevé cobrar desde 2028 el CO2 de los vuelos a las islas, como contó MOTICIAS el 30 de diciembre.\n\n## Lo que hay que vigilar\n\n- **Las tarifas de 2028**, que se moverán con la inflación.\n- **El estudio de efectos** que pidió el Senado neerlandés: dirá si el viajero cambia de destino, de aeropuerto o de país de salida.",
+    "doc_ref": "Wet differentiatie vliegbelasting (Stb. 2025, 446)",
+    "section": "aire",
+    "sources": [
+        {
+            "url": "https://www.rijksoverheid.nl/themas/verkeer-en-vervoer/luchtvaart/belasting-op-luchtvaart",
+            "kind": "oficial",
+            "title": "Impuesto a la aviación (en neerlandés)",
+            "outlet": "Gobierno de los Países Bajos",
+            "accessed": "2027-01-02",
+            "published": "2026-12-22"
+        },
+        {
+            "url": "https://www.rijksoverheid.nl/binaries/rijksoverheid/documenten/kamerstukken/2025/09/16/wetsvoorstel-wet-differentiatie-tarief-vliegbelasting/Wetsvoorstel-differentiatie-vliegbelasting.pdf",
+            "kind": "oficial",
+            "title": "Proyecto de ley y memoria del impuesto por distancia (en neerlandés)",
+            "outlet": "Gobierno de los Países Bajos",
+            "accessed": "2027-01-02",
+            "published": "2025-09-16"
+        },
+        {
+            "url": "https://www.eerstekamer.nl/behandeling/20260709/brief_van_de_staatssecretaris_van/document3/f=/vmz8kmtzlyrk.pdf",
+            "kind": "oficial",
+            "title": "Carta del secretario de Estado de Hacienda sobre España, Portugal y Francia (en neerlandés)",
+            "outlet": "Senado de los Países Bajos",
+            "accessed": "2027-01-02",
+            "published": "2026-07-09"
+        },
+        {
+            "url": "https://ondernemersplein.overheid.nl/wetswijzigingen/hoge-tarief-vliegbelasting-stijgt-minder-hard/",
+            "kind": "oficial",
+            "title": "La tarifa alta del impuesto al vuelo sube menos de lo previsto (en neerlandés)",
+            "outlet": "Ondernemersplein (Gobierno de los Países Bajos)",
+            "accessed": "2027-01-02",
+            "published": ""
+        },
+        {
+            "url": "https://www.welingelichtekringen.nl/samenleving/overwinteren-in-spanje-of-op-de-canarische-eilanden-verre-vluchten-worden-fors-duurder-maar-jij-betaalt-in-2027-maar-7",
+            "kind": "medios",
+            "title": "Invernar en España o en Canarias: 79 céntimos más en 2027 (en neerlandés)",
+            "outlet": "Welingelichte Kringen",
+            "accessed": "2027-01-02",
+            "published": "2026-10-28"
+        }
+    ],
+    "submodo": "aerolineas",
+    "summary": "Cada pasajero que sale de un aeropuerto neerlandés paga desde el 1 de enero un impuesto que depende del destino: 31,04, 49,87 o 59,43 euros. Hasta ahora eran 30,25 para todos. España entera queda en la tarifa baja. También Canarias, que por distancia tendría que pagar la intermedia, gracias a una excepción para las regiones ultraperiféricas. Sus competidores del Mediterráneo sur pagan 18,83 euros más por viajero.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Tarifa baja (toda España)",
+            "value": "31,04 euros por pasajero; 30,25 en 2026",
+            "source": "Gobierno de los Países Bajos, 22-12-2026"
+        },
+        {
+            "label": "Tarifa intermedia",
+            "value": "49,87 euros: Marruecos, Túnez, Turquía, Egipto",
+            "source": "Gobierno de los Países Bajos"
+        },
+        {
+            "label": "Tarifa alta",
+            "value": "59,43 euros; estaba prevista en 74,81",
+            "source": "Ondernemersplein, plan fiscal de 2027"
+        },
+        {
+            "label": "Diferencia entre la baja y la intermedia",
+            "value": "18,83 euros por pasajero",
+            "source": "Cálculo de la redacción"
+        },
+        {
+            "label": "Aviones privados desde 2030",
+            "value": "420, 1.015 o 2.100 euros por pasajero",
+            "source": "Gobierno de los Países Bajos"
+        }
+    ],
+    "key_fact": "31,04 euros por pasajero a toda España, Canarias incluida, desde el 1 de enero de 2027",
+    "reg_kind": "ley",
+    "subtitle": "Volar de Ámsterdam a cualquier punto de España paga 31,04 euros, 79 céntimos más que en 2026. A Marruecos, Túnez, Turquía o Egipto, 49,87",
+    "timeline": [
+        {
+            "date": "2021-01-01",
+            "text": "Países Bajos estrena el impuesto al vuelo, con una tarifa única"
+        },
+        {
+            "date": "2025-12-16",
+            "text": "El Senado aprueba cobrar por distancia"
+        },
+        {
+            "date": "2026-07-09",
+            "text": "El Gobierno informa de que España, Portugal y Francia no se oponen"
+        },
+        {
+            "date": "2027-01-01",
+            "text": "Entran en vigor las tres tarifas"
+        },
+        {
+            "date": "2030-01-01",
+            "text": "Tarifa propia para los aviones privados"
+        }
+    ],
+    "authority": "Gobierno de los Países Bajos",
+    "relevance": "MEDIA",
+    "seo_title": "Impuesto al vuelo en Países Bajos: cuánto paga España",
+    "subsector": "aéreo",
+    "event_date": "2027-01-01",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 3,
+    "review_note": "Rutinaria: cuatro documentos oficiales neerlandeses.",
+    "territorios": [
+        "ue",
+        "canarias"
+    ],
+    "published_at": "2027-01-02T06:22:57+01:00",
+    "relevance_for": "Aerolíneas con rutas entre Países Bajos y España, turoperadores, aeropuertos canarios y mediterráneos, y responsables de conectividad aérea.",
+    "published_time": "06:22",
+    "tipo_contenido": "noticia",
+    "seo_description": "Países Bajos cobra desde el 1 de enero de 2027 según el destino. Toda España, Canarias incluida, paga 31,04 euros; Marruecos y Turquía, 49,87.",
+    "taxonomia_manual": true,
+    "importancia_agente": 3
+}

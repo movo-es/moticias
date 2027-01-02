@@ -1,0 +1,170 @@
+{
+    "id": "el-deutschlandticket-sube-a-66-80-euros-con-una-formula-p6wn",
+    "geo": {
+        "lat": 52.52,
+        "lon": 13.405,
+        "place": "Alemania"
+    },
+    "why": "Toca un problema que España tiene abierto: cómo se actualiza el precio de un abono barato cuando suben los costes. Alemania lo ha escrito en una fórmula conocida de antemano.",
+    "date": "2027-01-02",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "El precio de 2028 se sabrá a más tardar el 30 de septiembre. Ese año entra en el cálculo un factor que suaviza la subida si crecen los viajeros.",
+    "risk": "rutinaria",
+    "tags": [
+        "Deutschlandticket",
+        "Alemania",
+        "tarifas",
+        "abono de transporte",
+        "Abono Único",
+        "financiación del transporte público"
+    ],
+    "image": {
+        "alt": "Anuncio del Deutschlandticket en una estación de metro de Hamburgo, en abril de 2023, cuando costaba 49 euros (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/HVV_Deutschlandticket%2C_Anzeige_zweiteilig.jpg/1280px-HVV_Deutschlandticket%2C_Anzeige_zweiteilig.jpg",
+        "credit": "MissyWegner",
+        "source": "https://commons.wikimedia.org/wiki/File:HVV_Deutschlandticket,_Anzeige_zweiteilig.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "metro-tranvia",
+        "autobus",
+        "tren-viajeros"
+    ],
+    "temas": [
+        "regulacion"
+    ],
+    "title": "Alemania deja de negociar el precio del Deutschlandticket: una fórmula lo sube a 66,80 euros",
+    "actors": "La conferencia de ministros de Transportes de los estados federados, que aprobó el índice; la sociedad D-Tix, que hace el cálculo; los operadores y las autoridades de transporte, y los más de 14 millones de abonados.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Tarifas · Transporte público",
+    "status": "publicado",
+    "body_md": "El Deutschlandticket cuesta 66,80 euros al mes desde el 1 de enero, 3,80 más que en 2026. Por primera vez el precio no sale de una negociación política, sino de un índice que los ministros de Transportes de los estados federados [aprobaron por unanimidad en marzo](https://www.stmb.bayern.de/med/pressemitteilungen/pressearchiv/2026/115/index.php) y que se aplicará cada año.\n\nEl abono vale en todo el transporte urbano y regional del país y lo usan [más de 14 millones de personas](https://www.adac.de/news/deutschlandticket/). Nació en mayo de 2023 a 49 euros. Pasó a 58 en 2025 y a 63 en 2026.\n\n## La fórmula\n\nTiene tres piezas, según [la consultora Rödl](https://www.roedl.com/insights/deutschlandticket-preisindex-praxis-auswirkungen/).\n\n- **Los costes.** El personal pesa un 55 %, la energía un 20 % y los demás gastos un 25 %.\n- **La aportación pública.** El dinero del Estado y de los estados federados está fijado y no sube con los precios. Un segundo factor lo traslada al billete.\n- **La demanda.** Desde 2028, si crecen los viajeros, la subida se suaviza.\n\nEl abono de empresa queda en 63,46 euros y el de estudiantes, en 40,08.\n\n## Lo que no arregla\n\nLa misma consultora avisa del límite. Si los costes crecen más deprisa que los ingresos y que la aportación congelada, el hueco sigue ahí, y pueden pagarlo los servicios: ampliaciones que se aplazan o, en el peor caso, líneas que se suprimen. La fórmula dice cuánto paga el viajero. No dice quién cubre el resto.\n\n## La comparación con España\n\nAquí el precio lo decide el Gobierno. El Abono Único [sigue en 2027 en 60 euros](https://diariodesantiago.es/santiago/santiago-mantendra-en-2027-las-tarifas-reducidas-para-viajar-en-alta-velocidad) por 30 días, y en 30 para jóvenes y niños. Las ayudas a los abonos se aprueban de año en año: las de 2027 están en el [Real Decreto-ley 45/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24703), publicado el 25 de noviembre, y el propio decreto deja abierta la parte del segundo semestre.\n\nLa diferencia útil no son los céntimos, sino el calendario. El operador alemán supo su precio de 2027 el 30 de septiembre. En España, el decreto con las ayudas de 2027 salió cinco semanas antes de acabar el año.\n\n## Lo que hay que vigilar\n\n- **30 de septiembre de 2027.** Fecha límite para conocer el precio de 2028.\n- **Los abonados.** Habrá que ver cuántos se dan de baja con la tercera subida en tres años.",
+    "section": "tierra",
+    "sources": [
+        {
+            "url": "https://www.stmb.bayern.de/med/pressemitteilungen/pressearchiv/2026/115/index.php",
+            "kind": "oficial",
+            "title": "Un índice fija el nuevo precio del Deutschlandticket (en alemán)",
+            "outlet": "Ministerio de Vivienda, Construcción y Transportes de Baviera",
+            "accessed": "2027-01-02",
+            "published": "2026-09-30"
+        },
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24703",
+            "kind": "oficial",
+            "title": "Real Decreto-ley 45/2026, de 24 de noviembre, de ayudas al transporte público en 2027",
+            "outlet": "BOE",
+            "accessed": "2027-01-02",
+            "published": "2026-11-25"
+        },
+        {
+            "url": "https://www.roedl.com/insights/deutschlandticket-preisindex-praxis-auswirkungen/",
+            "kind": "medios",
+            "title": "El índice de precios del Deutschlandticket y sus efectos (en alemán)",
+            "outlet": "Rödl",
+            "accessed": "2027-01-02",
+            "published": "2026-07-08"
+        },
+        {
+            "url": "https://www.adac.de/news/deutschlandticket/",
+            "kind": "medios",
+            "title": "Deutschlandticket: lo que cuesta en 2027 (en alemán)",
+            "outlet": "ADAC",
+            "accessed": "2027-01-02",
+            "published": "2026-12-22"
+        },
+        {
+            "url": "https://diariodesantiago.es/santiago/santiago-mantendra-en-2027-las-tarifas-reducidas-para-viajar-en-alta-velocidad",
+            "kind": "medios",
+            "title": "Santiago mantendrá en 2027 las tarifas reducidas para viajar en alta velocidad",
+            "outlet": "Diario de Santiago",
+            "accessed": "2027-01-02",
+            "published": "2027-01-02"
+        }
+    ],
+    "submodo": "urbano",
+    "summary": "El Deutschlandticket cuesta desde el 1 de enero 66,80 euros al mes, 3,80 más que en 2026. Es la primera vez que el precio sale de un índice y no de una negociación entre administraciones. La fórmula pondera el personal, la energía y los demás gastos, y carga en el billete lo que la aportación pública pierde al no actualizarse. En España, el Abono Único sigue en 60 euros por decisión del Gobierno, con ayudas que se aprueban de año en año.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Precio mensual en 2027",
+            "value": "66,80 euros (63 en 2026)",
+            "source": "Ministerio de Transportes de Baviera, 30-9-2026"
+        },
+        {
+            "label": "Subida",
+            "value": "3,80 euros, un 6 %",
+            "source": "ADAC, 22-12-2026"
+        },
+        {
+            "label": "Peso de los costes en el índice",
+            "value": "Personal 55 %, energía 20 %, resto 25 %",
+            "source": "Rödl, 8-7-2026"
+        },
+        {
+            "label": "Abono de empresa y de estudiantes",
+            "value": "63,46 y 40,08 euros",
+            "source": "Ministerio de Transportes de Baviera"
+        },
+        {
+            "label": "Abono Único en España, 2027",
+            "value": "60 euros por 30 días; 30 para jóvenes y niños",
+            "source": "Diario de Santiago, 2-1-2027"
+        }
+    ],
+    "key_fact": "66,80 euros al mes desde el 1 de enero de 2027, un 6 % más",
+    "subtitle": "El abono nacional cuesta 3,80 euros más al mes desde el 1 de enero. El índice cuenta salarios y energía, y también que la aportación pública no crece",
+    "timeline": [
+        {
+            "date": "2023-05-01",
+            "text": "El abono empieza a 49 euros"
+        },
+        {
+            "date": "2025-01-01",
+            "text": "Sube a 58 euros"
+        },
+        {
+            "date": "2026-01-01",
+            "text": "Sube a 63 euros"
+        },
+        {
+            "date": "2026-03-26",
+            "text": "Los ministros aprueban el índice en Lindau"
+        },
+        {
+            "date": "2026-09-30",
+            "text": "Se publica el precio de 2027"
+        },
+        {
+            "date": "2027-01-01",
+            "text": "Entra en vigor: 66,80 euros"
+        },
+        {
+            "date": "2027-09-30",
+            "text": "Fecha límite para el precio de 2028"
+        }
+    ],
+    "relevance": "MEDIA",
+    "seo_title": "Deutschlandticket 2027: 66,80 euros y una fórmula",
+    "subsector": "urbano",
+    "event_date": "2027-01-01",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 3,
+    "review_note": "Rutinaria: nota del ministerio bávaro, que presidía la conferencia, y Real Decreto-ley 45/2026.",
+    "territorios": [
+        "ue"
+    ],
+    "published_at": "2027-01-02T06:22:57+01:00",
+    "relevance_for": "Autoridades de transporte y consorcios que fijan tarifas, operadores con contratos ligados a ingresos, y responsables de los abonos estatales y autonómicos.",
+    "published_time": "06:22",
+    "tipo_contenido": "noticia",
+    "seo_description": "El abono nacional alemán sube a 66,80 euros desde el 1 de enero de 2027 con un índice de costes. Cómo se calcula y en qué se diferencia del Abono Único.",
+    "taxonomia_manual": true,
+    "importancia_agente": 3
+}

@@ -1,0 +1,179 @@
+{
+    "id": "estados-unidos-cierra-la-importacion-de-autobuses-chinos-r7kd",
+    "geo": {
+        "lat": 38.8899,
+        "lon": -77.0091,
+        "place": "Washington"
+    },
+    "why": "Saca por ley a los autobuses chinos de las importaciones de Estados Unidos, y lo hace por la seguridad de los datos, no con un arancel. También obliga a los fabricantes europeos a revisar qué llevan dentro sus vehículos.",
+    "date": "2027-01-02",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "El Departamento de Comercio tiene hasta el 30 de marzo para proponer el reglamento y hasta el 30 de diciembre para aprobarlo. China ha anunciado contramedidas, sin fecha.",
+    "risk": "rutinaria",
+    "tags": [
+        "Estados Unidos",
+        "China",
+        "autobuses",
+        "camiones",
+        "vehículo conectado",
+        "Departamento de Comercio",
+        "comercio internacional"
+    ],
+    "image": {
+        "alt": "Autobús eléctrico de la marca china BYD en Lancaster (California), en julio de 2017 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/AVTA_4371%2C_BYD_K-9.jpg/1280px-AVTA_4371%2C_BYD_K-9.jpg",
+        "credit": "Nate Pitkin",
+        "source": "https://commons.wikimedia.org/wiki/File:AVTA_4371,_BYD_K-9.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "autobus",
+        "mercancias-carretera"
+    ],
+    "temas": [
+        "regulacion",
+        "empresas"
+    ],
+    "title": "Estados Unidos prohíbe desde el 1 de enero importar autobuses y camiones chinos",
+    "actors": "El Congreso y el presidente de Estados Unidos; el Departamento de Comercio, que debe escribir el reglamento; los fabricantes chinos de autobuses y camiones, y los europeos que montan componentes de conexión chinos.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Regulación · Autobús y camión",
+    "status": "publicado",
+    "body_md": "Estados Unidos ha cerrado la puerta a los autobuses y camiones fabricados en China. No se pueden importar desde el viernes 1 de enero. Lo dice la [ley de seguridad del vehículo conectado](https://www.govinfo.gov/content/pkg/BILLS-119hr8730enr/html/BILLS-119hr8730enr.htm), que Donald Trump [firmó el 30 de diciembre](https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/) y que alcanza también a Rusia, Irán y Corea del Norte.\n\nPara el transporte profesional, la novedad es el peso. La [regla federal de enero de 2025](https://www.bis.gov/press-release/commerce-finalizes-rule-secure-connected-vehicle-supply-chains-foreign-adversary-threats) ya vetaba los programas y equipos de conexión chinos y rusos, pero solo en vehículos de menos de 10.001 libras, unos 4.500 kilos. Dejaba los autobuses y los camiones para una norma posterior. La ley nueva no pone límite de peso.\n\n## Qué se prohíbe y cuándo\n\nPara los vehículos de más de 10.000 libras hay dos fechas.\n\n- **Desde el 1 de enero de 2027:** la importación. Afecta a los vehículos de una empresa vetada y a los diseñados o fabricados sobre todo en uno de los cuatro países.\n- **Desde el 31 de diciembre de 2032:** la fabricación y la venta en Estados Unidos, y también los programas y equipos de conexión vetados.\n\n**A quién se veta.** A las empresas de los cuatro países y a las que tienen más de un 25 % de su capital o de su control en manos de ellos. En 2030 ese umbral baja al 20 % para los fabricantes de vehículos.\n\n**Qué cuesta saltársela.** Como mínimo, 1,5 millones de dólares por operación o cinco veces su valor, la cifra que sea mayor.\n\nEl veto dura quince años y se puede prorrogar de cinco en cinco. No es absoluto: la ley obliga a autorizar la fabricación y la venta a algunos fabricantes de vehículos pesados que ya habían pasado el control de inversiones extranjeras.\n\n## Qué cambia para Europa\n\n**Para quien vende allí.** La ley mira dentro del vehículo. Un autobús europeo con un módulo de comunicaciones chino también queda afectado, aunque hay hasta el final de 2032 para cambiar de proveedor. Además, antes de importar o vender habrá que presentar al Departamento de Comercio una declaración de conformidad.\n\n**Para quien compra aquí.** La ley no rige en Europa. Aquí la discusión va por el origen: los Veintisiete siguen sin pactar la regla «hecho en Europa» que alcanzaría al autobús eléctrico, como contó MOTICIAS el 27 de diciembre. China se llevó siete de cada diez euros que España gastó fuera en autobuses eléctricos en los doce meses hasta octubre, según los datos de Eurostat que publicamos el 30 de diciembre.\n\n## La respuesta de China\n\nEl Ministerio de Comercio chino dijo el 1 de enero que tomará «contramedidas firmes», [según la agencia Xinhua](https://english.news.cn/20270101/f1710d1da1b946e8a98cb596906d420f/c.html) (traducción de la redacción). Sostiene que la ley incumple principios básicos de la Organización Mundial del Comercio. No ha dicho qué hará ni cuándo.\n\n## Lo que hay que vigilar\n\n- **30 de marzo de 2027.** Vencen los 90 días que tiene Comercio para proponer el reglamento.\n- **30 de diciembre de 2027.** Vence el año que tiene para aprobarlo.\n- **Las contramedidas chinas**, que no tienen fecha.",
+    "doc_ref": "H.R. 8730 (Estados Unidos)",
+    "section": "regulacion",
+    "sources": [
+        {
+            "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8730enr/html/BILLS-119hr8730enr.htm",
+            "kind": "oficial",
+            "title": "H.R. 8730, Connected Vehicle Security Act of 2026, texto enviado a la firma (en inglés)",
+            "outlet": "Congreso de Estados Unidos (GovInfo)",
+            "accessed": "2027-01-02",
+            "published": ""
+        },
+        {
+            "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/",
+            "kind": "oficial",
+            "title": "Siete leyes firmadas el 30 de diciembre de 2026 (en inglés)",
+            "outlet": "Casa Blanca",
+            "accessed": "2027-01-02",
+            "published": "2026-12-31"
+        },
+        {
+            "url": "https://www.bis.gov/press-release/commerce-finalizes-rule-secure-connected-vehicle-supply-chains-foreign-adversary-threats",
+            "kind": "oficial",
+            "title": "Regla final sobre vehículos conectados (en inglés)",
+            "outlet": "Departamento de Comercio de Estados Unidos (BIS)",
+            "accessed": "2027-01-02",
+            "published": "2025-01-14"
+        },
+        {
+            "url": "https://www.hklaw.com/en/insights/publications/2026/12/the-connected-vehicle-security-act-what-companies-need-to-know",
+            "kind": "medios",
+            "title": "Qué deben saber las empresas sobre la ley del vehículo conectado (en inglés)",
+            "outlet": "Holland & Knight",
+            "accessed": "2027-01-02",
+            "published": "2026-12-31"
+        },
+        {
+            "url": "https://english.news.cn/20270101/f1710d1da1b946e8a98cb596906d420f/c.html",
+            "kind": "medios",
+            "title": "China anuncia contramedidas por la ley estadounidense (en inglés)",
+            "outlet": "Xinhua",
+            "accessed": "2027-01-02",
+            "published": "2027-01-01"
+        }
+    ],
+    "submodo": "autobus",
+    "summary": "Donald Trump firmó el 30 de diciembre la ley de seguridad del vehículo conectado, que cierra Estados Unidos a los vehículos de China, Rusia, Irán y Corea del Norte. La regla de 2025 dejaba fuera todo lo que pesara más de unos 4.500 kilos, es decir, los autobuses y los camiones. La nueva no pone límite de peso. Para los vehículos pesados, la importación está prohibida desde el 1 de enero de 2027. La fabricación, la venta y los componentes vetados tienen de plazo hasta el 31 de diciembre de 2032.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 2,
+    "key_data": [
+        {
+            "label": "Importación de vehículos pesados",
+            "value": "Prohibida desde el 1 de enero de 2027",
+            "source": "H.R. 8730, sección 11(f)"
+        },
+        {
+            "label": "Fabricación, venta y componentes vetados en pesados",
+            "value": "Prohibidos desde el 31 de diciembre de 2032",
+            "source": "H.R. 8730, sección 11(f)"
+        },
+        {
+            "label": "Vehículo pesado",
+            "value": "Más de 10.000 libras, unos 4.500 kilos",
+            "source": "H.R. 8730"
+        },
+        {
+            "label": "Capital que convierte a un fabricante en vetado",
+            "value": "Más del 25 %; desde 2030, más del 20 %",
+            "source": "H.R. 8730"
+        },
+        {
+            "label": "Sanción mínima por operación",
+            "value": "1,5 millones de dólares o cinco veces su valor",
+            "source": "H.R. 8730, sección 4(f)"
+        },
+        {
+            "label": "Duración",
+            "value": "Quince años, prorrogables de cinco en cinco",
+            "source": "H.R. 8730, sección 12"
+        }
+    ],
+    "key_fact": "Importación de vehículos de más de 10.000 libras prohibida desde el 1 de enero de 2027",
+    "reg_kind": "ley",
+    "subtitle": "La ley que Trump firmó el 30 de diciembre vale también para Rusia, Irán y Corea del Norte. Fabricar y vender allí vehículos pesados seguirá permitido a esas empresas hasta finales de 2032",
+    "timeline": [
+        {
+            "date": "2025-01-14",
+            "text": "Comercio veta los componentes chinos y rusos en los coches y deja fuera autobuses y camiones"
+        },
+        {
+            "date": "2026-12-17",
+            "text": "La Cámara de Representantes aprueba el texto final por 405 votos a 7"
+        },
+        {
+            "date": "2026-12-30",
+            "text": "Trump firma la ley"
+        },
+        {
+            "date": "2027-01-01",
+            "text": "Empieza la prohibición de importar; China anuncia contramedidas"
+        },
+        {
+            "date": "2027-03-30",
+            "text": "Plazo para proponer el reglamento"
+        },
+        {
+            "date": "2027-12-30",
+            "text": "Plazo para aprobarlo"
+        },
+        {
+            "date": "2032-12-31",
+            "text": "Empiezan las demás prohibiciones para vehículos pesados"
+        }
+    ],
+    "authority": "Congreso de Estados Unidos",
+    "relevance": "ALTA",
+    "seo_title": "EE. UU. prohíbe importar autobuses y camiones chinos",
+    "subsector": "autobús",
+    "event_date": "2026-12-30",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Rutinaria: texto de la ley, nota de la Casa Blanca y nota del Departamento de Comercio.",
+    "territorios": [
+        "internacional"
+    ],
+    "published_at": "2027-01-02T06:22:06+01:00",
+    "relevance_for": "Fabricantes y carroceros europeos que venden en Estados Unidos, proveedores de telemática y electrónica, y compradores públicos de autobuses.",
+    "published_time": "06:22",
+    "tipo_contenido": "noticia",
+    "seo_description": "La ley firmada el 30 de diciembre veta desde el 1 de enero de 2027 importar autobuses y camiones de China. Qué cambia para los fabricantes europeos.",
+    "taxonomia_manual": true,
+    "importancia_agente": 4
+}

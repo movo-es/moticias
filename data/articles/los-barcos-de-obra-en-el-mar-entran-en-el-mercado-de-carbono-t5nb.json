@@ -1,0 +1,156 @@
+{
+    "id": "los-barcos-de-obra-en-el-mar-entran-en-el-mercado-de-carbono-t5nb",
+    "geo": null,
+    "why": "Es un coste nuevo que los contratos en curso pueden no haber previsto, y llega entero desde el primer día.",
+    "date": "2027-01-02",
+    "kind": "noticia",
+    "modo": "mar",
+    "next": "La primera entrega de derechos vence el 30 de septiembre de 2028. Antes se sabrá si la reforma europea cambia la definición de estos buques.",
+    "risk": "rutinaria",
+    "tags": [
+        "comercio de emisiones",
+        "buques offshore",
+        "obras marítimas",
+        "Comisión Europea",
+        "Marina Mercante",
+        "armadores"
+    ],
+    "image": {
+        "alt": "Buque de construcción submarina AKOFS Seafarer en Stavanger (Noruega), en agosto de 2025 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/AKOFS_SEAFARER_%28IMO_9387229%29_Stavanger_2025.jpg/1280px-AKOFS_SEAFARER_%28IMO_9387229%29_Stavanger_2025.jpg",
+        "credit": "Krib",
+        "source": "https://commons.wikimedia.org/wiki/File:AKOFS_SEAFARER_(IMO_9387229)_Stavanger_2025.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "mar",
+    "modos": [
+        "carga-maritima",
+        "puertos"
+    ],
+    "temas": [
+        "regulacion"
+    ],
+    "title": "Los grandes buques de trabajo en el mar entran en el mercado de CO2 sin periodo de adaptación",
+    "actors": "Los armadores de buques de trabajo en el mar y las empresas que los contratan; la Comisión Europea; y en España, el Ministerio para la Transición Ecológica y Marina Mercante.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Clima · Transporte marítimo",
+    "status": "publicado",
+    "body_md": "Los buques de trabajo en el mar de 5.000 toneladas de arqueo o más han entrado en el comercio europeo de derechos de emisión. Sus emisiones cuentan desde el 1 de enero. Los armadores tendrán que entregar derechos por todas las de 2027 antes del 30 de septiembre de 2028.\n\nEn España lo fija la Ley 1/2005, en la redacción del [Real Decreto-ley 41/2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24438): los dejaba fuera solo hasta el 31 de diciembre de 2026.\n\n## Quién entra\n\nLos buques de perforación, los de construcción y apoyo, los barcos hotel y las unidades de producción y almacenamiento, siempre que estén proyectados o certificados para trabajar en el mar. Así lo resume [el bufete Wikborg Rein](https://www.wr.no/en/news/offshore-ships-preparing-for-eu-ets-costs). Los de 400 a 5.000 toneladas siguen como estaban: declaran sus emisiones, pero no pagan.\n\n## Sin rodaje\n\nLos cargueros y los ferris empezaron en 2024 cubriendo el 40 % de sus emisiones y llegaron al 100 % con las de 2026. Estos buques empiezan por el final. El calendario gradual ya se ha agotado y no hay otro para ellos.\n\nEl derecho de emisión [cerró 2026 a unos 82 euros la tonelada](https://serbia-energy.eu/eu-carbon-allowances-close-2026-at-more-than-e82-a-tonne-down-7/). Lo que toca resolver es quién lo paga, el armador o quien contrata el barco. El bufete aconseja revisar si los contratos lo dicen.\n\n## Lo que hay que vigilar\n\n- **La reforma europea.** La Comisión [propone](https://data.consilium.europa.eu/doc/document/WK-10833-2026-INIT/en/pdf) que cuente la obra que hace el barco y no su categoría, y que entren desde 2031 los de 400 a 5.000 toneladas.\n- **El Reino Unido.** Su mercado de emisiones se abre a estos buques a la vez. La [asociación internacional de contratistas marinos](https://www.imca-int.com/news-events/imca-news/news/imca-welcomes-progress-on-the-offshore-framework-in-eu-ets-proposals-but-warns-significant-challenges-remain/), IMCA, avisa de que no está resuelto cómo evitar que se pague dos veces.",
+    "doc_ref": "Real Decreto-ley 41/2026",
+    "section": "mar",
+    "sources": [
+        {
+            "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24438",
+            "kind": "oficial",
+            "title": "Real Decreto-ley 41/2026, de 20 de noviembre, anexo I, actividad 30",
+            "outlet": "BOE",
+            "accessed": "2027-01-02",
+            "published": "2026-11-21"
+        },
+        {
+            "url": "https://data.consilium.europa.eu/doc/document/WK-10833-2026-INIT/en/pdf",
+            "kind": "oficial",
+            "title": "Presentación de la Comisión sobre la reforma del comercio de emisiones, WK 10833/2026 (en inglés)",
+            "outlet": "Consejo de la Unión Europea",
+            "accessed": "2027-01-02",
+            "published": "2026-07-20"
+        },
+        {
+            "url": "https://www.wr.no/en/news/offshore-ships-preparing-for-eu-ets-costs",
+            "kind": "medios",
+            "title": "Buques offshore: prepararse para el coste del comercio de emisiones (en inglés)",
+            "outlet": "Wikborg Rein",
+            "accessed": "2027-01-02",
+            "published": "2026-12-15"
+        },
+        {
+            "url": "https://www.imca-int.com/news-events/imca-news/news/imca-welcomes-progress-on-the-offshore-framework-in-eu-ets-proposals-but-warns-significant-challenges-remain/",
+            "kind": "medios",
+            "title": "Avances y dudas en el marco europeo para buques offshore (en inglés)",
+            "outlet": "IMCA",
+            "accessed": "2027-01-02",
+            "published": "2026-07-28"
+        },
+        {
+            "url": "https://serbia-energy.eu/eu-carbon-allowances-close-2026-at-more-than-e82-a-tonne-down-7/",
+            "kind": "medios",
+            "title": "El derecho de emisión europeo cierra 2026 por encima de 82 euros (en inglés)",
+            "outlet": "Serbia Energy, con datos de Trading Economics",
+            "accessed": "2027-01-02",
+            "published": "2027-01-01"
+        }
+    ],
+    "submodo": "maritimo",
+    "summary": "Los buques de perforación, de construcción y de apoyo en el mar entran desde el 1 de enero en el comercio europeo de emisiones si tienen 5.000 toneladas de arqueo o más. Sus armadores tendrán que entregar derechos por todo lo que emitan en 2027 antes del 30 de septiembre de 2028. No hay entrada gradual. La reforma que se negocia en Bruselas añadiría desde 2031 los de 400 a 5.000 toneladas.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Tamaño a partir del cual se paga",
+            "value": "5.000 toneladas de arqueo",
+            "source": "Reglamento (UE) 2015/757, al que remite la Ley 1/2005"
+        },
+        {
+            "label": "Emisiones que hay que cubrir",
+            "value": "El 100 % de las de 2027",
+            "source": "Real Decreto-ley 41/2026"
+        },
+        {
+            "label": "Primera entrega de derechos",
+            "value": "30 de septiembre de 2028, a más tardar",
+            "source": "Real Decreto-ley 41/2026"
+        },
+        {
+            "label": "Derecho de emisión al cierre de 2026",
+            "value": "82,17 euros por tonelada",
+            "source": "Trading Economics, en Serbia Energy"
+        }
+    ],
+    "key_fact": "100 % de las emisiones de 2027, a pagar antes del 30 de septiembre de 2028",
+    "reg_kind": "real decreto-ley",
+    "subtitle": "Entran en el mercado europeo de emisiones los de 5.000 toneladas de arqueo o más. Cargueros y ferris tardaron tres años en llegar al 100 %; estos empiezan ahí",
+    "timeline": [
+        {
+            "date": "2025-01-01",
+            "text": "Empiezan a declarar sus emisiones los de 400 toneladas o más"
+        },
+        {
+            "date": "2026-11-21",
+            "text": "El BOE publica el Real Decreto-ley 41/2026"
+        },
+        {
+            "date": "2027-01-01",
+            "text": "Entran en el comercio de emisiones los de 5.000 toneladas o más"
+        },
+        {
+            "date": "2028-09-30",
+            "text": "Primera entrega de derechos"
+        },
+        {
+            "date": "2031-01-01",
+            "text": "Fecha propuesta para los de 400 a 5.000 toneladas"
+        }
+    ],
+    "authority": "Jefatura del Estado",
+    "relevance": "MEDIA",
+    "seo_title": "Buques offshore: pagan por su CO2 desde enero de 2027",
+    "subsector": "marítimo",
+    "event_date": "2027-01-01",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 3,
+    "review_note": "Rutinaria: texto del BOE y documento de la Comisión; la lista de buques, de un bufete especializado que cita el reglamento delegado.",
+    "territorios": [
+        "ue",
+        "estado"
+    ],
+    "published_at": "2027-01-02T06:53:21+01:00",
+    "relevance_for": "Armadores y fletadores de buques de construcción, perforación y apoyo, promotores de obras en el mar, puertos que les dan servicio y astilleros.",
+    "published_time": "06:53",
+    "tipo_contenido": "noticia",
+    "seo_description": "Los buques de trabajo en el mar de 5.000 toneladas o más entran en el mercado europeo de emisiones y cubren el 100 % desde 2027. Quién entra y qué falta.",
+    "taxonomia_manual": true,
+    "importancia_agente": 3
+}

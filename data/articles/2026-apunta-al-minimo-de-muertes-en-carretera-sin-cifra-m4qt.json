@@ -1,0 +1,174 @@
+{
+    "id": "2026-apunta-al-minimo-de-muertes-en-carretera-sin-cifra-m4qt",
+    "geo": {
+        "lat": 40.4168,
+        "lon": -3.7038,
+        "place": "España"
+    },
+    "why": "Es la cifra con la que se mide la política de seguridad vial, y de ella saldrá el desglose por tipo de vehículo. En 2025 las muertes en camión subieron mientras el total bajaba.",
+    "date": "2027-01-02",
+    "kind": "noticia",
+    "modo": "tierra",
+    "next": "Interior tiene que presentar el balance de 2026 en enero. Puede retrasarse: los sistemas de Tráfico no se han recuperado del todo del ciberataque.",
+    "risk": "rutinaria",
+    "tags": [
+        "seguridad vial",
+        "Dirección General de Tráfico",
+        "Ministerio del Interior",
+        "Gobierno Vasco",
+        "Servei Català de Trànsit",
+        "camiones",
+        "autobuses"
+    ],
+    "image": {
+        "alt": "Camiones y coches en la autovía A-4, en marzo de 2016 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/A4%2C_autov%C3%ADa_del_sur_%2826023082121%29.jpg/1280px-A4%2C_autov%C3%ADa_del_sur_%2826023082121%29.jpg",
+        "credit": "Emilio J. Rodríguez Posada",
+        "source": "https://commons.wikimedia.org/wiki/File:A4,_autov%C3%ADa_del_sur_(26023082121).jpg",
+        "license": "CC BY-SA 2.0"
+    },
+    "medio": "tierra",
+    "modos": [
+        "carretera",
+        "mercancias-carretera"
+    ],
+    "temas": [
+        "seguridad"
+    ],
+    "title": "2026 apunta al mínimo de muertes en carretera fuera de la pandemia, a falta de la cifra oficial",
+    "actors": "La Dirección General de Tráfico y el Ministerio del Interior; el Gobierno Vasco y el Servei Català de Trànsit, que llevan el tráfico en sus territorios.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Seguridad vial · Carretera",
+    "status": "publicado",
+    "body_md": "2026 apunta a ser el año con menos muertes en carretera desde 1960, si se apartan los dos de la pandemia. Tráfico había contado 1.022 fallecidos antes de Navidad, según los datos que [recogió Servimedia](https://www.novedadesmotor.com/articulo/6151049-espana-cierra-2026-menor-numero-fallecidos-carretera-desde-hay-registros) el 31 de diciembre. En todo 2025 fueron [1.119](https://mobilitat.racc.cat/wp-content/uploads/2026/01/RACC_balance_siniestralidad_2025_OK.pdf), según el balance de Interior de hace un año; la serie que da ahora Servimedia dice 1.122. Falta el balance oficial de 2026. El de 2025 lo presentó el ministro del Interior el 8 de enero.\n\n## Qué cuenta ese número\n\nSon dos recuentos sumados: [1.012 muertos hasta el 15 de diciembre](https://www.kissfm.es/2027/01/01/espana-registra-en-2026-su-menor-mortalidad-en-carretera-en-decadas/) y otros diez en el primer fin de semana del dispositivo de Navidad. Quedan fuera los viajes de Nochebuena y Nochevieja.\n\nEl dato solo incluye las vías interurbanas y a quien muere en las 24 horas siguientes al accidente. Las calles de las ciudades se cuentan aparte.\n\nPor debajo solo están 2020, con 874 muertos, y 2021, con 1.002: los años con restricciones para viajar. 2019, el último normal antes de la pandemia, acabó con 1.101.\n\nHoy no se puede comprobar en origen. El [enlace de la Dirección General de Tráfico a los partes por comunidades](https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/dgt-en-cifras/24h/accidentes-trafico-24h-CCAA.pdf) llevaba este sábado a un aviso de mantenimiento, dos semanas después del [ciberataque](https://rtvc.es/prision-sin-fianza-para-el-detenido-en-barcelona-por-el-ciberataque-a-la-dgt-1-enero-2027/) que la obligó a suspender sus servicios telemáticos.\n\n## Euskadi ya tiene balance\n\nEl Gobierno Vasco, que gestiona el tráfico en su territorio, sí ha cerrado el año. [Su balance provisional](https://www.irekia.euskadi.eus/es/news/115292-euskadi-cierra-2026-con-personas-fallecidas-por-accidente-trafico-doce-menos-que-2025), del 31 de diciembre, da 30 muertos, doce menos que en 2025, y 422 heridos graves, un 13,2 % menos. Dieciséis de los treinta iban en moto, en bicicleta o a pie. La distracción o la velocidad inadecuada aparecen en el 31 % de los accidentes mortales.\n\nCataluña contaba 126 muertos, 52 de ellos motoristas, en los datos del Servei Català de Trànsit que [se publicaron el 21 de diciembre](https://www.moncloa.com/2026/12/21/cinco-muertos-accidentes-carreteras-cataluna-3490981).\n\n## Qué mirar si se lleva una flota\n\nEl balance de enero trae el desglose por tipo de vehículo, que para 2026 todavía no existe. El de 2025 dejó un aviso: las muertes en camión subieron de 47 a 58 mientras el total bajaba. En furgoneta cayeron de 77 a 55. En autobús hubo dos, las mismas que el año anterior.\n\n## Lo que hay que vigilar\n\n- **La fecha del balance.** Con los sistemas de Tráfico a medio recuperar, puede retrasarse.\n- **El dato de camiones**, para saber si la subida de 2025 fue de un solo año.",
+    "section": "tierra",
+    "sources": [
+        {
+            "url": "https://www.irekia.euskadi.eus/es/news/115292-euskadi-cierra-2026-con-personas-fallecidas-por-accidente-trafico-doce-menos-que-2025",
+            "kind": "oficial",
+            "title": "Euskadi cierra 2026 con 30 personas fallecidas por accidente de tráfico",
+            "outlet": "Gobierno Vasco (Irekia)",
+            "accessed": "2027-01-02",
+            "published": "2026-12-31"
+        },
+        {
+            "url": "https://www.dgt.es/export/sites/web-DGT/.galleries/downloads/dgt-en-cifras/24h/accidentes-trafico-24h-CCAA.pdf",
+            "kind": "oficial",
+            "title": "Partes a 24 horas por comunidades (hoy, aviso de mantenimiento)",
+            "outlet": "Dirección General de Tráfico",
+            "accessed": "2027-01-02",
+            "published": ""
+        },
+        {
+            "url": "https://www.novedadesmotor.com/articulo/6151049-espana-cierra-2026-menor-numero-fallecidos-carretera-desde-hay-registros",
+            "kind": "medios",
+            "title": "España cierra 2026 con el menor número de fallecidos en carretera",
+            "outlet": "Novedades Motor, con datos de Servimedia",
+            "accessed": "2027-01-02",
+            "published": "2026-12-31"
+        },
+        {
+            "url": "https://www.kissfm.es/2027/01/01/espana-registra-en-2026-su-menor-mortalidad-en-carretera-en-decadas/",
+            "kind": "medios",
+            "title": "España registra en 2026 su menor mortalidad en carretera en décadas",
+            "outlet": "Kiss FM",
+            "accessed": "2027-01-02",
+            "published": "2027-01-01"
+        },
+        {
+            "url": "https://mobilitat.racc.cat/wp-content/uploads/2026/01/RACC_balance_siniestralidad_2025_OK.pdf",
+            "kind": "medios",
+            "title": "La siniestralidad vial durante el año 2025",
+            "outlet": "RACC",
+            "accessed": "2027-01-02",
+            "published": "2026-01"
+        },
+        {
+            "url": "https://www.moncloa.com/2026/12/21/cinco-muertos-accidentes-carreteras-cataluna-3490981",
+            "kind": "medios",
+            "title": "Cinco muertos por accidentes en las carreteras de Cataluña en cuatro días",
+            "outlet": "Moncloa.com",
+            "accessed": "2027-01-02",
+            "published": "2026-12-21"
+        },
+        {
+            "url": "https://rtvc.es/prision-sin-fianza-para-el-detenido-en-barcelona-por-el-ciberataque-a-la-dgt-1-enero-2027/",
+            "kind": "medios",
+            "title": "Prisión sin fianza para el detenido en Barcelona por el ciberataque a la DGT",
+            "outlet": "Radio Televisión Canaria, con EFE",
+            "accessed": "2027-01-02",
+            "published": "2027-01-01"
+        }
+    ],
+    "submodo": "carretera",
+    "summary": "Las carreteras españolas sumaban 1.022 muertos en 2026 antes de Navidad, según datos de Tráfico recogidos por dos medios. En todo 2025 fueron 1.119. Solo 2020 y 2021, los años de la pandemia, quedarían por debajo. Falta el balance oficial, que Interior presentó el año pasado el 8 de enero. Euskadi ya ha cerrado el suyo: 30 muertos, doce menos.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 0,
+    "key_data": [
+        {
+            "label": "Fallecidos en 2026, antes de Navidad",
+            "value": "1.022",
+            "source": "Tráfico, en Servimedia, 31-12-2026"
+        },
+        {
+            "label": "Fallecidos en todo 2025",
+            "value": "1.119",
+            "source": "Interior, en el informe del RACC"
+        },
+        {
+            "label": "Fallecidos en 2019",
+            "value": "1.101",
+            "source": "Interior, en el informe del RACC"
+        },
+        {
+            "label": "Muertes en camión",
+            "value": "58 en 2025; 47 en 2024",
+            "source": "Informe del RACC"
+        },
+        {
+            "label": "Euskadi, 2026",
+            "value": "30 fallecidos, doce menos que en 2025",
+            "source": "Gobierno Vasco, 31-12-2026"
+        }
+    ],
+    "key_fact": "1.022 fallecidos en vías interurbanas antes de Navidad; en todo 2025, 1.119",
+    "subtitle": "Tráfico había contado 1.022 fallecidos antes de Navidad, frente a 1.119 en todo 2025. Su página de estadísticas muestra un aviso de mantenimiento",
+    "timeline": [
+        {
+            "date": "2026-01-08",
+            "text": "Interior presenta el balance de 2025: 1.119 fallecidos"
+        },
+        {
+            "date": "2026-12-15",
+            "text": "Último recuento completo conocido: 1.012 fallecidos"
+        },
+        {
+            "date": "2026-12-18",
+            "text": "Tráfico detecta el ciberataque"
+        },
+        {
+            "date": "2026-12-31",
+            "text": "El Gobierno Vasco cierra su año con 30 fallecidos"
+        }
+    ],
+    "relevance": "ALTA",
+    "seo_title": "Muertes en carretera en 2026: 1.022 antes de Navidad",
+    "subsector": "carretera",
+    "event_date": "2026-12-31",
+    "fiabilidad": "secundaria",
+    "author_role": "Redactor responsable",
+    "importancia": 4,
+    "review_note": "Rutinaria: dos medios que citan a Tráfico coinciden en la cifra; el balance vasco es oficial. La nota metodológica dice que la cifra nacional va sin fuente primaria.",
+    "territorios": [
+        "estado"
+    ],
+    "published_at": "2027-01-02T06:22:06+01:00",
+    "relevance_for": "Responsables de seguridad vial de flotas de autobús y camión, administraciones de carreteras, aseguradoras y autoescuelas.",
+    "published_time": "06:22",
+    "tipo_contenido": "noticia",
+    "seo_description": "Tráfico contaba 1.022 fallecidos antes de Navidad, frente a 1.119 en todo 2025. Qué falta por sumar y qué dice el balance de Euskadi.",
+    "taxonomia_manual": true,
+    "importancia_agente": 4
+}

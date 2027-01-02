@@ -1,0 +1,232 @@
+{
+    "id": "iran-irak-e-israel-cierran-el-espacio-aereo-dubai-retrasos-w3fd",
+    "geo": {
+        "lat": 25.2532,
+        "lon": 55.3657,
+        "place": "Aeropuerto Internacional de Dubái"
+    },
+    "why": "Cierra parte del paso aéreo entre Europa y Asia y agrava el riesgo en Ormuz, con el petróleo a 90 dólares al acabar el año.",
+    "date": "2027-01-02",
+    "kind": "noticia",
+    "modo": "aire",
+    "next": "El cierre iraní vence a las 09:30 de hoy y ya se ha alargado una vez; el iraquí, a las 23:57; el israelí, a las 00:59 del domingo. Son horas de Madrid y pueden cambiar.",
+    "risk": "rutinaria",
+    "tags": [
+        "Oriente Próximo",
+        "Irán",
+        "Israel",
+        "Dubái",
+        "Emirates",
+        "estrecho de Ormuz",
+        "EASA",
+        "petróleo"
+    ],
+    "image": {
+        "alt": "Aviones y autobuses en la plataforma del aeropuerto internacional de Dubái, en octubre de 2024 (imagen de archivo)",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Dubai_International_Airport_-_2024-10-24_-_Andy_Mabbett_-_65.jpg/1280px-Dubai_International_Airport_-_2024-10-24_-_Andy_Mabbett_-_65.jpg",
+        "credit": "Andy Mabbett",
+        "source": "https://commons.wikimedia.org/wiki/File:Dubai_International_Airport_-_2024-10-24_-_Andy_Mabbett_-_65.jpg",
+        "license": "CC BY-SA 4.0"
+    },
+    "medio": "aire",
+    "modos": [
+        "aerolineas",
+        "aeropuertos"
+    ],
+    "temas": [
+        "seguridad"
+    ],
+    "title": "Irán, Irak e Israel cierran el espacio aéreo tras los nuevos ataques; Dubái opera con retrasos",
+    "actors": "Las autoridades de aviación civil de Irán, Irak, Israel y Emiratos; Emirates y Dubai Airports; la Guardia Revolucionaria iraní; el centro británico de alertas marítimas, UKMTO; y la agencia europea de seguridad aérea, EASA.",
+    "amount": null,
+    "author": "G. Jordan",
+    "kicker": "Oriente Próximo · Transporte aéreo y marítimo",
+    "status": "publicado",
+    "body_md": "Irán, Irak e Israel han cerrado su espacio aéreo a los vuelos civiles. Lo hicieron en torno a la medianoche del viernes, hora de Madrid, después de que [Estados Unidos e Israel atacaran Irán](https://www.kiro7.com/news/world/latest-us-israel/JGKPYA64MQZMZAJVEPBGSG4AOA/), que respondió con misiles contra Israel. Emiratos Árabes Unidos cerró el suyo en parte, de madrugada. En Dubái hay [retrasos y cancelaciones](https://gulfnews.com/uae/dubai/timeline-uae-detects-missile-threat-dubai-reports-death-flights-disrupted-1.500803094), y Emirates ha suspendido la facturación de los vuelos que salen de allí. A las 05:51, hora de Madrid, la aerolínea decía que trabaja para reanudar las salidas poco a poco.\n\n## Qué está cerrado y hasta cuándo\n\nLas horas son de Madrid y salen de los avisos oficiales a los pilotos, los NOTAM.\n\n- **Irán.** Cerrado [desde las 00:08 de hoy](https://notams.online/icao/OIIX). El cierre se ha [alargado hasta las 09:30](https://airwaysmag.com/new-post/israel-iran-iraq-airspace-closures-january-2027), hora estimada. En el aeropuerto Imam Jomeini de Teherán no hay vuelos hasta nuevo aviso.\n- **Irak.** Cerrado [hasta las 23:57 de hoy](https://notams.online/icao/ORBB).\n- **Israel.** Cerrado [hasta las 00:59 del domingo](https://notams.online/icao/LLLL). Solo se entra o se sale con permiso previo.\n- **Siria.** Sin vuelos en Damasco y con el cielo del sur del país cerrado durante 24 horas.\n\nQue venza un aviso no quiere decir que vuelvan los vuelos: se puede prorrogar, como ya ha hecho Irán.\n\n## Qué toca a España\n\n**Tel Aviv.** Air Europa e Iberia Express [mantenían la ruta desde Madrid](https://www.hosteltur.com/180662_que-aerolineas-europeas-retrasan-la-recuperacion-de-los-vuelos-a-oriente-medio.html) a finales de diciembre. [Informe Aéreo](https://informeaereo.com/aerolineas/aerolineas-cancelan-vuelos-en-medio-oriente-por-ataques-contra-iran/) da hoy por cancelados los de Iberia. No hemos encontrado todavía el aviso de las compañías.\n\n**Doha.** Iberia ya la tenía suspendida hasta el 28 de marzo.\n\n**Asia.** Para volar entre Europa y Asia quedan [dos caminos](https://www.logisticsinsider.in/us-iran-war-resumes-shipping-aviation-risks/): por el sur, sobre Egipto y Arabia Saudí, o por el norte, sobre el Cáucaso y Afganistán. Los dos son más largos. La agencia europea de seguridad aérea, EASA, [ya desaconsejaba](https://www.easa.europa.eu/en/domains/air-operations/czibs) volar sobre Irán e Irak, en avisos que valen hasta el 31 de enero.\n\n## En el mar\n\nEl centro británico de alertas marítimas, UKMTO, [avisa](https://www.defconlevel.com/alert/2027-01-02-ukmto-warns-of-military-activity-in-strait-of-hormuz) de una actividad militar significativa en el estrecho de Ormuz y de posibles interferencias electrónicas, también en el sistema que identifica a los barcos, el AIS. Pide pasar con precaución.\n\nLa Guardia Revolucionaria iraní ha [prohibido a los petroleros atracar](https://bnonews.com/index.php/2027/01/iran-threatens-to-strike-oil-terminals-in-persian-gulf-and-gulf-of-oman/) en las terminales del golfo Pérsico y del golfo de Omán desde las 14:30 de hoy, hora de Madrid. Amenaza con atacar las terminales que no obedezcan.\n\nEl tráfico ya iba a una cuarta parte de lo que era antes de la guerra: 217 barcos en siete días, según el informe semanal de UKMTO del viernes, que [cita Logistics Insider](https://www.logisticsinsider.in/us-iran-war-resumes-shipping-aviation-risks/). MOTICIAS contó ayer que en diciembre fueron alcanzados 22 buques.\n\n## El petróleo\n\nLos mercados de futuros están cerrados. El Brent [terminó el jueves en 90,33 dólares](https://globaloilshock.com/en/news/brent-crude-price-uk-withdraws-iran-staff-1-january-2027/), un 7,1 % más en un día, y no cotizó el viernes. Quien compra gasóleo con el precio ligado al crudo tendrá la próxima referencia el lunes.\n\n## Lo que hay que vigilar\n\n- **Hoy, 09:30.** Vence el cierre iraní.\n- **Hoy, 14:30.** Empieza la prohibición a los petroleros.\n- **Domingo, 00:59.** Vence el cierre israelí.\n\nLa situación cambia por horas. Esta pieza recoge lo publicado hasta las 07:20.",
+    "section": "aire",
+    "sources": [
+        {
+            "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+            "kind": "oficial",
+            "title": "Avisos sobre zonas de conflicto: Irán (CZIB-2026-04-R3) e Irak (CZIB-2026-05-R3) (en inglés)",
+            "outlet": "Agencia de la Unión Europea para la Seguridad Aérea (EASA)",
+            "accessed": "2027-01-02",
+            "published": "2026-11-16"
+        },
+        {
+            "url": "https://notams.online/icao/LLLL",
+            "kind": "oficial",
+            "title": "NOTAM A0001/27, cierre de la región de Tel Aviv (en inglés)",
+            "outlet": "Aviación civil de Israel, en Notams.online",
+            "accessed": "2027-01-02",
+            "published": "2027-01-01"
+        },
+        {
+            "url": "https://notams.online/icao/ORBB",
+            "kind": "oficial",
+            "title": "NOTAM A0002/27, cierre de la región de Bagdad (en inglés)",
+            "outlet": "Aviación civil de Irak, en Notams.online",
+            "accessed": "2027-01-02",
+            "published": "2027-01-01"
+        },
+        {
+            "url": "https://notams.online/icao/OIIX",
+            "kind": "oficial",
+            "title": "NOTAM A0005/27, cierre de la región de Teherán (en inglés)",
+            "outlet": "Aviación civil de Irán, en Notams.online",
+            "accessed": "2027-01-02",
+            "published": "2027-01-01"
+        },
+        {
+            "url": "https://www.kiro7.com/news/world/latest-us-israel/JGKPYA64MQZMZAJVEPBGSG4AOA/",
+            "kind": "medios",
+            "title": "Estados Unidos e Israel atacan Irán (en inglés)",
+            "outlet": "Associated Press, en KIRO 7",
+            "accessed": "2027-01-02",
+            "published": "2027-01-01"
+        },
+        {
+            "url": "https://airwaysmag.com/new-post/israel-iran-iraq-airspace-closures-january-2027",
+            "kind": "medios",
+            "title": "Israel suspende la aviación civil; Irán e Irak cierran su espacio aéreo (en inglés)",
+            "outlet": "Airways Magazine",
+            "accessed": "2027-01-02",
+            "published": "2027-01-01"
+        },
+        {
+            "url": "https://gulfnews.com/uae/dubai/timeline-uae-detects-missile-threat-dubai-reports-death-flights-disrupted-1.500803094",
+            "kind": "medios",
+            "title": "Cronología de la amenaza de misiles y de los vuelos en Emiratos (en inglés)",
+            "outlet": "Gulf News",
+            "accessed": "2027-01-02",
+            "published": "2027-01-02"
+        },
+        {
+            "url": "https://www.defconlevel.com/alert/2027-01-02-ukmto-warns-of-military-activity-in-strait-of-hormuz",
+            "kind": "medios",
+            "title": "UKMTO avisa de actividad militar en el estrecho de Ormuz (en inglés)",
+            "outlet": "Defcon Level, con el aviso 003-27 de UKMTO",
+            "accessed": "2027-01-02",
+            "published": "2027-01-02"
+        },
+        {
+            "url": "https://bnonews.com/index.php/2027/01/iran-threatens-to-strike-oil-terminals-in-persian-gulf-and-gulf-of-oman/",
+            "kind": "medios",
+            "title": "Irán amenaza las terminales petroleras del Golfo (en inglés)",
+            "outlet": "BNO News",
+            "accessed": "2027-01-02",
+            "published": "2027-01-02"
+        },
+        {
+            "url": "https://www.logisticsinsider.in/us-iran-war-resumes-shipping-aviation-risks/",
+            "kind": "medios",
+            "title": "Riesgos para el transporte marítimo, el petróleo y la aviación (en inglés)",
+            "outlet": "Logistics Insider",
+            "accessed": "2027-01-02",
+            "published": "2027-01-02"
+        },
+        {
+            "url": "https://www.hosteltur.com/180662_que-aerolineas-europeas-retrasan-la-recuperacion-de-los-vuelos-a-oriente-medio.html",
+            "kind": "medios",
+            "title": "Qué aerolíneas europeas retrasan la recuperación de los vuelos a Oriente Medio",
+            "outlet": "Hosteltur",
+            "accessed": "2027-01-02",
+            "published": "2026-12-26"
+        },
+        {
+            "url": "https://globaloilshock.com/en/news/brent-crude-price-uk-withdraws-iran-staff-1-january-2027/",
+            "kind": "medios",
+            "title": "El Brent, el 1 de enero: último cierre, 90,33 dólares (en inglés)",
+            "outlet": "Global Oil Shock",
+            "accessed": "2027-01-02",
+            "published": "2027-01-01"
+        },
+        {
+            "url": "https://informeaereo.com/aerolineas/aerolineas-cancelan-vuelos-en-medio-oriente-por-ataques-contra-iran/",
+            "kind": "medios",
+            "title": "Aerolíneas cancelan vuelos en Medio Oriente por ataques contra Irán",
+            "outlet": "Informe Aéreo",
+            "accessed": "2027-01-02",
+            "published": "2027-01-01"
+        }
+    ],
+    "submodo": "aerolineas",
+    "summary": "Estados Unidos e Israel atacaron Irán en la noche del viernes al sábado, e Irán respondió con misiles contra Israel. Irán, Irak e Israel han cerrado su espacio aéreo a los vuelos civiles y Emiratos cerró el suyo en parte de madrugada. En Dubái hay retrasos y cancelaciones, y Emirates no factura los vuelos que salen de allí. En el estrecho de Ormuz hay aviso de actividad militar. Air Europa e Iberia Express mantenían en diciembre la ruta Madrid–Tel Aviv.",
+    "campaign": null,
+    "deadline": null,
+    "featured": 1,
+    "key_data": [
+        {
+            "label": "Irán",
+            "value": "Cerrado desde las 00:08 hasta las 09:30 de hoy, prorrogable",
+            "source": "NOTAM A0005/27 y A0006/27"
+        },
+        {
+            "label": "Irak",
+            "value": "Cerrado hasta las 23:57 de hoy",
+            "source": "NOTAM A0002/27"
+        },
+        {
+            "label": "Israel",
+            "value": "Cerrado hasta las 00:59 del domingo, salvo permiso previo",
+            "source": "NOTAM A0001/27"
+        },
+        {
+            "label": "Petroleros en las terminales del Golfo",
+            "value": "Atraque prohibido por Irán desde las 14:30 de hoy",
+            "source": "Guardia Revolucionaria, en BNO News"
+        },
+        {
+            "label": "Paso de barcos por Ormuz",
+            "value": "217 en siete días, un 75 % menos que antes de la guerra",
+            "source": "Informe semanal de UKMTO, 1-1-2027"
+        },
+        {
+            "label": "Petróleo Brent",
+            "value": "90,33 dólares el 31 de diciembre, un 7,1 % más en un día",
+            "source": "Global Oil Shock, con datos de ICE"
+        }
+    ],
+    "key_fact": "Tres espacios aéreos cerrados y uno cerrado en parte el 2 de enero de 2027",
+    "subtitle": "Emirates ha suspendido la facturación en Dubái. En el mar, la Guardia Revolucionaria prohíbe a los petroleros atracar en las terminales del Golfo desde las 14:30 de hoy, hora de Madrid",
+    "timeline": [
+        {
+            "date": "2026-11-16",
+            "text": "La EASA alarga hasta el 31 de enero sus avisos sobre Irán e Irak"
+        },
+        {
+            "date": "2026-12-31",
+            "text": "El Brent cierra el año en 90,33 dólares"
+        },
+        {
+            "date": "2027-01-02",
+            "text": "Nuevos ataques a Irán; se cierran los espacios aéreos"
+        },
+        {
+            "date": "2027-01-31",
+            "text": "Caducan los avisos de la EASA"
+        },
+        {
+            "date": "2027-03-28",
+            "text": "Fecha hasta la que Iberia tenía suspendida la ruta de Doha"
+        }
+    ],
+    "relevance": "ALTA",
+    "seo_title": "Espacio aéreo cerrado en Irán, Irak e Israel: qué vuelos",
+    "subsector": "aéreo",
+    "event_date": "2027-01-02",
+    "fiabilidad": "primaria",
+    "author_role": "Redactor responsable",
+    "importancia": 5,
+    "review_note": "Rutinaria: avisos oficiales a los pilotos y comunicado del gestor del aeropuerto; lo demás, atribuido al medio que lo publica. Situación que cambia por horas.",
+    "territorios": [
+        "internacional"
+    ],
+    "published_at": "2027-01-02T07:18:28+01:00",
+    "relevance_for": "Aerolíneas con vuelos a Oriente Próximo o a Asia, empresas y agencias con viajeros en la zona, navieras, transitarios y compradores de carburante.",
+    "published_time": "07:18",
+    "tipo_contenido": "noticia",
+    "seo_description": "Qué espacios aéreos están cerrados hoy y hasta qué hora de Madrid, cómo opera Dubái y qué riesgo hay para los barcos en el estrecho de Ormuz.",
+    "taxonomia_manual": true,
+    "importancia_agente": 5
+}
