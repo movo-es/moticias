@@ -169,7 +169,7 @@ def enviar(d):
            "<p>%s · %s</p><p>%s</p><p>Emisor %s (%s). Ficha en el CRM del gestor.</p>" % (html.escape(nota["organizacion"]), html.escape(nota["titulo"]), html.escape(an["veredicto"]),
                                                                "con dominio corporativo" if corporativo else "SIN dominio corporativo: espera confirmación", html.escape(email)))
     return 200, {"ok": True, "id": nid, "verificacion": "dominio" if corporativo else "correo",
-                 "mensaje": "Recibida. %sLa sala de prensa la revisa y publica en el mismo día laborable si llega antes de las 14:00." %
+                 "mensaje": "%sLa sala de prensa la revisa y publica en el mismo día laborable si llega antes de las 14:00." %
                             ("Le hemos enviado un correo para confirmar el envío. " if not corporativo else "")}
 
 
