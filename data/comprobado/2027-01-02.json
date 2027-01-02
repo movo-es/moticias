@@ -204,6 +204,42 @@
             "decision": "publicada",
             "resultado": "conforme",
             "consultado": "2027-01-02T06:46:00+01:00"
+        },
+        {
+            "id": "renfe-alvia-media-distancia-nuevo-sistema-de-venta-25-de-enero-k4rn",
+            "titular": "Renfe completa el 25 de enero su nuevo sistema de venta: los viajes desde ese día ya se compran en otra plataforma",
+            "tipo": "gran noticia",
+            "modelo": "fable",
+            "consultado": "2027-01-02 08:24",
+            "resultado": "conforme",
+            "decision": "corregida",
+            "motivo": "El borrador ponía las marcas en el titular como hecho de Renfe y las fechaba todas el 25 de enero. Las páginas de Renfe no las nombran y los dos medios no coinciden en el calendario: se sacan del titular, se atribuyen y se cuenta la diferencia.",
+            "datos": [
+                {
+                    "dato": "El 25 de enero de 2027 acaba la convivencia de los dos sistemas de venta",
+                    "fuente": "https://nueva.renfe.com/",
+                    "leido": "Después del 25 de enero la aplicación nueva sustituye definitivamente a la actual.",
+                    "resultado": "conforme"
+                },
+                {
+                    "dato": "Desde el 28 de octubre se venden en la plataforma nueva los viajes del 25 de enero en adelante",
+                    "fuente": "https://grupo.renfe.com/es/es/sala-de-prensa/noticias/2026/09/renfe-transforma-sistema-de-venta",
+                    "leido": "Desde esa fecha pueden comprarse en el entorno nuevo los viajes con salida a partir del 25 de enero.",
+                    "resultado": "conforme"
+                },
+                {
+                    "dato": "Ida anterior y vuelta posterior al 25 de enero: dos compras",
+                    "fuente": "https://nueva.renfe.com/",
+                    "leido": "Hay que comprar los billetes por separado.",
+                    "resultado": "conforme"
+                },
+                {
+                    "dato": "Se retiran Alvia, Regional Exprés, Media Distancia, Proximidad y, en parte, Euromed; Railin lo fecha el 25 de enero",
+                    "fuente": "https://www.railin.net/en/news/renfe-reduces-the-number-of-brands-for-its-services/",
+                    "leido": "Desaparecen esas marcas desde el 25 de enero de 2027; Alvia se vende como Intercity.",
+                    "resultado": "conforme"
+                }
+            ]
         }
     ]
 }

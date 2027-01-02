@@ -1,0 +1,144 @@
+{
+ "actors": "Renfe y quienes venden sus billetes: la web, la aplicación, las taquillas, las máquinas, las agencias de viajes, el teléfono y el personal a bordo.",
+ "amount": null,
+ "author": "G. Jordan",
+ "author_role": "Redactor responsable",
+ "body_md": "Renfe completa el 25 de enero el paso a su nuevo sistema de venta de billetes. El cambio ya está en marcha: desde el 28 de octubre, [los viajes del 25 de enero en adelante](https://nueva.renfe.com/) se compran en la plataforma nueva. Los anteriores a esa fecha siguen en la de siempre.\n\nTambién cambian los nombres de los trenes. Se retiran Alvia, Regional Exprés, Media Distancia, Proximidad y, en parte, Euromed. Lo publicaron en noviembre dos medios que no coinciden en el calendario: [Railin](https://www.railin.net/en/news/renfe-reduces-the-number-of-brands-for-its-services/) dice que desaparecen el 25 de enero, y [El Puerto al Minuto](https://elpuertoalminuto.es/art/16593/ningun-portuense-volvera-a-utilizar-un-alvia-para-viajar-a-madrid-renfe-lo-sustituye-por-el-intercity), que el cambio empezó el 13 de noviembre y es progresivo, con el 25 de enero como referencia para la venta. No hemos encontrado una nota de Renfe que detalle las marcas.\n\n## Qué nombre pasa a tener cada tren\n\n- **Alvia** pasa a ser Intercity.\n- **Regional Exprés, Media Distancia y Proximidad** pasan a ser trenes regionales.\n- **Euromed** se integra en AVE, en parte, según Railin.\n\nEs un cambio de nombre. Las frecuencias, los recorridos, los trenes y las tarifas siguen igual, y los billetes comprados con el nombre antiguo valen, según El Puerto al Minuto.\n\n## Qué cambia al comprar\n\n**Ida y vuelta.** Si la ida es anterior al 25 de enero y la vuelta es posterior, [hay que comprarlas por separado](https://nueva.renfe.com/).\n\n**Billetes y puntos.** Los billetes y los puntos Más Renfe siguen en la aplicación y en el área privada actuales. Desde el 25 de enero se consultan en las nuevas.\n\n**Contraseña.** Si la actual no cumple los nuevos requisitos de seguridad, habrá que cambiarla para entrar.\n\n**Aplicación.** La nueva ya vende billetes y sustituirá del todo a la actual después del 25 de enero.\n\nEl sistema es el mismo para [los siete canales de venta](https://grupo.renfe.com/es/es/sala-de-prensa/noticias/2026/09/renfe-transforma-sistema-de-venta): web, aplicación, taquillas, máquinas, agencias de viajes, teléfono y personal a bordo.\n\n## Lo que conviene revisar antes\n\nEsta lista es de MOTICIAS, no de Renfe:\n\n- **Agencias y gestores de viajes:** las reservas que cruzan el 25 de enero y los nombres de tren en sus sistemas y en su política de viajes.\n- **Consorcios y administraciones:** los convenios, las webs y los carteles que citan Media Distancia o Regional Exprés.\n- **Empresas que enlazan a la compra de billetes:** que sus enlaces lleven a la plataforma nueva.\n\n## Lo que no se sabe\n\nLas dos páginas de Renfe que explican el sistema no dicen qué pasa con los abonos ni con los acuerdos con administraciones, y tampoco dan instrucciones para las agencias.",
+ "campaign": null,
+ "date": "2027-01-02",
+ "deadline": null,
+ "encargo_gestor": 219,
+ "event_date": "2027-01-25",
+ "featured": 0,
+ "fecha_limite": "2027-01-25",
+ "fiabilidad": "primaria",
+ "firma_motivo": "las noticias las firma la redacción",
+ "geo": {
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "place": "Madrid"
+ },
+ "id": "renfe-alvia-media-distancia-nuevo-sistema-de-venta-25-de-enero-k4rn",
+ "importancia": 4,
+ "importancia_agente": 4,
+ "key_data": [
+  {
+   "label": "Fin de la transición",
+   "source": "Renfe, nueva.renfe.com",
+   "value": "25 de enero de 2027"
+  },
+  {
+   "label": "Venta en la plataforma nueva",
+   "source": "Renfe, nueva.renfe.com",
+   "value": "Desde el 28 de octubre, para viajes del 25 de enero en adelante"
+  },
+  {
+   "label": "Canales de venta",
+   "source": "Renfe, sala de prensa",
+   "value": "Siete, con un mismo sistema"
+  },
+  {
+   "label": "Marcas que se retiran",
+   "source": "Railin, 12-11-2026, y El Puerto al Minuto, 19-11-2026",
+   "value": "Alvia, Regional Exprés, Media Distancia, Proximidad y, en parte, Euromed"
+  }
+ ],
+ "key_fact": "25 de enero de 2027: el sistema nuevo de Renfe sustituye al actual",
+ "kicker": "Ferrocarril · Venta de billetes",
+ "kind": "noticia",
+ "medio": "tierra",
+ "modo": "tierra",
+ "modos": [
+  "tren-viajeros"
+ ],
+ "next": "El 25 de enero la aplicación nueva sustituye a la actual. Falta que Renfe explique qué cambia en los abonos y en los acuerdos con agencias y administraciones.",
+ "origen": "gestor",
+ "relevance": "ALTA",
+ "relevance_for": "Agencias de viajes, gestores de viajes de empresa, consorcios y administraciones que nombran los trenes de Renfe en convenios, abonos o información al viajero.",
+ "review_note": "Rutinaria: el sistema de venta sale de dos páginas de Renfe. Las marcas, de dos medios que coinciden, porque no se ha encontrado la nota de Renfe.",
+ "risk": "rutinaria",
+ "section": "tierra",
+ "seo_description": "Cómo comprar trenes de Renfe desde el 25 de enero, qué pasa con billetes y puntos, y qué nombre sustituye a Alvia, Regional Exprés y Media Distancia.",
+ "seo_title": "Renfe cambia su venta de billetes el 25 de enero",
+ "sources": [
+  {
+   "accessed": "2027-01-02",
+   "kind": "oficial",
+   "outlet": "Renfe",
+   "published": null,
+   "title": "Nueva Renfe: el nuevo sistema de venta",
+   "url": "https://nueva.renfe.com/"
+  },
+  {
+   "accessed": "2027-01-02",
+   "kind": "oficial",
+   "outlet": "Renfe, sala de prensa",
+   "published": null,
+   "title": "Renfe transforma su sistema de venta para todos sus canales",
+   "url": "https://grupo.renfe.com/es/es/sala-de-prensa/noticias/2026/09/renfe-transforma-sistema-de-venta"
+  },
+  {
+   "accessed": "2027-01-02",
+   "kind": "medios",
+   "outlet": "Railin",
+   "published": "2026-11-12",
+   "title": "Renfe reduce el número de marcas de sus servicios (en inglés)",
+   "url": "https://www.railin.net/en/news/renfe-reduces-the-number-of-brands-for-its-services/"
+  },
+  {
+   "accessed": "2027-01-02",
+   "kind": "medios",
+   "outlet": "El Puerto al Minuto",
+   "published": "2026-11-19",
+   "title": "Renfe sustituye el Alvia por el Intercity en los viajes a Madrid",
+   "url": "https://elpuertoalminuto.es/art/16593/ningun-portuense-volvera-a-utilizar-un-alvia-para-viajar-a-madrid-renfe-lo-sustituye-por-el-intercity"
+  }
+ ],
+ "status": "publicado",
+ "submodo": "ferrocarril",
+ "subsector": "ferrocarril",
+ "subtitle": "Una ida anterior al 25 de enero y una vuelta posterior van en dos compras. Nombres como Alvia y Media Distancia dejan de usarse, según dos medios",
+ "summary": "Renfe completa el 25 de enero el cambio a su nuevo sistema de venta. Los viajes desde ese día ya se compran en la plataforma nueva; los anteriores, en la de siempre. También se retiran nombres de tren como Alvia, Regional Exprés y Media Distancia, según dos medios. Renfe no detalla las marcas en las páginas que explican el sistema.",
+ "tags": [
+  "Renfe",
+  "Alvia",
+  "Media Distancia",
+  "Intercity",
+  "Euromed",
+  "venta de billetes",
+  "agencias de viajes"
+ ],
+ "taxonomia_manual": true,
+ "temas": [
+  "empresas"
+ ],
+ "territorios": [
+  "estado"
+ ],
+ "timeline": [
+  {
+   "date": "2026-10-28",
+   "text": "Empieza la venta en la plataforma nueva para viajes desde el 25 de enero"
+  },
+  {
+   "date": "2026-11-13",
+   "text": "Empieza el cambio de nombres de los trenes, según El Puerto al Minuto"
+  },
+  {
+   "date": "2027-01-25",
+   "text": "El sistema nuevo sustituye al actual"
+  }
+ ],
+ "tipo_contenido": "noticia",
+ "title": "Renfe completa el 25 de enero su nuevo sistema de venta: los viajes desde ese día ya se compran en otra plataforma",
+ "why": "Quien vende o publica información de trenes tiene tres semanas para cambiar nombres y enlaces y para avisar a los clientes con viajes a los dos lados de la fecha.",
+ "image": {
+  "src": "img/alvia-s130-viaducto-celada-marlantes.jpg",
+  "alt": "Tren Alvia de la serie 130 de Renfe sobre el viaducto de Celada-Marlantes (Cantabria), en septiembre de 2010 (imagen de archivo)",
+  "credit": "José Ignacio Esnarriaga San José",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Alvia_S-130_Santander%E2%80%93Madrid_Chamart%C3%ADn_on_the_Celada%E2%80%93Marlantes_viaduct,_Cantabria,_Spain.jpg"
+ },
+ "published_at": "2027-01-02T08:24:16+01:00",
+ "published_time": "08:24"
+}
